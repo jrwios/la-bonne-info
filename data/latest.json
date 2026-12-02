@@ -1,24 +1,99 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-02",
-  "generatedAt": "2026-12-02T07:16:51.031Z",
-  "status": "partielle",
+  "generatedAt": "2026-12-02T13:24:53.708Z",
+  "status": "complète",
   "stories": {
     "france": [
       {
-        "id": "s43d7614c42",
-        "topic": "justice",
-        "title": "Condamnation du maire de Béziers Robert Ménard à un an d'inéligibilité",
-        "context": "Le maire de Béziers, Robert Ménard, a refusé d'officier lors de l'union d'une citoyenne française et d'un ressortissant algérien. Ce dernier faisait l'objet d'une obligation de quitter le territoire français (OQTF).",
-        "summary": "Le tribunal a condamné le maire de Béziers à une peine d'amende de 10 000 euros et à un an d'inéligibilité pour son refus de célébrer un mariage. À la suite du délibéré, l'élu s'est dit stupéfait par ce verdict. La décision suscite des réactions contrastées, certains y voyant l'application stricte de la loi et d'autres dénonçant la sévérité de la décision.",
-        "plain": "EN CLAIR : Le maire de Béziers a été sanctionné par la justice pour avoir refusé de marier un homme sous le coup d'une mesure d'expulsion. La peine prononcée lui interdit de se présenter à une élection pendant un an et lui impose une amende.",
+        "id": "s729366eb56",
+        "topic": "societe",
+        "title": "Colère des agriculteurs : l'autoroute A20 bloquée dans le Lot",
+        "context": "Les négociations commerciales ont débuté et les agriculteurs protestent contre la hausse des coûts de production, réclamant des prix rémunérateurs.",
+        "summary": "Une trentaine d'agriculteurs de la Coordination rurale ont bloqué l'autoroute A20 à hauteur de Montfaucon, dans le Lot, pour une durée indéterminée. Ils dénoncent des revenus jugés insuffisants face à l'augmentation de leurs charges. Cette mobilisation s'inscrit dans un contexte de tensions sur les prix et les marges du secteur agricole. Les manifestants affirment vouloir maintenir la pression pour obtenir des mesures concrètes.",
+        "plain": "Des agriculteurs bloquent l'autoroute A20 dans le Lot pour protester contre la hausse de leurs coûts et demander de meilleurs prix pour leurs produits.",
         "chart": null,
         "stakes": [
-          "Respect des obligations légales d'état civil par les élus",
-          "Prise en compte des mesures d'éloignement lors d'un mariage",
-          "Conséquences politiques sur la gestion de la municipalité de Béziers"
+          "Quelles suites seront données aux revendications sur les prix ?",
+          "L'action va-t-elle s'étendre à d'autres départements ?"
         ],
         "sources": [
+          {
+            "name": "franceinfo",
+            "title": "\"On demande juste des prix rémunérateurs\" : des agriculteurs bloquent l'autoroute A20 dans le Lot",
+            "link": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/on-demande-juste-des-prix-remunerateurs-des-agriculteurs-bloquent-l-autoroute-a20-dans-le-lot_8311068.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-02T13:05:46.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "«Nous ne crèverons pas en silence !» Des agriculteurs de la Coordination rurale bloquent l’autoroute A20 dans le Lot",
+            "link": "https://www.liberation.fr/environnement/agriculture/nous-ne-creverons-pas-en-silence-des-agriculteurs-de-la-coordination-rurale-bloquent-lautoroute-a20-dans-le-lot-20261202_YHLYDGGMAFBJRM5LFY4JQ5OPVY/",
+            "publishedAt": "2026-12-02T13:03:57.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Des agriculteurs bloquent l’autoroute A20 dans le Lot pour « une durée indéterminée »",
+            "link": "https://www.ouest-france.fr/economie/transports/autoroute/on-se-retrouve-a-vendre-a-perte-des-agriculteurs-bloquent-lautoroute-a20-dans-le-lot-pour-une-duree-indeterminee-247173f6-ee23-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-02T12:33:13.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/0VIFC_vp1lrFOEtTg9tkpcxpxRk/0x10:1037x594/432x243/filters:format(jpg)/2026/12/02/6b10156f9a967233988043.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/on-demande-juste-des-prix-remunerateurs-des-agriculteurs-bloquent-l-autoroute-a20-dans-le-lot_8311068.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Farmers' anger: the A20 highway blocked in the Lot department",
+            "context": "Commercial negotiations have begun and farmers are protesting against rising production costs, demanding remunerative prices.",
+            "summary": "About thirty farmers from the Rural Coordination union blocked the A20 highway near Montfaucon, in the Lot department, for an indefinite period. They denounce incomes they consider insufficient in the face of rising costs. This mobilization is taking place against a backdrop of tensions over prices and margins in the agricultural sector. The protesters claim they want to keep up the pressure to obtain concrete measures.",
+            "plain": "Farmers are blocking the A20 highway in the Lot department to protest against rising costs and demand better prices for their products.",
+            "stakes": [
+              "What follow-up will be given to the demands on prices?",
+              "Will the action spread to other departments?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Ira de los agricultores: la autopista A20 bloqueada en el departamento de Lot",
+            "context": "Las negociaciones comerciales han comenzado y los agricultores protestan contra el aumento de los costes de producción, exigiendo precios remuneradores.",
+            "summary": "Una treintena de agricultores de la Coordinación Rural bloquearon la autopista A20 a la altura de Montfaucon, en el departamento de Lot, por tiempo indefinido. Denuncian unos ingresos que consideran insuficientes frente al aumento de sus cargas. Esta movilización se produce en un contexto de tensiones sobre los precios y los márgenes del sector agrícola. Los manifestantes afirman que quieren mantener la presión para obtener medidas concretas.",
+            "plain": "Los agricultores bloquean la autopista A20 en Lot para protestar contra el aumento de sus costes y exigir mejores precios para sus productos.",
+            "stakes": [
+              "¿Qué seguimiento se dará a las reivindicaciones sobre los precios?",
+              "¿Se extenderá la acción a otros departamentos?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "secdb3bb745",
+        "topic": "politique",
+        "title": "Robert Ménard condamné à de l'inéligibilité pour un refus de mariage",
+        "context": "Le maire de Béziers a été condamné par la justice pour avoir refusé de célébrer le mariage d'un Algérien sous OQTF (obligation de quitter le territoire français).",
+        "summary": "Le maire de Béziers, Robert Ménard, a été condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de marier un ressortissant algérien en situation irrégulière. Cette décision suste de vives réactions politiques : la droite et l'extrême droite soutiennent l'édile. Gérard Larcher, président du Sénat, réclame une modification de la loi pour interdire les mariages lorsqu'un des conjoints est en séjour irrégulier. D'autres observateurs estiment que cette peine pourrait dissuader d'autres maires d'en faire de même.",
+        "plain": "Robert Ménard a été condamné à un an d'inéligibilité pour avoir refusé de marier un sans-papiers, ce qui provoque de forts remous politiques et des appels à changer la loi.",
+        "chart": null,
+        "stakes": [
+          "La loi française sera-t-elle modifiée pour interdire le mariage en cas d'OQTF ?",
+          "Quel impact cette condamnation aura-t-elle sur les pratiques d'autres maires ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Situation \"absurde\", \"défaillance de l’Etat\"… La droite et l'extrême droite au soutien de Robert Ménard, condamné pour avoir refusé de marier un Algérien sous OQTF",
+            "link": "https://www.franceinfo.fr/politique/robert-menard/situation-absurde-defaillance-de-l-etat-la-droite-et-l-extreme-droite-au-soutien-de-robert-menard-condamne-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf_8310660.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-02T10:20:20.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
           {
             "name": "franceinfo",
             "title": "À suivre Loïc de la Mornais : le maire de Béziers, Robert Ménard, condamné à un an d'inéligibilité pour avoir refusé de célébrer un mariage",
@@ -28,573 +103,903 @@
             "country": "FR"
           },
           {
-            "name": "franceinfo",
-            "title": "Robert Ménard condamné pour avoir refusé de marier un étranger sous OQTF",
-            "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/robert-menard-condamne-pour-avoir-refuse-de-marier-un-etranger-sous-oqtf_8310084.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-01T20:52:15.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le Figaro",
-            "title": "La lettre du Figaro du 2 décembre 2026",
-            "link": "https://www.lefigaro.fr/la-lettre-du-figaro-du-2-decembre-2026-20261202",
-            "publishedAt": "2026-12-02T06:30:11.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le JDD",
-            "title": "Refus de marier un Algérien sous OQTF : Robert Ménard se dit «sidéré» par le verdict du tribunal",
-            "link": "https://www.lejdd.fr/politique/refus-de-marier-un-algerien-sous-oqtf-robert-menard-se-dit-sidere-par-le-verdict-du-tribunal-190206",
-            "publishedAt": "2026-12-01T16:44:01.000Z",
+            "name": "L'Humanité",
+            "title": "Robert Ménard condamné : “La peine d’inéligibilité va dissuader d’autres maires”",
+            "link": "https://www.humanite.fr/societe-2/extreme-droite/robert-menard-condamne-la-peine-dineligibilite-va-dissuader-dautres-maires",
+            "publishedAt": "2026-12-02T12:37:56.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/nCfEggqCUHVdKPTUONHi52QM12s/0x31:1010x600/432x243/filters:format(jpg)/2026/12/02/6b0fae5ef15cf891454516.jpg",
+          "url": "https://www.franceinfo.fr/pictures/pQEWIFoZsLRDvHO7HfgqxsFqKh4/0x0:6674x3754/432x243/filters:format(jpg)/2026/12/02/6b0fd01cab6a4193780052.jpg",
           "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/politique/robert-menard/a-suivre-loic-de-la-mornais-le-maire-de-beziers-robert-menard-condamne-a-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-un-mariage_8310552.html#xtor=RSS-3-%5Bfrance%5D"
+          "link": "https://www.franceinfo.fr/politique/robert-menard/situation-absurde-defaillance-de-l-etat-la-droite-et-l-extreme-droite-au-soutien-de-robert-menard-condamne-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf_8310660.html#xtor=RSS-3-%5Bfrance%5D"
         },
         "i18n": {
           "en": {
-            "title": "Béziers Mayor Robert Ménard Sentenced to One Year of Ineligibility",
-            "context": "The mayor of Béziers, Robert Ménard, refused to officiate at the wedding of a French citizen and an Algerian national. The latter was subject to an obligation to leave French territory (OQTF).",
-            "summary": "The court sentenced the mayor of Béziers to a 10,000-euro fine and a one-year ban from holding public office for his refusal to perform a marriage. Following the ruling, the elected official expressed astonishment at the verdict. The decision has sparked mixed reactions, with some seeing it as the strict application of the law and others denouncing the severity of the ruling.",
-            "plain": "IN CLEAR TERMS: The mayor of Béziers was sanctioned by the justice system for refusing to marry a man facing deportation. The sentence bans him from running in any election for one year and imposes a fine.",
+            "title": "Robert Ménard sentenced to ineligibility for refusing a marriage",
+            "context": "The mayor of Béziers was convicted by the courts for refusing to officiate the marriage of an Algerian citizen under an OQTF (obligation to leave French territory).",
+            "summary": "The mayor of Béziers, Robert Ménard, was sentenced to a 10,000-euro fine and a one-year ban from holding public office for refusing to marry an Algerian national in an irregular situation. This decision has sparked strong political reactions: the right and far-right support the mayor. Gérard Larcher, President of the Senate, is demanding a law change to ban marriages when one of the spouses is staying irregularly. Other observers believe this penalty could deter other mayors from doing the same.",
+            "plain": "Robert Ménard was sentenced to a one-year ban on running for office for refusing to marry an undocumented migrant, sparking strong political turmoil and calls to change the law.",
             "stakes": [
-              "Respect for elected officials' legal obligations regarding civil status",
-              "Consideration of deportation orders during a marriage",
-              "Political consequences for the administration of the municipality of Béziers"
+              "Will French law be amended to ban marriage in the event of an OQTF?",
+              "What impact will this conviction have on the practices of other mayors?"
             ],
             "chart": null
           },
           "es": {
-            "title": "El alcalde de Béziers, Robert Ménard, condenado a un año de inhabilitación",
-            "context": "El alcalde de Béziers, Robert Ménard, se negó a oficiar en la unión de una ciudadana francesa y un ciudadano argelino. Este último estaba sujeto a una obligación de abandonar el territorio francés (OQTF).",
-            "summary": "El tribunal condenó al alcalde de Béziers a una multa de 10.000 euros y a un año de inhabilitación por su negativa a celebrar un matrimonio. Tras el fallo, el político se mostró estupefacto ante el veredicto. La decisión ha suscitado reacciones encontradas: unos la consideran la aplicación estricta de la ley y otros denuncian la severidad de la medida.",
-            "plain": "EN CLARO: El alcalde de Béziers fue sancionado por la justicia por negarse a casar a un hombre sobre el que pesaba una orden de expulsión. La pena impuesta le prohíbe presentarse a cualquier elección durante un año e incluye una multa.",
+            "title": "Robert Ménard condenado a inhabilitación por negarse a celebrar un matrimonio",
+            "context": "El alcalde de Béziers fue condenado por la justicia por negarse a oficiar el matrimonio de un ciudadano argelino bajo una OQTF (obligación de abandonar el territorio francés).",
+            "summary": "El alcalde de Béziers, Robert Ménard, fue condenado a una multa de 10.000 euros y un año de inhabilitación por negarse a casar a un ciudadano argelino en situación irregular. Esta decisión ha suscitado vivas reacciones políticas: la derecha y la ultraderecha apoyan al edil. Gérard Larcher, presidente del Senado, reclama una modificación de la ley para prohibir los matrimonios cuando uno de los cónyuges se encuentra en estancia irregular. Otros observadores estiman que esta pena podría disuadir a otros alcaldes de hacer lo mismo.",
+            "plain": "Robert Ménard fue condenado a un año de inhabilitación por negarse a casar a un indocumentado, lo que provoca fuertes tensiones políticas y llamadas a cambiar la ley.",
             "stakes": [
-              "Respeto de las obligaciones legales del estado civil por parte de los cargos electos",
-              "Toma en cuenta de las medidas de expulsión en el momento de un matrimonio",
-              "Consecuencias políticas en la gestión del municipio de Béziers"
+              "¿Se modificará la ley francesa para prohibir el matrimonio en caso de OQTF?",
+              "¿Qué impacto tendrá esta condena en las prácticas de otros alcaldes?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "s23d9b9efde",
+        "id": "se5111d60df",
         "topic": "politique",
-        "title": "Positionnements et stratégies à l'approche de la présidentielle 2027",
-        "context": "Bien que l'élection présidentielle soit prévue en 2027, les déclarations et les études d'opinion s'intensifient précocement dans le paysage politique.",
-        "summary": "Divers sondages testent des hypothèses de premier et second tour mettant en scène des figures comme David Lisnard, Jean-Luc Mélenchon ou Marine Le Pen. De son côté, Emmanuel Macron est intervenu publiquement dans des entretiens pour évoquer les enjeux à venir tout en mettant en garde contre des interventions étrangères. Parallèlement, plusieurs prétendants recherchent les 500 parrainages requis. Une étude d'opinion indique par ailleurs que deux tiers des catholiques interrogés souhaitent que l'Église reste neutre dans la compétition électorale.",
-        "plain": "EN CLAIR : Les manœuvres électorales et les sondages d'opinion se multiplient en vue du scrutin de 2027. Les candidats potentiels cherchent leurs parrainages pendant que les figures politiques ajustent leur communication.",
+        "title": "Budget 2027 : Sébastien Lecornu envisage l'usage du 49.3",
+        "context": "Le Premier ministre mène des consultations avec les différentes forces politiques à l'Assemblée nationale pour tenter de dégager une majorité autour du budget.",
+        "summary": "Face à l'impasse sur le projet de budget pour 2027, le Premier ministre Sébastien Lecornu se dit prêt à passer en force en utilisant l'article 49.3 de la Constitution, au risque d'exposer son gouvernement à une motion de censure. Alors qu'il multiplie les réunions avec les responsables politiques, cette perspective tranche avec ses déclarations initiales. L'opposition s'indigne de cette méthode tandis que la pression monte à l'approche de l'élection présidentielle.",
+        "plain": "Le Premier ministre envisage d'utiliser le 49.3 pour faire passer le budget 2027, s'exposant à une censure de l'Assemblée nationale malgré ses promesses d'ouverture.",
         "chart": null,
         "stakes": [
-          "Influence des études d'opinion sur la préparation des partis",
-          "Obtention du nombre légal de parrainages par les candidats",
-          "Place des sujets religieux et sociétaux dans le débat public"
-        ],
-        "sources": [
-          {
-            "name": "Le Monde",
-            "title": "Présidentielle 2027 : Emmanuel Macron, l’impossible retrait",
-            "link": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html",
-            "publishedAt": "2026-12-02T05:00:12.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "La Croix",
-            "title": "DIRECT. Présidentielle 2027 : David Lisnard donné au second tour pour la première fois",
-            "link": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-            "publishedAt": "2026-12-02T06:48:06.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "La Croix",
-            "title": "Présidentielle 2027 : selon un sondage, une large majorité de catholiques veut que l’Église reste à l’écart de la campagne",
-            "link": "https://www.la-croix.com/religion/presidentielle-2027-selon-un-sondage-une-large-majorite-de-catholiques-veut-que-l-eglise-reste-a-lecart-de-la-campagne-20261201",
-            "publishedAt": "2026-12-02T05:32:05.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "La Croix",
-            "title": "Présidentielle 2027 : les sondages, arbitres d’une campagne où rien n’est joué",
-            "link": "https://www.la-croix.com/politique/presidentielle-2027-les-sondages-arbitres-d-une-campagne-ou-rien-nest-joue-20261201",
-            "publishedAt": "2026-12-02T05:31:04.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le JDD",
-            "title": "Sondage : Lisnard qualifié pour le second tour face à Le Pen si ses rivaux se retirent",
-            "link": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
-            "publishedAt": "2026-12-01T19:45:45.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le JDD",
-            "title": "Présidentielle : où en sont les candidats dans la collecte des 500 parrainages ?",
-            "link": "https://www.lejdd.fr/politique/presidentielle-ou-en-sont-les-candidats-dans-la-collecte-des-500-parrainages-190209",
-            "publishedAt": "2026-12-01T18:35:40.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le JDD",
-            "title": "«Phénomène !» : Javier Milei s’enthousiasme pour David Lisnard",
-            "link": "https://www.lejdd.fr/politique/phenomene-javier-milei-senthousiasme-pour-david-lisnard-190215",
-            "publishedAt": "2026-12-01T17:21:54.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Deutsche Welle",
-            "title": "France's Macron warns US President Trump not to interfere in election",
-            "link": "https://www.dw.com/en/france-s-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-world-4025-rdf",
-            "publishedAt": "2026-12-01T08:06:00.000Z",
-            "lang": "en",
-            "country": "DE"
-          }
-        ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/12/01/111/0/6000/3000/644/322/60/0/34b5ab4_ftp-1-lehoaw3bfoyz-2026-12-01t113945z-794266731-rc2zyoaexn1i-rtrmadp-3-france-politics-macron.JPG",
-          "credit": "Le Monde",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-emmanuel-macron-l-impossible-retrait_6817493_823448.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Stances and Strategies Ahead of the 2027 Presidential Election",
-            "context": "Although the presidential election is scheduled for 2027, political statements and opinion polls are intensifying early in the political landscape.",
-            "summary": "Various polls are testing first- and second-round scenarios featuring figures such as David Lisnard, Jean-Luc Mélenchon, and Marine Le Pen. Meanwhile, Emmanuel Macron has made public comments in interviews addressing future challenges while warning against foreign interference. Concurrently, several contenders are seeking the required 500 endorsements. An opinion poll also indicates that two-thirds of surveyed Catholics want the Church to remain neutral in the electoral competition.",
-            "plain": "IN CLEAR TERMS: Electoral maneuvers and opinion polls are multiplying ahead of the 2027 ballot. Potential candidates are seeking endorsements while political figures adjust their communication.",
-            "stakes": [
-              "Influence of opinion polls on party preparations",
-              "Acquisition of the legal number of endorsements by candidates",
-              "Place of religious and societal issues in public debate"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Posturas y estrategias de cara a las elecciones presidenciales de 2027",
-            "context": "Aunque las elecciones presidenciales están previstas para 2027, las declaraciones y los estudios de opinión se intensifican prematuramente en el panorama político.",
-            "summary": "Diversas encuestas prueban hipótesis de primera y segunda vuelta en las que participan figuras como David Lisnard, Jean-Luc Mélenchon o Marine Le Pen. Por su parte, Emmanuel Macron ha intervenido públicamente en entrevistas para evocar los retos futuros y, al mismo tiempo, advertir contra injerencias extranjeras. Paralelamente, varios aspirantes buscan los 500 abales requeridos. Un estudio de opinión indica además que dos tercios de los católicos encuestados desean que la Iglesia se mantenga neutral en la competición electoral.",
-            "plain": "EN CLARO: Las maniobras electorales y los sondeos de opinión se multiplican de cara a los comicios de 2027. Los candidatos potenciales buscan sus abales mientras las figuras políticas ajustan su comunicación.",
-            "stakes": [
-              "Influencia de los estudios de opinión en la preparación de los partidos",
-              "Obtención del número legal de abales por parte de los candidatos",
-              "Lugar de los temas religiosos y sociales en el debate público"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sa3c29556d3",
-        "topic": "sante",
-        "title": "Disparition du chirurgien Alain Carpentier, créateur du cœur artificiel Carmat",
-        "context": "La chirurgie cardiaque française a connu d'importants développements au cours des dernières décennies grâce au perfectionnement de prothèses médicales.",
-        "summary": "Le docteur et chercheur français Alain Carpentier est décédé à l'âge de 93 ans. Renommé pour ses travaux précurseurs dans la chirurgie cardiovasculaire, il s'était particulièrement illustré par la mise au point du cœur artificiel développé par l'entreprise Carmat. Ses innovations ont marqué l'histoire de la médecine et permis de nouvelles avancées pour traiter les défaillances cardiaques graves. Son décès a suscité de nombreux hommages dans la communauté médicale.",
-        "plain": "EN CLAIR : Le médecin pionnier à l'origine de la prothèse cardiaque Carmat est mort à 93 ans. Ses travaux ont contribué à transformer le traitement des maladies cardiaques sévères.",
-        "chart": null,
-        "stakes": [
-          "Poursuite des travaux de recherche en chirurgie cardiaque",
-          "Développement des technologies d'organes artificiels",
-          "Reconnaissance de la recherche médicale française à l'international"
-        ],
-        "sources": [
-          {
-            "name": "RFI",
-            "title": "Le chirurgien français Alain Carpentier, pionnier du cœur artificiel, est mort",
-            "link": "https://www.rfi.fr/fr/science/20261202-le-chirurgien-fran%C3%A7ais-alain-carpentier-pionnier-du-c%C5%93ur-artificiel-est-mort",
-            "publishedAt": "2026-12-02T07:01:42.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://s.rfi.fr/media/display/27eef9bc-15ff-11ea-b0db-005056a99247/w:1024/p:16x9/CARMAT.jpg",
-          "credit": "RFI",
-          "link": "https://www.rfi.fr/fr/science/20261202-le-chirurgien-fran%C3%A7ais-alain-carpentier-pionnier-du-c%C5%93ur-artificiel-est-mort"
-        },
-        "i18n": {
-          "en": {
-            "title": "Passing of Surgeon Alain Carpentier, Creator of the Carmat Artificial Heart",
-            "context": "French cardiac surgery has seen significant developments over recent decades thanks to the improvement of medical prostheses.",
-            "summary": "French doctor and researcher Alain Carpentier has died at the age of 93. Renowned for his pioneering work in cardiovascular surgery, he was particularly noted for developing the artificial heart created by the Carmat company. His innovations marked the history of medicine and enabled new breakthroughs in treating severe heart failure. His death prompted numerous tributes from the medical community.",
-            "plain": "IN CLEAR TERMS: The pioneering physician behind the Carmat heart prosthesis has died at 93. His work helped transform the treatment of severe heart conditions.",
-            "stakes": [
-              "Continuation of research in cardiac surgery",
-              "Development of artificial organ technologies",
-              "International recognition of French medical research"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Fallecimiento del cirujano Alain Carpentier, creador del corazón artificial Carmat",
-            "context": "La cirugía cardiaca francesa ha experimentado importantes desarrollos en las últimas décadas gracias al perfeccionamiento de las prótesis médicas.",
-            "summary": "El médico e investigador francés Alain Carpentier ha fallecido a la edad de 93 años. Reconocido por sus trabajos pioneros en la cirugía cardiovascular, destacó especialmente por el desarrollo del corazón artificial creado por la empresa Carmat. Sus innovaciones marcaron la historia de la medicina y permitieron nuevos avances en el tratamiento de las insuficiencias cardiacas graves. Su fallecimiento ha suscitado numerosos homenajes en la comunidad médica.",
-            "plain": "EN CLARO: El médico pionero creador de la prótesis cardiaca Carmat ha muerto a los 93 años. Su trabajo ha contribuido a transformar el tratamiento de las enfermedades cardiacas graves.",
-            "stakes": [
-              "Continuación de los trabajos de investigación en cirugía cardiaca",
-              "Desarrollo de las tecnologías de órganos artificiales",
-              "Reconocimiento de la investigación médica francesa a nivel internacional"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s70a3caaaf8",
-        "topic": "societe",
-        "title": "Journée de contestation sociale et manifestations lycéennes du 1er décembre",
-        "context": "Des syndicats et des mouvements de jeunesse organisent régulièrement des rassemblements nationaux pour protester contre la politique économique et demander des moyens pour l'éducation.",
-        "summary": "Une nouvelle journée de manifestations organisée par une intersyndicale s'est déroulée dans plusieurs villes de France. Bien que la participation globale ait été en retrait comparée aux précédents rassemblements, les cortèges ont réuni plus de 100 000 personnes selon les organisateurs. Des actions ont également eu lieu dans des établissements scolaires, même si l'adhésion est apparue plus modérée dans les lycées ruraux que dans les grandes métropoles. Les revendications portaient sur le pouvoir d'achat et les conditions d'étude.",
-        "plain": "EN CLAIR : Des salariés et des élèves sont descendus dans la rue pour exprimer des revendications sur les salaires et l'éducation. La mobilisation est en baisse mais l'insatisfaction reste vive parmi les manifestants.",
-        "chart": null,
-        "stakes": [
-          "Capacité d'action des syndicats face aux réformes gouvernementales",
-          "Disparités de mobilisation entre territoires urbains et ruraux",
-          "Prise en compte du mécontentement des salariés et des jeunes"
-        ],
-        "sources": [
-          {
-            "name": "franceinfo",
-            "title": "Grève du 1er décembre : à Nice, une mobilisation en baisse, mais des revendications intactes",
-            "link": "https://www.franceinfo.fr/economie/greve/greve/greve-du-1er-decembre-a-nice-une-mobilisation-en-baisse-en-raison-des-salaires-mais-des-revendications-intactes_8309592.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-01T16:26:26.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Libération",
-            "title": "«Un peu mis de côté comparés à la jeunesse des villes» : en Isère, des lycéens ruraux peu touchés par la mobilisation",
-            "link": "https://www.liberation.fr/politique/elections/un-peu-mis-de-cote-compares-a-la-jeunesse-des-villes-en-isere-des-lyceens-ruraux-peu-touches-par-la-mobilisation-20261202_R6NHUBULG5DU3DVPAUXXVEH7QI/",
-            "publishedAt": "2026-12-02T05:52:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "L'Humanité",
-            "title": "Plus de 100 000 manifestants en France le 1er décembre : des cortèges moins fournis mais une exaspération toujours intacte",
-            "link": "https://www.humanite.fr/social-et-economie/fonction-publique/plus-de-100-000-manifestants-en-france-le-1er-decembre-des-corteges-moins-fournis-mais-une-exasperation-toujours-intacte",
-            "publishedAt": "2026-12-01T19:01:05.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "L'Humanité",
-            "title": "« On subit une pression énorme, alors que c’est censé être les plus belles années de nos vies » : carnet de bord d’un lycée parisien révolté",
-            "link": "https://www.humanite.fr/societe/mouvement-lyceen/on-subit-une-pression-enorme-alors-que-cest-cense-etre-les-plus-belles-annees-de-nos-vies-carnet-de-bord-dun-lycee-parisien-revolte",
-            "publishedAt": "2026-12-01T18:58:06.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://www.franceinfo.fr/pictures/e1E3aQ8a9KMZHTvIhRsWHDBjJLw/0x4:1351x763/432x243/filters:format(jpg)/2026/12/01/6b0ed2b2e211e979238452.jpg",
-          "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/economie/greve/greve/greve-du-1er-decembre-a-nice-une-mobilisation-en-baisse-en-raison-des-salaires-mais-des-revendications-intactes_8309592.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "Day of Social Protest and High School Student Demonstrations on December 1st",
-            "context": "Unions and youth movements regularly organize national rallies to protest economic policy and demand resources for education.",
-            "summary": "Another day of demonstrations organized by an inter-union coalition took place in several French cities. Although overall turnout was down compared to previous gatherings, the marches brought together over 100,000 people according to organizers. Actions also occurred in educational institutions, although participation appeared more moderate in rural high schools than in major cities. Demands focused on purchasing power and study conditions.",
-            "plain": "IN CLEAR TERMS: Workers and students took to the street to voice demands regarding wages and education. Turnout is down, but dissatisfaction remains high among demonstrators.",
-            "stakes": [
-              "Unions' capacity for action in the face of government reforms",
-              "Disparities in mobilization between urban and rural areas",
-              "Acknowledgement of workers' and youths' discontent"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Jornada de protesta social y manifestaciones de estudiantes de secundaria del 1 de diciembre",
-            "context": "Los sindicatos y los movimientos juveniles organizan regularmente concentraciones nacionales para protestar contra la política económica y exigir recursos para la educación.",
-            "summary": "Una nueva jornada de manifestaciones organizada por una intersindical tuvo lugar en varias ciudades de Francia. Aunque la participación general disminuyó en comparación con concentraciones anteriores, las marchas reunieron a más de 100.000 personas según los organizadores. También se llevaron a cabo acciones en centros educativos, aunque la adhesión pareció más moderada en los institutos rurales que en las grandes metrópolis. Las reivindicaciones se centraron en el poder adquisitivo y las condiciones de estudio.",
-            "plain": "EN CLARO: Empleados y alumnos salieron a la calle para expresar sus reivindicaciones sobre los salarios y la educación. La movilización ha disminuido, pero el descontento sigue siendo vivo entre los manifestantes.",
-            "stakes": [
-              "Capacidad de acción de los sindicatos frente a las reformas gubernamentales",
-              "Disparidades de movilización entre territorios urbanos y rurales",
-              "Toma en cuenta del descontento de los trabajadores y de los jóvenes"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s8084a82790",
-        "topic": "economie",
-        "title": "Revalorisation du salaire minimum au 1er décembre",
-        "context": "Le salaire minimum interprofessionnel de croissance fait l'objet de réajustements réguliers basés sur l'évolution de l'inflation et des rémunérations.",
-        "summary": "Le montant du salaire minimum progresse de 1,6 % pour s'établir à environ 1 502 euros nets par mois, ce qui représente une augmentation mensuelle de 24 euros. Cette revalorisation s'applique automatiquement aux rémunérations concernées à partir du 1er décembre. Les répercussions de cette mesure suscitent des appréciations diverses, entre gain de pouvoir d'achat pour les salariés et coût financier supplémentaire pour les entreprises.",
-        "plain": "EN CLAIR : Le Smic augmente de 1,6 % pour atteindre environ 1 502 euros nets mensuels. Cette revalorisation automatique permet de soutenir la rémunération des travailleurs au salaire minimum.",
-        "chart": null,
-        "stakes": [
-          "Préservation du pouvoir d'achat face à la hausse des prix",
-          "Gestion des coûts de masse salariale par les employeurs",
-          "Évolution de l'éventail des bas salaires dans le privé"
-        ],
-        "sources": [
-          {
-            "name": "franceinfo",
-            "title": "Le Smic passe à 1 502 euros ce 1er décembre : une bonne nouvelle pour les salariés et les entreprises ?",
-            "link": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/le-smic-passe-a-1-502-euros-ce-1er-decembre-une-bonne-nouvelle-pour-les-salaries-et-les-entreprises_8309646.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-01T16:31:53.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://www.franceinfo.fr/pictures/5TNtrTLzC-9ooOcEfwnNeBetFCI/32x0:1208x661/432x243/filters:format(jpg)/2026/12/01/6b0edeab7596a268803784.jpg",
-          "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/economie/emploi/carriere/vie-professionnelle/le-smic-passe-a-1-502-euros-ce-1er-decembre-une-bonne-nouvelle-pour-les-salaries-et-les-entreprises_8309646.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "Minimum Wage Increase Effective December 1st",
-            "context": "The interprofessional growth minimum wage is subject to regular adjustments based on inflation trends and wage developments.",
-            "summary": "The minimum wage is rising by 1.6% to approximately 1,502 euros net per month, representing a monthly increase of 24 euros. This revaluation automatically applies to the concerned wages starting December 1st. The repercussions of this measure have drawn mixed reviews, balancing purchasing power gains for employees against additional financial costs for businesses.",
-            "plain": "IN CLEAR TERMS: The minimum wage is increasing by 1.6% to reach about 1,502 euros net per month. This automatic adjustment helps support the earnings of minimum-wage workers.",
-            "stakes": [
-              "Preservation of purchasing power in the face of rising prices",
-              "Management of payroll costs by employers",
-              "Evolution of the range of low wages in the private sector"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Revalorización del salario mínimo a partir del 1 de diciembre",
-            "context": "El salario mínimo interprofesional de crecimiento es objeto de reajustes periódicos basados en la evolución de la inflación y de las remuneraciones.",
-            "summary": "El importe del salario mínimo sube un 1,6% para situarse en unos 1.502 euros netos al mes, lo que representa un aumento mensual de 24 euros. Esta revalorización se aplica automáticamente a las retribuciones afectadas a partir del 1 de diciembre. Las repercusiones de esta medida suscitan valoraciones diversas, entre la ganancia de poder adquisitivo para los asalariados y el coste financiero adicional para las empresas.",
-            "plain": "EN CLARO: El salario mínimo aumenta un 1,6% hasta alcanzar unos 1.502 euros netos al mes. Esta revalorización automática permite apoyar la retribución de los trabajadores que cobran el salario mínimo.",
-            "stakes": [
-              "Preservación del poder adquisitivo frente al aumento de los precios",
-              "Gestión de los costes de la masa salarial por parte de los empleadores",
-              "Evolución del abanico de los salarios bajos en el sector privado"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "se730459585",
-        "topic": "economie",
-        "title": "Recours devant le Conseil d'État sur les tarifs des autoroutes",
-        "context": "La gestion des réseaux autoroutiers attribuée à des sociétés privées fait régulièrement l'objet de contestations concernant le coût payé par les automobilistes.",
-        "summary": "Plus de 1 200 conducteurs ont engagé une procédure collective devant le Conseil d'État. Les requérants dénoncent des niveaux de rentabilité qu'ils jugent excessifs de la part des sociétés concessionnaires et demandent l'annulation des grilles tarifaires en vigueur aux péages. La démarche vise à faire examiner le cadre réglementaire et financier qui régit les contrats de concession des autoroutes.",
-        "plain": "EN CLAIR : Plus de 1 200 usagers de la route demandent au Conseil d'État de revoir le tarif des péages. Ils estiment que les sociétés d'autoroutes réalisent d'importants profits sur le dos des automobilistes.",
-        "chart": null,
-        "stakes": [
-          "Contrôle de la rentabilité des concessions d'infrastructures",
-          "Coût des déplacements routiers pour les usagers",
-          "Supervision par la justice administrative des contrats publics"
-        ],
-        "sources": [
-          {
-            "name": "Libération",
-            "title": "Plus de 1200 automobilistes saisissent le Conseil d’Etat pour dénoncer les tarifs des péages autoroutiers",
-            "link": "https://www.liberation.fr/economie/plus-de-1200-automobilistes-saisissent-le-conseil-detat-pour-denoncer-les-tarifs-des-peages-autoroutiers-20261202_SOPGNO6ADVFM7DXU5QMQCNKHC4/",
-            "publishedAt": "2026-12-02T06:00:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": null,
-        "i18n": {
-          "en": {
-            "title": "Council of State Appeal Regarding Highway Toll Rates",
-            "context": "The management of highway networks entrusted to private companies is regularly challenged regarding the costs paid by motorists.",
-            "summary": "More than 1,200 drivers have launched a class action procedure before the Council of State. The applicants denounce profit levels they deem excessive on the part of the concession-holding companies and are requesting the cancellation of current toll pricing schedules. The legal action aims to review the regulatory and financial framework governing highway concession contracts.",
-            "plain": "IN CLEAR TERMS: More than 1,200 road users are asking the Council of State to review toll rates. They believe that highway companies are making large profits at the expense of motorists.",
-            "stakes": [
-              "Monitoring the profitability of infrastructure concessions",
-              "Cost of road travel for users",
-              "Administrative court supervision of public contracts"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Recurso ante el Consejo de Estado sobre las tarifas de las autopistas",
-            "context": "La gestión de las redes de autopistas concedida a empresas privadas es objeto frecuente de litigios en relación con el coste pagado por los automovilistas.",
-            "summary": "Más de 1.200 conductores han iniciado un procedimiento colectivo ante el Consejo de Estado. Los demandantes denuncian unos niveles de rentabilidad que consideran excesivos por parte de las empresas concesionarias y piden la anulación de las tarifas vigentes en los peajes. La iniciativa pretende revisar el marco regulador y financiero que rige los contratos de concesión de autopistas.",
-            "plain": "EN CLARO: Más de 1.200 usuarios de la carretera piden al Consejo de Estado que revise las tarifas de los peajes. Consideran que las empresas de autopistas obtienen grandes beneficios a costa de los automovilistas.",
-            "stakes": [
-              "Control de la rentabilidad de las concesiones de infraestructuras",
-              "Coste de los desplazamientos por carretera para los usuarios",
-              "Supervisión por la justicia administrativa de los contratos públicos"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sfca29d9029",
-        "topic": "sport",
-        "title": "Le voilier vainqueur du Vendée Globe remis sur le marché",
-        "context": "Dans le domaine de la course au large, le transfert et la vente de bateaux de compétition performants accompagnent le lancement de nouveaux projets maritimes.",
-        "summary": "Le monocoque de classe Imoca Macif Santé Prévoyance est officiellement proposé à la vente. Le voilier s'est illustré sur les océans en remportant le Vendée Globe avec le skipper Charlie Dalin avant d'être mené par Sam Goodchild. Cette mise en vente suscite l'attention des équipes nautiques qui préparent les prochaines échéances de la voile océanique.",
-        "plain": "EN CLAIR : Le voilier Imoca qui a remporté la course du Vendée Globe est mis en vente. Ce bateau d'exception intéresse les skippers et sponsors pour les compétitions à venir.",
-        "chart": null,
-        "stakes": [
-          "Mise en valeur du patrimoine technologique de la voile sportive",
-          "Renouvellement des équipements pour les écuries nautiques",
-          "Perspectives pour les futurs skippers engagés dans la course au large"
+          "Le gouvernement sera-t-il censuré en cas d'utilisation du 49.3 ?",
+          "Quel sera l'impact de ce choix sur la fin du quinquennat ?"
         ],
         "sources": [
           {
             "name": "Ouest-France",
-            "title": "« De nombreuses personnes rêvent de l’avoir » : vainqueur du Vendée Globe avec Charlie Dalin, l’Imoca Macif Santé Prévoyance est en vente",
-            "link": "https://www.ouest-france.fr/sport/voile/de-nombreuses-personnes-revent-de-lavoir-vainqueur-du-vendee-globe-avec-charlie-dalin-limoca-macif-sante-prevoyance-est-en-vente-eaf1b1ac-ecf8-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-02T06:49:56.000Z",
+            "title": "Budget 2027 : face à l’impasse, Sébastien Lecornu se dit désormais prêt à passer en force et risquer une censure avant la présidentielle",
+            "link": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-face-a-limpasse-sebastien-lecornu-se-dit-desormais-pret-a-utiliser-le-49-3-et-risquer-une-censure-avant-la-presidentielle-bfe51d9e-ee1c-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-02T12:28:07.000Z",
             "lang": "fr",
             "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Budget 2027 : Sébastien Lecornu se prépare à dégainer de nouveau le 49.3, quitte à s’exposer à une censure",
+            "link": "https://www.humanite.fr/politique/article-49-3/budget-2027-sebastien-lecornu-se-prepare-a-degainer-de-nouveau-le-49-3",
+            "publishedAt": "2026-12-02T12:40:22.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Les « dingueries » de Lecornu",
+            "link": "https://www.humanite.fr/politique/avantages-fiscaux/les-dingueries-de-lecornu",
+            "publishedAt": "2026-12-02T12:28:28.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "French PM takes step towards passing budget without a vote",
+            "link": "https://www.straitstimes.com/world/europe/french-pm-takes-step-towards-passing-budget-without-a-vote",
+            "publishedAt": "2026-12-02T12:52:53.000Z",
+            "lang": "en",
+            "country": "SG"
           }
         ],
         "image": {
-          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTU2N2FlMjNiN2Q0YjVkMWE4MjZlYjFhNmZiM2IyZWQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e90ac3e86f394370fa070d1d6874e97acbb9bc41f5b1fff8fba146d95756c24e",
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTg4NjVlNjU2OGY3YmY2ZTNiZmJhZTM4YjRjOWU4ZjA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=f980c93fb41d7de0f99b211ec83392f8b09abe2cccf52ba4f5c05d682946d044",
           "credit": "Ouest-France",
-          "link": "https://www.ouest-france.fr/sport/voile/de-nombreuses-personnes-revent-de-lavoir-vainqueur-du-vendee-globe-avec-charlie-dalin-limoca-macif-sante-prevoyance-est-en-vente-eaf1b1ac-ecf8-11f1-8e4e-f44a9b15a834?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "link": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-face-a-limpasse-sebastien-lecornu-se-dit-desormais-pret-a-utiliser-le-49-3-et-risquer-une-censure-avant-la-presidentielle-bfe51d9e-ee1c-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         "i18n": {
           "en": {
-            "title": "Vendée Globe-winning sailboat put back on the market",
-            "context": "In offshore racing, the transfer and sale of high-performance competition boats accompany the launch of new maritime projects.",
-            "summary": "The Imoca-class monohull Macif Santé Prévoyance is officially offered for sale. The sailboat made its mark on the oceans by winning the Vendée Globe with skipper Charlie Dalin before being skippered by Sam Goodchild. This sale is attracting the attention of nautical teams preparing for upcoming ocean sailing events.",
-            "plain": "IN SHORT: The Imoca sailboat that won the Vendée Globe race is up for sale. This exceptional boat is of interest to skippers and sponsors for upcoming competitions.",
+            "title": "2027 Budget: Sébastien Lecornu considers using Article 49.3",
+            "context": "The Prime Minister is holding consultations with the various political forces in the National Assembly in an attempt to forge a majority around the budget.",
+            "summary": "Faced with the deadlock on the 2027 budget bill, Prime Minister Sébastien Lecornu says he is ready to force it through by using Article 49.3 of the Constitution, at the risk of exposing his government to a motion of censure. While he multiplies meetings with political leaders, this prospect contrasts with his initial statements. The opposition is outraged by this method while pressure mounts as the presidential election approaches.",
+            "plain": "The Prime Minister is considering using Article 49.3 to pass the 2027 budget, exposing himself to a censure motion by the National Assembly despite his promises of openness.",
             "stakes": [
-              "Highlighting the technological heritage of competitive sailing",
-              "Renewal of equipment for nautical racing stables",
-              "Prospects for future skippers entering offshore racing"
+              "Will the government be censured if Article 49.3 is used?",
+              "What will be the impact of this choice on the end of the presidential term?"
             ],
             "chart": null
           },
           "es": {
-            "title": "El velero ganador de la Vendée Globe vuelve al mercado",
-            "context": "En el ámbito de la competición náutica, la transferencia y venta de barcos de competición de alto rendimiento acompañan el lanzamiento de nuevos proyectos marítimos.",
-            "summary": "El monocasco de clase Imoca Macif Santé Prévoyance se ofrece oficialmente a la venta. El velero destacó en los océanos al ganar la Vendée Globe con el patrón Charlie Dalin antes de ser dirigido por Sam Goodchild. Esta puesta en venta atrae la atención de los equipos náuticos que preparan las próximas citas de la vela oceánica.",
-            "plain": "EN CLARO: El velero Imoca que ganó la regata Vendée Globe se pone a la venta. Este barco excepcional interesa a patrones y patrocinadores para las próximas competiciones.",
+            "title": "Presupuesto 2027: Sébastien Lecornu contempla el uso del artículo 49.3",
+            "context": "El primer ministro mantiene consultas con las distintas fuerzas políticas de la Asamblea Nacional para intentar conseguir una mayoría en torno al presupuesto.",
+            "summary": "Ante el callejón sin salida del proyecto de presupuesto para 2027, el primer ministro Sébastien Lecornu se muestra dispuesto a aprobarlo por la fuerza utilizando el artículo 49.3 de la Constitución, a riesgo de exponer a su gobierno a una moción de censura. Mientras multiplica las reuniones con los líderes políticos, esta perspectiva contrasta con sus declaraciones iniciales. La oposición se indigna por este método mientras aumenta la presión de cara a las elecciones presidenciales.",
+            "plain": "El primer ministro contempla usar el 49.3 para aprobar el presupuesto de 2027, exponiéndose a una censura de la Asamblea Nacional a pesar de sus promesas de apertura.",
             "stakes": [
-              "Puesta en valor del patrimonio tecnológico de la vela deportiva",
-              "Renovación de equipos para las escuderías náuticas",
-              "Perspectivas para los futuros patrones inscritos en la regata oceánica"
+              "¿Será censurado el gobierno en caso de que se utilice el 49.3?",
+              "¿Cuál será el impacto de esta elección en el final del quinquenio?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "sc113601fb4",
+        "id": "sc83349c47c",
         "topic": "environnement",
-        "title": "Arrivée de deux pandas géants prévue au ZooParc de Beauval",
-        "context": "Le prêt de pandas par les autorités chinoises à des parcs zoologiques internationaux s'inscrit dans des programmes de coopération scientifique et de préservation de l'espèce.",
-        "summary": "Le ZooParc de Beauval, implanté dans le Loir-et-Cher, prépare l'arrivée dans quelques semaines de deux nouveaux pandas géants en provenance de Chine. Ce transfert fait suite aux accords passés pour assurer la présence et la sensibilisation autour de ces animaux. L'équipe du parc finalise l'organisation nécessaire pour accueillir ces nouveaux spécimens.",
-        "plain": "EN CLAIR : Deux pandas géants venant de Chine doivent s'installer prochainement au parc zoologique de Beauval. Ce transfert participe à des programmes internationaux de protection de l'espèce.",
+        "title": "Énergie : RTE confirme le rôle central du nucléaire pour 2050",
+        "context": "Le gestionnaire du réseau de transport d'électricité actualise régulièrement ses études prospectives sur le mix énergétique français.",
+        "summary": "RTE (Réseau de transport d'électricité) a publié ses nouveaux scénarios de production d'électricité à l'horizon 2050, qui anticipent une forte hausse de la consommation liée à l'électrification des usages. La majorité des trajectoires confortent la relance du nucléaire, prévoyant la prolongation des réacteurs existants ainsi que la construction de nouveaux réacteurs de type EPR2. Ces conclusions rejoignent la stratégie gouvernementale, saluée par certains acteurs politiques.",
+        "plain": "Un rapport de RTE prévoit une forte hausse de la consommation d'électricité et confirme la nécessité de miser sur le nucléaire et de construire de nouveaux réacteurs d'ici 2050.",
         "chart": null,
         "stakes": [
-          "Préservation et sensibilisation à la protection de la faune menacée",
-          "Retombées touristiques et économiques pour la région",
-          "Coopération scientifique et environnementale entre la France et la Chine"
+          "Les capacités industrielles permettront-elles de tenir le calendrier des nouveaux réacteurs ?",
+          "Comment la transition électrique sera-t-elle financée ?"
         ],
         "sources": [
           {
-            "name": "franceinfo",
-            "title": "Au ZooParc de Beauval, l'arrivée de deux nouveaux pandas est attendue avec impatience",
-            "link": "https://www.franceinfo.fr/france/centre-val-de-loire/loir-et-cher/au-zooparc-de-beauval-l-arrivee-de-deux-nouveaux-pandas-est-attendue-avec-impatience_8309694.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-01T16:38:47.000Z",
+            "name": "Le Monde",
+            "title": "Les scénarios de RTE prévoient un boom de la consommation d’électricité en France et confortent la relance du nucléaire",
+            "link": "https://www.lemonde.fr/economie/article/2026/12/02/electricite-les-scenarios-de-rte-prevoient-un-boom-de-la-consommation-et-confortent-la-relance-du-nucleaire_6817521_3234.html",
+            "publishedAt": "2026-12-02T10:00:10.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Electrification : RTE réaffirme le rôle central du nucléaire pour 2050… Macron ne peut qu’applaudir",
+            "link": "https://www.liberation.fr/economie/electrification-rte-reaffirme-le-role-central-du-nucleaire-pour-2050-macron-ne-peut-quapplaudir-20261202_SVO37EQMPRFDHFZYLDRGLZ3KMM/",
+            "publishedAt": "2026-12-02T11:58:25.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/jbFRRNsz2G46Z7pZLs-VIZurlnk/0x4:1324x749/432x243/filters:format(jpg)/2026/12/01/6b0ee7daeba17234607664.jpg",
-          "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/france/centre-val-de-loire/loir-et-cher/au-zooparc-de-beauval-l-arrivee-de-deux-nouveaux-pandas-est-attendue-avec-impatience_8309694.html#xtor=RSS-3-%5Bfrance%5D"
+          "url": "https://img.lemde.fr/2026/12/02/447/0/5741/2870/644/322/60/0/a953bf3_upload-1-yc5yce9z3ua0-2022-12-12t164454z-2108796770-rc2f4y92hn8y-rtrmadp-3-france-energy.JPG",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/02/electricite-les-scenarios-de-rte-prevoient-un-boom-de-la-consommation-et-confortent-la-relance-du-nucleaire_6817521_3234.html"
         },
         "i18n": {
           "en": {
-            "title": "Arrival of two giant pandas scheduled at ZooParc de Beauval",
-            "context": "The loan of pandas by Chinese authorities to international zoos is part of scientific cooperation and species preservation programs.",
-            "summary": "ZooParc de Beauval, located in the Loir-et-Cher department, is preparing for the arrival in a few weeks of two new giant pandas from China. This transfer follows agreements made to ensure the presence of and raise awareness about these animals. The park team is finalizing the organization necessary to welcome these new specimens.",
-            "plain": "IN SHORT: Two giant pandas coming from China are scheduled to settle soon at the Beauval zoological park. This transfer contributes to international species protection programs.",
+            "title": "Energy: RTE confirms the central role of nuclear power for 2050",
+            "context": "The electricity transmission system operator regularly updates its prospective studies on the French energy mix.",
+            "summary": "RTE (Electricity Transmission Network) has published its new electricity production scenarios for 2050, which anticipate a sharp rise in consumption linked to the electrification of uses. The majority of trajectories support the revival of nuclear energy, planning for the extension of existing reactors as well as the construction of new EPR2-type reactors. These conclusions align with the government's strategy, which has been praised by certain political actors.",
+            "plain": "A report by RTE forecasts a sharp rise in electricity consumption and confirms the need to rely on nuclear power and build new reactors by 2050.",
             "stakes": [
-              "Preservation and awareness of the protection of threatened wildlife",
-              "Tourist and economic benefits for the region",
-              "Scientific and environmental cooperation between France and China"
+              "Will industrial capacities make it possible to keep to the schedule for the new reactors?",
+              "How will the electrical transition be financed?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Llegada de dos pandas gigantes prevista en el ZooParc de Beauval",
-            "context": "El préstamo de pandas por parte de las autoridades chinas a parques zoológicos internacionales se enmarca en programas de cooperación científica y conservación de la especie.",
-            "summary": "El ZooParc de Beauval, situado en el departamento de Loir-et-Cher, prepara la llegada en pocas semanas de dos nuevos pandas gigantes procedentes de China. Este traslado se produce tras los acuerdos alcanzados para garantizar la presencia y la sensibilización en torno a estos animales. El equipo del parque finaliza la organización necesaria para acoger a estos nuevos ejemplares.",
-            "plain": "EN CLARO: Dos pandas gigantes procedentes de China deben instalarse próximamente en el parque zoológico de Beauval. Este traslado participa en programas internacionales de protección de la especie.",
+            "title": "Energía: RTE confirma el papel central de la energía nuclear para 2050",
+            "context": "El gestor de la red de transporte de electricidad actualiza regularmente sus estudios prospectivos sobre la combinación energética francesa.",
+            "summary": "RTE (Red de Transporte de Electricidad) ha publicado sus nuevos escenarios de producción de electricidad de cara a 2050, que anticipan un fuerte aumento del consumo vinculado a la electrificación de los usos. La mayoría de las trayectorias respaldan el relanzamiento de la energía nuclear, previendo la prolongación de los reactores existentes, así como la construcción de nuevos reactores de tipo EPR2. Estas conclusiones coinciden con la estrategia gubernamental, alabada por ciertos actores políticos.",
+            "plain": "Un informe de RTE prevé un fuerte aumento del consumo de electricidad y confirma la necesidad de apostar por la energía nuclear y construir nuevos reactores de aquí a 2050.",
             "stakes": [
-              "Conservación y sensibilización sobre la protección de la fauna amenazada",
-              "Repercusiones turísticas y económicas para la región",
-              "Cooperación científica y medioambiental entre Francia y China"
+              "¿Permitirán las capacidades industriales cumplir el calendario de los nuevos reactores?",
+              "¿Cómo se financiará la transición eléctrica?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "s37f2a07bdb",
-        "topic": "culture",
-        "title": "Commémoration du centenaire du décès de l'abbé Jean-Baptiste Fouque",
-        "context": "La mémoire des figures religieuses engagées dans les œuvres sociales et l'aide aux démunis fait partie de l'histoire locale de la ville de Marseille.",
-        "summary": "Le diocèse de Marseille organise plusieurs cérémonies et conférences du 2 au 5 décembre à l'occasion du centenaire de la mort de Jean-Baptiste Fouque. Surnommé le « saint Vincent de Paul marseillais », ce prêtre s'est illustré par la création d'œuvres d'assistance et d'infrastructures de soins. Les rassemblements prévus mettent en avant l'empreinte laissée par son action caritative au sein de la cité phocéenne.",
-        "plain": "EN CLAIR : Marseille rend hommage à l'abbé Jean-Baptiste Fouque cent ans après sa mort. Diverses cérémonies rappellent son engagement au service des personnes nécessiteuses.",
+        "id": "s2962652523",
+        "topic": "politique",
+        "title": "Présidentielle 2027 : percée de David Lisnard et recomposition des droites",
+        "context": "La campagne pour l'élection présidentielle de 2027 voit se multiplier les sondages et les alliances entre partis.",
+        "summary": "Le maire de Cannes, David isomerization Lisnard, progresse notablement dans les intentions de vote selon un récent sondage Ifop-Fiducial, s'imposant comme un potentiel candidat de droite capable d'atteindre le second tour face à Marine Le Pen. En parallèle, la gauche et les écologistes tentent de structurer leurs propositions, tandis que les déclarations sur les institutions et la politique internationale, notamment l'OTAN, suscitent de vives passes d'armes entre formations politiques.",
+        "plain": "Les sondages pour la présidentielle 2027 montrent une montée de David Lisnard à droite, tandis que les différents partis affinent leurs alliances et leurs programmes.",
         "chart": null,
         "stakes": [
-          "Mise en valeur du patrimoine historique et social marseillais",
-          "Transmission de la mémoire des initiatives caritatives locales",
-          "Rôle des acteurs religieux dans la vie culturelle de la région"
+          "David Lisnard parviendra-t-il à s'imposer durablement face aux autres figures de droite ?",
+          "Quelles seront les conséquences des accords à gauche pour le scrutin ?"
         ],
         "sources": [
           {
             "name": "La Croix",
-            "title": "Centenaire de la mort de l’abbé Fouque : quelle empreinte laissée par le « saint Vincent de Paul marseillais » ?",
-            "link": "https://www.la-croix.com/religion/centenaire-de-la-mort-de-l-abbe-fouque-quelle-empreinte-laissee-par-le-saint-vincent-de-paul-marseillais-20261202",
-            "publishedAt": "2026-12-02T06:50:27.000Z",
+            "title": "DIRECT. Présidentielle 2027 : Lisnard monte dans les sondages, Le Pen et son « principe de réparation »",
+            "link": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+            "publishedAt": "2026-12-02T11:58:48.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "Présidentielle 2027 : un sondage donne David Lisnard devant Jean-Luc Mélenchon et qualifié pour le second tour face à Marine Le Pen",
+            "link": "https://www.valeursactuelles.com/politique/presidentielle-2027-un-sondage-donne-david-lisnard-devant-jean-luc-melenchon-et-qualifie-pour-le-second-tour-face-a-marine-le-pen",
+            "publishedAt": "2026-12-02T07:49:42.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Présidentielle 2027 : ce qu’il faut retenir de l’interview de David Lisnard sur CNews",
+            "link": "https://www.lejdd.fr/politique/presidentielle-2027-ce-quil-faut-retenir-de-linterview-de-david-lisnard-sur-cnews-190263",
+            "publishedAt": "2026-12-02T11:17:32.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "France 24",
+            "title": "Élection présidentielle 2027 : la primaire dans l'impasse, David Lisnard perce dans les sondages",
+            "link": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261202-%C3%A9lection-pr%C3%A9sidentielle-2027-la-primaire-dans-l-impasse-david-lisnard-perce-dans-les-sondages",
+            "publishedAt": "2026-12-02T12:04:25.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://i.la-croix.com/x/2026/12/02/2602735-messe-de-beatification-de-l-abbe-fouque-a-la-cathe.jpg",
+          "url": "https://i.la-croix.com/x/2026/12/01/2603007-les-candidats-a-l-election-presidentielle-2027-bru.jpg",
           "credit": "La Croix",
-          "link": "https://www.la-croix.com/religion/centenaire-de-la-mort-de-l-abbe-fouque-quelle-empreinte-laissee-par-le-saint-vincent-de-paul-marseillais-20261202"
+          "link": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130"
         },
         "i18n": {
           "en": {
-            "title": "Commemoration of the centenary of the death of Abbé Jean-Baptiste Fouque",
-            "context": "The memory of religious figures engaged in social works and aid to the destitute is part of the local history of the city of Marseille.",
-            "summary": "The diocese of Marseille is organizing several ceremonies and conferences from December 2 to 5 to mark the centenary of the death of Jean-Baptiste Fouque. Nicknamed the \"Marseille Saint Vincent de Paul,\" this priest distinguished himself by creating assistance works and healthcare infrastructures. The planned gatherings highlight the imprint left by his charitable action within the Phocaean city.",
-            "plain": "IN SHORT: Marseille pays tribute to Abbé Jean-Baptiste Fouque one hundred years after his death. Various ceremonies recall his commitment to serving those in need.",
+            "title": "2027 Presidential election: breakthrough for David Lisnard and recomposition of the right",
+            "context": "The campaign for the 2027 presidential election is seeing a proliferation of polls and party alliances.",
+            "summary": "The mayor of Cannes, David Lisnard, is making notable progress in voting intentions according to a recent Ifop-Fiducial poll, establishing himself as a potential right-wing candidate capable of reaching the second round against Marine Le Pen. At the same time, the left and the greens are trying to structure their proposals, while statements on institutions and international policy, notably NATO, are sparking fierce verbal clashes between political formations.",
+            "plain": "Polls for the 2027 presidential election show a rise for David Lisnard on the right, while the various parties are refining their alliances and programs.",
             "stakes": [
-              "Highlighting the historical and social heritage of Marseille",
-              "Transmission of the memory of local charitable initiatives",
-              "Role of religious actors in the cultural life of the region"
+              "Will David Lisnard manage to establish himself sustainably against other right-wing figures?",
+              "What will be the consequences of the left-wing agreements for the ballot?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Conmemoración del centenario del fallecimiento del abad Jean-Baptiste Fouque",
-            "context": "La memoria de las figuras religiosas comprometidas con las obras sociales y la ayuda a los desfavorecidos forma parte de la historia local de la ciudad de Marsella.",
-            "summary": "La diócesis de Marsella organiza varias ceremonias y conferencias del 2 al 5 de diciembre con motivo del centenario de la muerte de Jean-Baptiste Fouque. Apodado el «San Vicente de Paúl marsellés», este sacerdote destacó por la creación de obras de asistencia e infraestructuras sanitarias. Las reuniones previstas ponen de relieve la huella dejada por su acción caritativa en la ciudad focense.",
-            "plain": "EN CLARO: Marsella rinde homenaje al abad Jean-Baptiste Fouque cien años después de su muerte. Diversas ceremonias recuerdan su compromiso al servicio de las personas necesitadas.",
+            "title": "Elecciones presidenciales de 2027: avance de David Lisnard y recomposición de la derecha",
+            "context": "La campaña para las elecciones presidenciales de 2027 ve la multiplicación de encuestas y alianzas entre partidos.",
+            "summary": "El alcalde de Cannes, David Lisnard, progresa notablemente en las intenciones de voto según una encuesta reciente de Ifop-Fiducial, consolidándose como un potencial candidato de derechas capaz de alcanzar la segunda vuelta frente a Marine Le Pen. Paralelamente, la izquierda y los ecologistas intentan estructurar sus propuestas, mientras que las declaraciones sobre las instituciones y la política internacional, en particular la OTAN, suscitan vivos enfrentamientos verbales entre formaciones políticas.",
+            "plain": "Las encuestas para las presidenciales de 2027 muestran un ascenso de David Lisnard en la derecha, mientras que los diferentes partidos afinan sus alianzas y programas.",
             "stakes": [
-              "Puesta en valor del patrimonio histórico y social marsellés",
-              "Transmisión de la memoria de las iniciativas caritativas locales",
-              "Papel de los actores religiosos en la vida cultural de la región"
+              "¿Logrará David Lisnard imponerse de forma duradera frente a otras figuras de la derecha?",
+              "¿Cuáles serán las consecuencias de los acuerdos de la izquierda para los comicios?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "see04ffb465",
+        "topic": "international",
+        "title": "Frappes meurtrières à Kharkiv et tensions accrues sur le front ukrainien",
+        "context": "La guerre en Ukraine se poursuit avec des bombardements réguliers touchant les infrastructures et les zones urbaines.",
+        "summary": "Un bombardement russe a visé une gare routière à Kharkiv, faisant six morts et treize blessés, un acte qualifié de « terreur pour la terreur » par le président ukrainien Volodymyr Zelensky. En parallèle, les diplomates occidentaux réunis au siège de l'OTAN alertent sur le risque croissant d'une extension du conflit, tandis que Moscou et Kiev continuent de s'imputer la responsabilité des dégâts civils et matériels.",
+        "plain": "Une frappe russe à Kharkiv a fait plusieurs morts, provoquant l'indignation de Kiev et de vives inquiétudes au sein de l'OTAN face aux risques d'élargissement du conflit.",
+        "chart": null,
+        "stakes": [
+          "Quelles nouvelles sanctions seront prises par les alliés de l'Ukraine ?",
+          "Comment évoluera la menace d'une extension du conflit armé ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce la « terreur pour la terreur » de la part de la Russie, après un bombardement meurtrier à Kharkiv",
+            "link": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-terreur-russe-pour-la-terreur-apres-un-bombardement-meurtrier-a-kharkiv_6816226_3210.html",
+            "publishedAt": "2026-12-02T10:59:30.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+            "link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-02T01:54:24.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "BBC News",
+            "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+            "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-01T15:58:01.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Russian strike kills six at Kharkiv bus station, Zelenskiy demands sanctions",
+            "link": "https://www.straitstimes.com/world/europe/russian-strike-kills-six-at-kharkiv-bus-station-zelenskiy-demands-sanctions",
+            "publishedAt": "2026-12-02T13:07:54.000Z",
+            "lang": "en",
+            "country": "SG"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/02/912/0/4453/2226/644/322/60/0/a4291e8_ftp-1-uxz2sqohxw5f-2026-12-02t114146z-397812279-rc2kzoa660qe-rtrmadp-3-ukraine-crisis-attack-kharkiv.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-terreur-russe-pour-la-terreur-apres-un-bombardement-meurtrier-a-kharkiv_6816226_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Deadly strikes in Kharkiv and heightened tensions on the Ukrainian front",
+            "context": "The war in Ukraine continues with regular bombardments hitting infrastructure and urban areas.",
+            "summary": "A Russian bombardment targeted a bus station in Kharkiv, leaving six dead and thirteen wounded, an act described as \"terror for the sake of terror\" by Ukrainian President Volodymyr Zelensky. At the same time, Western diplomats gathered at NATO headquarters are warning of the growing risk of an expansion of the conflict, while Moscow and Kiev continue to blame each other for civilian and material damage.",
+            "plain": "A Russian strike in Kharkiv left several dead, prompting outrage in Kiev and deep concern within NATO over the risks of the armed conflict expanding.",
+            "stakes": [
+              "What new sanctions will be implemented by Ukraine's allies?",
+              "How will the threat of an expansion of the armed conflict evolve?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Ataques mortales en Járkov y aumento de las tensiones en el frente ucraniano",
+            "context": "La guerra en Ucrania continúa con bombardeos regulares que afectan a infraestructuras y zonas urbanas.",
+            "summary": "Un bombardeo ruso tuvo como objetivo una estación de autobuses en Járkov, causando seis muertos y trece heridos, un acto calificado de «terror por el terror» por el presidente ucraniano Volodímir Zelenski. Paralelamente, los diplomáticos occidentales reunidos en la sede de la OTAN alertan sobre el riesgo creciente de una ampliación del conflicto, mientras Moscú y Kiev continúan culpándose mutuamente de los daños civiles y materiales.",
+            "plain": "Un ataque ruso en Járkov causó varios muertos, provocando la indignación de Kiev y una profunda preocupación en el seno de la OTAN ante los riesgos de ampliación del conflicto armado.",
+            "stakes": [
+              "¿Qué nuevas sanciones adoptarán los aliados de Ucrania?",
+              "¿Cómo evolucionará la amenaza de una extensión del conflicto armado?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sa39c9b37d7",
+        "topic": "international",
+        "title": "Enquête du Haut-Commissariat de l'ONU sur des crimes de guerre au Liban",
+        "context": "Les hostilités au Proche-Orient ont entraîné de nombreuses accusations de violations du droit international humanitaire.",
+        "summary": "Un rapport du Haut-Commissariat des Nations unies aux droits de l'homme estime qu'il existe des motifs raisonnables de croire qu'Israël a commis des crimes de guerre et des crimes contre l'humanité dans sa conduite des opérations au Liban. Le document pointe également la responsabilité du Hezbollah pour ses tirs visant des zones civiles dans le nord d'Israël. Les autorités israéliennes ont rejeté ces conclusions, les qualifiant de fausses et biaisées.",
+        "plain": "Un rapport de l'ONU accuse Israël et le Hezbollah de crimes de guerre au Liban, ce qu'Israël conteste fermement.",
+        "chart": null,
+        "stakes": [
+          "Quelles suites diplomatiques et juridiques seront données par les instances internationales ?",
+          "Quel impact cette enquête aura-t-elle sur les livraisons d'armes dans la région ?"
+        ],
+        "sources": [
+          {
+            "name": "Sky News",
+            "title": "Israel 'committed war crimes' in Lebanon, UN report suggests",
+            "link": "https://news.sky.com/story/israel-committed-war-crimes-in-lebanon-un-report-suggests-13618662",
+            "publishedAt": "2026-12-01T10:11:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Deutsche Welle",
+            "title": "Israel might have committed war crimes in Lebanon — UN",
+            "link": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-01T11:58:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "NPR",
+            "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+            "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
+            "publishedAt": "2026-12-01T10:38:36.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "U.N. cites ‘reasonable grounds to believe’ Israel committed war crimes in Lebanon",
+            "link": "https://www.washingtonpost.com/world/2026/12/01/un-cites-reasonable-grounds-believe-israel-committed-war-crimes-lebanon/",
+            "publishedAt": "2026-12-01T16:20:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "UN human rights chief tells states to act to curb violations by Israel and Hezbollah",
+            "link": "https://www.straitstimes.com/world/europe/un-human-rights-chief-tells-states-to-act-to-curb-violations-by-israel-and-hezbollah",
+            "publishedAt": "2026-12-02T11:48:08.000Z",
+            "lang": "en",
+            "country": "SG"
+          }
+        ],
+        "image": {
+          "url": "https://e3.365dm.com/26/12/1920x1080/skynews-israel-lebanon_7421247.jpg?20261201110508",
+          "credit": "Sky News",
+          "link": "https://news.sky.com/story/israel-committed-war-crimes-in-lebanon-un-report-suggests-13618662"
+        },
+        "i18n": {
+          "en": {
+            "title": "UN High Commissioner investigation into war crimes in Lebanon",
+            "context": "Hostilities in the Middle East have led to numerous accusations of violations of international humanitarian law.",
+            "summary": "A report by the UN Human Rights Office concludes that there are reasonable grounds to believe Israel committed war crimes and crimes against humanity in its conduct of operations in Lebanon. The document also points to Hezbollah's responsibility for firing at civilian areas in northern Israel. Israeli authorities rejected these findings, calling them false and biased.",
+            "plain": "A UN report accuses Israel and Hezbollah of war crimes in Lebanon, which Israel strongly disputes.",
+            "stakes": [
+              "What diplomatic and legal follow-up will be taken by international bodies?",
+              "What impact will this investigation have on arms shipments in the region?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Investigación del Alto Comisionado de la ONU sobre crímenes de guerra en Líbano",
+            "context": "Las hostilidades en Oriente Medio han provocado numerosas acusaciones de violaciones del derecho internacional humanitario.",
+            "summary": "Un informe de la Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos estima que existen motivos razonables para creer que Israel cometió crímenes de guerra y crímenes de lesa humanidad en la conducción de sus operaciones en Líbano. El documento también señala la responsabilidad de Hezbolá por sus disparos dirigidos contra zonas civiles en el norte de Israel. Las autoridades israelíes rechazaron estas conclusiones, calificándolas de falsas y sesgadas.",
+            "plain": "Un informe de la ONU acusa a Israel y a Hezbolá de crímenes de guerra en Líbano, lo que Israel niega rotundamente.",
+            "stakes": [
+              "¿Qué medidas diplomáticas y jurídicas adoptarán las instancias internacionales?",
+              "¿Qué impacto tendrá esta investigación en los envíos de armas a la región?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s62465483c4",
+        "topic": "international",
+        "title": "Condamnations internationales après les attaques de colons en Cisjordanie",
+        "context": "La situation en Cisjordanie occupée est marquée par des heurts récurrents et des violences commises contre des minorités et des lieux de culte.",
+        "summary": "Le pape Léon XIV ainsi que plusieurs chancelleries ont condamné avec fermeté des attaques menées par des colons israéliens contre des églises et un monastère en Cisjordanie, qualifiant ces actes de racistes et antichrétiens. L'armée israélienne a annoncé en réaction le démantèlement de six avant-postes de colons. Ces violences accentuent les tensions dans les territoires palestiniens occupés.",
+        "plain": "Le pape et plusieurs pays ont dénoncé les attaques de colons contre des lieux de culte chrétiens en Cisjordanie, poussant l'armée israélienne à détruire quelques avant-postes illégaux.",
+        "chart": null,
+        "stakes": [
+          "Ces mesures de démantèlement suffiront-elles à endiguer les violences en Cisjordanie ?",
+          "Quelle sera la réponse des autorités religieuses et internationales ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Cisjordanie occupée : des avant-postes de colons démantelés par Israël après des attaques contre des lieux de culte chrétiens",
+            "link": "https://www.liberation.fr/international/moyen-orient/cisjordanie-occupee-des-avant-postes-de-colons-demanteles-par-israel-apres-des-attaques-contre-des-lieux-de-culte-chretiens-20261202_OOX3KUX4XFGOLFTXEAD4AZUYJE/",
+            "publishedAt": "2026-12-02T12:08:09.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Pope Leo condemns ‘racist’ settler attacks on Palestinian churches",
+            "link": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches?traffic_source=rss",
+            "publishedAt": "2026-12-02T11:56:59.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Pope slams ‘racist’ attacks on churches in West Bank",
+            "link": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece",
+            "publishedAt": "2026-12-02T10:33:12.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Cisjordanie occupée : le pape, Léon XIV, dénonce des attaques « à caractère raciste et antichrétien » de lieux de culte par des colons israéliens",
+            "link": "https://www.lemonde.fr/international/article/2026/12/02/cisjordanie-occupee-le-pape-leon-xiv-denonce-des-attaques-a-caractere-raciste-et-antichretien-de-lieux-de-culte-par-des-colons-israeliens_6817534_3210.html",
+            "publishedAt": "2026-12-02T11:05:44.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://th-i.thgim.com/public/incoming/nfkmz5/article71768761.ece/alternates/LANDSCAPE_1200/APTOPIX_Israel_Palestinians_West_Bank_72438.jpg",
+          "credit": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece"
+        },
+        "i18n": {
+          "en": {
+            "title": "International condemnation following settler attacks in the West Bank",
+            "context": "The situation in the occupied West Bank is marked by recurring clashes and violence committed against minorities and places of worship.",
+            "summary": "Pope Leo XIV, as well as several foreign ministries, firmly condemned attacks carried out by Israeli settlers against churches and a monastery in the West Bank, describing the acts as racist and anti-Christian. In response, the Israeli army announced the dismantling of six settler outposts. These acts of violence are increasing tensions in the occupied Palestinian territories.",
+            "plain": "The Pope and several countries denounced settler attacks against Christian places of worship in the West Bank, prompting the Israeli army to dismantle a few illegal outposts.",
+            "stakes": [
+              "Will these dismantling measures be enough to stem the violence in the West Bank?",
+              "What will be the response of religious and international authorities?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Condenas internacionales tras los ataques de colonos en Cisjordania",
+            "context": "La situación en la Cisjordania ocupada está marcada por enfrentamientos recurrentes y actos de violencia cometidos contra minorías y lugares de culto.",
+            "summary": "El papa León XIV, así como varias cancillerías, condenaron con firmeza los ataques perpetrados por colonos israelíes contra iglesias y un monasterio en Cisjordania, calificando dichos actos de racistas y anticristianos. En respuesta, el ejército israelí anunció el desmantelamiento de seis puestos avanzados de colonos. Estas violencias acentúan las tensiones en los territorios palestinos ocupados.",
+            "plain": "El Papa y varios países denunciaron los ataques de colonos contra lugares de culto cristianos en Cisjordania, lo que llevó al ejército israelí a destruir algunos puestos avanzados ilegales.",
+            "stakes": [
+              "¿Serán suficientes estas medidas de desmantelamiento para frenar la violencia en Cisjordania?",
+              "¿Cuál será la respuesta de las autoridades religiosas e internacionales?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sf1788659c1",
+        "topic": "sciences_tech",
+        "title": "La sonde Gaia livre la cartographie la plus complète de la Voie lactée",
+        "context": "L'Agence spatiale européenne exploite depuis plus de dix ans les données récoltées par son télescope spatial.",
+        "summary": "L'Agence spatiale européenne a publié un inventaire inédit recensant 2,8 milliards d'objets célestes observés par la sonde Gaia. Cette cartographie très précise de la position, de la vitesse et de la composition de la lumière des astres permet d'identifier de nouveaux corps, dont vingt-trois trous noirs dormants liés à des étoiles compagnes dans des systèmes binaires. Cette masse de données constitue une ressource majeure pour la recherche astronomique.",
+        "plain": "La sonde européenne Gaia a publié un catalogue ultra-précis de 2,8 milliards d'objets dans l'espace, permettant notamment de repérer des trous noirs dormants.",
+        "chart": null,
+        "stakes": [
+          "Quelles nouvelles découvertes sur l'histoire de notre galaxie permettront ces données ?",
+          "Comment la communauté scientifique va-t-elle exploiter cet immense catalogue ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Le télescope Gaia livre la cartographie la plus complète de la Voie lactée",
+            "link": "https://www.lemonde.fr/sciences/article/2026/12/02/le-telescope-gaia-livre-la-cartographie-la-plus-complete-de-la-voie-lactee_6817541_1650684.html",
+            "publishedAt": "2026-12-02T12:03:45.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Etoiles, astéroïdes, trous noirs : après plus de dix ans dans l’espace, la sonde Gaia catalogue 2,8 milliards d’objets célestes",
+            "link": "https://www.liberation.fr/sciences/espace/etoiles-asteroides-trous-noirs-apres-plus-de-dix-ans-dans-lespace-la-sonde-gaia-catalogue-28-milliards-dobjets-celestes-20261202_3A7KNIMCCFGMBLO676K5MYPRB4/",
+            "publishedAt": "2026-12-02T12:55:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/02/500/0/6000/3000/644/322/60/0/84b74f4_ftp-1-scp6ummw1tqg-bba77abba4c24a049b35812f0bbb8634-1-d80f33c152374a1da03381c89892adde.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/sciences/article/2026/12/02/le-telescope-gaia-livre-la-cartographie-la-plus-complete-de-la-voie-lactee_6817541_1650684.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Gaia space probe delivers the most complete map of the Milky Way",
+            "context": "The European Space Agency has been using data collected by its space telescope for over ten years.",
+            "summary": "The European Space Agency has published an unprecedented inventory listing 2.8 billion celestial objects observed by the Gaia probe. This highly accurate mapping of the position, velocity, and light composition of stars helps identify new bodies, including twenty-three dormant black holes linked to companion stars in binary systems. This mass of data constitutes a major resource for astronomical research.",
+            "plain": "The European Gaia probe has published an ultra-precise catalog of 2.8 billion objects in space, notably identifying dormant black holes.",
+            "stakes": [
+              "What new discoveries about the history of our galaxy will this data allow?",
+              "How will the scientific community utilize this immense catalog?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "La sonda Gaia ofrece el mapa más completo de la Vía Láctea",
+            "context": "La Agencia Espacial Europea lleva más de diez años explotando los datos recopilados por su telescopio espacial.",
+            "summary": "La Agencia Espacial Europea ha publicado un inventario inédito que cataloga 2.800 millones de objetos celestes observados por la sonda Gaia. Esta cartografía de gran precisión sobre la posición, la velocidad y la composición de la luz de los astros permite identificar nuevos cuerpos, entre ellos veintitrés agujeros negros durmientes vinculados a estrellas compañeras en sistemas binarios. Esta masa de datos constituye un recurso fundamental para la investigación astronómica.",
+            "plain": "La sonda europea Gaia ha publicado un catálogo ultrapreciso de 2.800 millones de objetos en el espacio, lo que permite localizar agujeros negros durmientes.",
+            "stakes": [
+              "¿Qué nuevos descubrimientos sobre la historia de nuestra galaxia permitirán estos datos?",
+              "¿Cómo explotará la comunidad científica este inmenso catálogo?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sfb244a09ba",
+        "topic": "international",
+        "title": "Décès de Warren Buffett, légendaire investisseur américain",
+        "context": "Surnommé « l'oracle d'Omaha », Warren Buffett dirigeait le fonds Berkshire Hathaway depuis des décennies.",
+        "summary": "L'investisseur américain Warren Buffett est décédé à l'âge de 96 ans, après une carrière de soixante-dix ans marquée par des choix boursiers à contre-courant privilégiant la valeur et la patience. À la tête d'une immense fortune, il s'était engagé de son vivant à verser plus de 99 % de ses biens à des œuvres philanthropiques. Sa disparition suscite des réactions mondiales sur l'avenir de sa fortune et son influence durable sur les marchés financiers.",
+        "plain": "Warren Buffett, l'un des investisseurs les plus célèbres et prospères de l'histoire, est mort à 96 ans, laissant derrière lui une immense fortune promise en grande partie à la philanthropie.",
+        "chart": null,
+        "stakes": [
+          "Comment la transition à la tête de son empire financier sera-t-elle gérée ?",
+          "Quels bénéficiaires recevront les fonds de sa succession ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Express",
+            "title": "Mort de Warren Buffett : son fils Howard, premier donateur privé de l'Ukraine en guerre",
+            "link": "https://www.lexpress.fr/monde/europe/mort-de-warren-buffett-son-fils-howard-premier-donateur-prive-de-lukraine-en-guerre-AJCC4Q2ZIVDALIWSND5W22UMGU/",
+            "publishedAt": "2026-12-02T11:20:01.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Express",
+            "title": "\"Sa première action en Bourse, à l'âge de... 11 ans\" : comment Warren Buffett est devenu le \"Mozart de la finance\"",
+            "link": "https://www.lexpress.fr/economie/sa-premiere-action-en-bourse-a-lage-de-11-ans-comment-warren-buffett-est-devenu-le-mozart-de-la-RTPT7V6CQ5AGFKIT66Z4K5MJOA/",
+            "publishedAt": "2026-12-02T10:15:44.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Where will Warren Buffett's billions go?",
+            "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-02T13:11:25.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
+            "link": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_worldnews",
+            "publishedAt": "2026-12-01T23:19:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Warren Buffett omits annual donation to Bill Gates’ foundation after his Epstein ties were disclosed",
+            "link": "https://www.thehindu.com/news/international/warren-buffett-omits-annual-donation-to-bill-gates-foundation-after-his-epstein-ties-were-disclosed/article71222154.ece",
+            "publishedAt": "2026-12-02T08:51:24.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Japan Times",
+            "title": "Japanese investors mourn Buffett, but see stock bets enduring",
+            "link": "https://www.japantimes.co.jp/business/2026/12/02/japan-investors-mourn-buffett/",
+            "publishedAt": "2026-12-02T08:07:00.000Z",
+            "lang": "en",
+            "country": "JP"
+          },
+          {
+            "name": "France 24",
+            "title": "Warren Buffett, la disparition d'un milliardaire à contre-courant",
+            "link": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261202-warren-buffett-la-disparition-d-un-milliardaire-%C3%A0-contre-courant",
+            "publishedAt": "2026-12-02T10:00:55.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.lexpress.fr/resizer/v2/RRBF2BT5WBAMTEAWWOSKLSXNRE.jpg?auth=50a12d6a99d9bd676edd6030c27d355e1c0112f7328f1f700df8dfc1a9c1ae60&smart=true&width=4300&height=2869",
+          "credit": "L'Express",
+          "link": "https://www.lexpress.fr/monde/europe/mort-de-warren-buffett-son-fils-howard-premier-donateur-prive-de-lukraine-en-guerre-AJCC4Q2ZIVDALIWSND5W22UMGU/"
+        },
+        "i18n": {
+          "en": {
+            "title": "Death of Warren Buffett, legendary American investor",
+            "context": "Nicknamed the \"Oracle of Omaha,\" Warren Buffett had led the Berkshire Hathaway fund for decades.",
+            "summary": "American investor Warren Buffett has died at the age of 96, following a seventy-year career marked by contrarian stock choices favoring value and patience. Holding a massive fortune, he had committed during his lifetime to donating more than 99% of his assets to philanthropic causes. His passing has sparked global reactions regarding the future of his fortune and his lasting influence on financial markets.",
+            "plain": "Warren Buffett, one of the most famous and successful investors in history, has died at 96, leaving behind a massive fortune largely promised to philanthropy.",
+            "stakes": [
+              "How will the transition at the head of his financial empire be managed?",
+              "Which beneficiaries will receive the funds from his estate?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Fallecimiento de Warren Buffett, legendario inversor estadounidense",
+            "context": "Apodado el «Oráculo de Omaha», Warren Buffett dirigió el fondo Berkshire Hathaway durante décadas.",
+            "summary": "El inversor estadounidense Warren Buffett falleció a la edad de 96 años, tras una carrera de setenta años marcada por decisiones bursátiles a contracorriente que privilegiaban el valor y la paciencia. Al frente de una inmensa fortuna, se había comprometido en vida a donar más del 99 % de sus bienes a causas filantrópicas. Su desaparición suscita reacciones mundiales sobre el futuro de su fortuna y su influencia duradera en los mercados financieros.",
+            "plain": "Warren Buffett, uno de los inversores más célebres y prósperos de la historia, ha muerto a los 96 años, dejando tras de sí una inmensa fortuna prometida en gran parte a la filantropía.",
+            "stakes": [
+              "¿Cómo se gestionará la transición al frente de su imperio financiero?",
+              "¿Qué beneficiarios recibirán los fondos de su herencia?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s548388ad31",
+        "topic": "societe",
+        "title": "Le comté d'Orange retire le nom de John Wayne de son aéroport",
+        "context": "Les hommages rendus à des personnalités historiques font l'objet de réévaluations à la lumière de leurs prises de position passées.",
+        "summary": "Le conseil des superviseurs du comté d'Orange, en Californie, a voté pour retirer le nom de l'acteur John Wayne de l'aéroport local, qui l'utilisait depuis 1979. Cette décision fait suite à la redécouverte d'une ancienne interview datant de 1971 dans laquelle l'acteur tenait des propos jugés suprémacistes et racistes. L'infrastructure est officiellement renommée aéroport du comté d'Orange.",
+        "plain": "L'aéroport californien portant le nom de John Wayne a été débaptisé par les autorités locales en raison de propos racistes tenus par l'acteur par le passé.",
+        "chart": null,
+        "stakes": [
+          "D'autres lieux publics ou monuments porteront-ils l'objet de telles réévaluations ?",
+          "Quelle est la limite entre l'œuvre artistique et la moralité de son auteur ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "« Je crois en la suprématie blanche » : le nom de John Wayne retiré d’un aéroport en Californie en réaction à ses propos racistes",
+            "link": "https://www.humanite.fr/monde/cinema/je-crois-en-la-suprematie-blanche-le-nom-de-john-wayne-retire-dun-aeroport-en-californie-en-reaction-a-ses-propos-racistes",
+            "publishedAt": "2026-12-02T10:35:17.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "California officials vote to strip John Wayne's name from airport",
+            "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-02T12:26:33.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "RFI",
+            "title": "États-Unis: le comté d'Orange débaptise l'aéroport John Wayne en raison de ses propos suprémacistes",
+            "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261202-%C3%A9tats-unis-le-comt%C3%A9-d-orange-d%C3%A9baptise-l-a%C3%A9roport-john-wayne-en-raison-de-ses-propos-supr%C3%A9macistes",
+            "publishedAt": "2026-12-02T09:52:13.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Euronews",
+            "title": "Orange County retire le nom de John Wayne de son aéroport après des propos racistes",
+            "link": "https://fr.euronews.com/2026/12/02/orange-county-retire-le-nom-de-john-wayne-de-son-aeroport-apres-des-propos-racistes",
+            "publishedAt": "2026-12-02T11:54:28.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/John-Wayne-airport.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/monde/cinema/je-crois-en-la-suprematie-blanche-le-nom-de-john-wayne-retire-dun-aeroport-en-californie-en-reaction-a-ses-propos-racistes"
+        },
+        "i18n": {
+          "en": {
+            "title": "Orange County removes John Wayne's name from its airport",
+            "context": "Tributes paid to historical figures are subject to re-evaluations in light of their past statements.",
+            "summary": "The Orange County Board of Supervisors in California voted to remove actor John Wayne's name from the local airport, which had used it since 1979. This decision follows the rediscovery of a 1971 interview in which the actor made remarks deemed supremacist and racist. The infrastructure has been officially renamed Orange County Airport.",
+            "plain": "The Californian airport named after John Wayne has been renamed by local authorities due to racist remarks made by the actor in the past.",
+            "stakes": [
+              "Will other public places or monuments be subject to such re-evaluations?",
+              "What is the limit between an artistic work and the morality of its author?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "El condado de Orange retira el nombre de John Wayne de su aeropuerto",
+            "context": "Los homenajes rendidos a personalidades históricas son objeto de reevaluaciones a la luz de sus declaraciones pasadas.",
+            "summary": "La junta de supervisores del condado de Orange, en California, votó para retirar el nombre del actor John Wayne del aeropuerto local, que lo utilizaba desde 1979. Esta decisión se produce tras la redescubierta de una antigua entrevista de 1971 en la que el actor hizo declaraciones consideradas supremacistas y racistas. La infraestructura ha sido rebautizada oficialmente como aeropuerto del condado de Orange.",
+            "plain": "El aeropuerto californiano que llevaba el nombre de John Wayne ha sido desbautizado por las autoridades locales debido a comentarios racistas realizados por el actor en el pasado.",
+            "stakes": [
+              "¿Serán objeto de tales reevaluaciones otros lugares públicos o monumentos?",
+              "¿Cuál es el límite entre la obra artística y la moralidad de su autor?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s8fb221518d",
+        "topic": "justice",
+        "title": "Une enquête ouverte contre Mediapart après une plainte de Jordan Bardella",
+        "context": "Les relations entre responsables politiques et médias donnent parfois lieu à des procédures judiciaires.",
+        "summary": "Une enquête pour faux et usage de faux a été ouverte par le parquet de Paris suite à une plainte déposée par le président du Rassemblement national, Jordan Bardella, visant le média Mediapart. Les investigations ont été confiées à la section des affaires économiques et financières. Cette procédure fait suite à des publications concernant des écrits attribués ou contestés par le responsable politique.",
+        "plain": "Le parquet de Paris a ouvert une enquête pour faux et usage de faux après une plainte de Jordan Bardella contre le site d'information Mediapart.",
+        "chart": null,
+        "stakes": [
+          "Que révéleront les investigations sur l'authenticité des documents mis en cause ?",
+          "Quel impact cette affaire aura-t-elle sur les relations entre le parti et la presse ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Ecrits antisémites : une enquête ouverte après la plainte de Jordan Bardella pour faux et usage de faux",
+            "link": "https://www.liberation.fr/politique/elections/ecrits-antisemites-une-enquete-ouverte-apres-la-plainte-de-jordan-bardella-pour-faux-et-usage-de-faux-20261202_3RZ6YCPMRRGQ7H2EH7SFBOIZ44/",
+            "publishedAt": "2026-12-02T12:20:55.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Plainte de Jordan Bardella contre Mediapart : une enquête pour faux et usage de faux ouverte",
+            "link": "https://www.lejdd.fr/politique/plainte-de-jordan-bardella-contre-mediapart-une-enquete-pour-faux-et-usage-de-faux-ouverte-190272",
+            "publishedAt": "2026-12-02T11:48:17.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/02/12/sipa_01303483_000036.jpg?VersionId=C.xR0v2_6KIo3ny5MsOfMGWc4F27Q_9I",
+          "credit": "Le JDD",
+          "link": "https://www.lejdd.fr/politique/plainte-de-jordan-bardella-contre-mediapart-une-enquete-pour-faux-et-usage-de-faux-ouverte-190272"
+        },
+        "i18n": {
+          "en": {
+            "title": "Investigation opened against Mediapart following a complaint by Jordan Bardella",
+            "context": "Relations between political leaders and the media sometimes lead to legal proceedings.",
+            "summary": "An investigation for forgery and use of forgery has been opened by the Paris prosecutor's office following a complaint filed by National Rally leader Jordan Bardella targeting the media outlet Mediapart. The investigations have been entrusted to the economic and financial affairs section. This procedure follows publications concerning writings attributed to or contested by the political leader.",
+            "plain": "The Paris prosecutor's office has opened an investigation for forgery following a complaint by Jordan Bardella against the news website Mediapart.",
+            "stakes": [
+              "What will the investigations reveal about the authenticity of the documents in question?",
+              "What impact will this affair have on relations between the party and the press?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Abren una investigación contra Mediapart tras una denuncia de Jordan Bardella",
+            "context": "Las relaciones entre responsables políticos y medios de comunicación dan lugar a veces a procedimientos judiciales.",
+            "summary": "La fiscalía de París abrió una investigación por falsificación y uso de documento falso a raíz de una denuncia presentada por el presidente de Agrupación Nacional, Jordan Bardella, contra el medio Mediapart. Las pesquisas fueron confiadas a la sección de asuntos económicos y financieros. Este procedimiento se produce tras publicaciones relativas a escritos atribuidos al dirigente político o contestados por él.",
+            "plain": "La fiscalía de París abrió una investigación por falsificación tras una denuncia de Jordan Bardella contra el sitio de información Mediapart.",
+            "stakes": [
+              "¿Qué revelarán las pesquisas sobre la autenticidad de los documentos cuestionados?",
+              "¿Qué impacto tendrá este asunto en las relaciones entre el partido y la prensa?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "scd833e0f1c",
+        "topic": "sport",
+        "title": "Quatorze sportifs français détenus au Chili pour dégradation sur un site archéologique",
+        "context": "Les touristes et voyageurs à l'étranger sont tenus de respecter le patrimoine naturel et culturel local.",
+        "summary": "Quatorze sportifs français doivent comparaître devant un tribunal à Tarapacá, dans le nord du Chili. Ils sont poursuivis pour être entrés illégalement et avoir endommagé une colline sacrée abritant le géant de Tarapacá, un site archéologique majeur situé dans le désert d'Atacama. Leur audience doit statuer sur les suites judiciaires de cette infraction au patrimoine local.",
+        "plain": "Quatorze sportifs français sont jugés au Chili pour être entrés sans autorisation sur un site archéologique sacré dans le désert d'Atacama.",
+        "chart": null,
+        "stakes": [
+          "Quelles sanctions pénales ou financières risquent les mis en cause ?",
+          "Cet incident aura-t-il des répercussions sur l'accueil des touristes français au Chili ?"
+        ],
+        "sources": [
+          {
+            "name": "Ouest-France",
+            "title": "Que risquent les quatorze sportifs Français détenus au Chili pour avoir profané sur un site archéologique dans le désert d’Atacama ?",
+            "link": "https://www.ouest-france.fr/sport/running/que-risquent-les-quatorze-sportifs-francais-detenus-au-chili-pour-avoir-profane-sur-un-site-archeologique-dans-le-desert-datacama-92177772-ee3f-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-02T12:51:55.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTEyODI0Zjk1NWExMzQ4NmI3MjA3ZGEzNjQwMWZlNzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b03405fc54a4601c855db703d61d158d596451101fff34a9fb7ed147cd8b3a46",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/sport/running/que-risquent-les-quatorze-sportifs-francais-detenus-au-chili-pour-avoir-profane-sur-un-site-archeologique-dans-le-desert-datacama-92177772-ee3f-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        "i18n": {
+          "en": {
+            "title": "Fourteen French athletes detained in Chile for vandalism at an archaeological site",
+            "context": "Tourists and travelers abroad are required to respect local natural and cultural heritage.",
+            "summary": "Fourteen French athletes are set to appear before a court in Tarapacá, northern Chile. They face charges for illegally entering and damaging a sacred hill housing the Giant of Tarapacá, a major archaeological site located in the Atacama Desert. Their hearing will determine the legal consequences of this violation of local heritage.",
+            "plain": "Fourteen French athletes are on trial in Chile for unauthorized entry onto a sacred archaeological site in the Atacama Desert.",
+            "stakes": [
+              "What criminal or financial penalties do the accused face?",
+              "Will this incident have repercussions for the reception of French tourists in Chile?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Catorce deportistas franceses detenidos en Chile por daños en un sitio arqueológico",
+            "context": "Los turistas y viajeros en el extranjero están obligados a respetar el patrimonio natural y cultural local.",
+            "summary": "Catorce deportistas franceses deben comparecer ante un tribunal en Tarapacá, en el norte de Chile. Están procesados por haber entrado ilegalmente y dañado una colina sagrada que alberga el gigante de Tarapacá, un importante sitio arqueológico ubicado en el desierto de Atacama. Su audiencia debe decidir sobre las consecuencias judiciales de esta infracción al patrimonio local.",
+            "plain": "Catorce deportistas franceses son juzgados en Chile por haber entrado sin autorización en un sitio arqueológico sagrado en el desierto de Atacama.",
+            "stakes": [
+              "¿Qué sanciones penales o financieras arriesgan los acusados?",
+              "¿Tendrá este incidente repercusiones en la acogida de turistas franceses en Chile?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s419aec6fd7",
+        "topic": "international",
+        "title": "Rencontre entre Xi Jinping et Kim Jong Un pour renforcer les liens sino-nord-coréens",
+        "context": "La Chine et la Corée du Nord entretiennent des relations diplomatiques et stratégiques de longue date face aux pressions occidentales.",
+        "summary": "Le dirigeant nord-coréen Kim Jong Un effectue sa première visite d'État en Chine, s'entretenant à Pékin avec le président chinois Xi Jinping. Les deux dirigeants ont affiché leur volonté d'approfondir leur coopération bilatérale, qualifiant leurs liens de « première tâche stratégique ». Cette visite intervient alors que les diplomaties régionales évoluent au rythme des rapports de force avec les États-Unis.",
+        "plain": "Le dirigeant nord-coréen Kim Jong Un est en visite officielle en Chine pour consolider l'alliance stratégique entre les deux pays.",
+        "chart": null,
+        "stakes": [
+          "Quelles conséquences cet axe renforcé aura-t-il sur la sécurité dans la péninsule coréenne ?",
+          "Comment Washington réagira-t-il à ce rapprochement ?"
+        ],
+        "sources": [
+          {
+            "name": "NPR",
+            "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
+            "link": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
+            "publishedAt": "2026-12-02T10:22:26.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Kim Jong Un meets Xi Jinping in state visit, in effort to strengthen ties",
+            "link": "https://www.washingtonpost.com/world/2026/12/01/kim-jong-un-meets-xi-jinping-state-visit-effort-strengthen-ties/",
+            "publishedAt": "2026-12-01T16:00:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "North Korea’s Kim tells Xi ties with China are ‘first strategic task’",
+            "link": "https://www.thehindu.com/news/international/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/article71768003.ece",
+            "publishedAt": "2026-12-02T07:05:57.000Z",
+            "lang": "en",
+            "country": "IN"
+          }
+        ],
+        "image": {
+          "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5421x3614+0+0/resize/5421x3614!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2Fe8%2Fd3232d7244698a7cc1095c6ceab0%2Fap26336047005358.jpg",
+          "credit": "NPR",
+          "link": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+        },
+        "i18n": {
+          "en": {
+            "title": "Meeting between Xi Jinping and Kim Jong Un to strengthen Sino-North Korean ties",
+            "context": "China and North Korea have maintained long-standing diplomatic and strategic relations in the face of Western pressure.",
+            "summary": "North Korean leader Kim Jong Un is making his first state visit to China, holding talks in Beijing with Chinese President Xi Jinping. Both leaders displayed their commitment to deepening bilateral cooperation, describing their ties as a \"top strategic task.\" This visit comes as regional diplomacies evolve alongside the balance of power with the United States.",
+            "plain": "North Korean leader Kim Jong Un is on an official visit to China to consolidate the strategic alliance between the two countries.",
+            "stakes": [
+              "What consequences will this strengthened axis have on security in the Korean Peninsula?",
+              "How will Washington react to this rapprochement?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Encuentro entre Xi Jinping y Kim Jong Un para reforzar los lazos chino-norcoreanos",
+            "context": "China y Corea del Norte mantienen relaciones diplomáticas y estratégicas de larga data frente a las presiones occidentales.",
+            "summary": "El líder norcoreano Kim Jong Un realiza su primera visita de Estado a China, reuniéndose en Pekín con el presidente chino Xi Jinping. Ambos dirigentes mostraron su voluntad de profundizar su cooperación bilateral, calificando sus lazos como una \"primera tarea estratégica\". Esta visita se produce mientras las diplomacias regionales evolucionan al ritmo de las relaciones de fuerza con Estados Unidos.",
+            "plain": "El líder norcoreano Kim Jong Un está de visita oficial en China para consolidar la alianza estratégica entre ambos países.",
+            "stakes": [
+              "¿Qué consecuencias tendrá este eje reforzado sobre la seguridad en la península de Corea?",
+              "¿Cómo reaccionará Washington ante este acercamiento?"
             ],
             "chart": null
           }
@@ -1356,227 +1761,251 @@
       }
     ]
   },
-  "storiesAt": "2026-12-02T07:16:51.030Z",
-  "inputHash": "a9ce211554dcd80579add9c0064352120ce0e0c2",
-  "synthStatus": "ok",
+  "storiesAt": "2026-12-02T13:24:53.707Z",
+  "inputHash": null,
+  "synthStatus": "partielle",
   "news": {
     "france": [
       {
-        "id": "a33567fd595",
-        "title": "DIRECT VIDÉO. Seuil de pauvreté, le sport chez les adolescentes… On lit le journal ensemble !",
-        "link": "https://www.ouest-france.fr/economie/direct-video-seuil-de-pauvrete-le-sport-chez-les-adolescentes-on-lit-le-journal-ensemble-949482a0-eda0-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "L’Observatoire des inégalités publie son 5e rapport sur la pauvreté, les adolescentes lâchent plus facilement la pratique sportive… Chaque matin, on découvre le journal ensemble et on fait un tour de l’actu en live, sur nos chaînes Twitch et Youtube.",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjhkZjcxNmNhMDA3NjFmMDgzMmRmMzNlMTc1OTY1NWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=10419eb2db76cde9861b0924ca762ecf05693e43233b82c0cf3315bdca7f14ad",
-        "publishedAt": "2026-12-02T07:03:38.000Z",
-        "source": "Ouest-France",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "ae1184f03b2",
-        "title": "« Une équation hasardeuse » : le think tank progressiste Terra Nova dézingue le programme énergétique de Jean-Luc Mélenchon",
-        "link": "https://www.valeursactuelles.com/politique/une-equation-hasardeuse-le-think-tank-progressiste-terra-nova-dezingue-le-programme-energetique-de-jean-luc-melenchon",
-        "summary": "Une copie à revoir pour La France insoumise. Dans une note publiée le 26 novembre, le think tank progressiste Terra Nova, qui s’est penché sur le programme énergétique de LFI,... L’article « Une équation hasardeuse » : le think tank progressiste Terra Nova dézingue le programme énergétique de Jean-L",
-        "image": null,
-        "publishedAt": "2026-12-02T07:03:11.000Z",
-        "source": "Valeurs actuelles",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "a6c1a8aa0b4",
-        "title": "L’IA détruit la littérature : une démonstration",
-        "link": "https://www.la-croix.com/a-vif/l-ia-detruit-la-litterature-une-demonstration-20261202",
-        "summary": "Revenant sur la journée d’étude « Les écrivains face à l’IA » organisée le 17 novembre 2026 à l’Institut catholique de Paris (ICP), Jean de Saint-Cheron tente de démontrer par l’explicitation de la logique capitaliste pourquoi les livres produits pas IA ne se rapprocheront jamais de la littérature.",
-        "image": "https://i.la-croix.com/x/2026/10/06/2554007-jean-de-saint-cheron-ecrivain-et-chroniqueur-pour-.jpg",
-        "publishedAt": "2026-12-02T07:02:32.000Z",
-        "source": "La Croix",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0.5
-      },
-      {
-        "id": "a1bb16ece7f",
-        "title": "New York : 148 hôtels proposent 25 % de réduction cet hiver",
-        "link": "https://www.lefigaro.fr/voyages/hotels/new-york-148-hotels-proposent-25-de-reduction-cet-hiver-20261202",
-        "summary": "Envie de s’offrir New York en janvier ou février sans faire flamber le budget ? La NYC Hotel Week revient avec 25 % de réduction dans 148 hôtels de la ville. Une bonne raison de ne pas attendre le printemps pour traverser l’Atlantique.",
-        "image": "https://i.f1g.fr/media/cms/1920x1280_crop/2026/12/01/68370c1b6e5aeadfe866b499b88c481d668bfec310343fcf13846ae0e35c5fe0.jpg",
-        "publishedAt": "2026-12-02T07:00:00.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "a667910c05d",
-        "title": "De Vladimir Poutine à Donald Trump : les vingt livres à lire pour comprendre un monde qui bascule",
-        "link": "https://www.lexpress.fr/monde/les-20-livres-de-2026-a-lire-pour-tout-comprendre-a-la-geopolitique-T6BJZTDHMFDMLFUXGUYIR3IUI4/",
-        "summary": "",
-        "image": "https://www.lexpress.fr/resizer/v2/6PGQOY7MEJEZRLRHIWO365R7TU.jpg?auth=4620072a19a233410f7b52ff0b52bb3bbc2f6f4516bb8b9f116c949a669f1611&smart=true&width=1920&height=1080",
-        "publishedAt": "2026-12-02T07:00:00.000Z",
-        "source": "L'Express",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1
-      },
-      {
-        "id": "a0df17dc420",
-        "title": "De 2012 à 2022, le vote Mélenchon s’est renforcé en Île-de-France, en outre-mer et dans les grandes villes",
-        "link": "https://www.lefigaro.fr/elections/presidentielles/de-2012-a-2022-le-vote-melenchon-s-est-renforce-en-ile-de-france-en-outre-mer-et-dans-les-grandes-villes-20261202",
-        "summary": "ANALYSE - Alors qu’il a gagné environ dix points entre la présidentielle de 2012 et celle de 2022, Jean-Luc Mélenchon a triplé son score en Seine-Saint-Denis et l’a doublé ou triplé dans les plus grandes villes de France.",
-        "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/01/47ff22c234f69d3045f8b8f5a57f2189cbb5ef8749898ebdf93f94342eba7cd4.jpg",
-        "publishedAt": "2026-12-02T07:00:00.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "ad1980b5f2b",
-        "title": "Israël, mort de Warren Buffet, menace de 49.3 sur le budget… L’actu de ce mercredi 2 décembre au matin",
-        "link": "https://www.liberation.fr/international/europe/israel-mort-de-warren-buffet-menace-de-49-3-sur-le-budget-lactu-de-ce-mercredi-2-decembre-au-matin-20261202_LVCLFHB47JHNRAWVBMGJUG2FT4/",
-        "summary": "La rédaction de «Libération» compile les principales infos de ce mercredi 2 décembre.",
-        "image": null,
-        "publishedAt": "2026-12-02T06:48:44.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "a2979b3994b",
-        "title": "Affaire Nvidia : Jensen Huang se défend devant les représentants, le «New York Times» sort des informations accablantes",
-        "link": "https://www.liberation.fr/international/amerique/affaire-nvidia-jenson-huang-se-defend-devant-les-representants-le-new-york-times-sort-des-informations-accablantes-20261202_GU6T3PYUGFAWFKDMHPTABTXUB4/",
-        "summary": "Sommé de s’expliquer sur ses relations avec la Chine par la commission des affaires étrangères de la Chambre des représentants, il n’a pas fait acte de contrition. Le quotidien révèle que des puces interdites à la vente à Pékin se trouvaient bien en Chine.",
-        "image": null,
-        "publishedAt": "2026-12-02T06:43:38.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "a419aa500af",
-        "title": "EN DIRECT, guerre en Ukraine : l’émissaire américain Jared Kushner évoque des « avancées positives » dans les échanges avec les Européens et les Ukrainiens",
-        "link": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-l-emissaire-americain-jared-kushner-evoque-des-avancees-positives-dans-les-echanges-avec-les-europeens-et-les-ukrainiens_6816226_3210.html",
-        "summary": "L’envoyé spécial de Donald Trump faisait notamment référence à la visite, lundi à Kiev, du commandant des forces armées américaines en Europe. Le président ukrainien, Volodymyr Zelensky, a déclaré avoir évoqué avec ce dernier des « options concrètes en matière de garanties de sécurité » pour l’Ukrai",
-        "image": "https://img.lemde.fr/2026/12/01/238/0/2860/1430/644/322/60/0/3affdaf_ftp-1-vmwkobf4mavg-2026-12-01t192018z-979724601-rc27zoarraya-rtrmadp-3-ukraine-crisis-usa-congress.JPG",
-        "publishedAt": "2026-12-02T06:20:10.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "a970659e45f",
-        "title": "Face à la baisse d’activité physique des jeunes, il est urgent d’inverser la courbe",
-        "link": "https://www.lemonde.fr/sciences/article/2026/12/02/face-a-la-baisse-d-activite-physique-des-jeunes-il-est-urgent-d-inverser-la-courbe_6817496_1650684.html",
-        "summary": "Un rapport de référence dresse un bilan de l’activité physique et des capacités cardio-respiratoires des enfants et des adolescents. Et propose des pistes pour y remédier.",
-        "image": "https://img.lemde.fr/2026/12/01/912/0/5472/2736/644/322/60/0/2719b1c_upload-1-lrlcbazynwdb-2025-10-12t152445z-1327167700-mt1zuma000u6q5vn-rtrmadp-3-zuma.JPG",
-        "publishedAt": "2026-12-02T06:00:09.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "a43d7614c42",
-        "title": "À suivre Loïc de la Mornais : le maire de Béziers, Robert Ménard, condamné à un an d'inéligibilité pour avoir refusé de célébrer un mariage",
-        "link": "https://www.franceinfo.fr/politique/robert-menard/a-suivre-loic-de-la-mornais-le-maire-de-beziers-robert-menard-condamne-a-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-un-mariage_8310552.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Dans cette première partie, Loïc de la Mornais revient sur la condamnation du maire de Béziers, Robert Ménard, à 10 000 euros d'amende et à un an d'inéligibilité pour avoir refusé de marier un Algérien sous obligation de quitter le territoire (OQTF). Une séquence à retrouver dans l'émission \"À suivr",
-        "image": "https://www.franceinfo.fr/pictures/nCfEggqCUHVdKPTUONHi52QM12s/0x31:1010x600/432x243/filters:format(jpg)/2026/12/02/6b0fae5ef15cf891454516.jpg",
-        "publishedAt": "2026-12-02T05:38:37.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "a9af1baf06f",
-        "title": "Découvrez notre sélection : les spectacles de danse et les comédies musicales qui font pétiller les fêtes à Paris",
-        "link": "https://www.franceinfo.fr/culture/spectacles/danse/decouvrez-notre-selection-les-spectacles-de-danse-et-les-comedies-musicales-qui-font-petiller-les-fetes-a-paris_8299755.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Pour les visiteurs de Noël et du jour de l'An, voici une liste de shows à découvrir ou à revoir cet hiver dans la capitale. Et si vous déposiez des billets au pied du sapin ?",
-        "image": "https://www.franceinfo.fr/pictures/RVxgz1VGLr4bsLzu8rnb_2cNv7U/0x59:3000x1747/432x243/filters:format(jpg)/2026/11/25/6b06f6135e571095434838.jpg",
-        "publishedAt": "2026-12-02T05:10:02.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "a6c905ba8a3",
-        "title": "Sondage : Lisnard qualifié pour le second tour face à Le Pen si ses rivaux se retirent",
-        "link": "https://www.lejdd.fr/politique/sondage-lisnard-qualifie-au-second-tour-face-a-le-pen-si-ses-rivaux-se-retirent-190227",
-        "summary": "Selon une enquête Ifop-Fiducial, le maire de Cannes se qualifierait pour le second tour si Gabriel Attal, Édouard Philippe et Bruno Retailleau renonçaient à se présenter. Il devancerait ainsi Jean-Luc Mélenchon et serait opposé à Marine Le Pen, toujours favorite.",
-        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/01/20/sipa_01319629_000025.jpg?VersionId=73LcpaAQEyqNdkwZshUYsnyw4qgCaelD",
-        "publishedAt": "2026-12-01T19:45:45.000Z",
+        "id": "aea296f3d14",
+        "title": "Exposition : Louis Vuitton, le voyage d'une valise",
+        "link": "https://www.lejdd.fr/culture/exposition-louis-vuitton-le-voyage-dune-valise-190158",
+        "summary": "PHOTOGRAPHIE. Avec cette exposition de Bruno Aveillan, la mythique Alzer devient encore plus iconique.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/01/13/exposition-la-valise-bruno-aveillan-2_master.jpg?VersionId=G7a52J6.pp_mc9iJ1knN.ms3R2LVomsZ",
+        "publishedAt": "2026-12-02T13:13:40.000Z",
         "source": "Le JDD",
         "lang": "fr",
         "country": "FR",
         "lean": 2
       },
       {
-        "id": "a8a3727536b",
-        "title": "Mort de Michael Caine, la classe britannique dans tous les registres",
-        "link": "https://www.humanite.fr/carnet/carnet/mort-de-michael-caine-la-classe-britannique-dans-tous-les-registres",
-        "summary": "140 films, deux Oscars du meilleur second rôle, l’acteur britannique a brillé dans tous les registres. Il est décédé mardi 1er&nbsp;décembre, à 93&nbsp;ans.",
-        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/michael-caine-edited.jpg?w=1200",
-        "publishedAt": "2026-12-01T19:12:35.000Z",
+        "id": "a0a3693d855",
+        "title": "L’Assemblée nationale statue sur la fin de la vente de chiens et de chats dans les salons et les foires",
+        "link": "https://www.lefigaro.fr/animaux/l-assemblee-nationale-statue-sur-la-fin-de-la-vente-de-chiens-et-de-chats-dans-les-salons-et-les-foires-20261202",
+        "summary": "Ce projet de loi a pour objectif de limiter les achats d’animaux compulsifs, et ainsi limiter la maltraitance et l’abandon.",
+        "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/02/14a68f7f570cefdccb93f79dbf9830a47aff219c212b28379e8062fb7353a930.jpg",
+        "publishedAt": "2026-12-02T13:11:32.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "af8323a04d2",
+        "title": "Comment l’Église catholique a accueilli les malades du sida il y a trente ans",
+        "link": "https://www.la-croix.com/religion/comment-l-eglise-catholique-a-accueilli-les-malades-du-sida-il-y-a-trente-ans-20261202",
+        "summary": "Mardi 1er décembre 2026, à Paris, l’Atelier des Épinettes célébrait ses 30 ans. Fondé en 1996 par le père Denis Trinez pour offrir un espace artistique aux malades du sida, il était l’un des lieux d’accueil d’inspiration chrétienne, pionnier pour l’époque.",
+        "image": "https://i.la-croix.com/x/2026/12/02/2603073-des-benevoles-et-les-participants-des-epinettes-se.jpg",
+        "publishedAt": "2026-12-02T13:09:27.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "ad03a5617f2",
+        "title": "«La détresse psychologique au travail est un mal français et européen» : le baromètre qui appelle à agir",
+        "link": "https://www.lefigaro.fr/decideurs/management/la-detresse-psychologique-au-travail-est-un-mal-francais-et-europeen-le-barometre-qui-appelle-a-agir-20261202",
+        "summary": "Les chiffres sont alarmants dans un grand nombre de pays. Néanmoins certains de nos voisins européens s’en tirent mieux que d’autres pour remédier au mal-être des salariés.",
+        "image": "https://i.f1g.fr/media/cms/3000x2003_crop/2026/12/01/2b64698c399d62587db8ea1813696b912f73a1b9dc72268b3eb11502d57f1e86.jpg",
+        "publishedAt": "2026-12-02T13:07:19.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a729366eb56",
+        "title": "\"On demande juste des prix rémunérateurs\" : des agriculteurs bloquent l'autoroute A20 dans le Lot",
+        "link": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/on-demande-juste-des-prix-remunerateurs-des-agriculteurs-bloquent-l-autoroute-a20-dans-le-lot_8311068.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Une trentaine d'agriculteurs du Lot ont passé la nuit du mardi 1er au mercredi 2 décembre sur l'autoroute A20 pour faire entendre leurs revendications. Alors que les négociations commerciales ont débuté, ils dénoncent la hausse de leurs coûts de production et réclament une meilleure rémunération.",
+        "image": "https://www.franceinfo.fr/pictures/0VIFC_vp1lrFOEtTg9tkpcxpxRk/0x10:1037x594/432x243/filters:format(jpg)/2026/12/02/6b10156f9a967233988043.jpg",
+        "publishedAt": "2026-12-02T13:05:46.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "aebb5b7ae74",
+        "title": "«Nous ne crèverons pas en silence !» Des agriculteurs de la Coordination rurale bloquent l’autoroute A20 dans le Lot",
+        "link": "https://www.liberation.fr/environnement/agriculture/nous-ne-creverons-pas-en-silence-des-agriculteurs-de-la-coordination-rurale-bloquent-lautoroute-a20-dans-le-lot-20261202_YHLYDGGMAFBJRM5LFY4JQ5OPVY/",
+        "summary": "Depuis mardi midi, de nombreux tracteurs perturbent la circulation à hauteur de la commune de Montfaucon. Les agriculteurs protestent contre la hausse des coûts de production, alors que les négociations entre distributeurs et producteurs ont démarré le même jour.",
+        "image": null,
+        "publishedAt": "2026-12-02T13:03:57.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "ac59d715406",
+        "title": "Absence de Jean-Luc Mélenchon, présentatrice de CNN : quel est ce débat des candidats à la présidentielle 2027 diffusé sur BFMTV ce vendredi",
+        "link": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/absence-de-jean-luc-melenchon-presentatrice-de-cnn-quel-est-ce-debat-des-candidats-a-la-presidentielle-2027-diffuse-sur-bfmtv-ce-vendredi-47775a94-ee34-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "La campagne présidentielle de 2027 commence à prendre forme sur les plateaux de télévision. Ce vendredi 4 décembre, BFMTV retransmettra un débat consacré à l’intelligence artificielle, avec cinq personnalités politiques parmi lesquelles Marine Le Pen, Édouard Philippe et Gabriel Attal. En revanche, ",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjhhYjJkZTE1NmM4ZjYzYjE5MTkxZjJjZWJjYTUyNjI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=925f09c39f1adced1fb50f69a21f6a259d1ca3178d38138c07570e6c9f959bfe",
+        "publishedAt": "2026-12-02T13:00:05.000Z",
+        "source": "Ouest-France",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a6746c57275",
+        "title": "Immobilier : le DPE en sursis",
+        "link": "https://www.valeursactuelles.com/clubvaleurs/immobilier/immobilier-le-dpe-en-sursis",
+        "summary": "Le match autour du DPE est loin d’être terminé. Le 17 novembre, à l’Assemblée nationale, le Rassemblement national avait spectaculairement torpillé l’interdiction de louer les logements dits “passoires thermiques”, c’est-à-dire... L’article Immobilier : le DPE en sursis est apparu en premier sur Val",
+        "image": null,
+        "publishedAt": "2026-12-02T12:58:40.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "ae8b56e8f8a",
+        "title": "Pétition contre CNews : les députés de droite étouffent la mobilisation massive en organisent un débat dénué de sens sur la liberté d’expression",
+        "link": "https://www.humanite.fr/medias/assemblee-nationale/petition-contre-cnews-les-deputes-de-droite-etouffent-la-mobilisation-massive-en-organisent-un-debat-denue-de-sens-sur-la-liberte-dexpression",
+        "summary": "Le 6&nbsp;janvier à l’Assemblée nationale, la droite organise un débat sur la liberté d’expression et le pluralisme. Une manière de détourner le regard de CNews qui, selon la gauche, mériterait un débat à part entière après l’attentat raciste de Trappes.",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/cnews.jpg?w=1200",
+        "publishedAt": "2026-12-02T12:57:56.000Z",
         "source": "L'Humanité",
         "lang": "fr",
         "country": "FR",
         "lean": -2
+      },
+      {
+        "id": "a6b024a9a5c",
+        "title": "Etoiles, astéroïdes, trous noirs : après plus de dix ans dans l’espace, la sonde Gaia catalogue 2,8 milliards d’objets célestes",
+        "link": "https://www.liberation.fr/sciences/espace/etoiles-asteroides-trous-noirs-apres-plus-de-dix-ans-dans-lespace-la-sonde-gaia-catalogue-28-milliards-dobjets-celestes-20261202_3A7KNIMCCFGMBLO676K5MYPRB4/",
+        "summary": "L’Agence spatiale européenne publie ce mercredi 2 décembre l’inventaire le plus complet des astres, avec des mesures précises de position, vitesse et composition de lumière. Une mine d’or pour nourrir la recherche astronomique.",
+        "image": null,
+        "publishedAt": "2026-12-02T12:55:00.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "ae5a9fad214",
+        "title": "Accusé de violences sur son ex-compagne, le streameur Fugu a été placé en garde à vue",
+        "link": "https://www.lemonde.fr/pixels/article/2026/12/02/accuse-de-violences-sur-son-ex-compagne-le-streameur-fugu-a-ete-place-en-garde-a-vue_6817543_4408996.html",
+        "summary": "Suivi par 1,3 million d’internautes sur Twitch, Maxime M. est accusé par une autre créatrice de contenu sur Twitch, Helydia, de violences physiques et psychologiques.",
+        "image": "https://img.lemde.fr/2026/12/02/179/0/2880/1440/644/322/60/0/b5c1dc2_upload-1-hr4b79bfuyo9-capture-d-e-cran-2026-12-02-a-13-42-48.png",
+        "publishedAt": "2026-12-02T12:49:34.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a4bf8f2c039",
+        "title": "Emmanuel Macron candidat en 2032 ? Toutes ces fois où le président a ouvert la porte à un retour",
+        "link": "https://www.lexpress.fr/politique/emmanuel-macron-candidat-en-2032-toutes-ces-fois-ou-le-president-a-ouvert-la-porte-a-un-retour-B4C5PV5N2NG4VFDJP6EPRWNGBA/",
+        "summary": "",
+        "image": "https://www.lexpress.fr/resizer/v2/UPDTLEGI6BEJREU5O5TEAVAOVU.JPG?auth=cdba3d9af74941b21d9cb07a50bf7f3fa7eed51fee5f0f1c98f99cb054acfe68&smart=true&width=4070&height=2713",
+        "publishedAt": "2026-12-02T12:40:00.000Z",
+        "source": "L'Express",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1
+      },
+      {
+        "id": "af1788659c1",
+        "title": "Le télescope Gaia livre la cartographie la plus complète de la Voie lactée",
+        "link": "https://www.lemonde.fr/sciences/article/2026/12/02/le-telescope-gaia-livre-la-cartographie-la-plus-complete-de-la-voie-lactee_6817541_1650684.html",
+        "summary": "Le télescope a notamment permis ⁠l’identification de ‌23 trous noirs dormants liés gravitationnellement à une étoile compagne dans ce que les astronomes appellent un système binaire.",
+        "image": "https://img.lemde.fr/2026/12/02/500/0/6000/3000/644/322/60/0/84b74f4_ftp-1-scp6ummw1tqg-bba77abba4c24a049b35812f0bbb8634-1-d80f33c152374a1da03381c89892adde.jpg",
+        "publishedAt": "2026-12-02T12:03:45.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "aecdb3bb745",
+        "title": "Situation \"absurde\", \"défaillance de l’Etat\"… La droite et l'extrême droite au soutien de Robert Ménard, condamné pour avoir refusé de marier un Algérien sous OQTF",
+        "link": "https://www.franceinfo.fr/politique/robert-menard/situation-absurde-defaillance-de-l-etat-la-droite-et-l-extreme-droite-au-soutien-de-robert-menard-condamne-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf_8310660.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Le président du Sénat, Gérard Larcher, demande notamment un changement de la loi pour interdire le mariage lorsqu'un des futurs époux est en situation irrégulière.",
+        "image": "https://www.franceinfo.fr/pictures/pQEWIFoZsLRDvHO7HfgqxsFqKh4/0x0:6674x3754/432x243/filters:format(jpg)/2026/12/02/6b0fd01cab6a4193780052.jpg",
+        "publishedAt": "2026-12-02T10:20:20.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
       }
     ],
     "monde": [
       {
-        "id": "ac16f33b226",
-        "title": "‘Sleeps with the fishes’: Big Build official deleted text messages with former CFMEU organiser, inquiry hears",
-        "link": "https://www.theguardian.com/australia-news/2026/dec/02/victoria-big-build-official-deleted-text-messages-former-cfmeu-organiser-royal-commission-hears-ntwnfb",
-        "summary": "Victorian government bureaucrat Darren Driscoll received message from organiser Joe Myles in June 2022 A Big Build official has been grilled by a royal commission for deleting text messages with a former senior CFMEU organiser. Victorian government bureaucrat Darren Driscoll received a message from ",
-        "image": "https://i.guim.co.uk/img/media/7faf5b561bd7111289992d1be5bf4ccc251ae900/509_0_2035_1628/master/2035.jpg?width=140&quality=85&auto=format&fit=max&s=0f0d2dd98a07a4af78746780b48fadab",
-        "publishedAt": "2026-12-02T06:54:25.000Z",
-        "source": "The Guardian",
-        "lang": "en",
-        "country": "GB",
-        "lean": -1.5
-      },
-      {
-        "id": "a30887fc741",
-        "title": "US-Investor Buffet ist tot: Bodenständig - und sehr, sehr reich",
-        "link": "https://www.tagesschau.de/ausland/amerika/buffett-nachruf-100.html",
-        "summary": "Sein Spitzname \"Orakel von Omaha\" zeugte von seinem legendären Ruf: Warren Buffett ist mit 96 Jahren gestorben. Der US-Investor und -Wohltäter war reich wie sonst fast niemand - und lebte doch bescheiden. Von N. Barth.",
-        "image": "https://images.tagesschau.de/image/b873372a-d991-453a-8310-eb0c64fd6003/AAABojT_FPA/AAABnSSvrFg/16x9-big/buffett-140.jpg?width=1920",
-        "publishedAt": "2026-12-02T06:46:37.000Z",
+        "id": "ab159c6a409",
+        "title": "tagesschau",
+        "link": "https://www.tagesschau.de/tagesschau/ts-82474.html",
+        "summary": "tagesschau",
+        "image": null,
+        "publishedAt": "2026-12-02T13:12:34.000Z",
         "source": "Tagesschau",
         "lang": "de",
         "country": "DE",
         "lean": 0
       },
       {
-        "id": "aa9d5beb44c",
-        "title": "Would Nidal Hasan's execution have deterred more crime",
-        "link": "https://www.dw.com/en/would-nidal-hasan-s-execution-have-deterred-more-crime/a-80109138?maca=en-rss-en-world-4025-rdf",
-        "summary": "Proponents of the death penalty say it brings justice, peace to victims' families and deters would-be murderers. But researchers say the death penalty doesn't deliver on those promises.",
-        "image": null,
-        "publishedAt": "2026-12-02T06:32:00.000Z",
-        "source": "Deutsche Welle",
+        "id": "aca87987f41",
+        "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
+        "link": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+        "summary": "Nato’s Rutte opens meeting of foreign ministers by urging countries to do ‘all they can’ to help Ukraine during ‘difficult winter’ Oh – interesting. US secretary of state Marco Rubio is now speaking again in Brussels, and he offers some support – or at least understanding – for Poland’s push to shoo",
+        "image": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=140&quality=85&auto=format&fit=max&s=d5e90b6b51697611391148a401f99b09",
+        "publishedAt": "2026-12-02T13:12:21.000Z",
+        "source": "The Guardian",
         "lang": "en",
-        "country": "DE",
-        "lean": 0
+        "country": "GB",
+        "lean": -1.5
       },
       {
-        "id": "a099c451888",
-        "title": "North Korea and China pledged closer ties in Kim's first state visit",
-        "link": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
-        "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aab0/live/6a9a4970-edf6-11f1-a497-7300d6c09caa.jpg",
-        "publishedAt": "2026-12-02T05:04:02.000Z",
+        "id": "a985d1792a2",
+        "title": "Where will Warren Buffett's billions go?",
+        "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+        "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c9/live/73300530-ee4f-11f1-b874-cd6f22e3a956.jpg",
+        "publishedAt": "2026-12-02T13:11:25.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "ae88f22cd09",
+        "title": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China – live",
+        "link": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+        "summary": "Members of Congress say the Nvidia chief failed to answer key questions and accused him of ‘wilful blindness’ Sign up for the Breaking News US email Donald Trump is in Washington today. He’ll spend the day in closed-door meetings and will host two Christmas receptions at 4pm and 8pm ET. If anything ",
+        "image": "https://i.guim.co.uk/img/media/3a2c357619ca5facc276c656804087befb505435/617_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=ac8ffc77cc554e827169e5b0e771f873",
+        "publishedAt": "2026-12-02T13:01:44.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "a0d261d6a5b",
+        "title": "England end tour with whimper after two debuts to forget",
+        "link": "https://www.telegraph.co.uk/cricket/2026/12/02/australia-vs-england-live-score-latest-updates-fifth-t20/",
+        "summary": "England end tour with whimper after two debuts to forget",
+        "image": "https://www.telegraph.co.uk/content/dam/cricket/2026/12/02/TELEMMGLPICT000513713836_17962134977540_trans_NvBQzQNjv4Bqx5yi85tqh-LUMTaL4abkTwn372hH9DBfP6gq31xIssI.jpeg",
+        "publishedAt": "2026-12-02T12:30:26.000Z",
+        "source": "The Telegraph",
+        "lang": "en",
+        "country": "GB",
+        "lean": 1.5
+      },
+      {
+        "id": "ab1477ec2a6",
+        "title": "International efforts intensify to revive stalled Libya talks",
+        "link": "https://www.dw.com/en/international-efforts-intensify-to-revive-stalled-libya-talks/a-80108729?maca=en-rss-en-world-4025-rdf",
+        "summary": "Both of Libya's rival administrations are strengthening ties with Turkey as all sides hope to benefit from the Mediterranean deal that the EU opposes. Is this the beginning of the end of Libya's split governments?",
+        "image": null,
+        "publishedAt": "2026-12-02T10:55:00.000Z",
+        "source": "Deutsche Welle",
+        "lang": "en",
+        "country": "DE",
         "lean": 0
       },
       {
@@ -1590,30 +2019,6 @@
         "lang": "en",
         "country": "GB",
         "lean": 0
-      },
-      {
-        "id": "a571f62c955",
-        "title": "Lionesses put one foot in World Cup finals but still need to be more ruthless",
-        "link": "https://www.telegraph.co.uk/football/2026/12/01/ukraine-vs-england-live-score-womens-world-cup-qualifier/",
-        "summary": "Lionesses put one foot in World Cup finals but still need to be more ruthless",
-        "image": "https://www.telegraph.co.uk/content/dam/football/2026/12/01/TELEMMGLPICT000513650644_17961523570490_trans_NvBQzQNjv4BqnCwTYc1EPLhvgmfAlGN9oHEfdocScWqhz-0a5v_d4DE.jpeg",
-        "publishedAt": "2026-12-01T21:03:35.000Z",
-        "source": "The Telegraph",
-        "lang": "en",
-        "country": "GB",
-        "lean": 1.5
-      },
-      {
-        "id": "a9570f8f865",
-        "title": "Did teargas attacks by French riot police cause multiple miscarriages? Until we’re sure, the tactic must stop | Devi Sridhar",
-        "link": "https://www.theguardian.com/commentisfree/2026/dec/01/evidence-teargas-women-health-protests-france",
-        "summary": "Female protesters have talked about abnormal periods and serious health problems. This can’t be dismissed as mere ‘stress’ This autumn, activists gathered the testimonies of more than 9,200 women and girls who reported exposure to teargas after nationwide protests in France in October. The findings ",
-        "image": "https://i.guim.co.uk/img/media/084ebc9831c35d46c2f7eb937e9681f10b79a5f3/0_0_3913_3131/master/3913.jpg?width=140&quality=85&auto=format&fit=max&s=0af1ec6deeced8eb8e32fcbb789d0d65",
-        "publishedAt": "2026-12-01T14:00:05.000Z",
-        "source": "The Guardian",
-        "lang": "en",
-        "country": "GB",
-        "lean": -1.5
       },
       {
         "id": "aa39c9b37d7",
@@ -1718,7 +2123,7 @@
       "name": "The Guardian (GB)",
       "url": "https://www.theguardian.com/world/france/rss",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "The Telegraph (GB)",
@@ -1730,13 +2135,13 @@
       "name": "Sky News (GB)",
       "url": "https://feeds.skynews.com/feeds/rss/world.xml",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "name": "Deutsche Welle (DE)",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "Tagesschau (DE)",
@@ -1754,7 +2159,7 @@
       "name": "NPR (US)",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "The New York Times (US)",
@@ -1766,7 +2171,7 @@
       "name": "The Washington Post (US)",
       "url": "https://feeds.washingtonpost.com/rss/world",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "The Wall Street Journal (US)",
@@ -1808,7 +2213,7 @@
       "name": "Daily Sabah (TR)",
       "url": "https://www.dailysabah.com/rssFeed/10",
       "ok": true,
-      "count": 1
+      "count": 6
     },
     {
       "name": "The Times of India (IN)",
