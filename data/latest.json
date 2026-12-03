@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-03",
-  "generatedAt": "2026-12-03T12:03:41.808Z",
+  "generatedAt": "2026-12-03T17:32:14.198Z",
   "status": "partielle",
   "stories": {
     "france": [
@@ -528,40 +528,23 @@
     ],
     "monde": [
       {
-        "id": "s2c90b99db8",
+        "id": "s973e45e434",
         "topic": "international",
-        "title": "Intensification des frappes russes sur Kiev et les infrastructures ukrainiennes",
-        "context": "Depuis l'invasion de l'Ukraine par la Russie, les bombardements russes ciblent régulièrement le territoire ukrainien. La capitale, Kiev, a connu une recrudescence d'attaques aériennes diurnes, touchant des zones civiles et diplomatiques.",
-        "summary": "Plusieurs villes ukrainiennes, dont Kiev et Zaporijia, ont subi de nouvelles attaques russes impliquant des bombes aériennes guidées et des drones. Dans la capitale, un centre commercial et un opéra ont été touchés, faisant au moins quatre morts et de nombreux blessés selon les autorités locales, tandis que d'autres bilans font état de dix décès. Des bâtiments diplomatiques, notamment les ambassades d'Allemagne et du Royaume-Uni, ont également subi des dégâts lors de ces raids. Face à cette situation, l'Allemagne a convoqué l'ambassadeur russe, et les ministres de la Défense s'alarment du risque d'escalade et d'extension du conflit en dehors des frontières ukrainiennes.",
-        "plain": "La Russie a mené de nouvelles frappes massives en plein jour sur Kiev et d'autres villes, faisant plusieurs morts et endommageant des bâtiments civils ainsi que des ambassades européennes. Ces attaques font craindre aux pays occidentaux une aggravation et un élargissement du conflit.",
+        "title": "Frappes russes massives sur Kiev et tensions diplomatiques avec l'Europe",
+        "context": "La guerre menée par la Russie en Ukraine se poursuit avec des bombardements aériens intensifs touchant la capitale ukrainienne, tandis que les relations diplomatiques entre Moscou et les pays occidentaux se dégradent fortement.",
+        "summary": "Plusieurs vagues de frappes aériennes russes, menées en plein jour à l'aide de drones et de missiles, ont touché le centre de Kiev, provoquant la mort de civils et endommageant des infrastructures ainsi que des bâtiments diplomatiques européens, dont l'ambassade d'Allemagne. Face à cette situation, les alliés occidentaux expriment leur préoccupation : le secrétaire d'État américain Marco Rubio a mis en garde contre le risque d'une extension du conflit au-delà des frontières ukrainiennes, tandis que le Royaume-Uni et l'Allemagne dénoncent des agressions ciblées. De son côté, Moscou a convoqué les ambassadeurs de France et du Royaume-Uni après des accusations concernant une prétendue menace sur l'exclave de Kaliningrad, et a menacé de représailles la Pologne si celle-ci décidait d'abattre des missiles au-dessus de l'ukraine.",
+        "plain": "La Russie multiplie les bombardements diurnes sur Kiev, touchant des zones civiles et des représentations diplomatiques, ce qui inquiète vivement les Occidentaux. Les États-Unis craignent que la guerre ne s'étende à d'autres pays européens, tandis que les tensions diplomatiques s'intensifient entre Moscou et les capitales européennes.",
         "chart": null,
         "stakes": [
-          "Quel sera l'impact de ces frappes diurnes sur la défense antiaérienne ukrainienne ?",
-          "Comment les alliés de l'Otan vont-ils réagir face aux dégâts subis par des représentations diplomatiques ?",
-          "Le risque d'une extension du conflit hors d'Ukraine va-t-il modifier l'aide militaire occidentale ?"
+          "Quel sera l'impact des frappes répétées sur les infrastructures et la sécurité des missions diplomatiques à Kiev ?",
+          "Comment l'OTAN va-t-elle réagir face au risque d'élargissement du conflit en Europe ?"
         ],
         "sources": [
           {
             "name": "Le Monde (International)",
-            "title": "EN DIRECT, guerre en Ukraine : la Russie a de nouveau attaqué des villes et des sites énergétiques, ainsi qu’un centre commercial à Kiev, où 4 personnes ont été tuées",
-            "link": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-la-russie-a-de-nouveau-attaque-des-villes-et-des-sites-energetiques-ainsi-qu-un-centre-commercial-a-kiev-ou-4-personnes-ont-ete-tuees_6816226_3210.html",
-            "publishedAt": "2026-12-03T11:26:22.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "La Croix",
-            "title": "Guerre en Ukraine : Moscou met en garde la Pologne ; Berlin convoque l’ambassadeur russe",
-            "link": "https://www.la-croix.com/international/ukraine-russie-jour-1744-point-conflit-ukrainien-poutine-aujourdhui-20261203",
-            "publishedAt": "2026-12-03T11:15:31.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "L'Express",
-            "title": "Des ambassades européennes touchées par des frappes à Kiev : la nouvelle provocation de la Russie",
-            "link": "https://www.lexpress.fr/monde/europe/des-ambassades-europeennes-touchees-par-des-frappes-a-kiev-la-nouvelle-provocation-de-la-russie-KR2O66Y24ZE3LM3FCDGCZNM6OU/",
-            "publishedAt": "2026-12-03T07:33:03.000Z",
+            "title": "EN DIRECT, guerre en Ukraine : la Russie convoque les ambassadeurs français et britannique",
+            "link": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-la-russie-convoque-les-ambassadeurs-francais-et-britannique_6816226_3210.html",
+            "publishedAt": "2026-12-03T16:56:44.000Z",
             "lang": "fr",
             "country": "FR"
           },
@@ -569,15 +552,15 @@
             "name": "BBC News",
             "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
             "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-03T08:42:30.000Z",
+            "publishedAt": "2026-12-03T16:49:43.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
-            "name": "The Guardian",
-            "title": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
-            "link": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-            "publishedAt": "2026-12-03T11:36:32.000Z",
+            "name": "BBC News",
+            "title": "Rubio warns Ukraine war risks spreading into other countries",
+            "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-02T23:41:16.000Z",
             "lang": "en",
             "country": "GB"
           },
@@ -590,49 +573,691 @@
             "country": "GB"
           },
           {
+            "name": "The Washington Post",
+            "title": "Strike in Kyiv kills 10, damages another European diplomatic building",
+            "link": "https://www.washingtonpost.com/world/2026/12/02/russian-strike-central-kyiv-kills-8-damages-german-embassy/",
+            "publishedAt": "2026-12-02T23:54:35.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
+            "link": "https://www.foxnews.com/world/center-kyiv-burning-russian-jet-powered-drones-kill-least-10-damage-german-embassy",
+            "publishedAt": "2026-12-02T22:14:10.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Russian ‘death squad’ claims put NATO allies on alert as Rubio sounds alarm over Ukraine war",
+            "link": "https://www.foxnews.com/world/russian-death-squad-claims-put-nato-allies-high-alert-rubio-issues-stark-warning",
+            "publishedAt": "2026-12-02T21:51:57.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "At least 9 killed, dozens injured in Ukraine as Russia ramps up daytime attacks",
+            "link": "https://www.politico.eu/article/at-least-9-killed-dozens-injured-in-ukraine-as-russia-scales-daytime-attacks/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-03T10:56:06.000Z",
+            "lang": "en",
+            "country": "BE"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/11/10/277/0/5144/2572/644/322/60/0/f38bc97_ftp-1-4xxgytwb3z12-2026-11-10t120907z-881546033-rc2zkoaj3f7e-rtrmadp-3-russia-csto.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-la-russie-convoque-les-ambassadeurs-francais-et-britannique_6816226_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Massive Russian strikes on Kyiv and diplomatic tensions with Europe",
+            "context": "Russia's war in Ukraine continues with intensive aerial bombardment hitting the Ukrainian capital, while diplomatic relations between Moscow and Western countries are sharply deteriorating.",
+            "summary": "Several waves of Russian airstrikes, carried out in broad daylight using drones and missiles, hit central Kyiv, causing civilian deaths and damaging infrastructure as well as European diplomatic buildings, including the German embassy. Faced with this situation, Western allies expressed concern: US Secretary of State Marco Rubio warned against the risk of the conflict spreading beyond Ukrainian borders, while the UK and Germany denounced targeted aggressions. Meanwhile, Moscow summoned the ambassadors of France and the UK following accusations regarding an alleged threat to the Kaliningrad exclave, and threatened Poland with retaliation if it decided to shoot down missiles over Ukraine.",
+            "plain": "Russia is multiplying daytime bombardments on Kyiv, hitting civilian areas and diplomatic missions, which is deeply alarming to Western nations. The United States fears the war could spread to other European countries, while diplomatic tensions intensify between Moscow and European capitals.",
+            "stakes": [
+              "What will be the impact of repeated strikes on infrastructure and the security of diplomatic missions in Kyiv?",
+              "How will NATO react to the risk of the conflict widening in Europe?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Ataques rusos masivos en Kiev y tensiones diplomáticas con Europa",
+            "context": "La guerra de Rusia en Ucrania continúa con intensos bombardeos aéreos que afectan a la capital ucraniana, mientras las relaciones diplomáticas entre Moscú y los países occidentales se deterioran gravemente.",
+            "summary": "Varias oleadas de ataques aéreos rusos, llevados afeitados a plena luz del día mediante drones y misiles, alcanzaron el centro de Kiev, provocando la muerte de civiles y dañando infraestructuras, así como edificios diplomáticos europeos, incluida la embajada de Alemania. Ante esta situación, los aliados occidentales expresaron su preocupación: el secretario de Estado estadounidense, Marco Rubio, advirtió sobre el riesgo de que el conflicto se extienda más allá de las fronteras ucranianas, mientras que el Reino Unido y Alemania denunciaron agresiones selectivas. Por su parte, Moscú convocó a los embajadores de Francia y del Reino Unido tras acusaciones relativas a una supuesta amenaza contra el exclave de Kaliningrad, y amenazó a Polonia con represalias si decidía derribar misiles sobre Ucrania.",
+            "plain": "Rusia multiplica los bombardeos diurnos sobre Kiev, afectando a zonas civiles y representaciones diplomáticas, lo que preocupa profundamente a los occidentales. Estados Unidos teme que la guerra se extienda a otros países europeos, mientras las tensiones diplomáticas se intensifican entre Moscú y las capitales europeas.",
+            "stakes": [
+              "¿Cuál será el impacto de los repetidos ataques en las infraestructuras y la seguridad de las misiones diplomáticas en Kiev?",
+              "¿Cómo reaccionará la OTAN ante el riesgo de una ampliación del conflicto en Europa?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sa927e0fb17",
+        "topic": "international",
+        "title": "Le PDG de Nvidia, Jensen Huang, auditionné au Congrès américain sur la contrebande de puces",
+        "context": "L'entreprise technologique américaine Nvidia fait face à des investigations parlementaires concernant le contournement des restrictions sur l'exportation de composants électroniques avancés vers la Chine.",
+        "summary": "Le directeur général de Nvidia, Jensen Huang, a comparu pour la première fois en public devant le Sénat américain pour répondre aux questions des parlementaires. Il a reconnu que des puces électroniques de pointe fabriquées par son entreprise avaient pu faire l'objet de contrebande ou de 'fuites' logistiques pour aboutir à l'étranger, notamment en Chine, en contournant les interdictions d'exportation. Alors que certains sénateurs ont critiqué le dirigeant sur la gestion des risques liés à la sécurité nationale et sur sa gestion interne, d'autres voix, incluant l'administration, appellent à nuancer les accusations en l'absence de preuves formelles de malversations directes de la part de l'entreprise.",
+        "plain": "Le patron du géant des puces électroniques Nvidia a admis devant le Sénat américain que certains de ses composants avancés avaient pu être vendus illégalement à la Chine. Cette audition fait suite à des révélations sur des failles dans le contrôle des exportations et des liens personnels controversés.",
+        "chart": null,
+        "stakes": [
+          "Quelles seront les conséquences réglementaires pour l'industrie technologique américaine en matière de contrôle des exportations vers la Chine ?",
+          "Comment Nvidia parviendra-t-elle à sécuriser sa chaîne d'approvisionnement face aux risques de détournement de ses produits ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "Jensen Huang reconnaît devant le Congrès américain que des puces Nvidia font l’objet de contrebande vers l’étranger",
+            "link": "https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html",
+            "publishedAt": "2026-12-03T16:18:48.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Nvidia : Jensen Huang reconnaît que des puces font l’objet d’une contrebande vers l’étranger",
+            "link": "https://www.liberation.fr/lifestyle/hightech/jensen-huang-reconnait-que-des-puces-nvidia-font-lobjet-dune-contrebande-vers-letranger-20261203_OJW37HLMMFEGVNQNVXIPTO43SE/",
+            "publishedAt": "2026-12-03T16:30:12.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+            "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-03T17:17:29.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Senators attack Jensen Huang over affair with alleged Chinese spy and national security risks of Nvidia chip smuggling – live",
+            "link": "https://www.theguardian.com/us-news/live/2026/dec/03/nvidia-ceo-jensen-huang-senate-committee-affair-alleged-chinese-spy-ai-donald-trump-us-politics-latest-news-updates",
+            "publishedAt": "2026-12-03T17:19:59.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Deutsche Welle",
+            "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
+            "link": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-03T14:57:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "NPR",
+            "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+            "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+            "publishedAt": "2026-12-02T12:06:30.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "Nvidia CEO Jensen Huang testifies to US Congress on chip exports to China",
+            "link": "https://www.scmp.com/news/china/diplomacy/article/3376776/nvidia-ceo-jensen-huang-testifies-us-house-committee-over-chip-export-controls",
+            "publishedAt": "2026-12-03T15:32:13.000Z",
+            "lang": "en",
+            "country": "HK"
+          },
+          {
+            "name": "El País",
+            "title": "La comparecencia de Jensen Huang en el Congreso de EE UU, en vivo | Huang admite que es posible que se hayan desviado chips de última generación de Nvidia a China",
+            "link": "https://elpais.com/us/2026-12-03/la-comparecencia-de-jensen-huang-en-el-congreso-de-ee-uu-en-vivo.html",
+            "publishedAt": "2026-12-03T17:19:35.000Z",
+            "lang": "es",
+            "country": "ES"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/03/1227/0/8192/4096/644/322/60/0/638dca5_ftp-1-304n0h2h2o39-2026-12-03t151621z-1080895273-rc2f0pax5uwe-rtrmadp-3-nvidia-ceo-congress.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/03/jensen-huang-reconnait-devant-le-congres-americain-que-des-puces-nvidia-font-l-objet-d-une-contrebande-vers-l-etranger_6817913_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Nvidia CEO Jensen Huang questioned in US Congress over chip smuggling",
+            "context": "American tech company Nvidia is facing congressional investigations regarding the circumvention of restrictions on the export of advanced electronic components to China.",
+            "summary": "Nvidia CEO Jensen Huang appeared in public for the first time before the US Senate to answer questions from lawmakers. He acknowledged that advanced electronic chips manufactured by his company may have been smuggled or subject to logistical \"leaks\" to end up abroad, particularly in China, bypassing export bans. While some senators criticized the executive over national security risk management and internal governance, other voices, including the administration, urged caution with accusations in the absence of formal proof of direct wrongdoing by the company.",
+            "plain": "The head of chip giant Nvidia admitted before the US Senate that some of its advanced components may have been illegally sold to China. This hearing follows revelations regarding export control loopholes and controversial personal ties.",
+            "stakes": [
+              "What will be the regulatory consequences for the US tech industry regarding export controls to China?",
+              "How will Nvidia manage to secure its supply chain against the risks of its products being diverted?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "El director ejecutivo de Nvidia, Jensen Huang, comparece ante el Congreso estadounidense por el contrabando de chips",
+            "context": "La empresa tecnológica estadounidense Nvidia se enfrenta a investigaciones parlamentarias sobre la elusión de restricciones a la exportación de componentes electrónicos avanzados a China.",
+            "summary": "El director ejecutivo de Nvidia, Jensen Huang, compareció por primera vez en público ante el Senado estadounidense para responder a las preguntas de los legisladores. Reconoció que los chips electrónicos avanzados fabricados por su empresa pudieron ser objeto de contrabando o de \"fugas\" logísticas para terminar en el extranjero, en particular en China, eludiendo las prohibiciones de exportación. Si bien algunos senadores criticaron al dirigente por la gestión de los riesgos relacionados con la seguridad nacional y por su gestión interna, otras voces, incluida la administración, pidieron matizar las acusaciones ante la falta de pruebas formales de irregularidades directas por parte de la empresa.",
+            "plain": "El jefe del gigante de los chips electrónicos Nvidia admitió ante el Senado de EE. UU. que algunos de sus componentes avanzados pudieron ser vendidos ilegalmente a China. Esta audiencia se produce tras revelaciones sobre fallas en el control de exportaciones y vínculos personales controvertidos.",
+            "stakes": [
+              "¿Cuáles serán las consecuencias regulatorias para la industria tecnológica estadounidense en materia de control de exportaciones a China?",
+              "¿Cómo logrará Nvidia asegurar su cadena de suministro frente a los riesgos de desvío de sus productos?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s742d332af3",
+        "topic": "international",
+        "title": "Naufrage mortel au large de l'Afrique de l'Ouest et crise migratoire vers l'Espagne",
+        "context": "La route migratoire de l'Atlantique entre l'Afrique de l'Ouest et les îles Canaries reste l'une des plus meurtrières au monde pour les candidats à l'exil vers l'Europe.",
+        "summary": "Un nouveau naufrage dramatique survenu mi-novembre, lorsqu'une embarcation surchargée transportant des migrants partis du Sénégal a fait naufrage, a coûté la vie à une centaine de personnes, voire davantage selon les bilans relayés par les familles et les autorités. Cette tragédie suscite une vive émotion et de la colère au Sénégal, où les familles endeuillées et la population déplorent l'inefficacité des politiques face à l'attrait persourérant du départ. En parallèle, les gouvernements locaux et les organisations internationales tentent de juguler le flux, la police sénégalaise faisant pression sur les réseaux sociaux comme TikTok pour supprimer les vidéos encourageant ces traversées périlleuses vers l'Espagne, tandis que Madrid fait état d'un nombre record d'arrivées.",
+        "plain": "La mort de plus d'une centaine de migrants sénégalais dans le naufrage de leur embarcation vers les Canaries endeuille de nombreuses familles. Face à l'ampleur des départs clandestins, les autorités locales tentent de bloquer la propagande sur les réseaux sociaux qui incite à ces voyages dangereux.",
+        "chart": null,
+        "stakes": [
+          "Quelles mesures les pays de départ et d'arrivée mettront-ils en place pour endiguer les flux migratoires sur la route maritime de l'Atlantique ?",
+          "Comment les autorités locales peuvent-elles répondre à la détresse socio-économique qui pousse une partie de la jeunesse à partir ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "« Ici, on ne peut pas s’en sortir » : au Sénégal, la mer continue d’emporter les migrants et leurs rêves d’Europe",
+            "link": "https://www.lefigaro.fr/international/ici-on-ne-peut-pas-s-en-sortir-au-senegal-la-mer-continue-d-emporter-les-migrants-et-leurs-reves-d-europe-20261203",
+            "publishedAt": "2026-12-03T17:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "'Seven of my relatives secretly left on a boat from Senegal for Europe, they all died'",
+            "link": "https://www.bbc.co.uk/news/articles/c63egdj4p3wqo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-03T16:46:35.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "BBC News",
+            "title": "What we know about the Senegal migrant boat tragedy",
+            "link": "https://www.bbc.co.uk/news/videos/c8752xd211k3o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-03T16:26:47.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "BBC News",
+            "title": "Senegal families mourn after more than 100 dead in migrant boat tragedy",
+            "link": "https://www.bbc.co.uk/news/videos/cqx2wgrjzeejo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-03T13:58:20.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "RFI",
+            "title": "Le Sénégal presse TikTok de supprimer des vidéos vantant la périlleuse traversée vers l'Europe",
+            "link": "https://www.rfi.fr/fr/afrique/20261203-le-s%C3%A9n%C3%A9gal-presse-tiktok-de-supprimer-des-vid%C3%A9os-vantant-la-p%C3%A9rilleuse-travers%C3%A9e-vers-l-europe",
+            "publishedAt": "2026-12-03T12:47:57.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Au Sénégal, la colère après la disparition en mer de nombreux migrants : « Ils sont partis à 395, il y a 171 rescapés »",
+            "link": "https://www.lemonde.fr/afrique/article/2026/12/03/au-senegal-la-colere-apres-la-disparition-en-mer-de-nombreux-migrants-ils-sont-partis-a-395-il-y-a-171-rescapes_6817920_3212.html",
+            "publishedAt": "2026-12-03T16:50:17.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/03/767cc0eae9e830309ebd9fad14803209ad79a78cf801dd18d37f5cabe0bc8499.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/international/ici-on-ne-peut-pas-s-en-sortir-au-senegal-la-mer-continue-d-emporter-les-migrants-et-leurs-reves-d-europe-20261203"
+        },
+        "i18n": {
+          "en": {
+            "title": "Deadly shipwreck off West Africa and migration crisis towards Spain",
+            "context": "The Atlantic migration route between West Africa and the Canary Islands remains one of the deadliest in the world for those seeking exile in Europe.",
+            "summary": "A dramatic new shipwreck occurred in mid-November when an overloaded boat carrying migrants who departed from Senegal capsized, claiming the lives of around a hundred people, or even more according to reports relayed by families and authorities. This tragedy has sparked deep emotion and anger in Senegal, where grieving families and the public decry the inefficiency of policies in the face of the persistent appeal of departure. Meanwhile, local governments and international organizations are attempting to curb the flow, with Senegalese police applying pressure on social media platforms like TikTok to remove videos encouraging these perilous crossings to Spain, while Madrid reports a record number of arrivals.",
+            "plain": "The deaths of over a hundred Senegalese migrants in the shipwreck of their boat toward the Canaries have plunged many families into mourning. Faced with the scale of clandestine departures, local authorities are trying to block social media propaganda that incites these dangerous journeys.",
+            "stakes": [
+              "What measures will countries of departure and arrival implement to stem migratory flows on the Atlantic maritime route?",
+              "How can local authorities address the socio-economic distress that drives part of the youth to leave?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Naufragio mortal frente a las costas de África Occidental y crisis migratoria hacia España",
+            "context": "La ruta migratoria del Atlántico entre África Occidental y las Islas Canarias sigue siendo una de las más mortíferas del mundo para los candidatos al exilio hacia Europa.",
+            "summary": "Un nuevo y dramático naufragio ocurrido a mediados de noviembre, cuando una embarcación sobrecargada que transportaba a migrantes partidos de Senegal zozobró, costó la vida a un centenar de personas, o incluso más según los balances transmitidos por las familias y las autoridades. Esta tragedia suscita una profunda emoción e indignación en Senegal, donde las familias de luto y la población deploran la ineficacia de las políticas ante el persistente atractivo de la partida. Paralelamente, los gobiernos locales y las organizaciones internacionales intentan frenar el flujo; la policía senegalesa presiona a redes sociales como TikTok para que eliminen los videos que alientan estas travesías peligrosas hacia España, mientras Madrid informa de un número récord de llegadas.",
+            "plain": "La muerte de más de un centenar de migrantes senegaleses en el naufragio de su embarcación hacia Canarias deja a numerosas familias de luto. Ante la magnitud de las salidas clandestinas, las autoridades locales intentan bloquear la propaganda en las redes sociales que incita a estos viajes peligrosos.",
+            "stakes": [
+              "¿Qué medidas implementarán los países de salida y de llegada para frenar los flujos migratorios en la ruta marítima del Atlántico?",
+              "¿Cómo pueden las autoridades locales responder a la angustia socioeconómica que empuja a una parte de la juventud a partir?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s160892d4d3",
+        "topic": "international",
+        "title": "Crise politique en Israël et efforts pour former un nouveau gouvernement",
+        "context": "Le paysage politique israélien est marqué par des tractations intenses pour destituer le Premier ministre en exercice et bâtir une coalition alternative.",
+        "summary": "Gadi Eisenkot poursuit ses efforts en vue de former un nouveau gouvernement de coalition pour tenter d'écarter Benjamin Netanyahu du pouvoir. Malgré des obstacles politiques et des désistements au sein de l'opposition, notamment menés par Naftali Bennett, les tractations ont progressé avec le ralliement de plusieurs députés permettant d'envisager la présentation d'une équipe gouvernementale au Parlement dans les délais impartis. Les analystes soulignent toutefois la fragilité de ces alliances potentielles dans un contexte institutionnel tendu.",
+        "plain": "L'homme politique israélien Gadi Eisenkot avance dans ses négociations pour constituer une coalition capable de remplacer Benjamin Netanyahu. Malgré des tensions au sein même des partis d'opposition, un accord semble se dessiner pour soumettre un nouveau gouvernement au vote du Parlement.",
+        "chart": null,
+        "stakes": [
+          "Gadi Eisenkot parviendra-t-il à maintenir l'unité de sa coalition jusqu'au vote de confiance au Parlement ?",
+          "Quelles seraient les orientations politiques d'un nouveau gouvernement en Israël s'il venait à succéder à celui de Benjamin Netanyahu ?"
+        ],
+        "sources": [
+          {
             "name": "The New York Times",
-            "title": "The Aftermath of a Strike in Central Kyiv",
-            "link": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
-            "publishedAt": "2026-12-03T10:31:51.000Z",
+            "title": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
+            "link": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
+            "publishedAt": "2026-12-03T15:51:24.000Z",
             "lang": "en",
             "country": "US"
           },
           {
             "name": "The New York Times",
-            "title": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-            "link": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-            "publishedAt": "2026-12-03T08:18:49.000Z",
+            "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+            "link": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+            "publishedAt": "2026-12-03T15:29:46.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "As clock runs down, Eisenkot overcomes another obstacle to forming Israeli government",
+            "link": "https://www.washingtonpost.com/world/2026/12/03/eisenkot-closer-forming-israeli-government-despite-bennett-curveball/",
+            "publishedAt": "2026-12-03T15:17:46.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Bennett’s demands backfire in Israel, leaving Netanyahu’s future in doubt",
+            "link": "https://www.aljazeera.com/news/2026/12/3/bennetts-demands-backfire-in-israel-leaving-netanyahus-future-in-doubt?traffic_source=rss",
+            "publishedAt": "2026-12-03T15:53:12.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Israel's Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+            "link": "https://www.thehindu.com/news/international/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag/article71774302.ece",
+            "publishedAt": "2026-12-03T16:56:50.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Israeli MPs enter talks with Eisenkot after Naftali Bennett tried to veto coalition",
+            "link": "https://www.thehindu.com/news/international/israeli-mps-enter-talks-with-eisenkot-after-their-leader-tried-to-veto-coalition/article71772378.ece",
+            "publishedAt": "2026-12-03T08:44:10.000Z",
+            "lang": "en",
+            "country": "IN"
+          }
+        ],
+        "image": {
+          "url": "https://static01.nyt.com/images/2026/12/03/world/03int-israel-goverment-0001/03int-israel-goverment-0001-mediumSquareAt3X-v3.jpg",
+          "credit": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Political crisis in Israel and efforts to form a new government",
+            "context": "The Israeli political landscape is marked by intense negotiations to oust the incumbent Prime Minister and build an alternative coalition.",
+            "summary": "Gadi Eisenkot is continuing his efforts to form a new coalition government in an attempt to push Benjamin Netanyahu out of power. Despite political obstacles and defections within the opposition, notably led by Naftali Bennett, negotiations have progressed with the rallying of several lawmakers, making it possible to consider presenting a governmental team to Parliament within the allotted timeframe. Analysts nevertheless highlight the fragility of these potential alliances in a tense institutional context.",
+            "plain": "Israeli politician Gadi Eisenkot is moving forward in negotiations to form a coalition capable of replacing Benjamin Netanyahu. Despite tensions within the opposition parties itself, an agreement seems to be taking shape to submit a new government to a parliamentary vote.",
+            "stakes": [
+              "Will Gadi Eisenkot manage to maintain the unity of his coalition until the confidence vote in Parliament?",
+              "What would be the political orientations of a new government in Israel if it were to succeed Benjamin Netanyahu's?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Crisis política en Israel y esfuerzos para formar un nuevo gobierno",
+            "context": "El panorama político israelí está marcado por intensas negociaciones para destituir al primer ministro en ejercicio y construir una coalición alternativa.",
+            "summary": "Gadi Eisenkot continúa sus esfuerzos con vistas a formar un nuevo gobierno de coalición para intentar apartar a Benjamin Netanyahu del poder. A pesar de los obstáculos políticos y las deserciones dentro de la oposición, lideradas notablemente por Naftali Bennett, las tratativas han avanzado con la adhesión de varios diputados, lo que permite prever la presentación de un equipo gubernamental al Parlamento dentro de los plazos establecidos. Sin embargo, los analistas destacan la fragilidad de estas alianzas potenciales en un contexto institucional tenso.",
+            "plain": "El político israelí Gadi Eisenkot avanza en sus negociaciones para constituir una coalición capaz de reemplazar a Benjamin Netanyahu. A pesar de las tensiones dentro de los propios partidos de la oposición, parece perfilarse un acuerdo para someter un nuevo gobierno al voto del Parlamento.",
+            "stakes": [
+              "¿Logrará Gadi Eisenkot mantener la unidad de su coalición hasta la moción de confianza en el Parlamento?",
+              "¿Cuáles serían las orientaciones políticas de un nuevo gobierno en Israel si sucediera al de Benjamin Netanyahu?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sfcad9a7497",
+        "topic": "international",
+        "title": "Tensions au Liban et accusation de crimes de guerre par l'ONU",
+        "context": "Le Liban subit des répercussions directes des conflits régionaux, combinant instabilité sécuritaire interne et pressions internationales.",
+        "summary": "Un rapport publié par le Haut-Commissariat des Nations unies aux droits de l'homme accuse Israël de crimes de guerre au Liban, tout en pointant la responsabilité du Hezbollah dans des déplacements forcés et des destructions systématiques. Cette publication coïncide avec des heurts sur le terrain : les forces armées libanaises ont affronté des sympathisants du Hezbollah à Beyrouth après qu'une tentative a été menée pour appliquer des mesures visant à affaiblir ou désarmer la milice chiite. Les États-Unis ont quant à eux rejeté le rapport de l'ONU, qualifiant les accusations contre Israël de biaisées.",
+        "plain": "Un rapport de l'ONU accuse Israël et le Hezbollah de violations graves au Liban, tandis que des affrontements éclatent à Beyrouth entre l'armée et des partisans du mouvement armé chiite. Washington a publiquement contesté les conclusions de l'organisation internationale.",
+        "chart": null,
+        "stakes": [
+          "Comment le gouvernement libanais gérera-t-il la contestation armée de ses décisions concernant le désarmement du Hezbollah ?",
+          "Quel poids auront les rapports de l'ONU sur la position des alliés occidentaux d'Israël ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "Liban : l’ONU accuse Israël de crimes de guerre, sans épargner le Hezbollah",
+            "link": "https://www.lemonde.fr/international/article/2026/12/03/liban-l-onu-accuse-israel-de-crimes-de-guerre-sans-epargner-le-hezbollah_6817915_3210.html",
+            "publishedAt": "2026-12-03T16:30:07.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Beirut braces for more violence after Hezbollah supporters clash with Lebanese army",
+            "link": "https://www.washingtonpost.com/world/2026/12/03/beirut-braces-more-violence-after-hezbollah-supporters-clash-with-lebanese-army/",
+            "publishedAt": "2026-12-03T17:00:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "Hezbollah Protests Spark Violence in Standoff With Lebanese Government",
+            "link": "https://www.wsj.com/world/middle-east/hezbollah-protests-spark-violence-in-standoff-with-lebanon-2076d54d?mod=rss_worldnews",
+            "publishedAt": "2026-12-03T14:58:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "State Dept slams UN’s ‘anti-American rhetoric’ and calls Lebanon war crimes report biased against Israel",
+            "link": "https://www.foxnews.com/world/state-dept-slams-uns-anti-american-rhetoric-calls-lebanon-war-crimes-report-biased-against-israel",
+            "publishedAt": "2026-12-02T16:03:03.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "El País",
+            "title": "Hezbolá eleva la tensión en Líbano en respuesta a la decisión del Gobierno de juzgarlo por su actividad militar",
+            "link": "https://elpais.com/internacional/2026-12-03/hezbola-eleva-la-tension-en-libano-en-respuesta-a-la-decision-del-gobierno-de-juzgarlo-por-su-actividad-militar.html",
+            "publishedAt": "2026-12-03T17:05:41.000Z",
+            "lang": "es",
+            "country": "ES"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/11/27/212/0/5500/2750/644/322/60/0/2e75490_ftp-1-0c6co4fnarjz-2026-11-27t145742z-1160680466-rc2emma7fioh-rtrmadp-3-usa-rights-un.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/03/liban-l-onu-accuse-israel-de-crimes-de-guerre-sans-epargner-le-hezbollah_6817915_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Tensions in Lebanon and UN accusations of war crimes",
+            "context": "Lebanon is suffering direct repercussions from regional conflicts, combining internal security instability and international pressures.",
+            "summary": "A report published by the UN High Commissioner for Human Rights accuses Israel of war crimes in Lebanon, while also pointing to Hezbollah's responsibility for forced displacements and systematic destruction. This publication coincides with clashes on the ground: the Lebanese armed forces clashed with Hezbollah sympathizers in Beirut after an attempt was made to enforce measures aimed at weakening or disarming the Shiite militia. The United States, for its part, rejected the UN report, calling the accusations against Israel biased.",
+            "plain": "A UN report accuses Israel and Hezbollah of severe violations in Lebanon, while clashes break out in Beirut between the army and partisans of the armed Shiite movement. Washington has publicly contested the international organization's conclusions.",
+            "stakes": [
+              "How will the Lebanese government handle armed opposition to its decisions regarding the disarmament of Hezbollah?",
+              "What weight will UN reports have on the stance of Israel's Western allies?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Tensiones en el Líbano y acusaciones de crímenes de guerra por parte de la ONU",
+            "context": "El Líbano sufre repercusiones directas de los conflictos regionales, combinando inestabilidad de seguridad interna y presiones internacionales.",
+            "summary": "Un informe publicado por el Alto Comisionado de las Naciones Unidas para los Derechos Humanos acusa a Israel de crímenes de guerra en el Líbano, al tiempo que señala la responsabilidad de Hezbolá en desplazamientos forzados y destrucciones sistemáticas. Esta publicación coincide con enfrentamientos sobre el terreno: las fuerzas armadas libanesas se enfrentaron a simpatizantes de Hezbolá en Beirut tras intentar aplicar medidas destinadas a debilitar o desarmar a la milicia chií. Estados Unidos, por su parte, rechazó el informe de la ONU, calificando de sesgadas las acusaciones contra Israel.",
+            "plain": "Un informe de la ONU acusa a Israel y a Hezbolá de violaciones graves en el Líbano, mientras estallan enfrentamientos en Beirut entre el ejército y partidarios del movimiento armado chií. Washington ha cuestionado públicamente las conclusiones de la organización internacional.",
+            "stakes": [
+              "¿Cómo gestionará el gobierno libanés la oposición armada a sus decisiones sobre el desarme de Hezbolá?",
+              "¿Qué peso tendrán los informes de la ONU en la postura de los aliados occidentales de Israel?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sb573fa8c88",
+        "topic": "international",
+        "title": "Polémique autour du remplacement du président du comité du prix Nobel de la paix",
+        "context": "L'attribution et la gouvernance du prix Nobel de la paix font l'objet de vifs débats politiques en Norvège et à l'international.",
+        "summary": "Le Parti travailliste norvégien au pouvoir a décidé de ne pas reconduire Jørgen Watne Frydnes à la tête du comité Nobel de la paix, une mesure qualifiée d'inédite qui relance les interrogations sur l'indépendance de l'institution. Cette décision a immédiatement suscité des réactions à l'étranger : l'ancien président américain Donald Trump y a vu la preuve que le prix Nobel est hautement politisé, tandis que des défenseurs des droits de l'homme craignent que ce changement ne fragilise la crédibilité de la prestigieuse récompense.",
+        "plain": "La décision de la majorité politique en Norvège de remplacer le responsable du comité Nobel de la paix provoque une vive polémique. Certains y voient une ingérence politique remettant en cause l'impartialité de la distinction.",
+        "chart": null,
+        "stakes": [
+          "Ce changement à la tête du comité affectera-t-il la perception de l'objectivité des futurs prix Nobel de la paix ?",
+          "De quelle manière les pressions politiques nationales influencent-elles les institutions internationales basées en Norvège ?"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Norway ousts Nobel Peace Prize chair in rare move",
+            "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-03T15:17:53.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Norway’s ruling party ousts Nobel peace prize chief in unprecedented move",
+            "link": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition",
+            "publishedAt": "2026-12-03T17:18:12.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Trump lauds Norway’s decision to replace Nobel Peace Prize committee chair",
+            "link": "https://www.washingtonpost.com/world/2026/12/03/trump-lauds-norways-decision-replace-nobel-peace-prize-committee-chair/",
+            "publishedAt": "2026-12-03T14:59:31.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
+            "link": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss",
+            "publishedAt": "2026-12-03T15:23:38.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "Trump cheers ousting of Nobel committee chief, says it proves award is ‘highly political’",
+            "link": "https://www.scmp.com/news/world/europe/article/3376781/trump-cheers-ousting-nobel-committee-chief-says-it-proves-award-highly-political",
+            "publishedAt": "2026-12-03T17:10:15.000Z",
+            "lang": "en",
+            "country": "HK"
+          },
+          {
+            "name": "RFI",
+            "title": "Norvège: l’éviction du président du comité Nobel de la paix suscite la polémique",
+            "link": "https://www.rfi.fr/fr/europe/20261203-norv%C3%A8ge-l-%C3%A9viction-du-pr%C3%A9sident-du-comit%C3%A9-nobel-de-la-paix-suscite-la-pol%C3%A9mique",
+            "publishedAt": "2026-12-03T12:45:24.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Controversy surrounding the replacement of the Nobel Peace Prize committee chair",
+            "context": "The awarding and governance of the Nobel Peace Prize are the subject of intense political debate in Norway and internationally.",
+            "summary": "Norway's ruling Labour Party has decided not to reappoint Jørgen Watne Frydnes as head of the Norwegian Nobel Committee, an unprecedented move that has revived questions over the institution's independence. This decision immediately drew reactions from abroad: former US President Donald Trump saw it as proof that the Nobel Prize is highly politicized, while human rights defenders fear this change will undermine the credibility of the prestigious award.",
+            "plain": "The decision by Norway's political majority to replace the head of the Nobel Peace Prize committee is sparking sharp controversy. Some view it as political interference calling into question the impartiality of the distinction.",
+            "stakes": [
+              "Will this leadership change at the committee affect the perception of objectivity for future Nobel Peace Prizes?",
+              "In what way do domestic political pressures influence international institutions based in Norway?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Polémica en torno al reemplazo del presidente del comité del Premio Nobel de la Paz",
+            "context": "La concesión y la gobernanza del Premio Nobel de la Paz son objeto de intensos debates políticos en Noruega y a nivel internacional.",
+            "summary": "El Partido Laborista noruego en el poder decidió no renovar a Jørgen Watne Frydnes al frente del comité del Nobel de la Paz, una medida calificada de inédita que reaviva los interrogantes sobre la independencia de la institución. Esta decisión suscitó inmediatamente reacciones en el extranjero: el expresidente estadounidense Donald Trump vio en ella la prueba de que el premio Nobel está altamente politizado, mientras que los defensores de los derechos humanos temen que este cambio debilite la credibilidad del prestigioso galardón.",
+            "plain": "La decisión de la mayoría política en Noruega de reemplazar al responsable del comité del Nobel de la Paz provoca una fuerte polémica. Algunos ven en ella una injerencia política que cuestiona la imparcialidad de la distinción.",
+            "stakes": [
+              "¿Afectará este cambio al frente del comité la percepción de objetividad de los futuros Premios Nobel de la Paz?",
+              "¿De qué manera influyen las presiones políticas nacionales en las instituciones internacionales con sede en Noruega?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s68f6865488",
+        "topic": "environnement",
+        "title": "Bilan climatique alarmant et records de chaleur enregistrés en 2026",
+        "context": "Les indicateurs climatiques mondiaux et nationaux continuent de refléter une accélération des phénomènes météorologiques extrêmes.",
+        "summary": "Les organismes météorologiques nationaux et internationaux ont confirmé que l'année 2026 et le mois de novembre ont atteint des niveaux de chaleur inédits, dépassant largement les prévisions des modélisations climatiques établies pour les années à venir. En France, le bilan dressé par les autorités fait état d'une année marquée par des sécheresses historiques et des incendies dévastateurs. À l'échelle planétaire, le phénomène climatique El Niño poursuit sa phase de forte intensité, contribuant à cette surchauffe globale et alimentant les inquiétudes des scientifiques quant à la rapidité du réchauffement de la planète.",
+        "plain": "Les relevés météorologiques indiquent que l'année 2026 bat des records de chaleur, devançant de plusieurs années les pires prévisions des scientifiques. La conjugaison de vagues de chaleur, de sécheresses et de la puissance d'El Niño alarme les experts en climatologie.",
+        "chart": null,
+        "stakes": [
+          "Les gouvernements adapteront-ils leurs politiques climatiques face à l'accélération mesurée des indicateurs de température ?",
+          "Comment les services de prévention vont-ils se préparer à la récurrence accrue des incendies et des sécheresses extrêmes ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Réchauffement climatique : 2026, l’année la plus chaude enregistrée en France, « préfigure l’avenir »",
+            "link": "https://www.lemonde.fr/planete/article/2026/12/03/rechauffement-climatique-2026-l-annee-la-plus-chaude-enregistree-en-france-prefigure-l-avenir_6817918_3244.html",
+            "publishedAt": "2026-12-03T16:34:22.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Feux de forêts : « L’année 2026 a trente ans d’avance sur les modélisations »",
+            "link": "https://www.la-croix.com/planete/feux-de-forets-l-annee-2026-a-trente-ans-davance-sur-les-modelisations-20261203",
+            "publishedAt": "2026-12-03T16:52:52.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "L’année 2026 est la plus chaude jamais enregistrée en France",
+            "link": "https://www.humanite.fr/environnement/canicule/lannee-2026-est-la-plus-chaude-jamais-enregistree-en-france",
+            "publishedAt": "2026-12-03T15:48:45.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Sky News",
+            "title": "Temperatures break records, and hit levels not expected for years",
+            "link": "https://news.sky.com/story/climate-change-temperatures-break-records-and-hit-levels-not-expected-for-years-13619419",
+            "publishedAt": "2026-12-03T03:36:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "NPR",
+            "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+            "link": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat",
+            "publishedAt": "2026-12-03T06:55:46.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "EU Losses From 2026’s Extreme Summer Weather Top $120 Billion, Study Says",
+            "link": "https://www.wsj.com/world/europe/eu-losses-from-2026s-extreme-summer-weather-top-120-billion-study-says-d7b76ce1?mod=rss_worldnews",
+            "publishedAt": "2026-12-03T16:50:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "RFI",
+            "title": "Le phénomène El Niño en cours est le plus puissant jamais observé et devrait perdurer jusqu’en mai",
+            "link": "https://www.rfi.fr/fr/environnement/20261203-le-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o-en-cours-est-le-plus-puissant-jamais-observ%C3%A9-et-devrait-perdurer-jusqu-en-mai",
+            "publishedAt": "2026-12-03T16:41:26.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/03/672/0/8064/4032/644/322/60/0/91c35f6_upload-1-gsjgzct0p22w-afp-20260709-b9ql9ht-v2-highres-franceenvironmentheatwavedrought.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/03/rechauffement-climatique-2026-l-annee-la-plus-chaude-enregistree-en-france-prefigure-l-avenir_6817918_3244.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Alarming Climate Assessment and Heat Records Registered in 2026",
+            "context": "Global and national climate indicators continue to reflect an acceleration of extreme weather phenomena.",
+            "summary": "National and international meteorological organizations have confirmed that the year 2026 and the month of November reached unprecedented levels of heat, far exceeding the projections of climate models established for coming years. In France, the assessment drawn up by authorities reports a year marked by historic droughts and devastating fires. On a global scale, the El Niño climate phenomenon continues its high-intensity phase, contributing to this global overheating and fueling scientists' concerns regarding the speed of planetary warming.",
+            "plain": "Weather records indicate that the year 2026 is breaking heat records, outpacing scientists' worst forecasts by several years. The combination of heatwaves, droughts, and the strength of El Niño is alarming climatology experts.",
+            "stakes": [
+              "Will governments adapt their climate policies in the face of the measured acceleration of temperature indicators?",
+              "How will prevention services prepare for the increased recurrence of fires and extreme droughts?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Alarma por el balance climático y récords de calor registrados en 2026",
+            "context": "Los indicadores climáticos mundiales y nacionales siguen reflejando una aceleración de los fenómenos meteorológicos extremos.",
+            "summary": "Los organismos meteorológicos nacionales e internacionales confirmaron que el año 2026 y el mes de noviembre alcanzaron niveles de calor sin precedentes, superando ampliamente las previsiones de los modelos climáticos establecidos para los próximos años. En Francia, el balance elaborado por las autoridades da cuenta de un año marcado por sequías históricas e incendios devastadores. A escala planetaria, el fenómeno climático de El Niño continúa su fase de alta intensidad, contribuyendo a este sobrecalentamiento global y alimentando la preocupación de los científicos respecto a la rapidez del calentamiento del planeta.",
+            "plain": "Los registros meteorológicos indican que el año 2026 bate récords de calor, adelantándose varios años a las peores previsiones de los científicos. La combinación de olas de calor, sequías y la potencia de El Niño alarma a los expertos en climatología.",
+            "stakes": [
+              "¿Adaptarán los gobiernos sus políticas climáticas ante la aceleración medida de los indicadores de temperatura?",
+              "¿Cómo se prepararán los servicios de prevención ante la recurrencia cada vez mayor de incendios y sequías extremas?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s2f631b0c91",
+        "topic": "international",
+        "title": "Refonte de la stratégie de défense arctique face aux menaces russes et chinoises",
+        "context": "La fonte des glaces et les rivalités géopolitiques font de l'Arctique une zone prioritaire pour la sécurité des pays occidentaux.",
+        "summary": "Le Pentagone et les instances de l'OTAN étudient une nouvelle stratégie de défense pour l'Arctique qui pousse les pays alliés, notamment le Canada et le Royaume-Uni, à accroître significativement leurs dépenses militaires et sécuritaires dans la région. Des fuites de projets de documents stratégiques indiquent que Washington reproche à certains partenaires de ne pas investir suffisamment dans la surveillance du Nord, sur fond d'activités militaires croissantes menées par la Russie et la Chine dans ces zones polaires.",
+        "plain": "Les États-Unis préparent une nouvelle stratégie militaire pour l'Arctique et font pression sur leurs alliés, comme le Canada et le Royaume-Uni, pour qu'ils augmentent leurs budgets de défense dans cette région. L'objectif est de faire face à la présence accrue de la Russie et de la Chine.",
+        "chart": null,
+        "stakes": [
+          "Le Canada et ses alliés accepteront-ils d'accroître leurs investissements militaires dans l'Arctique selon les exigences américaines ?",
+          "Quel sera l'impact de cette militarisation accrue sur la stabilité environnementale et géopolitique du Grand Nord ?"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "US considering new Arctic strategy that would push allies to ramp up security spending",
+            "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-02T10:18:44.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Fox News",
+            "title": "Pentagon eyes Arctic defense overhaul, Greenland military buildup amid Russia, China threat",
+            "link": "https://www.foxnews.com/world/pentagon-eyes-arctic-defense-overhaul-greenland-military-buildup-russia-china-threat",
+            "publishedAt": "2026-12-03T00:26:13.000Z",
             "lang": "en",
             "country": "US"
           }
         ],
         "image": {
-          "url": "https://img.lemde.fr/2026/12/03/473/0/5684/2842/644/322/60/0/fde1fb1_ftp-1-dpvlps4agtjl-2026-12-03t082701z-188557583-rc270pa67rwr-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG",
-          "credit": "Le Monde (International)",
-          "link": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-la-russie-a-de-nouveau-attaque-des-villes-et-des-sites-energetiques-ainsi-qu-un-centre-commercial-a-kiev-ou-4-personnes-ont-ete-tuees_6816226_3210.html"
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3373/live/f6406320-edbe-11f1-99a1-253766e7ad8b.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss"
         },
         "i18n": {
           "en": {
-            "title": "Intensification of Russian strikes on Kyiv and Ukrainian infrastructure",
-            "context": "Since Russia's invasion of Ukraine, Russian bombings have regularly targeted Ukrainian territory. The capital, Kyiv, has seen a resurgence of daytime aerial attacks hitting civilian and diplomatic areas.",
-            "summary": "Several Ukrainian cities, including Kyiv and Zaporizhzhia, have suffered new Russian attacks involving guided aerial bombs and drones. In the capital, a shopping center and an opera house were hit, resulting in at least four deaths and numerous injuries according to local authorities, while other tolls report ten deaths. Diplomatic buildings, notably the embassies of Germany and the United Kingdom, also sustained damage during these raids. Faced with this situation, Germany summoned the Russian ambassador, and defense ministers are sounding the alarm over the risk of escalation and the conflict spreading beyond Ukraine's borders.",
-            "plain": "Russia carried out new massive daytime strikes on Kyiv and other cities, leaving several dead and damaging civil buildings as well as European embassies. These attacks raise fears among Western countries of an worsening and widening conflict.",
+            "title": "Overhaul of Arctic Defense Strategy in Response to Russian and Chinese Threats",
+            "context": "Ice melting and geopolitical rivalries are making the Arctic a priority zone for the security of Western countries.",
+            "summary": "The Pentagon and NATO bodies are studying a new defense strategy for the Arctic that pushes allied countries, notably Canada and the United Kingdom, to significantly increase their military and security spending in the region. Leaks of draft strategic documents indicate that Washington is criticizing certain partners for not investing enough in northern surveillance, against a backdrop of increasing military activities conducted by Russia and China in these polar zones.",
+            "plain": "The United States is preparing a new military strategy for the Arctic and is pressuring allies like Canada and the United Kingdom to increase their defense budgets in this region. The objective is to counter the increased presence of Russia and China.",
             "stakes": [
-              "What will be the impact of these daytime strikes on Ukrainian air defense?",
-              "How will NATO allies react to the damage suffered by diplomatic missions?",
-              "Will the risk of the conflict extending outside Ukraine alter Western military aid?"
+              "Will Canada and its allies agree to increase their military investments in the Arctic according to U.S. demands?",
+              "What will be the impact of this increased militarization on the environmental and geopolitical stability of the Far North?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Intensificación de los ataques rusos contra Kiev y las infraestructuras ucranianas",
-            "context": "Desde la invasión de Ucrania por parte de Rusia, los bombardeos rusos atacan regularmente el territorio ucraniano. La capital, Kiev, ha experimentado un recrudecimiento de los ataques aéreos diurnos, que han alcanzado zonas civiles y diplomáticas.",
-            "summary": "Varias ciudades ucranianas, entre ellas Kiev y Zaporiyia, han sufrido nuevos ataques rusos con bombas aéreas guiadas y drones. En la capital, un centro comercial y una ópera fueron alcanzados, causando al menos cuatro muertos y numerosos heridos según las autoridades locales, mientras que otros balances señalan diez fallecidos. Edificios diplomáticos, en particular las embajadas de Alemania y el Reino Unido, también sufrieron daños durante estas redadas. Ante esta situación, Alemania convocó al embajador ruso, y los ministros de Defensa alertan sobre el riesgo de una escalada y de la expansión del conflicto fuera de las fronteras ucranianas.",
-            "plain": "Rusia ha llevado a cabo nuevos ataques masivos a plena luz del día contra Kiev y otras ciudades, causando varios muertos y dañando edificios civiles y embajadas europeas. Estos ataques hacen temer a los países occidentales una agudización y una ampliación del conflicto.",
+            "title": "Revisión de la estrategia de defensa del Ártico frente a las amenazas rusas y chinas",
+            "context": "El derretimiento del hielo y las rivalidades geopolíticas convierten al Ártico en una zona prioritaria para la seguridad de los países occidentales.",
+            "summary": "El Pentágono y los organismos de la OTAN estudian una nueva estrategia de defensa para el Ártico que insta a los países aliados, especialmente a Canadá y al Reino Unido, a aumentar significativamente su gasto militar y de seguridad en la región. Las filtraciones de borradores de documentos estratégicos indican que Washington reprocha a ciertos socios no invertir lo suficiente en la vigilancia del norte, en un contexto de creciente actividad militar llevada a cabo por Rusia y China en estas zonas polares.",
+            "plain": "Estados Unidos prepara una nueva estrategia militar para el Ártico y presiona a sus aliados, como Canadá y el Reino Unido, para que aumenten sus presupuestos de defensa en esta región. El objetivo es hacer frente a la mayor presencia de Rusia y China.",
             "stakes": [
-              "¿Cuál será el impacto de estos ataques diurnos en la defensa antiaérea ucraniana?",
-              "¿Cómo reaccionarán los aliados de la OTAN ante los daños sufridos por las representaciones diplomáticas?",
-              "¿Modificará la ayuda militar occidental el riesgo de que el conflicto se extienda fuera de Ucrania?"
+              "¿Aceptarán Canadá y sus aliados incrementar sus inversiones militares en el Ártico según las exigencias estadounidenses?",
+              "¿Cuál será el impacto de esta mayor militarización en la estabilidad medioambiental y geopolítica del Extremo Norte?"
             ],
             "chart": null
           }
@@ -640,174 +1265,174 @@
       }
     ]
   },
-  "storiesAt": "2026-12-03T12:03:41.806Z",
-  "inputHash": "8e47f10b411b8b9ec82d1c3d5c0f080f0cf4135e",
-  "synthStatus": "ok",
+  "storiesAt": "2026-12-03T17:32:14.197Z",
+  "inputHash": null,
+  "synthStatus": "partielle",
   "news": {
     "france": [
       {
-        "id": "a8fd655c4ca",
-        "title": "« Nous reviendrons très vite » : après des semaines de polémique, le banquet du Canon français n’aura finalement pas lieu à La Roche-sur-Yon",
-        "link": "https://www.ouest-france.fr/pays-de-la-loire/la-roche-sur-yon-85000/nous-reviendrons-tres-vite-apres-des-semaines-de-polemique-le-banquet-du-canon-francais-naura-finalement-pas-lieu-a-la-roche-sur-yon-707cd4fe-ee44-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "Ce banquet qui devait accueillir plus d’un millier de personnes au parc des expos de La Roche-sur-Yon n’aura pas lieu. Pendant plusieurs semaines, sa tenue le 12 décembre 2026 a créé une division entre les « anti » et les « pro », une contre-manifestation est même programmée. Un mail des organisateu",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyY2Q1YzI4NjY5ZjQxNzQ3ZDRhNDA2ODVjNjliOThkYzQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=eecbf38d5bed2d37c4d620fa1a7db52715bde9cd242765af42638aa92b8a0962",
-        "publishedAt": "2026-12-03T11:51:37.000Z",
-        "source": "Ouest-France",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "abfec74df6e",
-        "title": "«Y a pas de fafs en Bretagne !» : Médine s'en prend au Canon français avant le banquet de Vannes",
-        "link": "https://www.lejdd.fr/Societe/y-a-pas-de-fafs-en-bretagne-medine-sen-prend-au-canon-francais-avant-le-banquet-de-vannes-190344",
-        "summary": "Le rappeur a vivement critiqué le Canon français à quelques jours du banquet organisé à Vannes. Une prise de position qui intervient après les violences de Biarritz et les appels à la mobilisation du député LFI Thomas Portes contre les prochains rendez-vous de l'entreprise.",
-        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/03/11/sipa_01124103_000027.jpg?VersionId=3o34_eHVl8XlLwaHuB0QdAsTTkCdNUlN",
-        "publishedAt": "2026-12-03T11:44:02.000Z",
-        "source": "Le JDD",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "a3c19a12fbc",
-        "title": "La maison d’édition Flammarion suspend la sortie du prochain livre de Michel Houellebecq",
-        "link": "https://www.liberation.fr/culture/livres/la-maison-dedition-flammarion-suspend-la-sortie-du-prochain-livre-de-michel-houellebecq-20261203_KL6LUSALVFHLRFB2JO55SBN5SQ/",
-        "summary": "Révélée ce jeudi 3 décembre par «Mediapart», cette décision survient alors que l’écrivain de 70 ans est visé par une plainte pour complicité de viol en réunion et agressions sexuelles sur le tournage du film «Thalasso», aux côtés de Gérard Depardieu.",
-        "image": null,
-        "publishedAt": "2026-12-03T11:43:19.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "a581ef20ed8",
-        "title": "Présidentielle 2027 : les sociétés de Teddy Riner condamnées pour impayés à hauteur de 100 000 euros",
-        "link": "https://www.liberation.fr/politique/elections/presidentielle-2027-les-societes-de-teddy-riner-condamnees-pour-impayes-a-hauteur-de-100-000-euros-20261203_PAAEEI2RFBGAJHHFTRDIC6OQ4M/",
-        "summary": "Selon un article publié ce jeudi 3 décembre de la cellule investigation de Radio France, l’une des entreprises du judoka ainsi que sa holding ont été condamnées à plusieurs reprises ces dernières années.",
-        "image": null,
-        "publishedAt": "2026-12-03T11:42:32.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "acc5ea6a296",
-        "title": "Congé climatique : écrivons une nouvelle page du progrès social",
-        "link": "https://www.humanite.fr/en-debat/assemblee-nationale/conge-climatique-ecrivons-une-nouvelle-page-du-progres-social",
-        "summary": "Jeudi 3 décembre, à l’Assemblée nationale, le groupe écologiste et social défendra une proposition de loi visant à la création d’un congé climatique. Il s’agit de permettre à chaque salarié de bénéficier de jusqu’à cinq jours de congé indemnisés par an en cas d’aléa climatique extrême. Les signatair",
-        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/Vignette_2024_tribune_97bbf4.webp?w=1023",
-        "publishedAt": "2026-12-03T11:38:00.000Z",
-        "source": "L'Humanité",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -2
-      },
-      {
-        "id": "a05c2563787",
-        "title": "Guerre au Moyen-Orient : « jusqu’à 500 soldats » déployés à Gaza ; attaque houthiste à Riyad",
-        "link": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-278-moyen-orient-bilan-resume-aujourdhui-20261203",
-        "summary": "La Force internationale de stabilisation compte déployer « jusqu’à 500 soldats » dans le territoire palestinien au cours des deux prochains mois. Les débris d’un missile houthiste ont touché un immeuble de bureaux à Riyad. Retrouvez l’actualité de la guerre au Moyen-Orient du jeudi 3 décembre.",
-        "image": "https://i.la-croix.com/x/2026/12/03/2604427-des-personnes-marchent-le-long-de-decombres-de-ten.jpg",
-        "publishedAt": "2026-12-03T11:36:45.000Z",
-        "source": "La Croix",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0.5
-      },
-      {
-        "id": "a0a6ddc6248",
-        "title": "Étienne Daho au Figaro : « Je remets tout sur la table à chaque fois »",
-        "link": "https://www.lefigaro.fr/musique/etienne-daho-au-figaro-je-remets-tout-sur-la-table-a-chaque-fois-20261203",
-        "summary": "ENTRETIEN - À 70 ans, le chanteur sort Eden Daho symphonique, un nouvel album live, et sera en tournée en 2027 avec des concerts qui reprendront deux albums clés de sa discographie.",
-        "image": "https://i.f1g.fr/media/cms/2525x1420_crop/2026/12/03/4f7cccb50d214d81d5437057eb3f08330f73d28c1dd6df0b3195036e62dbf928.jpg",
-        "publishedAt": "2026-12-03T11:30:00.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "a2c90b99db8",
-        "title": "EN DIRECT, guerre en Ukraine : la Russie a de nouveau attaqué des villes et des sites énergétiques, ainsi qu’un centre commercial à Kiev, où 4 personnes ont été tuées",
-        "link": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-la-russie-a-de-nouveau-attaque-des-villes-et-des-sites-energetiques-ainsi-qu-un-centre-commercial-a-kiev-ou-4-personnes-ont-ete-tuees_6816226_3210.html",
-        "summary": "Le premier ministre ukrainien, Serhi Koretsky, a annoncé que des bombardements russes à l’aide de bombes aériennes guidées avaient touché Zaporijia, des ponts enjambant le Dniepr, et la ville de Kharkiv. Au total, au moins cinq personnes ont été tuées et 11 autres, blessées.",
-        "image": "https://img.lemde.fr/2026/12/03/473/0/5684/2842/644/322/60/0/fde1fb1_ftp-1-dpvlps4agtjl-2026-12-03t082701z-188557583-rc270pa67rwr-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG",
-        "publishedAt": "2026-12-03T11:26:22.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "a30b281dec4",
-        "title": "Jean-Philippe Tanguy comparé à un rat : France Inter rappelée à l’ordre par l’Arcom",
-        "link": "https://www.lemonde.fr/actualite-medias/article/2026/12/03/jean-philippe-tanguy-compare-a-un-rat-france-inter-rappelee-a-l-ordre-par-l-arcom_6817868_3236.html",
-        "summary": "Dans l’émission Zoom Zoom Zen, à la fin du mois d’août, l’humoriste Ameziane s’était moqué de la volonté du député de sanctionner par des amendes le port du voile islamique, avant de lancer : « Vous ne trouvez pas qu’il a la tête d’un rat qui se serait transformé en humain, mais dont la mutation aur",
-        "image": "https://img.lemde.fr/2026/12/03/136/0/3462/1731/644/322/60/0/f5f1da9_upload-1-k96qdh4ayuda-capture-d-e-cran-2026-12-03-a-11-35-35.png",
-        "publishedAt": "2026-12-03T11:24:34.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "a0be9eccb04",
-        "title": "Michel Bonnus, sénateur du Var et ancien candidat aux municipales à Toulon, est mort à 61 ans",
-        "link": "https://www.lefigaro.fr/marseille/le-senateur-du-var-et-ancien-candidat-aux-municipales-a-toulon-michel-bonnus-est-mort-a-61-ans-20261203",
-        "summary": "Le sénateur LR qui s’était présenté aux dernières élections municipales à Toulon se battait depuis de longues années contre un cancer. Il est décédé à l’âge de 61 ans.",
-        "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/03/41393f75e46d833a1d853b0eade28cced7705bea11b872c9e319b729df7a7356.jpg",
-        "publishedAt": "2026-12-03T11:21:11.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "a99a754b89f",
-        "title": "Soumission chimique : le procès en appel de l’ex-sénateur Joël Guerriau se tiendra les 7 et 8 juin à Paris",
-        "link": "https://www.franceinfo.fr/faits-divers/soumission-chimique-le-proces-en-appel-de-l-ex-senateur-joel-guerriau-se-tiendra-les-7-et-8-juin-a-paris_8312433.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "L'ancien élu de 68 ans a été condamné en première instance à quatre ans de prison, dont 18 mois ferme, pour avoir drogué la députée Sandrine Josso.",
-        "image": "https://www.franceinfo.fr/pictures/wgJjlQs0ICUtO7tp6jrtgUf1DqY/0x53:1024x629/432x243/filters:format(jpg)/2026/01/27/000-93zp8y8-6978fa7f8d216500154439.jpg",
-        "publishedAt": "2026-12-03T11:03:05.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "adba51973a1",
-        "title": "\"Le redressement est obligatoire, mais ce n’est qu’une étape\" : le regard de l’économiste suisse Sergio Rossi sur la règle d’or budgétaire",
-        "link": "https://www.lexpress.fr/economie/politique-economique/le-redressement-est-obligatoire-mais-ce-nest-quune-etape-le-regard-de-leconomiste-suisse-sergio-3NJXF6LBG5EIXNKG6FV5LHHJOQ/",
+        "id": "a7de80e5208",
+        "title": "Ni tout à fait la même, ni tout à fait une autre : Marine Le Pen, les secrets d’une stratégie présidentielle",
+        "link": "https://www.lexpress.fr/politique/ni-tout-a-fait-la-meme-ni-tout-a-fait-une-autre-marine-le-pen-les-secrets-dune-strategie-BD5QST66JZBUTHBWTE5OCCXNLQ/",
         "summary": "",
-        "image": "https://www.lexpress.fr/resizer/v2/NJR2IP3XVFHPJLYJHT3TIS2UTU.jpg?auth=1d7a533dfd8383b14de8ec6ec4f171a908cc0180f6b0f1996672423594eae8fd&smart=true&width=3840&height=2560",
-        "publishedAt": "2026-12-03T11:00:00.000Z",
+        "image": "https://www.lexpress.fr/resizer/v2/5V7PQOBGGRCMPC4JZG3ENCVF4Q.jpg?auth=7e40afec49bd908a50040e034f4e9f9c1e4d4df34aa31f8e72bb382091a51f8e&smart=true&width=5472&height=3648",
+        "publishedAt": "2026-12-03T17:23:23.000Z",
         "source": "L'Express",
         "lang": "fr",
         "country": "FR",
         "lean": 1
       },
       {
-        "id": "a69f1544618",
-        "title": "« J’appelle les enfants à convaincre leurs parents » : Mathilde Panot pousse les militants LFI à politiser le repas de Noël, la classe politique s’insurge",
-        "link": "https://www.valeursactuelles.com/politique/jappelle-les-enfants-a-convaincre-leurs-parents-mathilde-panot-pousse-les-militants-lfi-a-politiser-le-repas-de-noel-la-classe-politique-sinsurge",
-        "summary": "Si vous n’avez pas encore d’idée de plat de résistance pour Noël, la députée LFI Mathilde Panot s’en occupe, quitte à gaver la moitié de la famille. La France Insoumise... L’article « J&rsquo;appelle les enfants à convaincre leurs parents » : Mathilde Panot pousse les militants LFI à politiser le re",
+        "id": "a02df7de807",
+        "title": "Ancien entraîneur de l’Olympique Lyonnais, Paulo Fonseca déjà au bord de l’éviction avec le Sporting Portugal",
+        "link": "https://www.ouest-france.fr/sport/football/portugal/sporting-lisbonne/ancien-entraineur-de-lolympique-lyonnais-paulo-fonseca-deja-au-bord-de-leviction-avec-le-sporting-portugal-dbf2a2e6-ef38-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Arrivé sur le banc du Sporting Portugal début novembre, l’ancien entraîneur de l’OL Paulo Fonseca connaît des débuts mitigés. Et son discours, après le revers subit à Porto, dimanche dernier (2-0), n’a pas aidé. Ce jeudi 3 décembre, le Portugais a tenté d’éteindre les braises.",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOWU1NGIwYzUwZDU4YzE5MDIxNzIyNmFiYzkzNmMyOTE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=4943fc127a2a1535217c81ef1f935d477abc2e7c868cf6aa36ecd27cd4494fca",
+        "publishedAt": "2026-12-03T17:17:15.000Z",
+        "source": "Ouest-France",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a642cc4a161",
+        "title": "Adieu le problème des cadeaux de Noël : cette édition illustrée d’Harry Potter met tous les fans d’accord",
+        "link": "https://www.lefigaro.fr/bons-plans/culture/adieu-le-probleme-des-cadeaux-de-noel-cette-edition-illustree-d-harry-potter-met-tous-les-fans-d-accord-20261203",
+        "summary": "Plus besoin de chercher longtemps l’idée cadeau qui plaira à tout le monde : ce livre Harry Potter à l’école des sorciers, signé MinaLima, convient aux fans de tous âges. Ses illustrations interactives font redécouvrir la saga autrement.",
+        "image": "https://i.f1g.fr/media/cms/1200x800_crop/2026/12/01/b21d68dd0f4fdad8124b4c927418642e4564ba8eea533862ec931465f92cdaca.jpg",
+        "publishedAt": "2026-12-03T17:16:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "afe2e9c6f4d",
+        "title": "« Une insulte » : invité par Matignon, le RN sera présent à l’hommage national aux victimes de l’attentat de Trappes",
+        "link": "https://www.humanite.fr/politique/attentat-raciste-de-trappes/une-insulte-invite-par-matignon-le-rn-sera-present-a-lhommage-national-aux-victimes-de-lattentat-de-trappes",
+        "summary": "Le 23&nbsp;octobre, à Trappes et La Verrière, Kévin Tessier, sympathisant du RN, a tué Pengo Bossio Wangi et blessé sept autres personnes, dont plusieurs d’origine africaine ou maghrébine. Malgré sa responsabilité dans cet attentat raciste, le parti de Marine Le Pen sera présent vendredi 4&nbsp;déce",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/trappes7_HD1Fran.jpg?w=1200",
+        "publishedAt": "2026-12-03T17:15:31.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "a2962652523",
+        "title": "DIRECT. Présidentielle 2027 : Lisnard lance sa « nouvelle étape » ; l’appel de LFI aux jeunes",
+        "link": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+        "summary": "David Lisnard a lancé une « nouvelle étape » de sa campagne axée sur le terrain et un « gros travail d’explication » sur son programme. Sondages, déclarations… Suivez l’actualité politique de ce jeudi 3 décembre 2026.",
+        "image": "https://i.la-croix.com/x/2026/12/03/2603605-david-lisnard-candidat-nouvelle-energie-a-l-electi.jpg",
+        "publishedAt": "2026-12-03T17:15:22.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "a27e99e67d7",
+        "title": "Attentat de Trappes : l’hommage national prévu vendredi aux Invalides divise les familles des victimes",
+        "link": "https://www.lefigaro.fr/actualite-france/attentat-de-trappes-l-hommage-national-prevu-vendredi-aux-invalides-divise-les-familles-des-victimes-20261203",
+        "summary": "Plusieurs blessés lors de l’attaque du 23 octobre ont indiqué qu’ils ne se rendraient pas à la cérémonie, présidée par le premier ministre Sébastien Lecornu, sur fond de critiques sur la gestion du drame par l’exécutif et de présence du RN.",
+        "image": "https://i.f1g.fr/media/cms/2996x1685_crop/2026/12/03/1685efbd04ac6038ba13d7dcd47161db1f1088c1a6c830f7c5773cf1f551a989.jpg",
+        "publishedAt": "2026-12-03T17:12:13.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a8887de1cd0",
+        "title": "Attaques chimiques en Syrie : un ex-général du régime Assad mis en examen en France pour complicité de crimes contre l’humanité",
+        "link": "https://www.liberation.fr/international/moyen-orient/un-ancien-haut-grade-syrien-du-regime-assad-arrete-au-liban-a-la-demande-de-la-france-20261130_T63J3EYINNCRPHN37SMDGU74TA/",
+        "summary": "Bassam al-Hassan, visé par un mandat international émis par la France pour son implication présumée dans des attaques chimiques meurtrières, avait été arrêté au Liban la semaine dernière.",
         "image": null,
-        "publishedAt": "2026-12-03T10:56:41.000Z",
+        "publishedAt": "2026-12-03T17:01:13.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "abda762d557",
+        "title": "Frappés, jetés au sol, privés de nourriture : le calvaire des veaux transportés de l’Irlande à Cherbourg",
+        "link": "https://www.liberation.fr/environnement/animaux/frappes-jetes-au-sol-prives-de-nourriture-le-calvaire-des-veaux-transportes-de-lirlande-a-cherbourg-20261203_UANO7YADYVCZDHB625POG4FAW4/",
+        "summary": "Entre mai et juillet 2026, l’ONG Welfarm a enquêté sur les conditions de transports par ferry de jeunes veaux non sevrés irlandais exportés vers le continent européen. Des vidéos exclusives, dévoilées par «Libération» et «Reporterre», mettent au jour des manquements systématiques à la réglementation",
+        "image": null,
+        "publishedAt": "2026-12-03T17:00:00.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a019488b507",
+        "title": "Loi logement : la colère noire des patrons et des propriétaires",
+        "link": "https://www.valeursactuelles.com/clubvaleurs/immobilier/loi-logement-la-colere-noire-des-patrons-et-des-proprietaires",
+        "summary": "« C’est un vote lunaire, qui illustre la tambouille politique autour d’une mesure dont tout le monde se fiche et qui aboutit à l’échec d’une loi indispensable pour sortir de... L’article Loi logement : la colère noire des patrons et des propriétaires est apparu en premier sur Valeurs actuelles .",
+        "image": null,
+        "publishedAt": "2026-12-03T16:59:14.000Z",
         "source": "Valeurs actuelles",
         "lang": "fr",
         "country": "FR",
         "lean": 2
       },
       {
-        "id": "a1087c1cf55",
-        "title": "REPORTAGE. \"On voudrait un changement radical\" : en Guadeloupe, Jordan Bardella accueilli par les militants RN au premier jour d'une discrète visite",
-        "link": "https://www.franceinfo.fr/politique/jordan-bardella/on-voudrait-un-changement-radical-en-guadeloupe-jordan-bardella-accueilli-par-les-militants-rn-mais-chahute-par-des-opposants_8312475.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Le président du Rassemblement national est arrivé mercredi soir en Guadeloupe, où il a pris la parole devant des militants locaux. Des opposants étaient aussi devant son hôtel pour dénoncer sa venue.",
-        "image": "https://www.franceinfo.fr/pictures/OlpSCqNWLPRIQ1GiAgZDZe-BL0Q/0x402:7728x4749/432x243/filters:format(jpg)/2026/12/03/6b11474ed0b59996019078.jpg",
-        "publishedAt": "2026-12-03T10:42:08.000Z",
+        "id": "a973e45e434",
+        "title": "EN DIRECT, guerre en Ukraine : la Russie convoque les ambassadeurs français et britannique",
+        "link": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-la-russie-convoque-les-ambassadeurs-francais-et-britannique_6816226_3210.html",
+        "summary": "Le porte-parole du Kremlin et le ministère de la défense russe ont affirmé jeudi que plusieurs pays européens préparaient l’annexion de l’exclave russe de Kaliningrad. Ces accusations font écho à une prétendue transcription d’un entretien téléphonique entre Emmanuel Macron et le premier ministre bri",
+        "image": "https://img.lemde.fr/2026/11/10/277/0/5144/2572/644/322/60/0/f38bc97_ftp-1-4xxgytwb3z12-2026-11-10t120907z-881546033-rc2zkoaj3f7e-rtrmadp-3-russia-csto.JPG",
+        "publishedAt": "2026-12-03T16:56:44.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a22ec9d5ecb",
+        "title": "287 millions d'euros : la facture de la présidentielle 2027 s'envole",
+        "link": "https://www.lejdd.fr/politique/287-millions-deuros-la-facture-de-la-presidentielle-2027-senvole-190383",
+        "summary": "Le ministère de l’Intérieur prévoit de consacrer 286,94 millions d’euros à l’organisation de l’élection présidentielle de 2027, soit une hausse de 21 % par rapport à 2022.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/03/17/sipa_01260386_000018.jpg?VersionId=FjmrCoSennARL9ihnHp7nd44SdhG8.2x",
+        "publishedAt": "2026-12-03T16:52:59.000Z",
+        "source": "Le JDD",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a5463f9870e",
+        "title": "Héritées du Moyen Âge, les rissoles, petits chaussons dorés des montagnes, font toujours fondre en Haute-Savoie",
+        "link": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/heritees-du-moyen-age-les-rissoles-petits-chaussons-dores-des-montagnes-font-toujours-fondre-en-haute-savoie_8313018.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Le \"13 heures\" découverte continue de vous livrer les secrets de recettes de nos terroirs. Ce jeudi, direction la Haute-Savoie, dans un village bien connu pour ses petits chaussons de pâte feuilletée : les rissoles savoyardes, dont l'origine remonte au XIIIe siècle.",
+        "image": "https://www.franceinfo.fr/pictures/8ijv7unTI7yO2dgwXqShCC7tAqs/44x0:1259x683/432x243/filters:format(jpg)/2026/12/03/6b119ca856935183059303.jpg",
+        "publishedAt": "2026-12-03T16:45:53.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a4229c52d97",
+        "title": "Quand Sarah Knafo, numéro deux de Reconquête !, éclipse Eric Zemmour, son compagnon et candidat à la présidentielle",
+        "link": "https://www.lemonde.fr/politique/article/2026/12/03/quand-sarah-knafo-numero-deux-de-reconquete-eclipse-eric-zemmour-son-compagnon-et-candidat-a-la-presidentielle_6817919_823448.html",
+        "summary": "L’eurodéputée Sarah Knafo draine les foules et séduit la droite de David Lisnard, tandis qu’Eric Zemmour – dans la course à l’élection présidentielle de 2027, mais lâché par le groupe Bolloré – ne décolle pas dans les sondages. Jusqu’à quand le couple d’extrême droite pourra-t-il continuer à se part",
+        "image": "https://img.lemde.fr/2026/09/13/592/0/3667/1833/644/322/60/0/a4120cd_upload-1-g0uwtqg4kvbp-ad056-zemmour-knafo-dsc06265.jpg",
+        "publishedAt": "2026-12-03T16:45:04.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a553ffb4106",
+        "title": "Le Mucem de Marseille reporte son conseil d'administration et s'enfonce dans la crise",
+        "link": "https://www.franceinfo.fr/culture/arts-expos/mucem/le-mucem-de-marseille-reporte-son-conseil-d-administration-et-s-enfonce-dans-la-crise_8312895.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Plusieurs administrateurs avaient annoncé suspendre leur participation depuis le retour contesté du président du musée, Pierre-Olivier Costa, qui demande à la ministre de la Culture de sortir de son silence.",
+        "image": "https://www.franceinfo.fr/pictures/EqRVpFnmyWxiX69PJIsROgaljy0/0x0:3819x2148/432x243/filters:format(jpg)/2026/12/03/6b119642edee0820140327.jpg",
+        "publishedAt": "2026-12-03T16:41:27.000Z",
         "source": "franceinfo",
         "lang": "fr",
         "country": "FR",
@@ -816,84 +1441,84 @@
     ],
     "monde": [
       {
-        "id": "a31256983c6",
-        "title": "Bremer Klinikum: Ein Toter und Verletzte bei Brand",
-        "link": "https://www.tagesschau.de/inland/regional/niedersachsen/nach-brand-in-krankenhaus-in-bremen-toter-wird-obduziert,bremen-576.html",
-        "summary": "In einem Bremer Klinikum hat es am Abend einen Brand gegeben. Dabei ist ein Patient ums Leben gekommen. Sieben Personen wurden verletzt. Ein Zimmer stand laut Feuerwehr in Flammen. Wodurch der Brand ausgelöst wurde, ist noch unklar.",
-        "image": "https://images.tagesschau.de/image/e57a9f62-2528-4f5b-a707-3fd0b7d043ae/AAABojtXFsk/AAABnSSvrFg/16x9-big/klinikum-bremen-100.jpg?width=1920",
-        "publishedAt": "2026-12-03T11:47:54.000Z",
-        "source": "Tagesschau",
-        "lang": "de",
-        "country": "DE",
-        "lean": 0
-      },
-      {
-        "id": "a593d597f17",
-        "title": "Russia’s Kyiv attacks ‘have potential to escalate’, Germany’s defence minister warns – Europe live",
-        "link": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates",
-        "summary": "Comments from Boris Pistorius come after the Kyiv embassies of both Germany and UK were damaged by Russian attacks Elsewhere, the leaders of Spain’s People’s party and Vox met last night to kickstart discussions on forming a new government after last weekend’s electoral win over the Socialist prime ",
-        "image": "https://i.guim.co.uk/img/media/0bcd5cd548bea22ef3c185b422e461113ccde41c/867_0_5001_4000/master/5001.jpg?width=140&quality=85&auto=format&fit=max&s=b37154f6ebc989c5d0b7815be4a0a5d4",
-        "publishedAt": "2026-12-03T11:36:32.000Z",
+        "id": "a56072bc008",
+        "title": "Trump’s CDC director blames lawsuit for faulty tool to look up vaccines in the US",
+        "link": "https://www.theguardian.com/us-news/2026/dec/03/cdc-vaccines-tool",
+        "summary": "The agency’s leader faces questions on the widening measles outbreak and loss of US measles elimination status An online tool to look up vaccines hasn’t worked since mid-2025 – but Erica Schwartz, director of the US Centers for Disease Control and Prevention (CDC), this week blamed a lawsuit allegin",
+        "image": "https://i.guim.co.uk/img/media/6e3bd579ed1ced877466f5f2679c68d1cb2e2750/374_0_3666_2932/master/3666.jpg?width=140&quality=85&auto=format&fit=max&s=a3eefaf4c18762da09aae3309102192e",
+        "publishedAt": "2026-12-03T17:23:24.000Z",
         "source": "The Guardian",
         "lang": "en",
         "country": "GB",
         "lean": -1.5
       },
       {
-        "id": "aaeca3f27ce",
-        "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
-        "link": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss",
-        "summary": "The nine justices are hearing arguments about whether bans on rifles like the AR-15s, which have been used in recent mass shootings, are constitutional.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb6d/live/f2740e40-ee81-11f1-a647-5d854ff6b6ff.jpg",
-        "publishedAt": "2026-12-03T11:04:20.000Z",
+        "id": "a26351c1c64",
+        "title": "Marktbericht: DAX-Erholung gerät ins Stocken",
+        "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-178.html",
+        "summary": "Mit Blick auf den Kursrutsch beim Bitcoin und weiter steigende Zinsen haben sich die Anlegerinnen und Anleger heute zurückgehalten. Der DAX hat seine Erholung unterbrochen und kaum verändert geschlossen.",
+        "image": "https://images.tagesschau.de/image/6c27bbdd-9480-4b9a-82b9-1f3c2346ad51/AAABnObPiLk/AAABnSSvrFg/16x9-big/boerse-496.jpg?width=1920",
+        "publishedAt": "2026-12-03T17:19:18.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a0a59e3f2e7",
+        "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
+        "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+        "summary": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dadc/live/09f11720-ef3b-11f1-a094-5fdc692f3e33.jpg",
+        "publishedAt": "2026-12-03T17:17:29.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
         "lean": 0
       },
       {
-        "id": "a85efab4322",
-        "title": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
-        "link": "https://www.dw.com/en/can-a-spacex-tesla-merger-help-elon-musk-achieve-the-impossible/a-79937088?maca=en-rss-en-world-4025-rdf",
-        "summary": "A plan to merge SpaceX and Tesla is reportedly moving toward a potential year-end deadline. Any deal is set to face fierce shareholder opposition and regulatory hurdles — and not just in the US.",
+        "id": "a7dac2d359b",
+        "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+        "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+        "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+        "publishedAt": "2026-12-03T16:49:43.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a51bca7ecfe",
+        "title": "What is behind Iran chemical weapons warning?",
+        "link": "https://www.dw.com/en/what-is-behind-iran-chemical-weapons-warning/a-80130691?maca=en-rss-en-world-4025-rdf",
+        "summary": "As Netanyahu ally Israel Katz warns of a new chemical weapons threat from Iran, experts tell DW the allegations deserve scrutiny but do not yet prove an imminent danger.",
         "image": null,
-        "publishedAt": "2026-12-03T10:49:00.000Z",
+        "publishedAt": "2026-12-03T15:26:00.000Z",
         "source": "Deutsche Welle",
         "lang": "en",
         "country": "DE",
         "lean": 0
       },
       {
-        "id": "ab573fa8c88",
-        "title": "Norway ousts Nobel Peace Prize chair in rare move",
-        "link": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss",
-        "summary": "Defenders of the Nobel Peace Prize believe Jørgen Watne Frydnes's departure could call into question the committee's independence.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14fa/live/671f4810-eee9-11f1-99a1-253766e7ad8b.jpg",
-        "publishedAt": "2026-12-03T10:37:57.000Z",
-        "source": "BBC News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0
-      },
-      {
-        "id": "a8f45ba8f5e",
-        "title": "Telegraph Fantasy Football tips: Game Week 13",
-        "link": "https://www.telegraph.co.uk/fantasy-sports/fantasy-football/telegraph-fantasy-football-tips/",
-        "summary": "The experts at Fantasy Football Hub are back with their selection advice for GW13",
-        "image": "https://www.telegraph.co.uk/content/dam/football/2026/11/25/TELEMMGLPICT000513010611_17956495208740.jpeg",
-        "publishedAt": "2026-12-03T10:15:00.000Z",
+        "id": "a53424eab30",
+        "title": "When antibiotics fail, surviving a war wound is only the beginning",
+        "link": "https://www.telegraph.co.uk/global-health/science-and-disease/when-antibiotics-fail-surviving-war-wounds-is-the-beginning/",
+        "summary": "Antimicrobial resistance, or AMR, can turn a treatable infection into a life-threatening one – and conflict compounds the danger",
+        "image": "https://www.telegraph.co.uk/content/dam/global-health/2026/12/03/TELEMMGLPICT000513861177_17962979430460_trans_NvBQzQNjv4BqWzqn6SxBZnXSY6qer1QYHdkM9MM8VM3G1BxlGUO4L8Q.jpeg",
+        "publishedAt": "2026-12-03T12:05:22.000Z",
         "source": "The Telegraph",
         "lang": "en",
         "country": "GB",
         "lean": 1.5
       },
       {
-        "id": "a8d6a87a7a9",
-        "title": "Kim Jong Un visits historic shopping district and takes night cruise as China trip ends",
-        "link": "https://news.sky.com/story/kim-jong-un-visits-tianjins-historic-shopping-district-and-takes-night-cruise-as-china-trip-ends-13619446",
-        "summary": "Kim Jong Un has seen an historic shopping district and taken a night cruise as his state visit to China came to an end.",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-kim-jong-un-north-korea_7423070.jpg?20261203065135",
-        "publishedAt": "2026-12-03T09:17:00.000Z",
+        "id": "a89026a702b",
+        "title": "British charity runner in critical condition after traffic accident in Colombia",
+        "link": "https://news.sky.com/story/british-charity-runner-in-critical-condition-after-traffic-accident-in-colombia-13619533",
+        "summary": "A British endurance athlete running the length of South America to raise money for Motor Neurone Disease (MND) research is in a critical condition after a road collision in Colombia.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-endurance-mike-humphreys_7423269.png?20261203111158",
+        "publishedAt": "2026-12-03T10:54:00.000Z",
         "source": "Sky News",
         "lang": "en",
         "country": "GB",
@@ -1014,7 +1639,7 @@
       "name": "Sky News (GB)",
       "url": "https://feeds.skynews.com/feeds/rss/world.xml",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "Deutsche Welle (DE)",
@@ -1038,7 +1663,7 @@
       "name": "NPR (US)",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "The New York Times (US)",
@@ -1092,7 +1717,7 @@
       "name": "Daily Sabah (TR)",
       "url": "https://www.dailysabah.com/rssFeed/10",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "The Times of India (IN)",
