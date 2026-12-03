@@ -1,378 +1,62 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-02",
-  "generatedAt": "2026-12-02T13:24:53.708Z",
-  "status": "complète",
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T04:19:36.498Z",
+  "status": "partielle",
   "stories": {
     "france": [
       {
-        "id": "s729366eb56",
-        "topic": "societe",
-        "title": "Colère des agriculteurs : l'autoroute A20 bloquée dans le Lot",
-        "context": "Les négociations commerciales ont débuté et les agriculteurs protestent contre la hausse des coûts de production, réclamant des prix rémunérateurs.",
-        "summary": "Une trentaine d'agriculteurs de la Coordination rurale ont bloqué l'autoroute A20 à hauteur de Montfaucon, dans le Lot, pour une durée indéterminée. Ils dénoncent des revenus jugés insuffisants face à l'augmentation de leurs charges. Cette mobilisation s'inscrit dans un contexte de tensions sur les prix et les marges du secteur agricole. Les manifestants affirment vouloir maintenir la pression pour obtenir des mesures concrètes.",
-        "plain": "Des agriculteurs bloquent l'autoroute A20 dans le Lot pour protester contre la hausse de leurs coûts et demander de meilleurs prix pour leurs produits.",
-        "chart": null,
-        "stakes": [
-          "Quelles suites seront données aux revendications sur les prix ?",
-          "L'action va-t-elle s'étendre à d'autres départements ?"
-        ],
-        "sources": [
-          {
-            "name": "franceinfo",
-            "title": "\"On demande juste des prix rémunérateurs\" : des agriculteurs bloquent l'autoroute A20 dans le Lot",
-            "link": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/on-demande-juste-des-prix-remunerateurs-des-agriculteurs-bloquent-l-autoroute-a20-dans-le-lot_8311068.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-02T13:05:46.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Libération",
-            "title": "«Nous ne crèverons pas en silence !» Des agriculteurs de la Coordination rurale bloquent l’autoroute A20 dans le Lot",
-            "link": "https://www.liberation.fr/environnement/agriculture/nous-ne-creverons-pas-en-silence-des-agriculteurs-de-la-coordination-rurale-bloquent-lautoroute-a20-dans-le-lot-20261202_YHLYDGGMAFBJRM5LFY4JQ5OPVY/",
-            "publishedAt": "2026-12-02T13:03:57.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Ouest-France",
-            "title": "Des agriculteurs bloquent l’autoroute A20 dans le Lot pour « une durée indéterminée »",
-            "link": "https://www.ouest-france.fr/economie/transports/autoroute/on-se-retrouve-a-vendre-a-perte-des-agriculteurs-bloquent-lautoroute-a20-dans-le-lot-pour-une-duree-indeterminee-247173f6-ee23-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-02T12:33:13.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://www.franceinfo.fr/pictures/0VIFC_vp1lrFOEtTg9tkpcxpxRk/0x10:1037x594/432x243/filters:format(jpg)/2026/12/02/6b10156f9a967233988043.jpg",
-          "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/on-demande-juste-des-prix-remunerateurs-des-agriculteurs-bloquent-l-autoroute-a20-dans-le-lot_8311068.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "Farmers' anger: the A20 highway blocked in the Lot department",
-            "context": "Commercial negotiations have begun and farmers are protesting against rising production costs, demanding remunerative prices.",
-            "summary": "About thirty farmers from the Rural Coordination union blocked the A20 highway near Montfaucon, in the Lot department, for an indefinite period. They denounce incomes they consider insufficient in the face of rising costs. This mobilization is taking place against a backdrop of tensions over prices and margins in the agricultural sector. The protesters claim they want to keep up the pressure to obtain concrete measures.",
-            "plain": "Farmers are blocking the A20 highway in the Lot department to protest against rising costs and demand better prices for their products.",
-            "stakes": [
-              "What follow-up will be given to the demands on prices?",
-              "Will the action spread to other departments?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Ira de los agricultores: la autopista A20 bloqueada en el departamento de Lot",
-            "context": "Las negociaciones comerciales han comenzado y los agricultores protestan contra el aumento de los costes de producción, exigiendo precios remuneradores.",
-            "summary": "Una treintena de agricultores de la Coordinación Rural bloquearon la autopista A20 a la altura de Montfaucon, en el departamento de Lot, por tiempo indefinido. Denuncian unos ingresos que consideran insuficientes frente al aumento de sus cargas. Esta movilización se produce en un contexto de tensiones sobre los precios y los márgenes del sector agrícola. Los manifestantes afirman que quieren mantener la presión para obtener medidas concretas.",
-            "plain": "Los agricultores bloquean la autopista A20 en Lot para protestar contra el aumento de sus costes y exigir mejores precios para sus productos.",
-            "stakes": [
-              "¿Qué seguimiento se dará a las reivindicaciones sobre los precios?",
-              "¿Se extenderá la acción a otros departamentos?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "secdb3bb745",
-        "topic": "politique",
-        "title": "Robert Ménard condamné à de l'inéligibilité pour un refus de mariage",
-        "context": "Le maire de Béziers a été condamné par la justice pour avoir refusé de célébrer le mariage d'un Algérien sous OQTF (obligation de quitter le territoire français).",
-        "summary": "Le maire de Béziers, Robert Ménard, a été condamné à 10 000 euros d'amende et un an d'inéligibilité pour avoir refusé de marier un ressortissant algérien en situation irrégulière. Cette décision suste de vives réactions politiques : la droite et l'extrême droite soutiennent l'édile. Gérard Larcher, président du Sénat, réclame une modification de la loi pour interdire les mariages lorsqu'un des conjoints est en séjour irrégulier. D'autres observateurs estiment que cette peine pourrait dissuader d'autres maires d'en faire de même.",
-        "plain": "Robert Ménard a été condamné à un an d'inéligibilité pour avoir refusé de marier un sans-papiers, ce qui provoque de forts remous politiques et des appels à changer la loi.",
-        "chart": null,
-        "stakes": [
-          "La loi française sera-t-elle modifiée pour interdire le mariage en cas d'OQTF ?",
-          "Quel impact cette condamnation aura-t-elle sur les pratiques d'autres maires ?"
-        ],
-        "sources": [
-          {
-            "name": "franceinfo",
-            "title": "Situation \"absurde\", \"défaillance de l’Etat\"… La droite et l'extrême droite au soutien de Robert Ménard, condamné pour avoir refusé de marier un Algérien sous OQTF",
-            "link": "https://www.franceinfo.fr/politique/robert-menard/situation-absurde-defaillance-de-l-etat-la-droite-et-l-extreme-droite-au-soutien-de-robert-menard-condamne-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf_8310660.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-02T10:20:20.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "franceinfo",
-            "title": "À suivre Loïc de la Mornais : le maire de Béziers, Robert Ménard, condamné à un an d'inéligibilité pour avoir refusé de célébrer un mariage",
-            "link": "https://www.franceinfo.fr/politique/robert-menard/a-suivre-loic-de-la-mornais-le-maire-de-beziers-robert-menard-condamne-a-un-an-d-ineligibilite-pour-avoir-refuse-de-celebrer-un-mariage_8310552.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-02T05:38:37.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "L'Humanité",
-            "title": "Robert Ménard condamné : “La peine d’inéligibilité va dissuader d’autres maires”",
-            "link": "https://www.humanite.fr/societe-2/extreme-droite/robert-menard-condamne-la-peine-dineligibilite-va-dissuader-dautres-maires",
-            "publishedAt": "2026-12-02T12:37:56.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://www.franceinfo.fr/pictures/pQEWIFoZsLRDvHO7HfgqxsFqKh4/0x0:6674x3754/432x243/filters:format(jpg)/2026/12/02/6b0fd01cab6a4193780052.jpg",
-          "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/politique/robert-menard/situation-absurde-defaillance-de-l-etat-la-droite-et-l-extreme-droite-au-soutien-de-robert-menard-condamne-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf_8310660.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "Robert Ménard sentenced to ineligibility for refusing a marriage",
-            "context": "The mayor of Béziers was convicted by the courts for refusing to officiate the marriage of an Algerian citizen under an OQTF (obligation to leave French territory).",
-            "summary": "The mayor of Béziers, Robert Ménard, was sentenced to a 10,000-euro fine and a one-year ban from holding public office for refusing to marry an Algerian national in an irregular situation. This decision has sparked strong political reactions: the right and far-right support the mayor. Gérard Larcher, President of the Senate, is demanding a law change to ban marriages when one of the spouses is staying irregularly. Other observers believe this penalty could deter other mayors from doing the same.",
-            "plain": "Robert Ménard was sentenced to a one-year ban on running for office for refusing to marry an undocumented migrant, sparking strong political turmoil and calls to change the law.",
-            "stakes": [
-              "Will French law be amended to ban marriage in the event of an OQTF?",
-              "What impact will this conviction have on the practices of other mayors?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Robert Ménard condenado a inhabilitación por negarse a celebrar un matrimonio",
-            "context": "El alcalde de Béziers fue condenado por la justicia por negarse a oficiar el matrimonio de un ciudadano argelino bajo una OQTF (obligación de abandonar el territorio francés).",
-            "summary": "El alcalde de Béziers, Robert Ménard, fue condenado a una multa de 10.000 euros y un año de inhabilitación por negarse a casar a un ciudadano argelino en situación irregular. Esta decisión ha suscitado vivas reacciones políticas: la derecha y la ultraderecha apoyan al edil. Gérard Larcher, presidente del Senado, reclama una modificación de la ley para prohibir los matrimonios cuando uno de los cónyuges se encuentra en estancia irregular. Otros observadores estiman que esta pena podría disuadir a otros alcaldes de hacer lo mismo.",
-            "plain": "Robert Ménard fue condenado a un año de inhabilitación por negarse a casar a un indocumentado, lo que provoca fuertes tensiones políticas y llamadas a cambiar la ley.",
-            "stakes": [
-              "¿Se modificará la ley francesa para prohibir el matrimonio en caso de OQTF?",
-              "¿Qué impacto tendrá esta condena en las prácticas de otros alcaldes?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "se5111d60df",
-        "topic": "politique",
-        "title": "Budget 2027 : Sébastien Lecornu envisage l'usage du 49.3",
-        "context": "Le Premier ministre mène des consultations avec les différentes forces politiques à l'Assemblée nationale pour tenter de dégager une majorité autour du budget.",
-        "summary": "Face à l'impasse sur le projet de budget pour 2027, le Premier ministre Sébastien Lecornu se dit prêt à passer en force en utilisant l'article 49.3 de la Constitution, au risque d'exposer son gouvernement à une motion de censure. Alors qu'il multiplie les réunions avec les responsables politiques, cette perspective tranche avec ses déclarations initiales. L'opposition s'indigne de cette méthode tandis que la pression monte à l'approche de l'élection présidentielle.",
-        "plain": "Le Premier ministre envisage d'utiliser le 49.3 pour faire passer le budget 2027, s'exposant à une censure de l'Assemblée nationale malgré ses promesses d'ouverture.",
-        "chart": null,
-        "stakes": [
-          "Le gouvernement sera-t-il censuré en cas d'utilisation du 49.3 ?",
-          "Quel sera l'impact de ce choix sur la fin du quinquennat ?"
-        ],
-        "sources": [
-          {
-            "name": "Ouest-France",
-            "title": "Budget 2027 : face à l’impasse, Sébastien Lecornu se dit désormais prêt à passer en force et risquer une censure avant la présidentielle",
-            "link": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-face-a-limpasse-sebastien-lecornu-se-dit-desormais-pret-a-utiliser-le-49-3-et-risquer-une-censure-avant-la-presidentielle-bfe51d9e-ee1c-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-02T12:28:07.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "L'Humanité",
-            "title": "Budget 2027 : Sébastien Lecornu se prépare à dégainer de nouveau le 49.3, quitte à s’exposer à une censure",
-            "link": "https://www.humanite.fr/politique/article-49-3/budget-2027-sebastien-lecornu-se-prepare-a-degainer-de-nouveau-le-49-3",
-            "publishedAt": "2026-12-02T12:40:22.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "L'Humanité",
-            "title": "Les « dingueries » de Lecornu",
-            "link": "https://www.humanite.fr/politique/avantages-fiscaux/les-dingueries-de-lecornu",
-            "publishedAt": "2026-12-02T12:28:28.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "The Straits Times",
-            "title": "French PM takes step towards passing budget without a vote",
-            "link": "https://www.straitstimes.com/world/europe/french-pm-takes-step-towards-passing-budget-without-a-vote",
-            "publishedAt": "2026-12-02T12:52:53.000Z",
-            "lang": "en",
-            "country": "SG"
-          }
-        ],
-        "image": {
-          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTg4NjVlNjU2OGY3YmY2ZTNiZmJhZTM4YjRjOWU4ZjA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=f980c93fb41d7de0f99b211ec83392f8b09abe2cccf52ba4f5c05d682946d044",
-          "credit": "Ouest-France",
-          "link": "https://www.ouest-france.fr/economie/budget-collectivites-etat/budget-2027-face-a-limpasse-sebastien-lecornu-se-dit-desormais-pret-a-utiliser-le-49-3-et-risquer-une-censure-avant-la-presidentielle-bfe51d9e-ee1c-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-        },
-        "i18n": {
-          "en": {
-            "title": "2027 Budget: Sébastien Lecornu considers using Article 49.3",
-            "context": "The Prime Minister is holding consultations with the various political forces in the National Assembly in an attempt to forge a majority around the budget.",
-            "summary": "Faced with the deadlock on the 2027 budget bill, Prime Minister Sébastien Lecornu says he is ready to force it through by using Article 49.3 of the Constitution, at the risk of exposing his government to a motion of censure. While he multiplies meetings with political leaders, this prospect contrasts with his initial statements. The opposition is outraged by this method while pressure mounts as the presidential election approaches.",
-            "plain": "The Prime Minister is considering using Article 49.3 to pass the 2027 budget, exposing himself to a censure motion by the National Assembly despite his promises of openness.",
-            "stakes": [
-              "Will the government be censured if Article 49.3 is used?",
-              "What will be the impact of this choice on the end of the presidential term?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Presupuesto 2027: Sébastien Lecornu contempla el uso del artículo 49.3",
-            "context": "El primer ministro mantiene consultas con las distintas fuerzas políticas de la Asamblea Nacional para intentar conseguir una mayoría en torno al presupuesto.",
-            "summary": "Ante el callejón sin salida del proyecto de presupuesto para 2027, el primer ministro Sébastien Lecornu se muestra dispuesto a aprobarlo por la fuerza utilizando el artículo 49.3 de la Constitución, a riesgo de exponer a su gobierno a una moción de censura. Mientras multiplica las reuniones con los líderes políticos, esta perspectiva contrasta con sus declaraciones iniciales. La oposición se indigna por este método mientras aumenta la presión de cara a las elecciones presidenciales.",
-            "plain": "El primer ministro contempla usar el 49.3 para aprobar el presupuesto de 2027, exponiéndose a una censura de la Asamblea Nacional a pesar de sus promesas de apertura.",
-            "stakes": [
-              "¿Será censurado el gobierno en caso de que se utilice el 49.3?",
-              "¿Cuál será el impacto de esta elección en el final del quinquenio?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sc83349c47c",
-        "topic": "environnement",
-        "title": "Énergie : RTE confirme le rôle central du nucléaire pour 2050",
-        "context": "Le gestionnaire du réseau de transport d'électricité actualise régulièrement ses études prospectives sur le mix énergétique français.",
-        "summary": "RTE (Réseau de transport d'électricité) a publié ses nouveaux scénarios de production d'électricité à l'horizon 2050, qui anticipent une forte hausse de la consommation liée à l'électrification des usages. La majorité des trajectoires confortent la relance du nucléaire, prévoyant la prolongation des réacteurs existants ainsi que la construction de nouveaux réacteurs de type EPR2. Ces conclusions rejoignent la stratégie gouvernementale, saluée par certains acteurs politiques.",
-        "plain": "Un rapport de RTE prévoit une forte hausse de la consommation d'électricité et confirme la nécessité de miser sur le nucléaire et de construire de nouveaux réacteurs d'ici 2050.",
-        "chart": null,
-        "stakes": [
-          "Les capacités industrielles permettront-elles de tenir le calendrier des nouveaux réacteurs ?",
-          "Comment la transition électrique sera-t-elle financée ?"
-        ],
-        "sources": [
-          {
-            "name": "Le Monde",
-            "title": "Les scénarios de RTE prévoient un boom de la consommation d’électricité en France et confortent la relance du nucléaire",
-            "link": "https://www.lemonde.fr/economie/article/2026/12/02/electricite-les-scenarios-de-rte-prevoient-un-boom-de-la-consommation-et-confortent-la-relance-du-nucleaire_6817521_3234.html",
-            "publishedAt": "2026-12-02T10:00:10.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Libération",
-            "title": "Electrification : RTE réaffirme le rôle central du nucléaire pour 2050… Macron ne peut qu’applaudir",
-            "link": "https://www.liberation.fr/economie/electrification-rte-reaffirme-le-role-central-du-nucleaire-pour-2050-macron-ne-peut-quapplaudir-20261202_SVO37EQMPRFDHFZYLDRGLZ3KMM/",
-            "publishedAt": "2026-12-02T11:58:25.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/12/02/447/0/5741/2870/644/322/60/0/a953bf3_upload-1-yc5yce9z3ua0-2022-12-12t164454z-2108796770-rc2f4y92hn8y-rtrmadp-3-france-energy.JPG",
-          "credit": "Le Monde",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/02/electricite-les-scenarios-de-rte-prevoient-un-boom-de-la-consommation-et-confortent-la-relance-du-nucleaire_6817521_3234.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Energy: RTE confirms the central role of nuclear power for 2050",
-            "context": "The electricity transmission system operator regularly updates its prospective studies on the French energy mix.",
-            "summary": "RTE (Electricity Transmission Network) has published its new electricity production scenarios for 2050, which anticipate a sharp rise in consumption linked to the electrification of uses. The majority of trajectories support the revival of nuclear energy, planning for the extension of existing reactors as well as the construction of new EPR2-type reactors. These conclusions align with the government's strategy, which has been praised by certain political actors.",
-            "plain": "A report by RTE forecasts a sharp rise in electricity consumption and confirms the need to rely on nuclear power and build new reactors by 2050.",
-            "stakes": [
-              "Will industrial capacities make it possible to keep to the schedule for the new reactors?",
-              "How will the electrical transition be financed?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Energía: RTE confirma el papel central de la energía nuclear para 2050",
-            "context": "El gestor de la red de transporte de electricidad actualiza regularmente sus estudios prospectivos sobre la combinación energética francesa.",
-            "summary": "RTE (Red de Transporte de Electricidad) ha publicado sus nuevos escenarios de producción de electricidad de cara a 2050, que anticipan un fuerte aumento del consumo vinculado a la electrificación de los usos. La mayoría de las trayectorias respaldan el relanzamiento de la energía nuclear, previendo la prolongación de los reactores existentes, así como la construcción de nuevos reactores de tipo EPR2. Estas conclusiones coinciden con la estrategia gubernamental, alabada por ciertos actores políticos.",
-            "plain": "Un informe de RTE prevé un fuerte aumento del consumo de electricidad y confirma la necesidad de apostar por la energía nuclear y construir nuevos reactores de aquí a 2050.",
-            "stakes": [
-              "¿Permitirán las capacidades industriales cumplir el calendario de los nuevos reactores?",
-              "¿Cómo se financiará la transición eléctrica?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s2962652523",
-        "topic": "politique",
-        "title": "Présidentielle 2027 : percée de David Lisnard et recomposition des droites",
-        "context": "La campagne pour l'élection présidentielle de 2027 voit se multiplier les sondages et les alliances entre partis.",
-        "summary": "Le maire de Cannes, David isomerization Lisnard, progresse notablement dans les intentions de vote selon un récent sondage Ifop-Fiducial, s'imposant comme un potentiel candidat de droite capable d'atteindre le second tour face à Marine Le Pen. En parallèle, la gauche et les écologistes tentent de structurer leurs propositions, tandis que les déclarations sur les institutions et la politique internationale, notamment l'OTAN, suscitent de vives passes d'armes entre formations politiques.",
-        "plain": "Les sondages pour la présidentielle 2027 montrent une montée de David Lisnard à droite, tandis que les différents partis affinent leurs alliances et leurs programmes.",
-        "chart": null,
-        "stakes": [
-          "David Lisnard parviendra-t-il à s'imposer durablement face aux autres figures de droite ?",
-          "Quelles seront les conséquences des accords à gauche pour le scrutin ?"
-        ],
-        "sources": [
-          {
-            "name": "La Croix",
-            "title": "DIRECT. Présidentielle 2027 : Lisnard monte dans les sondages, Le Pen et son « principe de réparation »",
-            "link": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
-            "publishedAt": "2026-12-02T11:58:48.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Valeurs actuelles",
-            "title": "Présidentielle 2027 : un sondage donne David Lisnard devant Jean-Luc Mélenchon et qualifié pour le second tour face à Marine Le Pen",
-            "link": "https://www.valeursactuelles.com/politique/presidentielle-2027-un-sondage-donne-david-lisnard-devant-jean-luc-melenchon-et-qualifie-pour-le-second-tour-face-a-marine-le-pen",
-            "publishedAt": "2026-12-02T07:49:42.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le JDD",
-            "title": "Présidentielle 2027 : ce qu’il faut retenir de l’interview de David Lisnard sur CNews",
-            "link": "https://www.lejdd.fr/politique/presidentielle-2027-ce-quil-faut-retenir-de-linterview-de-david-lisnard-sur-cnews-190263",
-            "publishedAt": "2026-12-02T11:17:32.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "France 24",
-            "title": "Élection présidentielle 2027 : la primaire dans l'impasse, David Lisnard perce dans les sondages",
-            "link": "https://www.france24.com/fr/%C3%A9missions/face-%C3%A0-face/20261202-%C3%A9lection-pr%C3%A9sidentielle-2027-la-primaire-dans-l-impasse-david-lisnard-perce-dans-les-sondages",
-            "publishedAt": "2026-12-02T12:04:25.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://i.la-croix.com/x/2026/12/01/2603007-les-candidats-a-l-election-presidentielle-2027-bru.jpg",
-          "credit": "La Croix",
-          "link": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130"
-        },
-        "i18n": {
-          "en": {
-            "title": "2027 Presidential election: breakthrough for David Lisnard and recomposition of the right",
-            "context": "The campaign for the 2027 presidential election is seeing a proliferation of polls and party alliances.",
-            "summary": "The mayor of Cannes, David Lisnard, is making notable progress in voting intentions according to a recent Ifop-Fiducial poll, establishing himself as a potential right-wing candidate capable of reaching the second round against Marine Le Pen. At the same time, the left and the greens are trying to structure their proposals, while statements on institutions and international policy, notably NATO, are sparking fierce verbal clashes between political formations.",
-            "plain": "Polls for the 2027 presidential election show a rise for David Lisnard on the right, while the various parties are refining their alliances and programs.",
-            "stakes": [
-              "Will David Lisnard manage to establish himself sustainably against other right-wing figures?",
-              "What will be the consequences of the left-wing agreements for the ballot?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Elecciones presidenciales de 2027: avance de David Lisnard y recomposición de la derecha",
-            "context": "La campaña para las elecciones presidenciales de 2027 ve la multiplicación de encuestas y alianzas entre partidos.",
-            "summary": "El alcalde de Cannes, David Lisnard, progresa notablemente en las intenciones de voto según una encuesta reciente de Ifop-Fiducial, consolidándose como un potencial candidato de derechas capaz de alcanzar la segunda vuelta frente a Marine Le Pen. Paralelamente, la izquierda y los ecologistas intentan estructurar sus propuestas, mientras que las declaraciones sobre las instituciones y la política internacional, en particular la OTAN, suscitan vivos enfrentamientos verbales entre formaciones políticas.",
-            "plain": "Las encuestas para las presidenciales de 2027 muestran un ascenso de David Lisnard en la derecha, mientras que los diferentes partidos afinan sus alianzas y programas.",
-            "stakes": [
-              "¿Logrará David Lisnard imponerse de forma duradera frente a otras figuras de la derecha?",
-              "¿Cuáles serán las consecuencias de los acuerdos de la izquierda para los comicios?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "see04ffb465",
+        "id": "s2daabb9194",
         "topic": "international",
-        "title": "Frappes meurtrières à Kharkiv et tensions accrues sur le front ukrainien",
-        "context": "La guerre en Ukraine se poursuit avec des bombardements réguliers touchant les infrastructures et les zones urbaines.",
-        "summary": "Un bombardement russe a visé une gare routière à Kharkiv, faisant six morts et treize blessés, un acte qualifié de « terreur pour la terreur » par le président ukrainien Volodymyr Zelensky. En parallèle, les diplomates occidentaux réunis au siège de l'OTAN alertent sur le risque croissant d'une extension du conflit, tandis que Moscou et Kiev continuent de s'imputer la responsabilité des dégâts civils et matériels.",
-        "plain": "Une frappe russe à Kharkiv a fait plusieurs morts, provoquant l'indignation de Kiev et de vives inquiétudes au sein de l'OTAN face aux risques d'élargissement du conflit.",
+        "title": "Frappes massives en Ukraine : Kiev touchée et l'ambassade d'Allemagne endommagée",
+        "context": "La guerre entre la Russie et l'Ukraine se poursuit avec des attaques régulières touchant les zones urbaines et les infrastructures du pays.",
+        "summary": "Une série de frappes russes menées en Ukraine a causé la mort d'au moins 24 personnes à travers le territoire, touchant notamment les villes de Kiev et Kharkiv. Dans la capitale ukrainienne, une attaque de drone a endommagé le bâtiment de l'ambassade d'Allemagne. Par ailleurs, les autorités ukrainiennes font état d'infrastructures énergétiques touchées et de coupures d'électricité. Du côté de Moscou, l'armée affirme avoir abattu des centaines de drones ukrainiens.",
+        "plain": "Des bombardements russes ont fait au moins 24 morts en Ukraine, touchant notamment Kiev où l'ambassade d'Allemagne a été endommagée. Ces attaques régulières continuent de détruire les infrastructures et de peser lourdement sur la population civile.",
         "chart": null,
         "stakes": [
-          "Quelles nouvelles sanctions seront prises par les alliés de l'Ukraine ?",
-          "Comment évoluera la menace d'une extension du conflit armé ?"
+          "Quelles seront les répercussions diplomatiques pour l'Allemagne après l'atteinte de son ambassade ?",
+          "Comment l'Ukraine parviendra-t-elle à sécuriser ses infrastructures énergétiques à l'approche de l'hiver ?"
         ],
         "sources": [
           {
             "name": "Le Monde (International)",
-            "title": "EN DIRECT, guerre en Ukraine : Volodymyr Zelensky dénonce la « terreur pour la terreur » de la part de la Russie, après un bombardement meurtrier à Kharkiv",
-            "link": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-terreur-russe-pour-la-terreur-apres-un-bombardement-meurtrier-a-kharkiv_6816226_3210.html",
-            "publishedAt": "2026-12-02T10:59:30.000Z",
+            "title": "EN DIRECT, guerre en Ukraine : au moins 24 personnes tuées dans tout le pays dans des attaques russes ; la France dénonce le « choix de l’escalade » de Moscou",
+            "link": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-au-moins-24-personnes-tuees-dans-tout-le-pays-dans-des-attaques-russes-la-france-denonce-le-choix-de-l-escalade-de-moscou_6816226_3210.html",
+            "publishedAt": "2026-12-02T23:33:41.000Z",
             "lang": "fr",
             "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "En Ukraine, des frappes russes font au moins 24 morts à Kyiv et Kharkiv",
+            "link": "https://www.liberation.fr/international/europe/ukraine-six-morts-dans-une-frappe-russe-sur-une-gare-routiere-a-kharkiv-20261202_HFJSZZHWX5BWTH3E45RZ3ZTIPY/",
+            "publishedAt": "2026-12-02T19:36:22.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Guerre en Ukraine : au moins 24 morts en Ukraine hier, plus de 800 drones ukrainiens abattus, l’Otan divisée… Le point sur la nuit",
+            "link": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-au-moins-24-morts-en-ukraine-hier-plus-de-800-drones-ukrainiens-abattus-lotan-divisee-le-point-sur-la-nuit-1bd32a86-ee9c-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-03T03:57:01.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Guerre en Ukraine : ce qu’il faut retenir de la situation du mercredi 2 décembre",
+            "link": "https://www.la-croix.com/international/ukraine-russie-jour-1743-point-conflit-ukrainien-poutine-aujourdhui-20261202",
+            "publishedAt": "2026-12-02T20:11:04.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+            "link": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-03T00:15:42.000Z",
+            "lang": "en",
+            "country": "GB"
           },
           {
             "name": "BBC News",
@@ -383,164 +67,676 @@
             "country": "GB"
           },
           {
-            "name": "BBC News",
-            "title": "Russia strikes key Ukrainian bridge in major daytime attack",
-            "link": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-01T15:58:01.000Z",
-            "lang": "en",
-            "country": "GB"
+            "name": "Tagesschau",
+            "title": "Russische Drohne schlägt vor deutscher Botschaft in Kiew ein",
+            "link": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html",
+            "publishedAt": "2026-12-02T21:28:40.000Z",
+            "lang": "de",
+            "country": "DE"
           },
           {
-            "name": "The Straits Times",
-            "title": "Russian strike kills six at Kharkiv bus station, Zelenskiy demands sanctions",
-            "link": "https://www.straitstimes.com/world/europe/russian-strike-kills-six-at-kharkiv-bus-station-zelenskiy-demands-sanctions",
-            "publishedAt": "2026-12-02T13:07:54.000Z",
+            "name": "The New York Times",
+            "title": "The Aftermath of a Strike in Central Kyiv",
+            "link": "https://www.nytimes.com/video/world/europe/100000011320902/the-aftermath-of-a-strike-in-central-kyiv.html",
+            "publishedAt": "2026-12-02T23:08:03.000Z",
             "lang": "en",
-            "country": "SG"
+            "country": "US"
           }
         ],
         "image": {
-          "url": "https://img.lemde.fr/2026/12/02/912/0/4453/2226/644/322/60/0/a4291e8_ftp-1-uxz2sqohxw5f-2026-12-02t114146z-397812279-rc2kzoa660qe-rtrmadp-3-ukraine-crisis-attack-kharkiv.JPG",
+          "url": "https://img.lemde.fr/2026/12/02/202/0/1350/675/644/322/60/0/5e0ed47_upload-1-1qlxitdtamgk-image6.jpeg",
           "credit": "Le Monde (International)",
-          "link": "https://www.lemonde.fr/international/live/2026/12/02/en-direct-guerre-en-ukraine-volodymyr-zelensky-denonce-la-terreur-russe-pour-la-terreur-apres-un-bombardement-meurtrier-a-kharkiv_6816226_3210.html"
+          "link": "https://www.lemonde.fr/international/live/2026/12/03/en-direct-guerre-en-ukraine-au-moins-24-personnes-tuees-dans-tout-le-pays-dans-des-attaques-russes-la-france-denonce-le-choix-de-l-escalade-de-moscou_6816226_3210.html"
         },
         "i18n": {
           "en": {
-            "title": "Deadly strikes in Kharkiv and heightened tensions on the Ukrainian front",
-            "context": "The war in Ukraine continues with regular bombardments hitting infrastructure and urban areas.",
-            "summary": "A Russian bombardment targeted a bus station in Kharkiv, leaving six dead and thirteen wounded, an act described as \"terror for the sake of terror\" by Ukrainian President Volodymyr Zelensky. At the same time, Western diplomats gathered at NATO headquarters are warning of the growing risk of an expansion of the conflict, while Moscow and Kiev continue to blame each other for civilian and material damage.",
-            "plain": "A Russian strike in Kharkiv left several dead, prompting outrage in Kiev and deep concern within NATO over the risks of the armed conflict expanding.",
+            "title": "Massive strikes in Ukraine: Kyiv hit and German embassy damaged",
+            "context": "The war between Russia and Ukraine continues with regular attacks hitting the country's urban areas and infrastructure.",
+            "summary": "A series of Russian strikes carried out in Ukraine caused the deaths of at least 24 people across the territory, hitting the cities of Kyiv and Kharkiv in particular. In the Ukrainian capital, a drone attack damaged the German embassy building. Furthermore, Ukrainian authorities report that energy infrastructure was hit and power cuts occurred. On Moscow's side, the army claims to have shot down hundreds of Ukrainian drones.",
+            "plain": "Russian bombardments left at least 24 dead in Ukraine, notably hitting Kyiv where the German embassy was damaged. These regular attacks continue to destroy infrastructure and weigh heavily on the civilian population.",
             "stakes": [
-              "What new sanctions will be implemented by Ukraine's allies?",
-              "How will the threat of an expansion of the armed conflict evolve?"
+              "What will be the diplomatic repercussions for Germany after the damage to its embassy?",
+              "How will Ukraine manage to secure its energy infrastructure as winter approaches?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Ataques mortales en Járkov y aumento de las tensiones en el frente ucraniano",
-            "context": "La guerra en Ucrania continúa con bombardeos regulares que afectan a infraestructuras y zonas urbanas.",
-            "summary": "Un bombardeo ruso tuvo como objetivo una estación de autobuses en Járkov, causando seis muertos y trece heridos, un acto calificado de «terror por el terror» por el presidente ucraniano Volodímir Zelenski. Paralelamente, los diplomáticos occidentales reunidos en la sede de la OTAN alertan sobre el riesgo creciente de una ampliación del conflicto, mientras Moscú y Kiev continúan culpándose mutuamente de los daños civiles y materiales.",
-            "plain": "Un ataque ruso en Járkov causó varios muertos, provocando la indignación de Kiev y una profunda preocupación en el seno de la OTAN ante los riesgos de ampliación del conflicto armado.",
+            "title": "Agunas masivas en Ucrania: Kiev alcanzada y la embajada de Alemania dañada",
+            "context": "La guerra entre Rusia y Ucrania continúa con ataques regulares que afectan las zonas urbanas y las infraestructuras del país.",
+            "summary": "Una serie de ataques rusos llevados a cabo en Ucrania causaron la muerte de al menos 24 personas en todo el territorio, afectando en particular a las ciudades de Kiev y Járkov. En la capital ucraniana, un ataque con drones dañó el edificio de la embajada de Alemania. Además, las autoridades ucranianas informan de infraestructuras energéticas alcanzadas y cortes de electricidad. Por parte de Moscú, el ejército afirma haber derribado cientos de drones ucranianos.",
+            "plain": "Los bombardeos rusos causaron al menos 24 muertos en Ucrania, alcanzando en particular a Kiev, donde la embajada de Alemania resultó dañada. Estos ataques regulares siguen destruyendo infraestructuras y pesando fuertemente sobre la población civil.",
             "stakes": [
-              "¿Qué nuevas sanciones adoptarán los aliados de Ucrania?",
-              "¿Cómo evolucionará la amenaza de una extensión del conflicto armado?"
+              "¿Cuáles serán las repercusiones diplomáticas para Alemania tras los daños en su embajada?",
+              "¿Cómo logrará Ucrania asegurar sus infraestructuras energéticas de cara al invierno?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "sa39c9b37d7",
+        "id": "s8887de1cd0",
         "topic": "international",
-        "title": "Enquête du Haut-Commissariat de l'ONU sur des crimes de guerre au Liban",
-        "context": "Les hostilités au Proche-Orient ont entraîné de nombreuses accusations de violations du droit international humanitaire.",
-        "summary": "Un rapport du Haut-Commissariat des Nations unies aux droits de l'homme estime qu'il existe des motifs raisonnables de croire qu'Israël a commis des crimes de guerre et des crimes contre l'humanité dans sa conduite des opérations au Liban. Le document pointe également la responsabilité du Hezbollah pour ses tirs visant des zones civiles dans le nord d'Israël. Les autorités israéliennes ont rejeté ces conclusions, les qualifiant de fausses et biaisées.",
-        "plain": "Un rapport de l'ONU accuse Israël et le Hezbollah de crimes de guerre au Liban, ce qu'Israël conteste fermement.",
+        "title": "Arrestation en France de l'ancien général syrien Bassam al-Hassan",
+        "context": "Bassam al-Hassan, ancien conseiller de Bachar al-Assad, était visé par des mandats d'arrêt internationaux pour des soupçons de crimes contre l'humanité.",
+        "summary": "L'ancien haut gradé syrien Bassam al-Hassan a été arrêté au Liban la semaine dernière avant d'être extradé vers la France. À son arrivée, il a été placé en rétention par le Parquet national antiterroriste. Il est visé par une enquête concernant son implication présumée dans des attaques chimiques meurtrières attribuées au régime syrien en 2013.",
+        "plain": "Un ancien général syrien soupçonné d'avoir participé à des attaques chimiques sous le régime de Bachar al-Assad a été arrêté au Liban et remis à la justice française. Il est actuellement incarcéré en France en attendant la suite de la procédure judiciaire.",
         "chart": null,
         "stakes": [
-          "Quelles suites diplomatiques et juridiques seront données par les instances internationales ?",
-          "Quel impact cette enquête aura-t-elle sur les livraisons d'armes dans la région ?"
+          "Quelle suite sera donnée par la justice française aux accusations de crimes contre l'humanité visant l'ancien responsable syrien ?",
+          "Cette arrestation relancera-t-elle la coopération internationale sur les crimes commis pendant la guerre en Syrie ?"
         ],
         "sources": [
           {
-            "name": "Sky News",
-            "title": "Israel 'committed war crimes' in Lebanon, UN report suggests",
-            "link": "https://news.sky.com/story/israel-committed-war-crimes-in-lebanon-un-report-suggests-13618662",
-            "publishedAt": "2026-12-01T10:11:00.000Z",
+            "name": "Libération",
+            "title": "Attaques chimiques en Syrie : un ancien haut gradé du régime Assad est arrivé en France et a été placé en rétention",
+            "link": "https://www.liberation.fr/international/moyen-orient/un-ancien-haut-grade-syrien-du-regime-assad-arrete-au-liban-a-la-demande-de-la-france-20261130_T63J3EYINNCRPHN37SMDGU74TA/",
+            "publishedAt": "2026-12-02T19:03:07.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Attaques chimiques en Syrie : l’ex-général al-Hassan placé en rétention en France",
+            "link": "https://www.la-croix.com/international/attaques-chimiques-en-syrie-l-ex-general-al-hassan-place-en-retention-en-france-20261202",
+            "publishedAt": "2026-12-02T19:35:04.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Syrian ex-general accused over chemical weapons use held in France",
+            "link": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
+            "publishedAt": "2026-12-02T22:56:58.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
             "name": "Deutsche Welle",
-            "title": "Israel might have committed war crimes in Lebanon — UN",
-            "link": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-world-4025-rdf",
-            "publishedAt": "2026-12-01T11:58:00.000Z",
+            "title": "Syria general, Assad adviser extradited to France on war crime charges",
+            "link": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-02T20:23:00.000Z",
             "lang": "en",
             "country": "DE"
           },
           {
-            "name": "NPR",
-            "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
-            "link": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon",
-            "publishedAt": "2026-12-01T10:38:36.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
             "name": "The Washington Post",
-            "title": "U.N. cites ‘reasonable grounds to believe’ Israel committed war crimes in Lebanon",
-            "link": "https://www.washingtonpost.com/world/2026/12/01/un-cites-reasonable-grounds-believe-israel-committed-war-crimes-lebanon/",
-            "publishedAt": "2026-12-01T16:20:00.000Z",
+            "title": "Lebanon arrests ex-official who detained missing journalist Austin Tice in Syria",
+            "link": "https://www.washingtonpost.com/world/2026/12/02/lebanon-arrests-ex-official-who-detained-missing-journalist-austin-tice-syria/",
+            "publishedAt": "2026-12-02T23:55:41.000Z",
             "lang": "en",
             "country": "US"
           },
           {
-            "name": "The Straits Times",
-            "title": "UN human rights chief tells states to act to curb violations by Israel and Hezbollah",
-            "link": "https://www.straitstimes.com/world/europe/un-human-rights-chief-tells-states-to-act-to-curb-violations-by-israel-and-hezbollah",
-            "publishedAt": "2026-12-02T11:48:08.000Z",
-            "lang": "en",
-            "country": "SG"
+            "name": "Le Monde (International)",
+            "title": "L’ex-général syrien Bassam Al-Hassan, accusé de crimes contre l’humanité, est arrivé en France et placé en rétention",
+            "link": "https://www.lemonde.fr/international/article/2026/12/02/l-ex-general-syrien-bassam-al-hassan-accuse-de-crimes-contre-l-humanite-est-arrive-en-france-et-place-en-retention_6817607_3210.html",
+            "publishedAt": "2026-12-02T20:02:01.000Z",
+            "lang": "fr",
+            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://e3.365dm.com/26/12/1920x1080/skynews-israel-lebanon_7421247.jpg?20261201110508",
-          "credit": "Sky News",
-          "link": "https://news.sky.com/story/israel-committed-war-crimes-in-lebanon-un-report-suggests-13618662"
+          "url": "https://i.la-croix.com/x/2026/12/02/2603931-l-ex-general-al-hassan-soupconne-de-complicite-dan.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/attaques-chimiques-en-syrie-l-ex-general-al-hassan-place-en-retention-en-france-20261202"
         },
         "i18n": {
           "en": {
-            "title": "UN High Commissioner investigation into war crimes in Lebanon",
-            "context": "Hostilities in the Middle East have led to numerous accusations of violations of international humanitarian law.",
-            "summary": "A report by the UN Human Rights Office concludes that there are reasonable grounds to believe Israel committed war crimes and crimes against humanity in its conduct of operations in Lebanon. The document also points to Hezbollah's responsibility for firing at civilian areas in northern Israel. Israeli authorities rejected these findings, calling them false and biased.",
-            "plain": "A UN report accuses Israel and Hezbollah of war crimes in Lebanon, which Israel strongly disputes.",
+            "title": "Arrest in France of former Syrian general Bassam al-Hassan",
+            "context": "Bassam al-Hassan, a former adviser to Bashar al-Assad, was targeted by international arrest warrants for suspected crimes against humanity.",
+            "summary": "Former high-ranking Syrian official Bassam al-Hassan was arrested in Lebanon last week before being extradited to France. Upon arrival, he was placed in detention by the National Antiterrorism Prosecutor's Office. He is targeted by an investigation concerning his alleged involvement in deadly chemical attacks attributed to the Syrian regime in 2013.",
+            "plain": "A former Syrian general suspected of having participated in chemical attacks under the regime of Bashar al-Assad was arrested in Lebanon and handed over to French justice. He is currently imprisoned in France awaiting the continuation of judicial proceedings.",
             "stakes": [
-              "What diplomatic and legal follow-up will be taken by international bodies?",
-              "What impact will this investigation have on arms shipments in the region?"
+              "What follow-up will French justice give to the accusations of crimes against humanity targeting the former Syrian official?",
+              "Will this arrest revive international cooperation regarding crimes committed during the war in Syria?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Investigación del Alto Comisionado de la ONU sobre crímenes de guerra en Líbano",
-            "context": "Las hostilidades en Oriente Medio han provocado numerosas acusaciones de violaciones del derecho internacional humanitario.",
-            "summary": "Un informe de la Oficina del Alto Comisionado de las Naciones Unidas para los Derechos Humanos estima que existen motivos razonables para creer que Israel cometió crímenes de guerra y crímenes de lesa humanidad en la conducción de sus operaciones en Líbano. El documento también señala la responsabilidad de Hezbolá por sus disparos dirigidos contra zonas civiles en el norte de Israel. Las autoridades israelíes rechazaron estas conclusiones, calificándolas de falsas y sesgadas.",
-            "plain": "Un informe de la ONU acusa a Israel y a Hezbolá de crímenes de guerra en Líbano, lo que Israel niega rotundamente.",
+            "title": "Detención en Francia del exgeneral sirio Bassam al-Hassan",
+            "context": "Bassam al-Hassan, exasesor de Bashar al-Ásad, era objeto de órdenes de detención internacionales por sospechas de crímenes de lesa humanidad.",
+            "summary": "El exalto cargo sirio Bassam al-Hassan fue detenido en Líbano la semana pasada antes de ser extraditado a Francia. A su llegada, fue puesto en detención preventiva por la Fiscalía Nacional Antiterrorista. Es objeto de una investigación sobre su presunta implicación en ataques químicos mortales achacados al régimen sirio en 2013.",
+            "plain": "Un exgeneral sirio sospechoso de haber participado en ataques químicos bajo el régimen de Bashar al-Ásad fue detenido en Líbano y entregado a la justicia francesa. Actualmente se encuentra encarcelado en Francia a la espera de que continúe el procedimiento judicial.",
             "stakes": [
-              "¿Qué medidas diplomáticas y jurídicas adoptarán las instancias internacionales?",
-              "¿Qué impacto tendrá esta investigación en los envíos de armas a la región?"
+              "¿Qué curso dará la justicia francesa a las acusaciones de crímenes de lesa humanidad contra el exdirigente sirio?",
+              "¿Reavivará esta detención la cooperación internacional sobre los crímenes cometidos durante la guerra en Siria?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "s62465483c4",
+        "id": "sb4569941e3",
         "topic": "international",
-        "title": "Condamnations internationales après les attaques de colons en Cisjordanie",
-        "context": "La situation en Cisjordanie occupée est marquée par des heurts récurrents et des violences commises contre des minorités et des lieux de culte.",
-        "summary": "Le pape Léon XIV ainsi que plusieurs chancelleries ont condamné avec fermeté des attaques menées par des colons israéliens contre des églises et un monastère en Cisjordanie, qualifiant ces actes de racistes et antichrétiens. L'armée israélienne a annoncé en réaction le démantèlement de six avant-postes de colons. Ces violences accentuent les tensions dans les territoires palestiniens occupés.",
-        "plain": "Le pape et plusieurs pays ont dénoncé les attaques de colons contre des lieux de culte chrétiens en Cisjordanie, poussant l'armée israélienne à détruire quelques avant-postes illégaux.",
+        "title": "États-Unis : la justice autorise l'exécution de Nidal Hasan",
+        "context": "Nidal Hasan a été condamné pour la fusillade commise en 2009 sur la base militaire de Fort Hood au Texas.",
+        "summary": "Une cour d'appel américaine a infirmé la décision d'un juge de première instance qui avait suspendu l'exécution de Nidal Hasan. La juridiction a estimé que le magistrat avait commis une erreur juridique, ouvrant ainsi la voie à son exécution. Cette décision met un terme temporaire aux recours suspensifs, bien qu'un nouvel appel devant la Cour suprême ne soit pas exclu.",
+        "plain": "La justice américaine a donné son feu vert pour l'exécution de l'auteur de la tuerie de Fort Hood en 2009, annulant la suspension accordée précédemment par un tribunal inférieur.",
         "chart": null,
         "stakes": [
-          "Ces mesures de démantèlement suffiront-elles à endiguer les violences en Cisjordanie ?",
-          "Quelle sera la réponse des autorités religieuses et internationales ?"
+          "La Cour suprême américaine sera-t-elle saisie en urgence pour suspendre cette exécution ?",
+          "Quels débats cette décision relance-t-elle sur l'application de la peine capitale aux États-Unis ?"
         ],
         "sources": [
           {
-            "name": "Libération",
-            "title": "Cisjordanie occupée : des avant-postes de colons démantelés par Israël après des attaques contre des lieux de culte chrétiens",
-            "link": "https://www.liberation.fr/international/moyen-orient/cisjordanie-occupee-des-avant-postes-de-colons-demanteles-par-israel-apres-des-attaques-contre-des-lieux-de-culte-chretiens-20261202_OOX3KUX4XFGOLFTXEAD4AZUYJE/",
-            "publishedAt": "2026-12-02T12:08:09.000Z",
+            "name": "Le Monde (International)",
+            "title": "Aux Etats-Unis, la justice autorise finalement l’exécution de Nidal Hasan, condamné à mort pour la tuerie de Fort Hood en 2009",
+            "link": "https://www.lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html",
+            "publishedAt": "2026-12-03T00:46:40.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "États-Unis : la justice confirme l’exécution de l’auteur d’une tuerie sur une base militaire, revenant sur une décision de première instance",
+            "link": "https://www.ouest-france.fr/monde/etats-unis/etats-unis-la-justice-confirme-lexecution-de-lauteur-dune-tuerie-sur-une-base-militaire-revenant-sur-une-decision-de-premiere-instance-d13a6ffa-eeac-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-03T00:15:04.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "Al Jazeera",
-            "title": "Pope Leo condemns ‘racist’ settler attacks on Palestinian churches",
-            "link": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches?traffic_source=rss",
-            "publishedAt": "2026-12-02T11:56:59.000Z",
+            "title": "US appeals court clears the way for Nidal Hasan’s execution",
+            "link": "https://www.aljazeera.com/news/2026/12/3/us-appeals-court-clears-the-way-for-nidal-hasans-execution?traffic_source=rss",
+            "publishedAt": "2026-12-03T01:45:39.000Z",
             "lang": "en",
             "country": "QA"
+          },
+          {
+            "name": "The Times of India",
+            "title": "US court clears way for firing squad execution of Fort Hood shooter Nidal Hasan",
+            "link": "https://timesofindia.indiatimes.com/world/us/us-court-clears-way-for-firing-squad-execution-of-fort-hood-shooter-nidal-hasan/articleshow/136395764.cms",
+            "publishedAt": "2026-12-03T00:48:24.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Hindu",
+            "title": "U.S. appeals court allows execution of Fort Hood shooter to proceed",
+            "link": "https://www.thehindu.com/news/international/us-appeals-court-allows-execution-of-fort-hood-shooter-to-proceed/article71770981.ece",
+            "publishedAt": "2026-12-02T22:58:45.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "France 24",
+            "title": "Fusillade de Fort Hood en 2009 : le sursis accordé au tireur rejeté en appel",
+            "link": "https://www.france24.com/fr/am%C3%A9riques/20261203-fusillade-fort-hood-2009-execution-nidal-hassan-sursis-accorde-tireur-rejete-appel",
+            "publishedAt": "2026-12-03T01:41:23.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/11/24/0/0/4286/2143/644/322/60/0/da7fb0b_ftp-1-7gcavbgejgtp-e3b8671e53f44281b0eb589732564238-0-28e0831b285b40a1b626d8470225b909.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "United States: Justice authorizes the execution of Nidal Hasan",
+            "context": "Nidal Hasan was convicted for the 2009 shooting at the Fort Hood military base in Texas.",
+            "summary": "A US appeals court overturned a trial judge's decision that had suspended Nidal Hasan's execution. The court ruled that the magistrate had committed a legal error, thus paving the way for his execution. This decision puts a temporary end to stay-of-execution appeals, although a further appeal to the Supreme Court is not ruled out.",
+            "plain": "US justice has given the green light for the execution of the perpetrator of the 2009 Fort Hood shooting, revoking the stay previously granted by a lower court.",
+            "stakes": [
+              "Will the US Supreme Court be petitioned urgently to suspend this execution?",
+              "What debates does this decision revive regarding the application of capital punishment in the United States?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Estados Unidos: La justicia autoriza la ejecución de Nidal Hasan",
+            "context": "Nidal Hasan fue condenado por el tiroteo cometido en 2009 en la base militar de Fort Hood, en Texas.",
+            "summary": "Un tribunal de apelación estadounidense revocó la decisión de un juez de primera instancia que había suspendido la ejecución de Nidal Hasan. La jurisdicción estimó que el magistrado había cometido un error jurídico, abriendo así el camino para su ejecución. Esta decisión pone fin temporalmente a los recursos suspensivos, aunque no se descarta una nueva apelación ante el Tribunal Supremo.",
+            "plain": "La justicia estadounidense dio luz verde a la ejecución del autor de la masacre de Fort Hood en 2009, anulando la suspensión concedida anteriormente por un tribunal inferior.",
+            "stakes": [
+              "¿Se recurrirá urgentemente al Tribunal Supremo de Estados Unidos para suspender esta ejecución?",
+              "¿Qué debates reaviva esta decisión sobre la aplicación de la pena capital en Estados Unidos?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s9242dfbad8",
+        "topic": "politique",
+        "title": "Édouard Philippe critique le bilan du second quinquennat d'Emmanuel Macron",
+        "context": "À l'approche de l'élection présidentielle de 2027, les anciens partenaires politiques de la majorité prennent leurs distances.",
+        "summary": "Lors d'une prise de parole publique, l'ancien Premier ministre Édouard Philippe a estimé que le second quinquennat d'Emmanuel Macron serait « le plus raté de la Ve République ». Le candidat Horizons a par ailleurs exprimé ses divergences sur certains sujets, tout en poursuivant sa campagne électorale en vue du scrutin présidentiel.",
+        "plain": "L'ancien Premier ministre Édouard Philippe a sévèrement jugé le bilan du président Emmanuel Macron, qualifiant son second mandat de raté, tout en affirmant ses ambitions pour la présidentielle de 2027.",
+        "chart": null,
+        "stakes": [
+          "Comment cette rupture affichée avec le bilan macroniste influencera-t-elle la stratégie d'Édouard Philippe pour 2027 ?",
+          "Quelle sera la réaction de la majorité présidentielle face à ces critiques frontales ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Présidentielle 2027 : Gabriel Attal tente de maintenir tant bien que mal sa campagne à flot",
+            "link": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-gabriel-attal-tente-de-maintenir-tant-bien-que-mal-sa-campagne-a-flot_6817611_823448.html",
+            "publishedAt": "2026-12-02T21:17:41.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Présidentielle : sur l’international, Edouard Philippe dans les pas de Macron… sauf sur l’Algérie",
+            "link": "https://www.liberation.fr/politique/elections/presidentielle-sur-linternational-edouard-philippe-dans-les-pas-de-macron-sauf-sur-lalgerie-20261202_KVFPWZ7KJNF63PPCPLRJL3Y4QY/",
+            "publishedAt": "2026-12-02T19:09:14.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Présidentielle 2027 : le second quinquennat Macron « sera le plus raté de la Ve République », estime Édouard Philippe",
+            "link": "https://www.ouest-france.fr/politique/edouard-philippe/presidentielle-2027-le-second-quinquennat-macron-sera-le-plus-rate-de-la-ve-republique-estime-edouard-philippe-e4bc73d4-eea7-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-02T23:33:51.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "Présidentielle 2027 : Édouard Philippe à Massy, la solitude du candidat de fond",
+            "link": "https://www.valeursactuelles.com/clubvaleurs/politique/presidentielle-2027-edouard-philippe-a-massy-la-solitude-du-candidat-de-fond",
+            "publishedAt": "2026-12-02T21:00:52.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Emmanuel Macron à Adopt AI, Édouard Philippe à Ajaccio, Henry Nowak... Les 4 infos dont vous allez entendre parler demain",
+            "link": "https://www.lejdd.fr/politique/emmanuel-macron-a-adopt-ai-edouard-philippe-a-ajaccio-henry-nowak-les-4-infos-dont-vous-allez-entendre-parler-demain-190305",
+            "publishedAt": "2026-12-02T16:35:04.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/02/433/0/6000/3000/644/322/60/0/9149093_ftp-1-tqeulprxu2sj-afp-d99b8pp.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/02/presidentielle-2027-gabriel-attal-tente-de-maintenir-tant-bien-que-mal-sa-campagne-a-flot_6817611_823448.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Édouard Philippe criticizes the record of Emmanuel Macron's second five-year term",
+            "context": "Ahead of the 2027 presidential election, Emmanuel Macron's former political partners in the majority are distancing themselves.",
+            "summary": "During a public speech, former Prime Minister Édouard Philippe stated that Emmanuel Macron's second five-year term would be \"the most failed of the Fifth Republic.\" The Horizons candidate also expressed his disagreements on certain topics while continuing his electoral campaign ahead of the presidential election.",
+            "plain": "Former Prime Minister Édouard Philippe severely judged President Emmanuel Macron's record, describing his second term as a failure while asserting his ambitions for the 2027 presidential election.",
+            "stakes": [
+              "How will this visible break with the Macronist record influence Édouard Philippe's strategy for 2027?",
+              "What will be the presidential majority's reaction to these frontal criticisms?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Édouard Philippe critica el balance del segundo mandato de Emmanuel Macron",
+            "context": "De cara a las elecciones presidenciales de 2027, los antiguos socios políticos de la mayoría toman distancias.",
+            "summary": "Durante una intervención pública, el ex primer ministro Édouard Philippe estimó que el segundo mandato de Emmanuel Macron será «el más fracasado de la Quinta República». El candidato de Horizons también expresó sus divergencias sobre ciertos temas, al tiempo que continúa su campaña electoral con vistas a los comicios presidenciales.",
+            "plain": "El ex primer ministro Édouard Philippe juzgó severamente el balance del presidente Emmanuel Macron, calificando su segundo mandato de fracasado, al tiempo que afirmó sus ambiciones para las presidenciales de 2027.",
+            "stakes": [
+              "¿Cómo influirá esta ruptura evidente con el balance macronista en la estrategia de Édouard Philippe para 2027?",
+              "¿Cuál será la reacción de la mayoría presidencial ante estas críticas frontales?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sc62347ff0e",
+        "topic": "international",
+        "title": "Tensions accrues et craintes d'élargissement du conflit en Ukraine",
+        "context": "Les réunions internationales se multiplient pour évaluer les risques géopolitiques liés à la prolongation du conflit ukrainien.",
+        "summary": "Lors d'un sommet de l'OTAN à Bruxelles, le secrétaire d'État américain a mis en garde contre le risque d'une extension de la guerre en Ukraine vers d'autres pays, évoquant de possibles incidents sur le territoire de l'Alliance. Alors que certains pays de l'Est réclament des mesures plus offensives, comme l'interception de missiles, l'absence de consensus au sein de l'OTAN laisse pour l'instant les alliés divisés sur la réponse à apporter.",
+        "plain": "Les ministres des Affaires étrangères de l'OTAN réunis à Bruxelles ont débattu des risques de propagation de la guerre hors des frontières ukrainiennes. Les pays membres restent partagés sur la conduite à tenir face aux incidents répétés.",
+        "chart": null,
+        "stakes": [
+          "L'OTAN parviendra-t-elle à s'accorder sur une doctrine commune face aux incursions et menaces russes ?",
+          "Quelles conséquences humanitaires et sécuritaires un élargissement du conflit aurait-il pour les pays frontaliers ?"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Rubio warns Ukraine war risks spreading into other countries",
+            "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-02T23:41:16.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "BBC News",
+            "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+            "link": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-02T11:20:30.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Rubio warns of a growing risk of Ukraine war spreading to other countries",
+            "link": "https://www.washingtonpost.com/world/2026/12/02/rubio-warns-growing-risk-war-ukraine-spreading-other-countries/",
+            "publishedAt": "2026-12-02T16:04:01.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Russian ‘death squad’ claims put NATO allies on alert as Rubio sounds alarm over Ukraine war",
+            "link": "https://www.foxnews.com/world/russian-death-squad-claims-put-nato-allies-high-alert-rubio-issues-stark-warning",
+            "publishedAt": "2026-12-02T21:51:57.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Rubio warns against widening Ukraine war as Poland seeks missile shootdowns at NATO",
+            "link": "https://www.thehindu.com/news/international/rubio-warns-of-growing-threat-of-ukraine-war-spilling-over/article71768534.ece",
+            "publishedAt": "2026-12-02T23:03:34.000Z",
+            "lang": "en",
+            "country": "IN"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Increased tensions and fears of the conflict widening in Ukraine",
+            "context": "International meetings are multiplying to assess the geopolitical risks linked to the prolongation of the Ukrainian conflict.",
+            "summary": "During a NATO summit in Brussels, the US Secretary of State warned against the risk of the war in Ukraine spreading to other countries, mentioning possible incidents on Alliance territory. While some Eastern countries are demanding more offensive measures, such as intercepting missiles, the lack of consensus within NATO currently leaves allies divided on the response to provide.",
+            "plain": "NATO foreign ministers gathered in Brussels debated the risks of the war spreading outside Ukrainian borders. Member states remain divided on how to handle repeated incidents.",
+            "stakes": [
+              "Will NATO manage to agree on a common doctrine regarding Russian incursions and threats?",
+              "What humanitarian and security consequences would an expansion of the conflict have for neighboring countries?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Aumento de las tensiones y temor a que el conflicto se amplíe en Ucrania",
+            "context": "Se multiplican las reuniones internacionales para evaluar los riesgos geopolíticos vinculados a la prolongación del conflicto ucraniano.",
+            "summary": "Durante una cumbre de la OTAN en Bruselas, el secretario de Estado estadounidense advirtió sobre el riesgo de que la guerra en Ucrania se extienda a otros países, mencionando posibles incidentes en el territorio de la Alianza. Mientras que algunos países del Este reclaman medidas más ofensivas, como la intercepción de misiles, la falta de consenso en el seno de la OTAN deja por ahora a los aliados divididos sobre la respuesta que se debe dar.",
+            "plain": "Los ministros de Asuntos Exteriores de la OTAN reunidos en Bruselas debatieron sobre los riesgos de propagación de la guerra fuera de las fronteras ucranianas. Los países miembros siguen divididos sobre cómo actuar ante los reiterados incidentes.",
+            "stakes": [
+              "¿Logrará la OTAN acordar una doctrina común frente a las incursiones y amenazas rusas?",
+              "¿Qué consecuencias humanitarias y de seguridad tendría una ampliación del conflicto para los países fronterizos?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s279298416c",
+        "topic": "international",
+        "title": "Audition du patron de Nvidia par le Congrès américain",
+        "context": "Le fabricant de semi-conducteurs Nvidia fait l'objet de questions de la part des régulateurs et des parlementaires américains concernant ses activités et ses liens.",
+        "summary": "Le patron de Nvidia a été entendu par des élus du Congrès américain, tandis que d'autres responsables de l'entreprise ont également fourni des témoignages. Des législateurs républicains ont notamment interrogé les dirigeants sur des questions de transparence et de relations avec la Chine, certains soulignant des contradictions entre les déclarations du PDG et celles de son directeur juridique.",
+        "plain": "Les dirigeants de l'entreprise Nvidia ont été longuement interrogés par des parlement américains. Les discussions ont porté sur la gestion interne de la firme et sur ses liens commerciaux avec la Chine.",
+        "chart": null,
+        "stakes": [
+          "Quelles sanctions ou restrictions réglementaires pourraient découler de ces auditions pour l'industrie technologique ?",
+          "Comment Nvidia va-t-elle répondre aux accusations de manque de transparence formulées par certains parlementaires ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher, révèle un député démocrate",
+            "link": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
+            "publishedAt": "2026-12-03T02:59:45.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Affaire Nvidia : Alice Huang a demandé à Jensen Huang de l’embaucher",
+            "link": "https://www.ouest-france.fr/monde/chine/affaire-nvidia-alice-huang-a-demande-a-jensen-huang-de-lembaucher-f0e425de-eeb7-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-03T02:51:41.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+            "link": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-02T16:12:07.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Trump’s attorney general calls Nvidia a ‘good corporate citizen’ before Jensen Huang’s public hearing – as it happened",
+            "link": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
+            "publishedAt": "2026-12-03T02:59:55.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "NPR",
+            "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+            "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+            "publishedAt": "2026-12-02T12:06:30.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference a Day Before Senate Hearing",
+            "link": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=rss_worldnews",
+            "publishedAt": "2026-12-03T02:47:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "US lawmakers say Nvidia’s top lawyer contradicted Jensen Huang, alleged spy asked CEO for job",
+            "link": "https://www.straitstimes.com/world/united-states/alleged-chinese-spy-asked-huang-for-an-nvidia-job-us-lawmaker-says",
+            "publishedAt": "2026-12-03T01:49:38.000Z",
+            "lang": "en",
+            "country": "SG"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/11/26/297/0/3570/1785/644/322/60/0/4b07115_ftp-1-odcq7i375bnk-2026-11-26t033544z-1982193230-rc2138aaf62x-rtrmadp-3-nvidia-ceo-usa-intelligence.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Nvidia boss questioned by the US Congress",
+            "context": "Semiconductor manufacturer Nvidia is facing questions from US regulators and lawmakers regarding its business and ties.",
+            "summary": "Nvidia's boss was questioned by US congressional lawmakers, while other company officials also provided testimony. Republican lawmakers notably questioned executives on issues of transparency and relations with China, with some highlighting contradictions between the CEO's statements and those of its chief legal officer.",
+            "plain": "Company executives at Nvidia were questioned at length by US parliamentarians. Discussions focused on the firm's internal management and its commercial ties with China.",
+            "stakes": [
+              "What sanctions or regulatory restrictions could result from these hearings for the tech industry?",
+              "How will Nvidia respond to the accusations of a lack of transparency made by certain lawmakers?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Comparecencia del jefe de Nvidia ante el Congreso de EE. UU.",
+            "context": "El fabricante de semiconductores Nvidia es objeto de preguntas por parte de los reguladores y parlamentarios estadounidenses sobre sus actividades y vínculos.",
+            "summary": "El jefe de Nvidia fue interrogado por legisladores del Congreso de EE. UU., mientras que otros responsables de la empresa también prestaron testimonio. Los legisladores republicanos interrogaron especialmente a los dirigentes sobre cuestiones de transparencia y relaciones con China, y algunos destacaron contradicciones entre las declaraciones del director ejecutivo y las de su director jurídico.",
+            "plain": "Los directivos de la empresa Nvidia fueron interrogados largamente por parlamentarios estadounidenses. Las discusiones se centraron en la gestión interna de la firma y en sus vínculos comerciales con China.",
+            "stakes": [
+              "¿Qué sanciones o restricciones regulatorias podrían derivarse de estas audiencias para la industria tecnológica?",
+              "¿Cómo responderá Nvidia a las acusaciones de falta de transparencia formuladas por algunos parlamentarios?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s2d85f37f53",
+        "topic": "international",
+        "title": "Vers un procès de masse contre des chefs de gangs au Salvador",
+        "context": "Le gouvernement du Salvador poursuit sa politique répressive contre les organisations criminelles du pays.",
+        "summary": "Un procès de masse visant plus de 500 personnes accusées d'être des dirigeants de la structure criminelle Barrio 18 s'est ouvert au Salvador. Les prévenus doivent répondre de milliers de crimes, allant des homicides aux extorsions, dans le cadre de la vaste campagne de sécurité menée par le président Nayib Bukele.",
+        "plain": "Un procès géant regroupant plus de 560 membres présumés de gangs a débuté au Salvador, illustrant la politique de fermeté menée par les autorités contre la criminalité organisée.",
+        "chart": null,
+        "stakes": [
+          "Les juridictions salvadoriennes pourront-elles garantir un procès équitable pour un nombre aussi élevé de prévenus ?",
+          "Cette méthode de judiciarisation de masse met-elle durablement hors d'état de nuire les réseaux criminels ?"
+        ],
+        "sources": [
+          {
+            "name": "Sky News",
+            "title": "More than 560 alleged gang leaders face mass trial in El Salvador",
+            "link": "https://news.sky.com/story/more-than-560-alleged-gang-leaders-face-mass-trial-in-el-salvador-13619104",
+            "publishedAt": "2026-12-02T10:45:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Fox News",
+            "title": "El Salvador begins single mass trial of 500 alleged gang leaders over nearly 15,000 crimes",
+            "link": "https://www.foxnews.com/world/el-salvador-begins-single-mass-trial-500-alleged-gang-leaders-15000-crimes",
+            "publishedAt": "2026-12-03T02:57:06.000Z",
+            "lang": "en",
+            "country": "US"
+          }
+        ],
+        "image": {
+          "url": "https://e3.365dm.com/26/12/1920x1080/skynews-barrio-18-el-salvador_7422133.jpg?20261202080352",
+          "credit": "Sky News",
+          "link": "https://news.sky.com/story/more-than-560-alleged-gang-leaders-face-mass-trial-in-el-salvador-13619104"
+        },
+        "i18n": {
+          "en": {
+            "title": "Toward a mass trial of gang leaders in El Salvador",
+            "context": "The government of El Salvador is continuing its repressive policy against the country's criminal organizations.",
+            "summary": "A mass trial targeting more than 500 people accused of being leaders of the Barrio 18 criminal structure has opened in El Salvador. The defendants must answer for thousands of crimes, ranging from homicides to extortions, as part of the vast security campaign led by President Nayib Bukele.",
+            "plain": "A giant trial involving more than 560 suspected gang members has begun in El Salvador, illustrating the authorities' hardline policy against organized crime.",
+            "stakes": [
+              "Will Salvadoran courts be able to guarantee a fair trial for such a high number of defendants?",
+              "Does this method of mass prosecution permanently put criminal networks out of commission?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Hacia un juicio masivo contra cabecillas de pandillas en El Salvador",
+            "context": "El gobierno de El Salvador prosigue su política represiva contra las organizaciones criminales del país.",
+            "summary": "Un juicio masivo contra más de 500 personas acusadas de ser dirigentes de la estructura criminal Barrio 18 se ha iniciado en El Salvador. Los procesados deben responder por miles de delitos, que van desde homicidios hasta extorsiones, en el marco de la amplia campaña de seguridad llevada a cabo por el presidente Nayib Bukele.",
+            "plain": "Un juicio gigante que agrupa a más de 560 presuntos miembros de pandillas ha comenzado en El Salvador, ilustrando la política de firmeza aplicada por las autoridades contra la delincuencia organizada.",
+            "stakes": [
+              "¿Podrán los tribunales salvadoreños garantizar un juicio justo para un número tan elevado de acusados?",
+              "¿Este método de judicialización masiva neutraliza de forma duradera a las redes criminales?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s38bac0c6b2",
+        "topic": "international",
+        "title": "Tensions politiques et coalitions en Israël pour remplacer Netanyahu",
+        "context": "L'opposition israélienne tente de bâtir une alliance gouvernementale pour écarter le Premier ministre en exercice.",
+        "summary": "Les tractations politiques se poursuivent en Israël en vue de former un gouvernement de coalition capable de destituer Benjamin Netanyahu. L'ancien Premier ministre Naftali Bennett a toutefois posé ses conditions en refusant de participer à un cabinet minoritaire soutenu par des partis arabes, ce qui complexifie la tâche du principal opposant dans sa recherche de majorité.",
+        "plain": "La constitution d'une nouvelle coalition pour remplacer Benjamin Netanyahu en Israël se heurte à des désaccords internes, notamment sur le soutien de partis arabes redouté par certains alliés de l'opposition.",
+        "chart": null,
+        "stakes": [
+          "L'opposition parviendra-t-elle à surmonter ses divisions internes pour former un gouvernement stable ?",
+          "Quelle sera la stratégie de Benjamin Netanyahu pour contrer cette tentative d'éviction ?"
+        ],
+        "sources": [
+          {
+            "name": "The New York Times",
+            "title": "Eisenkot’s Ability to Oust Netanyahu May Rely on Two Rabbis",
+            "link": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html",
+            "publishedAt": "2026-12-02T21:06:36.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Israel’s Eisenkot racing to stitch coalition together as deadline nears",
+            "link": "https://www.washingtonpost.com/world/2026/12/02/israels-eisenkot-racing-stich-coalition-together-deadline-nears/",
+            "publishedAt": "2026-12-02T22:30:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Israel’s Bennett rejects an Eisenkot government backed by Arab-led parties",
+            "link": "https://www.aljazeera.com/news/2026/12/3/israels-bennett-rejects-an-eisenkot-government-backed-by-arab-led-parties?traffic_source=rss",
+            "publishedAt": "2026-12-03T01:30:20.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Eisenkot's path to ousting Netanyahu narrows as coalition ally sets new demand",
+            "link": "https://www.thehindu.com/news/international/eisenkots-path-to-ousting-netanyahu-narrows-as-coalition-ally-sets-new-demand/article71771698.ece",
+            "publishedAt": "2026-12-03T00:37:39.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "France 24",
+            "title": "Israël : quelle coalition pour faire tomber Netanyahou ?",
+            "link": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261202-isra%C3%ABl-quelle-coalition-pour-faire-tomber-netanyahou",
+            "publishedAt": "2026-12-02T22:46:49.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "RFI",
+            "title": "Israël: une crise de dernière minute complique la voie d'Eisenkot vers un gouvernement",
+            "link": "https://www.rfi.fr/fr/moyen-orient/20261202-isra%C3%ABl-une-crise-de-derni%C3%A8re-minute-complique-la-voie-d-eisenkot-vers-un-gouvernement",
+            "publishedAt": "2026-12-02T23:10:34.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://static01.nyt.com/images/2026/12/02/multimedia/02int-Israel-Orthodox-SWAP3-kbfc/02int-Israel-Orthodox-SWAP3-kbfc-mediumSquareAt3X.jpg",
+          "credit": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/02/world/middleeast/israel-ultra-orthodox-party-netanyahu-eisenkot.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Political tensions and coalitions in Israel to replace Netanyahu",
+            "context": "The Israeli opposition is attempting to build a governmental alliance to oust the incumbent Prime Minister.",
+            "summary": "Political negotiations are continuing in Israel with a view to forming a coalition government capable of removing Benjamin Netanyahu. However, former Prime Minister Naftali Bennett has laid down his conditions by refusing to participate in a minority cabinet supported by Arab parties, which complicates the main opponent's task in finding a majority.",
+            "plain": "The formation of a new coalition to replace Benjamin Netanyahu in Israel is facing internal disagreements, particularly regarding the support of Arab parties feared by certain opposition allies.",
+            "stakes": [
+              "Will the opposition manage to overcome its internal divisions to form a stable government?",
+              "What will Benjamin Netanyahu's strategy be to counter this attempt at ouster?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Tensiones políticas y coaliciones en Israel para reemplazar a Netanyahu",
+            "context": "La oposición israelí intenta construir una alianza gubernamental para apartar al primer ministro en ejercicio.",
+            "summary": "Las negociaciones políticas continúan en Israel con vistas a formar un gobierno de coalición capaz de destituir a Benjamin Netanyahu. Sin embargo, el ex primer ministro Naftali Bennett ha puesto sus condiciones al negarse a participar en un gabinete minoritario apoyado por partidos árabes, lo que complica la tarea del principal opositor en su búsqueda de una mayoría.",
+            "plain": "La constitución de una nueva coalición para reemplazar a Benjamin Netanyahu en Israel tropieza con desacuerdos internos, en particular sobre el apoyo de los partidos árabes temido por ciertos aliados de la oposición.",
+            "stakes": [
+              "¿Logrará la oposición superar sus divisiones internas para formar un gobierno estable?",
+              "¿Cuál será la estrategia de Benjamin Netanyahu para contrarrestar este intento de destitución?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s58776ccd9c",
+        "topic": "international",
+        "title": "Colère du Vatican et condamnations internationales après des attaques en Cisjordanie",
+        "context": "Les lieux de culte et les communautés chrétiennes font l'objet de violences dans les territoires occupés.",
+        "summary": "Le pape a exprimé sa vive réprobation suite à des attaques qualifiées de racistes visant des églises et un monastère en Cisjordanie. Ces exactions, imputées à des colons extrémistes, ont entraîné une opération de l'armée israélienne ayant conduit à l'interpellation de plusieurs individus, rapidement libérés sous caution. Simultanément, des rapports de l'ONU sur la situation au Proche-Orient suscitent des passes d'armes diplomatiques.",
+        "plain": "Le Vatican a condamné les attaques racistes menées contre des édifices religieux chrétiens en Cisjordanie par des colons. L'armée israélienne a procédé à quelques interpellations après ces incidents.",
+        "chart": null,
+        "stakes": [
+          "Les autorités israéliennes prendront-elles des mesures effectives contre la violence des colons en Cisjordanie ?",
+          "Comment le Vatican et la communauté internationale accentueront-ils la protection des minorités religieuses dans la région ?"
+        ],
+        "sources": [
+          {
+            "name": "La Croix",
+            "title": "Guerre au Moyen-Orient : opération contre des colons en Cisjordanie… Le bilan du mercredi 2 décembre",
+            "link": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-277-moyen-orient-bilan-resume-aujourdhui-20261202",
+            "publishedAt": "2026-12-02T20:18:20.000Z",
+            "lang": "fr",
+            "country": "FR"
           },
           {
             "name": "The Hindu",
@@ -551,455 +747,191 @@
             "country": "IN"
           },
           {
-            "name": "Le Monde (International)",
-            "title": "Cisjordanie occupée : le pape, Léon XIV, dénonce des attaques « à caractère raciste et antichrétien » de lieux de culte par des colons israéliens",
-            "link": "https://www.lemonde.fr/international/article/2026/12/02/cisjordanie-occupee-le-pape-leon-xiv-denonce-des-attaques-a-caractere-raciste-et-antichretien-de-lieux-de-culte-par-des-colons-israeliens_6817534_3210.html",
-            "publishedAt": "2026-12-02T11:05:44.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://th-i.thgim.com/public/incoming/nfkmz5/article71768761.ece/alternates/LANDSCAPE_1200/APTOPIX_Israel_Palestinians_West_Bank_72438.jpg",
-          "credit": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/pope-slams-racist-attacks-on-churches-in-west-bank/article71768736.ece"
-        },
-        "i18n": {
-          "en": {
-            "title": "International condemnation following settler attacks in the West Bank",
-            "context": "The situation in the occupied West Bank is marked by recurring clashes and violence committed against minorities and places of worship.",
-            "summary": "Pope Leo XIV, as well as several foreign ministries, firmly condemned attacks carried out by Israeli settlers against churches and a monastery in the West Bank, describing the acts as racist and anti-Christian. In response, the Israeli army announced the dismantling of six settler outposts. These acts of violence are increasing tensions in the occupied Palestinian territories.",
-            "plain": "The Pope and several countries denounced settler attacks against Christian places of worship in the West Bank, prompting the Israeli army to dismantle a few illegal outposts.",
-            "stakes": [
-              "Will these dismantling measures be enough to stem the violence in the West Bank?",
-              "What will be the response of religious and international authorities?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Condenas internacionales tras los ataques de colonos en Cisjordania",
-            "context": "La situación en la Cisjordania ocupada está marcada por enfrentamientos recurrentes y actos de violencia cometidos contra minorías y lugares de culto.",
-            "summary": "El papa León XIV, así como varias cancillerías, condenaron con firmeza los ataques perpetrados por colonos israelíes contra iglesias y un monasterio en Cisjordania, calificando dichos actos de racistas y anticristianos. En respuesta, el ejército israelí anunció el desmantelamiento de seis puestos avanzados de colonos. Estas violencias acentúan las tensiones en los territorios palestinos ocupados.",
-            "plain": "El Papa y varios países denunciaron los ataques de colonos contra lugares de culto cristianos en Cisjordania, lo que llevó al ejército israelí a destruir algunos puestos avanzados ilegales.",
-            "stakes": [
-              "¿Serán suficientes estas medidas de desmantelamiento para frenar la violencia en Cisjordania?",
-              "¿Cuál será la respuesta de las autoridades religiosas e internacionales?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sf1788659c1",
-        "topic": "sciences_tech",
-        "title": "La sonde Gaia livre la cartographie la plus complète de la Voie lactée",
-        "context": "L'Agence spatiale européenne exploite depuis plus de dix ans les données récoltées par son télescope spatial.",
-        "summary": "L'Agence spatiale européenne a publié un inventaire inédit recensant 2,8 milliards d'objets célestes observés par la sonde Gaia. Cette cartographie très précise de la position, de la vitesse et de la composition de la lumière des astres permet d'identifier de nouveaux corps, dont vingt-trois trous noirs dormants liés à des étoiles compagnes dans des systèmes binaires. Cette masse de données constitue une ressource majeure pour la recherche astronomique.",
-        "plain": "La sonde européenne Gaia a publié un catalogue ultra-précis de 2,8 milliards d'objets dans l'espace, permettant notamment de repérer des trous noirs dormants.",
-        "chart": null,
-        "stakes": [
-          "Quelles nouvelles découvertes sur l'histoire de notre galaxie permettront ces données ?",
-          "Comment la communauté scientifique va-t-elle exploiter cet immense catalogue ?"
-        ],
-        "sources": [
-          {
-            "name": "Le Monde",
-            "title": "Le télescope Gaia livre la cartographie la plus complète de la Voie lactée",
-            "link": "https://www.lemonde.fr/sciences/article/2026/12/02/le-telescope-gaia-livre-la-cartographie-la-plus-complete-de-la-voie-lactee_6817541_1650684.html",
-            "publishedAt": "2026-12-02T12:03:45.000Z",
-            "lang": "fr",
-            "country": "FR"
+            "name": "ANSA",
+            "title": "L'ira del Papa per la Cisgiordania: 'Contro le chiese attacchi razzisti'",
+            "link": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/02/tre-soldati-israeliani-arrestati-per-le-violenze-in-cisgiordania_51b023b9-bfdd-4f9e-bc6d-76bce9706dd3.html",
+            "publishedAt": "2026-12-03T02:47:36.000Z",
+            "lang": "it",
+            "country": "IT"
           },
           {
-            "name": "Libération",
-            "title": "Etoiles, astéroïdes, trous noirs : après plus de dix ans dans l’espace, la sonde Gaia catalogue 2,8 milliards d’objets célestes",
-            "link": "https://www.liberation.fr/sciences/espace/etoiles-asteroides-trous-noirs-apres-plus-de-dix-ans-dans-lespace-la-sonde-gaia-catalogue-28-milliards-dobjets-celestes-20261202_3A7KNIMCCFGMBLO676K5MYPRB4/",
-            "publishedAt": "2026-12-02T12:55:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/12/02/500/0/6000/3000/644/322/60/0/84b74f4_ftp-1-scp6ummw1tqg-bba77abba4c24a049b35812f0bbb8634-1-d80f33c152374a1da03381c89892adde.jpg",
-          "credit": "Le Monde",
-          "link": "https://www.lemonde.fr/sciences/article/2026/12/02/le-telescope-gaia-livre-la-cartographie-la-plus-complete-de-la-voie-lactee_6817541_1650684.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Gaia space probe delivers the most complete map of the Milky Way",
-            "context": "The European Space Agency has been using data collected by its space telescope for over ten years.",
-            "summary": "The European Space Agency has published an unprecedented inventory listing 2.8 billion celestial objects observed by the Gaia probe. This highly accurate mapping of the position, velocity, and light composition of stars helps identify new bodies, including twenty-three dormant black holes linked to companion stars in binary systems. This mass of data constitutes a major resource for astronomical research.",
-            "plain": "The European Gaia probe has published an ultra-precise catalog of 2.8 billion objects in space, notably identifying dormant black holes.",
-            "stakes": [
-              "What new discoveries about the history of our galaxy will this data allow?",
-              "How will the scientific community utilize this immense catalog?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "La sonda Gaia ofrece el mapa más completo de la Vía Láctea",
-            "context": "La Agencia Espacial Europea lleva más de diez años explotando los datos recopilados por su telescopio espacial.",
-            "summary": "La Agencia Espacial Europea ha publicado un inventario inédito que cataloga 2.800 millones de objetos celestes observados por la sonda Gaia. Esta cartografía de gran precisión sobre la posición, la velocidad y la composición de la luz de los astros permite identificar nuevos cuerpos, entre ellos veintitrés agujeros negros durmientes vinculados a estrellas compañeras en sistemas binarios. Esta masa de datos constituye un recurso fundamental para la investigación astronómica.",
-            "plain": "La sonda europea Gaia ha publicado un catálogo ultrapreciso de 2.800 millones de objetos en el espacio, lo que permite localizar agujeros negros durmientes.",
-            "stakes": [
-              "¿Qué nuevos descubrimientos sobre la historia de nuestra galaxia permitirán estos datos?",
-              "¿Cómo explotará la comunidad científica este inmenso catálogo?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sfb244a09ba",
-        "topic": "international",
-        "title": "Décès de Warren Buffett, légendaire investisseur américain",
-        "context": "Surnommé « l'oracle d'Omaha », Warren Buffett dirigeait le fonds Berkshire Hathaway depuis des décennies.",
-        "summary": "L'investisseur américain Warren Buffett est décédé à l'âge de 96 ans, après une carrière de soixante-dix ans marquée par des choix boursiers à contre-courant privilégiant la valeur et la patience. À la tête d'une immense fortune, il s'était engagé de son vivant à verser plus de 99 % de ses biens à des œuvres philanthropiques. Sa disparition suscite des réactions mondiales sur l'avenir de sa fortune et son influence durable sur les marchés financiers.",
-        "plain": "Warren Buffett, l'un des investisseurs les plus célèbres et prospères de l'histoire, est mort à 96 ans, laissant derrière lui une immense fortune promise en grande partie à la philanthropie.",
-        "chart": null,
-        "stakes": [
-          "Comment la transition à la tête de son empire financier sera-t-elle gérée ?",
-          "Quels bénéficiaires recevront les fonds de sa succession ?"
-        ],
-        "sources": [
-          {
-            "name": "L'Express",
-            "title": "Mort de Warren Buffett : son fils Howard, premier donateur privé de l'Ukraine en guerre",
-            "link": "https://www.lexpress.fr/monde/europe/mort-de-warren-buffett-son-fils-howard-premier-donateur-prive-de-lukraine-en-guerre-AJCC4Q2ZIVDALIWSND5W22UMGU/",
-            "publishedAt": "2026-12-02T11:20:01.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "L'Express",
-            "title": "\"Sa première action en Bourse, à l'âge de... 11 ans\" : comment Warren Buffett est devenu le \"Mozart de la finance\"",
-            "link": "https://www.lexpress.fr/economie/sa-premiere-action-en-bourse-a-lage-de-11-ans-comment-warren-buffett-est-devenu-le-mozart-de-la-RTPT7V6CQ5AGFKIT66Z4K5MJOA/",
-            "publishedAt": "2026-12-02T10:15:44.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "BBC News",
-            "title": "Where will Warren Buffett's billions go?",
-            "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-02T13:11:25.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "The Wall Street Journal",
-            "title": "Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96",
-            "link": "https://www.wsj.com/finance/investing/warren-buffett-the-oracle-of-omaha-dies-at-96-16de725d?mod=rss_worldnews",
-            "publishedAt": "2026-12-01T23:19:00.000Z",
+            "name": "Fox News",
+            "title": "State Dept slams UN’s ‘anti-American rhetoric’ and calls Lebanon war crimes report biased against Israel",
+            "link": "https://www.foxnews.com/world/state-dept-slams-uns-anti-american-rhetoric-calls-lebanon-war-crimes-report-biased-against-israel",
+            "publishedAt": "2026-12-02T16:03:03.000Z",
             "lang": "en",
             "country": "US"
-          },
-          {
-            "name": "The Hindu",
-            "title": "Warren Buffett omits annual donation to Bill Gates’ foundation after his Epstein ties were disclosed",
-            "link": "https://www.thehindu.com/news/international/warren-buffett-omits-annual-donation-to-bill-gates-foundation-after-his-epstein-ties-were-disclosed/article71222154.ece",
-            "publishedAt": "2026-12-02T08:51:24.000Z",
-            "lang": "en",
-            "country": "IN"
-          },
-          {
-            "name": "The Japan Times",
-            "title": "Japanese investors mourn Buffett, but see stock bets enduring",
-            "link": "https://www.japantimes.co.jp/business/2026/12/02/japan-investors-mourn-buffett/",
-            "publishedAt": "2026-12-02T08:07:00.000Z",
-            "lang": "en",
-            "country": "JP"
-          },
-          {
-            "name": "France 24",
-            "title": "Warren Buffett, la disparition d'un milliardaire à contre-courant",
-            "link": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261202-warren-buffett-la-disparition-d-un-milliardaire-%C3%A0-contre-courant",
-            "publishedAt": "2026-12-02T10:00:55.000Z",
-            "lang": "fr",
-            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.lexpress.fr/resizer/v2/RRBF2BT5WBAMTEAWWOSKLSXNRE.jpg?auth=50a12d6a99d9bd676edd6030c27d355e1c0112f7328f1f700df8dfc1a9c1ae60&smart=true&width=4300&height=2869",
-          "credit": "L'Express",
-          "link": "https://www.lexpress.fr/monde/europe/mort-de-warren-buffett-son-fils-howard-premier-donateur-prive-de-lukraine-en-guerre-AJCC4Q2ZIVDALIWSND5W22UMGU/"
+          "url": "https://i.la-croix.com/x/2026/12/02/2603331-des-palestiniens-marchent-le-long-d-un-chemin-de-t.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-277-moyen-orient-bilan-resume-aujourdhui-20261202"
         },
         "i18n": {
           "en": {
-            "title": "Death of Warren Buffett, legendary American investor",
-            "context": "Nicknamed the \"Oracle of Omaha,\" Warren Buffett had led the Berkshire Hathaway fund for decades.",
-            "summary": "American investor Warren Buffett has died at the age of 96, following a seventy-year career marked by contrarian stock choices favoring value and patience. Holding a massive fortune, he had committed during his lifetime to donating more than 99% of his assets to philanthropic causes. His passing has sparked global reactions regarding the future of his fortune and his lasting influence on financial markets.",
-            "plain": "Warren Buffett, one of the most famous and successful investors in history, has died at 96, leaving behind a massive fortune largely promised to philanthropy.",
+            "title": "Vatican anger and international condemnation after attacks in the West Bank",
+            "context": "Places of worship and Christian communities are the target of violence in the occupied territories.",
+            "summary": "The Pope has expressed his strong disapproval following what he termed racist attacks targeting churches and a monastery in the West Bank. These abuses, blamed on extremist settlers, led to an Israeli army operation resulting in the arrest of several individuals, who were quickly released on bail. Simultaneously, UN reports on the situation in the Middle East are sparking diplomatic exchanges.",
+            "plain": "The Vatican has condemned racist attacks carried out against Christian religious buildings in the West Bank by settlers. The Israeli army carried out a few arrests following these incidents.",
             "stakes": [
-              "How will the transition at the head of his financial empire be managed?",
-              "Which beneficiaries will receive the funds from his estate?"
+              "Will the Israeli authorities take effective measures against settler violence in the West Bank?",
+              "How will the Vatican and the international community step up the protection of religious minorities in the region?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Fallecimiento de Warren Buffett, legendario inversor estadounidense",
-            "context": "Apodado el «Oráculo de Omaha», Warren Buffett dirigió el fondo Berkshire Hathaway durante décadas.",
-            "summary": "El inversor estadounidense Warren Buffett falleció a la edad de 96 años, tras una carrera de setenta años marcada por decisiones bursátiles a contracorriente que privilegiaban el valor y la paciencia. Al frente de una inmensa fortuna, se había comprometido en vida a donar más del 99 % de sus bienes a causas filantrópicas. Su desaparición suscita reacciones mundiales sobre el futuro de su fortuna y su influencia duradera en los mercados financieros.",
-            "plain": "Warren Buffett, uno de los inversores más célebres y prósperos de la historia, ha muerto a los 96 años, dejando tras de sí una inmensa fortuna prometida en gran parte a la filantropía.",
+            "title": "Ira del Vaticano y condenas internacionales tras los ataques en Cisjordania",
+            "context": "Los lugares de culto y las comunidades cristianas son objeto de violencia en los territorios ocupados.",
+            "summary": "El Papa ha expresado su firme reprobación tras los ataques calificados de racistas dirigidos contra iglesias y un monasterio en Cisjordania. Estos abusos, atribuidos a colonos extremistas, provocaron una operación del ejército israelí que condujo a la detención de varios individuos, rápidamente puestos en libertad bajo fianza. Simultáneamente, los informes de la ONU sobre la situación en Oriente Medio suscitan cruces de declaraciones diplomáticas.",
+            "plain": "El Vaticano ha condenado los ataques racistas perpetrados contra edificios religiosos cristianos en Cisjordania por colonos. El ejército israelí llevó a cabo algunas detenciones tras estos incidentes.",
             "stakes": [
-              "¿Cómo se gestionará la transición al frente de su imperio financiero?",
-              "¿Qué beneficiarios recibirán los fondos de su herencia?"
+              "¿Tomarán las autoridades israelíes medidas efectivas contra la violencia de los colonos en Cisjordania?",
+              "¿Cómo intensificarán el Vaticano y la comunidad internacional la protección de las minorías religiosas en la región?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "s548388ad31",
-        "topic": "societe",
-        "title": "Le comté d'Orange retire le nom de John Wayne de son aéroport",
-        "context": "Les hommages rendus à des personnalités historiques font l'objet de réévaluations à la lumière de leurs prises de position passées.",
-        "summary": "Le conseil des superviseurs du comté d'Orange, en Californie, a voté pour retirer le nom de l'acteur John Wayne de l'aéroport local, qui l'utilisait depuis 1979. Cette décision fait suite à la redécouverte d'une ancienne interview datant de 1971 dans laquelle l'acteur tenait des propos jugés suprémacistes et racistes. L'infrastructure est officiellement renommée aéroport du comté d'Orange.",
-        "plain": "L'aéroport californien portant le nom de John Wayne a été débaptisé par les autorités locales en raison de propos racistes tenus par l'acteur par le passé.",
+        "id": "s6b4af51cdd",
+        "topic": "international",
+        "title": "Décès du milliardaire américain et philanthrope Warren Buffett",
+        "context": "Une figure majeure du capitalisme mondial et de l'investissement s'est éteinte à l'âge de 96 ans.",
+        "summary": "Le monde de la finance pleure la disparition de Warren Buffett, surnommé l'Oracle de Omaha, mort à l'âge de 96 ans. Septième fortune mondiale, il s'était illustré par sa gestion à long terme du fonds Berkshire Hathaway et ses choix d'investissement à contre-courant. Sa décision de léguer la majeure partie de sa fortune à des œuvres caritatives a marqué l'histoire de la philanthropie moderne.",
+        "plain": "Le célèbre investisseur américain Warren Buffett est décédé à l'âge de 96 ans. Reconnu pour sa réussite boursière, il était également l'un des plus grands donateurs caritatifs au monde.",
         "chart": null,
         "stakes": [
-          "D'autres lieux publics ou monuments porteront-ils l'objet de telles réévaluations ?",
-          "Quelle est la limite entre l'œuvre artistique et la moralité de son auteur ?"
+          "Quel impact la disparition de Warren Buffett aura-t-elle sur la gouvernance et la stratégie boursière de Berkshire Hathaway ?",
+          "Comment ses héritiers philanthropes répartiront-ils son immense patrimoine caritatif ?"
         ],
         "sources": [
           {
-            "name": "L'Humanité",
-            "title": "« Je crois en la suprématie blanche » : le nom de John Wayne retiré d’un aéroport en Californie en réaction à ses propos racistes",
-            "link": "https://www.humanite.fr/monde/cinema/je-crois-en-la-suprematie-blanche-le-nom-de-john-wayne-retire-dun-aeroport-en-californie-en-reaction-a-ses-propos-racistes",
-            "publishedAt": "2026-12-02T10:35:17.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "BBC News",
-            "title": "California officials vote to strip John Wayne's name from airport",
-            "link": "https://www.bbc.co.uk/news/articles/cqe85ngn8g7mo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-02T12:26:33.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "RFI",
-            "title": "États-Unis: le comté d'Orange débaptise l'aéroport John Wayne en raison de ses propos suprémacistes",
-            "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261202-%C3%A9tats-unis-le-comt%C3%A9-d-orange-d%C3%A9baptise-l-a%C3%A9roport-john-wayne-en-raison-de-ses-propos-supr%C3%A9macistes",
-            "publishedAt": "2026-12-02T09:52:13.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Euronews",
-            "title": "Orange County retire le nom de John Wayne de son aéroport après des propos racistes",
-            "link": "https://fr.euronews.com/2026/12/02/orange-county-retire-le-nom-de-john-wayne-de-son-aeroport-apres-des-propos-racistes",
-            "publishedAt": "2026-12-02T11:54:28.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/John-Wayne-airport.jpg?w=1200",
-          "credit": "L'Humanité",
-          "link": "https://www.humanite.fr/monde/cinema/je-crois-en-la-suprematie-blanche-le-nom-de-john-wayne-retire-dun-aeroport-en-californie-en-reaction-a-ses-propos-racistes"
-        },
-        "i18n": {
-          "en": {
-            "title": "Orange County removes John Wayne's name from its airport",
-            "context": "Tributes paid to historical figures are subject to re-evaluations in light of their past statements.",
-            "summary": "The Orange County Board of Supervisors in California voted to remove actor John Wayne's name from the local airport, which had used it since 1979. This decision follows the rediscovery of a 1971 interview in which the actor made remarks deemed supremacist and racist. The infrastructure has been officially renamed Orange County Airport.",
-            "plain": "The Californian airport named after John Wayne has been renamed by local authorities due to racist remarks made by the actor in the past.",
-            "stakes": [
-              "Will other public places or monuments be subject to such re-evaluations?",
-              "What is the limit between an artistic work and the morality of its author?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "El condado de Orange retira el nombre de John Wayne de su aeropuerto",
-            "context": "Los homenajes rendidos a personalidades históricas son objeto de reevaluaciones a la luz de sus declaraciones pasadas.",
-            "summary": "La junta de supervisores del condado de Orange, en California, votó para retirar el nombre del actor John Wayne del aeropuerto local, que lo utilizaba desde 1979. Esta decisión se produce tras la redescubierta de una antigua entrevista de 1971 en la que el actor hizo declaraciones consideradas supremacistas y racistas. La infraestructura ha sido rebautizada oficialmente como aeropuerto del condado de Orange.",
-            "plain": "El aeropuerto californiano que llevaba el nombre de John Wayne ha sido desbautizado por las autoridades locales debido a comentarios racistas realizados por el actor en el pasado.",
-            "stakes": [
-              "¿Serán objeto de tales reevaluaciones otros lugares públicos o monumentos?",
-              "¿Cuál es el límite entre la obra artística y la moralidad de su autor?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s8fb221518d",
-        "topic": "justice",
-        "title": "Une enquête ouverte contre Mediapart après une plainte de Jordan Bardella",
-        "context": "Les relations entre responsables politiques et médias donnent parfois lieu à des procédures judiciaires.",
-        "summary": "Une enquête pour faux et usage de faux a été ouverte par le parquet de Paris suite à une plainte déposée par le président du Rassemblement national, Jordan Bardella, visant le média Mediapart. Les investigations ont été confiées à la section des affaires économiques et financières. Cette procédure fait suite à des publications concernant des écrits attribués ou contestés par le responsable politique.",
-        "plain": "Le parquet de Paris a ouvert une enquête pour faux et usage de faux après une plainte de Jordan Bardella contre le site d'information Mediapart.",
-        "chart": null,
-        "stakes": [
-          "Que révéleront les investigations sur l'authenticité des documents mis en cause ?",
-          "Quel impact cette affaire aura-t-elle sur les relations entre le parti et la presse ?"
-        ],
-        "sources": [
-          {
-            "name": "Libération",
-            "title": "Ecrits antisémites : une enquête ouverte après la plainte de Jordan Bardella pour faux et usage de faux",
-            "link": "https://www.liberation.fr/politique/elections/ecrits-antisemites-une-enquete-ouverte-apres-la-plainte-de-jordan-bardella-pour-faux-et-usage-de-faux-20261202_3RZ6YCPMRRGQ7H2EH7SFBOIZ44/",
-            "publishedAt": "2026-12-02T12:20:55.000Z",
+            "name": "L'Express",
+            "title": "Mort de Warren Buffett : ses secrets pour devenir un investisseur prospère, par Rainer Zitelmann",
+            "link": "https://www.lexpress.fr/idees-et-debats/mort-de-warren-buffett-ses-secrets-pour-devenir-un-investisseur-prospere-par-rainer-zitelmann-EL2FSHSFZNFVVIW6GZAEHUCSIE/",
+            "publishedAt": "2026-12-02T15:20:01.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "Le JDD",
-            "title": "Plainte de Jordan Bardella contre Mediapart : une enquête pour faux et usage de faux ouverte",
-            "link": "https://www.lejdd.fr/politique/plainte-de-jordan-bardella-contre-mediapart-une-enquete-pour-faux-et-usage-de-faux-ouverte-190272",
-            "publishedAt": "2026-12-02T11:48:17.000Z",
+            "title": "«Je garde en mémoire nos rencontres» : l’hommage de Bernard Arnault à Warren Buffett",
+            "link": "https://www.lejdd.fr/International/jai-cheri-le-souvenir-de-nos-rencontres-lhommage-de-bernard-arnault-a-warren-buffett-190311",
+            "publishedAt": "2026-12-02T15:09:45.000Z",
             "lang": "fr",
             "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/02/12/sipa_01303483_000036.jpg?VersionId=C.xR0v2_6KIo3ny5MsOfMGWc4F27Q_9I",
-          "credit": "Le JDD",
-          "link": "https://www.lejdd.fr/politique/plainte-de-jordan-bardella-contre-mediapart-une-enquete-pour-faux-et-usage-de-faux-ouverte-190272"
-        },
-        "i18n": {
-          "en": {
-            "title": "Investigation opened against Mediapart following a complaint by Jordan Bardella",
-            "context": "Relations between political leaders and the media sometimes lead to legal proceedings.",
-            "summary": "An investigation for forgery and use of forgery has been opened by the Paris prosecutor's office following a complaint filed by National Rally leader Jordan Bardella targeting the media outlet Mediapart. The investigations have been entrusted to the economic and financial affairs section. This procedure follows publications concerning writings attributed to or contested by the political leader.",
-            "plain": "The Paris prosecutor's office has opened an investigation for forgery following a complaint by Jordan Bardella against the news website Mediapart.",
-            "stakes": [
-              "What will the investigations reveal about the authenticity of the documents in question?",
-              "What impact will this affair have on relations between the party and the press?"
-            ],
-            "chart": null
           },
-          "es": {
-            "title": "Abren una investigación contra Mediapart tras una denuncia de Jordan Bardella",
-            "context": "Las relaciones entre responsables políticos y medios de comunicación dan lugar a veces a procedimientos judiciales.",
-            "summary": "La fiscalía de París abrió una investigación por falsificación y uso de documento falso a raíz de una denuncia presentada por el presidente de Agrupación Nacional, Jordan Bardella, contra el medio Mediapart. Las pesquisas fueron confiadas a la sección de asuntos económicos y financieros. Este procedimiento se produce tras publicaciones relativas a escritos atribuidos al dirigente político o contestados por él.",
-            "plain": "La fiscalía de París abrió una investigación por falsificación tras una denuncia de Jordan Bardella contra el sitio de información Mediapart.",
-            "stakes": [
-              "¿Qué revelarán las pesquisas sobre la autenticidad de los documentos cuestionados?",
-              "¿Qué impacto tendrá este asunto en las relaciones entre el partido y la prensa?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "scd833e0f1c",
-        "topic": "sport",
-        "title": "Quatorze sportifs français détenus au Chili pour dégradation sur un site archéologique",
-        "context": "Les touristes et voyageurs à l'étranger sont tenus de respecter le patrimoine naturel et culturel local.",
-        "summary": "Quatorze sportifs français doivent comparaître devant un tribunal à Tarapacá, dans le nord du Chili. Ils sont poursuivis pour être entrés illégalement et avoir endommagé une colline sacrée abritant le géant de Tarapacá, un site archéologique majeur situé dans le désert d'Atacama. Leur audience doit statuer sur les suites judiciaires de cette infraction au patrimoine local.",
-        "plain": "Quatorze sportifs français sont jugés au Chili pour être entrés sans autorisation sur un site archéologique sacré dans le désert d'Atacama.",
-        "chart": null,
-        "stakes": [
-          "Quelles sanctions pénales ou financières risquent les mis en cause ?",
-          "Cet incident aura-t-il des répercussions sur l'accueil des touristes français au Chili ?"
-        ],
-        "sources": [
-          {
-            "name": "Ouest-France",
-            "title": "Que risquent les quatorze sportifs Français détenus au Chili pour avoir profané sur un site archéologique dans le désert d’Atacama ?",
-            "link": "https://www.ouest-france.fr/sport/running/que-risquent-les-quatorze-sportifs-francais-detenus-au-chili-pour-avoir-profane-sur-un-site-archeologique-dans-le-desert-datacama-92177772-ee3f-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-02T12:51:55.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTEyODI0Zjk1NWExMzQ4NmI3MjA3ZGEzNjQwMWZlNzU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b03405fc54a4601c855db703d61d158d596451101fff34a9fb7ed147cd8b3a46",
-          "credit": "Ouest-France",
-          "link": "https://www.ouest-france.fr/sport/running/que-risquent-les-quatorze-sportifs-francais-detenus-au-chili-pour-avoir-profane-sur-un-site-archeologique-dans-le-desert-datacama-92177772-ee3f-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-        },
-        "i18n": {
-          "en": {
-            "title": "Fourteen French athletes detained in Chile for vandalism at an archaeological site",
-            "context": "Tourists and travelers abroad are required to respect local natural and cultural heritage.",
-            "summary": "Fourteen French athletes are set to appear before a court in Tarapacá, northern Chile. They face charges for illegally entering and damaging a sacred hill housing the Giant of Tarapacá, a major archaeological site located in the Atacama Desert. Their hearing will determine the legal consequences of this violation of local heritage.",
-            "plain": "Fourteen French athletes are on trial in Chile for unauthorized entry onto a sacred archaeological site in the Atacama Desert.",
-            "stakes": [
-              "What criminal or financial penalties do the accused face?",
-              "Will this incident have repercussions for the reception of French tourists in Chile?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Catorce deportistas franceses detenidos en Chile por daños en un sitio arqueológico",
-            "context": "Los turistas y viajeros en el extranjero están obligados a respetar el patrimonio natural y cultural local.",
-            "summary": "Catorce deportistas franceses deben comparecer ante un tribunal en Tarapacá, en el norte de Chile. Están procesados por haber entrado ilegalmente y dañado una colina sagrada que alberga el gigante de Tarapacá, un importante sitio arqueológico ubicado en el desierto de Atacama. Su audiencia debe decidir sobre las consecuencias judiciales de esta infracción al patrimonio local.",
-            "plain": "Catorce deportistas franceses son juzgados en Chile por haber entrado sin autorización en un sitio arqueológico sagrado en el desierto de Atacama.",
-            "stakes": [
-              "¿Qué sanciones penales o financieras arriesgan los acusados?",
-              "¿Tendrá este incidente repercusiones en la acogida de turistas franceses en Chile?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s419aec6fd7",
-        "topic": "international",
-        "title": "Rencontre entre Xi Jinping et Kim Jong Un pour renforcer les liens sino-nord-coréens",
-        "context": "La Chine et la Corée du Nord entretiennent des relations diplomatiques et stratégiques de longue date face aux pressions occidentales.",
-        "summary": "Le dirigeant nord-coréen Kim Jong Un effectue sa première visite d'État en Chine, s'entretenant à Pékin avec le président chinois Xi Jinping. Les deux dirigeants ont affiché leur volonté d'approfondir leur coopération bilatérale, qualifiant leurs liens de « première tâche stratégique ». Cette visite intervient alors que les diplomaties régionales évoluent au rythme des rapports de force avec les États-Unis.",
-        "plain": "Le dirigeant nord-coréen Kim Jong Un est en visite officielle en Chine pour consolider l'alliance stratégique entre les deux pays.",
-        "chart": null,
-        "stakes": [
-          "Quelles conséquences cet axe renforcé aura-t-il sur la sécurité dans la péninsule coréenne ?",
-          "Comment Washington réagira-t-il à ce rapprochement ?"
-        ],
-        "sources": [
           {
             "name": "NPR",
-            "title": "China and North Korea draw closer as Xi and Kim agree to deepen cooperation",
-            "link": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea",
-            "publishedAt": "2026-12-02T10:22:26.000Z",
+            "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+            "link": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader",
+            "publishedAt": "2026-12-02T12:06:30.000Z",
             "lang": "en",
             "country": "US"
           },
           {
-            "name": "The Washington Post",
-            "title": "Kim Jong Un meets Xi Jinping in state visit, in effort to strengthen ties",
-            "link": "https://www.washingtonpost.com/world/2026/12/01/kim-jong-un-meets-xi-jinping-state-visit-effort-strengthen-ties/",
-            "publishedAt": "2026-12-01T16:00:00.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "The Hindu",
-            "title": "North Korea’s Kim tells Xi ties with China are ‘first strategic task’",
-            "link": "https://www.thehindu.com/news/international/north-koreas-kim-tells-xi-ties-with-china-are-first-strategic-task/article71768003.ece",
-            "publishedAt": "2026-12-02T07:05:57.000Z",
-            "lang": "en",
-            "country": "IN"
+            "name": "France 24",
+            "title": "Warren Buffett, milliardaire atypique entre Wall Street et philanthropie",
+            "link": "https://www.france24.com/fr/am%C3%A9riques/20261202-warren-buffett-milliardaire-atypique-entre-wall-street-philanthropie",
+            "publishedAt": "2026-12-02T21:58:45.000Z",
+            "lang": "fr",
+            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5421x3614+0+0/resize/5421x3614!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fe0%2Fe8%2Fd3232d7244698a7cc1095c6ceab0%2Fap26336047005358.jpg",
-          "credit": "NPR",
-          "link": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
+          "url": "https://www.lexpress.fr/resizer/v2/6FNIYCUB6VCY5LLQQ4DAJ4A4AU.jpg?auth=faad0b5348a59260c7497a9f41f923a676d00034cb5c4151bbd6dccb0d7615f4&smart=true&width=3600&height=2575",
+          "credit": "L'Express",
+          "link": "https://www.lexpress.fr/idees-et-debats/mort-de-warren-buffett-ses-secrets-pour-devenir-un-investisseur-prospere-par-rainer-zitelmann-EL2FSHSFZNFVVIW6GZAEHUCSIE/"
         },
         "i18n": {
           "en": {
-            "title": "Meeting between Xi Jinping and Kim Jong Un to strengthen Sino-North Korean ties",
-            "context": "China and North Korea have maintained long-standing diplomatic and strategic relations in the face of Western pressure.",
-            "summary": "North Korean leader Kim Jong Un is making his first state visit to China, holding talks in Beijing with Chinese President Xi Jinping. Both leaders displayed their commitment to deepening bilateral cooperation, describing their ties as a \"top strategic task.\" This visit comes as regional diplomacies evolve alongside the balance of power with the United States.",
-            "plain": "North Korean leader Kim Jong Un is on an official visit to China to consolidate the strategic alliance between the two countries.",
+            "title": "Death of American billionaire and philanthropist Warren Buffett",
+            "context": "A major figure of global capitalism and investing has passed away at the age of 96.",
+            "summary": "The financial world is mourning the passing of Warren Buffett, nicknamed the Oracle of Omaha, who died at the age of 96. As the world's seventh richest person, he had distinguished himself through his long-term management of the Berkshire Hathaway fund and his contrarian investment choices. His decision to bequeath the majority of his fortune to charity has marked the history of modern philanthropy.",
+            "plain": "The famous American investor Warren Buffett has died at the age of 96. Known for his stock market success, he was also one of the largest philanthropic donors in the world.",
             "stakes": [
-              "What consequences will this strengthened axis have on security in the Korean Peninsula?",
-              "How will Washington react to this rapprochement?"
+              "What impact will Warren Buffett's passing have on the governance and stock strategy of Berkshire Hathaway?",
+              "How will his philanthropic heirs distribute his immense charitable estate?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Encuentro entre Xi Jinping y Kim Jong Un para reforzar los lazos chino-norcoreanos",
-            "context": "China y Corea del Norte mantienen relaciones diplomáticas y estratégicas de larga data frente a las presiones occidentales.",
-            "summary": "El líder norcoreano Kim Jong Un realiza su primera visita de Estado a China, reuniéndose en Pekín con el presidente chino Xi Jinping. Ambos dirigentes mostraron su voluntad de profundizar su cooperación bilateral, calificando sus lazos como una \"primera tarea estratégica\". Esta visita se produce mientras las diplomacias regionales evolucionan al ritmo de las relaciones de fuerza con Estados Unidos.",
-            "plain": "El líder norcoreano Kim Jong Un está de visita oficial en China para consolidar la alianza estratégica entre ambos países.",
+            "title": "Fallecimiento del multimillonario estadounidense y filántropo Warren Buffett",
+            "context": "Una figura destacada del capitalismo mundial y de la inversión ha fallecido a la edad de 96 años.",
+            "summary": "El mundo financiero llora la desaparición de Warren Buffett, apodado el Oráculo de Omaha, fallecido a los 96 años. Como séptima fortuna mundial, se había distinguido por su gestión a largo plazo del fondo Berkshire Hathaway y sus elecciones de inversión a contracorriente. Su decisión de legar la mayor parte de su fortuna a obras benéficas ha marcado la historia de la filantropía moderna.",
+            "plain": "El célebre inversor estadounidense Warren Buffett ha fallecido a los 96 años. Reconocido por su éxito bursátil, también era uno de los mayores donantes benéficos del mundo.",
             "stakes": [
-              "¿Qué consecuencias tendrá este eje reforzado sobre la seguridad en la península de Corea?",
-              "¿Cómo reaccionará Washington ante este acercamiento?"
+              "¿Qué impacto tendrá la desaparición de Warren Buffett en la gobernanza y la estrategia bursátil de Berkshire Hathaway?",
+              "¿Cómo repartirán sus herederos filántropos su inmenso patrimonio caritativo?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sd5b12e31ea",
+        "topic": "international",
+        "title": "L'Union européenne interdit les applications d'intelligence artificielle de « nudification »",
+        "context": "Le cadre réglementaire européen se renforce face aux dérives technologiques liées aux images intimes générées artificiellement.",
+        "summary": "Une nouvelle disposition est entrée en vigueur dans l'Union européenne pour interdire formellement les applications et les outils d'intelligence artificielle permettant de dénuder des personnes sans leur consentement, pratique dite de « nudification ». La Commission européenne a interpellé de grands acteurs technologiques pour exiger des garanties sur la modération de leurs plateformes.",
+        "plain": "L'Union européenne a interdit les logiciels d'intelligence artificielle capables de créer de faux nus intimes sans l'accord des personnes. Les géants du numérique sont sommés d'empêcher la diffusion de ces contenus.",
+        "chart": null,
+        "stakes": [
+          "Les grandes plateformes technologiques parviendront-elles à bloquer efficacement ces applications illicites ?",
+          "Cette interdiction européenne inspirera-t-elle d'autres législations comparables à travers le monde ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "Deepfake : l’UE interdit les applications et les IA qui dénudent des personnes sans leur consentement",
+            "link": "https://www.humanite.fr/monde/deepfake/deepfake-lue-interdit-les-applications-et-les-ia-qui-denudent-des-personnes-sans-leur-consentement",
+            "publishedAt": "2026-12-02T19:04:27.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Euronews",
+            "title": "L’UE interdit les outils de « nudification », un premier pas contre les deepfakes sexuels",
+            "link": "https://fr.euronews.com/2026/12/02/lue-interdit-les-outils-de-nudification-un-premier-pas-contre-les-deepfakes-sexuels",
+            "publishedAt": "2026-12-02T19:39:29.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Euronews",
+            "title": "UE : l’interdiction des IA de deepfakes sexuels entre en vigueur",
+            "link": "https://fr.euronews.com/2026/12/02/ue-linterdiction-des-ia-de-deepfakes-sexuels-entre-en-vigueur-apple-google-et-meta-vises",
+            "publishedAt": "2026-12-02T18:57:01.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/imago0850315684h.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/monde/deepfake/deepfake-lue-interdit-les-applications-et-les-ia-qui-denudent-des-personnes-sans-leur-consentement"
+        },
+        "i18n": {
+          "en": {
+            "title": "The European Union bans \"nudification\" artificial intelligence applications",
+            "context": "The European regulatory framework is being reinforced in the face of technological abuses linked to artificially generated intimate images.",
+            "summary": "A new provision has entered into force in the European Union to formally ban artificial intelligence applications and tools that allow individuals to be undressed without their consent, a practice known as \"nudification\". The European Commission has challenged major tech players to demand guarantees regarding the moderation of their platforms.",
+            "plain": "The European Union has banned artificial intelligence software capable of creating fake intimate nudes without people's consent. Digital giants are ordered to prevent the dissemination of this content.",
+            "stakes": [
+              "Will major tech platforms manage to effectively block these illicit applications?",
+              "Will this European ban inspire similar legislation around the world?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "La Unión Europea prohíbe las aplicaciones de inteligencia artificial de \"desnudez\" (nudification)",
+            "context": "El marco regulatorio europeo se refuerza frente a los abusos tecnológicos vinculados a imágenes íntimas generadas artificialmente.",
+            "summary": "Una nueva disposición ha entrado en vigor en la Unión Europea para prohibir formalmente las aplicaciones y herramientas de inteligencia artificial que permiten desnudar a personas sin su consentimiento, una práctica conocida como \"nudification\". La Comisión Europea ha interpelado a los grandes actores tecnológicos para exigir garantías sobre la moderación de sus plataformas.",
+            "plain": "La Unión Europea ha prohibido los programas informáticos de inteligencia artificial capaces de crear falsos desnudos íntimos sin el acuerdo de las personas. Se exige a los gigantes digitales que impidan la difusión de estos contenidos.",
+            "stakes": [
+              "¿Lograrán las grandes plataformas tecnológicas bloquear eficazmente estas aplicaciones ilícitas?",
+              "¿Inspirará esta prohibición europea legislaciones similares en todo el mundo?"
             ],
             "chart": null
           }
@@ -1761,276 +1693,276 @@
       }
     ]
   },
-  "storiesAt": "2026-12-02T13:24:53.707Z",
+  "storiesAt": "2026-12-03T04:19:36.498Z",
   "inputHash": null,
   "synthStatus": "partielle",
   "news": {
     "france": [
       {
-        "id": "aea296f3d14",
-        "title": "Exposition : Louis Vuitton, le voyage d'une valise",
-        "link": "https://www.lejdd.fr/culture/exposition-louis-vuitton-le-voyage-dune-valise-190158",
-        "summary": "PHOTOGRAPHIE. Avec cette exposition de Bruno Aveillan, la mythique Alzer devient encore plus iconique.",
-        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/01/13/exposition-la-valise-bruno-aveillan-2_master.jpg?VersionId=G7a52J6.pp_mc9iJ1knN.ms3R2LVomsZ",
-        "publishedAt": "2026-12-02T13:13:40.000Z",
-        "source": "Le JDD",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "a0a3693d855",
-        "title": "L’Assemblée nationale statue sur la fin de la vente de chiens et de chats dans les salons et les foires",
-        "link": "https://www.lefigaro.fr/animaux/l-assemblee-nationale-statue-sur-la-fin-de-la-vente-de-chiens-et-de-chats-dans-les-salons-et-les-foires-20261202",
-        "summary": "Ce projet de loi a pour objectif de limiter les achats d’animaux compulsifs, et ainsi limiter la maltraitance et l’abandon.",
-        "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/02/14a68f7f570cefdccb93f79dbf9830a47aff219c212b28379e8062fb7353a930.jpg",
-        "publishedAt": "2026-12-02T13:11:32.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "af8323a04d2",
-        "title": "Comment l’Église catholique a accueilli les malades du sida il y a trente ans",
-        "link": "https://www.la-croix.com/religion/comment-l-eglise-catholique-a-accueilli-les-malades-du-sida-il-y-a-trente-ans-20261202",
-        "summary": "Mardi 1er décembre 2026, à Paris, l’Atelier des Épinettes célébrait ses 30 ans. Fondé en 1996 par le père Denis Trinez pour offrir un espace artistique aux malades du sida, il était l’un des lieux d’accueil d’inspiration chrétienne, pionnier pour l’époque.",
-        "image": "https://i.la-croix.com/x/2026/12/02/2603073-des-benevoles-et-les-participants-des-epinettes-se.jpg",
-        "publishedAt": "2026-12-02T13:09:27.000Z",
-        "source": "La Croix",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0.5
-      },
-      {
-        "id": "ad03a5617f2",
-        "title": "«La détresse psychologique au travail est un mal français et européen» : le baromètre qui appelle à agir",
-        "link": "https://www.lefigaro.fr/decideurs/management/la-detresse-psychologique-au-travail-est-un-mal-francais-et-europeen-le-barometre-qui-appelle-a-agir-20261202",
-        "summary": "Les chiffres sont alarmants dans un grand nombre de pays. Néanmoins certains de nos voisins européens s’en tirent mieux que d’autres pour remédier au mal-être des salariés.",
-        "image": "https://i.f1g.fr/media/cms/3000x2003_crop/2026/12/01/2b64698c399d62587db8ea1813696b912f73a1b9dc72268b3eb11502d57f1e86.jpg",
-        "publishedAt": "2026-12-02T13:07:19.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "a729366eb56",
-        "title": "\"On demande juste des prix rémunérateurs\" : des agriculteurs bloquent l'autoroute A20 dans le Lot",
-        "link": "https://www.franceinfo.fr/economie/crise/blocus-des-agriculteurs/on-demande-juste-des-prix-remunerateurs-des-agriculteurs-bloquent-l-autoroute-a20-dans-le-lot_8311068.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Une trentaine d'agriculteurs du Lot ont passé la nuit du mardi 1er au mercredi 2 décembre sur l'autoroute A20 pour faire entendre leurs revendications. Alors que les négociations commerciales ont débuté, ils dénoncent la hausse de leurs coûts de production et réclament une meilleure rémunération.",
-        "image": "https://www.franceinfo.fr/pictures/0VIFC_vp1lrFOEtTg9tkpcxpxRk/0x10:1037x594/432x243/filters:format(jpg)/2026/12/02/6b10156f9a967233988043.jpg",
-        "publishedAt": "2026-12-02T13:05:46.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "aebb5b7ae74",
-        "title": "«Nous ne crèverons pas en silence !» Des agriculteurs de la Coordination rurale bloquent l’autoroute A20 dans le Lot",
-        "link": "https://www.liberation.fr/environnement/agriculture/nous-ne-creverons-pas-en-silence-des-agriculteurs-de-la-coordination-rurale-bloquent-lautoroute-a20-dans-le-lot-20261202_YHLYDGGMAFBJRM5LFY4JQ5OPVY/",
-        "summary": "Depuis mardi midi, de nombreux tracteurs perturbent la circulation à hauteur de la commune de Montfaucon. Les agriculteurs protestent contre la hausse des coûts de production, alors que les négociations entre distributeurs et producteurs ont démarré le même jour.",
-        "image": null,
-        "publishedAt": "2026-12-02T13:03:57.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "ac59d715406",
-        "title": "Absence de Jean-Luc Mélenchon, présentatrice de CNN : quel est ce débat des candidats à la présidentielle 2027 diffusé sur BFMTV ce vendredi",
-        "link": "https://programmetv.ouest-france.fr/chaines/programme-tv-bfm-tv-481/absence-de-jean-luc-melenchon-presentatrice-de-cnn-quel-est-ce-debat-des-candidats-a-la-presidentielle-2027-diffuse-sur-bfmtv-ce-vendredi-47775a94-ee34-11f1-abac-4b71c6510ef6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "La campagne présidentielle de 2027 commence à prendre forme sur les plateaux de télévision. Ce vendredi 4 décembre, BFMTV retransmettra un débat consacré à l’intelligence artificielle, avec cinq personnalités politiques parmi lesquelles Marine Le Pen, Édouard Philippe et Gabriel Attal. En revanche, ",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjhhYjJkZTE1NmM4ZjYzYjE5MTkxZjJjZWJjYTUyNjI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=925f09c39f1adced1fb50f69a21f6a259d1ca3178d38138c07570e6c9f959bfe",
-        "publishedAt": "2026-12-02T13:00:05.000Z",
+        "id": "aedc1084ba6",
+        "title": "Guerre en Ukraine : au moins 24 morts en Ukraine hier, plus de 800 drones ukrainiens abattus, l’Otan divisée… Le point sur la nuit",
+        "link": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-au-moins-24-morts-en-ukraine-hier-plus-de-800-drones-ukrainiens-abattus-lotan-divisee-le-point-sur-la-nuit-1bd32a86-ee9c-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Des frappes russes menées mercredi en pleine journée en Ukraine ont fait au moins 24 morts, dont dix à Kiev et six à Kharkiv, et endommagé l’ambassade d’Allemagne dans la capitale ukrainienne. La Russie a annoncé mercredi avoir abattu 852 drones ukrainiens dans la nuit au-dessus d’une quinzaine de s",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMmY1Nzg4ZmRmZGVmY2E0ODZkMzI3NjYzN2UxYmE2MzI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c8a37d36663469f5477e4b0481b7f18d88ed8e35a21acaeb9d1e74ad8dd9eb07",
+        "publishedAt": "2026-12-03T03:57:01.000Z",
         "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "a6746c57275",
-        "title": "Immobilier : le DPE en sursis",
-        "link": "https://www.valeursactuelles.com/clubvaleurs/immobilier/immobilier-le-dpe-en-sursis",
-        "summary": "Le match autour du DPE est loin d’être terminé. Le 17 novembre, à l’Assemblée nationale, le Rassemblement national avait spectaculairement torpillé l’interdiction de louer les logements dits “passoires thermiques”, c’est-à-dire... L’article Immobilier : le DPE en sursis est apparu en premier sur Val",
-        "image": null,
-        "publishedAt": "2026-12-02T12:58:40.000Z",
-        "source": "Valeurs actuelles",
+        "id": "a8cde006e08",
+        "title": "Et si vous passiez Noël en maillot de bain ?",
+        "link": "https://www.lefigaro.fr/voyages/selection/et-si-vous-passiez-noel-en-maillot-de-bain-20261203",
+        "summary": "Fuir le froid, sans aller au bout du monde : pour Noël, cinq destinations permettent de troquer le manteau contre le maillot de bain. Des Canaries au Mexique, en passant par le Cap-Vert, la Guadeloupe et la République dominicaine, voici où se baigner en décembre, et ce que chaque voyage réserve en d",
+        "image": "https://i.f1g.fr/media/cms/3000x2250_crop/2026/11/30/f28fc4f924073f4be3233a77ac44543bd461b6a1945820a20d641228ee9a7aab.jpg",
+        "publishedAt": "2026-12-03T03:30:00.000Z",
+        "source": "Le Figaro",
         "lang": "fr",
         "country": "FR",
-        "lean": 2
+        "lean": 1.5
       },
       {
-        "id": "ae8b56e8f8a",
-        "title": "Pétition contre CNews : les députés de droite étouffent la mobilisation massive en organisent un débat dénué de sens sur la liberté d’expression",
-        "link": "https://www.humanite.fr/medias/assemblee-nationale/petition-contre-cnews-les-deputes-de-droite-etouffent-la-mobilisation-massive-en-organisent-un-debat-denue-de-sens-sur-la-liberte-dexpression",
-        "summary": "Le 6&nbsp;janvier à l’Assemblée nationale, la droite organise un débat sur la liberté d’expression et le pluralisme. Une manière de détourner le regard de CNews qui, selon la gauche, mériterait un débat à part entière après l’attentat raciste de Trappes.",
-        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/cnews.jpg?w=1200",
-        "publishedAt": "2026-12-02T12:57:56.000Z",
-        "source": "L'Humanité",
+        "id": "a11946b3a6f",
+        "title": "Témoins de l’Avent",
+        "link": "https://www.la-croix.com/a-vif/temoins-de-l-avent-20261202",
+        "summary": "Durant la période de l’Avent, souligne Frédéric Boyer dans sa chronique hebdomadaire, « nous devenons attentifs non pas à ce qui se montre, à ce qui apparaît, mais à ce qui ne se voit pas encore, ne s’entend pas, ne se montre pas ». Une invitation à ouvrir nos existences au mystère de l’inattendu.",
+        "image": "https://i.la-croix.com/x/2026/03/12/2363995-frederic-boyer-ecrivain.jpg",
+        "publishedAt": "2026-12-03T03:00:20.000Z",
+        "source": "La Croix",
         "lang": "fr",
         "country": "FR",
-        "lean": -2
+        "lean": 0.5
       },
       {
-        "id": "a6b024a9a5c",
-        "title": "Etoiles, astéroïdes, trous noirs : après plus de dix ans dans l’espace, la sonde Gaia catalogue 2,8 milliards d’objets célestes",
-        "link": "https://www.liberation.fr/sciences/espace/etoiles-asteroides-trous-noirs-apres-plus-de-dix-ans-dans-lespace-la-sonde-gaia-catalogue-28-milliards-dobjets-celestes-20261202_3A7KNIMCCFGMBLO676K5MYPRB4/",
-        "summary": "L’Agence spatiale européenne publie ce mercredi 2 décembre l’inventaire le plus complet des astres, avec des mesures précises de position, vitesse et composition de lumière. Une mine d’or pour nourrir la recherche astronomique.",
+        "id": "a279298416c",
+        "title": "Affaire Nvidia : Alice Huang, la maîtresse de Jensen Huang, lui a demandé de l’embaucher, révèle un député démocrate",
+        "link": "https://www.lemonde.fr/international/article/2026/12/03/affaire-nvidia-alice-huang-la-maitresse-de-jensen-huang-lui-a-demande-de-l-embaucher-revele-un-depute-democrate_6817771_3210.html",
+        "summary": "Après l’audition du patron de Nvidia, c’était au tour de Tim Teter, directeur juridique de l’entreprise, d’être entendu, mercredi, par les élus du Congrès américain. Les révélations issues de cet échange mettent dans l’embarras Jensen Huang, toujours plus embourbé dans ce scandale.",
+        "image": "https://img.lemde.fr/2026/11/26/297/0/3570/1785/644/322/60/0/4b07115_ftp-1-odcq7i375bnk-2026-11-26t033544z-1982193230-rc2138aaf62x-rtrmadp-3-nvidia-ceo-usa-intelligence.JPG",
+        "publishedAt": "2026-12-03T02:59:45.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "ab4569941e3",
+        "title": "Aux Etats-Unis, la justice autorise finalement l’exécution de Nidal Hasan, condamné à mort pour la tuerie de Fort Hood en 2009",
+        "link": "https://www.lemonde.fr/international/article/2026/12/03/aux-etats-unis-la-justice-autorise-finalement-l-execution-de-nidal-hasan-condamne-a-mort-pour-la-tuerie-de-fort-hood-en-2009_6817706_3210.html",
+        "summary": "Une cour d’appel a estimé que le juge de première instance ayant prononcé, lundi, la suspension de l’exécution avait commis une « erreur juridique ». La fusillade, commise sur une base militaire texane, s’était soldée par la mort de treize personnes.",
+        "image": "https://img.lemde.fr/2026/11/24/0/0/4286/2143/644/322/60/0/da7fb0b_ftp-1-7gcavbgejgtp-e3b8671e53f44281b0eb589732564238-0-28e0831b285b40a1b626d8470225b909.jpg",
+        "publishedAt": "2026-12-03T00:46:40.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "ab5e59b1e8e",
+        "title": "Présidentielle : Teddy Riner dément à nouveau les rumeurs sur son retrait et nomme un directeur de campagne",
+        "link": "https://www.liberation.fr/politique/elections/presidentielle-teddy-riner-dement-a-nouveau-les-rumeurs-sur-son-retrait-et-nomme-un-nouveau-directeur-de-campagne-20261202_VJSCAFWSPZCTBA7UEYH6GXV6KQ/",
+        "summary": "Malgré des polémiques et des départs en série au sein de son équipe, le judoka a rappelé une fois de plus ce mercredi 2 décembre qu’il ne comptait pas jeter l’éponge.",
         "image": null,
-        "publishedAt": "2026-12-02T12:55:00.000Z",
+        "publishedAt": "2026-12-02T21:25:50.000Z",
         "source": "Libération",
         "lang": "fr",
         "country": "FR",
         "lean": -1.5
       },
       {
-        "id": "ae5a9fad214",
-        "title": "Accusé de violences sur son ex-compagne, le streameur Fugu a été placé en garde à vue",
-        "link": "https://www.lemonde.fr/pixels/article/2026/12/02/accuse-de-violences-sur-son-ex-compagne-le-streameur-fugu-a-ete-place-en-garde-a-vue_6817543_4408996.html",
-        "summary": "Suivi par 1,3 million d’internautes sur Twitch, Maxime M. est accusé par une autre créatrice de contenu sur Twitch, Helydia, de violences physiques et psychologiques.",
-        "image": "https://img.lemde.fr/2026/12/02/179/0/2880/1440/644/322/60/0/b5c1dc2_upload-1-hr4b79bfuyo9-capture-d-e-cran-2026-12-02-a-13-42-48.png",
-        "publishedAt": "2026-12-02T12:49:34.000Z",
-        "source": "Le Monde",
+        "id": "aaf2f0820d4",
+        "title": "Le Haut-Savoyard accusé d'avoir tué son ex-petite amie aux États-Unis refuse l'extradition vers le Nebraska, où il risque la peine de mort",
+        "link": "https://www.franceinfo.fr/societe/feminicides/le-haut-savoyard-accuse-d-avoir-tue-son-ex-petite-amie-aux-etats-unis-refuse-l-extradition-vers-le-nebraska-ou-il-risque-la-peine-de-mort_8311731.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Un Français de 21 ans risque la peine de mort dans l'État du Nebraska, aux États-Unis, accusé d’avoir poignardé à mort Lauren Becker, une Américaine de 22 ans avec qui il avait eu une brève relation. Le jeune Haut-Savoyard a été arrêté le soir même à l’aéroport, alors qu’il s’apprêtait à rentrer en ",
+        "image": "https://www.franceinfo.fr/pictures/zLqgzLNHrU5vsj94cp0FeyVk8yI/0x125:959x665/432x243/filters:format(jpg)/2026/12/02/6b108a0371fd6206029665.jpg",
+        "publishedAt": "2026-12-02T21:14:25.000Z",
+        "source": "franceinfo",
         "lang": "fr",
         "country": "FR",
-        "lean": -1
+        "lean": 0
       },
       {
-        "id": "a4bf8f2c039",
-        "title": "Emmanuel Macron candidat en 2032 ? Toutes ces fois où le président a ouvert la porte à un retour",
-        "link": "https://www.lexpress.fr/politique/emmanuel-macron-candidat-en-2032-toutes-ces-fois-ou-le-president-a-ouvert-la-porte-a-un-retour-B4C5PV5N2NG4VFDJP6EPRWNGBA/",
+        "id": "a7af5a87c85",
+        "title": "Présidentielle 2027 : Édouard Philippe à Massy, la solitude du candidat de fond",
+        "link": "https://www.valeursactuelles.com/clubvaleurs/politique/presidentielle-2027-edouard-philippe-a-massy-la-solitude-du-candidat-de-fond",
+        "summary": "Krasnoïarsk, Irkoutsk, Verkhnéoudinsk, Tobolsk, Vladivostok… Notre voisin d’en face lit La Prose du Transsibérien, de Blaise Cendrars. Le domaine du rêve et de l’échappée. Mais voici déjà la gare de... L’article Présidentielle 2027 : Édouard Philippe à Massy, la solitude du candidat de fond est appa",
+        "image": null,
+        "publishedAt": "2026-12-02T21:00:52.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a09fa8f481c",
+        "title": "Comment l’étude d’échantillons d’astéroïdes ouvre des pistes nouvelles sur les origines de la vie",
+        "link": "https://www.lefigaro.fr/sciences/comment-l-etude-d-echantillons-d-asteroides-ouvre-des-pistes-nouvelles-sur-les-origines-de-la-vie-20261202",
+        "summary": "DÉCRYPTAGE - Grâce à l’étude de deux astéroïdes, Ryugu et Bennu, une équipe japonaise a fait des découvertes sur le phosphore, un atome que l’on trouve partout dans le vivant. Et s’interroge sur la manière dont il a pu s’incorporer.",
+        "image": "https://i.f1g.fr/media/cms/2048x1152_crop/2026/12/02/f2d164a387396c9083b6fb38ecf8aa03e182abf96d9a040f86324ec244d47f6c.png",
+        "publishedAt": "2026-12-02T20:45:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "aa2ed734f71",
+        "title": "Que faisait un drone au-dessus des Invalides ? Deux Russes arrêtés et expulsés pour avoir piloté l'engin",
+        "link": "https://www.franceinfo.fr/internet/drones/que-faisait-un-drone-au-dessus-des-invalides-deux-russes-arretes-et-expulses-pour-avoir-pilote-l-engin_8311710.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Que faisait un drone au-dessus des Invalides, en plein Paris, la semaine dernière ? Outre le tombeau de Napoléon, le monument est un site sensible où travaillent des équipes chargées de protéger l’État contre les cyberattaques. La police a rapidement repéré l’appareil et interpellé les deux Russes q",
+        "image": "https://www.franceinfo.fr/pictures/kWigiUwsZFilRkFnjX6BE0WtphI/0x17:1165x673/432x243/filters:format(jpg)/2026/12/02/6b10821504e40403245371.jpg",
+        "publishedAt": "2026-12-02T20:40:56.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a7917411b9e",
+        "title": "Maisons fissurées : des millions de propriétaires menacés par un malheur climatique encore trop méconnu",
+        "link": "https://www.liberation.fr/idees-et-debats/editorial/maisons-fissurees-des-millions-de-proprietaires-menaces-par-un-malheur-climatique-encore-trop-meconnu-20261202_YJV6YLHZBVDRHLFQ6ZVIRXW2JA/",
+        "summary": "Derrière le terme un peu complexe de «retrait-gonflement des argiles» se cache une réalité tristement simple : des maisons dégradées qui se déprécient et des habitants démunis et mal indemnisés.",
+        "image": null,
+        "publishedAt": "2026-12-02T20:03:09.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "ae7bd836323",
+        "title": "Michael Caine, une longue carrière jalonnée de succès",
+        "link": "https://www.humanite.fr/culture-et-savoir/cinema/michael-caine-une-longue-carriere-jalonnee-de-succes",
+        "summary": "140 films, deux Oscars du meilleur second rôle, l’acteur britannique a brillé dans tous les registres. Il est décédé mardi, à 93 ans.",
+        "image": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672",
+        "publishedAt": "2026-12-02T20:00:00.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "a3d60602477",
+        "title": "Royaume-Uni : ces documents gouvernementaux que l’IA aurait largement rédigés",
+        "link": "https://www.lexpress.fr/monde/europe/royaume-uni-ces-documents-gouvernementaux-que-lia-aurait-largement-rediges-OPX35O6ANRHAFEB5Z2P22DQ4BQ/",
         "summary": "",
-        "image": "https://www.lexpress.fr/resizer/v2/UPDTLEGI6BEJREU5O5TEAVAOVU.JPG?auth=cdba3d9af74941b21d9cb07a50bf7f3fa7eed51fee5f0f1c98f99cb054acfe68&smart=true&width=4070&height=2713",
-        "publishedAt": "2026-12-02T12:40:00.000Z",
+        "image": "https://www.lexpress.fr/resizer/v2/GSLY6O5CYRDF3IXZ6Z26NFQJCE.jpg?auth=c74e5bbb2c004c5add3365a398a0a6c2f73162c3348242b22045a066a4af9d75&smart=true&width=1536&height=1152",
+        "publishedAt": "2026-12-02T18:33:00.000Z",
         "source": "L'Express",
         "lang": "fr",
         "country": "FR",
         "lean": 1
       },
       {
-        "id": "af1788659c1",
-        "title": "Le télescope Gaia livre la cartographie la plus complète de la Voie lactée",
-        "link": "https://www.lemonde.fr/sciences/article/2026/12/02/le-telescope-gaia-livre-la-cartographie-la-plus-complete-de-la-voie-lactee_6817541_1650684.html",
-        "summary": "Le télescope a notamment permis ⁠l’identification de ‌23 trous noirs dormants liés gravitationnellement à une étoile compagne dans ce que les astronomes appellent un système binaire.",
-        "image": "https://img.lemde.fr/2026/12/02/500/0/6000/3000/644/322/60/0/84b74f4_ftp-1-scp6ummw1tqg-bba77abba4c24a049b35812f0bbb8634-1-d80f33c152374a1da03381c89892adde.jpg",
-        "publishedAt": "2026-12-02T12:03:45.000Z",
-        "source": "Le Monde",
+        "id": "a4eb023a777",
+        "title": "INFO JDD. Risque de troubles à l'ordre public : une conférence de Raphaël Arnault à Nanterre interdite par la préfecture",
+        "link": "https://www.lejdd.fr/Societe/info-jdd-risque-de-trouble-a-lordre-public-une-conference-de-raphael-arnault-a-nanterre-interdite-par-la-prefecture-190335",
+        "summary": "Le député fiché S ne pourra finalement pas tenir sa conférence dans une librairie de Nanterre. Le préfet des Hauts-de-Seine, Alexandre Brugère, a pris ce mercredi soir un arrêté d’interdiction, invoquant des risques de troubles à l’ordre public, révèle le JDD.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/02/18/sipa_01296749_000098.jpg?VersionId=eYwfD1IFe3ixUTUbCk7wUpnHVKb_bHId",
+        "publishedAt": "2026-12-02T18:17:08.000Z",
+        "source": "Le JDD",
         "lang": "fr",
         "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "aecdb3bb745",
-        "title": "Situation \"absurde\", \"défaillance de l’Etat\"… La droite et l'extrême droite au soutien de Robert Ménard, condamné pour avoir refusé de marier un Algérien sous OQTF",
-        "link": "https://www.franceinfo.fr/politique/robert-menard/situation-absurde-defaillance-de-l-etat-la-droite-et-l-extreme-droite-au-soutien-de-robert-menard-condamne-pour-avoir-refuse-de-marier-un-algerien-sous-oqtf_8310660.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Le président du Sénat, Gérard Larcher, demande notamment un changement de la loi pour interdire le mariage lorsqu'un des futurs époux est en situation irrégulière.",
-        "image": "https://www.franceinfo.fr/pictures/pQEWIFoZsLRDvHO7HfgqxsFqKh4/0x0:6674x3754/432x243/filters:format(jpg)/2026/12/02/6b0fd01cab6a4193780052.jpg",
-        "publishedAt": "2026-12-02T10:20:20.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
+        "lean": 2
       }
     ],
     "monde": [
       {
-        "id": "ab159c6a409",
-        "title": "tagesschau",
-        "link": "https://www.tagesschau.de/tagesschau/ts-82474.html",
-        "summary": "tagesschau",
-        "image": null,
-        "publishedAt": "2026-12-02T13:12:34.000Z",
+        "id": "a158408a6fb",
+        "title": "US-Richter billigt 35-Millionen-Dollar-Vergleich mit Epstein-Opfern",
+        "link": "https://www.tagesschau.de/ausland/amerika/epstein-opfer-104.html",
+        "summary": "Kein Fehlverhalten gestehen der frühere Anwalt und Buchmacher des verurteilten Sexualstraftäters Epstein ein. Dafür leisten sie eine Zahlung von 35 Millionen Dollar und legen eine Klage aus dem Jahr 2024 bei.",
+        "image": "https://images.tagesschau.de/image/47980567-63df-4262-a34d-eb3233ebfa32/AAABojnA-VI/AAABnSSvrFg/16x9-big/jeffrey-epstein-134.jpg?width=1920",
+        "publishedAt": "2026-12-03T04:01:56.000Z",
         "source": "Tagesschau",
         "lang": "de",
         "country": "DE",
         "lean": 0
       },
       {
-        "id": "aca87987f41",
-        "title": "Risk of Ukraine war spreading to other countries has grown in an alarming way, Rubio says – Europe live",
-        "link": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
-        "summary": "Nato’s Rutte opens meeting of foreign ministers by urging countries to do ‘all they can’ to help Ukraine during ‘difficult winter’ Oh – interesting. US secretary of state Marco Rubio is now speaking again in Brussels, and he offers some support – or at least understanding – for Poland’s push to shoo",
-        "image": "https://i.guim.co.uk/img/media/80bb86787477c17d835c2cc0d58dc6e88079dc6c/1085_447_5045_4036/master/5045.jpg?width=140&quality=85&auto=format&fit=max&s=d5e90b6b51697611391148a401f99b09",
-        "publishedAt": "2026-12-02T13:12:21.000Z",
-        "source": "The Guardian",
-        "lang": "en",
-        "country": "GB",
-        "lean": -1.5
-      },
-      {
-        "id": "a985d1792a2",
-        "title": "Where will Warren Buffett's billions go?",
-        "link": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-        "summary": "Widely regarded as the world's most successful investor, Buffett pledged to donate more than 99% of his wealth to philanthropy.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/18c9/live/73300530-ee4f-11f1-b874-cd6f22e3a956.jpg",
-        "publishedAt": "2026-12-02T13:11:25.000Z",
+        "id": "a3290a6c3b1",
+        "title": "Trump condemns decision to strip John Wayne's name from California airport",
+        "link": "https://www.bbc.co.uk/news/articles/cqj3k8gj8xlgo?at_medium=RSS&at_campaign=rss",
+        "summary": "The president has criticised officials in Orange County for \"unfairly\" voting to rename John Wayne Airport.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbca/live/bc645de0-ee73-11f1-b90e-97940d1d4fba.jpg",
+        "publishedAt": "2026-12-03T03:46:06.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
         "lean": 0
       },
       {
-        "id": "ae88f22cd09",
-        "title": "Lawmaker says Jensen Huang admitted Nvidia chips were diverted to China – live",
-        "link": "https://www.theguardian.com/us-news/live/2026/dec/02/jensen-huang-nvidia-china-donald-trump-chuck-schumer-epstein-files-us-politics-latest-updates",
-        "summary": "Members of Congress say the Nvidia chief failed to answer key questions and accused him of ‘wilful blindness’ Sign up for the Breaking News US email Donald Trump is in Washington today. He’ll spend the day in closed-door meetings and will host two Christmas receptions at 4pm and 8pm ET. If anything ",
-        "image": "https://i.guim.co.uk/img/media/3a2c357619ca5facc276c656804087befb505435/617_0_4167_3335/master/4167.jpg?width=140&quality=85&auto=format&fit=max&s=ac8ffc77cc554e827169e5b0e771f873",
-        "publishedAt": "2026-12-02T13:01:44.000Z",
+        "id": "adc00521067",
+        "title": "Jess Wilson rewards loyal MPs and former Liberal leaders as she reveals new cabinet",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/03/jess-wilson-rewards-loyal-mps-and-former-liberal-leaders-as-she-reveals-new-cabinet-ntwnfb",
+        "summary": "Former opposition leader John Pesutto to become lower house speaker as new Victorian premier says he will bring ‘gravitas’ to role Get our daily political email , free app or daily news podcast The Victorian premier, Jess Wilson, has announced her cabinet after the Coalition’s historic victory at th",
+        "image": "https://i.guim.co.uk/img/media/2f2ff42e6e9a34154fce64917db74513b864a3cd/989_107_4040_3232/master/4040.jpg?width=140&quality=85&auto=format&fit=max&s=b0138fd03333b95182aef8047bd7a1cb",
+        "publishedAt": "2026-12-03T03:38:40.000Z",
         "source": "The Guardian",
         "lang": "en",
         "country": "GB",
         "lean": -1.5
       },
       {
-        "id": "a0d261d6a5b",
-        "title": "England end tour with whimper after two debuts to forget",
-        "link": "https://www.telegraph.co.uk/cricket/2026/12/02/australia-vs-england-live-score-latest-updates-fifth-t20/",
-        "summary": "England end tour with whimper after two debuts to forget",
-        "image": "https://www.telegraph.co.uk/content/dam/cricket/2026/12/02/TELEMMGLPICT000513713836_17962134977540_trans_NvBQzQNjv4Bqx5yi85tqh-LUMTaL4abkTwn372hH9DBfP6gq31xIssI.jpeg",
-        "publishedAt": "2026-12-02T12:30:26.000Z",
+        "id": "a912e355fb3",
+        "title": "Temperatures break records, and hit levels not expected for years",
+        "link": "https://news.sky.com/story/climate-change-temperatures-break-records-and-hit-levels-not-expected-for-years-13619419",
+        "summary": "Earth's average temperature in November smashed records - and soared to a level of warmth that many climate models didn't expect for another eight years.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-climate-temperatures_7423031.jpg?20261203034020",
+        "publishedAt": "2026-12-03T03:36:00.000Z",
+        "source": "Sky News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0.5
+      },
+      {
+        "id": "ac62347ff0e",
+        "title": "Rubio warns Ukraine war risks spreading into other countries",
+        "link": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+        "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading on Nato territory.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
+        "publishedAt": "2026-12-02T23:41:16.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a592c0feb2a",
+        "title": "Goal-shy Arsenal four games without a win after wasteful display at Brentford",
+        "link": "https://www.telegraph.co.uk/football/2026/12/02/brentford-vs-arsenal-live-score-updates-premier-league/",
+        "summary": "Goal-shy Arsenal four games without a win after wasteful display at Brentford",
+        "image": "https://www.telegraph.co.uk/content/dam/football/2026/12/02/TELEMMGLPICT000513805678_17962509623310_trans_NvBQzQNjv4Bq8uevUnK15UalWFmvvIPvmrAl-rH7Y2E9PwH3istsVQw.jpeg",
+        "publishedAt": "2026-12-02T23:26:56.000Z",
         "source": "The Telegraph",
         "lang": "en",
         "country": "GB",
         "lean": 1.5
       },
       {
-        "id": "ab1477ec2a6",
-        "title": "International efforts intensify to revive stalled Libya talks",
-        "link": "https://www.dw.com/en/international-efforts-intensify-to-revive-stalled-libya-talks/a-80108729?maca=en-rss-en-world-4025-rdf",
-        "summary": "Both of Libya's rival administrations are strengthening ties with Turkey as all sides hope to benefit from the Mediterranean deal that the EU opposes. Is this the beginning of the end of Libya's split governments?",
+        "id": "a04d3d6a5ec",
+        "title": "Syrian ex-general accused over chemical weapons use held in France",
+        "link": "https://www.theguardian.com/world/2026/dec/02/syria-general-arrested-france-chemical-attacks-2013-bassam-al-hassan",
+        "summary": "Bassam al-Hassan arrested in connection with 2013 attacks after being extradited from Lebanon, prosecutors say Syrian former general Bassam al-Hassan has been taken into custody in France over chemical attacks in Syria in 2013 after his extradition from Lebanon, French anti-terror prosecutors said. ",
+        "image": "https://i.guim.co.uk/img/media/aeec8a8ef484c0e31c05ffd79b01b0197e369591/108_0_1654_1323/master/1654.jpg?width=140&quality=85&auto=format&fit=max&s=a0ffc01a5009d6de0f0759b406d22a5a",
+        "publishedAt": "2026-12-02T22:56:58.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "ab933d4b18b",
+        "title": "Syria general, Assad adviser extradited to France on war crime charges",
+        "link": "https://www.dw.com/en/syria-general-assad-adviser-extradited-to-france-on-war-crime-charges/a-80123821?maca=en-rss-en-world-4025-rdf",
+        "summary": "Bassam Hassan, a senior Syrian military officer and adviser to former President Bashar Assad, is in custody in France, weeks after his arrest in Lebanon. He's charged with complicity in a 2013 sarin gas attack.",
         "image": null,
-        "publishedAt": "2026-12-02T10:55:00.000Z",
+        "publishedAt": "2026-12-02T20:23:00.000Z",
         "source": "Deutsche Welle",
         "lang": "en",
         "country": "DE",
         "lean": 0
-      },
-      {
-        "id": "a69e138083e",
-        "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
-        "link": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
-        "summary": "At least five people have died and more than 50 were injured in Ukraine after a major Russian attack on Tuesday, local authorities have said.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57a/live/a6d8d1b0-edef-11f1-a094-5fdc692f3e33.jpg",
-        "publishedAt": "2026-12-02T01:54:24.000Z",
-        "source": "BBC News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0
-      },
-      {
-        "id": "aa39c9b37d7",
-        "title": "Israel 'committed war crimes' in Lebanon, UN report suggests",
-        "link": "https://news.sky.com/story/israel-committed-war-crimes-in-lebanon-un-report-suggests-13618662",
-        "summary": "A UN investigation has found there are \"reasonable grounds to believe\" that Israel committed war crimes and crimes against humanity in Lebanon earlier this year.",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-israel-lebanon_7421247.jpg?20261201110508",
-        "publishedAt": "2026-12-01T10:11:00.000Z",
-        "source": "Sky News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0.5
       }
     ]
   },
@@ -2129,13 +2061,13 @@
       "name": "The Telegraph (GB)",
       "url": "https://www.telegraph.co.uk/rss.xml",
       "ok": true,
-      "count": 4
+      "count": 7
     },
     {
       "name": "Sky News (GB)",
       "url": "https://feeds.skynews.com/feeds/rss/world.xml",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "Deutsche Welle (DE)",
@@ -2159,7 +2091,7 @@
       "name": "NPR (US)",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 8
+      "count": 4
     },
     {
       "name": "The New York Times (US)",
@@ -2213,7 +2145,7 @@
       "name": "Daily Sabah (TR)",
       "url": "https://www.dailysabah.com/rssFeed/10",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "name": "The Times of India (IN)",
