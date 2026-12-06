@@ -1,0 +1,2155 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T13:52:13.038Z",
+  "status": "partielle",
+  "stories": {
+    "france": [
+      {
+        "id": "sdc550ac667",
+        "topic": "societe",
+        "title": "Paris débaptise une rue pour honorer Malik Oussekine 40 ans après",
+        "context": "En 1986, Malik Oussekine, un étudiant de 22 ans, est mort sous les coups de policiers en marge d'une manifestation. Quarante ans plus tard, sa mémoire fait toujours l'objet de commémorations et de débats publics en France.",
+        "summary": "La municipalité de Paris rend hommage ce dimanche à Malik Oussekine et annonce qu'une avenue du 12e arrondissement portera désormais son nom. Cette voie, baptisée jusqu'ici d'après le général Lamoricière, figure de la colonisation en Algérie, est rebaptisée à l'initiative de la ville. La presse aborde l'événement sous des angles différents : L'Humanité rappelle les faits et critique le traitement médiatique estimé complaisant envers les forces de l'ordre. De leur côté, Le JDD et franceinfo s'intéressent aux symboles de cette décision qui remplace un nom lié à la conquête coloniale par celui de l'étudiant. La mairie souligne quant à elle la volonté d'accorder une reconnaissance officielle à cette mémoire.",
+        "plain": "EN CLAIR : Paris rend hommage à Malik Oussekine, tué par la police il y a 40 ans, en donnant son nom à une avenue de la capitale. Cette décision remplace le nom d'un général colonial et suscite des réactions variées dans les médias.",
+        "chart": null,
+        "stakes": [
+          "Quelle place accorder aux figures coloniales et policières dans la mémoire collective ?",
+          "Comment faire évoluer le nom des voies publiques face aux revendications mémorielles ?",
+          "Comment la société française aborde-t-elle la question des violences policières passées ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "\"La mémoire devient aussi officielle\" : un hommage à Malik Oussekine, tué il y a 40 ans sous les coups de policiers",
+            "link": "https://www.franceinfo.fr/culture/patrimoine/histoire/la-memoire-devient-aussi-officielle-un-hommage-a-malik-oussekine-tue-il-y-a-40-ans-sous-les-coups-de-policiers_8317119.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-06T13:27:12.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "franceinfo",
+            "title": "Paris va donner le nom de Malik Oussekine, 40 ans après la mort de l'étudiant tué par la police, à l'avenue Lamoricière, baptisée d'après un figure de la colonisation de l'Algérie",
+            "link": "https://www.franceinfo.fr/france/ile-de-france/paris/a-paris-l-avenue-lamoriciere-figure-de-la-colonisation-de-l-algerie-sera-rebaptisee-malik-oussekine-annonce-la-mairie_8316936.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-06T11:27:42.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Quand le JDD invente le « syndrome Malik Oussekine » pour expliquer « la retenue » des policiers face aux manifestants",
+            "link": "https://www.humanite.fr/politique/jdd-journal-du-dimanche/quand-le-jdd-invente-le-syndrome-malik-oussekine-pour-expliquer-la-retenue-des-policiers-face-aux-manifestants",
+            "publishedAt": "2026-12-06T13:16:32.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "À Paris, une avenue rebaptisée en hommage à Malik Oussekine, frappé à mort par des policiers il y a 40 ans",
+            "link": "https://www.humanite.fr/societe/malik-oussekine/a-paris-une-rue-rebaptisee-en-hommage-a-malik-oussekine-frappe-a-mort-par-des-policiers-il-y-a-40-ans",
+            "publishedAt": "2026-12-06T11:17:28.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Paris : l’avenue Lamoricière, figure de la colonisation de l’Algérie, sera renommée Malik Oussekine",
+            "link": "https://www.lejdd.fr/Societe/paris-lavenue-lamoriciere-figure-de-la-colonisation-de-lalgerie-sera-renommee-malik-oussekine-190644",
+            "publishedAt": "2026-12-06T12:27:33.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/PYwWnnJ6oP9FV5cjN_gEkf4kIa4/0x79:1168x736/432x243/filters:format(jpg)/2026/12/06/6b1557174ea79191742848.png",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/culture/patrimoine/histoire/la-memoire-devient-aussi-officielle-un-hommage-a-malik-oussekine-tue-il-y-a-40-ans-sous-les-coups-de-policiers_8317119.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Paris renames a street to honor Malik Oussekine 40 years later",
+            "context": "In 1986, Malik Oussekine, a 22-year-old student, died after being beaten by police officers on the sidelines of a demonstration. Forty years later, his memory is still the subject of commemorations and public debate in France.",
+            "summary": "The Paris municipality is paying tribute this Sunday to Malik Oussekine and announcing that an avenue in the 12th arrondissement will now bear his name. This street, previously named after General Lamoricière, a figure of the colonization in Algeria, is being renamed at the initiative of the city. The press approaches the event from different angles: L'Humanité recalls the facts and criticizes the media treatment, which it considers complacent toward law enforcement. Meanwhile, Le JDD and franceinfo focus on the symbolism of this decision, which replaces a name linked to colonial conquest with that of the student. The city hall, for its part, emphasizes the desire to grant official recognition to this memory.",
+            "plain": "IN SHORT: Paris is paying tribute to Malik Oussekine, killed by police 40 years ago, by naming an avenue in the capital after him. This decision replaces the name of a colonial general and has sparked varied reactions in the media.",
+            "stakes": [
+              "What place should be given to colonial and police figures in collective memory?",
+              "How to change the names of public roads in the face of memorial demands?",
+              "How does French society approach the issue of past police violence?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "París rebautiza una calle para honrar a Malik Oussekine 40 años después",
+            "context": "En 1986, Malik Oussekine, un estudiante de 22 años, murió a manos de la policía al margen de una manifestación. Cuarenta años después, su memoria sigue siendo objeto de conmemoraciones y debates públicos en Francia.",
+            "summary": "El ayuntamiento de París rinde homenaje este domingo a Malik Oussekine y anuncia que una avenida del distrito 12 llevará su nombre. Esta vía, bautizada hasta ahora con el nombre del general Lamoricière, figura de la colonización en Argelia, es rebautizada por iniciativa de la ciudad. La prensa aborda el acontecimiento desde diferentes ángulos: L'Humanité recuerda los hechos y critica el trato mediático, considerado complaciente con las fuerzas del orden. Por su parte, Le JDD y franceinfo se interesan por los símbolos de esta decisión, que sustituye un nombre vinculado a la conquista colonial por el del estudiante. El ayuntamiento subraya, por su parte, la voluntad de conceder un reconocimiento oficial a esta memoria.",
+            "plain": "EN CLARO: París rinde homenaje a Malik Oussekine, asesinado por la policía hace 40 años, dando su nombre a una avenida de la capital. Esta decisión sustituye el nombre de un general colonial y suscita reacciones variadas en los medios.",
+            "stakes": [
+              "¿Qué lugar se debe conceder a las figuras coloniales y policiales en la memoria colectiva?",
+              "¿Cómo cambiar el nombre de las vías públicas frente a las reivindicaciones de la memoria?",
+              "¿Cómo aborda la sociedad francesa la cuestión de la violencia policial pasada?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s54d1f46866",
+        "topic": "politique",
+        "title": "Présidentielle 2027 : début des grandes manœuvres à droite et à gauche",
+        "context": "Bien que l'élection présidentielle française soit prévue pour 2027, les déclarations de candidature, les alliances et les appels au rassemblement se multiplient déjà au sein de l'échiquier politique.",
+        "summary": "Plusieurs mouvements s'organisent au sein du paysage politique français. Près de 200 parlementaires ont signé une tribune réclamant un débat public entre Édouard Philippe, Gabriel Attal, David Lisnard et Bruno Retailleau, une démarche acceptée par les intéressés d'après La Croix et Libération. David Lisnard enregistre le soutien de deux élus issus du camp présidentiel, dont l'ancien ministre Guillaume Kasbarian. À gauche, Jean-Luc Mélenchon a réuni ses partisans au Havre pour lancer sa campagne, une intervention au cours de laquelle le leader insoumis a accusé le gouvernement israélien d'ingérence dans les élections françaises, déclenchant de vives polémiques relayées par Le JDD. Politico et Le Monde soulignent l'intensification précoce des campagnes électorales.",
+        "plain": "EN CLAIR : Les personnalités politiques accélèrent leurs préparatifs pour la présidentielle de 2027. Des débats s'organisent à droite et au centre, tandis que Jean-Luc Mélenchon lance sa campagne sur fond de controverses.",
+        "chart": null,
+        "stakes": [
+          "Qui émergera comme leader du centre et de la droite pour 2027 ?",
+          "Comment les alliances transpartisanes vont-elles recomposer le paysage politique ?",
+          "Quelle stratégie adoptera la gauche face aux accusations et débats internes ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "TEMOIGNAGES. \"Un grand moment de mobilisation\" : les jeunes insoumis déterminés à profiter de Noël pour tenter de convaincre leur famille de voter Mélenchon",
+            "link": "https://www.franceinfo.fr/elections/temoignages-un-grand-moment-de-mobilisation-les-jeunes-insoumis-determines-a-profiter-de-noel-pour-tenter-de-convaincre-leur-famille-de-voter-melenchon_8316552.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-06T07:09:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde",
+            "title": "EN DIRECT, présidentielle 2027 : suivez les meetings de Raphaël Glucksmann à Paris et Fabien Roussel dans le Pas-de-Calais",
+            "link": "https://www.lemonde.fr/politique/live/2026/12/06/en-direct-presidentielle-2027-les-deputes-macronistes-nicolas-metzdorf-et-guillaume-kasbarian-apportent-leur-soutien-a-david-lisnard_6818550_823448.html",
+            "publishedAt": "2026-12-06T10:15:08.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Présidentielle 2027 : David Lisnard reçoit le soutien de l’ex-ministre Kasbarian et du député néo-calédonien Nicolas Metzdorf",
+            "link": "https://www.liberation.fr/politique/elections/presidentielle-2027-david-lisnard-recoit-le-soutien-de-lex-ministre-kasbarian-et-du-depute-neo-caledonien-nicolas-metzdorf-20261206_H72Y2LK23JHMPAUB33NEF74KWY/",
+            "publishedAt": "2026-12-06T11:42:45.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Présidentielle : 187 parlementaires de la droite et du centre demandent un débat entre Philippe, Attal, Lisnard et Retailleau",
+            "link": "https://www.liberation.fr/politique/elections/presidentielle-187-parlementaires-de-la-droite-et-du-centre-demandent-un-debat-entre-philippe-attal-lisnard-et-retailleau-20261206_H3A6KBVPM5HZ3MRCFBBJQNVNCM/",
+            "publishedAt": "2026-12-06T10:48:02.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Présidentielle 2027 : Philippe, Attal et Retailleau d’accord pour débattre",
+            "link": "https://www.la-croix.com/politique/direct-presidentielle-2027-candidats-programmes-propositions-declarations-resume-20261130",
+            "publishedAt": "2026-12-06T13:20:20.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "«Israël a décidé de nous faire battre à Marseille, à Toulouse…» : Mélenchon de nouveau accusé d'antisémitisme et de complotisme",
+            "link": "https://www.lejdd.fr/politique/israel-a-decide-de-nous-faire-battre-a-marseille-a-toulouse-melenchon-de-nouveau-accuse-dantisemitisme-et-de-complotisme-190635",
+            "publishedAt": "2026-12-06T11:09:46.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "France’s Mélenchon targets right-wing Lisnard as presidential race heats up",
+            "link": "https://www.politico.eu/article/jean-luc-melenchon-right-wing-david-lisnard-france-presidential-race-2027/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-05T17:21:05.000Z",
+            "lang": "en",
+            "country": "BE"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/E5R9IP9ASXOY4yamZvULCEH4OC0/0x313:8084x4860/432x243/filters:format(jpg)/2026/12/05/6b147dab1cac5927480187.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/elections/temoignages-un-grand-moment-de-mobilisation-les-jeunes-insoumis-determines-a-profiter-de-noel-pour-tenter-de-convaincre-leur-famille-de-voter-melenchon_8316552.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "2027 Presidential Election: The big maneuvers begin on the right and left",
+            "context": "Although the French presidential election is scheduled for 2027, declarations of candidacy, alliances, and calls for unity are already multiplying within the political spectrum.",
+            "summary": "Several movements are organizing within the French political landscape. Nearly 200 parliamentarians have signed an open letter demanding a public debate between Édouard Philippe, Gabriel Attal, David Lisnard, and Bruno Retailleau, a move accepted by those concerned, according to La Croix and Libération. David Lisnard has secured the support of two elected officials from the presidential camp, including former minister Guillaume Kasbarian. On the left, Jean-Luc Mélenchon gathered his supporters in Le Havre to launch his campaign, an intervention during which the leftist leader accused the Israeli government of interfering in French elections, sparking sharp controversies reported by Le JDD. Politico and Le Monde highlight the early intensification of the electoral campaigns.",
+            "plain": "IN SHORT: Political figures are accelerating their preparations for the 2027 presidential election. Debates are being organized on the right and in the center, while Jean-Luc Mélenchon launches his campaign amid controversies.",
+            "stakes": [
+              "Who will emerge as the leader of the center and the right for 2027?",
+              "How will cross-party alliances reshape the political landscape?",
+              "What strategy will the left adopt in the face of internal accusations and debates?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Presidenciales de 2027: inicio de las grandes maniobras a derecha e izquierda",
+            "context": "Aunque las elecciones presidenciales francesas están previstas para 2027, las declaraciones de candidatura, las alianzas y los llamamientos a la unidad ya se multiplican en el espectro político.",
+            "summary": "Varios movimientos se organizan en el panorama político francés. Cerca de 200 parlamentarios han firmado una tribuna exigiendo un debate público entre Édouard Philippe, Gabriel Attal, David Lisnard y Bruno Retailleau, una iniciativa aceptada por los interesados según La Croix y Libération. David Lisnard registra el apoyo de dos cargos electos del bando presidencial, incluido el exministro Guillaume Kasbarian. En la izquierda, Jean-Luc Mélenchon reunió a sus partidarios en Le Havre para lanzar su campaña, una intervención en la que el líder de la Francia Insumisa acusó al gobierno israelí de injerencia en las elecciones francesas, desatando vivas polémicas relayadas por Le JDD. Politico y Le Monde subrayan la intensificación temprana de las campañas electorales.",
+            "plain": "EN CLARO: Las personalidades políticas aceleran sus preparativos para las presidenciales de 2027. Se organizan debates a la derecha y en el centro, mientras que Jean-Luc Mélenchon lanza su campaña en un contexto de controversias.",
+            "stakes": [
+              "¿Quién se perfilará como líder del centro y de la derecha para 2027?",
+              "¿Cómo van a recomponer el panorama político las alianzas entre partidos?",
+              "¿Qué estrategia adoptará la izquierda frente a las acusaciones y los debates internos?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s17f707db3f",
+        "topic": "sport",
+        "title": "Mondiaux de natation : médaille de bronze pour Léon Marchand et le relais français",
+        "context": "Les championnats du monde de natation en petit bassin (bassin de 25 mètres) se déroulaient à Pékin, en Chine, rassemblant les meilleurs athlètes mondiaux de la discipline.",
+        "summary": "L'équipe de France de natation a terminé les Mondiaux de Pékin sur une note positive. Le relais masculin 4 x 100 mètres quatre nages a décroché la médaille de bronze lors de l'ultime journée de compétition. Alignés aux côtés de Lysander Osman, Carl Aït Kaci et Maxime Grousset, Léon Marchand conclut son séjour chinois avec une nouvelle distinction collective. Libération et Le Monde précisent qu'il s'agit de la sixième médaille de la délégation française durant ces championnats. Ouest-France et Le JDD mettent en avant le bilan individuel très remarqué du nageur tricolore, auteur de plusieurs titres et records du monde au cours de la semaine.",
+        "plain": "EN CLAIR : Les nageurs français ont remporté le bronze sur le relais 4 x 100 m quatre nages aux Championnats du monde à Pékin. Léon Marchand termine la compétition avec un bilan très remarqué de médailles et de records.",
+        "chart": null,
+        "stakes": [
+          "Quelle dynamique pour la natation française à la suite de ces Mondiaux ?",
+          "Comment Léon Marchand gère-t-il les attentes autour de ses performances mondiales ?",
+          "Quel impact financier et médiatique ces résultats ont-ils pour les athlètes de la discipline ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Une dernière médaille pour Léon Marchand, en bronze sur le relais 4 x 100 m quatre nages, aux Mondiaux de natation",
+            "link": "https://www.lemonde.fr/sport/article/2026/12/06/une-derniere-medaille-pour-leon-marchand-en-bronze-sur-le-relais-4-x-100-m-quatre-nages-aux-mondiaux-de-natation_6818813_3242.html",
+            "publishedAt": "2026-12-06T12:49:06.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Mondiaux de natation : le relais français se pare de bronze sur 4x100 quatre nages",
+            "link": "https://www.liberation.fr/sports/mondiaux-de-natation-le-relais-francais-se-pare-de-bronze-sur-4x100-quatre-nages-20261206_ZQ654CCWCNHJPM4CMXKQ7OMYS4/",
+            "publishedAt": "2026-12-06T12:03:33.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Championnats du monde en petit bassin. Avec ses quatre records du monde et ses trois titres, combien d’argent Léon Marchand a-t-il gagné ?",
+            "link": "https://www.ouest-france.fr/sport/natation/leon-marchand/championnats-du-monde-en-petit-bassin-avec-ses-quatre-records-du-monde-battus-et-ses-trois-titres-combien-leon-marchand-a-t-il-empoche-184e7c5a-f0b1-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-06T12:56:57.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Mondiaux de natation en petit bassin : Maxime vole, Léon survole",
+            "link": "https://www.lejdd.fr/sport/mondiaux-de-natation-en-petit-bassin-maxime-vole-leon-survole-190629",
+            "publishedAt": "2026-12-06T10:35:59.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "France 24",
+            "title": "Mondiaux de natation : les Bleus en finale du relais 4x100 m quatre nages avec Marchand",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261206-mondiaux-de-natation-les-bleus-en-finale-du-relais-4x100-m-quatre-nages-avec-marchand",
+            "publishedAt": "2026-12-06T11:36:47.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/06/108/0/3811/1905/644/322/60/0/fe9372a_ftp-1-qnvswbuakdif-afp-d9m97zq.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/06/une-derniere-medaille-pour-leon-marchand-en-bronze-sur-le-relais-4-x-100-m-quatre-nages-aux-mondiaux-de-natation_6818813_3242.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "World Swimming Championships: Bronze medal for Léon Marchand and the French relay team",
+            "context": "The short course swimming world championships (25-meter pool) were held in Beijing, China, bringing together the world's best athletes in the discipline.",
+            "summary": "The French swimming team ended the Beijing World Championships on a positive note. The men's 4 x 100-meter medley relay won the bronze medal on the final day of competition. Swimming alongside Lysander Osman, Carl Aït Kaci, and Maxime Grousset, Léon Marchand concluded his stay in China with another collective distinction. Libération and Le Monde specify that this is the sixth medal for the French delegation during these championships. Ouest-France and Le JDD highlight the highly praised individual record of the French swimmer, who won several titles and world records during the week.",
+            "plain": "IN SHORT: French swimmers won bronze in the 4 x 100m medley relay at the World Championships in Beijing. Léon Marchand finishes the competition with a highly notable haul of medals and records.",
+            "stakes": [
+              "What is the momentum for French swimming following these World Championships?",
+              "How does Léon Marchand manage the expectations surrounding his global performances?",
+              "What financial and media impact do these results have for the discipline's athletes?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Mundiales de natación: medalla de bronce para Léon Marchand y el relevo francés",
+            "context": "Los campeonatos mundiales de natación en piscina corta (piscina de 25 metros) se celebraron en Pekín, China, reuniendo a los mejores atletas del mundo en la disciplina.",
+            "summary": "El equipo de natación de Francia terminó los Mundiales de Pekín con una nota positiva. El relevo masculino de 4 x 100 metros estilos se alzó con la medalla de bronce en la última jornada de competición. Alineado junto a Lysander Osman, Carl Aït Kaci y Maxime Grousset, Léon Marchand concluye su estancia china con una nueva distinción colectiva. Libération y Le Monde precisan que se trata de la sexta medalla de la delegación francesa durante estos campeonatos. Ouest-France y Le JDD destacan el balance individual muy comentado del nadador francés, autor de varios títulos y récords mundiales a lo largo de la semana.",
+            "plain": "EN CLARO: Los nadadores franceses ganaron el bronce en el relevo de 4 x 100 m estilos en los Campeonatos del Mundo de Pekín. Léon Marchand termina la competición con un balance muy destacado de medallas y récords.",
+            "stakes": [
+              "¿Qué dinámica le espera a la natación francesa tras estos Mundiales?",
+              "¿Cómo gestiona Léon Marchand las expectativas en torno a sus actuaciones mundiales?",
+              "¿Qué impacto financiero y mediático tienen estos resultados para los atletas de la disciplina?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s10335e4a95",
+        "topic": "politique",
+        "title": "Marine Le Pen à Rome sur fond de débats sur son inéligibilité",
+        "context": "Condamnée dans l'affaire des assistants parlementaires européens, Marine Le Pen fait face à une menace d'inéligibilité qui pourrait entraver sa candidature à l'élection présidentielle de 2027.",
+        "summary": "Marine Le Pen s'est rendue à Rome pour s'entretenir avec la Première ministre italienne Giorgia Meloni ainsi qu'avec Matteo Salvini. D'après la presse italienne et internationale, ce déplacement vise à renforcer les liens entre formations de la droite souverainiste européenne. En parallèle, Libération indique que la dirigeante du Rassemblement national étudie l'éventualité de renoncer à son pourvoi en cassation dans l'affaire des assistants de son parti. Un maintien du recours risquerait en effet de prolonger la procédure judiciaire et de rendre définitive son inéligibilité juste avant le scrutin présidentiel.",
+        "plain": "EN CLAIR : Marine Le Pen s'est rendue en Italie pour nouer des alliances politiques avec les dirigeants de la droite italienne. En France, elle étudie la possibilité de retirer son recours en justice pour éviter d'être rendue inéligible avant 2027.",
+        "chart": null,
+        "stakes": [
+          "Marine Le Pen pourra-t-elle se présenter à l'élection présidentielle de 2027 ?",
+          "Quelle alliance la droite souverainiste européenne parviendra-t-elle à sceller ?",
+          "Quel sera l'impact juridique et politique d'un désistement de son pourvoi en cassation ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Marine Le Pen, menacée d’inéligibilité, envisage de renoncer à son pourvoi en cassation",
+            "link": "https://www.liberation.fr/politique/elections/marine-le-pen-menacee-dineligibilite-envisage-de-renoncer-a-son-pourvoi-en-cassation-20261206_OIBEH6VA4NHHFAMC73L6GZIUKM/",
+            "publishedAt": "2026-12-06T10:41:05.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Japan Times",
+            "title": "Meloni and Le Pen seek to mend ties as Europe’s right eyes electoral gains",
+            "link": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/meloni-le-pen-ties-europe-electoral-gains/",
+            "publishedAt": "2026-12-06T08:54:00.000Z",
+            "lang": "en",
+            "country": "JP"
+          },
+          {
+            "name": "ANSA",
+            "title": "Salvini vede Le Pen: 'Asse su migranti, nucleare, pensioni e stop ai divieti Ue'",
+            "link": "https://www.ansa.it/sito/notizie/politica/2026/12/06/salvini-vede-le-pen-asse-su-migranti-nucleare-pensioni-e-stop-ai-divieti-ue_736a4dc8-2e0a-40b8-be9d-f8331e466a11.html",
+            "publishedAt": "2026-12-06T13:02:56.000Z",
+            "lang": "it",
+            "country": "IT"
+          },
+          {
+            "name": "France 24",
+            "title": "Marine Le Pen à Rome pour nouer de nouvelles alliances européennes",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261206-marine-le-pen-%C3%A0-rome-pour-nouer-de-nouvelles-alliances-europ%C3%A9ennes",
+            "publishedAt": "2026-12-06T11:13:43.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/06/thumbs/400x400/577765.jpg",
+          "credit": "The Japan Times",
+          "link": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/meloni-le-pen-ties-europe-electoral-gains/"
+        },
+        "i18n": {
+          "en": {
+            "title": "Marine Le Pen in Rome against the backdrop of debates over her ineligibility",
+            "context": "Convicted in the European parliamentary assistants affair, Marine Le Pen faces the threat of ineligibility, which could hinder her candidacy in the 2027 presidential election.",
+            "summary": "Marine Le Pen traveled to Rome to meet with Italian Prime Minister Giorgia Meloni as well as with Matteo Salvini. According to the Italian and international press, this trip aims to strengthen ties between European sovereignist right-wing formations. At the same time, Libération indicates that the leader of the National Rally is studying the possibility of dropping her appeal to the Court of Cassation in the case involving her party's assistants. Maintaining the appeal would indeed risk prolonging the judicial procedure and making her ineligibility definitive just before the presidential election.",
+            "plain": "IN SHORT: Marine Le Pen traveled to Italy to forge political alliances with the leaders of the Italian right. In France, she is considering withdrawing her legal appeal to avoid being declared ineligible before 2027.",
+            "stakes": [
+              "Will Marine Le Pen be able to run in the 2027 presidential election?",
+              "What alliance will the European sovereignist right manage to forge?",
+              "What will be the legal and political impact of withdrawing her appeal to the Court of Cassation?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Marine Le Pen en Roma en un contexto de debates sobre su inelegibilidad",
+            "context": "Condenada en el caso de los asistentes parlamentarios europeos, Marine Le Pen se enfrenta a una amenaza de inelegibilidad que podría obstaculizar su candidatura a las elecciones presidenciales de 2027.",
+            "summary": "Marine Le Pen viajó a Roma para reunirse con la primera ministra italiana, Giorgia Meloni, así como con Matteo Salvini. Según la prensa italiana e internacional, este viaje pretende reforzar los lazos entre las formaciones de la derecha soberanista europea. En paralelo, Libération indica que la líder de Agrupación Nacional estudia la posibilidad de renunciar a su recurso de casación en el caso de los asistentes de su partido. Mantener el recurso correría el riesgo de prolongar el procedimiento judicial y hacer definitiva su inelegibilidad justo antes de las elecciones presidenciales.",
+            "plain": "EN CLARO: Marine Le Pen viajó a Italia para forjar alianzas políticas con los dirigentes de la derecha italiana. En Francia, estudia la posibilidad de retirar su recurso judicial para evitar ser declarada inelegible antes de 2027.",
+            "stakes": [
+              "¿Podrá Marine Le Pen presentarse a las elecciones presidenciales de 2027?",
+              "¿Qué alianza conseguirá sellar la derecha soberanista europea?",
+              "¿Cuál será el impacto jurídico y político de la retirada de su recurso de casación?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s3874077239",
+        "topic": "international",
+        "title": "La France et l'OTAN démentent vouloir isoler l'exclave russe de Kaliningrad",
+        "context": "L'exclave russe de Kaliningrad, située entre la Pologne et la Lituanie, est au cœur de tensions stratégiques et d'inquiétudes sécuritaires en Europe orientale depuis le début du conflit en Ukraine.",
+        "summary": "Le ministre français des Affaires étrangères, Jean-Noël Barrot, a affirmé en Lituanie que ni la France ni ses alliés européens n'ont l'intention d'isoler l'exclave de Kaliningrad ou de revendiquer des territoires européens. Ces déclarations visaient à démentir des informations diffusées par des canaux russes affirmant que Paris et Londres préparaient un blocus de la région. En parallèle, la responsable des services de renseignement britanniques (MI6) a mis en garde contre l'utilisation d'outils d'intelligence artificielle par Moscou pour créer des divisions en Europe. RFI et Euronews rappellent que les pays de l'OTAN entendent rassurer tout en maintenant leur posture de défense face à la Russie.",
+        "plain": "EN CLAIR : La France a fermement démenti vouloir bloquer l'exclave russe de Kaliningrad, répondant à des rumeurs propagées par Moscou. Les services secrets britanniques alertent sur des campagnes de désinformation russes visant à diviser les pays européens.",
+        "chart": null,
+        "stakes": [
+          "Comment l'Europe peut-elle contrer efficacement les campagnes de désinformation russes ?",
+          "Quelle est la stabilité stratégique à long terme autour de l'exclave de Kaliningrad ?",
+          "Jusqu'où les tensions liées aux guerres d'information peuvent-elles s'intensifier entre l'OTAN et la Russie ?"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "title": "How a ‘completely fake’ phone call is linked to MI6 chief’s warning about Russian cyber-attacks",
+            "link": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks",
+            "publishedAt": "2026-12-05T13:31:47.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "Britain isn’t seeking ‘strategic defeat’ on Russia, UK top spy says in rare speech",
+            "link": "https://www.politico.eu/article/uk-top-spy-blaise-metreweli-not-seeking-strategic-defeat-russia/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-05T11:20:09.000Z",
+            "lang": "en",
+            "country": "BE"
+          },
+          {
+            "name": "RFI",
+            "title": "L'Europe n'a pas l'intention d'isoler Kaliningrad, dit le chef de la diplomatie française",
+            "link": "https://www.rfi.fr/fr/europe/20261206-l-europe-n-a-pas-l-intention-d-isoler-kaliningrad-dit-le-chef-de-la-diplomatie-fran%C3%A7aise",
+            "publishedAt": "2026-12-06T12:33:12.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Euronews",
+            "title": "Tensions avec la Russie : l'Europe n'a pas l'intention d'isoler Kaliningrad, assure Jean-Noël Barrot",
+            "link": "https://fr.euronews.com/2026/12/06/tensions-avec-la-russie-leurope-na-pas-lintention-disoler-kaliningrad-assure-jean-noel-bar",
+            "publishedAt": "2026-12-06T12:32:30.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.guim.co.uk/img/media/2a536cd93e646a63169f1ef1f41ba20df06d5099/720_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=00264b921c94f60c6278e41e32cac7c7",
+          "credit": "The Guardian",
+          "link": "https://www.theguardian.com/technology/2026/dec/05/why-mi6-chief-issued-warnings-russian-ai-cyber-attacks"
+        },
+        "i18n": {
+          "en": {
+            "title": "France and NATO deny wanting to isolate the Russian exclave of Kaliningrad",
+            "context": "The Russian exclave of Kaliningrad, located between Poland and Lithuania, has been at the heart of strategic tensions and security concerns in Eastern Europe since the start of the conflict in Ukraine.",
+            "summary": "French Foreign Minister Jean-Noël Barrot stated in Lithuania that neither France nor its European allies intend to isolate the exclave of Kaliningrad or lay claim to European territories. These statements aimed to refute reports spread by Russian channels claiming that Paris and London were preparing a blockade of the region. Meanwhile, the head of British intelligence (MI6) warned against the use of artificial intelligence tools by Moscow to create divisions in Europe. RFI and Euronews recall that NATO countries intend to reassure while maintaining their defense posture vis-à-vis Russia.",
+            "plain": "IN SHORT: France has firmly denied wanting to block the Russian exclave of Kaliningrad, responding to rumors spread by Moscow. British intelligence is warning of Russian disinformation campaigns aimed at dividing European countries.",
+            "stakes": [
+              "How can Europe effectively counter Russian disinformation campaigns?",
+              "What is the long-term strategic stability around the exclave of Kaliningrad?",
+              "How far can tensions related to information warfare escalate between NATO and Russia?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Francia y la OTAN desmienten querer aislar el enclave ruso de Kaliningrado",
+            "context": "El enclave ruso de Kaliningrado, situado entre Polonia y Lituania, se encuentra en el centro de las tensiones estratégicas y de las preocupaciones de seguridad en Europa Oriental desde el inicio del conflicto en Ucrania.",
+            "summary": "El ministro francés de Asuntos Exteriores, Jean-Noël Barrot, afirmó en Lituania que ni Francia ni sus aliados europeos tienen la intención de aislar el enclave de Kaliningrado ni de reivindicar territorios europeos. Estas declaraciones pretendían desmentir informaciones difundidas por canales rusos que afirmaban que París y Londres preparaban un bloqueo de la región. Paralelamente, la jefa de los servicios de inteligencia británicos (MI6) advirtió contra el uso de herramientas de inteligencia artificial por parte de Moscú para crear divisiones en Europa. RFI y Euronews recuerdan que los países de la OTAN pretenden tranquilizar al tiempo que mantienen su postura de defensa frente a Rusia.",
+            "plain": "EN CLARO: Francia ha desmentido firmemente querer bloquear el enclave ruso de Kaliningrado, respondiendo a los rumores propagados por Moscú. Los servicios secretos británicos alertan sobre campañas de desinformación rusas destinadas a dividir a los países europeos.",
+            "stakes": [
+              "¿Cómo puede Europa contrarrestar eficazmente las campañas de desinformación rusas?",
+              "¿Cuál es la estabilidad estratégica a largo plazo en torno al enclave de Kaliningrado?",
+              "¿Hasta dónde pueden intensificarse las tensiones relacionadas con las guerras de información entre la OTAN y Rusia?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sae46614299",
+        "topic": "sport",
+        "title": "Le relais féminin français s'impose en biathlon à Hochfilzen",
+        "context": "La saison de coupe du monde de biathlon s'ouvre avec les premières épreuves par équipes de l'hiver disputées en Autriche.",
+        "summary": "Les biathlètes françaises ont remporté le premier relais féminin de la saison à Hochfilzen, en Autriche. L'équipe formée par Camille Bened, Océane Michelon, Justine Braisaz-Bouchet et Julia Simon s'est imposée devant la Norvège et la Suède. Le Monde salue la précision au tir et la maîtrise de la course affichées par le collectif tricolore. La chaîne allemande Tagesschau souligne quant à elle les difficultés rencontrées par l'équipe d'Allemagne, tenue à distance du podium après de nombreux échecs au tir.",
+        "plain": "EN CLAIR : Les Françaises ont gagné la première course de relais féminin de la saison de biathlon en Autriche. Elles ont devancé les équipes de Norvège et de Suède.",
+        "chart": null,
+        "stakes": [
+          "La France peut-elle maintenir sa domination sur le relais féminin cette saison ?",
+          "Comment l'équipe gère-t-elle la concurrence face aux nations scandinaves ?",
+          "Quels ajustements techniques seront nécessaires pour les prochaines étapes de coupe du monde ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Biathlon : les Bleues s’imposent tout en maîtrise dans le premier relais de la saison à Hochfilzen",
+            "link": "https://www.lemonde.fr/sport/article/2026/12/06/biathlon-les-bleues-s-imposent-tout-en-maitrise-dans-le-premier-relais-de-la-saison-a-hochfilzen_6818809_3242.html",
+            "publishedAt": "2026-12-06T12:16:08.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Tagesschau",
+            "title": "Zu viele Nachlader - DSV-Frauen hoffen nur kurz",
+            "link": "https://www.sportschau.de/wintersport/biathlon/zu-viele-nachlader-dsv-frauen-hoffen-nur-kurz,staffel-frauen-hochfilzen-104.html",
+            "publishedAt": "2026-12-06T12:02:35.000Z",
+            "lang": "de",
+            "country": "DE"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/06/476/0/5708/2854/644/322/60/0/d0f4102_ftp-1-lds6dctbzn2l-400b356e76d845a3801590cc5090f184-0-96417e1a91e344aba1eac6f5ef08b418.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/06/biathlon-les-bleues-s-imposent-tout-en-maitrise-dans-le-premier-relais-de-la-saison-a-hochfilzen_6818809_3242.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "French women's relay team wins in biathlon in Hochfilzen",
+            "context": "The biathlon World Cup season opens with the first team events of the winter held in Austria.",
+            "summary": "French biathletes won the season's first women's relay in Hochfilzen, Austria. The team formed by Camille Bened, Océane Michelon, Justine Braisaz-Bouchet, and Julia Simon triumphed ahead of Norway and Sweden. Le Monde praises the shooting accuracy and race control displayed by the French collective. Meanwhile, the German channel Tagesschau highlights the difficulties encountered by the German team, kept away from the podium after numerous shooting failures.",
+            "plain": "IN SHORT: The French women won the first biathlon relay race of the season in Austria, finishing ahead of the teams from Norway and Sweden.",
+            "stakes": [
+              "Can France maintain its dominance in the women's relay this season?",
+              "How is the team managing the competition against Scandinavian nations?",
+              "What technical adjustments will be necessary for the upcoming World Cup stages?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "El relevo femenino francés se impone en biatlón en Hochfilzen",
+            "context": "La temporada de la Copa del Mundo de biatlón se abre con las primeras pruebas por equipos del invierno disputadas en Austria.",
+            "summary": "Las biatletas francesas ganaron el primer relevo femenino de la temporada en Hochfilzen, Austria. El equipo formado por Camille Bened, Océane Michelon, Justine Braisaz-Bouchet y Julia Simon se impuso por delante de Noruega y Suecia. Le Monde saluda la precisión en el tiro y el dominio de la carrera mostrados por el colectivo francés. Por su parte, la cadena alemana Tagesschau subraya las dificultades encontradas por el equipo de Alemania, alejado del podio tras numerosos fallos en el tiro.",
+            "plain": "EN CLARO: Las francesas ganaron la primera carrera de relevos femeninos de la temporada de biatlón en Austria, superando a los equipos de Noruega y Suecia.",
+            "stakes": [
+              "¿Podrá Francia mantener su dominio en el relevo femenino esta temporada?",
+              "¿Cómo gestiona el equipo la competencia frente a las naciones escandinavas?",
+              "¿Qué ajustes técnicos serán necesarios para las próximas etapas de la Copa del Mundo?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s272c5d06a9",
+        "topic": "societe",
+        "title": "Inhumation en Guyane des dépouilles d'Amérindiens conservées à Paris",
+        "context": "Des restes humains appartenant à des populations autochtones avaient été emportés en métropole au XIXe et au début du XXe siècle pour être exposés lors de manifestations coloniales.",
+        "summary": "Les restes de six Amérindiens, conservés à Paris depuis leur exposition dans des zoos humains sous la IIIe République, ont été restitués et enterrés en Guyane. Selon franceinfo, la cérémonie d'inhumation s'est tenue en présence des familles et des autorités locales, constituant un moment de commémoration important pour la population. Le Figaro propose un récit retraçant le parcours de ces dépouilles et soulignant l'importance identitaire du retour de ces ancêtres sur le territoire guyanais.",
+        "plain": "EN CLAIR : Les restes de six Amérindiens exposés au XIXe siècle dans des zoos humains à Paris ont été ramenés et enterrés en Guyane. Cet événement est accueilli avec émotion et fierté par les habitants.",
+        "chart": null,
+        "stakes": [
+          "Comment la France poursuit-elle la restitution des restes humains patrimoniaux aux outre-mer ?",
+          "Quel impact ce retour a-t-il sur la préservation de la mémoire coloniale en Guyane ?",
+          "Comment réparer les injustices subies par les populations autochtones sous la colonisation ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "\"C'est une grande fierté pour nous\" : la Guyane célèbre le retour de dépouilles amérindiennes",
+            "link": "https://www.franceinfo.fr/france/guyane-francaise/c-est-une-grande-fierte-pour-nous-la-guyane-celebre-le-retour-de-depouilles-amerindiennes_8316879.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-06T08:38:04.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Figaro",
+            "title": "Voyage en Guyane, France amazonienne : Maïdoua, Moïse et les Hmong de Cacao",
+            "link": "https://www.lefigaro.fr/voyages/guides/voyage-en-guyane-france-amazonienne-maidoua-moise-et-les-hmong-de-cacao-20261206",
+            "publishedAt": "2026-12-06T12:14:40.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/as6Wn6Yk-HkNBadKaD_9MoGh8oQ/52x0:1484x805/432x243/filters:format(jpg)/2026/12/06/6b151ee0336f7885193835.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/france/guyane-francaise/c-est-une-grande-fierte-pour-nous-la-guyane-celebre-le-retour-de-depouilles-amerindiennes_8316879.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Burial in French Guiana of Native American remains kept in Paris",
+            "context": "Human remains belonging to indigenous populations were taken to mainland France in the 19th and early 20th centuries to be exhibited during colonial events.",
+            "summary": "The remains of six Native Americans, kept in Paris since being exhibited in human zoos during the Third Republic, have been repatriated and buried in French Guiana. According to franceinfo, the burial ceremony took place in the presence of families and local authorities, marking an important commemorative moment for the population. Le Figaro offers an account tracing the journey of these remains and highlighting the identity-related importance of the return of these ancestors to the Guyanese territory.",
+            "plain": "IN SHORT: The remains of six Native Americans exhibited in human zoos in Paris in the 19th century have been brought back and buried in French Guiana. This event has been met with emotion and pride by the locals.",
+            "stakes": [
+              "How is France continuing the restitution of heritage human remains to overseas territories?",
+              "What impact does this return have on the preservation of colonial memory in French Guiana?",
+              "How can injustices suffered by indigenous populations under colonization be redressed?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Entierro en la Guayana Francesa de los restos de amerindios conservados en París",
+            "context": "Restos humanos pertenecientes a poblaciones indígenas fueron llevados a la Francia metropolitana en el siglo XIX y principios del siglo XX para ser expuestos en eventos coloniales.",
+            "summary": "Los restos de seis amerindios, conservados en París desde su exposición en zoológicos humanos durante la Tercera República, han sido restituidos y enterrados en la Guayana Francesa. Según franceinfo, la ceremonia de entierro se llevó a cabo en presencia de las familias y las autoridades locales, constituyendo un momento de conmemoración importante para la población. Le Figaro ofrece un relato que recorre el trayecto de estos restos y subraya la importancia identitaria del regreso de estos antepasados al territorio guyanés.",
+            "plain": "EN CLARO: Los restos de seis amerindios expuestos en zoológicos humanos en París en el siglo XIX han sido repatriados y enterrados en la Guayana Francesa. Este evento es acogido con emoción y orgullo por los habitantes.",
+            "stakes": [
+              "¿Cómo continúa Francia la restitución de restos humanos patrimoniales a los territorios de ultramar?",
+              "¿Qué impacto tiene este regreso en la preservación de la memoria colonial en la Guayana Francesa?",
+              "¿Cómo reparar las injusticias sufridas por las poblaciones indígenas bajo la colonización?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s8af1d01016",
+        "topic": "environnement",
+        "title": "Un agroclimatologue visé par des menaces de mort après une prise de position syndicale",
+        "context": "Les débats sur le changement climatique et l'adaptation de l'agriculture suscitent parfois de vives tensions entre scientifiques et certains syndicats agricoles.",
+        "summary": "L'agroclimatologue Serge Zaka a été destinataire de menaces de mort directes après la publication d'un communiqué de la Coordination rurale de la Haute-Vienne. Le syndicat y critiquait la venue du scientifique dans le département. L'Humanité rapporte la violence des messages reçus par le chercheur et dénonce la radicalisation du discours de certains groupements agricoles face aux préconisations écologiques et scientifiques.",
+        "plain": "EN CLAIR : Le chercheur Serge Zaka a reçu des menaces de mort à la suite d'un communiqué d'un syndicat agricole s'opposant à sa venue. Ces intimidations suscitent l'inquiinquiétude chez les scientifiques travaillant sur le climat.",
+        "chart": null,
+        "stakes": [
+          "Comment protéger les scientifiques et experts face aux menaces en ligne et sur le terrain ?",
+          "Quelle place accorder à la médiation scientifique dans les débats agricoles locaux ?",
+          "Comment apaiser les tensions croissantes entre monde agricole et défenseurs de l'environnement ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "« Tu vas répondre où je te bute » : l’agroclimatologue Serge Zaka menacé de mort après un communiqué de la Coordination rurale",
+            "link": "https://www.humanite.fr/environnement/agriculteurs/tu-vas-repondre-ou-je-te-bute-lagroclimatologue-serge-zaka-menace-de-mort-apres-un-communique-de-la-coordination-rurale",
+            "publishedAt": "2026-12-06T12:33:17.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/p5-HdJ-Serge-Zaka_LUN.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/environnement/agriculteurs/tu-vas-repondre-ou-je-te-bute-lagroclimatologue-serge-zaka-menace-de-mort-apres-un-communique-de-la-coordination-rurale"
+        },
+        "i18n": {
+          "en": {
+            "title": "Agroclimatologist targeted by death threats after trade union statement",
+            "context": "Debates on climate change and agricultural adaptation sometimes spark intense tensions between scientists and certain agricultural unions.",
+            "summary": "Agroclimatologist Serge Zaka received direct death threats following the publication of a press release by the Coordination rurale of Haute-Vienne. In the release, the union criticized the scientist's visit to the department. L'Humanité reports on the violence of the messages received by the researcher and denounces the radicalization of the discourse of certain agricultural groups regarding ecological and scientific recommendations.",
+            "plain": "IN SHORT: Researcher Serge Zaka received death threats following a press release from an agricultural union opposing his visit. These intimidations are causing concern among scientists working on the climate.",
+            "stakes": [
+              "How to protect scientists and experts against online and field threats?",
+              "What role should be given to scientific mediation in local agricultural debates?",
+              "How to ease the growing tensions between the agricultural world and environmental defenders?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Agroclimatólogo blanco de amenazas de muerte tras una toma de postura sindical",
+            "context": "Los debates sobre el cambio climático y la adaptación de la agricultura suscitan a veces vivas tensiones entre científicos y determinados sindicatos agrícolas.",
+            "summary": "El agroclimatólogo Serge Zaka fue destinatario de amenazas de muerte directas tras la publicación de un comunicado de la Coordinación Rural de Alto Vienne. En él, el sindicato criticaba la llegada del científico al departamento. L'Humanité informa sobre la violencia de los mensajes recibidos por el investigador y denuncia la radicalización del discurso de ciertos grupos agrícolas frente a las recomendaciones ecológicas y científicas.",
+            "plain": "EN CLARO: El investigador Serge Zaka recibió amenazas de muerte tras un comunicado de un sindicato agrícola que se oponía a su visita. Estas intimidaciones suscitan inquietud entre los científicos que trabajan sobre el clima.",
+            "stakes": [
+              "¿Cómo proteger a los científicos y expertos frente a las amenazas en línea y sobre el terreno?",
+              "¿Qué lugar otorgar a la mediación científica en los debates agrícolas locales?",
+              "¿Cómo calmar las crecientes tensiones entre el mundo agrícola y los defensores del medio ambiente?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s7f666b4ccc",
+        "topic": "sante",
+        "title": "Trois cas de diphtérie détectés au sein d'une même famille à Lille",
+        "context": "La diphtérie est une maladie infectieuse grave et contagieuse, largement contrôlée en France grâce à la vaccination obligatoire.",
+        "summary": "Trois cas de diphtérie ont été diagnostiqués chez les membres d'une même famille résidant dans la métropole de Lille, dans le Nord. Selon franceinfo, l'Agence régionale de santé (ARS) a immédiatement déployé un protocole de suivi afin d'identifier et de prendre en charge l'ensemble des personnes ayant été en contact avec les malades. Les services sanitaires procèdent à la vérification des vaccins dans l'entourage pour contenir la propagation de la bactérie.",
+        "plain": "EN CLAIR : Trois membres d'une même famille ont attrapé la diphtérie près de Lille. Les autorités de santé ont lancé des recherches pour retrouver les personnes en contact avec eux et éviter que la maladie ne se répande.",
+        "chart": null,
+        "stakes": [
+          "Existe-t-il un risque de recrudescence de maladies infectieuses anciennes sur le territoire ?",
+          "Quelle est l'efficacité des protocoles d'isolement rapide mis en œuvre par l'ARS ?",
+          "Quel est l'état de la couverture vaccinale de la population dans la région concernée ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Faut-il s’inquiéter des trois cas de diphtérie détectés dans le Nord ?",
+            "link": "https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-06T12:24:25.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/83Ixxqxd1Or3pCPeRb1b9epDvpk/0x82:1182x747/432x243/filters:format(jpg)/2026/12/06/6b1553d42823b313585342.png",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Three cases of diphtheria detected within the same family in Lille",
+            "context": "Diphtheria is a serious and contagious infectious disease, largely controlled in France thanks to mandatory vaccination.",
+            "summary": "Three cases of diphtheria have been diagnosed among members of the same family living in the Lille metropolitan area in the Nord department. According to franceinfo, the Regional Health Agency (ARS) immediately deployed a monitoring protocol to identify and care for all individuals who had been in contact with the patients. Health services are verifying vaccination records in the surrounding circle to contain the spread of the bacteria.",
+            "plain": "IN SHORT: Three members of the same family contracted diphtheria near Lille. Health authorities have launched investigations to find people who came into contact with them and prevent the disease from spreading.",
+            "stakes": [
+              "Is there a risk of a resurgence of old infectious diseases in the country?",
+              "What is the effectiveness of the rapid isolation protocols implemented by the ARS?",
+              "What is the state of the population's vaccination coverage in the region concerned?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Tres casos de difteria detectados en una misma familia en Lille",
+            "context": "La difteria es una enfermedad infecciosa grave y contagiosa, controlada en gran medida en Francia gracias a la vacunación obligatoria.",
+            "summary": "Se han diagnosticado tres casos de difteria en miembros de una misma familia que residen en el área metropolitana de Lille, en el departamento de Norte. Según franceinfo, la Agencia Regional de Salud (ARS) desplegó inmediatamente un protocolo de seguimiento para identificar y atender a todas las personas que habían estado en contacto con los enfermos. Los servicios sanitarios proceden a la verificación de las vacunas en el entorno para contener la propagación de la bacteria.",
+            "plain": "EN CLARO: Tres miembros de una misma familia contrajeron la difteria cerca de Lille. Las autoridades sanitarias han lanzado búsquedas para encontrar a las personas en contacto con ellos y evitar que la enfermedad se propague.",
+            "stakes": [
+              "¿Existe un riesgo de recrudecimiento de antiguas enfermedades infecciosas en el territorio?",
+              "¿Cuál es la eficacia de los protocolos de aislamiento rápido implementados por la ARS?",
+              "¿Cuál es el estado de la cobertura de vacunación de la población en la región afectada?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s072c06fc68",
+        "topic": "economie",
+        "title": "Le Sénat vote la suppression de l'Agence Bio, inquiétant la filière",
+        "context": "L'Agence Bio est un établissement public chargé de promouvoir, développer et structurer l'agriculture biologique en France.",
+        "summary": "Dans le cadre de l'examen du budget, le Sénat a voté un amendement prévoyant la suppression de l'Agence Bio. Dans une intervention accordée à Ouest-France, le président de la structure s'inquiète des répercussions d'une telle mesure. Il alerte sur le risque de fragiliser l'ensemble de la filière de l'agriculture biologique, qui traverse déjà une période économique difficile, en la privant d'un outil central de coordination et de promotion.",
+        "plain": "EN CLAIR : Les sénateurs ont voté la suppression de l'Agence Bio, l'organisme qui soutient l'agriculture biologique en France. Le président de la structure alerte sur les risques de fragilisation pour les agriculteurs bio.",
+        "chart": null,
+        "stakes": [
+          "L'amendement du Sénat sera-t-il maintenu lors du texte final de la loi de finances ?",
+          "Quel avenir économique attend les producteurs et distributeurs de la filière biologique ?",
+          "Comment l'État continuera-t-il d'accompagner la transition agroécologique sans cet organisme ?"
+        ],
+        "sources": [
+          {
+            "name": "Ouest-France",
+            "title": "EXCLUSIF. « Cela peut fragiliser toute une filière » : le président de l’Agence Bio réagit à la volonté du Sénat de supprimer l’organisme",
+            "link": "https://www.ouest-france.fr/economie/agriculture/agriculture-biologique/exclusif-cela-peut-fragiliser-toute-une-filiere-le-president-de-lagence-bio-reagit-a-la-volonte-du-senat-de-supprimer-lorganisme-ba5dd504-f156-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-06T13:29:49.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZmQ1MDljNzllMDU5NTAzZGE0OWEwNTFiNWI3NjYzYzA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=f28ba3dd7c2a4a9f4b7a319206003f4150ceaab66ec04830155e030973ba9b78",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/economie/agriculture/agriculture-biologique/exclusif-cela-peut-fragiliser-toute-une-filiere-le-president-de-lagence-bio-reagit-a-la-volonte-du-senat-de-supprimer-lorganisme-ba5dd504-f156-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        "i18n": {
+          "en": {
+            "title": "Senate votes to abolish the Bio Agency, worrying the sector",
+            "context": "The Bio Agency is a public establishment responsible for promoting, developing, and structuring organic agriculture in France.",
+            "summary": "As part of the budget review, the Senate voted an amendment providing for the abolition of the Bio Agency. In an interview granted to Ouest-France, the head of the structure expressed concern about the repercussions of such a measure. He warned of the risk of weakening the entire organic agriculture sector, which is already going through a difficult economic period, by depriving it of a central coordination and promotion tool.",
+            "plain": "IN SHORT: Senators voted to abolish the Bio Agency, the organization that supports organic agriculture in France. The head of the structure warns of the risks of weakening organic farmers.",
+            "stakes": [
+              "Will the Senate's amendment be maintained in the final finance bill text?",
+              "What economic future awaits producers and distributors in the organic sector?",
+              "How will the State continue to support the agroecological transition without this organization?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "El Senado vota la supresión de la Agencia Bio, lo que preocupa al sector",
+            "context": "La Agencia Bio es un establecimiento público encargado de promover, desarrollar y estructurar la agricultura ecológica en Francia.",
+            "summary": "En el marco del examen del presupuesto, el Senado votó una enmienda que prevé la supresión de la Agencia Bio. En una intervención concedida a Ouest-France, el presidente de la estructura se muestra preocupado por las repercusiones de tal medida. Alerta sobre el riesgo de debilitar a todo el sector de la agricultura ecológica, que ya atraviesa un periodo económico difícil, privándolo de un instrumento central de coordinación y promoción.",
+            "plain": "EN CLARO: Los senadores votaron la supresión de la Agencia Bio, el organismo que apoya la agricultura ecológica en Francia. El presidente de la estructura alerta sobre los riesgos de debilitamiento para los agricultores ecológicos.",
+            "stakes": [
+              "¿Se mantendrá la enmienda del Senado en el texto final de la ley de presupuestos?",
+              "¿Qué futuro económico espera a los productores y distribuidores del sector ecológico?",
+              "¿Cómo continuará el Estado acompañando la transición agroecológica sin este organismo?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "seaa65792b2",
+        "topic": "sante",
+        "title": "Le Téléthon 2026 récolte 83,8 millions d'euros de promesses de dons",
+        "context": "Le Téléthon est une campagne caritative annuelle organisée en France depuis quarante ans afin de récolter des fonds pour la recherche sur les maladies rares.",
+        "summary": "La 40e édition du Téléthon s'est conclue avec un total de 83,8 millions d'euros de promesses de dons enregistrées pendant le week-end. L'Humanité rapporte que ces sommes serviront à poursuivre le financement de travaux de recherche sur les thérapies géniques. Le journal mentionne toutefois que des voix s'élèvent pour critiquer l'organisation de cette grande collecte, estimant que la recherche médicale devrait bénéficier de financements publics pérennes plutôt que de dépendre de la générosité privée.",
+        "plain": "EN CLAIR : Pour sa 40e édition, le Téléthon a récolté 83,8 millions d'euros de promesses de dons pour la recherche médicale. Malgré ce succès, des critiques demandent un financement public plutôt que basé sur la charité.",
+        "chart": null,
+        "stakes": [
+          "Comment l'AFM-Téléthon attribuera-t-elle ces fonds aux différents laboratoires de recherche ?",
+          "Le modèle de collecte caritative à grande échelle restera-t-il soutenu par le public ?",
+          "Quelle part de budget l'État doit-il allouer à la recherche sur les maladies rares ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "Téléthon : près de 84 millions d’euros de promesses de dons récoltés pour sa quarantième édition",
+            "link": "https://www.humanite.fr/societe/maladies-rares/telethon-pres-de-84-millions-deuros-de-promesses-de-dons-recoltes-pour-sa-quarantieme-edition",
+            "publishedAt": "2026-12-06T10:56:01.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/TC389LC389THON-LES-40-ANS.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/societe/maladies-rares/telethon-pres-de-84-millions-deuros-de-promesses-de-dons-recoltes-pour-sa-quarantieme-edition"
+        },
+        "i18n": {
+          "en": {
+            "title": "Telethon 2026 raises 83.8 million euros in donation promises",
+            "context": "The Telethon is an annual charitable campaign organized in France for forty years to raise funds for rare disease research.",
+            "summary": "The 40th edition of the Telethon concluded with a total of 83.8 million euros in donation promises recorded over the weekend. L'Humanité reports that these sums will be used to continue funding research work on gene therapies. However, the newspaper notes that voices are being raised to criticize the organization of this major collection, arguing that medical research should benefit from sustainable public funding rather than relying on private generosity.",
+            "plain": "IN SHORT: For its 40th edition, the Telethon raised 83.8 million euros in donation promises for medical research. Despite this success, critics are demanding public funding rather than relying on charity.",
+            "stakes": [
+              "How will the AFM-Telethon allocate these funds to the various research laboratories?",
+              "Will the large-scale charity collection model continue to be supported by the public?",
+              "What budget share should the State allocate to research on rare diseases?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "El Telemaratón 2026 recauda 83,8 millones de euros en promesas de donaciones",
+            "context": "El Telemaratón es una campaña benéfica anual organizada en Francia desde hace cuarenta años para recaudar fondos para la investigación de enfermedades raras.",
+            "summary": "La 40ª edición del Telemaratón concluyó con un total de 83,8 millones de euros en promesas de donaciones registradas durante el fin de semana. L'Humanité informa que estas sumas se utilizarán para continuar financiando los trabajos de investigación sobre terapias génicas. Sin embargo, el periódico menciona que se alzan voces para criticar la organización de esta gran colecta, estimando que la investigación médica debería beneficiarse de una financiación pública permanente en lugar de depender de la generosidad privada.",
+            "plain": "EN CLARO: En su 40ª edición, el Telemaratón recaudó 83,8 millones de euros en promesas de donaciones para la investigación médica. A pesar de este éxito, las críticas exigen una financiación pública en lugar de basarse en la caridad.",
+            "stakes": [
+              "¿Cómo asignará la AFM-Telethon estos fondos a los diferentes laboratorios de investigación?",
+              "¿El modelo de recaudación benéfica a gran escala seguirá siendo respaldado por el público?",
+              "¿Qué parte del presupuesto debe destinar el Estado a la investigación sobre enfermedades raras?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sa34b1359b4",
+        "topic": "environnement",
+        "title": "Des assemblées citoyennes mobilisées sur l'alimentation et la transition écologique",
+        "context": "Des conventions et conseils citoyens sont régulièrement organisés en France pour associer directement la population à l'élaboration de propositions environnementales.",
+        "summary": "Deux démarches de démocratie participative se déroulent en France. À Laval, une convention citoyenne locale consacrée à l'alimentation invite les participants à réfléchir à la transformation de leurs modes de consommation, selon La Croix. En parallèle, l'assemblée citoyenne portée par l'ingénieur spécialiste du climat Jean-Marc Jancovici réunit 150 personnes tirées au sort. Le Monde décrit cette initiative comme une expérience sociale visant à faire émerger des propositions concrètes de citoyens sur les enjeux énergétiques et climatiques.",
+        "plain": "EN CLAIR : Des citoyens tirés au sort participent à des réunions à Laval et au niveau national pour proposer des solutions sur le climat et la nourriture. Ces assemblées cherchent à faire évoluer les comportements et les politiques publiques.",
+        "chart": null,
+        "stakes": [
+          "Quel accueil les institutions réserveront-elles aux propositions issues de ces assemblées ?",
+          "La démocratie participative permet-elle de lever les réticences face aux mesures écologiques ?",
+          "Comment transformer les orientations de ces citoyens en actions concrètes ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "A l’assemblée citoyenne de Jean-Marc Jancovici : « C’est une aventure sociale, comme une microsociété »",
+            "link": "https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html",
+            "publishedAt": "2026-12-06T11:00:06.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "« Ça me donne envie d’agir » : à Laval, la convention citoyenne sur l’alimentation bouscule les habitudes",
+            "link": "https://www.la-croix.com/societe/ca-me-donne-envie-d-agir-a-laval-la-convention-citoyenne-sur-lalimentation-bouscule-les-habitudes-20261206",
+            "publishedAt": "2026-12-06T13:39:38.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/10/13/2421/0/5464/2732/644/322/60/0/e0e5175_upload-1-7qnk5cz5cu47-kzihnioglu-pol-jancovici-12102026-19.JPG",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/planete/article/2026/12/06/a-l-assemblee-citoyenne-de-jean-marc-jancovici-c-est-une-aventure-sociale-comme-une-microsociete_6818800_3244.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Citizen assemblies mobilized on food and ecological transition",
+            "context": "Conventions and citizen councils are regularly organized in France to directly involve the population in drafting environmental proposals.",
+            "summary": "Two participatory democracy initiatives are taking place in France. In Laval, a local citizen convention dedicated to food invites participants to reflect on the transformation of their consumption patterns, according to La Croix. Simultaneously, the citizen assembly led by climate engineering specialist Jean-Marc Jancovici brings together 150 randomly selected individuals. Le Monde describes this initiative as a social experiment aimed at generating concrete proposals from citizens on energy and climate issues.",
+            "plain": "IN SHORT: Randomly selected citizens are participating in meetings in Laval and nationally to propose solutions on climate and food. These assemblies seek to change behaviors and public policies.",
+            "stakes": [
+              "How will institutions receive the proposals resulting from these assemblies?",
+              "Does participatory democracy help overcome reluctance toward ecological measures?",
+              "How to translate these citizens' orientations into concrete actions?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Asambleas ciudadanas movilizadas sobre la alimentación y la transición ecológica",
+            "context": "Se organizan regularmente convenciones y consejos ciudadanos en Francia para asociar directamente a la población en la elaboración de propuestas medioambientales.",
+            "summary": "Dos iniciativas de democracia participativa se están desarrollando en Francia. En Laval, una convención ciudadana local consagrada a la alimentación invita a los participantes a reflexionar sobre la transformación de sus modos de consumo, según La Croix. Paralelamente, la asamblea ciudadana impulsada por el ingeniero especialista en clima Jean-Marc Jancovici reúne a 150 personas seleccionadas al azar. Le Monde describe esta iniciativa como una experiencia social destinada a hacer surgir propuestas concretas de los ciudadanos sobre los retos energéticos y climáticos.",
+            "plain": "EN CLARO: Ciudadanos seleccionados al azar participan en reuniones en Laval y a nivel nacional para proponer soluciones sobre el clima y la alimentación. Estas asambleas buscan hacer evolucionar los comportamientos y las políticas públicas.",
+            "stakes": [
+              "¿Qué acogida reservarán las instituciones a las propuestas procedentes de estas asambleas?",
+              "¿Permite la democracia participativa superar las reticencias frente a las medidas ecológicas?",
+              "¿Cómo transformar las orientaciones de estos ciudadanos en acciones concretas?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s662aacd9d0",
+        "topic": "economie",
+        "title": "L'industrie et l'agriculture françaises face à l'automatisation et à la hausse des coûts",
+        "context": "À l'approche de la période des fêtes, les entreprises industrielles et les filières agricoles adapte leur fonctionnement aux contraintes de rentabilité.",
+        "summary": "Les acteurs économiques français font face à d'importants défis d'organisation. Dans le secteur du jouet près de Nancy, l'usine Game in France intensifie l'automatisation de ses lignes de production pour rester compétitive face aux concurrents étrangers avant Noël, rapporte Le Figaro. Dans un tout autre domaine, Le JDD souligne les vives inquiétudes des coopératives agricoles, confrontées à la hausse des coûts de production et à des mauvaises récoltes au moment d'aborder les négociations commerciales avec la grande distribution.",
+        "plain": "EN CLAIR : L'industrie et l'agriculture françaises cherchent des solutions face à la hausse des coûts. Les usines de jeux de société robotisent leurs chaînes, tandis que les coopératives luttent pour préserver leurs marges.",
+        "chart": null,
+        "stakes": [
+          "L'automatisation permet-elle de relocaliser durablement la production industrielle en France ?",
+          "Quel sera l'impact des négociations commerciales sur les prix alimentaires payés par les consommateurs ?",
+          "Comment préserver l'équilibre financier des producteurs agricoles face aux aléas climatiques ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "«On automatise au maximum pour être compétitifs» : dans les coulisses de la seule usine de fabrication de jeux de société de France",
+            "link": "https://www.lefigaro.fr/societes/on-automatise-au-maximum-pour-etre-competitifs-dans-les-coulisses-de-la-seule-usine-de-fabrication-de-jeux-de-societe-de-france-20261206",
+            "publishedAt": "2026-12-06T13:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Guerre des prix : les coopératives agricoles au bord de la rupture",
+            "link": "https://www.lejdd.fr/economie/guerre-des-prix-les-cooperatives-agricoles-au-bord-de-la-rupture-190575",
+            "publishedAt": "2026-12-06T13:46:04.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/11/30/4c82d535527a1b35b2d075ca2c894d9fb2e92e94c3b7ecc2726ffc4d72cfdc86.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/societes/on-automatise-au-maximum-pour-etre-competitifs-dans-les-coulisses-de-la-seule-usine-de-fabrication-de-jeux-de-societe-de-france-20261206"
+        },
+        "i18n": {
+          "en": {
+            "title": "French industry and agriculture face automation and rising costs",
+            "context": "As the holiday season approaches, industrial companies and agricultural sectors are adapting their operations to profitability constraints.",
+            "summary": "French economic players are facing major organizational challenges. In the toy sector near Nancy, the Game in France factory is intensifying the automation of its production lines to remain competitive against foreign rivals before Christmas, reports Le Figaro. In a completely different field, Le JDD highlights the deep concerns of agricultural cooperatives, faced with rising production costs and poor harvests as they approach trade negotiations with mass retail.",
+            "plain": "IN SHORT: French industry and agriculture are seeking solutions to rising costs. Board game factories are robotizing their production lines, while cooperatives struggle to preserve their margins.",
+            "stakes": [
+              "Does automation allow for the sustainable relocalization of industrial production in France?",
+              "What will be the impact of trade negotiations on food prices paid by consumers?",
+              "How can the financial balance of agricultural producers be preserved in the face of weather hazards?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "La industria y la agricultura francesas se enfrentan a la automatización y al aumento de los costes",
+            "context": "Se acercan las fiestas navideñas y las empresas industriales y los sectores agrícolas adaptan su funcionamiento a las limitaciones de rentabilidad.",
+            "summary": "Los actores económicos franceses se enfrentan a importantes retos organizativos. En el sector del juguete cerca de Nancy, la fábrica Game in France intensifica la automatización de sus líneas de producción para seguir siendo competitiva frente a los rivales extranjeros antes de Navidad, informa Le Figaro. En un ámbito totalmente distinto, Le JDD subraya la profunda preocupación de las cooperativas agrícolas, confrontadas al aumento de los costes de producción y a unas malas cosechas al abordar las negociaciones comerciales con la gran distribución.",
+            "plain": "EN BREVE: La industria y la agricultura francesas buscan soluciones ante el aumento de los costes. Las fábricas de juegos de mesa robotizan sus cadenas de producción, mientras que las cooperativas luchan por preservar sus márgenes.",
+            "stakes": [
+              "¿Permite la automatización relocalizar de forma duradera la producción industrial en Francia?",
+              "¿Cuál será el impacto de las negociaciones comerciales en los precios de los alimentos que pagan los consumidores?",
+              "¿Cómo preservar el equilibrio financiero de los productores agrícolas ante las inclemencias climáticas?"
+            ],
+            "chart": null
+          }
+        }
+      }
+    ],
+    "monde": [
+      {
+        "id": "s81af37e787",
+        "topic": "international",
+        "title": "Israël élimine le chef militaire du Hamas Nafez Sabih à Gaza",
+        "context": "La guerre entre Israël et le Hamas se poursuit dans la bande de Gaza depuis octobre 2023. Les responsables militaires de l'organisation palestinienne sont régulièrement ciblés par les forces israéliennes dans le cadre des opérations engagées dans l'enclave.",
+        "summary": "L'armée israélienne a annoncé la mort de Nafez Sabih, présenté comme le chef de la branche militaire du Hamas à Gaza, au cours d'une frappe aérienne nocturne. Selon les autorités israéliennes et des responsables du Hamas, l'attaque a visé un appartement situé dans la ville de Gaza. Plusieurs médias rappellent qu'il s'agit du cinquième responsable militaire de haut rang du groupe tué depuis le début du conflit. Certains observateurs et analystes estiment que ces éliminations ciblées servent la communication politique interne en Israël, tandis que l'armée affirme agir pour supprimer des menaces imminentes. Le Hamas a confirmé le décès de son cadre militaire.",
+        "plain": "EN CLAIR : Israël a mené une frappe aérienne à Gaza pour éliminer le chef militaire du Hamas, Nafez Sabih. L'armée israélienne affirme ainsi réduire la menace sécuritaire, tandis que la branche armée du groupe perd un nouveau dirigeant.",
+        "chart": null,
+        "stakes": [
+          "Quelles conséquences sur le commandement militaire du Hamas ?",
+          "Quel impact sur la conduite des opérations et d'éventuelles trêves à Gaza ?",
+          "Comment la situation politique interne israélienne évoluera-t-elle ?"
+        ],
+        "sources": [
+          {
+            "name": "Le JDD",
+            "title": "Israël annonce avoir tué le chef militaire du Hamas dans une frappe à Gaza",
+            "link": "https://www.lejdd.fr/International/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-dans-une-frappe-a-gaza-190641",
+            "publishedAt": "2026-12-06T12:00:54.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Hamas military chief killed in overnight Gaza strike",
+            "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-06T12:17:02.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Tagesschau",
+            "title": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
+            "link": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
+            "publishedAt": "2026-12-06T11:57:09.000Z",
+            "lang": "de",
+            "country": "DE"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "Israel says it killed Hamas military chief in Gaza strike",
+            "link": "https://www.politico.eu/article/israel-killed-hamas-military-chief-nafez-sabih-gaza-strike/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-06T09:51:42.000Z",
+            "lang": "en",
+            "country": "BE"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
+            "link": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
+            "publishedAt": "2026-12-06T13:05:38.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Israeli strike kills Hamas’ military chief Nafez Sabih in Gaza",
+            "link": "https://www.thehindu.com/news/international/israel-says-it-killed-hamas-military-chief-in-gaza/article71783252.ece",
+            "publishedAt": "2026-12-06T13:06:05.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "Hamas confirms Israeli strike killed military chief in Gaza",
+            "link": "https://www.scmp.com/news/world/middle-east/article/3377029/hamas-confirms-israeli-strike-killed-military-chief-gaza",
+            "publishedAt": "2026-12-06T12:14:41.000Z",
+            "lang": "en",
+            "country": "HK"
+          },
+          {
+            "name": "RFI",
+            "title": "Israël annonce avoir tué le chef militaire du Hamas à Gaza",
+            "link": "https://www.rfi.fr/fr/moyen-orient/20261206-isra%C3%ABl-annonce-avoir-tu%C3%A9-le-chef-militaire-du-hamas-%C3%A0-gaza",
+            "publishedAt": "2026-12-06T06:21:22.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/06/12/sipa_01319316_000004.jpg?VersionId=4unS4_OmjBYUwKT1GV2wJJ859UxSoE77",
+          "credit": "Le JDD",
+          "link": "https://www.lejdd.fr/International/israel-annonce-avoir-tue-le-chef-militaire-du-hamas-dans-une-frappe-a-gaza-190641"
+        },
+        "i18n": {
+          "en": {
+            "title": "Israel eliminates Hamas military commander Nafez Sabih in Gaza",
+            "context": "The war between Israel and Hamas has been ongoing in the Gaza Strip since October 2023. Military officials of the Palestinian organization are regularly targeted by Israeli forces as part of operations launched in the enclave.",
+            "summary": "The Israeli army announced the death of Nafez Sabih, presented as the head of the Hamas military wing in Gaza, during a nighttime airstrike. According to Israeli authorities and Hamas officials, the attack targeted an apartment located in Gaza City. Several media outlets recall that this is the group's fifth high-ranking military official killed since the start of the conflict. Some observers and analysts believe these targeted eliminations serve internal political communication in Israel, while the army claims to act to eliminate imminent threats. Hamas has confirmed the death of its military cadre.",
+            "plain": "IN SHORT: Israel carried out an airstrike in Gaza to eliminate Hamas military leader Nafez Sabih. The Israeli army claims it is thus reducing the security threat, while the group's armed wing loses another leader.",
+            "stakes": [
+              "What consequences for the military command of Hamas?",
+              "What impact on the conduct of operations and potential truces in Gaza?",
+              "How will Israel's internal political situation evolve?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Israel elimina al jefe militar de Hamás Nafez Sabih en Gaza",
+            "context": "La guerra entre Israel y Hamás continúa en la Franja de Gaza desde octubre de 2023. Los responsables militares de la organización palestina son blanco habitual de las fuerzas israelíes en el marco de las operaciones emprendidas en el enclave.",
+            "summary": "El ejército israelí anunció la muerte de Nafez Sabih, presentado como el jefe del ala militar de Hamás en Gaza, durante un ataque aéreo nocturno. Según las autoridades israelíes y responsables de Hamás, el ataque tuvo como objetivo un apartamento situado en la ciudad de Gaza. Varios medios recuerdan que se trata del quinto alto cargo militar del grupo muerto desde el inicio del conflicto. Algunos observadores y analistas estiman que estas eliminaciones selectivas sirven a la comunicación política interna en Israel, mientras que el ejército afirma actuar para suprimir amenazas inminentes. Hamás ha confirmado la muerte de su dirigente militar.",
+            "plain": "EN BREVE: Israel llevó a cabo un ataque aéreo en Gaza para eliminar al jefe militar de Hamás, Nafez Sabih. El ejército israelí afirma reducir así la amenaza de seguridad, mientras que el brazo armado del grupo pierde a otro dirigente.",
+            "stakes": [
+              "¿Qué consecuencias tendrá para el mando militar de Hamás?",
+              "¿Qué impacto tendrá en la conducción de las operaciones y en posibles treguas en Gaza?",
+              "¿Cómo evolucionará la situación política interna en Israel?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s2e85b3299b",
+        "topic": "international",
+        "title": "Attaque meurtrière d'un site minier au Pakistan par un groupe armé",
+        "context": "Dans la province du Baloutchistan, au sud-ouest du Pakistan, les installations minières et les entreprises étrangères sont fréquemment ciblées par des groupes séparatistes armés. Le projet de cuivre et d'or de Reko Diq est en partie exploité par la compagnie canadienne Barrick.",
+        "summary": "Des hommes armés ont attaqué un complexe minier à Reko Diq, tuant huit personnes et capturant plusieurs dizaines d'otages. Parmi les victimes décédées figurent cinq citoyens pakistanais, dont un soldat, ainsi que trois ressortissants étrangers originaires d'Australie et d'Afrique du Sud. Les assaillants ont utilisé une charge explosive importante avant le raid armé. À la suite de cette attaque revendiquée par des insurgés locaux, l'entreprise minière canadienne a suspendu ses opérations sur le site. Les forces de sécurité ont répliqué en tuant plusieurs assaillants lors des affrontements.",
+        "plain": "EN CLAIR : Un groupe armé a mené une attaque meurtrière contre une mine au Pakistan, tuant huit personnes dont trois étrangers et prenant des dizaines d'otages. Le chantier minier a été mis à l'arrêt en raison de l'insécurité.",
+        "chart": null,
+        "stakes": [
+          "Quel impact sur les investissements étrangers dans le secteur minier pakistanais ?",
+          "Comment les autorités vont-elles sécuriser la région du Baloutchistan ?",
+          "Quelles suites sécuritaires pour les travailleurs restants ?"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+            "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-06T03:21:21.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Sky News",
+            "title": "Eight hostages among 16 killed after gold mine attack",
+            "link": "https://news.sky.com/story/five-killed-and-foreign-nationals-held-hostage-in-pakistan-mine-attack-13620214",
+            "publishedAt": "2026-12-05T11:32:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Deutsche Welle",
+            "title": "Pakistan: 3 foreign nationals among 8 killed in mine attack",
+            "link": "https://www.dw.com/en/pakistan-3-foreign-nationals-among-8-killed-in-mine-attack/a-80147501?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-05T20:01:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "NPR",
+            "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+            "link": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8",
+            "publishedAt": "2026-12-06T08:53:14.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "NPR",
+            "title": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+            "link": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+            "publishedAt": "2026-12-05T10:43:08.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+            "link": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+            "publishedAt": "2026-12-05T22:08:11.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "Militant Attack on Mine in Pakistan Kills Eight, Including Three Foreigners",
+            "link": "https://www.wsj.com/world/middle-east/militants-take-hostages-including-foreigners-in-attack-on-mine-in-pakistan-0752653c?mod=rss_worldnews",
+            "publishedAt": "2026-12-06T08:50:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Huge car bomb was used in Pakistan gold mine attack: Regional minister",
+            "link": "https://www.straitstimes.com/world/middle-east/huge-car-bomb-was-used-in-pakistan-gold-mine-attack-regional-minister-says",
+            "publishedAt": "2026-12-06T13:02:21.000Z",
+            "lang": "en",
+            "country": "SG"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Deadly attack on a mining site in Pakistan by an armed group",
+            "context": "In the Balochistan province of southwestern Pakistan, mining facilities and foreign companies are frequently targeted by armed separatist groups. The Reko Diq copper and gold project is partly operated by the Canadian company Barrick.",
+            "summary": "Gunmen attacked a mining complex in Reko Diq, killing eight people and capturing several dozen hostages. Among the deceased victims are five Pakistani citizens, including a soldier, as well as three foreign nationals from Australia and South Africa. The attackers used a large explosive charge before the armed raid. Following this attack claimed by local insurgents, the Canadian mining company suspended its operations on the site. Security forces retaliated by killing several attackers during the clashes.",
+            "plain": "IN SHORT: An armed group carried out a deadly attack on a mine in Pakistan, killing eight people including three foreigners and taking dozens of hostages. The mining site has been shut down due to insecurity.",
+            "stakes": [
+              "What impact on foreign investments in Pakistan's mining sector?",
+              "How will the authorities secure the Balochistan region?",
+              "What security consequences for the remaining workers?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Ataque mortal a un yacimiento minero en Pakistán por un grupo armado",
+            "context": "En la provincia de Baluchistán, en el suroeste de Pakistán, las instalaciones mineras y las empresas extranjeras son blanco frecuente de grupos separatistas armados. El proyecto de cobre y oro de Reko Diq está explotado en parte por la empresa canadiense Barrick.",
+            "summary": "Hombres armados atacaron un complejo minero en Reko Diq, matando a ocho personas y capturando a varias decenas de rehenes. Entre las víctimas mortales figuran cinco ciudadanos paquistaníes, incluido un soldado, así como tres nacionales extranjeros procedentes de Australia y Sudáfrica. Los asaltantes utilizaron una gran carga explosiva antes de la incursión armada. Tras este ataque reivindicado por insurgentes locales, la empresa minera canadiense suspendió sus operaciones en el lugar. Las fuerzas de seguridad respondieron matando a varios asaltantes durante los enfrentamientos.",
+            "plain": "EN BREVE: Un grupo armado perpetró un ataque mortal contra una mina en Pakistán, matando a ocho personas, entre ellas tres extranjeros, y tomando a decenas de rehenes. El yacimiento minero ha sido paralizado debido a la inseguridad.",
+            "stakes": [
+              "¿Qué impacto tendrá en las inversiones extranjeras en el sector minero paquistaní?",
+              "¿Cómo asegurarán las autoridades la región de Baluchistán?",
+              "¿Qué consecuencias de seguridad habrá para los trabajadores restantes?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s7a4afa51d2",
+        "topic": "politique",
+        "title": "Négociations intenses en Israël pour la formation d'un nouveau gouvernement",
+        "context": "En Israël, la vie politique est marquée par une vive opposition autour du Premier ministre Benyamin Nétanyahou. Un mandat a été confié à son principal rival, Gadi Eisenkot, afin d'essayer d'établir une nouvelle majorité gouvernementale.",
+        "summary": "Gadi Eisenkot tente de constituer une coalition pour former un gouvernement et remplacer Benyamin Nétanyahou avant l'expiration du délai imparti. Pour réunir les sièges nécessaires, il mène des négociations avec des formations ultra-orthodoxes ainsi qu'avec des partis arabes. Les discussions butent notamment sur la question très controversée du service militaire pour les étudiants ultra-orthodoxes. Si aucun accord n'est conclu à temps, M. Eisenkot dispose de la possibilité de solliciter une prolongation de deux semaines auprès du président israélien. Les observateurs soulignent la précarité de ces alliances transpartisanes.",
+        "plain": "EN CLAIR : Le rival politique de Benyamin Nétanyahou tente de rassembler une majorité pour former un nouveau gouvernement israélien. Sans accord de dernière minute sur des sujets sensibles, le processus pourrait s'allonger.",
+        "chart": null,
+        "stakes": [
+          "Gadi Eisenkot parviendra-t-il à rassembler une majorité stable ?",
+          "Quel sera l'avenir politique du Premier ministre Benyamin Nétanyahou ?",
+          "Comment le débat sur la conscription des ultra-orthodoxes sera-t-il tranché ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Israël : Gadi Eisenkot s’attend à présenter son gouvernement ce dimanche",
+            "link": "https://www.liberation.fr/international/moyen-orient/israel-gadi-eisenkot-sattend-a-presenter-son-gouvernement-ce-dimanche-20261206_NJIJX4MICVEILGWCLVYYK6AH4E/",
+            "publishedAt": "2026-12-06T12:51:44.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Israeli ultra-Orthodox leaders discuss joining Eisenkot coalition as deadline looms",
+            "link": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline",
+            "publishedAt": "2026-12-06T13:22:16.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Sky News",
+            "title": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
+            "link": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
+            "publishedAt": "2026-12-06T08:28:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Israel’s Eisenkot Pushes to Form a Government as Deadline Looms",
+            "link": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html",
+            "publishedAt": "2026-12-06T13:05:48.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Netanyahu rival looks to secure leadership in final hours before deadline",
+            "link": "https://www.foxnews.com/world/netanyahu-rival-looks-secure-leadership-final-hours-before-deadline",
+            "publishedAt": "2026-12-06T12:39:16.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Eisenkot has until December 6 to form new Israeli government, unseat Netanyahu",
+            "link": "https://www.thehindu.com/news/international/eisenkot-has-until-midnight-to-form-new-israeli-government-unseat-netanyahu/article71783664.ece",
+            "publishedAt": "2026-12-06T13:05:30.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Japan Times",
+            "title": "Israel’s Eisenkot faces deadline in bid to end Netanyahu era",
+            "link": "https://www.japantimes.co.jp/news/2026/12/06/world/politics/israel-eisenkot-deadline-netanyahu-era/",
+            "publishedAt": "2026-12-06T08:59:00.000Z",
+            "lang": "en",
+            "country": "JP"
+          },
+          {
+            "name": "France 24",
+            "title": "En Israël, Gadi Eisenkot doit annoncer un gouvernement ou solliciter un délai supplémentaire",
+            "link": "https://www.france24.com/fr/moyen-orient/20261206-en-isra%C3%ABl-eisenkot-doit-trancher-sur-la-formation-du-gouvernement",
+            "publishedAt": "2026-12-06T11:15:29.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.guim.co.uk/img/media/347c6163ba8f3ace875d3f205db9138ec3eb237a/0_803_5487_4392/master/5487.jpg?width=140&quality=85&auto=format&fit=max&s=9d10cb7b9ae7b21c515a62b08757d3cf",
+          "credit": "The Guardian",
+          "link": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline"
+        },
+        "i18n": {
+          "en": {
+            "title": "Intense negotiations in Israel for the formation of a new government",
+            "context": "In Israel, political life is marked by fierce opposition surrounding Prime Minister Benjamin Netanyahu. A mandate has been entrusted to his main rival, Gadi Eisenkot, in an attempt to establish a new governing majority.",
+            "summary": "Gadi Eisenkot is trying to form a coalition to establish a government and replace Benjamin Netanyahu before the allotted deadline expires. To gather the necessary seats, he is conducting negotiations with ultra-Orthodox formations as well as with Arab parties. The discussions are notably deadlocked over the highly controversial issue of military service for ultra-Orthodox students. If no agreement is reached in time, Mr. Eisenkot has the option to request a two-week extension from the Israeli president. Observers emphasize the precariousness of these cross-party alliances.",
+            "plain": "IN SHORT: Benjamin Netanyahu's political rival is trying to rally a majority to form a new Israeli government. Without a last-minute agreement on sensitive issues, the process could be extended.",
+            "stakes": [
+              "Will Gadi Eisenkot manage to gather a stable majority?",
+              "What will be the political future of Prime Minister Benjamin Netanyahu?",
+              "How will the debate on ultra-Orthodox conscription be resolved?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Intensas negociaciones en Israel para la formación de un nuevo gobierno",
+            "context": "En Israel, la vida política está marcada por una fuerte oposición en torno al primer ministro Benjamin Netanyahu. Se ha encomendado un mandato a su principal rival, Gadi Eisenkot, para intentar establecer una nueva mayoría gubernamental.",
+            "summary": "Gadi Eisenkot intenta constituir una coalición para formar un gobierno y sustituir a Benjamin Netanyahu antes de que expire el plazo establecido. Para reunir los escaños necesarios, mantiene negociaciones con formaciones ultraortodoxas así como con partidos árabes. Las discusiones tropiezan en particular con la cuestión, muy controvertida, del servicio militar para los estudiantes ultraortodoxos. Si no se llega a un acuerdo a tiempo, el Sr. Eisenkot tiene la posibilidad de solicitar una prórroga de dos semanas al presidente israelí. Los observadores subrayan la precariedad de estas alianzas transversales.",
+            "plain": "EN BREVE: El rival político de Benjamin Netanyahu intenta reunir una mayoría para formar un nuevo gobierno israelí. Sin un acuerdo de última hora sobre temas delicados, el proceso podría prolongarse.",
+            "stakes": [
+              "¿Conseguirá Gadi Eisenkot reunir una mayoría estable?",
+              "¿Cuál será el futuro político del primer ministro Benjamin Netanyahu?",
+              "¿Cómo se resolverá el debate sobre la conscripción de los ultraortodoxos?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s1a652d91f3",
+        "topic": "sante",
+        "title": "L'OMS alerte sur l'impact des violences contre Ebola en RDC",
+        "context": "L'est de la République démocratique du Congo est touché par une épidémie d'Ebola dans les provinces de l'Ituri, du Haut-Uele et du Nord-Kivu. La région est simultanément le théâtre d'affrontements armés récurrents.",
+        "summary": "L'Organisation mondiale de la santé a averti que l'intensification des violences armées rend presque impossible la lutte contre l'épidémie d'Ebola dans l'est de la RDC. Deux chauffeurs transportant du matériel d'urgence sanitaire ont été tués lors d'une attaque de groupes armés. Plus de 95 % des nouveaux cas répertoriés se concentrent dans les zones les plus perturbées par les combats. Les autorités sanitaires soulignent que les secours et le suivi des malades sont fortement compromis par l'insécurité permanente.",
+        "plain": "EN CLAIR : L'épidémie d'Ebola se propage en République démocratique du Congo alors que les combats empêchent les soignants d'intervenir. L'assassinat de travailleurs humanitaires aggrave la crise sanitaire.",
+        "chart": null,
+        "stakes": [
+          "Comment assurer la sécurité des équipes médicales sur le terrain ?",
+          "Quel risque de propagation pour la maladie sans intervention efficace ?",
+          "Quelle aide internationale pour stabiliser les zones affectées ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "En RDC, l’OMS alerte sur l’impossibilité de contenir Ebola face à l’intensification des violences armées",
+            "link": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html",
+            "publishedAt": "2026-12-06T11:39:48.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
+            "link": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
+            "publishedAt": "2026-12-06T12:49:19.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "WHO's Tedros says two workers killed carrying Congo relief supplies",
+            "link": "https://www.straitstimes.com/world/whos-tedros-says-two-workers-killed-carrying-congo-relief-supplies",
+            "publishedAt": "2026-12-06T11:54:46.000Z",
+            "lang": "en",
+            "country": "SG"
+          },
+          {
+            "name": "RFI",
+            "title": "RDC: l'escalade de la violence rend «presque impossible» la lutte contre Ebola, dit l’OMS",
+            "link": "https://www.rfi.fr/fr/afrique/20261206-rdc-l-escalade-de-la-violence-rend-presque-impossible-la-lutte-contre-ebola-dit-l-oms",
+            "publishedAt": "2026-12-06T12:06:06.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/01/337/0/6240/3120/644/322/60/0/711b417_ftp-1-sj3jni4dfarp-2026-12-01t132550z-268236242-rc28uoaerd0t-rtrmadp-3-congo-security.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/afrique/article/2026/12/06/en-rdc-l-oms-alerte-sur-l-impossibilite-de-contenir-ebola-face-a-l-intensification-des-violences-armees_6818805_3212.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "WHO warns of the impact of violence against Ebola in the DRC",
+            "context": "The eastern part of the Democratic Republic of Congo is affected by an Ebola epidemic in the provinces of Ituri, Haut-Uele, and North Kivu. The region is simultaneously the theater of recurring armed clashes.",
+            "summary": "The World Health Organization has warned that the intensification of armed violence makes the fight against the Ebola epidemic almost impossible in eastern DRC. Two drivers transporting emergency health equipment were killed during an attack by armed groups. More than 95% of new reported cases are concentrated in areas most disrupted by combat. Health authorities emphasize that relief efforts and patient monitoring are severely compromised by permanent insecurity.",
+            "plain": "IN SHORT: The Ebola epidemic is spreading in the Democratic Republic of Congo while fighting prevents aid workers from intervening. The murder of humanitarian workers worsens the health crisis.",
+            "stakes": [
+              "How to ensure the safety of medical teams on the ground?",
+              "What is the risk of the disease spreading without effective intervention?",
+              "What international aid to stabilize the affected areas?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "La OMS alerta sobre el impacto de la violencia contra el ébola en la RDC",
+            "context": "El este de la República Democrática del Congo se ve afectado por una epidemia de ébola en las provincias de Ituri, Alto Uele y Kivu Norte. La región es simultáneamente escenario de enfrentamientos armados recurrentes.",
+            "summary": "La Organización Mundial de la Salud ha advertido de que la intensificación de la violencia armada hace casi imposible la lucha contra la epidemia de ébola en el este de la RDC. Dos conductores que transportaban material sanitario de emergencia murieron durante un ataque de grupos armados. Más del 95% de los nuevos casos registrados se concentran en las zonas más perturbadas por los combates. Las autoridades sanitarias subrayan que la ayuda y el seguimiento de los enfermos están fuertemente comprometidos por la inseguridad permanente.",
+            "plain": "EN BREVE: La epidemia de ébola se propaga en la República Democrática del Congo mientras los combates impiden intervenir a los sanitarios. El asesinato de trabajadores humanitarios agrava la crisis sanitaria.",
+            "stakes": [
+              "¿Cómo garantizar la seguridad de los equipos médicos sobre el terreno?",
+              "¿Qué riesgo de propagación existe para la enfermedad sin una intervención eficaz?",
+              "¿Qué ayuda internacional se necesita para estabilizar las zonas afectadas?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s4fd529a1de",
+        "topic": "societe",
+        "title": "L'Australie commémore les victimes de l'attentat sur la plage de Bondi",
+        "context": "Un an plus tôt, une fusillade de masse sur la plage de Bondi à Sydney avait fait 15 morts lors des célébrations de la fête juive de Hanoukka. Cet événement a profondément marqué la société australienne.",
+        "summary": "Des milliers de personnes se sont rassemblées sur la plage de Bondi pour commémorer le premier anniversaire de l'attentat antisémite. En marge de cet hommage mémoriel, les services de sécurité ont procédé à l'arrestation d'un homme et établi un périmètre de protection. Les agences de renseignement australiennes ont renouvelé leurs avertissements concernant le risque d'attaques d'imitation. Les cérémonies se sont déroulées dans un contexte de vigilance renforcée.",
+        "plain": "EN CLAIR : L'Australie s'est recueillie un an après l'attentat meurtrier commis sur la plage de Bondi à Sydney. Les autorités restent très vigilantes face aux risques sécuritaires.",
+        "chart": null,
+        "stakes": [
+          "Quelles mesures de sécurité supplémentaires pour les rassemblements publics ?",
+          "Comment lutter contre la résurgence des actes antisémites ?",
+          "Quel suivi sécuritaire face à la menace terroriste en Australie ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "L’Australie rend hommage aux victimes de l’attentat antisémite de Bondi, un an après",
+            "link": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html",
+            "publishedAt": "2026-12-06T12:39:36.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "One year on from Bondi Beach shooting, Australia remembers",
+            "link": "https://www.bbc.co.uk/news/videos/c893rw3wkpwxo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-06T13:04:25.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "BBC News",
+            "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+            "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-06T10:51:18.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Sky News",
+            "title": "Thousands gather at Bondi Beach for one-year anniversary of terror attack",
+            "link": "https://news.sky.com/story/thousands-to-gather-at-bondi-beach-on-one-year-anniversary-of-terror-attack-13620666",
+            "publishedAt": "2026-12-06T07:46:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Australia remembers Bondi shooting victims, almost one year on",
+            "link": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
+            "publishedAt": "2026-12-06T13:02:54.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Man arrested at Bondi beach ahead of event marking shooting anniversary: police",
+            "link": "https://www.thehindu.com/news/international/man-arrested-at-bondi-beach-ahead-of-event-marking-shooting-anniversary-police/article71783180.ece",
+            "publishedAt": "2026-12-06T07:42:55.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Japan Times",
+            "title": "Man arrested at Bondi beach as community gathers to remember attack",
+            "link": "https://www.japantimes.co.jp/news/2026/12/06/asia-pacific/crime-legal/man-arrested-bondi-beach-attack/",
+            "publishedAt": "2026-12-06T08:19:00.000Z",
+            "lang": "en",
+            "country": "JP"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/06/250/0/3000/1500/644/322/60/0/06e6ad5_ftp-1-h13h3lzkasol-c42118f5dcd74a12bd03fc31e0453d2d-0-fb9f44208c134912a86eaf77f69d2f1d.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Australia commemorates the victims of the Bondi Beach attack",
+            "context": "A year earlier, a mass shooting at Bondi Beach in Sydney had left 15 dead during celebrations of the Jewish holiday of Hanukkah. This event profoundly marked Australian society.",
+            "summary": "Thousands of people gathered at Bondi Beach to commemorate the first anniversary of the antisemitic attack. On the sidelines of this memorial tribute, security services arrested a man and established a protective perimeter. Australian intelligence agencies renewed warnings regarding the risk of copycat attacks. The ceremonies took place against a backdrop of heightened vigilance.",
+            "plain": "IN SHORT: Australia gathered one year after the deadly attack committed at Bondi Beach in Sydney. The authorities remain very vigilant regarding security risks.",
+            "stakes": [
+              "What additional security measures for public gatherings?",
+              "How to combat the resurgence of antisemitic acts?",
+              "What security follow-up in the face of the terrorist threat in Australia?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Australia conmemora a las víctimas del atentado en la playa de Bondi",
+            "context": "Un año antes, un tiroteo masivo en la playa de Bondi en Sídney había dejado 15 muertos durante las celebraciones de la festividad judía de Hanukkah. Este acontecimiento marcó profundamente a la sociedad australiana.",
+            "summary": "Miles de personas se congregaron en la playa de Bondi para conmemorar el primer aniversario del atentado antisemitista. Al margen de este homenaje memorial, los servicios de seguridad procedieron a la detención de un hombre y establecieron un perímetro de protección. Las agencias de inteligencia australianas renovaron sus advertencias sobre el riesgo de ataques imitadores. Las ceremonias se desarrollaron en un contexto de vigilancia reforzada.",
+            "plain": "EN BREVE: Australia se ha recogen un año después del atentado mortal cometido en la playa de Bondi en Sídney. Las autoridades siguen muy vigilantes ante los riesgos de seguridad.",
+            "stakes": [
+              "¿Qué medidas de seguridad adicionales para las concentraciones públicas?",
+              "¿Cómo luchar contra el resurgimiento de los actos antisemitas?",
+              "¿Qué seguimiento de seguridad frente a la amenaza terrorista en Australia?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s459bbf691b",
+        "topic": "justice",
+        "title": "Exécution par peloton de fusillade de l'auteur de la tuerie de Fort Hood",
+        "context": "En 2009, l'ancien major de l'armée américaine Nidal Hasan avait abattu 13 personnes désarmées sur la base militaire de Fort Hood au Texas. Il avait été condamné à la peine de mort par la justice militaire.",
+        "summary": "L'armée américaine a exécuté Nidal Hasan par peloton de fusillade, 17 ans après la tuerie de Fort Hood. Il s'agit du premier recours à ce mode d'exécution par l'armée des États-Unis depuis 1945. La décision d'exécuter la sentence et la possibilité d'une retransmission vidéo ont soulevé des débats et des critiques parmi des militants et des observateurs légaux. La concrétisation de la peine capitale met un terme à une longue procédure judiciaire militaire.",
+        "plain": "EN CLAIR : L'auteur de la tuerie de la base militaire de Fort Hood a été exécuté par un peloton de fusillade aux États-Unis. C'est la première exécution de ce type par l'armée américaine depuis des décennies.",
+        "chart": null,
+        "stakes": [
+          "Quel impact moral et juridique sur l'usage de la peine de mort militaire ?",
+          "Comment s'organise la justice militaire face aux crimes de masse ?",
+          "Quelles réactions face au mode d'exécution retenu ?"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+            "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-06T02:39:16.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "Fort Hood Shooter Executed by Military Firing Squad",
+            "link": "https://www.wsj.com/us-news/fort-hood-shooter-executed-by-military-firing-squad-f761fc2a?mod=rss_worldnews",
+            "publishedAt": "2026-12-05T21:05:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "What are the debates surrounding Nidal Hasan’s execution? | Explained",
+            "link": "https://www.thehindu.com/news/international/what-are-the-debates-surrounding-nidal-hasans-execution-explained/article71577926.ece",
+            "publishedAt": "2026-12-06T07:15:35.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "France 24",
+            "title": "Nidal Hasan fusillé au Texas pour le meurtre de soldats américains",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261206-nidal-hasan-fusill%C3%A9-au-texas-pour-le-meurtre-de-soldats-am%C3%A9ricains",
+            "publishedAt": "2026-12-06T11:27:46.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0404/live/58bda5e0-f11f-11f1-99b6-a35a62fa4264.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Execution by firing squad of the Fort Hood shooter",
+            "context": "In 2009, former US Army Major Nidal Hasan shot and killed 13 unarmed people at the Fort Hood military base in Texas. He had been sentenced to death by military justice.",
+            "summary": "The US military executed Nidal Hasan by firing squad, 17 years after the Fort Hood shooting. This marks the first use of this execution method by the US military since 1945. The decision to carry out the sentence and the possibility of a video broadcast sparked debates and criticism among activists and legal observers. The execution of the death penalty brings a long military judicial process to an end.",
+            "plain": "IN SHORT: The perpetrator of the Fort Hood military base shooting was executed by a firing squad in the United States. This is the first execution of its kind by the US military in decades.",
+            "stakes": [
+              "What is the moral and legal impact on the use of military capital punishment?",
+              "How does military justice handle mass crimes?",
+              "What reactions followed the chosen method of execution?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Ejecución por fusilamiento del autor de la masacre de Fort Hood",
+            "context": "En 2009, el ex mayor del ejército estadounidense Nidal Hasan mató a tiros a 13 personas desarmadas en la base militar de Fort Hood, en Texas. Había sido condenado a pena de muerte por la justicia militar.",
+            "summary": "El ejército estadounidense ejecutó a Nidal Hasan mediante un pelotón de fusilamiento, 17 años después de la masacre de Fort Hood. Se trata del primer uso de este método de ejecución por parte del ejército de los Estados Unidos desde 1945. La decisión de aplicar la sentencia y la posibilidad de una retransmisión en vídeo suscitaron debates y críticas entre activistas y observadores legales. La concreción de la pena capital pone fin a un largo procedimiento judicial militar.",
+            "plain": "EN CLARO: El autor de la masacre en la base militar de Fort Hood fue ejecutado por un pelotón de fusilamiento en Estados Unidos. Es la primera ejecución de este tipo por parte del ejército estadounidense en décadas.",
+            "stakes": [
+              "¿Qué impacto moral y jurídico tiene el uso de la pena de muerte militar?",
+              "¿Cómo se organiza la justicia militar ante los crímenes de masa?",
+              "¿Qué reacciones existen ante el método de ejecución seleccionado?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sacc1105358",
+        "topic": "international",
+        "title": "Tensions à Beyrouth autour du désarmement revendiqué du Hezbollah",
+        "context": "Au Liban, la présence et le maintien de l'armement de la milice du Hezbollah constituent un sujet de fracture majeur au sein du pays et des institutions.",
+        "summary": "Des manifestations et des heurts ont éclaté à Beyrouth à la suite de démarches gouvernementales visant à encadrer les armes du Hezbollah. Le chef de l'organisation, Naim Qassem, a vivement dénoncé ces initiatives et a appelé les autorités libanaises à faire marche arrière. De violents affrontements ont opposé des manifestants aux forces de sécurité dans la capitale. Malgré ces vives tensions, des analystes soulignent que la situation sécuritaire globale reste sous contrôle bien que qualifiée d'existentielle par le groupe armé.",
+        "plain": "EN CLAIR : Des affrontements ont eu lieu à Beyrouth après des mesures du gouvernement libanais visant à limiter les armes du Hezbollah. Le groupe militant exige l'arrêt de ces démarches.",
+        "chart": null,
+        "stakes": [
+          "Le gouvernement libanais parviendra-t-il à maintenir son autorité ?",
+          "Quel risque d'escalade sécuritaire ou d'instabilité civile au Liban ?",
+          "Comment le Hezbollah réagira-t-il face aux pressions politiques ?"
+        ],
+        "sources": [
+          {
+            "name": "The Washington Post",
+            "title": "Hezbollah leader vows more protests after Beirut clashes erupt over group’s arms",
+            "link": "https://www.washingtonpost.com/world/2026/12/05/hezbollah-leader-vows-more-protests-after-clashes-erupt-across-beirut-over-groups-arms/",
+            "publishedAt": "2026-12-05T21:30:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "‘Existential’ protests continue in Beirut over Hezbollah explosives case",
+            "link": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss",
+            "publishedAt": "2026-12-06T13:08:52.000Z",
+            "lang": "en",
+            "country": "QA"
+          }
+        ],
+        "image": {
+          "url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b144073dfd7b-1796489331.jpg?resize=1920%2C1440",
+          "credit": "Al Jazeera",
+          "link": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Tensions in Beirut over Hezbollah's contested disarmament",
+            "context": "In Lebanon, the presence and maintenance of the Hezbollah militia's weaponry constitute a major fracture within the country and its institutions.",
+            "summary": "Protests and clashes broke out in Beirut following government steps aimed at regulating Hezbollah's weapons. The group's leader, Naim Qassem, strongly denounced these initiatives and called on the Lebanese authorities to back down. Violent clashes pitted demonstrators against security forces in the capital. Despite these sharp tensions, analysts point out that the overall security situation remains under control, though described as existential by the armed group.",
+            "plain": "IN SHORT: Clashes occurred in Beirut following Lebanese government measures aimed at restricting Hezbollah's weapons. The militant group demands an end to these steps.",
+            "stakes": [
+              "Will the Lebanese government manage to maintain its authority?",
+              "What is the risk of security escalation or civil instability in Lebanon?",
+              "How will Hezbollah react to political pressure?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Tensiones en Beirut en torno al reclamado desarme de Hezbolá",
+            "context": "En el Líbano, la presencia y el mantenimiento del armamento de la milicia de Hezbolá constituyen un motivo de fractura importante dentro del país y sus instituciones.",
+            "summary": "Se produjeron manifestaciones y enfrentamientos en Beirut tras las gestiones gubernamentales destinadas a regular las armas de Hezbolá. El líder de la organización, Naim Qassem, denunció enérgicamente estas iniciativas y pidió a las autoridades libanesas que den marcha atrás. Violentos enfrentamientos opusieron a los manifestantes contra las fuerzas de seguridad en la capital. A pesar de estas fuertes tensiones, los analistas señalan que la situación de seguridad global sigue bajo control, aunque el grupo armado la califica de existencial.",
+            "plain": "EN CLARO: Hubo enfrentamientos en Beirut tras las medidas del gobierno libanés para limitar las armas de Hezbolá. El grupo militante exige que se detengan estas gestiones.",
+            "stakes": [
+              "¿Logrará el gobierno libanés mantener su autoridad?",
+              "¿Qué riesgo de escalada de seguridad o inestabilidad civil existe en el Líbano?",
+              "¿Cómo reaccionará Hezbolá ante las presiones políticas?"
+            ],
+            "chart": null
+          }
+        }
+      }
+    ]
+  },
+  "storiesAt": "2026-12-06T13:52:13.037Z",
+  "inputHash": "88bdf1594877c79b4e5c5ec95cf366ade96e797c",
+  "synthStatus": "ok",
+  "news": {
+    "france": [
+      {
+        "id": "a1ef9ec6d0d",
+        "title": "Guerre des prix : les coopératives agricoles au bord de la rupture",
+        "link": "https://www.lejdd.fr/economie/guerre-des-prix-les-cooperatives-agricoles-au-bord-de-la-rupture-190575",
+        "summary": "Hausse des coûts de production, mauvaises récoltes, marges comprimées : les coopératives agricoles abordent les négociations commerciales avec la grande distribution dans un climat explosif. Derrière la bataille des prix bas se joue aussi l’avenir de la souveraineté alimentaire française.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/05/20/jld-interview-c-dr_preview.jpg?VersionId=pobV.2i2jp1V9HLQ47PEopJ5KvOQWFnB",
+        "publishedAt": "2026-12-06T13:46:04.000Z",
+        "source": "Le JDD",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a0a72ca5d02",
+        "title": "Karim Benzema investit 20 millions d’euros dans la création d’un immense projet immobilier à Dubaï",
+        "link": "https://www.ouest-france.fr/sport/football/karim-benzema/karim-benzema-investit-20-millions-deuros-dans-la-creation-dun-immense-projet-immobilier-a-dubai-f735d0ec-f167-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Karim Benzema, Ballon d’or 2022, a dépensé plusieurs millions d’euros dans la construction de biens immobiliers à Dubaï. Le joueur est libre de tout contrat de joueur, depuis son départ d’Al-Hilal le 31 août.",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTJhM2RhMjIyODFlMWQzNTg1Yzg5NTkzYTMzYjkxMzc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=9d54bf815c8b43a477f6ff0525e49db3c87f5525705c178f71f9ebc1397ce79d",
+        "publishedAt": "2026-12-06T13:41:15.000Z",
+        "source": "Ouest-France",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a2f3533564e",
+        "title": "« Ça me donne envie d’agir » : à Laval, la convention citoyenne sur l’alimentation bouscule les habitudes",
+        "link": "https://www.la-croix.com/societe/ca-me-donne-envie-d-agir-a-laval-la-convention-citoyenne-sur-lalimentation-bouscule-les-habitudes-20261206",
+        "summary": "Dans le cadre de son opération « Faut qu’on agisse », La Croix organise jusqu’en janvier 2027 une convention citoyenne sur l’alimentation à Laval (Mayenne). La seconde étape, samedi 5 décembre 2026, a permis aux 50 habitants tirés au sort de confronter leurs idées pour mieux articuler alimentation e",
+        "image": "https://i.la-croix.com/x/2026/12/06/2606639-lors-de-la-premiere-journee-de-la-convention-citoy.jpg",
+        "publishedAt": "2026-12-06T13:39:38.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "abde6ffbf6e",
+        "title": "Ligue 1. « Ce n’est pas respectueux » : privé d’adieux avec ses anciens joueurs, Didier Digard furieux contre le président du Havre AC",
+        "link": "https://www.ouest-france.fr/sport/football/rc-lens/ligue-1-ce-nest-pas-respectueux-prive-dadieux-avec-ses-anciens-joueurs-didier-digard-furieux-contre-le-president-du-havre-ac-f11166a2-f173-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "À l’issue de la défaite du RC Lens contre Le Havre AC (0-1), samedi 5 décembre, Didier Digard s’est emporté contre le nouveau président havrais, Yacine Alaoui. L’ex-entraîneur du HAC lui reproche de ne pas avoir pu dire au revoir à ses anciens joueurs.",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTBlMTdmOTIzNjAyMjQ4MWIzMWU5NDJkZTIwZjI4NzQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=bc11efb096d9bdb93570a374e19e4735f44bf86113618c5d3c3787c0f9e5d4a6",
+        "publishedAt": "2026-12-06T13:37:44.000Z",
+        "source": "Ouest-France",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "ab142e5f04f",
+        "title": "«Le plus important pour lui, c’était sa survie politique» : comment Nétanyahou a préféré la poursuite de la guerre à un accord sur les otages",
+        "link": "https://www.liberation.fr/international/moyen-orient/le-plus-important-pour-lui-cetait-sa-survie-politique-comment-netanyahou-a-prefere-la-poursuite-de-la-guerre-a-un-accord-sur-les-otages-20261206_ONMIENFOOFBWHLPXR6IEQXPCWY/",
+        "summary": "Dans «843 jours», les journalistes israéliens Shlomi Eldar et Ruth Yuval reconstituent les négociations sur la libération des otages du 7 Octobre. Ils racontent à «Libération» pourquoi Benyamin Nétanyahou a, selon eux, laissé passer plusieurs occasions de les ramener.",
+        "image": null,
+        "publishedAt": "2026-12-06T13:31:27.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a0586a69025",
+        "title": "Enquête, état de santé, réactions... ce que l’on sait après l’agression de l’élue socialiste Julie Martinez à Clichy",
+        "link": "https://www.liberation.fr/societe/police-justice/clichy-lopposante-ps-julie-martinez-hospitalisee-apres-une-agression-sur-fond-dirregularites-electorales-20261205_F54NSMCQBJAJRG6ZQTHGCCZRMM/",
+        "summary": "La conseillère municipale de la ville des Hauts-de-Seine a été violentée et menacée de viol mercredi 2 décembre devant son domicile. Enceinte, elle est toujours hospitalisée ce dimanche. Elle avait révélé une affaire de fausses procurations au second tour des dernières municipales, pour laquelle un ",
+        "image": null,
+        "publishedAt": "2026-12-06T13:31:12.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "adc550ac667",
+        "title": "\"La mémoire devient aussi officielle\" : un hommage à Malik Oussekine, tué il y a 40 ans sous les coups de policiers",
+        "link": "https://www.franceinfo.fr/culture/patrimoine/histoire/la-memoire-devient-aussi-officielle-un-hommage-a-malik-oussekine-tue-il-y-a-40-ans-sous-les-coups-de-policiers_8317119.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Paris rend ce dimanche 6 décembre hommage aujourd'hui à Malik Oussekine, 40 ans après sa mort. L'étudiant français d'origine algérienne avait été tué par des policiers dans la nuit du 5 au 6 décembre 1986, en marge des manifestations étudiantes. Il est devenu l'un des symboles de la lutte contre les",
+        "image": "https://www.franceinfo.fr/pictures/PYwWnnJ6oP9FV5cjN_gEkf4kIa4/0x79:1168x736/432x243/filters:format(jpg)/2026/12/06/6b1557174ea79191742848.png",
+        "publishedAt": "2026-12-06T13:27:12.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a81b657459a",
+        "title": "Quand le JDD invente le « syndrome Malik Oussekine » pour expliquer « la retenue » des policiers face aux manifestants",
+        "link": "https://www.humanite.fr/politique/jdd-journal-du-dimanche/quand-le-jdd-invente-le-syndrome-malik-oussekine-pour-expliquer-la-retenue-des-policiers-face-aux-manifestants",
+        "summary": "Syndrome ? 7 décembre 1986. C’était il y a quarante ans. La mairie de Paris a choisi en renommant une avenue de ne pas laisser dans l’oubli Malik Oussekine, tué par deux policiers alors qu’il rentrait chez lui et n’avait en rien participé aux manifestations du jour contre la loi Devaquet. Mais voilà",
+        "image": "https://www.humanite.fr/wp-content/uploads/2024/02/Vignette_2024_bilet_maurice_ebf473.png?w=1200",
+        "publishedAt": "2026-12-06T13:16:32.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "a85ddad1823",
+        "title": "Thierry Martel, directeur général de Groupama : « Le coût des émeutes est plus psychologique et moral qu’économique pour les assureurs »",
+        "link": "https://www.lefigaro.fr/societes/thierry-martel-directeur-general-de-groupama-le-cout-des-emeutes-est-plus-psychologique-et-moral-qu-economique-pour-les-assureurs-20261206",
+        "summary": "Le directeur général de Groupama est l’invité de l’émission « Esprit d’entreprise » sur Le Figaro TV.",
+        "image": "https://i.f1g.fr/media/cms/1680x938_crop/2026/12/06/4fb8d119f4dc48e5ff87fe2163998cc5abbb894da4ddb69117d021a0e69519c8.jpg",
+        "publishedAt": "2026-12-06T13:11:56.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "ac650255978",
+        "title": "Il aspire l’eau et la poussière : grosse promo sur cet aspirateur Tineco Floor One Stretch S6 est l’un des aspirateurs laveur best-seller du moment",
+        "link": "https://www.lefigaro.fr/bons-plans/maison/il-aspire-l-eau-et-la-poussiere-grosse-promo-sur-cet-aspirateur-tineco-floor-one-stretch-s6-est-l-un-des-aspirateurs-laveur-best-seller-du-moment-20261206",
+        "summary": "Vous souhaitez vous équiper d’un aspirateur laveur ultra efficace, maniable, doté d’une bonne autonomie et à prix ultra accessible pour vous épauler dans vos tâches ménagères ? En ce moment sur le site officiel de Tineco, le modèle Floor One Stretch S6 fait l’objet d’une remise exceptionnelle, faisa",
+        "image": "https://i.f1g.fr/media/cms/1200x800_crop/2026/12/04/ef326a1f3dc89d90e2f4b7820a90f865369a2ba3190b5bad2774e9406ce9aed6.jpg",
+        "publishedAt": "2026-12-06T13:11:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a21e532c808",
+        "title": "Exposition : Marie-Caroline, duchesse de Berry, la “dernière mère de roi”",
+        "link": "https://www.valeursactuelles.com/clubvaleurs/culture/exposition-marie-caroline-duchesse-de-berry-la-derniere-mere-de-roi",
+        "summary": "Lorsque Marie-Caroline de Bourbon, princesse des Deux-Siciles (1798-1870), épousa le duc de Berry (fils du comte d’Artois, futur Charles X), la petite-fille bien-aimée de la reine de Naples comprit bien vite... L’article Exposition : Marie-Caroline, duchesse de Berry, la “dernière mère de roi” est a",
+        "image": null,
+        "publishedAt": "2026-12-06T13:00:50.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a17f707db3f",
+        "title": "Une dernière médaille pour Léon Marchand, en bronze sur le relais 4 x 100 m quatre nages, aux Mondiaux de natation",
+        "link": "https://www.lemonde.fr/sport/article/2026/12/06/une-derniere-medaille-pour-leon-marchand-en-bronze-sur-le-relais-4-x-100-m-quatre-nages-aux-mondiaux-de-natation_6818813_3242.html",
+        "summary": "Le Français de 24 ans a conclu ses premiers championnats du monde en petit bassin par une troisième place, dimanche, à Pekin, aux côtés de Lysander Osman, Carl Aït Kaci et Maxime Grousset. Les Etats-Unis se sont imposés devant la Russie.",
+        "image": "https://img.lemde.fr/2026/12/06/108/0/3811/1905/644/322/60/0/fe9372a_ftp-1-qnvswbuakdif-afp-d9m97zq.jpg",
+        "publishedAt": "2026-12-06T12:49:06.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a4fd529a1de",
+        "title": "L’Australie rend hommage aux victimes de l’attentat antisémite de Bondi, un an après",
+        "link": "https://www.lemonde.fr/international/article/2026/12/06/l-australie-rend-hommage-aux-victimes-de-l-attentat-antisemite-de-bondi-un-an-apres_6818812_3210.html",
+        "summary": "Le 14 décembre 2025, Naveed Akram et son père Sajid avaient ouvert le feu pendant une dizaine de minutes sur une foule rassemblée sur la plage de Sydney pour célébrer la fête juive de Hanoukka. Dimanche, des milliers de personnes ont rendu hommage aux 16 personnes qui ont été tuées.",
+        "image": "https://img.lemde.fr/2026/12/06/250/0/3000/1500/644/322/60/0/06e6ad5_ftp-1-h13h3lzkasol-c42118f5dcd74a12bd03fc31e0453d2d-0-fb9f44208c134912a86eaf77f69d2f1d.jpg",
+        "publishedAt": "2026-12-06T12:39:36.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a7f666b4ccc",
+        "title": "Faut-il s’inquiéter des trois cas de diphtérie détectés dans le Nord ?",
+        "link": "https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Trois cas de diphtérie ont été diagnostiqués au sein d’une même famille à Lille, dans le Nord. L’agence régionale de santé (ARS) a mis en place des mesures pour identifier les cas contact, vendredi 4 décembre.",
+        "image": "https://www.franceinfo.fr/pictures/83Ixxqxd1Or3pCPeRb1b9epDvpk/0x82:1182x747/432x243/filters:format(jpg)/2026/12/06/6b1553d42823b313585342.png",
+        "publishedAt": "2026-12-06T12:24:25.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      }
+    ],
+    "monde": [
+      {
+        "id": "a387607be6b",
+        "title": "Father of man who died from apricot kernel poisoning calls for ban in UK",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/06/apricot-kernel-poisoning-father-calls-for-ban-sale-uk",
+        "summary": "Joe Robinson, 26, died from cyanide poisoning after accidentally overdosing on health supplement containing kernel extract The father of a 26-year-old man who died after consuming too many apricot kernels in a health supplement has called for them to be banned from sale in the UK. Joe Robinson accid",
+        "image": "https://i.guim.co.uk/img/media/11c71f0032f9b5c43fee2074c614ce877ef8756c/386_0_4320_3456/master/4320.jpg?width=140&quality=85&auto=format&fit=max&s=a93b87c6d2adc4ed4ed3e9ca18bda726",
+        "publishedAt": "2026-12-06T13:30:06.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "a89b3e05c7c",
+        "title": "Surfer dies in shark attack in eastern Australia",
+        "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+        "summary": "Police identified the surfer as 22-year-old Phillip Davies, according to local media reports.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
+        "publishedAt": "2026-12-06T13:24:41.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a317f796426",
+        "title": "tagesschau",
+        "link": "https://www.tagesschau.de/tagesschau/ts-82422.html",
+        "summary": "tagesschau",
+        "image": null,
+        "publishedAt": "2026-12-06T13:04:08.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a288f524146",
+        "title": "Deadline looms for Israeli political leader trying to form government to oust Netanyahu",
+        "link": "https://news.sky.com/story/can-netanyahu-be-ousted-rival-faces-crucial-deadline-to-form-government-13620674",
+        "summary": "Israel's opposition leader Gadi Eisenkot faces a crucial deadline in his bid to unseat Prime Minister Benjamin Netanyahu, with the country's political future hanging in the balance.",
+        "image": "https://e3.365dm.com/26/10/1920x1080/skynews-gadi-eisenkot-yashar_7380023.jpg?20261018165046",
+        "publishedAt": "2026-12-06T08:28:00.000Z",
+        "source": "Sky News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0.5
+      },
+      {
+        "id": "a772b1f7e09",
+        "title": "How to have the ultimate weekend in Dubai",
+        "link": "https://www.telegraph.co.uk/travel/destinations/middle-east/united-arab-emirates/dubai/articles/dubai-travel-guide/",
+        "summary": "From audacious architecture to glittering glamour, an insider travel guide to the City of Gold",
+        "image": "https://www.telegraph.co.uk/content/dam/Travel/Destinations/Middle%20East/Dubai/dubai-desert-GettyImages-696525628.jpg",
+        "publishedAt": "2026-12-06T07:00:00.000Z",
+        "source": "The Telegraph",
+        "lang": "en",
+        "country": "GB",
+        "lean": 1.5
+      },
+      {
+        "id": "af35cab216c",
+        "title": "Germany is desperately seeking its fighter jet of the future",
+        "link": "https://www.dw.com/en/germany-is-desperately-seeking-its-fighter-jet-of-the-future/a-80150799?maca=en-rss-en-world-4025-rdf",
+        "summary": "Germany's military needs a new fighter jet. Since plans to develop one with France collapsed earlier this year, Germany has been looking for an alternative. But time is short and the price is high.",
+        "image": null,
+        "publishedAt": "2026-12-06T06:10:00.000Z",
+        "source": "Deutsche Welle",
+        "lang": "en",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a4586a994d7",
+        "title": "Greece tax site temporarily taken offline over cyber-attack",
+        "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+        "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/32b4/live/5b6cd0e0-f0de-11f1-9e7a-2f3e6e7f1688.jpg",
+        "publishedAt": "2026-12-05T20:16:36.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "abcdca36a33",
+        "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+        "summary": "Police investigation has begun, officials say, into death of child who was Turkish national A girl has died after an incident on a small boat crossing the Channel. Kent police confirmed on Saturday the child was 11 years old and a Turkish national. Continue reading...",
+        "image": "https://i.guim.co.uk/img/media/5b99f9f2589f2e5f3178dc9e8a1d5f4a55a5fa3a/723_0_4340_3472/master/4340.jpg?width=140&quality=85&auto=format&fit=max&s=fcde2ff561d3ea2ff6134c083a2d1b74",
+        "publishedAt": "2026-12-05T16:49:57.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "franceinfo (FR)",
+      "url": "https://www.francetvinfo.fr/france.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (FR)",
+      "url": "https://www.lemonde.fr/rss/une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Figaro (FR)",
+      "url": "https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Libération (FR)",
+      "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Ouest-France (FR)",
+      "url": "https://www.ouest-france.fr/rss/une",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "La Croix (FR)",
+      "url": "https://www.la-croix.com/RSS",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "L'Express (FR)",
+      "url": "https://www.lexpress.fr/rss/alaune.xml",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Le Parisien (FR)",
+      "url": "https://feeds.leparisien.fr/leparisien/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "L'Humanité (FR)",
+      "url": "https://www.humanite.fr/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Valeurs actuelles (FR)",
+      "url": "https://www.valeursactuelles.com/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le JDD (FR)",
+      "url": "https://www.lejdd.fr/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/france/rss",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "The Telegraph (GB)",
+      "url": "https://www.telegraph.co.uk/rss.xml",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "Sky News (GB)",
+      "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Deutsche Welle (DE)",
+      "url": "https://rss.dw.com/rdf/rss-en-world",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "Tagesschau (DE)",
+      "url": "https://www.tagesschau.de/index~rss2.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Der Spiegel (DE)",
+      "url": "https://www.spiegel.de/international/index.rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "NPR (US)",
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "The New York Times (US)",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Washington Post (US)",
+      "url": "https://feeds.washingtonpost.com/rss/world",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "The Wall Street Journal (US)",
+      "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Fox News (US)",
+      "url": "https://moxie.foxnews.com/google-publisher/world.xml",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "Politico Europe (BE)",
+      "url": "https://www.politico.eu/feed/",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "ABC News (Australie) (AU)",
+      "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Al Jazeera (QA)",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Times of Israel (IL)",
+      "url": "https://www.timesofisrael.com/feed/",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Daily Sabah (TR)",
+      "url": "https://www.dailysabah.com/rssFeed/10",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "The Times of India (IN)",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Hindu (IN)",
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Japan Times (JP)",
+      "url": "https://www.japantimes.co.jp/feed/",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Straits Times (SG)",
+      "url": "https://www.straitstimes.com/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "South China Morning Post (HK)",
+      "url": "https://www.scmp.com/rss/91/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "El País (ES)",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "ANSA (IT)",
+      "url": "https://www.ansa.it/sito/ansait_rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Soir (BE)",
+      "url": "https://www.lesoir.be/rss/81853/cible_principale_gratuit",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "France 24 (FR)",
+      "url": "https://www.france24.com/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "RFI (FR)",
+      "url": "https://www.rfi.fr/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Euronews (FR)",
+      "url": "https://fr.euronews.com/rss?format=mrss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (International) (FR)",
+      "url": "https://www.lemonde.fr/international/rss_full.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Africanews (FR)",
+      "url": "https://www.africanews.com/feed/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Jeune Afrique (FR)",
+      "url": "https://www.jeuneafrique.com/feed/",
+      "ok": true,
+      "count": 8
+    }
+  ],
+  "meteo": {
+    "ok": false,
+    "city": "Montaigu-Vendée",
+    "source": "Open-Meteo",
+    "sourceUrl": "https://open-meteo.com/en/docs",
+    "fetchedAt": null
+  },
+  "carburants": {
+    "ok": false,
+    "prices": [],
+    "best": {},
+    "stationsVerifiees": 0,
+    "source": "prix-carburants.gouv.fr",
+    "sourceUrl": "https://www.prix-carburants.gouv.fr/rubrique/opendata/"
+  },
+  "culture": [
+    {
+      "title": "La figure de l’héroïne",
+      "discipline": "Peinture et histoire de l’art",
+      "artist": "Exposition consacrée aux représentations féminines du XIXe siècle",
+      "city": "La Roche-sur-Yon",
+      "venue": "Musée – Espace Malraux",
+      "start": "2026-11-03",
+      "end": "2027-02-07",
+      "details": "Exposition temporaire. Vérifier les horaires d’ouverture avant la visite.",
+      "source": "Ville de La Roche-sur-Yon",
+      "sourceUrl": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/",
+      "image": {
+        "url": "https://larochesuryon.fr/app/uploads/2026/11/IMG_8828-scaled.jpg",
+        "credit": "Ville de La Roche-sur-Yon",
+        "link": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/"
+      }
+    }
+  ],
+  "history": [],
+  "checks": {
+    "actualites": true,
+    "meteo": false,
+    "carburants": false
+  }
+}
