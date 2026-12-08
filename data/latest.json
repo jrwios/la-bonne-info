@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-08",
-  "generatedAt": "2026-12-07T23:16:01.737Z",
+  "generatedAt": "2026-12-08T04:38:53.875Z",
   "status": "partielle",
   "stories": {
     "france": [
@@ -618,15 +618,14 @@
       {
         "id": "scdab1ff3fd",
         "topic": "international",
-        "title": "L'opposition israélienne annonce un accord pour remplacer Benyamin Nétanyahou",
-        "context": "Benyamin Nétanyahou fait face à de fortes pressions politiques et à des contestations au sein du système parlementaire israélien, la Knesset. Une alliance de partis d'opposition cherche à rassembler une majorité pour former un nouveau gouvernement.",
-        "summary": "L'ancien chef de l'armée et responsable de l'opposition Gadi Eisenkot affirme avoir conclu un accord de coalition pour créer un gouvernement d'urgence en Israël. Cette initiative vise à destituer le premier ministre Benyamin Nétanyahou. Un vote décisif doit avoir lieu au Parlement israélien dans les jours à venir. La réussite de ce projet reste toutefois incertaine en raison de divergences internes, notamment avec les partis ultra-orthodoxes et arabes.",
-        "plain": "EN CLAIR : Un dirigeant d'opposition en Israël tente d'unir plusieurs partis pour remplacer l'actuel premier ministre Benyamin Nétanyahou. Si le Parlement valide ce projet lors d'un prochain vote, le pays changera de gouvernement.",
+        "title": "Gadi Eisenkot annonce la formation d'un gouvernement en Israël",
+        "context": "L'opposition israélienne menait depuis plusieurs semaines des pourparlers afin de bâtir une coalition et de destituer le Premier ministre Benjamin Netanyahu.",
+        "summary": "L'homme politique et ancien chef de l'armée Gadi Eisenkot a affirmé être parvenu à un accord pour former un gouvernement d'urgence en Israël. Cette coalition doit lui permettre de devenir le nouveau Premier ministre et d'écarter Benjamin Netanyahu du pouvoir. Des pourparlers ont été menés avec d'anciens partenaires de la coalition, tandis que des discussions se poursuivent pour obtenir le soutien nécessaire à la Knesset.",
+        "plain": "L'opposant israélien Gadi Eisenkot annonce qu'il a réussi à former une alliance pour remplacer Benjamin Netanyahu à la tête du pays.",
         "chart": null,
         "stakes": [
-          "Le nouveau gouvernement parviendra-t-il à obtenir la majorité à la Knesset ?",
-          "Quelles seront les conséquences sur la stabilité politique en Israël ?",
-          "Comment cette transition potentielle influencera-t-elle la conduite des affaires extérieures ?"
+          "Quelles seront les orientations de la nouvelle politique gouvernementale en Israël ?",
+          "Comment cette transition impactera-t-elle la stabilité politique régionale ?"
         ],
         "sources": [
           {
@@ -678,18 +677,10 @@
             "country": "US"
           },
           {
-            "name": "The New York Times",
-            "title": "Israel’s Eisenkot Faces Battle in Vote to Unseat Netanyahu",
-            "link": "https://www.nytimes.com/2026/12/07/world/middleeast/israel-eisenkot-netanyahu-government-knesset.html",
-            "publishedAt": "2026-12-07T16:01:51.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
             "name": "The Washington Post",
-            "title": "Israel’s Eisenkot says he has votes to oust Netanyahu and form government",
-            "link": "https://www.washingtonpost.com/world/2026/12/06/israels-gadi-eisenkot-announces-new-government-that-would-oust-netanyahu/",
-            "publishedAt": "2026-12-06T23:32:14.000Z",
+            "title": "Gadi Eisenkot, whose son died in Gaza, is poised to lead Israel after a dogged rise",
+            "link": "https://www.washingtonpost.com/world/2026/12/07/what-know-about-gadi-eisenkot-israels-likely-next-prime-minister/",
+            "publishedAt": "2026-12-07T16:37:05.000Z",
             "lang": "en",
             "country": "US"
           }
@@ -701,26 +692,24 @@
         },
         "i18n": {
           "en": {
-            "title": "Israeli opposition announces agreement to replace Benjamin Netanyahu",
-            "context": "Benjamin Netanyahu faces strong political pressure and challenges within the Israeli parliamentary system, the Knesset. An opposition party alliance seeks to gather a majority to form a new government.",
-            "summary": "Former military chief and opposition leader Gadi Eisenkot claims to have reached a coalition agreement to create an emergency government in Israel. This initiative aims to oust Prime Minister Benjamin Netanyahu. A decisive vote is scheduled to take place in the Israeli Parliament in the coming days. However, the success of this project remains uncertain due to internal divergences, notably with ultra-Orthodox and Arab parties.",
-            "plain": "IN CLEAR: An opposition leader in Israel is trying to unite several parties to replace current Prime Minister Benjamin Netanyahu. If Parliament validates this project in an upcoming vote, the country will change its government.",
+            "title": "Gadi Eisenkot announces the formation of a government in Israel",
+            "context": "The Israeli opposition had been holding talks for several weeks to build a coalition and oust Prime Minister Benjamin Netanyahu.",
+            "summary": "Politician and former army chief Gadi Eisenkot claimed he has reached an agreement to form an emergency government in Israel. This coalition is expected to allow him to become the new Prime Minister and push Benjamin Netanyahu out of power. Talks have been held with former coalition partners, while discussions continue to secure the necessary support in the Knesset.",
+            "plain": "Israeli opposition figure Gadi Eisenkot announces that he has successfully formed an alliance to replace Benjamin Netanyahu at the head of the country.",
             "stakes": [
-              "Will the new government manage to secure a majority in the Knesset?",
-              "What will be the consequences for political stability in Israel?",
-              "How will this potential transition influence the conduct of foreign affairs?"
+              "What will be the directions of the new government policy in Israel?",
+              "How will this transition impact regional political stability?"
             ],
             "chart": null
           },
           "es": {
-            "title": "La oposición israelí anuncia un acuerdo para sustituir a Benjamín Netanyahu",
-            "context": "Benjamín Netanyahu se enfrenta a fuertes presiones políticas y a protestas dentro del sistema parlamentario israelí, la Knéset. Una alianza de partidos de la oposición busca reunir una mayoría para formar un nuevo gobierno.",
-            "summary": "El exjefe del ejército y líder de la oposición Gadi Eisenkot afirma haber alcanzado un acuerdo de coalición para crear un gobierno de emergencia en Israel. Esta iniciativa pretende destituir al primer ministro Benjamín Netanyahu. En los próximos días se celebrará una votación decisiva en el Parlamento israelí. Sin embargo, el éxito de este proyecto sigue siendo incierto debido a divergencias internas, especialmente con los partidos ultraortodoxos y árabes.",
-            "plain": "EN CLARO: Un líder de la oposición en Israel intenta unir a varios partidos para sustituir al actual primer ministro Benjamín Netanyahu. Si el Parlamento aprueba este proyecto en una próxima votación, el país cambiará de gobierno.",
+            "title": "Gadi Eisenkot anuncia la formación de un gobierno en Israel",
+            "context": "La oposición israelí llevaba varias semanas manteniendo conversaciones para formar una coalición y destituir al primer ministro Benjamin Netanyahu.",
+            "summary": "El político y exjefe del ejército Gadi Eisenkot afirmó haber llegado a un acuerdo para formar un gobierno de emergencia en Israel. Esta coalición debe permitirle convertirse en el nuevo primer ministro y apartar a Benjamin Netanyahu del poder. Se han mantenido conversaciones con antiguos socios de la coalición, mientras continúan los diálogos para obtener el apoyo necesario en la Kneset.",
+            "plain": "El opositor israelí Gadi Eisenkot anuncia que ha conseguido formar una alianza para sustituir a Benjamin Netanyahu al frente del país.",
             "stakes": [
-              "¿Conseguirá el nuevo gobierno obtener la mayoría en la Knéset?",
-              "¿Cuáles serán las consecuencias para la estabilidad política en Israel?",
-              "¿Cómo influirá esta posible transición en la gestión de los asuntos exteriores?"
+              "¿Cuáles serán las orientaciones de la nueva política gubernamental en Israel?",
+              "¿Cómo impactará esta transición en la estabilidad política regional?"
             ],
             "chart": null
           }
@@ -729,15 +718,14 @@
       {
         "id": "s02cb3e2b72",
         "topic": "international",
-        "title": "Donald Trump menace de suspendre l'aide à l'Ukraine sans budget",
-        "context": "Le Congrès américain doit faire voter le financement de l'administration fédérale d'ici la fin de la semaine. Sans accord, les services publics risquent d'être paralysés par un shutdown.",
-        "summary": "Le président des États-Unis Donald Trump a adressé une mise en garde au Congrès. Il menace de suspendre l'aide militaire et financière attribuée à l'Ukraine en cas de paralysie budgétaire. Le dirigeant américain a également évoqué un possible retrait de soldats déployés en Europe et au sein de l'Otan. Cette pression vise à forcer un compromis budgétaire avec les parlementaires démocrates avant le week-end.",
-        "plain": "EN CLAIR : Le président américain menace de stopper l'aide à l'Ukraine et de retirer des soldats basés en Europe si le budget n'est pas voté. Il utilise cette pression pour forcer un accord politique au Congrès.",
+        "title": "Tensions budgétaires et menaces sur l'aide américaine à l'Ukraine",
+        "context": "Les États-Unis font face à un risque de blocage budgétaire fédéral, souvent appelé 'shutdown', qui oppose le Congrès et l'administration.",
+        "summary": "Le président américain Donald Trump a brandi la menace de suspendre l'aide financière et militaire accordée à l'Ukraine, ainsi que de retirer des soldats américains déployés à l'étranger, si les démocrates provoquaient une paralysie budgétaire fédérale. Parallèlement, le président ukrainien Volodymyr Zelensky poursuit ses déplacements en Europe pour consolider les soutiens financiers et la défense civile de son pays, tout en alertant sur les risques de nouvelles offensives russes.",
+        "plain": "Donald Trump menace de couper les fonds pour l'Ukraine en cas de crise budgétaire aux États-Unis, au moment où Kiev cherche de nouveaux appuis en Europe.",
         "chart": null,
         "stakes": [
-          "Le Congrès évitera-t-il une paralysie budgétaire avant l'échéance ?",
-          "Quels seraient les effets sur la sécurité de l'Europe en cas de retrait de troupes ?",
-          "L'Ukraine subira-t-elle une rupture dans la réception de l'aide américaine ?"
+          "Quel sera l'impact d'une éventuelle suspension de l'aide américaine sur la situation sur le front ukrainien ?",
+          "Un accord budgétaire sera-t-il trouvé à Washington pour éviter le blocage des institutions ?"
         ],
         "sources": [
           {
@@ -750,98 +738,27 @@
           },
           {
             "name": "Ouest-France",
-            "title": "Donald Trump menace de retirer des troupes du continent européen en cas de paralysie budgétaire au Congrès",
-            "link": "https://www.ouest-france.fr/monde/etats-unis/donald-trump-menace-de-retirer-des-troupes-du-continent-europeen-en-cas-de-paralysie-budgetaire-au-congres-c1b96f58-f281-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-07T21:34:02.000Z",
+            "title": "Guerre en Ukraine : Zelensky juge la Russie affaiblie, Trump menace de réduire l’aide à l’Ukraine… Le point sur la nuit",
+            "link": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-zelensky-juge-la-russie-affaiblie-trump-menace-de-reduire-laide-a-lukraine-le-point-sur-la-nuit-ef045b96-f2b6-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-08T04:12:03.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "The Guardian",
-            "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
-            "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-            "publishedAt": "2026-12-07T22:53:12.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "The Guardian",
-            "title": "Trump threatens to withdraw Ukraine aid and US troops if Congress doesn’t avert shutdown",
-            "link": "https://www.theguardian.com/us-news/2026/dec/07/trump-ukraine-troops-government-funding",
-            "publishedAt": "2026-12-07T21:01:51.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "The Straits Times",
-            "title": "Trump threatens troop, Ukraine aid cuts if government shuts down",
-            "link": "https://www.straitstimes.com/world/united-states/trump-threatens-troop-ukraine-aid-cuts-if-government-shuts-down",
-            "publishedAt": "2026-12-07T23:00:00.000Z",
-            "lang": "en",
-            "country": "SG"
-          }
-        ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/12/05/234/0/2808/1404/644/322/60/0/8363525_ftp-1-f1xdhiwsxnag-b306838b48174f8c9ad01e5c96993ae4-0-916d694320a645d38de51d8e0cb909ab.jpg",
-          "credit": "Le Monde (International)",
-          "link": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-donald-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Donald Trump threatens to suspend aid to Ukraine without a budget",
-            "context": "The U.S. Congress must vote on funding for the federal administration by the end of the week. Without an agreement, public services risk being paralyzed by a shutdown.",
-            "summary": "U.S. President Donald Trump issued a warning to Congress. He threatens to suspend military and financial aid allocated to Ukraine in the event of a budgetary paralysis. The American leader also mentioned a possible withdrawal of soldiers deployed in Europe and within NATO. This pressure aims to force a budgetary compromise with Democratic lawmakers before the weekend.",
-            "plain": "IN CLEAR: The U.S. president is threatening to stop aid to Ukraine and withdraw troops based in Europe if the budget is not voted on. He is using this pressure to force a political agreement in Congress.",
-            "stakes": [
-              "Will Congress avoid a budgetary shutdown before the deadline?",
-              "What would be the effects on European security in the event of a troop withdrawal?",
-              "Will Ukraine experience a disruption in receiving American aid?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Donald Trump amenaza con suspender la ayuda a Ucrania sin un presupuesto",
-            "context": "El Congreso estadounidense debe votar la financiación de la administración federal antes de finales de semana. Si no hay acuerdo, los servicios públicos corren el riesgo de verse paralizados por un cierre (shutdown).",
-            "summary": "El presidente de Estados Unidos, Donald Trump, ha lanzado una advertencia al Congreso. Amenaza con suspender la ayuda militar y financiera asignada a Ucrania en caso de parálisis presupuestaria. El dirigente estadounidense también ha mencionado una posible retirada de los soldados desplegados en Europa y en el seno de la OTAN. Esta presión pretende forzar un compromiso presupuestario con los parlamentarios demócratas antes del fin de semana.",
-            "plain": "EN CLARO: El presidente estadounidense amenaza con detener la ayuda a Ucrania y retirar a los soldados destinados en Europa si no se vota el presupuesto. Utiliza esta presión para forzar un acuerdo político en el Congreso.",
-            "stakes": [
-              "¿Evitará el Congreso una parálisis presupuestaria antes del plazo límite?",
-              "¿Cuáles serían los efectos sobre la seguridad de Europa en caso de una retirada de tropas?",
-              "¿Sufrirá Ucrania una interrupción en la recepción de ayuda estadounidense?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s9c1501ec42",
-        "topic": "international",
-        "title": "L'Ukraine obtient de nouvelles promesses d'aide militaire et de renseignements",
-        "context": "Depuis le début de l'invasion russe en 2022, la diplomatie ukrainienne sollicite régulièrement le renforcement du soutien militaire et financier des pays occidentaux. La question du partage d'informations stratégiques reste au cœur des discussions.",
-        "summary": "Lors d'une visite à Londres, le président Volodymyr Zelensky a obtenu la promesse d'une livraison accélérée de nouveaux missiles à longue portée. Dans le même temps, les services de renseignement allemands envisageraient de transmettre à Kiev des coordonnées de cibles militaires en Russie. De son côté, le président ukrainien a averti les Britanniques que la Russie pourrait intensifier ses attaques hybrides sur les systèmes financiers européens. Ces développements témoignent d'une nouvelle étape dans le soutien accordé par les alliés européens.",
-        "plain": "EN CLAIR : Le président ukrainien s'est rendu au Royaume-Uni pour obtenir de nouveaux missiles et renforcer ses alliances. Plusieurs pays européens prévoient d'accroître leur aide militaire et leur partage d'informations d'urgence.",
-        "chart": null,
-        "stakes": [
-          "Les livraisons de missiles modifieront-elles l'équilibre des forces sur le terrain ?",
-          "Comment la Russie réagira-t-elle face à l'implication des services de renseignement allemands ?",
-          "Les infrastructures financières européennes seront-elles la cible d'attaques renforcées ?"
-        ],
-        "sources": [
-          {
-            "name": "L'Humanité",
-            "title": "Guerre en Ukraine : les renseignements allemands pourraient transmettre à Kiev les coordonnées de cibles militaires russes",
-            "link": "https://www.humanite.fr/monde/allemagne/guerre-en-ukraine-les-renseignements-allemands-pourraient-transmettre-a-kiev-les-coordonnees-de-cibles-militaires-russes",
-            "publishedAt": "2026-12-07T19:39:19.000Z",
+            "name": "La Croix",
+            "title": "Guerre en Ukraine : le front « stabilisé »… Le bilan du lundi 7 décembre",
+            "link": "https://www.la-croix.com/international/ukraine-russie-jour-1748-point-conflit-ukrainien-poutine-aujourdhui-20261207",
+            "publishedAt": "2026-12-07T20:17:15.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "BBC News",
-            "title": "Zelensky warns UK that Russia 'hates you'",
-            "link": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-07T11:38:45.000Z",
-            "lang": "en",
-            "country": "GB"
+            "name": "Tagesschau",
+            "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
+            "link": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html",
+            "publishedAt": "2026-12-08T03:36:10.000Z",
+            "lang": "de",
+            "country": "DE"
           },
           {
             "name": "The Washington Post",
@@ -852,381 +769,131 @@
             "country": "US"
           },
           {
-            "name": "Fox News",
-            "title": "NATO ally eyes helping Ukraine strike Russia as spy chief vows to make Moscow 'feel it'",
-            "link": "https://www.foxnews.com/world/nato-ally-eyes-helping-ukraine-strike-russia-spy-chief-vows-make-moscow-feel-it",
-            "publishedAt": "2026-12-07T21:11:43.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "The Hindu",
-            "title": "Britain to supply Ukraine with more long-range missiles, Burnham tells Zelenskyy",
-            "link": "https://www.thehindu.com/news/international/britain-to-supply-ukraine-with-more-long-range-missiles-burnham-tells-zelenskyy/article71788680.ece",
-            "publishedAt": "2026-12-07T17:48:14.000Z",
-            "lang": "en",
-            "country": "IN"
-          },
-          {
-            "name": "ANSA",
-            "title": "Zelensky: 'Meloni un'amica, ma continueremo ad attaccare le navi russe'",
-            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/07/zelensky-meloni-unamica-ma-continueremo-ad-attaccare-le-navi-russe.-_e52956c8-6b70-4ced-8f63-54d990f9ffe3.html",
-            "publishedAt": "2026-12-07T22:18:56.000Z",
-            "lang": "it",
-            "country": "IT"
-          }
-        ],
-        "image": {
-          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/ABACA_BRXinhua20261207_416.jpg?w=1200",
-          "credit": "L'Humanité",
-          "link": "https://www.humanite.fr/monde/allemagne/guerre-en-ukraine-les-renseignements-allemands-pourraient-transmettre-a-kiev-les-coordonnees-de-cibles-militaires-russes"
-        },
-        "i18n": {
-          "en": {
-            "title": "Ukraine obtains new promises of military aid and intelligence",
-            "context": "Since the beginning of the Russian invasion in 2022, Ukrainian diplomacy has regularly requested strengthened military and financial support from Western countries. The issue of sharing strategic information remains at the heart of discussions.",
-            "summary": "During a visit to London, President Volodymyr Zelensky obtained a promise for the accelerated delivery of new long-range missiles. At the same time, German intelligence services are reportedly considering providing Kyiv with coordinates for military targets in Russia. For his part, the Ukrainian president warned the British that Russia could intensify its hybrid attacks on European financial systems. These developments reflect a new stage in the support provided by European allies.",
-            "plain": "IN CLEAR: The Ukrainian president traveled to the United Kingdom to secure new missiles and strengthen his alliances. Several European countries plan to increase their military aid and urgent information sharing.",
-            "stakes": [
-              "Will missile deliveries change the balance of forces on the ground?",
-              "How will Russia react to the involvement of German intelligence services?",
-              "Will European financial infrastructures be the target of intensified attacks?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Ucrania obtiene nuevas promesas de ayuda militar e inteligencia",
-            "context": "Desde el inicio de la invasión rusa en 2022, la diplomacia ucraniana solicita regularmente un refuerzo del apoyo militar y financiero de los países occidentales. La cuestión del intercambio de información estratégica sigue estando en el centro de los debates.",
-            "summary": "Durante una visita a Londres, el presidente Volodímir Zelenski obtuvo la promesa de una entrega acelerada de nuevos misiles de largo alcance. Al mismo tiempo, los servicios de inteligencia alemanes estarían sopesando transmitir a Kiev las coordenadas de objetivos militares en Rusia. Por su parte, el presidente ucraniano advirtió a los británicos de que Rusia podría intensificar sus ataques híbridos contra los sistemas financieros europeos. Estos acontecimientos atestiguan una nueva etapa en el apoyo prestado por los aliados europeos.",
-            "plain": "EN CLARO: El presidente ucraniano viajó al Reino Unido para conseguir nuevos misiles y reforzar sus alianzas. Varios países europeos prevén aumentar su ayuda militar y su intercambio de información urgente.",
-            "stakes": [
-              "¿Modificarán las entregas de misiles el equilibrio de fuerzas sobre el terreno?",
-              "¿Cómo reaccionará Rusia ante la implicación de los servicios de inteligencia alemanes?",
-              "¿Serán las infraestructuras financieras europeas el objetivo de ataques reforzados?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sba29e1f81f",
-        "topic": "justice",
-        "title": "Accusations de corruption massive visant le couple Maduro au Venezuela",
-        "context": "Nicolas Maduro, ancien président du Venezuela, et son épouse Cilia Flores ont été saisis par l'armée américaine. Des procédures judiciaires s'organisent autour des activités financières de leur pouvoir passé.",
-        "summary": "L'organisation non gouvernementale Transparencia Venezuela a transmis un rapport détaillé à la justice des États-Unis. L'association accuse le couple formé par Nicolas Maduro et Cilia Flores d'avoir orchestré un détournement de 36 milliards de dollars. Ce réseau de corruption présumé aurait fonctionné pendant plus d'une décennie et impliquerait plus de 860 entreprises. En parallèle, la présidente par intérim Delcy Rodríguez a affirmé vouloir éviter une confrontation avec Washington.",
-        "plain": "EN CLAIR : Une ONG accuse l'ancien président du Venezuela et sa femme d'avoir détourné des dizaines de milliards de dollars grâce à un vaste réseau financier. L'affaire est désormais entre les mains de la justice américaine.",
-        "chart": null,
-        "stakes": [
-          "Quelles seront les suites judiciaires aux États-Unis pour les accusés ?",
-          "Comment ces révélations impacteront-elles la transition politique au Venezuela ?",
-          "Les fonds présumés détournés pourront-ils être récupérés ?"
-        ],
-        "sources": [
-          {
-            "name": "Le Monde (International)",
-            "title": "Le couple Maduro accusé par une ONG d’avoir détourné 36 milliards de dollars",
-            "link": "https://www.lemonde.fr/international/article/2026/12/07/l-antenne-venezuelienne-de-transparency-international-accuse-le-couple-maduro-d-avoir-detourne-36-milliards-de-dollars_6819169_3210.html",
-            "publishedAt": "2026-12-07T19:46:54.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Libération",
-            "title": "Venezuela : le couple Maduro aurait détourné au total 36 milliards de dollars, selon une ONG",
-            "link": "https://www.liberation.fr/international/amerique/venezuela-le-couple-maduro-aurait-detourne-au-total-36-milliards-de-dollars-selon-une-ong-20261207_JDYJDVSKLNA5VDMZS3J447Z564/",
-            "publishedAt": "2026-12-07T20:31:05.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "La Croix",
-            "title": "Venezuela : 36 milliards de dollars de corruption attribués au couple Maduro, selon une ONG",
-            "link": "https://www.la-croix.com/international/venezuela-36-milliards-de-dollars-de-corruption-attribues-au-couple-maduro-selon-une-ong-20261207",
-            "publishedAt": "2026-12-07T21:30:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "The New York Times",
-            "title": "Delcy Rodríguez, Venezuela’s Leader, Aims to Avoid Confrontation With U.S.",
-            "link": "https://www.nytimes.com/2026/12/06/world/americas/venezuela-delcy-rodriguez-interview.html",
-            "publishedAt": "2026-12-07T19:48:55.000Z",
-            "lang": "en",
-            "country": "US"
-          }
-        ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/02/04/526/0/6318/3159/644/322/60/0/04279a1_ftp-1-5vwyhnmfj6um-5071857-01-06.jpg",
-          "credit": "Le Monde (International)",
-          "link": "https://www.lemonde.fr/international/article/2026/12/07/l-antenne-venezuelienne-de-transparency-international-accuse-le-couple-maduro-d-avoir-detourne-36-milliards-de-dollars_6819169_3210.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Massive corruption accusations targeting the Maduro couple in Venezuela",
-            "context": "Nicolas Maduro, former president of Venezuela, and his wife Cilia Flores have been detained by the U.S. military. Legal proceedings are being organized around the financial activities of their past rule.",
-            "summary": "The non-governmental organization Transparencia Venezuela has forwarded a detailed report to the United States judiciary. The association accuses the couple formed by Nicolas Maduro and Cilia Flores of having orchestrated the embezzlement of 36 billion dollars. This alleged corruption network is said to have operated for over a decade and involves more than 860 companies. In parallel, interim President Delcy Rodríguez stated that she wants to avoid a confrontation with Washington.",
-            "plain": "IN CLEAR: An NGO is accusing the former president of Venezuela and his wife of embezzling tens of billions of dollars through a vast financial network. The case is now in the hands of the U.S. judiciary.",
-            "stakes": [
-              "What will be the legal consequences in the United States for the accused?",
-              "How will these revelations impact the political transition in Venezuela?",
-              "Can the allegedly embezzled funds be recovered?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Acusaciones de corrupción masiva contra la pareja Maduro en Venezuela",
-            "context": "Nicolás Maduro, expresidente de Venezuela, y su esposa Cilia Flores han sido detenidos por el ejército estadounidense. Se están organizando procedimientos judiciales en torno a las actividades financieras de su pasado mandato.",
-            "summary": "La organización no gubernamental Transparencia Venezuela ha transmitido un informe detallado a la justicia de Estados Unidos. La asociación acusa a la pareja formada por Nicolás Maduro y Cilia Flores de haber orquestado el desvío de 36.000 millones de dólares. Esta presunta red de corrupción habría funcionado durante más de una década e implicaría a más de 860 empresas. Paralelamente, la presidenta interina Delcy Rodríguez afirmó que quiere evitar una confrontación con Washington.",
-            "plain": "EN CLARO: Una ONG acusa al expresidente de Venezuela y a su mujer de haber desviado decenas de miles de millones de dólares gracias a una amplia red financiera. El caso está ahora en manos de la justicia estadounidense.",
-            "stakes": [
-              "¿Cuáles serán las consecuencias judiciales en Estados Unidos para los acusados?",
-              "¿Cómo repercutirán estas revelaciones en la transición política en Venezuela?",
-              "¿Se podrán recuperar los fondos presuntamente desviados?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s7a00819fa8",
-        "topic": "international",
-        "title": "Escalade des frappes entre les rebelles houthis et l'Arabie saoudite",
-        "context": "Les rebelles houthis du Yémen, soutenus par l'Iran, mènent régulièrement des attaques contre des cibles régionales. Ces affrontements perturbent la stabilité politique et sécuritaire du Moyen-Orient.",
-        "summary": "Des attaques attribuées aux rebelles houthis ont directement frappé un gratte-ciel à Riyad, la capitale de l'Arabie saoudite, ainsi qu'une centrale électrique. Ces frappes ont causé la mort de plusieurs personnes et ébranlé la sécurité du royaume saoudien. En réplique, des raids aériens ont visé plusieurs localités au Yémen, détruisant notamment un marché à Sanaa. Cette nouvelle vague de violence alimente les craintes d'un embrasement régional plus large.",
-        "plain": "EN CLAIR : Les rebelles houthis ont mené des frappes ciblées contre une grande tour et des installations en Arabie saoudite. Le royaume saoudien a riposté par des bombardements au Yémen, relançant de violents affrontements.",
-        "chart": null,
-        "stakes": [
-          "La sécurité des infrastructures économiques saoudiennes peut-elle être préservée ?",
-          "Existe-t-il un risque de déstabilisation régionale plus large dans le Golfe ?",
-          "Quelles seront les conséquences pour les populations civiles exposées aux frappes ?"
-        ],
-        "sources": [
-          {
-            "name": "Valeurs actuelles",
-            "title": "Au Yémen, une guerre menace de dégénérer en un affrontement régional",
-            "link": "https://www.valeursactuelles.com/clubvaleurs/monde/au-yemen-une-guerre-menace-de-degenerer-en-un-affrontement-regional",
-            "publishedAt": "2026-12-07T18:00:44.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "The Guardian",
-            "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
-            "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
-            "publishedAt": "2026-12-07T22:06:31.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "NPR",
-            "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-            "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-            "publishedAt": "2026-12-06T17:13:38.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "The Hindu",
-            "title": "Yemen’s Houthis say Saudi strikes kill eight after Riyadh skyscraper hit",
-            "link": "https://www.thehindu.com/news/international/yemens-houthis-say-saudi-strikes-kill-eight-after-riyadh-skyscraper-hit/article71788659.ece",
-            "publishedAt": "2026-12-07T17:53:13.000Z",
-            "lang": "en",
-            "country": "IN"
-          }
-        ],
-        "image": {
-          "url": "https://i.guim.co.uk/img/media/35336e97408c6e87f64ff838bb72421173a161b5/2638_0_6933_5545/master/6933.jpg?width=140&quality=85&auto=format&fit=max&s=217b6b7d1fba6969bee2edda04b41f26",
-          "credit": "The Guardian",
-          "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
-        },
-        "i18n": {
-          "en": {
-            "title": "Escalation of strikes between Houthi rebels and Saudi Arabia",
-            "context": "Yemen's Houthi rebels, backed by Iran, regularly carry out attacks against regional targets. These clashes disrupt the political and security stability of the Middle East.",
-            "summary": "Attacks attributed to Houthi rebels directly struck a skyscraper in Riyadh, the capital of Saudi Arabia, as well as a power plant. These strikes caused the death of several people and shook the security of the Saudi kingdom. In response, airstrikes targeted several locations in Yemen, notably destroying a market in Sanaa. This new wave of violence fuels fears of a broader regional flare-up.",
-            "plain": "IN SHORT: Houthi rebels carried out targeted strikes against a major tower and facilities in Saudi Arabia. The Saudi kingdom retaliated with bombings in Yemen, reigniting violent clashes.",
-            "stakes": [
-              "Can the security of Saudi economic infrastructure be preserved?",
-              "Is there a risk of broader regional destabilization in the Gulf?",
-              "What will be the consequences for civilian populations exposed to the strikes?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Escalada de ataques entre los rebeldes hutíes y Arabia Saudí",
-            "context": "Los rebeldes hutíes de Yemen, respaldados por Irán, llevan a cabo regularmente ataques contra objetivos regionales. Estos enfrentamientos perturban la estabilidad política y de seguridad en Oriente Medio.",
-            "summary": "Ataques atribuidos a los rebeldes hutíes alcanzaron directamente un rascacielos en Riad, la capital de Arabia Saudí, así como una central eléctrica. Estos ataques causaron la muerte de varias personas y sacudieron la seguridad del reino saudí. En respuesta, ataques aéreos tuvieron como objetivo varias localidades en Yemen, destruyendo en particular un mercado en Saná. Esta nueva ola de violencia alimenta los temores de un estallido regional más amplio.",
-            "plain": "EN BREVE: Los rebeldes hutíes llevaron a cabo ataques selectivos contra una gran torre e instalaciones en Arabia Saudí. El reino saudí respondió con bombardeos en Yemen, reavivando violentos enfrentamientos.",
-            "stakes": [
-              "¿Se puede preservar la seguridad de las infraestructuras económicas saudíes?",
-              "¿Existe el riesgo de una desestabilización regional más amplia en el Golfo?",
-              "¿Cuáles serán las consecuencias para las poblaciones civiles expuestas a los ataques?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sbd61cf886d",
-        "topic": "politique",
-        "title": "L'extrême droite allemande en position de diriger une région",
-        "context": "En Allemagne, la désignation des ministres-présidents de région s'effectue par des votes au sein des gouvernements locaux. Les équilibres politiques régionaux ont des répercussions directes sur l'ensemble du pays.",
-        "summary": "En Saxe-Anhalt, un représentant du parti d'extrême droite Alternative pour l'Allemagne (AfD) est en mesure de remporter la présidence de la région. L'AfD est arrivée en tête du scrutin régional organisé le 6 septembre dernier. Pour faire obstacle à cette élection inédite, la CDU, les Verts et le SPD tentent de s'entendre sur une candidature unique. En parallèle, des mouvements citoyens, des institutions religieuses et des associations se mobilisent dans la région.",
-        "plain": "EN CLAIR : Un dirigeant d'extrême droite pourrait accéder pour la première fois à la tête d'une région en Allemagne. Les autres partis et de nombreuses organisations civiles tentent de s'unir pour empêcher cette élection.",
-        "chart": null,
-        "stakes": [
-          "L'AfD parviendra-t-elle à s'imposer à la tête d'une région allemande ?",
-          "Quel impact ce scrutin aura-t-il sur la politique nationale en Allemagne ?",
-          "Les partis traditionnels réussiront-ils à sceller une alliance durable ?"
-        ],
-        "sources": [
-          {
-            "name": "L'Humanité",
-            "title": "Allemagne : l’extrême droite pourrait présider une région entière, la Saxe-Anhalt",
-            "link": "https://www.humanite.fr/monde/afd/allemagne-lextreme-droite-pourrait-presider-une-region-entiere-la-saxe-anhalt",
-            "publishedAt": "2026-12-07T18:30:53.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Tagesschau",
-            "title": "Mögliche Auswirkungen der Ministerpräsidenten-Wahl in Sachsen-Anhalt auf die Bundespolitik",
-            "link": "https://www.tagesschau.de/tagesthemen/video-1697022.html",
-            "publishedAt": "2026-12-07T21:59:12.000Z",
-            "lang": "de",
-            "country": "DE"
-          },
-          {
-            "name": "Tagesschau",
-            "title": "CDU, Grüne und SPD einigen sich auf gemeinsame Kandidatin für Ministerpräsidentenwahl in Sachsen-Anhalt",
-            "link": "https://www.tagesschau.de/tagesthemen/video-1697020.html",
-            "publishedAt": "2026-12-07T21:49:34.000Z",
-            "lang": "de",
-            "country": "DE"
-          },
-          {
-            "name": "NPR",
-            "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
-            "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
-            "publishedAt": "2026-12-07T15:38:13.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "Le Monde (International)",
-            "title": "L’Allemagne à la veille d’un scrutin historique qui pourrait porter au pouvoir le premier dirigeant régional issu de l’extrême droite",
-            "link": "https://www.lemonde.fr/international/article/2026/12/07/l-allemagne-a-la-veille-d-un-scrutin-historique-qui-pourrait-porter-au-pouvoir-le-premier-dirigeant-regional-issu-de-l-extreme-droite_6819157_3210.html",
-            "publishedAt": "2026-12-07T18:00:19.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/der-Ulrich-Siegmund.jpg?w=1200",
-          "credit": "L'Humanité",
-          "link": "https://www.humanite.fr/monde/afd/allemagne-lextreme-droite-pourrait-presider-une-region-entiere-la-saxe-anhalt"
-        },
-        "i18n": {
-          "en": {
-            "title": "German far-right in position to lead a region",
-            "context": "In Germany, the appointment of regional minister-presidents is done through votes within local governments. Regional political balances have direct repercussions on the entire country.",
-            "summary": "In Saxony-Anhalt, a representative of the far-right Alternative for Germany (AfD) party is in a position to win the region's presidency. The AfD came out ahead in the regional election held last September 6th. To block this unprecedented election, the CDU, the Greens, and the SPD are trying to agree on a single candidate. At the same time, citizen movements, religious institutions, and associations are mobilizing in the region.",
-            "plain": "IN SHORT: A far-right leader could come to power in a German region for the first time. Other parties and numerous civil organizations are trying to unite to prevent this election.",
-            "stakes": [
-              "Will the AfD manage to take the helm of a German region?",
-              "What impact will this election have on national politics in Germany?",
-              "Will traditional parties succeed in sealing a lasting alliance?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "La extrema derecha alemana en posición de dirigir una región",
-            "context": "En Alemania, la designación de los ministros-presidentes regionales se realiza mediante votaciones en el seno de los gobiernos locales. Los equilibrios políticos regionales tienen repercusiones directas en todo el país.",
-            "summary": "En Sajonia-Anhalt, un representante del partido de extrema derecha Alternativa para Alemania (AfD) está en condiciones de ganar la presidencia de la región. La AfD quedó primera en las elecciones regionales celebradas el pasado 6 de septiembre. Para bloquear esta elección inédita, la CDU, Los Verdes y el SPD intentan acordar un candidato único. Paralelamente, movimientos ciudadanos, instituciones religiosas y asociaciones se movilizan en la región.",
-            "plain": "EN BREVE: Un dirigente de extrema derecha podría acceder por primera vez a la dirección de una región en Alemania. Los demás partidos y numerosas organizaciones civiles intentan unirse para impedir esta elección.",
-            "stakes": [
-              "¿Conseguirá la AfD imponerse al frente de una región alemana?",
-              "¿Qué impacto tendrá esta votación en la política nacional de Alemania?",
-              "¿Lograrán los partidos tradicionales sellar una alianza duradera?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sd35c99d587",
-        "topic": "sciences_tech",
-        "title": "La Nasa publie les premières données de son télescope spatial Roman",
-        "context": "La Nasa a développé et mis en orbite le télescope spatial Nancy Grace Roman afin d'explorer le cosmos. Cet équipement scientifique est conçu pour cartographier l'espace avec une précision inédite.",
-        "summary": "L'agence spatiale américaine a dévoilé les sept premières images capturées par le télescope spatial Nancy Grace Roman. Cet outil d'observation doit réaliser une cartographie globale en analysant plus d'un milliard de galaxies. Les astronomes visent à percer les mystères de la matière noire et à comprendre l'accélération de l'expansion de l'Univers liée à l'énergie noire. Ces clichés valident le bon fonctionnement des systèmes embarqués du télescope.",
-        "plain": "EN CLAIR : La Nasa a partagé les premières images spectaculaires prises par son nouveau télescope spatial. Cet appareil permettra d'étudier l'histoire et la structure globale de l'Univers.",
-        "chart": null,
-        "stakes": [
-          "Quelles découvertes scientifiques sur la matière noire ce télescope permettra-t-il ?",
-          "Comment ces nouvelles cartes modifieront-elles les modèles cosmologiques actuels ?",
-          "Les données recueillies confirmeront-elles les théories sur l'expansion de l'Univers ?"
-        ],
-        "sources": [
-          {
-            "name": "Ouest-France",
-            "title": "EN IMAGES. La Nasa dévoile les premières images de son nouveau télescope spatial Roman",
-            "link": "https://www.ouest-france.fr/sciences/espace/en-images-la-nasa-devoile-les-premieres-images-de-son-nouveau-telescope-spatial-roman-93102308-f28c-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-07T22:53:21.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
             "name": "The Straits Times",
-            "title": "NASA unveils Nancy Grace Roman Space Telescope’s ‘magical’ first images",
-            "link": "https://www.straitstimes.com/world/united-states/nasa-unveils-nancy-grace-roman-space-telescopes-magical-first-images",
-            "publishedAt": "2026-12-07T21:11:52.000Z",
+            "title": "Zelenskiy to visit Finland for summit on Ukraine's civilian defence",
+            "link": "https://www.straitstimes.com/world/europe/zelenskiy-to-visit-finland-for-summit-on-ukraines-civilian-defence",
+            "publishedAt": "2026-12-08T04:12:55.000Z",
             "lang": "en",
             "country": "SG"
           },
           {
-            "name": "El País",
-            "title": "La NASA abre una ventana a los grandes enigmas del universo: primeras imágenes del telescopio ‘Nancy Grace Roman’",
-            "link": "https://elpais.com/ciencia/2026-12-07/la-nasa-abre-una-ventana-a-los-grandes-enigmas-del-universo-primeras-imagenes-del-telescopio-nancy-grace-roman.html",
-            "publishedAt": "2026-12-07T20:50:44.000Z",
-            "lang": "es",
-            "country": "ES"
-          },
-          {
             "name": "France 24",
-            "title": "En images : la Nasa dévoile les premiers clichés de son télescope Roman, qui cartographie le cosmos",
-            "link": "https://www.france24.com/fr/%C3%A9co-tech/20261207-en-images-la-nasa-d%C3%A9voile-les-premiers-clich%C3%A9s-de-son-t%C3%A9lescope-roman-qui-cartographie-le-cosmos",
-            "publishedAt": "2026-12-07T22:19:32.000Z",
+            "title": "En direct : Donald Trump menace de réduire l’aide à l’Ukraine en cas de \"shutdown\"",
+            "link": "https://www.france24.com/fr/europe/20261208-en-direct-ukraine-russie-donald-trump-menace-de-reduire-aide-zelensky-poutine",
+            "publishedAt": "2026-12-08T03:48:26.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTE3ZmZkODg0OWQ3NDE5YTIxZGI3ZmQzNDdlZTI2Yjk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=bd32d44e2dce9efa3ab632100efb73d523ce1876e25ff1e903f26f16da26293a",
-          "credit": "Ouest-France",
-          "link": "https://www.ouest-france.fr/sciences/espace/en-images-la-nasa-devoile-les-premieres-images-de-son-nouveau-telescope-spatial-roman-93102308-f28c-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "url": "https://img.lemde.fr/2026/12/05/234/0/2808/1404/644/322/60/0/8363525_ftp-1-f1xdhiwsxnag-b306838b48174f8c9ad01e5c96993ae4-0-916d694320a645d38de51d8e0cb909ab.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/live/2026/12/07/en-direct-guerre-en-ukraine-donald-trump-menace-de-suspendre-l-aide-americaine-en-cas-de-shutdown_6818765_3210.html"
         },
         "i18n": {
           "en": {
-            "title": "NASA publishes first data from its Roman Space Telescope",
-            "context": "NASA developed and placed the Nancy Grace Roman Space Telescope into orbit to explore the cosmos. This scientific equipment is designed to map space with unprecedented precision.",
-            "summary": "The US space agency unveiled the first seven images captured by the Nancy Grace Roman Space Telescope. This observation tool is set to carry out comprehensive mapping by analyzing over a billion galaxies. Astronomers aim to unlock the mysteries of dark matter and understand the acceleration of the Universe's expansion linked to dark energy. These snapshots validate the proper functioning of the telescope's onboard systems.",
-            "plain": "IN SHORT: NASA shared the first spectacular images taken by its new space telescope. This device will allow for the study of the history and overall structure of the Universe.",
+            "title": "Budgetary tensions and threats to US aid to Ukraine",
+            "context": "The United States is facing a risk of a federal budget shutdown, which often pits Congress against the administration.",
+            "summary": "US President Donald Trump has raised the threat of suspending financial and military aid to Ukraine, as well as withdrawing US troops deployed abroad, if Democrats cause a federal budgetary paralysis. Meanwhile, Ukrainian President Volodymyr Zelensky is continuing his trips to Europe to consolidate financial support and his country's civil defense, while warning of the risks of new Russian offensives.",
+            "plain": "Donald Trump threatens to cut funds for Ukraine in the event of a budget crisis in the United States, just as Kyiv seeks new support in Europe.",
             "stakes": [
-              "What scientific discoveries about dark matter will this telescope enable?",
-              "How will these new maps alter current cosmological models?",
-              "Will the data collected confirm theories on the expansion of the Universe?"
+              "What will be the impact of a potential suspension of US aid on the situation on the Ukrainian front?",
+              "Will a budget agreement be found in Washington to avoid the blocking of institutions?"
             ],
             "chart": null
           },
           "es": {
-            "title": "La NASA publica los primeros datos de su telescopio espacial Roman",
-            "context": "La NASA desarrolló y puso en órbita el telescopio espacial Nancy Grace Roman para explorar el cosmos. Este equipo científico está diseñado para cartografiar el espacio con una precisión sin precedentes.",
-            "summary": "La agencia espacial estadounidense dio a conocer las primeras siete imágenes capturadas por el telescopio espacial Nancy Grace Roman. Esta herramienta de observación debe realizar una cartografía global analizando más de mil millones de galaxias. Los astrónomos pretenden desentrañar los misterios de la materia oscura y comprender la aceleración de la expansión del Universo vinculada a la energía oscura. Estas instantáneas validan el buen funcionamiento de los sistemas a bordo del telescopio.",
-            "plain": "EN BREVE: La NASA compartió las primeras imágenes espectaculares tomadas por su nuevo telescopio espacial. Este aparato permitirá estudiar la historia y la estructura global del Universo.",
+            "title": "Tensiones presupuestarias y amenazas a la ayuda estadounidense a Ucrania",
+            "context": "Estados Unidos se enfrenta a un riesgo de bloqueo presupuestario federal, a menudo denominado 'shutdown', que enfrenta al Congreso y a la administración.",
+            "summary": "El presidente estadounidense, Donald Trump, ha blandido la amenaza de suspender la ayuda financiera y militar concedida a Ucrania, así como de retirar a los soldados estadounidenses desplegados en el extranjero, si los demócratas provocan una parálisis presupuestaria federal. Paralelamente, el presidente ucraniano, Volodímir Zelenski, continúa sus desplazamientos por Europa para consolidar los apoyos financieros y la defensa civil de su país, al tiempo que alerta sobre los riesgos de nuevas ofensivas rusas.",
+            "plain": "Donald Trump amenaza con cortar los fondos para Ucrania en caso de crisis presupuestaria en Estados Unidos, en un momento en que Kiev busca nuevos apoyos en Europa.",
             "stakes": [
-              "¿Qué descubrimientos científicos sobre la materia oscura permitirá este telescopio?",
-              "¿Cómo modificarán estos nuevos mapas los modelos cosmológicos actuales?",
-              "¿Confirmarán los datos recopilados las teorías sobre la expansión del Universo?"
+              "¿Cuál será el impacto de una posible suspensión de la ayuda estadounidense en la situación en el frente ucraniano?",
+              "¿Se encontrará un acuerdo presupuestario en Washington para evitar el bloqueo de las instituciones?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s92998d708d",
+        "topic": "societe",
+        "title": "Le Royaume-Uni annonce l'interdiction des réseaux sociaux pour les mineurs",
+        "context": "Le gouvernement britannique a mené une consultation nationale pour encadrer l'accès des jeunes aux plateformes numériques et à leurs fonctionnalités.",
+        "summary": "À partir de mai 2027, les réseaux sociaux seront officiellement interdits aux moins de 16 ans au Royaume-Uni. La mesure ciblera l'ensemble des plateformes proposant des fonctionnalités jugées persuasives ou dotées d'un fil d'actualité infini. Les entreprises technologiques s'exposent à des sanctions financières importantes en cas de non-conformité.",
+        "plain": "Le gouvernement britannique va interdire l'accès aux réseaux sociaux aux moins de 16 ans à partir de mai 2027 pour protéger les jeunes.",
+        "chart": null,
+        "stakes": [
+          "De quelle manière les plateformes parviendront-elles à contrôler efficacement l'âge de leurs utilisateurs ?",
+          "Cette décision incitera-t-elle d'autres pays à adopter des restrictions similaires ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "Au Royaume-Uni, l’interdiction des réseaux sociaux aux moins de 16 ans prendra effet en mai 2027",
+            "link": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html",
+            "publishedAt": "2026-12-08T00:10:24.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Le Royaume-Uni interdira les réseaux sociaux aux moins de 16 ans à partir de mai 2027",
+            "link": "https://www.ouest-france.fr/high-tech/reseaux-sociaux/le-royaume-uni-interdira-les-reseaux-sociaux-aux-moins-de-16-ans-a-partir-de-mai-2027-68014dfe-f291-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-07T23:07:44.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "The UK social media ban kicks in on May 26. Here’s what to expect.",
+            "link": "https://www.politico.eu/article/the-uk-social-media-ban-kicks-in-on-may-26-heres-what-to-expect/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-07T22:30:00.000Z",
+            "lang": "en",
+            "country": "BE"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "UK to enforce under-16 social media ban from May 2027",
+            "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
+            "publishedAt": "2026-12-08T03:26:32.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "France 24",
+            "title": "Le Royaume-Uni privera les moins de 16 ans de réseaux sociaux dès le 26 mai 2027",
+            "link": "https://www.france24.com/fr/europe/20261207-royaume-uni-privera-adolescents-moins-de-16-ans-reseaux-sociaux-26-mai-2027",
+            "publishedAt": "2026-12-07T23:35:35.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/11/25/684/0/8192/4096/644/322/60/0/163210c_ftp-1-ufeeetp41fzc-2026-11-25t065631z-753737872-rc2qciagaq3f-rtrmadp-3-australia-internet.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/pixels/article/2026/12/08/au-royaume-uni-l-interdiction-des-reseaux-sociaux-aux-moins-de-16-ans-prendra-effet-en-mai-2027_6819223_4408996.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "United Kingdom announces social media ban for minors",
+            "context": "The British government conducted a national consultation to regulate young people's access to digital platforms and their features.",
+            "summary": "Starting in May 2027, social media will be officially banned for children under 16 in the UK. The measure will target all platforms offering persuasive features or equipped with an infinite news feed. Tech companies face heavy financial penalties in case of non-compliance.",
+            "plain": "The British government will ban access to social media for those under 16 starting in May 2027 to protect young people.",
+            "stakes": [
+              "How will platforms manage to effectively control the age of their users?",
+              "Will this decision encourage other countries to adopt similar restrictions?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "El Reino Unido anuncia la prohibición de las redes sociales para los menores",
+            "context": "El gobierno británico llevó a cabo una consulta nacional para regular el acceso de los jóvenes a las plataformas digitales y a sus funcionalidades.",
+            "summary": "A partir de mayo de 2027, las redes sociales estarán oficialmente prohibidas para los menores de 16 años en el Reino Unido. La medida se dirigirá a todas las plataformas que ofrezcan funcionalidades consideradas persuasivas o provistas de un feed de noticias infinito. Las empresas tecnológicas se exponen a importantes sanciones financieras en caso de incumplimiento.",
+            "plain": "El gobierno británico prohibirá el acceso a las redes sociales a los menores de 16 años a partir de mayo de 2027 para proteger a los jóvenes.",
+            "stakes": [
+              "¿De qué manera conseguirán las plataformas controlar eficazmente la edad de sus usuarios?",
+              "¿Incitará esta decisión a otros países a adoptar restricciones similares?"
             ],
             "chart": null
           }
@@ -1234,16 +901,15 @@
       },
       {
         "id": "s424e6c23ec",
-        "topic": "justice",
-        "title": "Vives réactions après le meurtre d'un cuisinier à New York",
-        "context": "Un chef cuisinier d'origine chinoise, Liang Jie Cai, est mort des suites d'une violente agression subie dans le métro de New York. Cet événement a provoqué une vive émotion parmi la population locale.",
-        "summary": "Trois adolescents ont été interpellés et poursuivis par la justice américaine après le décès de Liang Jie Cai. Un jeune homme de 17 ans fait face à une inculpation pour meurtre devant un tribunal pour adultes. Les dossiers de deux autres suspects âgés de 13 et 15 ans doivent être examinés par le tribunal pour enfants. La mort du cuisinier a entraîné des rassemblements à New York et une réaction officielle des autorités de Beijing.",
-        "plain": "EN CLAIR : La mort d'un cuisinier chinois battu à réquisition dans le métro de New York a déclenché des manifestations et de l'indignation. Trois jeunes ont été arrêtés et sont poursuivis par la justice.",
+        "topic": "international",
+        "title": "Indignation après le meurtre d'un chef cuisinier à New York",
+        "context": "Plusieurs agressions survenues dans les transports en commun new-yorkais ont récemment relancé le débat sur la sécurité urbaine.",
+        "summary": "La mort de Liang Jiecai, un chef cuisinier d'origine chinoise tabassé à mort dans une station de métro new-yorkaise, a provoqué une vive émotion et des manifestations. Des poursuites judiciaires ont été engagées contre plusieurs adolescents impliqués dans l'agression, dont un jeune de 17 ans inculpé pour meurtre. Cet événement suscite des réactions indignées tant au niveau local qu'international.",
+        "plain": "Le meurtre d'un chef cuisinier chinois dans le métro de New York entraîne des poursuites contre de jeunes suspects et provoque une forte émotion.",
         "chart": null,
         "stakes": [
-          "Quelles peines seront retenues contre les mineurs impliqués dans l'agression ?",
-          "Ce drame influencera-t-il le débat sur la sécurité dans les transports à New York ?",
-          "Quelle sera l'attention portée par les autorités diplomatiques chinoises sur le suivi de l'affaire ?"
+          "Quelles mesures les autorités new-yorkaises prendront-elles pour renforcer la sécurité dans les transports ?",
+          "Quel sera le déroulement des différents procès pour les mineurs mis en cause ?"
         ],
         "sources": [
           {
@@ -1263,36 +929,44 @@
             "country": "GB"
           },
           {
-            "name": "The Guardian",
-            "title": "Teen, 17, charged with murder over killing of chef in New York subway",
-            "link": "https://www.theguardian.com/us-news/2026/dec/07/jie-cai-liang-mamdani-family-visas",
-            "publishedAt": "2026-12-07T21:19:47.000Z",
+            "name": "Sky News",
+            "title": "Boy, 17, indicted over killing of Chinese chef after thousands-strong protest and Trump's offer to NYC",
+            "link": "https://news.sky.com/story/boy-17-indicted-over-killing-of-chinese-chef-after-thousands-strong-protest-and-donald-trumps-offer-to-nyc-13621360",
+            "publishedAt": "2026-12-07T21:57:00.000Z",
             "lang": "en",
             "country": "GB"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "New York subway teens face murder over Chinese immigrant death",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
+            "publishedAt": "2026-12-08T04:08:12.000Z",
+            "lang": "en",
+            "country": "QA"
           },
           {
             "name": "The Hindu",
             "title": "Subway killing of Chinese chef sparks anger in New York and Beijing",
             "link": "https://www.thehindu.com/news/international/subway-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing/article71788660.ece",
-            "publishedAt": "2026-12-07T17:44:36.000Z",
+            "publishedAt": "2026-12-08T01:36:51.000Z",
             "lang": "en",
             "country": "IN"
           },
           {
-            "name": "The Straits Times",
-            "title": "17-year-old boy indicted for murder in fatal New York subway attack on Chinese chef",
-            "link": "https://www.straitstimes.com/world/united-states/17-year-old-boy-indicted-on-murder-charges-in-the-chinese-chefs-new-york-subway-beating-death",
-            "publishedAt": "2026-12-07T20:04:13.000Z",
+            "name": "The Hindu",
+            "title": "A 17-year-old indicted on murder charges over Chinese chef’s death by assault in NYC subway",
+            "link": "https://www.thehindu.com/news/international/a-17-year-old-is-indicted-on-murder-charges-in-the-chinese-chefs-nyc-subway-beating-death/article71789600.ece",
+            "publishedAt": "2026-12-08T01:34:21.000Z",
             "lang": "en",
-            "country": "SG"
+            "country": "IN"
           },
           {
-            "name": "South China Morning Post",
-            "title": "Teen indicted for murder in New York subway killing of Chinese chef Jacky Liang",
-            "link": "https://www.scmp.com/news/us/article/3377198/teen-indicted-murder-new-york-subway-killing-chinese-chef-jacky-liang",
-            "publishedAt": "2026-12-07T21:59:29.000Z",
-            "lang": "en",
-            "country": "HK"
+            "name": "El País",
+            "title": "Acusan por asesinato al joven de 17 años involucrado en la mortal paliza a un migrante chino en el metro de Nueva York",
+            "link": "https://elpais.com/us/2026-12-07/acusan-por-asesinato-al-joven-de-17-anos-involucrado-en-la-mortal-paliza-a-un-migrante-chino-en-el-metro-de-nueva-york.html",
+            "publishedAt": "2026-12-07T23:34:04.000Z",
+            "lang": "es",
+            "country": "ES"
           },
           {
             "name": "France 24",
@@ -1310,26 +984,344 @@
         },
         "i18n": {
           "en": {
-            "title": "Strong reactions following the murder of a chef in New York",
-            "context": "A chef of Chinese origin, Liang Jie Cai, died from a violent assault in the New York subway. This event caused deep emotion among the local population.",
-            "summary": "Three teenagers were arrested and prosecuted by the US justice system following the death of Liang Jie Cai. A 17-year-old youth faces a murder charge in an adult court. The cases of two other suspects aged 13 and 15 are to be reviewed by the family court. The chef's death led to gatherings in New York and an official reaction from the authorities in Beijing.",
-            "plain": "IN SHORT: The death of a Chinese chef beaten in the New York subway triggered protests and outrage. Three youths were arrested and are being prosecuted by the justice system.",
+            "title": "Outrage after the murder of a chef in New York",
+            "context": "Several assaults in the New York public transit system have recently revived the debate on urban safety.",
+            "summary": "The death of Liang Jiecai, a Chinese-born chef beaten to death in a New York subway station, has sparked intense emotion and protests. Legal proceedings have been launched against several teenagers involved in the attack, including a 17-year-old charged with murder. This event has drawn outraged reactions both locally and internationally.",
+            "plain": "The murder of a Chinese chef in the New York subway leads to charges against young suspects and provokes strong emotion.",
             "stakes": [
-              "What sentences will be handed down to the minors involved in the assault?",
-              "Will this tragedy influence the debate on security in New York transport?",
-              "What attention will be paid by Chinese diplomatic authorities to the monitoring of the case?"
+              "What measures will New York authorities take to strengthen security in transit?",
+              "How will the various trials for the involved minors unfold?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Vivaces reacciones tras el asesinato de un cocinero en Nueva York",
-            "context": "Un chef de origen chino, Liang Jie Cai, murió como consecuencia de una violenta agresión sufrida en el metro de Nueva York. Este suceso provocó una profunda emoción entre la población local.",
-            "summary": "Tres adolescentes fueron detenidos y procesados por la justicia estadounidense tras la muerte de Liang Jie Cai. Un joven de 17 años se enfrenta a un cargo de asesinato ante un tribunal de adultos. Los expedientes de otros dos sospechosos de 13 y 15 años deben ser examinados por el tribunal de menores. La muerte del cocinero provocó concentraciones en Nueva York y una reacción oficial de las autoridades de Pekín.",
-            "plain": "EN BREVE: La muerte de un cocinero chino apaleado en el metro de Nueva York desató manifestaciones e indignación. Tres jóvenes fueron detenidos y son procesados por la justicia.",
+            "title": "Indignación tras el asesinato de un chef en Nueva York",
+            "context": "Varias agresiones ocurridas en el transporte público neoyorquino han reavivado recientemente el debate sobre la seguridad urbana.",
+            "summary": "La muerte de Liang Jiecai, un chef de origen chino apaleado hasta la muerte en una estación de metro de Nueva York, ha provocado una profunda emoción y manifestaciones. Se han iniciado acciones judiciales contra varios adolescentes implicados en la agresión, entre ellos un joven de 17 años imputado por asesinato. Este evento suscita reacciones indignadas tanto a nivel local como internacional.",
+            "plain": "El asesinato de un chef chino en el metro de Nueva York acarrea imputaciones contra jóvenes sospechosos y provoca una fuerte emoción.",
             "stakes": [
-              "¿Qué penas se impondrán a los menores implicados en la agresión?",
-              "¿Influirá este drama en el debate sobre la seguridad en el transporte en Nueva York?",
-              "¿Qué atención prestarán las autoridades diplomáticas chinas al seguimiento del caso?"
+              "¿Qué medidas tomarán las autoridades neoyorquinas para reforzar la seguridad en el transporte?",
+              "¿Cómo se desarrollarán los distintos juicios para los menores implicados?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sbd61cf886d",
+        "topic": "politique",
+        "title": "L'extrême droite aux portes du pouvoir en Saxe-Anhalt",
+        "context": "Le paysage politique allemand observe de près l'évolution des équilibres institutionnels dans les différents Länder face à la montée des partis radicaux.",
+        "summary": "Le parlement régional de Saxe-Anhalt s'apprête à élire le chef de son gouvernement, avec un candidat du parti d'extrême droite AfD en position d'accéder au poste de ministre-président. Cette perspective constitue une première historique dans le pays et interroge le respect du cordon sanitaire traditionnel. De nombreuses manifestations de protestation ont été organisées à Magdebourg pour s'opposer à cette éventuelle accession.",
+        "plain": "Un responsable de l'AfD pourrait devenir ministre-président d'une région allemande, ce qui bouscule les habitudes politiques du pays et provoque des manifestations.",
+        "chart": null,
+        "stakes": [
+          "Comment les partis traditionnels réagiront-ils institutionnellement à cette percée ?",
+          "Ce précédent aura-t-il des répercussions sur la vie politique fédérale en Allemagne ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "Allemagne : l’extrême droite pourrait présider une région entière, la Saxe-Anhalt",
+            "link": "https://www.humanite.fr/monde/afd/allemagne-lextreme-droite-pourrait-presider-une-region-entiere-la-saxe-anhalt",
+            "publishedAt": "2026-12-07T18:30:53.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Tagesschau",
+            "title": "Ministerpräsidentenwahl Sachsen-Anhalt: Drei Stimmen bis zur historischen Zäsur",
+            "link": "https://www.tagesschau.de/inland/regional/sachsen-anhalt-afd-regierung-analyse-bohmann,ministerpraesident-wahl-114.html",
+            "publishedAt": "2026-12-08T04:00:01.000Z",
+            "lang": "de",
+            "country": "DE"
+          },
+          {
+            "name": "Tagesschau",
+            "title": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
+            "link": "https://www.tagesschau.de/inland/innenpolitik/minsterpraesident-sachsen-anhalt-wahl-100.html",
+            "publishedAt": "2026-12-08T03:00:21.000Z",
+            "lang": "de",
+            "country": "DE"
+          },
+          {
+            "name": "Tagesschau",
+            "title": "Zahlreiche Proteste geplant zur Ministerpräsidentenwahl in Sachsen-Anhalt",
+            "link": "https://www.tagesschau.de/inland/gesellschaft/proteste-ministerpraesidentenwahl-magdeburg-100.html",
+            "publishedAt": "2026-12-08T01:55:29.000Z",
+            "lang": "de",
+            "country": "DE"
+          },
+          {
+            "name": "NPR",
+            "title": "As Germany's far-right AfD prepares to govern its first state, resistance is growing",
+            "link": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund",
+            "publishedAt": "2026-12-07T15:38:13.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "RFI",
+            "title": "Allemagne: aux portes du pouvoir en Saxe-Anhalt, l'extrême droite défie le «cordon sanitaire» au parlement régional",
+            "link": "https://www.rfi.fr/fr/europe/20261208-allemagne-aux-portes-du-pouvoir-en-saxe-anhalt-l-extr%C3%AAme-droite-d%C3%A9fie-le-cordon-sanitaire-au-parlement-r%C3%A9gional",
+            "publishedAt": "2026-12-08T03:28:26.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/der-Ulrich-Siegmund.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/monde/afd/allemagne-lextreme-droite-pourrait-presider-une-region-entiere-la-saxe-anhalt"
+        },
+        "i18n": {
+          "en": {
+            "title": "Far-right at the gates of power in Saxony-Anhalt",
+            "context": "The German political landscape is closely watching the evolution of institutional balances in the various Länder in the face of the rise of radical parties.",
+            "summary": "The regional parliament of Saxony-Anhalt is preparing to elect its head of government, with a candidate from the far-right AfD party in a position to access the post of Minister-President. This prospect is a historical first in the country and raises questions about adherence to the traditional sanitary cordon. Numerous protest demonstrations were organized in Magdeburg to oppose this potential accession.",
+            "plain": "An AfD official could become Minister-President of a German region, which shakes up the country's political habits and provokes demonstrations.",
+            "stakes": [
+              "How will traditional parties institutionally react to this breakthrough?",
+              "Will this precedent have repercussions on federal political life in Germany?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "La extrema derecha a las puertas del poder en Sajonia-Anhalt",
+            "context": "El panorama político alemán observa de cerca la evolución de los equilibrios institucionales en los distintos Länder ante el auge de los partidos radicales.",
+            "summary": "El parlamento regional de Sajonia-Anhalt se dispone a elegir al jefe de su gobierno, con un candidato del partido de extrema derecha AfD en posición de acceder al cargo de ministro-presidente. Esta perspectiva constituye una primicia histórica en el país y cuestiona el respeto del cordón sanitario tradicional. Numerosas manifestaciones de protesta se organizaron en Magdeburgo para oponerse a esta posible llegada al poder.",
+            "plain": "Un responsable de AfD podría convertirse en ministro-presidente de una región alemana, lo que altera los hábitos políticos del país y provoca manifestaciones.",
+            "stakes": [
+              "¿Cómo reaccionarán institucionalmente los partidos tradicionales ante este avance?",
+              "¿Tendrá este precedente repercusiones en la vida política federal en Alemania?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sc68b230327",
+        "topic": "societe",
+        "title": "Une ONG accuse le couple Maduro de détournements massifs au Venezuela",
+        "context": "Le Venezuela traverse une période d'instabilité politique marquée par des tensions institutionnelles et des enquêtes sur la gestion des deniers publics.",
+        "summary": "L'organisation Transparencia Venezuela a remis à la justice américaine un rapport accusant l'ancien président vénézuélien Nicolas Maduro et son épouse Cilia Flores d'avoir orchestré un vaste réseau de corruption. Selon ces documents, un montant total de 36 milliards de dollars aurait été détourné au fil des ans à travers un système impliquant de nombreuses entreprises.",
+        "plain": "Une ONG accuse Nicolas Maduro et son épouse d'avoir détourné des dizaines de milliards de dollars via un système de corruption géant.",
+        "chart": null,
+        "stakes": [
+          "Quelles suites judiciaires seront données par les juridictions saisies de ce rapport ?",
+          "Quel impact ces révélations auront-elles sur la situation politique intérieure vénézuélienne ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Venezuela : le couple Maduro aurait détourné au total 36 milliards de dollars, selon une ONG",
+            "link": "https://www.liberation.fr/international/amerique/venezuela-le-couple-maduro-aurait-detourne-au-total-36-milliards-de-dollars-selon-une-ong-20261207_JDYJDVSKLNA5VDMZS3J447Z564/",
+            "publishedAt": "2026-12-07T20:31:05.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Venezuela : 36 milliards de dollars de corruption attribués au couple Maduro, selon une ONG",
+            "link": "https://www.la-croix.com/international/venezuela-36-milliards-de-dollars-de-corruption-attribues-au-couple-maduro-selon-une-ong-20261207",
+            "publishedAt": "2026-12-07T21:30:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Le couple Maduro accusé par une ONG d’avoir détourné 36 milliards de dollars",
+            "link": "https://www.lemonde.fr/international/article/2026/12/07/l-antenne-venezuelienne-de-transparency-international-accuse-le-couple-maduro-d-avoir-detourne-36-milliards-de-dollars_6819169_3210.html",
+            "publishedAt": "2026-12-07T19:46:54.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/07/2607866-nicolas-maduro-et-son-epouse-cilia-flores-sont-acc.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/venezuela-36-milliards-de-dollars-de-corruption-attribues-au-couple-maduro-selon-une-ong-20261207"
+        },
+        "i18n": {
+          "en": {
+            "title": "NGO accuses the Maduro couple of massive embezzlement in Venezuela",
+            "context": "Venezuela is going through a period of political instability marked by institutional tensions and investigations into the management of public funds.",
+            "summary": "The organization Transparencia Venezuela submitted a report to the US judiciary accusing former Venezuelan president Nicolas Maduro and his wife Cilia Flores of orchestrating a vast corruption network. According to these documents, a total amount of 36 billion dollars was allegedly embezzled over the years through a system involving numerous companies.",
+            "plain": "An NGO accuses Nicolas Maduro and his wife of embezzling tens of billions of dollars via a giant corruption system.",
+            "stakes": [
+              "What legal follow-up will be given by the jurisdictions handling this report?",
+              "What impact will these revelations have on the domestic political situation in Venezuela?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Una ONG acusa al matrimonio Maduro de malversación masiva en Venezuela",
+            "context": "Venezuela atraviesa un periodo de inestabilidad política marcado por tensiones institucionales e investigaciones sobre la gestión de los fondos públicos.",
+            "summary": "La organización Transparencia Venezuela entregó a la justicia estadounidense un informe que acusa al ex presidente venezolano Nicolás Maduro y a su esposa Cilia Flores de haber orquestado una vasta red de corrupción. Según estos documentos, se habrían malversado un total de 36.000 millones de dólares a lo largo de los años a través de un sistema que implica a numerosas empresas.",
+            "plain": "Una ONG acusa a Nicolás Maduro y a su esposa de haber malversado decenas de miles de millones de dólares mediante un sistema de corrupción gigante.",
+            "stakes": [
+              "¿Qué recorrido judicial darán las jurisdicciones que han recibido este informe?",
+              "¿Qué impacto tendrán estas revelaciones en la situación política interna venezolana?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sd3330453fe",
+        "topic": "international",
+        "title": "Escalade militaire et frappes au Moyen-Orient",
+        "context": "La région fait face à des conflits multiformes impliquant divers groupes armés et puissances régionales, notamment au Yémen et autour du golfe Persique.",
+        "summary": "Des frappes et des attaques de drones revendiquées par les rebelles houthis ont visé des infrastructures économiques en Arabie saoudite, notamment dans la capitale Riyad, tandis que des opérations militaires se poursuivent au Yémen. En parallèle, des incidents maritimes et des tensions sécuritaires persistent dans le détroit d'Hormuz, accroissant les craintes d'un embrasement régional.",
+        "plain": "Des attaques de drones au Yémen et en Arabie saoudite font craindre une aggravation des conflits dans la région du Golfe.",
+        "chart": null,
+        "stakes": [
+          "Quelles ripostes militaires seront envisagées par les pays touchés pour sécuriser leurs infrastructures ?",
+          "La communauté internationale parviendra-t-elle à enrayer la multiplication de ces foyers de tension ?"
+        ],
+        "sources": [
+          {
+            "name": "Ouest-France",
+            "title": "Guerre au Moyen-Orient : frappes saoudiennes au Yémen, nouveau gouvernement en Israël… Les dernières infos",
+            "link": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-frappes-saoudiennes-au-yemen-nouveau-gouvernement-en-israel-les-dernieres-infos-8585276a-f2b9-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-08T04:12:01.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "Au Yémen, une guerre menace de dégénérer en un affrontement régional",
+            "link": "https://www.valeursactuelles.com/clubvaleurs/monde/au-yemen-une-guerre-menace-de-degenerer-en-un-affrontement-regional",
+            "publishedAt": "2026-12-07T18:00:44.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+            "link": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+            "publishedAt": "2026-12-08T02:59:17.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "NPR",
+            "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+            "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+            "publishedAt": "2026-12-06T17:13:38.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Iran says four tankers on fire after hitting mines in Hormuz",
+            "link": "https://www.thehindu.com/news/international/iran-says-four-tankers-on-fire-after-hitting-mines-in-hormuz/article71789827.ece",
+            "publishedAt": "2026-12-08T03:07:44.000Z",
+            "lang": "en",
+            "country": "IN"
+          }
+        ],
+        "image": {
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMGIyNmNiYWY2MzU1ZWU5ZmM0OGRmN2UwM2M3YWMwZmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=638b2b0abee7eeed880451b88b2a90e03dba41e46d92cf5b1f10991cec40db3b",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-frappes-saoudiennes-au-yemen-nouveau-gouvernement-en-israel-les-dernieres-infos-8585276a-f2b9-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        "i18n": {
+          "en": {
+            "title": "Military Escalation and Airstrikes in the Middle East",
+            "context": "The region is facing multifaceted conflicts involving various armed groups and regional powers, particularly in Yemen and around the Persian Gulf.",
+            "summary": "Airstrikes and drone attacks claimed by Houthi rebels have targeted economic infrastructure in Saudi Arabia, notably in the capital Riyadh, while military operations continue in Yemen. At the same time, maritime incidents and security tensions persist in the Strait of Hormuz, increasing fears of a regional conflagration.",
+            "plain": "Drone attacks in Yemen and Saudi Arabia raise fears of worsening conflicts in the Gulf region.",
+            "stakes": [
+              "What military responses will be considered by the targeted countries to secure their infrastructure?",
+              "Will the international community manage to halt the multiplication of these flashpoints?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Escalada militar y ataques en Oriente Medio",
+            "context": "La región se enfrenta a conflictos multifacéticos en los que participan diversos grupos armados y potencias regionales, en particular en Yemen y en torno al golfo Pérsico.",
+            "summary": "Ataques con drones y bombardeos reivindicados por los rebeldes hutíes han tenido como objetivo infraestructuras económicas en Arabia Saudí, especialmente en la capital Riad, mientras continúan las operaciones militares en Yemen. Paralelamente, persisten los incidentes marítimos y las tensiones de seguridad en el estrecho de Ormuz, lo que aumenta el temor a una conflagración regional.",
+            "plain": "Los ataques con drones en Yemen y Arabia Saudí hacen temer un empeoramiento de los conflictos en la región del Golfo.",
+            "stakes": [
+              "¿Qué respuestas militares considerarán los países afectados para asegurar sus infraestructuras?",
+              "¿Conseguirá la comunidad internacional frenar la multiplicación de estos focos de tensión?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s1116e32927",
+        "topic": "international",
+        "title": "Arrestation d'un Australien soupçonné d'espionnage pour le compte de Pékin",
+        "context": "Les services de sécurité enquêtent régulièrement sur des activités d'ingérence étrangère visant à collecter des informations sur des opposants politiques.",
+        "summary": "Un comptable établi à Sydney a été arrêté par la police australienne et accusé d'avoir rassemblé des dossiers pour les services de renseignement chinois. L'enquête indique que l'intéressé aurait ciblé des militants prodémocratie de Hong Kong et des responsables locaux, alimentant le débat sur la protection des opposants politiques en exil.",
+        "plain": "Un homme a été arrêté en Australie, soupçonné d'avoir espionné des militants pro-démocratie pour le compte de la Chine.",
+        "chart": null,
+        "stakes": [
+          "Quelles mesures de protection supplémentaires l'Australie mettra-t-elle en place face aux ingérences présumées ?",
+          "Quelle sera la réaction officielle des autorités chinoises face à ces accusations ?"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+            "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+            "publishedAt": "2026-12-08T04:06:58.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Australian Arrested on Suspicion of Collecting Information for China",
+            "link": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+            "publishedAt": "2026-12-08T02:36:29.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Australian police arrest citizen accused of spying for China",
+            "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
+            "publishedAt": "2026-12-08T02:29:42.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "Australian man charged over allegedly spying for China",
+            "link": "https://www.scmp.com/news/asia/australasia/article/3377213/police-arrest-australian-man-sydney-accused-spying-china",
+            "publishedAt": "2026-12-08T02:17:51.000Z",
+            "lang": "en",
+            "country": "HK"
+          }
+        ],
+        "image": {
+          "url": "https://i.guim.co.uk/img/media/e901e030b553d33888fd9cca85d0af8ca50611e5/6_0_2012_1609/master/2012.jpg?width=140&quality=85&auto=format&fit=max&s=7da79721a0c77486d1e0a5c7e54aaaf6",
+          "credit": "The Guardian",
+          "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb"
+        },
+        "i18n": {
+          "en": {
+            "title": "Arrest of an Australian Suspected of Spying for Beijing",
+            "context": "Security services regularly investigate foreign interference activities aimed at gathering information on political opponents.",
+            "summary": "An accountant based in Sydney has been arrested by Australian police and charged with gathering files for Chinese intelligence services. The investigation indicates that the individual allegedly targeted Hong Kong pro-democracy activists and local officials, fueling the debate on the protection of political opponents in exile.",
+            "plain": "A man has been arrested in Australia on suspicion of spying on pro-democracy activists on behalf of China.",
+            "stakes": [
+              "What additional protection measures will Australia put in place in the face of alleged interference?",
+              "What will be the official reaction of the Chinese authorities to these accusations?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Detención de un australiano sospechoso de espionaje para Pekín",
+            "context": "Los servicios de seguridad investigan regularmente actividades de injerencia extranjera destinadas a recopilar información sobre opositores políticos.",
+            "summary": "Un contable radicado en Sídney ha sido detenido por la policía australiana y acusado de recopilar archivos para los servicios de inteligencia chinos. La investigación indica que el individuo habría señalado a activistas prodemocracia de Hong Kong y a responsables locales, avivando el debate sobre la protección de los opositores políticos en el exilio.",
+            "plain": "Un hombre ha sido detenido en Australia, sospechoso de haber espiado a activistas prodemocracia por cuenta de China.",
+            "stakes": [
+              "¿Qué medidas de protección adicionales implementará Australia ante las presuntas injerencias?",
+              "¿Cuál será la reacción oficial de las autoridades chinas ante estas acusaciones?"
             ],
             "chart": null
           }
@@ -1337,46 +1329,82 @@
       }
     ]
   },
-  "storiesAt": "2026-12-07T23:16:01.736Z",
-  "inputHash": "c2f3210b1c5c9e3782dfce3b48e803db2de837f0",
-  "synthStatus": "ok",
+  "storiesAt": "2026-12-08T04:38:53.874Z",
+  "inputHash": null,
+  "synthStatus": "partielle",
   "news": {
     "france": [
       {
-        "id": "ad35c99d587",
-        "title": "EN IMAGES. La Nasa dévoile les premières images de son nouveau télescope spatial Roman",
-        "link": "https://www.ouest-france.fr/sciences/espace/en-images-la-nasa-devoile-les-premieres-images-de-son-nouveau-telescope-spatial-roman-93102308-f28c-11f1-bc2f-c3f38f7e51a5?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "La Nasa a dévoilé lundi 7 décembre les premières images de son nouveau télescope Roman, destiné à cartographier le cosmos et révolutionner l’astronomie. Nébuleuse de la Carène, Grand nuage de Magellan, retour en images sur ces premiers clichés à couper le souffle.",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTE3ZmZkODg0OWQ3NDE5YTIxZGI3ZmQzNDdlZTI2Yjk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=bd32d44e2dce9efa3ab632100efb73d523ce1876e25ff1e903f26f16da26293a",
-        "publishedAt": "2026-12-07T22:53:21.000Z",
+        "id": "aa8fd41c800",
+        "title": "Colorants et contaminants alimentaires : l’Inserm pointe des «associations» inquiétantes avec l’hypertension et les maladies cardiovasculaires",
+        "link": "https://www.liberation.fr/societe/sante/colorants-et-contaminants-alimentaires-linserm-pointe-des-associations-inquietantes-avec-lhypertension-et-les-maladies-cardiovasculaires-20261208_BS7X7FSFFBB6TKWBFXJQKWHPGU/",
+        "summary": "Menées grâce au suivi de plus de 100 000 Français membres de la cohorte NutriNet-Santé, deux études scientifiques sont publiées ce mardi 8 décembre. L’épidémiologiste Mathilde Touvier, qui les a coordonnées, demande que la mention «aliment ultratransformé» figure sur les produits concernés.",
+        "image": null,
+        "publishedAt": "2026-12-08T04:30:00.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a41e7ef60a2",
+        "title": "Guerre en Ukraine : Zelensky juge la Russie affaiblie, Trump menace de réduire l’aide à l’Ukraine… Le point sur la nuit",
+        "link": "https://www.ouest-france.fr/europe/ukraine/guerre-en-ukraine-zelensky-juge-la-russie-affaiblie-trump-menace-de-reduire-laide-a-lukraine-le-point-sur-la-nuit-ef045b96-f2b6-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Volodymyr Zelensky a jugé lundi 7 décembre que la Russie était affaiblie et que les États-Unis sont en mesure d’arrêter la guerre. Donald Trump a menacé de réduire l’aide à l’Ukraine. Berlin appelle Pékin à faire pression sur Moscou pour mettre fin à la guerre. On vous résume la nuit du 7 au 8 décem",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNDQ5ZDYwNzg0YzUzM2EyYjk5Njc2ZWZhNTM5ZTVjNTI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=3d42dc6ffb89bca0cba167dba75c06bd6f46ce0946bc3c4730c038cc680ec27c",
+        "publishedAt": "2026-12-08T04:12:03.000Z",
         "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "a43c9f3cb2d",
-        "title": "FC Barcelone - Manchester City. Annoncé malade, Rayan Cherki incertain pour le choc de Ligue des champions",
-        "link": "https://www.ouest-france.fr/sport/football/rayan-cherki/fc-barcelone-manchester-city-annonce-malade-rayan-cherki-incertain-pour-le-choc-de-ligue-des-champions-b70b1f94-f28f-11f1-92a4-d1a3d49e8576?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "Atteint d’un virus, Rayan Cherki ne s’est pas entraîné avec Manchester City ce lundi 7 décembre, à la veille du choc contre le FC Barcelone en Ligue des champions.",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZjI1ZTU0ZDI1NTkyOWZkOWI5NGZlNGE5YjM0MmRhMTY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a440d15738eb87280f6e4684df3cc18d22e0baa96400de3955c5f7f1cc2299c5",
-        "publishedAt": "2026-12-07T22:52:41.000Z",
+        "id": "ad3330453fe",
+        "title": "Guerre au Moyen-Orient : frappes saoudiennes au Yémen, nouveau gouvernement en Israël… Les dernières infos",
+        "link": "https://www.ouest-france.fr/monde/iran/guerre-au-moyen-orient-frappes-saoudiennes-au-yemen-nouveau-gouvernement-en-israel-les-dernieres-infos-8585276a-f2b9-11f1-9da8-b471bf7a4477?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Neuf personnes ont été tuées lundi au Yémen dans des frappes saoudiennes. Gadi Eisenkot soutiendrait une attaque israélo-américaine contre l’Iran a affirmé lundi 7 décembre son parti. Le guide suprême iranien n’aurait pas donné son aval pour des négociations sur le nucléaire. On vous résume les dern",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMGIyNmNiYWY2MzU1ZWU5ZmM0OGRmN2UwM2M3YWMwZmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=638b2b0abee7eeed880451b88b2a90e03dba41e46d92cf5b1f10991cec40db3b",
+        "publishedAt": "2026-12-08T04:12:01.000Z",
         "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "a3a5c8832ef",
-        "title": "EN DIRECT : le RN ne censurera probablement pas le budget 2027 ; les discussions entre le PS et le gouvernement dans l’impasse",
-        "link": "https://www.lemonde.fr/politique/live/2026/12/07/en-direct-le-rn-ne-censurera-probablement-pas-le-budget-2027-les-discussions-entre-le-ps-et-le-gouvernement-dans-l-impasse_6819113_823448.html",
-        "summary": "Les députés du RN voteront « évidemment contre ce budget », mais sans doute pas la censure, a laissé entendre Jordan Bardella, au journal télévisé de France 2. Lundi soir, les socialistes estimaient que « le compte n’y [était] pas » après une rencontre à Matignon sur le budget. Sébastien Lecornu pou",
-        "image": "https://img.lemde.fr/2026/12/07/688/0/8256/4128/644/322/60/0/365b69d_ftp-1-8nhylxqm0na5-c4f39bbbfe3b434595c1ec628b63646f-0-7e8156ebd67141ae87bd7c853ceb9cd7.jpg",
-        "publishedAt": "2026-12-07T22:00:06.000Z",
+        "id": "a5e42e9deec",
+        "title": "Contaminants chimiques dans l’alimentation : une nouvelle étude confirme les risques pour la santé",
+        "link": "https://www.lemonde.fr/planete/article/2026/12/08/contaminants-chimiques-dans-l-alimentation-une-nouvelle-etude-confirme-les-risques-pour-la-sante_6819324_3244.html",
+        "summary": "L’exposition aux contaminants alimentaires issus des procédés de transformation ou des emballages, est associée à un risque accru de maladies chroniques comme l’hypertension ou le diabète de type 2, selon une étude française.",
+        "image": "https://img.lemde.fr/2026/12/07/481/0/5767/2883/644/322/60/0/c198c97_upload-1-vd39soabqac0-afp-20261202-d9ae7we-v1-highres-franceagriculturedistributionfood.jpg",
+        "publishedAt": "2026-12-08T04:00:15.000Z",
         "source": "Le Monde",
         "lang": "fr",
         "country": "FR",
         "lean": -1
+      },
+      {
+        "id": "af8cdf7a889",
+        "title": "L’actrice Akima dénonce le détournement de son visage par l’IA",
+        "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/08/l-actrice-akima-denonce-le-detournement-de-son-visage-par-l-ia_6819322_4500055.html",
+        "summary": "La Colombienne accuse le photographe Mauricio Sierra d’avoir créé, sans son autorisation et à des fins commerciales, des personnages générés par l’IA à partir de son visage. Elle pointe aussi la présence de stéréotypes racistes et une appropriation culturelle.",
+        "image": "https://img.lemde.fr/2026/12/01/41/0/972/486/644/322/60/0/24797e2_ftp-1-5glhped0sdig-453772-3542187.jpg",
+        "publishedAt": "2026-12-08T04:00:11.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a8a13042dc1",
+        "title": "Pigeon vole",
+        "link": "https://www.la-croix.com/a-vif/pigeon-vole-20261207",
+        "summary": "Depuis le 3 décembre 2026, Air France, c’est fini, place à Aravel ! Notre chroniqueur Alain Rémond s’amuse de ce changement de nom… qui n’est pas sans lui rappeler un certain chanteur français.",
+        "image": "https://i.la-croix.com/x/2026/11/12/2586994-alain-remond-chroniqueur-pour-la-croix.jpg",
+        "publishedAt": "2026-12-08T03:02:05.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
       },
       {
         "id": "a4c8a7fd720",
@@ -1389,30 +1417,6 @@
         "lang": "fr",
         "country": "FR",
         "lean": 0
-      },
-      {
-        "id": "a0feefec2f2",
-        "title": "Pourquoi la fusion entre Tesla et SpaceX, les deux groupes d’Elon Musk, a échoué",
-        "link": "https://www.lemonde.fr/economie/article/2026/12/07/pourquoi-la-fusion-entre-tesla-et-spacex-les-deux-groupes-d-elon-musk-a-echoue_6819176_3234.html",
-        "summary": "Les deux entreprises ont annoncé, lundi, avoir mis fin à leurs discussions, faute d’accord sur leur valorisation respective. Leur rapprochement aurait donné naissance à un conglomérat de 3 400 milliards de dollars à Wall Street.",
-        "image": "https://img.lemde.fr/2026/12/07/484/0/5813/2906/644/322/60/0/744e3ef_upload-1-l7txmkjca58v-2026-09-29t212657z-1932514453-rc28tnayhwn3-rtrmadp-3-usa-ai-whitehouse.JPG",
-        "publishedAt": "2026-12-07T21:46:12.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "a86f9b54cfc",
-        "title": "Venezuela : 36 milliards de dollars de corruption attribués au couple Maduro, selon une ONG",
-        "link": "https://www.la-croix.com/international/venezuela-36-milliards-de-dollars-de-corruption-attribues-au-couple-maduro-selon-une-ong-20261207",
-        "summary": "Transparencia Venezuela accuse Nicolas Maduro et Cilia Flores d’avoir orchestré un vaste réseau de corruption impliquant plus de 860 entreprises. Un rapport transmis lundi 7 décembre à la justice américaine chiffre le préjudice à 36 milliards de dollars sur plus d’une décennie.",
-        "image": "https://i.la-croix.com/x/2026/12/07/2607866-nicolas-maduro-et-son-epouse-cilia-flores-sont-acc.jpg",
-        "publishedAt": "2026-12-07T21:30:00.000Z",
-        "source": "La Croix",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0.5
       },
       {
         "id": "a0d5313e7ff",
@@ -1433,18 +1437,6 @@
         "summary": "Les annonces faites par Sébastien Lecornu pour la jeunesse arrivent bien tard pour les députés PS qui rappellent que l’an dernier, de véritables négociations s’étaient engagées sur le budget pour éviter la censure. Ils estiment lundi soir que le compte n’y est pas.",
         "image": null,
         "publishedAt": "2026-12-07T21:24:48.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "a7efd4a67c6",
-        "title": "Vente d’œuvres à caractère pédopornographique : «Personne ne devrait avoir à surveiller des catalogues d’enchères pour protéger son intimité»",
-        "link": "https://www.liberation.fr/culture/ventre-doeuvres-a-caractere-pedopornographique-personne-ne-devrait-avoir-a-surveiller-des-catalogues-dencheres-pour-proteger-son-intimite-20261207_KOY6XIFMHNFYRIIB5HHERL7PRA/",
-        "summary": "Alors qu’un flou juridique entoure les œuvres d’artistes accusés de violences sexuelles et mettant en scène des mineurs, des associations de défense des droits de l’enfant rencontrent ce mardi 8 décembre le président de la plateforme Drouot pour faire avancer les choses.",
-        "image": null,
-        "publishedAt": "2026-12-07T21:01:11.000Z",
         "source": "Libération",
         "lang": "fr",
         "country": "FR",
@@ -1513,28 +1505,40 @@
     ],
     "monde": [
       {
-        "id": "a6661153acc",
-        "title": "Trump threatens to withdraw troops and halt foreign aid if government funding lapses – US politics live",
-        "link": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-        "summary": "President claims US would ‘not be in a position’ to provide aid to Ukraine if the government shuts down this weekend Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last",
-        "image": "https://i.guim.co.uk/img/media/aea52169f8e2fc491cc3e6ab440618affd39878c/0_0_3928_3144/master/3928.jpg?width=140&quality=85&auto=format&fit=max&s=e849678a5e23ec1590ced6ba52877ef1",
-        "publishedAt": "2026-12-07T22:53:12.000Z",
+        "id": "a1116e32927",
+        "title": "Sydney accountant suspected of spying for China allegedly compiled dossier on Australian leaders",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/08/australian-suspected-of-spying-for-china-arrested-in-sydney-ntwnfb",
+        "summary": "Yixin Shen, 40, accused of hiring private investigator to look into pro-democracy Hong Kong activist based in Australia Get our breaking news email , free app or daily news podcast A Sydney accountant allegedly spied for China’s ministry of state security by compiling information on Australian leade",
+        "image": "https://i.guim.co.uk/img/media/e901e030b553d33888fd9cca85d0af8ca50611e5/6_0_2012_1609/master/2012.jpg?width=140&quality=85&auto=format&fit=max&s=7da79721a0c77486d1e0a5c7e54aaaf6",
+        "publishedAt": "2026-12-08T04:06:58.000Z",
         "source": "The Guardian",
         "lang": "en",
         "country": "GB",
         "lean": -1.5
       },
       {
-        "id": "a86266e5382",
-        "title": "tagesthemen",
-        "link": "https://www.tagesschau.de/tagesthemen/tt-13040.html",
-        "summary": "tagesthemen",
-        "image": null,
-        "publishedAt": "2026-12-07T22:29:22.000Z",
+        "id": "a9a2aacb0a9",
+        "title": "Ministerpräsidentenwahl Sachsen-Anhalt: Drei Stimmen bis zur historischen Zäsur",
+        "link": "https://www.tagesschau.de/inland/regional/sachsen-anhalt-afd-regierung-analyse-bohmann,ministerpraesident-wahl-114.html",
+        "summary": "Sachsen-Anhalt könnte zum bundespolitischen Präzedenzfall werden: für die AfD, aber auch für die CDU und ihren strategischen Umgang mit der Partei. Ein Überblick über die Rolle der Parteien und mögliche Folgen für die Bundespolitik.",
+        "image": "https://images.mdr.de/image/f77c01d0-a58e-4315-a5a4-b2c64e7dcdee/AAABok_H50M/AAABnSSvrFg/16x9-big/analyse-mp-wahl-christin-bohmann-100.jpg?width=1920",
+        "publishedAt": "2026-12-08T04:00:01.000Z",
         "source": "Tagesschau",
         "lang": "de",
         "country": "DE",
         "lean": 0
+      },
+      {
+        "id": "ad11f4f1083",
+        "title": "Murderer on most-wanted list after brazen escape from prison",
+        "link": "https://news.sky.com/story/murderer-escapes-prison-in-belgium-after-swapping-clothes-with-daughter-13621378",
+        "summary": "A convicted murderer has been placed on Europe's most-wanted list after she escaped from a prison in Belgium by swapping clothes with her teenage daughter.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-belgium-jessica-lancini_7427487.jpg?20261208022319",
+        "publishedAt": "2026-12-08T00:42:00.000Z",
+        "source": "Sky News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0.5
       },
       {
         "id": "a9b6061cc78",
@@ -1583,18 +1587,6 @@
         "lang": "en",
         "country": "GB",
         "lean": 0
-      },
-      {
-        "id": "aa629aac48c",
-        "title": "Key member of sadistic online network sentenced for murder in cyber grooming case",
-        "link": "https://news.sky.com/story/key-member-of-sadistic-online-network-sentenced-for-murder-and-other-charges-in-cyber-grooming-case-13621047",
-        "summary": "A 22-year-old man has been sentenced to nine and a half years for murder and other crimes linked to an online campaign of cyber grooming and virtual sexual abuse of children.",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-white-tiger-hamburg_7427050.jpg?20261207125856",
-        "publishedAt": "2026-12-07T11:56:00.000Z",
-        "source": "Sky News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0.5
       },
       {
         "id": "af5f042ba6d",
@@ -1705,19 +1697,19 @@
       "name": "The Telegraph (GB)",
       "url": "https://www.telegraph.co.uk/rss.xml",
       "ok": true,
-      "count": 4
+      "count": 3
     },
     {
       "name": "Sky News (GB)",
       "url": "https://feeds.skynews.com/feeds/rss/world.xml",
       "ok": true,
-      "count": 4
+      "count": 6
     },
     {
       "name": "Deutsche Welle (DE)",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "Tagesschau (DE)",
@@ -1735,7 +1727,7 @@
       "name": "NPR (US)",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "name": "The New York Times (US)",
@@ -1789,7 +1781,7 @@
       "name": "Daily Sabah (TR)",
       "url": "https://www.dailysabah.com/rssFeed/10",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "name": "The Times of India (IN)",
