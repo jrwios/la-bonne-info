@@ -1,0 +1,2067 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-13T01:29:22.622Z",
+  "status": "partielle",
+  "stories": {
+    "france": [
+      {
+        "id": "s27a613f910",
+        "topic": "sciences_tech",
+        "title": "Cyberattaques contre plusieurs ministères français et la direction du Trésor",
+        "context": "Le ministère de l'Économie avait déjà été confronté à un piratage informatique pendant l'été. La Commission nationale de l'informatique et des libertés (CNIL) était intervenue peu avant en raison de manquements constatés.",
+        "summary": "Les ministères de la Santé, du Travail et de l'Économie ont fait l'objet de cyberattaques. La direction générale du Trésor a dû déconnecter préventivement plusieurs de ses services informatiques. Les autorités indiquent qu'aucun vol de données n'a été répertorié lors de cette opération. Ces perturbations font suite à des sanctions administratives visant la direction des finances publiques.",
+        "plain": "EN CLAIR : Plusieurs ministères français ont été ciblés par des attaques informatiques. Bien que certains services aient été coupés par sécurité, le gouvernement affirme qu'aucune donnée n'a été dérobée.",
+        "chart": null,
+        "stakes": [
+          "Comment renforcer la cybersécurité des institutions publiques ?",
+          "Quelles sont les failles techniques exploitées par ces attaques ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Les ministères de la santé, du travail et de l’économie visés par des cyberattaques, sans vol de données",
+            "link": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html",
+            "publishedAt": "2026-12-12T20:39:54.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Bercy de nouveau victime d’une cyberattaque, après un vol de données massif cet été",
+            "link": "https://www.liberation.fr/economie/economie-numerique/bercy-de-nouveau-victime-dune-cyberattaque-apres-un-vol-de-donnees-massif-cet-ete-20261212_5WH2IPLJXRBQ5EM2EMGK4FDIWE/",
+            "publishedAt": "2026-12-12T18:20:15.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2025/10/03/250/0/3000/1500/644/322/60/0/91e11b7_upload-1-zomyvip8slgd-papier-404.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/pixels/article/2026/12/12/les-ministeres-de-la-sante-du-travail-et-de-l-economie-vises-par-des-cyberattaques-sans-vol-de-donnees_6821192_4408997.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Cyberattacks against several French ministries and the Treasury Directorate",
+            "context": "The Ministry of Economy had already faced a computer hack during the summer. The National Commission for Information Technology and Civil Liberties (CNIL) had intervened shortly before due to observed shortcomings.",
+            "summary": "The Ministries of Health, Labor, and Economy were targeted by cyberattacks. The Directorate-General of the Treasury had to preemptively disconnect several of its IT services. Authorities indicate that no data theft was recorded during this operation. These disruptions follow administrative sanctions targeting the public finance directorate.",
+            "plain": "IN SHORT: Several French ministries were targeted by computer attacks. Although certain services were cut for security reasons, the government asserts that no data was stolen.",
+            "stakes": [
+              "How to strengthen the cybersecurity of public institutions?",
+              "What technical flaws were exploited by these attacks?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Ciberataques contra varios ministerios franceses y la dirección del Tesoro",
+            "context": "El Ministerio de Economía ya se había enfrentado a un pirateo informático durante el verano. La Comisión Nacional de Informática y Libertades (CNIL) había intervenido poco antes debido a deficiencias constatadas.",
+            "summary": "Los ministerios de Sanidad, Trabajo y Economía fueron objeto de ciberataques. La dirección general del Tesoro tuvo que desconectar preventivamente varios de sus servicios informáticos. Las autoridades indican que no se ha registrado ningún robo de datos durante esta operación. Estas perturbaciones se producen tras las sanciones administrativas dirigidas contra la dirección de finanzas públicas.",
+            "plain": "EN CLARO: Varios ministerios franceses fueron blanco de ataques informáticos. Aunque algunos servicios fueron cortados por seguridad, el gobierno afirma que no se robó ningún dato.",
+            "stakes": [
+              "¿Cómo reforzar la ciberseguridad de las instituciones públicas?",
+              "¿Qué fallos técnicos fueron explotados por estos ataques?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "se7f3540470",
+        "topic": "politique",
+        "title": "Arbitrages gouvernementaux et négociations sur le budget 2027",
+        "context": "Le gouvernement cherche à contenir le déficit public par des réductions de dépenses publiques. Les débats budgétaires provoquent de fortes tensions au sein du Parlement.",
+        "summary": "Le ministre de l'Économie Roland Lescure a indiqué que l'État supportera plus de la moitié de l'effort d'économie de 4 milliards d'euros prévus pour 2027. L'ensemble des ministères sera mis à contribution, à l'exception de ceux touchés par des crises structurelles. En parallèle, l'abandon d'une motion de censure par le Rassemblement national donne un répit au gouvernement pour l'adoption du texte.",
+        "plain": "EN CLAIR : Le gouvernement prépare son budget pour 2027 avec des coupes budgétaires ciblées sur l'État. Un accord politique a permis d'éviter pour l'instant une chute du gouvernement.",
+        "chart": null,
+        "stakes": [
+          "Quelles administrations seront les plus affectées par les réductions de budget ?",
+          "Le gouvernement parviendra-t-il à faire adopter le texte définitif sans censure ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+            "link": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
+            "publishedAt": "2026-12-12T20:05:45.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Budget 2027 : pourquoi le bras de fer entre Marine Le Pen et Sébastien Lecornu arrange les deux camps",
+            "link": "https://www.lejdd.fr/politique/budget-2027-pourquoi-le-bras-de-fer-entre-marine-le-pen-et-sebastien-lecornu-arrange-les-deux-camps-191229",
+            "publishedAt": "2026-12-13T00:00:31.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/11/212/0/8000/4000/644/322/60/0/e916ffa_upload-1-wkyy0rxsnrs5-jmug261211091.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Government compromises and negotiations on the 2027 budget",
+            "context": "The government seeks to contain the public deficit through public spending reductions. Budgetary debates are causing strong tensions within Parliament.",
+            "summary": "Minister of Economy Roland Lescure indicated that the State will bear more than half of the 4 billion euro savings effort planned for 2027. All ministries will contribute, with the exception of those affected by structural crises. In parallel, the dropping of a motion of censure by the National Rally gives the government a respite for the adoption of the text.",
+            "plain": "IN SHORT: The government is preparing its budget for 2027 with targeted spending cuts on the State. A political agreement has temporarily prevented the fall of the government.",
+            "stakes": [
+              "Which administrations will be most affected by the budget reductions?",
+              "Will the government manage to have the final text adopted without censure?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Arbitrajes gubernamentales y negociaciones sobre el presupuesto de 2027",
+            "context": "El gobierno busca contener el déficit público mediante reducciones del gasto público. Los debates presupuestarios provocan fuertes tensiones en el seno del Parlamento.",
+            "summary": "El ministro de Economía, Roland Lescure, indicó que el Estado asumirá más de la mitad del esfuerzo de ahorro de 4.000 millones de euros previsto para 2027. Todos los ministerios contribuirán, a excepción de los afectados por crisis estructurales. En paralelo, la retirada de una moción de censura por parte de Agrupación Nacional da un respiro al gobierno para la adopción del texto.",
+            "plain": "EN CLARO: El gobierno prepara su presupuesto para 2027 con recortes presupuestarios dirigidos al Estado. Un acuerdo político ha permitido evitar por ahora la caída del gobierno.",
+            "stakes": [
+              "¿Qué administraciones se verán más afectadas por las reducciones presupuestarias?",
+              "¿Logrará el gobierno que se apruebe el texto definitivo sin censura?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s8a94f71b48",
+        "topic": "politique",
+        "title": "Visite politique de Marine Le Pen à Mayotte",
+        "context": "L'île de Mayotte traverse de graves difficultés d'infrastructures et d'insécurité liées aux flux migratoires. Le territoire avait aussi subi des dégradations majeures lors du passage du cyclone Chido.",
+        "summary": "Marine Le Pen a entrepris un déplacement de deux jours à Mayotte les 12 et 13 décembre. La responsable du Rassemblement national y a réaffirmé ses positions sur la lutte contre l'immigration clandestine. Ce territoire d'outre-mer lui assure traditionnellement des résultats électoraux très élevés. Sa visite s'inscrit dans la préparation des prochaines échéances nationales.",
+        "plain": "EN CLAIR : Marine Le Pen s'est rendue à Mayotte pour aborder les thèmes de l'immigration et de la sécurité. Ce département reste un bastion électoral fort pour son parti.",
+        "chart": null,
+        "stakes": [
+          "Quelles réponses politiques apporter aux problèmes d'insécurité et de logement à Mayotte ?",
+          "Comment les enjeux de l'outre-mer pèsent-ils dans les stratégies électorales nationales ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Tour en bateau et grand remplacement : à Mayotte, Marine Le Pen en terrain conquis",
+            "link": "https://www.liberation.fr/politique/elections/tour-en-bateau-et-grand-remplacement-a-mayotte-marine-le-pen-en-terrain-conquis-20261212_3QRED62D4VAQTEVUNXUGAMYTZM/",
+            "publishedAt": "2026-12-12T20:07:02.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "À Mayotte, Marine Le Pen en terrain (quasi) conquis",
+            "link": "https://www.la-croix.com/politique/a-mayotte-marine-le-pen-en-terrain-quasi-conquis-20261212",
+            "publishedAt": "2026-12-12T18:35:22.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/12/2612362-marine-le-pen-candidate-du-rn-a-la-presidentielle-.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/politique/a-mayotte-marine-le-pen-en-terrain-quasi-conquis-20261212"
+        },
+        "i18n": {
+          "en": {
+            "title": "Marine Le Pen's political visit to Mayotte",
+            "context": "The island of Mayotte is going through severe infrastructure difficulties and insecurity linked to migratory flows. The territory had also suffered major damage during the passage of cyclone Chido.",
+            "summary": "Marine Le Pen undertook a two-day trip to Mayotte on December 12 and 13. The National Rally leader reaffirmed her positions on the fight against illegal immigration. This overseas territory traditionally ensures very high electoral results for her. Her visit is part of the preparation for the upcoming national deadlines.",
+            "plain": "IN SHORT: Marine Le Pen traveled to Mayotte to address immigration and security themes. This department remains a strong electoral stronghold for her party.",
+            "stakes": [
+              "What political responses to bring to insecurity and housing problems in Mayotte?",
+              "How do overseas issues weigh on national electoral strategies?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Visita política de Marine Le Pen a Mayote",
+            "context": "La isla de Mayote atraviesa graves dificultades de infraestructura e inseguridad vinculadas a los flujos migratorios. El territorio también había sufrido daños importantes durante el paso del ciclón Chido.",
+            "summary": "Marine Le Pen emprendió un viaje de dos días a Mayote los días 12 y 13 de diciembre. La líder de Agrupación Nacional reafirmó allí sus posiciones sobre la lucha contra la inmigración clandestina. Este territorio de ultramar le asegura tradicionalmente resultados electorales muy elevados. Su visita se enmarca en la preparación de las próximas citas nacionales.",
+            "plain": "EN CLARO: Marine Le Pen viajó a Mayote para abordar los temas de inmigración y seguridad. Este departamento sigue siendo un fuerte bastión electoral para su partido.",
+            "stakes": [
+              "¿Qué respuestas políticas aportar a los problemas de inseguridad y vivienda en Mayote?",
+              "¿Cómo pesan los asuntos de ultramar en las estrategias electorales nacionales?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "se0f2d6fb88",
+        "topic": "politique",
+        "title": "Lancement de campagne politique par Natacha Polony à Paris",
+        "context": "À l'approche des prochaines élections nationales, plusieurs figures indépendantes tentent de mobiliser les électeurs en dehors du cadre des partis traditionnels.",
+        "summary": "L'ancienne journaliste Natacha Polony a réuni plus d'un millier de personnes à Paris pour son premier meeting de campagne. Son discours a défendu une ligne souverainiste et la défense des services publics. Son rassemblement visait à séduire les électeurs déçus de la droite comme de la gauche. Les enquêtes d'opinion lui attribuent pour l'instant environ 1 % des voix.",
+        "plain": "EN CLAIR : Natacha Polony a réuni ses partisans à Paris pour lancer sa campagne politique. Elle espère rassembler les citoyens en rupture avec les grands partis.",
+        "chart": null,
+        "stakes": [
+          "Existe-t-il un espace électoral pour une candidature souverainiste indépendante ?",
+          "Les figures issues des médias peuvent-elles s'imposer dans le débat électoral ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "Au premier meeting de Natacha Polony, l’inattendue rencontre des déçus de la droite et de la gauche",
+            "link": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212",
+            "publishedAt": "2026-12-12T18:15:23.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Au premier meeting de Natacha Polony, une ode au souverainisme qui réunit les «orphelins de parti»",
+            "link": "https://www.liberation.fr/politique/elections/au-premier-meeting-de-natacha-polony-une-ode-au-souverainisme-qui-reunit-les-orphelins-de-parti-20261212_VBFEOWNAIJFGDGUZPO6KH22ZTA/",
+            "publishedAt": "2026-12-12T20:22:16.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Présidentielle 2027 : au premier meeting de Natacha Polony, à la rencontre des «orphelins» de la politique",
+            "link": "https://www.lejdd.fr/politique/presidentielle-2027-au-premier-meeting-de-natacha-polony-a-la-rencontre-des-orphelins-de-la-politique-191244",
+            "publishedAt": "2026-12-12T23:41:48.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/1200x800_crop/2026/12/12/d69d577463ea355e758e269f51e4833965033e3082d2380ad525ebf1451821aa.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/politique/au-premier-meeting-de-natacha-polony-l-inattendue-rencontre-des-decus-de-la-droite-et-de-la-gauche-20261212"
+        },
+        "i18n": {
+          "en": {
+            "title": "Political campaign launch by Natacha Polony in Paris",
+            "context": "As the next national elections approach, several independent figures are trying to mobilize voters outside the framework of traditional parties.",
+            "summary": "Former journalist Natacha Polony gathered more than a thousand people in Paris for her first campaign rally. Her speech defended a sovereigntist line and the defense of public services. Her gathering aimed to seduce disappointed voters from both the right and the left. Opinion polls currently attribute about 1% of the vote to her.",
+            "plain": "IN SHORT: Natacha Polony gathered her supporters in Paris to launch her political campaign. She hopes to rally citizens who have broken away from the major parties.",
+            "stakes": [
+              "Is there an electoral space for an independent sovereigntist candidacy?",
+              "Can figures from the media impose themselves in the electoral debate?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Lanzamiento de campaña política de Natacha Polony en París",
+            "context": "Se acercan las próximas elecciones nacionales y varias figuras independientes intentan movilizar a los votantes fuera del marco de los partidos tradicionales.",
+            "summary": "La ex periodista Natacha Polony reunió a más de mil personas en París para su primer mitin de campaña. Su discurso defendió una línea soberanista y la defensa de los servicios públicos. Su concentración tenía como objetivo seducir a los votantes decepcionados tanto de la derecha como de la izquierda. Las encuestas de opinión le atribuyen por ahora alrededor del 1 % de los votos.",
+            "plain": "EN CLARO: Natacha Polony reunió a sus partidarios en París para lanzar su campaña política. Espera agrupar a los ciudadanos distanciados de los grandes partidos.",
+            "stakes": [
+              "¿Existe un espacio electoral para una candidatura soberanista independiente?",
+              "¿Pueden las figuras procedentes de los medios de comunicación imponerse en el debate electoral?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sd56d95bc6a",
+        "topic": "societe",
+        "title": "Mobilisation près de Nantes contre l'expulsion d'un apprenti mécanicien",
+        "context": "Les arrêtés d'obligation de quitter le territoire français (OQTF) touchent parfois des jeunes en cours de formation professionnelle ou d'insertion par le travail.",
+        "summary": "À Couëron, près de Nantes, une pétition réunissant plus de 36 000 signatures demande l'annulation de l'OQTF visant Losseni Sylla, un Ivoirien de 19 ans. Formé au métier de mécanicien par un garage local, il se trouve désormais interdit de travailler. Son employeur et des habitants s'organisent pour demander sa régularisation administrative.",
+        "plain": "EN CLAIR : En Loire-Atlantique, un garagiste et des habitants se battent pour éviter l'expulsion d'un jeune mécanicien ivoirien qu'ils ont formé. Une pétition a réuni des dizaines de milliers de personnes.",
+        "chart": null,
+        "stakes": [
+          "Comment accorder la régulation de l'immigration et les besoins d'emploi dans l'artisanat ?",
+          "Quel impact la mobilisation locale peut-elle avoir sur les arrêtés préfectoraux ?"
+        ],
+        "sources": [
+          {
+            "name": "La Croix",
+            "title": "« On est tous à fond derrière lui » : près de Nantes, un mécanicien menacé d’expulsion suscite un élan de solidarité",
+            "link": "https://www.la-croix.com/societe/on-est-tous-a-fond-derriere-lui-pres-de-nantes-un-mecanicien-menace-d-expulsion-suscite-un-elan-de-solidarite-20261212",
+            "publishedAt": "2026-12-12T13:48:03.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Losseni : mécanicien à 19 ans et privé de travail à cause d’une OQTF",
+            "link": "https://www.humanite.fr/societe/immigration/losseni-mecanicien-a-19-ans-et-prive-de-travail-a-cause-dune-oqtf",
+            "publishedAt": "2026-12-12T20:01:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/12/2611769-losseni-sylla-19-ans-employe-dans-un-garage-de-cou.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/societe/on-est-tous-a-fond-derriere-lui-pres-de-nantes-un-mecanicien-menace-d-expulsion-suscite-un-elan-de-solidarite-20261212"
+        },
+        "i18n": {
+          "en": {
+            "title": "Mobilization near Nantes against the expulsion of an apprentice mechanic",
+            "context": "Obligation to Leave French Territory (OQTF) orders sometimes affect young people undergoing vocational training or professional integration.",
+            "summary": "In Couëron, near Nantes, a petition gathering more than 36,000 signatures requests the cancellation of the OQTF targeting Losseni Sylla, a 19-year-old Ivorian. Trained as a mechanic by a local garage, he is now banned from working. His employer and local residents are organizing to demand his administrative regularization.",
+            "plain": "IN SHORT: In Loire-Atlantique, a mechanic and local residents are fighting to prevent the expulsion of a young Ivorian mechanic they trained. A petition has gathered tens of thousands of people.",
+            "stakes": [
+              "How to balance immigration regulation and employment needs in craftsmanship?",
+              "What impact can local mobilization have on prefectural orders?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Movilización cerca de Nantes contra la expulsión de un aprendiz de mecánico",
+            "context": "Las órdenes de obligación de abandonar el territorio francés (OQTF) afectan a veces a jóvenes en curso de formación profesional o de inserción laboral.",
+            "summary": "En Couëron, cerca de Nantes, una petición que reúne más de 36.000 firmas pide la anulación de la OQTF dirigida contra Losseni Sylla, un marfileño de 19 años. Formado en el oficio de mecánico por un taller local, ahora tiene prohibido trabajar. Su empleador y los vecinos se organizan para pedir su regularización administrativa.",
+            "plain": "EN CLARO: En Loira-Atlántico, un mecánico y los vecinos luchan para evitar la expulsión de un joven mecánico marfileño al que han formado. Una petición ha reunido a decenas de miles de personas.",
+            "stakes": [
+              "¿Cómo conciliar la regulación de la inmigración y las necesidades de empleo en la artesanía?",
+              "¿Qué impacto puede tener la movilización local en las órdenes prefectorales?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s9daa7812af",
+        "topic": "societe",
+        "title": "Élection de Shana Mendes au titre de Miss France 2027",
+        "context": "Le concours annuel de Miss France rassemble des candidates sélectionnées dans chaque région lors d'une cérémonie retransmise à la télévision.",
+        "summary": "Shana Mendes, représentante du Nord-Pas-de-Calais âgée de 18 ans, a décroché la couronne de Miss France 2027. Étudiante en langues étrangères appliquées, elle s'est imposée face à 31 autres prétendantes. L'élection s'est tenue sur la scène du Futuroscope lors de la 97e édition de l'événement.",
+        "plain": "EN CLAIR : La candidate du Nord-Pas-de-Calais a été élue Miss France 2027 à l'issue de la cérémonie annuelle réunissant 31 candidates régionales.",
+        "chart": null,
+        "stakes": [
+          "Quelle est l'évolution de l'image de la compétition au sein de la société ?",
+          "Quelles retombées médiatiques et territoriales pour la région de la lauréate ?"
+        ],
+        "sources": [
+          {
+            "name": "Ouest-France",
+            "title": "Miss Nord-Pas-de-Calais, Shana Mendes est élue « Miss France 2027 »",
+            "link": "https://www.ouest-france.fr/culture/people/miss-france/miss-nord-pas-de-calais-est-elue-miss-france-2027-67d51e12-f67b-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-13T00:00:07.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Miss France 2027 : Shana Mendès, Miss Nord-Pas-de-Calais, sacrée à seulement 18 ans",
+            "link": "https://www.lejdd.fr/culture/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-sacree-a-seulement-18-ans-191256",
+            "publishedAt": "2026-12-13T00:37:23.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWY2N2JlNjE5NDk2NDU3YjgwZGQ4YjU0ZTA0YWE0YWQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=cab52b96b79f20b851c02e3fb3b8663b0ed108b46bdb0fc4d33419cff0282f5e",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/culture/people/miss-france/miss-nord-pas-de-calais-est-elue-miss-france-2027-67d51e12-f67b-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        "i18n": {
+          "en": {
+            "title": "Election of Shana Mendes as Miss France 2027",
+            "context": "The annual Miss France pageant brings together candidates selected in each region during a televised ceremony.",
+            "summary": "Shana Mendes, an 18-year-old representative from Nord-Pas-de-Calais, won the Miss France 2027 crown. An applied foreign languages student, she triumphed over 31 other contenders. The election was held on the stage of the Futuroscope during the 97th edition of the event.",
+            "plain": "IN SHORT: The candidate from Nord-Pas-de-Calais was elected Miss France 2027 at the end of the annual ceremony bringing together 31 regional candidates.",
+            "stakes": [
+              "What is the evolution of the competition's image within society?",
+              "What media and territorial fallout for the winner's region?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Elección de Shana Mendes como Miss Francia 2027",
+            "context": "El concurso anual de Miss Francia reúne a candidatas seleccionadas en cada región durante una ceremonia retransmitida por televisión.",
+            "summary": "Shana Mendes, representante de Norte-Paso de Calais de 18 años, se alzó con la corona de Miss Francia 2027. Estudiante de lenguas extranjeras aplicadas, se impuso frente a otras 31 aspirantes. La elección se celebró en el escenario del Futuroscope durante la 97ª edición del evento.",
+            "plain": "EN CLARO: La candidata de Norte-Paso de Calais fue elegida Miss Francia 2027 al término de la ceremonia anual que reúne a 31 candidatas regionales.",
+            "stakes": [
+              "¿Cuál es la evolución de la imagen del concurso en el seno de la sociedad?",
+              "¿Qué repercusión mediática y territorial para la región de la ganadora?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s7935586eab",
+        "topic": "sport",
+        "title": "Mobilisation sportive lors de la Coupe du monde de biathlon au Grand-Bornand",
+        "context": "La station savoyarde du Grand-Bornand accueille chaque année une manche française de la Coupe du monde de biathlon, attirant un public nombreux.",
+        "summary": "L'épreuve de la Coupe du monde de biathlon au Grand-Bornand réunit près de 70 000 spectateurs en Haute-Savoie. Après un début de compétition sans podium pour la délégation tricolore, la biathlète Océane Michelon a obtenu un résultat remarqué devant le public local. L'événement génère d'importantes retombées touristiques et économiques pour la vallée.",
+        "plain": "EN CLAIR : Les épreuves de biathlon du Grand-Bornand attirent des milliers de supporters en Savoie. Une athlète française y a décroché un podium très applaudi.",
+        "chart": null,
+        "stakes": [
+          "Quel est le poids économique des grands rassemblements sportifs d'hiver ?",
+          "Comment maintenir l'organisation de telles épreuves face aux contraintes climatiques ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Au Grand-Bornand, le biathlon déchaîne les passions",
+            "link": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/au-grand-bornand-le-biathlon-dechaine-les-passions_8327097.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-12T22:32:08.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Biathlon : au Grand-Bornand, Océane Michelon libère les Bleus devant un public en folie",
+            "link": "https://www.lejdd.fr/sport/biathlon-au-grand-bornand-oceane-michelon-libere-les-bleus-devant-un-public-en-folie-191211",
+            "publishedAt": "2026-12-13T00:22:09.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/A18uTlfSOO0pKCES0W7PX8ybuDw/48x0:1440x783/432x243/filters:format(jpg)/2026/12/12/6b1dc7130acf5315651060.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/sports/sports-d-hiver/biathlon/au-grand-bornand-le-biathlon-dechaine-les-passions_8327097.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Sports mobilization during the Biathlon World Cup in Le Grand-Bornand",
+            "context": "The Savoyard resort of Le Grand-Bornand hosts a French round of the Biathlon World Cup every year, drawing large crowds.",
+            "summary": "The Biathlon World Cup event in Le Grand-Bornand brought together nearly 70,000 spectators in Haute-Savoie. After a start to the competition without a podium finish for the French delegation, biathlete Océane Michelon achieved a notable result in front of the local public. The event generates significant tourism and economic benefits for the valley.",
+            "plain": "IN SHORT: The biathlon events in Le Grand-Bornand attract thousands of supporters to Savoie. A French athlete secured a widely applauded podium finish there.",
+            "stakes": [
+              "What is the economic weight of major winter sports gatherings?",
+              "How can the organization of such events be sustained in the face of climatic constraints?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Movilización deportiva durante la Copa del Mundo de Biatlón en Le Grand-Bornand",
+            "context": "La estación saboyana de Le Grand-Bornand acoge cada año una manga francesa de la Copa del Mundo de biatlón, atrayendo a un numeroso público.",
+            "summary": "La prueba de la Copa del Mundo de biatlón en Le Grand-Bornand reúne a cerca de 70.000 espectadores en la Alta Saboya. Tras un inicio de competición sin podio para la delegación gala, la biatleta Océane Michelon obtuvo un resultado destacado ante el público local. El evento genera importantes beneficios turísticos y económicos para el valle.",
+            "plain": "EN CLARO: Las pruebas de biatlón de Le Grand-Bornand atraen a miles de seguidores a Saboya. Una atleta francesa consiguió allí un podio muy aplaudido.",
+            "stakes": [
+              "¿Cuál es el peso económico de las grandes concentraciones deportivas de invierno?",
+              "¿Cómo mantener la organización de tales eventos frente a las restricciones climáticas?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s277d2849cd",
+        "topic": "sport",
+        "title": "Victoire du PSG sur le Paris FC dans le derby de Ligue 1",
+        "context": "Le championnat de France de football voyait s'affronter deux clubs de la capitale lors d'une rencontre de première division.",
+        "summary": "Le Paris Saint-Germain s'est imposé 2 à 0 face au Paris FC lors du derby parisien. Cette victoire constitue le onzième succès d'affilée du club dans le championnat de Ligue 1. Grâce à ce résultat, le PSG accroît son avance au classement général provisoire.",
+        "plain": "EN CLAIR : Le PSG a battu son voisin du Paris FC sur le score de 2-0 et confirme sa domination en tête du championnat de France de football.",
+        "chart": null,
+        "stakes": [
+          "Le PSG parviendra-t-il à maintenir son invincibilité sur l'ensemble de la saison ?",
+          "Quelle progression pour le Paris FC au sein de l'élite du football français ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Le PSG s’impose facilement face au Paris FC et s’envole en tête de la Ligue 1",
+            "link": "https://www.lemonde.fr/sport/article/2026/12/12/le-psg-s-impose-facilement-face-au-paris-fc-et-s-envole-en-tete-de-la-ligue-1_6821201_3242.html",
+            "publishedAt": "2026-12-12T19:26:12.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/12/720/0/8640/4320/644/322/60/0/c3cabb5_ftp-1-ohxwu12r3gbb-8c7b383de4cd4a77a5c41485231d4e47-0-728928f252a8401ab06029b36c679c12.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/12/le-psg-s-impose-facilement-face-au-paris-fc-et-s-envole-en-tete-de-la-ligue-1_6821201_3242.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "PSG victory over Paris FC in the Ligue 1 derby",
+            "context": "The French football championship featured a clash between two clubs from the capital during a first-division match.",
+            "summary": "Paris Saint-Germain won 2-0 against Paris FC in the Parisian derby. This victory marks the club's eleventh consecutive success in the Ligue 1 championship. Thanks to this result, PSG extends its lead at the top of the provisional general standings.",
+            "plain": "IN SHORT: PSG beat their neighbors Paris FC 2-0, confirming their dominance at the top of the French football championship.",
+            "stakes": [
+              "Will PSG manage to maintain their unbeaten run throughout the season?",
+              "What progress is being made by Paris FC within the elite of French football?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Victoria del PSG sobre el París FC en el derbi de la Ligue 1",
+            "context": "El campeonato de Francia de fútbol enfrentaba a dos clubes de la capital en un encuentro de primera división.",
+            "summary": "El Paris Saint-Germain se impuso por 2 a 0 frente al París FC en el derbi parisino. Esta victoria constituye el undécimo éxito consecutivo del club en el campeonato de la Ligue 1. Gracias a este resultado, el PSG amplía su ventaja en la clasificación general provisional.",
+            "plain": "EN CLARO: El PSG derrotó a su vecino del París FC por 2-0 y confirma su dominio al frente del campeonato de fútbol francés.",
+            "stakes": [
+              "¿Logrará el PSG mantener su imbatibilidad durante toda la temporada?",
+              "¿Qué progreso experimentará el París FC en la élite del fútbol francés?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s77ee374471",
+        "topic": "economie",
+        "title": "Hausse prévisionnelle de la taxe foncière en 2027",
+        "context": "La taxe foncière constitue l'une des ressources financières principales des communes françaises, appliquée aux propriétaires de biens immobiliers.",
+        "summary": "Les propriétaires immobiliers subiront une augmentation moyenne de la taxe foncière de plus de 3 % en 2027. La haussevarie d'une commune à l'autre selon les taux votés par les municipalités. Dans certaines grandes villes comme Lille, la progression des montants s'annonce supérieure à la moyenne nationale.",
+        "plain": "EN CLAIR : Les propriétaires d'un logement verront leur taxe foncière augmenter en moyenne de plus de 3 % en 2027, avec des écarts selon les villes.",
+        "chart": null,
+        "stakes": [
+          "Comment les communes compensent-elles la hausse du coût des services publics ?",
+          "Quel est l'impact de ces augmentations d'impôts locaux sur le budget des ménages ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Taxe foncière : qui va payer davantage ?",
+            "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-fonciere-qui-va-payer-davantage_8326650.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-12T15:29:41.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/6gn2Y7zW6synOgv3N2ZN8sWEbjc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1d47baa3ff6115402966.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/taxe-fonciere-qui-va-payer-davantage_8326650.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Forecasted increase in property tax in 2027",
+            "context": "Property tax is one of the main financial resources for French municipalities, levied on real estate owners.",
+            "summary": "Real estate owners will face an average property tax increase of more than 3% in 2027. The rise varies from one municipality to another depending on the rates voted by local governments. In certain major cities like Lille, the increase in amounts is expected to be above the national average.",
+            "plain": "IN SHORT: Homeowners will see their property tax increase by an average of more than 3% in 2027, with variations depending on the city.",
+            "stakes": [
+              "How are municipalities compensating for the rising cost of public services?",
+              "What is the impact of these local tax increases on household budgets?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Aumento previsto del impuesto sobre bienes inmuebles en 2027",
+            "context": "El impuesto predial constituye uno de los principales recursos financieros de los municipios franceses, aplicado a los propietarios de bienes inmuebles.",
+            "summary": "Los propietarios de inmuebles sufrirán un aumento medio del impuesto sobre la propiedad de más del 3 % en 2027. La subida varía de un municipio a otro según los tipos votados por los ayuntamientos. En ciertas grandes ciudades como Lille, el incremento de las cuantías se anuncia superior a la media nacional.",
+            "plain": "EN CLARO: Los propietarios de una vivienda verán su impuesto predial aumentar en promedio más de un 3 % en 2027, con diferencias según las ciudades.",
+            "stakes": [
+              "¿Cómo compensan los municipios el aumento del coste de los servicios públicos?",
+              "¿Cuál es el impacto de estos aumentos de impuestos locales en el presupuesto de los hogares?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s61df472500",
+        "topic": "environnement",
+        "title": "Opérations de résorption des épaves automobiles en Guadeloupe",
+        "context": "L'accumulation de véhicules hors d'usage pose des difficultés environnementales, sanitaires et visuelles dans de nombreuses communes de Guadeloupe.",
+        "summary": "Des milliers d'épaves de véhicules restent abandonnées le long des routes, en ville et sur des parcelles privées en Guadeloupe. Ces abandons génèrent des risques environnementaux et des désagréments pour la population locale. Les services publics cherchent à organiser le nettoyage et la collecte de ces carcasses.",
+        "plain": "EN CLAIR : La Guadeloupe tente d'éliminer des milliers de voitures abandonnées qui polluent les routes et les espaces publics de l'île.",
+        "chart": null,
+        "stakes": [
+          "Comment mettre en place un circuit efficace de dépollution et de recyclage des autos ?",
+          "Quelles sanctions juridiques appliquer contre l'abandon illégal de véhicules ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "En Guadeloupe, le fléau des épaves de voitures",
+            "link": "https://www.franceinfo.fr/france/guadeloupe/en-guadeloupe-le-fleau-des-epaves-de-voitures_8327064.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-12T22:48:46.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/6epL-uvo9pgIkhm9zwvb5H9Wq8Y/77x0:1356x719/432x243/filters:format(jpg)/2026/12/12/6b1daf7ea0d9c995324172.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/france/guadeloupe/en-guadeloupe-le-fleau-des-epaves-de-voitures_8327064.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Operations to clear abandoned vehicles in Guadeloupe",
+            "context": "The accumulation of end-of-life vehicles poses environmental, sanitary, and visual challenges in many municipalities in Guadeloupe.",
+            "summary": "Thousands of abandoned vehicle wrecks remain along roads, in towns, and on private plots in Guadeloupe. These abandonments generate environmental risks and nuisances for the local population. Public services are seeking to organize the cleanup and collection of these car carcasses.",
+            "plain": "IN SHORT: Guadeloupe is trying to eliminate thousands of abandoned cars that are polluting the island's roads and public spaces.",
+            "stakes": [
+              "How can an efficient depollution and car recycling circuit be implemented?",
+              "What legal sanctions should be applied against the illegal abandonment of vehicles?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Operaciones de retirada de vehículos abandonados en Guadalupe",
+            "context": "La acumulación de vehículos fuera de uso plantea dificultades medioambientales, sanitarias y visuales en numerosos municipios de Guadalupe.",
+            "summary": "Miles de restos de vehículos permanecen abandonados a lo largo de las carreteras, en las ciudades y en parcelas privadas en Guadalupe. Estos abandonos generan riesgos medioambientales y molestias para la población local. Los servicios públicos buscan organizar la limpieza y recogida de estas carrocerías.",
+            "plain": "EN CLARO: Guadalupe intenta eliminar miles de coches abandonados que contaminan las carreteras y los espacios públicos de la isla.",
+            "stakes": [
+              "¿Cómo establecer un circuito eficaz de descontaminación y reciclaje de automóviles?",
+              "¿Qué sanciones jurídicas aplicar contra el abandono ilegal de vehículos?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s5c813c2919",
+        "topic": "sciences_tech",
+        "title": "Modernisation des équipements de défense des armées françaises",
+        "context": "Les forces armées françaises révisent leurs matériels d'artillerie et leurs capacités de surveillance pour adapter leurs équipements aux nouveaux conflits.",
+        "summary": "L'armée de Terre prépare la mise en service du camion d'artillerie CAESAR Mark-II, doté de nouvelles performances opérationnelles. Par ailleurs, la Marine nationale officialise la création d'une flottille dédiée au déploiement de drones tactiques maritimes. Ces annonces s'inscrivent dans l'effort de modernisation des armées.",
+        "plain": "EN CLAIR : Les armées françaises renforcent leurs matériels avec de nouveaux canons et une unité spécialisée dans les drones maritimes.",
+        "chart": null,
+        "stakes": [
+          "Comment l'industrie de défense française répond-elle aux besoins de l'armée ?",
+          "Quel rôle jouent les drones et l'artillerie dans les stratégies militaires contemporaines ?"
+        ],
+        "sources": [
+          {
+            "name": "Valeurs actuelles",
+            "title": "CAESAR Mark-II : les secrets industriels et militaires du futur de l’armée de Terre",
+            "link": "https://www.valeursactuelles.com/societe/caesar-mark-ii-les-secrets-industriels-et-militaires-du-futur-de-larmee-de-terre",
+            "publishedAt": "2026-12-12T18:30:41.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "Drones tactiques : la flottille 41F renforce la Marine nationale",
+            "link": "https://www.valeursactuelles.com/societe/drones-tactiques-la-flottille-41f-renforce-la-marine-nationale",
+            "publishedAt": "2026-12-12T16:30:19.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.valeursactuelles.com/assets/uploads/2026/12/939708160_2733774450388831_6197330534814345375_n.jpeg",
+          "credit": "Valeurs actuelles",
+          "link": "https://www.valeursactuelles.com/societe/caesar-mark-ii-les-secrets-industriels-et-militaires-du-futur-de-larmee-de-terre"
+        },
+        "i18n": {
+          "en": {
+            "title": "Modernization of defense equipment for the French armed forces",
+            "context": "The French armed forces are revising their artillery equipment and surveillance capabilities to adapt their gear to new conflicts.",
+            "summary": "The Army is preparing the entry into service of the CAESAR Mark-II artillery truck, featuring new operational performance. Additionally, the French Navy has formalized the creation of a flotilla dedicated to the deployment of maritime tactical drones. These announcements are part of the effort to modernize the armed forces.",
+            "plain": "IN SHORT: The French armed forces are strengthening their equipment with new cannons and a specialized maritime drone unit.",
+            "stakes": [
+              "How is the French defense industry meeting the army's needs?",
+              "What role do drones and artillery play in contemporary military strategies?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Modernización de los equipos de defensa de los ejércitos franceses",
+            "context": "Las fuerzas armadas francesas revisan sus materiales de artillería y sus capacidades de vigilancia para adaptar sus equipos a los nuevos conflictos.",
+            "summary": "El Ejército de Tierra prepara la puesta en servicio del camión de artillería CAESAR Mark-II, dotado de nuevas prestaciones operativas. Por otra parte, la Armada nacional ha oficializado la creación de una flotilla dedicada al despliegue de drones tácticos marítimos. Estos anuncios se enmarcan en el esfuerzo de modernización de los ejércitos.",
+            "plain": "EN CLARO: Los ejércitos franceses refuerzan sus materiales con nuevos cañones y una unidad especializada en drones marítimos.",
+            "stakes": [
+              "¿Cómo responde la industria de defensa francesa a las necesidades del ejército?",
+              "¿Qué papel desempeñan los drones y la artillería en las estrategias militares contemporáneas?"
+            ],
+            "chart": null
+          }
+        }
+      }
+    ],
+    "monde": [
+      {
+        "id": "s455b6b4e72",
+        "topic": "international",
+        "title": "Explosions meurtrières dans une usine d'explosifs près de Belgrade en Serbie",
+        "context": "La Serbie abrite une industrie d'armement majeure dans la région des Balkans. Ses usines produisent des munitions et des explosifs destinés à la fois à l'armée nationale et à l'exportation.",
+        "summary": "Une série de violentes explosions s'est produite dans une usine d'explosifs militaires à Barič, à proximité de la capitale serbe. La tragédie a provoqué la mort d'au moins 11 personnes et fait entre 1 600 et 1 800 blessés. Des déflagrations successives ont causé d'importants dégâts matériels dans les habitations alentour. Les autorités ont décrété trois jours de deuil national et procédé à des évacuations d'urgence. Les causes exactes restent indéterminées et les enquêteurs n'excluent pas la piste d'un sabotage.",
+        "plain": "EN CLAIR : Une usine de munitions près de la capitale serbe a été détruite par une série d'explosions, faisant au moins 11 morts et des centaines de blessés. Cet incident frappe de plein fouet l'industrie de défense du pays alors que des recherches sont en cours pour déterminer l'origine du drame.",
+        "chart": null,
+        "stakes": [
+          "Quelles sont les causes des explosions et l'hypothèse d'un sabotage sera-t-elle confirmée ?",
+          "Quel sera l'impact de cet accident sur l'industrie serbe de l'armement et ses exportations ?",
+          "Comment les autorités vont-elles gérer la prise en charge des blessés et les dégâts matériels ?"
+        ],
+        "sources": [
+          {
+            "name": "La Croix",
+            "title": "Serbie : la solidarité s’organise après des explosions au très lourd bilan",
+            "link": "https://www.la-croix.com/international/serbie-des-morts-et-700-blesses-apres-une-deflagration-dans-une-usine-d-explosifs-20261212",
+            "publishedAt": "2026-12-12T16:03:46.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+            "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-12T21:08:28.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Deutsche Welle",
+            "title": "Serbia: Is the Balkans' arms powerhouse in trouble?",
+            "link": "https://www.dw.com/en/serbia-is-the-balkans-arms-powerhouse-in-trouble/a-80210125?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-12T19:03:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+            "link": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
+            "publishedAt": "2026-12-12T19:41:30.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Blast at explosives factory in Serbia kills at least 11, injures more than 1,700",
+            "link": "https://www.washingtonpost.com/world/2026/12/12/blast-explosives-factory-serbia-kills-11-injures-1600/",
+            "publishedAt": "2026-12-12T22:16:07.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Massive factory blasts kill at least 11, injure more than 1,700 as officials refuse to rule out 'sabotage'",
+            "link": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage",
+            "publishedAt": "2026-12-12T14:52:57.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "Deadly Serbian arms factory blast hits a country with no government",
+            "link": "https://www.politico.eu/article/serbia-prva-iskra-factory-explosion-country-no-government/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-12T17:25:48.000Z",
+            "lang": "en",
+            "country": "BE"
+          },
+          {
+            "name": "El País",
+            "title": "Más de 1.600 heridos y al menos 11 muertos por varias explosiones en una fábrica de munición en Serbia",
+            "link": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
+            "publishedAt": "2026-12-12T20:33:40.000Z",
+            "lang": "es",
+            "country": "ES"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/12/2612104-une-explosion-dans-une-usine-d-explosifs-pres-de-b.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/serbie-des-morts-et-700-blesses-apres-une-deflagration-dans-une-usine-d-explosifs-20261212"
+        },
+        "i18n": {
+          "en": {
+            "title": "Deadly explosions at an explosives factory near Belgrade, Serbia",
+            "context": "Serbia is home to a major arms industry in the Balkans region. Its factories produce ammunition and explosives intended for both the national army and export.",
+            "summary": "A series of violent explosions occurred at a military explosives factory in Barič, near the Serbian capital. The tragedy resulted in the death of at least 11 people and left between 1,600 and 1,800 injured. Successive blasts caused significant property damage to surrounding homes. The authorities declared three days of national mourning and carried out emergency evacuations. The exact causes remain undetermined, and investigators are not ruling out the possibility of sabotage.",
+            "plain": "IN SHORT: A munitions factory near the Serbian capital was destroyed by a series of explosions, leaving at least 11 dead and hundreds injured. This incident strikes a heavy blow to the country's defense industry as investigations are underway to determine the origin of the tragedy.",
+            "stakes": [
+              "What are the causes of the explosions, and will the sabotage hypothesis be confirmed?",
+              "What will be the impact of this accident on the Serbian arms industry and its exports?",
+              "How will the authorities manage the care of the injured and the property damage?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Explosiones mortales en una fábrica de explosivos cerca de Belgrado, en Serbia",
+            "context": "Serbia alberga una importante industria armamentística en la región de los Balcanes. Sus fábricas producen municiones y explosivos destinados tanto al ejército nacional como a la exportación.",
+            "summary": "Una serie de violentas explosiones se produjo en una fábrica de explosivos militares en Barič, cerca de la capital serbia. La tragedia provocó la muerte de al menos 11 personas y dejó entre 1.600 y 1.800 heridos. Las sucesivas deflagraciones causaron importantes daños materiales en las viviendas de los alrededores. Las autoridades decretaron tres días de luto nacional y procedieron a evacuaciones de urgencia. Las causas exactas siguen sin determinarse y los investigadores no descartan la pista de un sabotaje.",
+            "plain": "EN CLARO: Una fábrica de municiones cerca de la capital serbia fue destruida por una serie de explosiones, causando al menos 11 muertos y cientos de heridos. Este incidente golpea de lleno a la industria de defensa del país mientras continúan las investigaciones para determinar el origen del drama.",
+            "stakes": [
+              "¿Cuáles son las causas de las explosiones y se confirmará la hipótesis de un sabotaje?",
+              "¿Cuál será el impacto de este accidente en la industria serbia de armamento y sus exportaciones?",
+              "¿Cómo gestionarán las autoridades la atención a los heridos y los daños materiales?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s84cb485754",
+        "topic": "politique",
+        "title": "Démission du gouvernement belge après l'échec des négociations budgétaires",
+        "context": "En Belgique, la formation et le maintien des coalitions gouvernementales reposent sur des équilibres politiques complexes entre plusieurs partis. La gestion des finances publiques constitue régulièrement un point de tension au sein de l'exécutif.",
+        "summary": "Le Premier ministre belge Bart De Wever a présenté la démission de son gouvernement au roi Philippe, qui l'a acceptée. Cette décision fait suite à l'échec de plusieurs mois de discussions sur le budget national au sein de la coalition au pouvoir. Le chef du gouvernement sortant s'était fixé l'échéance de la fin d'année pour sortir du blocage politique. Face à l'absence d'accord, le souverain a chargé l'équipe sortante de gérer les affaires courantes. Le pays se trouve à présent plongé dans une nouvelle période d'incertitude institutionnelle.",
+        "plain": "EN CLAIR : Le Premier ministre de la Belgique a démissionné parce que les partis de sa coalition n'ont pas réussi à s'entendre sur le budget. Le pays est désormais dirigé par un gouvernement intérimaire le temps de trouver une issue politique.",
+        "chart": null,
+        "stakes": [
+          "Comment la Belgique va-t-elle sortir de l'impasse budgétaire sans majorité ?",
+          "Une nouvelle coalition pourra-t-elle être formée sans organiser d'élections anticipées ?",
+          "Quelles seront les répercussions de cette crise sur la stabilité économique du pays ?"
+        ],
+        "sources": [
+          {
+            "name": "La Croix",
+            "title": "Chute du gouvernement belge, faute d’accord sur le budget",
+            "link": "https://www.la-croix.com/international/chute-du-gouvernement-belge-faute-d-accord-sur-le-budget-20261212",
+            "publishedAt": "2026-12-12T15:35:48.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Express",
+            "title": "Belgique : le gouvernement de Bart De Wever tombe sur fond de blocage budgétaire",
+            "link": "https://www.lexpress.fr/monde/europe/belgique-le-gouvernement-de-bart-de-wever-tombe-sur-fond-de-blocage-budgetaire-WD5OYRFLAZHZTC5UD7FRBTGXQI/",
+            "publishedAt": "2026-12-12T15:53:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Belgique : le premier ministre conservateur Bart de Wever démissionne, le gouvernement chute faute d’accord sur le budget",
+            "link": "https://www.humanite.fr/politique/belgique/belgique-le-premier-ministre-conservateur-bart-de-weverle-demissionne-le-gouvernement-conservateur-chute-faute-daccord-sur-le-budget",
+            "publishedAt": "2026-12-12T15:34:16.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Belgium's prime minister resigns after failed budget negotiations",
+            "link": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-12T19:03:04.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Belgian Prime Minister Resigns as Budget Woes Topple Government",
+            "link": "https://www.nytimes.com/2026/12/12/world/europe/belgium-prime-minister-bart-de-dewever-resigns.html",
+            "publishedAt": "2026-12-12T17:38:53.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "Belgian PM De Wever resigns as budget stalemate fractures coalition",
+            "link": "https://www.politico.eu/article/belgium-prime-minister-bart-de-wever-government-resignation-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-12T11:32:43.000Z",
+            "lang": "en",
+            "country": "BE"
+          },
+          {
+            "name": "Euronews",
+            "title": "Belgique : le Premier ministre Bart De Wever démissionne sur fond de crise budgétaire",
+            "link": "https://fr.euronews.com/2026/12/12/belgique-le-premier-ministre-bart-de-wever-demissionne-sur-fond-de-crise-budgetaire",
+            "publishedAt": "2026-12-12T15:08:37.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/12/2612284-le-premier-ministre-belge-bart-de-wever-a-demissio.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/chute-du-gouvernement-belge-faute-d-accord-sur-le-budget-20261212"
+        },
+        "i18n": {
+          "en": {
+            "title": "Belgian government resigns after budgetary negotiations fail",
+            "context": "In Belgium, the formation and maintenance of government coalitions rely on complex political balances between several parties. The management of public finances is regularly a point of tension within the executive.",
+            "summary": "Belgian Prime Minister Bart De Wever submitted his government's resignation to King Philippe, who accepted it. This decision follows the failure of several months of discussions on the national budget within the ruling coalition. The outgoing head of government had set a year-end deadline to break the political deadlock. Faced with the lack of agreement, the sovereign tasked the outgoing team with handling current affairs. The country is now plunged into a new period of institutional uncertainty.",
+            "plain": "IN SHORT: The Prime Minister of Belgium resigned because the parties in his coalition failed to agree on the budget. The country is now led by an interim government while a political solution is found.",
+            "stakes": [
+              "How will Belgium get out of the budgetary deadlock without a majority?",
+              "Can a new coalition be formed without holding early elections?",
+              "What will be the repercussions of this crisis on the country's economic stability?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Dimisión del gobierno belga tras el fracaso de las negociaciones presupuestarias",
+            "context": "En Bélgica, la formación y el mantenimiento de coaliciones gubernamentales se basan en equilibrios políticos complejos entre varios partidos. La gestión de las finanzas públicas constituye regularmente un punto de tensión en el seno del ejecutivo.",
+            "summary": "El primer ministro belga, Bart De Wever, presentó la dimisión de su gobierno al rey Felipe, quien la aceptó. Esta decisión se produce tras el fracaso de varios meses de discusiones sobre el presupuesto nacional en el seno de la coalición en el poder. El jefe de gobierno saliente se había fijado el plazo de finales de año para salir del bloqueo político. Ante la ausencia de acuerdo, el soberano encargó al equipo saliente la gestión de los asuntos corrientes. El país se encuentra ahora sumido en un nuevo periodo de incertidumbre institucional.",
+            "plain": "EN CLARO: El primer ministro de Bélgica dimitió porque los partidos de su coalición no lograron ponerse de acuerdo sobre el presupuesto. El país está dirigido ahora por un gobierno interino mientras se encuentra una salida política.",
+            "stakes": [
+              "¿Cómo saldrá Bélgica del callejón sin salida presupuestario sin una mayoría?",
+              "¿Se podrá formar una nueva coalición sin convocar elecciones anticipadas?",
+              "¿Cuáles serán las repercusiones de esta crisis en la estabilidad económica del país?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sc4c7832d13",
+        "topic": "international",
+        "title": "Escalade militaire en Ukraine sur fond d'échanges diplomatiques tendus",
+        "context": "Le conflit entre la Russie et l'Ukraine se poursuit simultanément sur le front militaire et sur le terrain diplomatique international. Les alliés de Kiev cherchent à définir la posture à adopter face aux offensives russes.",
+        "summary": "Les combats et les bombardements se sont intensifiés en Ukraine, touchant notamment des transports publics à Zaporijia et provoquant des attaques ciblées à Kiev. Parallèlement, des échanges tendus ont eu lieu entre Donald Trump et Volodymyr Zelenskyy, le président américain incitant son homologue ukrainien à se rendre à Moscou pour négocier. Sur le plan diplomatique, la Russie s'est dite ouverte à une brève trêve pour les fêtes de fin d'année. Cette initiative de trêve temporaire est également soutenue par l'Union européenne.",
+        "plain": "EN CLAIR : Les attaques meurtrières se poursuivent en Ukraine tandis que les pressions diplomatiques s'accroissent pour inciter les parties à négocier. Une brève trêve pour les fêtes de fin d'année est actuellement évoquée.",
+        "chart": null,
+        "stakes": [
+          "Une trêve temporaire pour les fêtes peut-elle ouvrir la voie à des négociations plus larges ?",
+          "Comment vont évoluer les relations entre le gouvernement ukrainien et l'administration américaine ?",
+          "Quelles sont les répercussions des récentes frappes sur la sécurité des populations civiles ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "Guerre en Ukraine : la Russie accepte un cessez-le-feu de courte durée pour les fêtes",
+            "link": "https://www.humanite.fr/monde/guerre-en-ukraine/guerre-en-ukraine-la-russie-accepte-un-cessez-le-feu-de-courte-duree-pour-les-fetes",
+            "publishedAt": "2026-12-12T11:12:36.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+            "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-11T22:21:56.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Trump raises voice at Zelenskyy and urges trip to Moscow in tense phone call, FT reports",
+            "link": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia",
+            "publishedAt": "2026-12-12T20:15:54.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Zelensky addresses relationship with Trump amid tensions over war with Russia",
+            "link": "https://www.washingtonpost.com/world/2026/12/12/zelensky-addresses-relationship-with-trump-amid-russia-war-tensions/",
+            "publishedAt": "2026-12-12T23:15:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Car bomb kills Ukrainian military officers in Kyiv",
+            "link": "https://www.washingtonpost.com/world/2026/12/12/car-bomb-kills-ukrainian-military-officers-kyiv/",
+            "publishedAt": "2026-12-12T18:31:04.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
+            "link": "https://www.foxnews.com/world/zelenskyy-invites-trump-war-torn-ukraine-phone-call-see-hear-himself",
+            "publishedAt": "2026-12-12T00:23:59.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "Trump tells Zelensky to go to Russia and ‘get the deal done’ with Putin",
+            "link": "https://www.scmp.com/news/world/united-states-canada/article/3377857/trump-tells-zelensky-go-russia-and-get-deal-done-putin",
+            "publishedAt": "2026-12-13T01:21:56.000Z",
+            "lang": "en",
+            "country": "HK"
+          },
+          {
+            "name": "Euronews",
+            "title": "Russie-Ukraine : l'UE soutient la perspective de deux courtes trêves pour Noël et le Nouvel An",
+            "link": "https://fr.euronews.com/2026/12/12/russie-ukraine-lue-soutient-la-perspective-de-deux-courtes-treves-pour-noel-et-le-nouvel-a",
+            "publishedAt": "2026-12-12T14:44:47.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/REA12078002_pr-edited.jpg?w=799",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/monde/guerre-en-ukraine/guerre-en-ukraine-la-russie-accepte-un-cessez-le-feu-de-courte-duree-pour-les-fetes"
+        },
+        "i18n": {
+          "en": {
+            "title": "Military escalation in Ukraine against a backdrop of tense diplomatic exchanges",
+            "context": "The conflict between Russia and Ukraine continues simultaneously on the military front and the international diplomatic terrain. Kyiv's allies are seeking to define the stance to adopt in the face of Russian offensives.",
+            "summary": "Fighting and bombardments intensified in Ukraine, notably hitting public transport in Zaporizhzhia and causing targeted attacks in Kyiv. Simultaneously, tense exchanges took place between Donald Trump and Volodymyr Zelenskyy, with the US president urging his Ukrainian counterpart to go to Moscow to negotiate. On the diplomatic front, Russia stated it was open to a brief truce for the year-end holidays. This temporary truce initiative is also supported by the European Union.",
+            "plain": "IN SHORT: Deadly attacks continue in Ukraine while diplomatic pressure increases to urge the parties to negotiate. A brief truce for the year-end holidays is currently being discussed.",
+            "stakes": [
+              "Can a temporary truce for the holidays pave the way for broader negotiations?",
+              "How will relations between the Ukrainian government and the US administration evolve?",
+              "What are the repercussions of the recent strikes on the safety of civilian populations?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Escalada militar en Ucrania en un contexto de tensos intercambios diplomáticos",
+            "context": "El conflicto entre Rusia y Ucrania continúa simultáneamente en el frente militar y en el terreno diplomático internacional. Los aliados de Kiev buscan definir la postura que deben adoptar ante las ofensivas rusas.",
+            "summary": "Los combates y bombardeos se intensificaron en Ucrania, afectando especialmente al transporte público en Zaporiyia y provocando ataques selectivos en Kiev. Paralelamente, se produjeron tensos intercambios entre Donald Trump y Volodímir Zelenski, instando el presidente estadounidense a su homólogo ucraniano a viajar a Moscú para negociar. En el plano diplomático, Rusia se declaró abierta a una breve tregua para las fiestas de fin de año. Esta iniciativa de tregua temporal también cuenta con el respaldo de la Unión Europea.",
+            "plain": "EN CLARO: Los ataques mortales continúan en Ucrania mientras aumenta la presión diplomática para incitar a las partes a negociar. Actualmente se baraja una breve tregua para las fiestas de fin de año.",
+            "stakes": [
+              "¿Puede una tregua temporal por las fiestas abrir el camino a negociaciones más amplias?",
+              "¿Cómo evolucionarán las relaciones entre el gobierno ucraniano y la administración estadounidense?",
+              "¿Cuáles son las repercusiones de los recientes ataques en la seguridad de las poblaciones civiles?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "se1520b2a75",
+        "topic": "politique",
+        "title": "Investiture du Premier ministre Gadi Eisenkot et manifestations en Israël",
+        "context": "Après le départ de Benjamin Netanyahu de la tête du gouvernement israélien, le paysage politique intérieur connaît une réorganisation majeure. Les orientations de la nouvelle coalition suscitent de vive réactions au sein de la population.",
+        "summary": "Le nouveau Premier ministre israélien Gadi Eisenkot a pris ses fonctions et commencé à réorganiser l'appareil diplomatique, en désignant notamment un nouvel ambassadeur aux États-Unis. En réaction à cette prise de pouvoir, des rassemblements rivaux ont réuni des milliers de personnes à Tel-Aviv. D'un côté, des manifestants sont venus exprimer leur soutien à la nouvelle équipe dirigeante. De l'autre, des partisans de Benjamin Netanyahu et des mouvements ultraorthodoxes se sont mobilisés pour dénoncer l'exécutif entrant.",
+        "plain": "EN CLAIR : Gadi Eisenkot est devenu le nouveau Premier ministre d'Israël et remanie la diplomatie du pays. La population s'est rassemblée dans la rue, partagée entre partisans du nouveau gouvernement et fidèles du dirigeant sortant.",
+        "chart": null,
+        "stakes": [
+          "Le nouveau gouvernement israélien parviendra-t-il à maintenir sa stabilité face aux oppositions ?",
+          "Comment va évoluer la relation stratégique et diplomatique entre Israël et les États-Unis ?",
+          "Quels changements seront apportés à la gestion des alliances et de la sécurité régionale ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "En Israël, un parti ultraorthodoxe reproche à Yaïr Lapid, ministre des affaires étrangères, d’avoir travaillé pendant le shabbat",
+            "link": "https://www.lemonde.fr/international/article/2026/12/12/en-israel-un-parti-ultraorthodoxe-reproche-a-yair-lapid-ministre-des-affaires-etrangeres-d-avoir-travaille-pendant-le-shabbat_6821206_3210.html",
+            "publishedAt": "2026-12-12T21:51:20.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Tagesschau",
+            "title": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
+            "link": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
+            "publishedAt": "2026-12-13T00:47:44.000Z",
+            "lang": "de",
+            "country": "DE"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Israelis take to streets after election of Eisenkot in support and protest",
+            "link": "https://www.washingtonpost.com/world/2026/12/12/israelis-take-streets-after-election-eisenkot-support-protest/",
+            "publishedAt": "2026-12-12T21:00:01.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
+            "link": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
+            "publishedAt": "2026-12-12T23:47:36.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Inside Israel’s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances",
+            "link": "https://www.foxnews.com/world/inside-israels-diplomatic-reset-eisenkot-government-looks-rebuild-us-ties-reshape-middle-east-alliances",
+            "publishedAt": "2026-12-12T15:00:33.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Israelis hold rival rallies for and against Eisenkot’s new government",
+            "link": "https://www.aljazeera.com/news/2026/12/13/israelis-hold-rival-rallies-for-and-against-eisenkots-new-government?traffic_source=rss",
+            "publishedAt": "2026-12-13T00:28:53.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Ben-Gvir sprayed with sewage water during anti-Eisenkot protest",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/ben-gvir-sprayed-with-sewage-water-during-anti-eisenkot-protest?traffic_source=rss",
+            "publishedAt": "2026-12-12T23:06:57.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Thousands join Tel Aviv rallies for and against new Israeli government",
+            "link": "https://www.straitstimes.com/world/middle-east/thousands-join-tel-aviv-rallies-for-and-against-new-israeli-government",
+            "publishedAt": "2026-12-12T23:40:00.000Z",
+            "lang": "en",
+            "country": "SG"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2022/06/20/392/0/3500/1750/644/322/60/0/73b7e7b_fw1-israel-politics-0515-11.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/12/en-israel-un-parti-ultraorthodoxe-reproche-a-yair-lapid-ministre-des-affaires-etrangeres-d-avoir-travaille-pendant-le-shabbat_6821206_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Inauguration of Prime Minister Gadi Eisenkot and protests in Israel",
+            "context": "Following Benjamin Netanyahu's departure from the head of the Israeli government, the domestic political landscape is undergoing major reorganization. The new coalition's orientations are sparking strong reactions among the population.",
+            "summary": "New Israeli Prime Minister Gadi Eisenkot took office and began reorganizing the diplomatic apparatus, notably appointing a new ambassador to the United States. In reaction to this takeover, rival gatherings brought together thousands of people in Tel Aviv. On one hand, demonstrators came to express their support for the new leadership team. On the other, supporters of Benjamin Netanyahu and ultra-Orthodox movements mobilized to denounce the incoming executive.",
+            "plain": "IN SHORT: Gadi Eisenkot has become Israel's new Prime Minister and is reshuffling the country's diplomacy. The population gathered in the streets, divided between supporters of the new government and loyalists of the outgoing leader.",
+            "stakes": [
+              "Will the new Israeli government manage to maintain stability in the face of opposition?",
+              "How will the strategic and diplomatic relationship between Israel and the United States evolve?",
+              "What changes will be made to the management of alliances and regional security?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Investidura del primer ministro Gadi Eisenkot y manifestaciones en Israel",
+            "context": "Tras la salida de Benjamín Netanyahu de la cabeza del gobierno israelí, el panorama político interno experimenta una reorganización importante. Las orientaciones de la nueva coalición suscitan vivas reacciones en el seno de la población.",
+            "summary": "El nuevo primer ministro israelí, Gadi Eisenkot, asumió el cargo y comenzó a reorganizar el aparato diplomático, designando en particular a un nuevo embajador en Estados Unidos. Como reacción a esta toma de posesión, concentraciones rivales reunieron a miles de personas en Tel Aviv. Por un lado, los manifestantes acudieron a expresar su apoyo al nuevo equipo dirigente. Por otro, los partidarios de Benjamín Netanyahu y los movimientos ultraortodoxos se movilizaron para denunciar al ejecutivo entrante.",
+            "plain": "EN CLARO: Gadi Eisenkot se convirtió en el nuevo primer ministro de Israel y remodela la diplomacia del país. La población se congregó en la calle, dividida entre partidarios del nuevo gobierno y fieles del dirigente saliente.",
+            "stakes": [
+              "¿Logrará el nuevo gobierno israelí mantener su estabilidad frente a las oposiciones?",
+              "¿Cómo evolucionará la relación estratégica y diplomática entre Israel y Estados Unidos?",
+              "¿Qué cambios se introducirán en la gestión de las alianzas y de la seguridad regional?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s2b43e9742d",
+        "topic": "politique",
+        "title": "Carles Puigdemont rentre en Espagne après neuf années d'exil",
+        "context": "En 2017, l'organisation d'un référendum d'indépendance déclaré illégal par la justice espagnole avait provoqué une crise politique majeure. Plusieurs dirigeants séparatistes catalans avaient alors quitté l'Espagne pour échapper aux poursuites.",
+        "summary": "L'ancien président régional catalan Carles Puigdemont est revenu à Barcelone après neuf ans passés en Belgique. Dès son retour, le dirigeant indépendantiste a affirmé sa volonté de relancer le mouvement pour la sécession de la Catalogne. Les observateurs et les médias soulignent toutefois que le paysage politique local a profondément changé depuis son départ. Le soutien à la cause indépendantiste a régressé et le gouvernement régional est désormais dirigé par des formations politiques différentes.",
+        "plain": "EN CLAIR : La figure de l'indépendantisme catalan Carles Puigdemont est revenue en Espagne après des années d'exil. Il souhaite redynamiser le mouvement séparatiste, bien que le contexte politique local ait beaucoup évolué.",
+        "chart": null,
+        "stakes": [
+          "Le retour de Carles Puigdemont peut-il remobiliser les électeurs indépendantistes en Catalogne ?",
+          "Quelle sera la position de la justice espagnole face à la présence de l'ancien dirigeant ?",
+          "Comment ce retour influence-t-il les équilibres politiques entre Barcelone et Madrid ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "Dans les coulisses du retour de Carles Puigdemont dans une Catalogne qui a changé sans lui",
+            "link": "https://www.lefigaro.fr/international/dans-les-coulisses-du-retour-de-carles-puigdemont-dans-une-catalogne-qui-a-change-sans-lui-20261212",
+            "publishedAt": "2026-12-12T19:19:54.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Express",
+            "title": "Espagne : de retour d'exil, Carles Puigdemont promet de relancer le mouvement indépendantiste catalan",
+            "link": "https://www.lexpress.fr/monde/europe/espagne-de-retour-dexil-carles-puigdemont-promet-de-relancer-le-mouvement-independantiste-catalan-IATB24MWSBG3BPIVHLXBEME2PY/",
+            "publishedAt": "2026-12-12T15:46:14.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Ex-Catalan president renews independence call after returning to Spain from exile",
+            "link": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-12T13:56:31.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Deutsche Welle",
+            "title": "Catalan separatist Puigdemont lands in Spain as power shifts in Madrid",
+            "link": "https://www.dw.com/en/catalan-separatist-puigdemont-lands-in-spain-as-power-shifts-in-madrid/a-80207334?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-12T09:13:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "NPR",
+            "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+            "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+            "publishedAt": "2026-12-12T14:05:15.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "El País",
+            "title": "Puigdemont, en otra Cataluña",
+            "link": "https://elpais.com/opinion/2026-12-13/puigdemont-en-otra-cataluna.html",
+            "publishedAt": "2026-12-12T19:30:37.000Z",
+            "lang": "es",
+            "country": "ES"
+          },
+          {
+            "name": "Euronews",
+            "title": "Carles Puigdemont ovationné au Parlement catalan pour son retour après neuf ans d'exil",
+            "link": "https://fr.euronews.com/video/2026/12/12/catalogne-ovation-debout-pour-puigdemont-de-retour-au-parlement-catalan",
+            "publishedAt": "2026-12-12T14:59:21.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "De retour en Catalogne, l’indépendantiste Carles Puigdemont est confronté à un avenir sombre",
+            "link": "https://www.lemonde.fr/international/article/2026/12/12/de-retour-en-catalogne-l-independantiste-carles-puigdemont-est-confronte-a-un-avenir-sombre_6821200_3210.html",
+            "publishedAt": "2026-12-12T18:33:32.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/12/fa7095b9ea760c3308f920fc54d8d53c5851ea0aed6846b815dbdbb7d0cb097a.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/international/dans-les-coulisses-du-retour-de-carles-puigdemont-dans-une-catalogne-qui-a-change-sans-lui-20261212"
+        },
+        "i18n": {
+          "en": {
+            "title": "Carles Puigdemont returns to Spain after nine years of exile",
+            "context": "In 2017, the organization of an independence referendum declared illegal by the Spanish judiciary caused a major political crisis. Several Catalan separatist leaders then left Spain to escape prosecution.",
+            "summary": "Former Catalan regional president Carles Puigdemont returned to Barcelona after spending nine years in Belgium. Upon his return, the pro-independence leader affirmed his desire to relaunch the movement for Catalonia's secession. Observers and the media nevertheless emphasize that the local political landscape has changed profoundly since his departure. Support for the independence cause has declined and the regional government is now led by different political formations.",
+            "plain": "IN SHORT: Catalan independence figure Carles Puigdemont has returned to Spain after years of exile. He wishes to revitalize the separatist movement, although the local political context has evolved greatly.",
+            "stakes": [
+              "Can Carles Puigdemont's return remobilize pro-independence voters in Catalonia?",
+              "What will be the stance of the Spanish judiciary regarding the former leader's presence?",
+              "How does this return influence the political balances between Barcelona and Madrid?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Carles Puigdemont regresa a España tras nueve años de exilio",
+            "context": "En 2017, la organización de un referéndum de independencia declarado ilegal por la justicia española había provocado una crisis política mayor. Varios dirigentes separatistas catalanes abandonaron entonces España para eludir la acción de la justicia.",
+            "summary": "El expresidente regional catalán Carles Puigdemont regresó a Barcelona tras pasar nueve años en Bélgica. A su regreso, el dirigente independentista afirmó su voluntad de relanzar el movimiento por la secesión de Cataluña. Sin embargo, los observadores y los medios de comunicación subrayan que el panorama político local ha cambiado profundamente desde su marcha. El apoyo a la causa independentista ha disminuido y el gobierno regional está dirigido actualmente por formaciones políticas diferentes.",
+            "plain": "EN CLARO: La figura del independentismo catalán Carles Puigdemont regresó a España tras años de exilio. Desea dinamizar de nuevo el movimiento separatista, aunque el contexto político local ha evolucionado mucho.",
+            "stakes": [
+              "¿Puede el regreso de Carles Puigdemont removilizar a los votantes independentistas en Cataluña?",
+              "¿Cuál será la postura de la justicia española ante la presencia del exdirigente?",
+              "¿Cómo influye este regreso en los equilibrios políticos entre Barcelona y Madrid?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sd4774922ef",
+        "topic": "economie",
+        "title": "Le Canada et l'Inde concluent un accord de libre-échange d'ampleur",
+        "context": "Les relations diplomatiques entre Ottawa et New Delhi s'étaient détériorées en 2023 à la suite de différends liés à la sécurité et à des incidents visant des séparatistes sikhs en territoire canadien.",
+        "summary": "Le Premier ministre canadien Mark Carney et le Premier ministre indien Narendra Modi ont annoncé la conclusion des négociations d'un accord de partenariat économique. Le texte prévoit d'abaisser ou d'éliminer les droits de douane sur 95 % du commerce mutuel afin de doubler le volume des échanges. Cette signature vise également à apaiser les tensions politiques et à relancer la coopération bilatérale. Les deux dirigeants ont affirmé leur intention de renforcer leurs liens énergétiques et commerciaux.",
+        "plain": "EN CLAIR : Le Canada et l'Inde ont conclu un grand accord commercial pour supprimer la plupart des taxes douanières entre eux. Cette décision marque une reprise officielle de leurs relations après des mois de brouille diplomatique.",
+        "chart": null,
+        "stakes": [
+          "L'accord commercial permettra-t-il d'atteindre l'objectif de doublement des échanges bilatéraux ?",
+          "Ce rapprochement économique permettra-t-il d'apaiser durablement les tensions politiques ?",
+          "Quels secteurs industriels et agricoles bénéficieront le plus de l'ouverture des marchés ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
+            "link": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
+            "publishedAt": "2026-12-12T23:12:42.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Deutsche Welle",
+            "title": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+            "link": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-12T14:06:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Canada and India Reach Sweeping Trade Deal",
+            "link": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
+            "publishedAt": "2026-12-12T23:22:38.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Modi says India, Canada to work together against terrorism; backs Ottawa's Indo-Pacific role",
+            "link": "https://www.thehindu.com/news/national/modi-says-india-canada-to-work-together-against-terrorism-backs-ottawas-indo-pacific-role/article71809019.ece",
+            "publishedAt": "2026-12-13T01:16:12.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Hindu",
+            "title": "It is a done deal: Goyal on conclusion of India-Canada trade pact",
+            "link": "https://www.thehindu.com/news/national/it-is-a-done-deal-goyal-on-conclusion-of-india-canada-trade-pact/article71809864.ece",
+            "publishedAt": "2026-12-13T00:33:27.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Hindu",
+            "title": "India, Canada seal mega trade pact following Modi-Carney talks",
+            "link": "https://www.thehindu.com/news/national/pm-modi-carney-hold-high-stakes-talks-in-canada-all-eyes-on-trade-deal/article71809003.ece",
+            "publishedAt": "2026-12-12T23:22:45.000Z",
+            "lang": "en",
+            "country": "IN"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/12/401/0/6500/3250/644/322/60/0/a944bc2_ftp-1-bcbvoyt9b5fr-2026-12-12t225839z-706800766-rc2l6pai9hpc-rtrmadp-3-canada-india.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Canada and India conclude a major free trade agreement",
+            "context": "Diplomatic relations between Ottawa and New Delhi deteriorated in 2023 following security disputes and incidents targeting Sikh separatists on Canadian territory.",
+            "summary": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi announced the conclusion of negotiations for an economic partnership agreement. The text provides for lowering or eliminating customs duties on 95% of mutual trade in order to double trade volume. This signature also aims to ease political tensions and revive bilateral cooperation. Both leaders affirmed their intention to strengthen their energy and commercial ties.",
+            "plain": "IN SHORT: Canada and India have concluded a major trade agreement to eliminate most customs duties between them. This decision marks an official resumption of their relations after months of diplomatic rift.",
+            "stakes": [
+              "Will the trade agreement achieve the goal of doubling bilateral trade?",
+              "Will this economic rapprochement sustainably ease political tensions?",
+              "Which industrial and agricultural sectors will benefit the most from market opening?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Canadá y la India concluyen un importante acuerdo de libre comercio",
+            "context": "Las relaciones diplomáticas entre Ottawa y Nueva Delhi se habían deteriorado en 2023 a raíz de disputas relacionadas con la seguridad y de incidentes dirigidos contra separatistas sijs en territorio canadiense.",
+            "summary": "El primer ministro canadiense, Mark Carney, y el primer ministro indio, Narendra Modi, anunciaron la conclusión de las negociaciones de un acuerdo de asociación económica. El texto prevé reducir o eliminar los aranceles aduaneros sobre el 95 % del comercio mutuo con el fin de duplicar el volumen de los intercambios. Esta firma también pretende calmar las tensiones políticas y relanzar la cooperación bilateral. Ambos dirigentes afirmaron su intención de reforzar sus vínculos energéticos y comerciales.",
+            "plain": "EN CLARO: Canadá y la India concluyeron un gran acuerdo comercial para suprimir la mayor parte de los aranceles aduaneros entre ambos. Esta decisión marca una reactivación oficial de sus relaciones tras meses de rifirrafe diplomático.",
+            "stakes": [
+              "¿Permitirá el acuerdo comercial alcanzar el objetivo de duplicar los intercambios bilaterales?",
+              "¿Permitirá este acercamiento económico calmar de forma duradera las tensiones políticas?",
+              "¿Qué sectores industriales y agrícolas se beneficiarán más de la apertura de los mercados?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "se8630b62fb",
+        "topic": "politique",
+        "title": "Manifestations massives en Allemagne contre les succès électoraux de l'AfD",
+        "context": "L'élection récente d'un membre du parti d'extrême droite Alternative pour l'Allemagne (AfD) à la tête d'un gouvernement régional a constitué un tournant politique inédit depuis la Seconde Guerre mondiale.",
+        "summary": "Des dizaines de milliers de personnes ont défilé dans plus de 40 villes allemandes pour protester contre l'AfD. Les rassemblements font suite à la prise de fonction d'un dirigeant régional de ce parti en Saxe-Anhalt. Les manifestants expriment leur vive inquiétude face aux propositions de la formation, axées sur la hausse des expulsions et la création de patrouilles citoyennes. Les cortèges ont également réclamé l'ouverture d'une procédure officielle visant à étudier l'interdiction du parti.",
+        "plain": "EN CLAIR : Des dizaines de milliers d'Allemands ont manifesté dans tout le pays contre l'extrême droite. L'arrivée d'un membre de l'AfD au pouvoir dans une région suscite une forte inquiétude chez les opposants.",
+        "chart": null,
+        "stakes": [
+          "La mobilisation citoyenne parviendra-t-elle à freiner la progression électorale de l'AfD ?",
+          "Une procédure d'interdiction de l'AfD est-elle réalisable sur le plan juridique et constitutionnel ?",
+          "Comment les partis traditionnels vont-ils adapter leur stratégie face à cette poussée politique ?"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "title": "Bei bundesweiten Kundgebungen setzen Zehntausende ein Zeichen gegen die AfD",
+            "link": "https://www.tagesschau.de/tagesthemen/video-1700316.html",
+            "publishedAt": "2026-12-12T21:03:54.000Z",
+            "lang": "de",
+            "country": "DE"
+          },
+          {
+            "name": "Tagesschau",
+            "title": "Bundesweite Proteste: Zehntausende fordern AfD-Prüfverfahren",
+            "link": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html",
+            "publishedAt": "2026-12-12T20:35:34.000Z",
+            "lang": "de",
+            "country": "DE"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Tens of thousands rally against far-right AfD across Germany",
+            "link": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss",
+            "publishedAt": "2026-12-12T22:55:58.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "Euronews",
+            "title": "En Allemagne, des manifestations dans plus de 40 villes contre l'AfD",
+            "link": "https://fr.euronews.com/2026/12/12/en-allemagne-des-manifestations-dans-plus-de-40-villes-contre-lafd",
+            "publishedAt": "2026-12-12T17:02:47.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Euronews",
+            "title": "Manifestations massives à Rome contre Meloni et à Berlin contre l’extrême droite allemande",
+            "link": "https://fr.euronews.com/video/2026/12/12/manifestations-massives-a-rome-et-berlin-contre-meloni-et-lextreme-droite-allemande",
+            "publishedAt": "2026-12-12T16:10:29.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "En Allemagne, des dizaines de milliers de personnes manifestent contre l’arrivée au pouvoir de l’AfD en Saxe-Anhalt",
+            "link": "https://www.lemonde.fr/international/article/2026/12/12/en-allemagne-des-dizaines-de-milliers-de-personnes-manifestent-contre-l-arrivee-au-pouvoir-de-l-afd-en-saxe-anhalt_6821195_3210.html",
+            "publishedAt": "2026-12-12T18:02:20.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://images.tagesschau.de/image/a98fbb6d-d941-4582-aaab-52350279c62c/AAABomwPPok/AAABnSSvrFg/16x9-big/sendungsbild-1842060.jpg?width=1920",
+          "credit": "Tagesschau",
+          "link": "https://www.tagesschau.de/tagesthemen/video-1700316.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Massive protests in Germany against AfD's electoral successes",
+            "context": "The recent election of a member of the far-right Alternative for Germany (AfD) party to lead a regional government constituted an unprecedented political turning point since the Second World War.",
+            "summary": "Tens of thousands of people marched in more than 40 German cities to protest against the AfD. The gatherings follow the taking of office of a regional leader of this party in Saxony-Anhalt. Demonstrators expressed deep concern over the formation's proposals, focused on increased deportations and the creation of citizen patrols. The processions also called for the opening of an official procedure aimed at studying the party's ban.",
+            "plain": "IN SHORT: Tens of thousands of Germans demonstrated across the country against the far right. The arrival of an AfD member in power in a region is causing deep concern among opponents.",
+            "stakes": [
+              "Will citizen mobilization manage to curb the AfD's electoral rise?",
+              "Is a procedure to ban the AfD feasible on a legal and constitutional level?",
+              "How will traditional parties adapt their strategy in the face of this political surge?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Manifestaciones masivas en Alemania contra los éxitos electorales de la AfD",
+            "context": "La reciente elección de un miembro del partido de extrema derecha Alternativa para Alemania (AfD) al frente de un gobierno regional constituyó un punto de inflexión político inédito desde la Segunda Guerra Mundial.",
+            "summary": "Decenas de miles de personas se manifestaron en más de 40 ciudades alemanas para protestar contra la AfD. Las concentraciones se producen tras la toma de posesión de un dirigente regional de este partido en Sajonia-Anhalt. Los manifestantes expresaron su viva preocupación ante las propuestas de la formación, centradas en el aumento de las expulsiones y la creación de patrullas ciudadanas. Los cortejos también reclamaron la apertura de un procedimiento oficial destinado a estudiar la ilegalización del partido.",
+            "plain": "EN CLARO: Decenas de miles de alemanes se manifestaron en todo el país contra la extrema derecha. La llegada de un miembro de la AfD al poder en una región suscita una gran preocupación entre los opositores.",
+            "stakes": [
+              "¿Logrará la movilización ciudadana frenar el avance electoral de la AfD?",
+              "¿Es viable un procedimiento de ilegalización de la AfD en el plano jurídico y constitucional?",
+              "¿Cómo adaptarán los partidos tradicionales su estrategia frente a este empuje político?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s19066ac437",
+        "topic": "justice",
+        "title": "Attentat meurtrier devant une mosquée à Milwaukee aux États-Unis",
+        "context": "Les attaques motivées par l'extrémisme idéologique et la haine religieuse font l'objet d'une surveillance renforcée de la part des forces de sécurité et des autorités fédérales américaines.",
+        "summary": "Un individu de 19 ans, portant un équipement marqué d'une croix gammée, a ouvert le feu devant une mosquée à Milwaukee, tuant un agent de sécurité. L'assaillant a retransmis son attaque en direct sur Internet avant d'être appréhendé par les forces de l'ordre. Le président américain a fermement condamné cet acte violent. De leur côté, les responsables de la communauté musulmane locale demandent que la fusillade soit officiellement traitée comme un acte terroriste.",
+        "plain": "EN CLAIR : Un jeune homme armé a tué un garde devant un centre religieux musulman au Wisconsin tout en diffusant la scène en direct sur Internet. La communauté demande une réaction ferme de la justice.",
+        "chart": null,
+        "stakes": [
+          "La justice fédérale qualifiera-t-elle officiellement cette fusillade d'acte de terrorisme ?",
+          "Quelles mesures de sécurité supplémentaires seront adoptées pour protéger les lieux de culte ?",
+          "Comment limiter la diffusion en ligne de vidéos d'attaques à caractère haineux ?"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "title": "Brother of security guard killed at Milwaukee mosque: ‘That was my baby’",
+            "link": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed",
+            "publishedAt": "2026-12-13T00:16:43.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Trump condemns Milwaukee mosque shooting",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_ig_thumb_trump-2-121226?traffic_source=rss",
+            "publishedAt": "2026-12-12T23:35:36.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Milwaukee Muslim leaders speak out after shooting: ‘Faiths are in danger’",
+            "link": "https://www.aljazeera.com/news/2026/12/12/milwaukee-muslim-leaders-speak-out-after-shooting-faiths-are-in-danger?traffic_source=rss",
+            "publishedAt": "2026-12-12T21:41:21.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Milwaukee mosque urges members not to give in to fear as it opens doors day after deadly attack",
+            "link": "https://www.thehindu.com/news/international/milwaukee-mosque-urges-members-not-to-give-in-to-fear-as-it-opens-doors-day-after-deadly-attack/article71809008.ece",
+            "publishedAt": "2026-12-12T22:15:54.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Fatal US mosque shooting follows twisted pattern of livestreaming attacks",
+            "link": "https://www.straitstimes.com/world/united-states/fatal-us-mosque-shooting-follows-twisted-pattern-of-livestreaming-attacks",
+            "publishedAt": "2026-12-13T00:43:00.000Z",
+            "lang": "en",
+            "country": "SG"
+          },
+          {
+            "name": "ANSA",
+            "title": "Massima allerta negli Usa dopo gli spari nella moschea di Milwaukee",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/massima-allerta-negli-usa-dopo-gli-spari-nella-moschea-di-milwaukee_c46d8c86-d841-4d66-8d49-b3b59099f707.html",
+            "publishedAt": "2026-12-12T20:38:45.000Z",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "image": {
+          "url": "https://i.guim.co.uk/img/media/cc942940064bc514fa494969cd9926cc28d7069d/380_0_4327_3462/master/4327.jpg?width=140&quality=85&auto=format&fit=max&s=b6f3b77c5fb9508532e43cf98d18a6dc",
+          "credit": "The Guardian",
+          "link": "https://www.theguardian.com/us-news/2026/dec/12/milwaukee-mosque-security-guard-killed"
+        },
+        "i18n": {
+          "en": {
+            "title": "Deadly attack in front of a mosque in Milwaukee, United States",
+            "context": "Attacks motivated by ideological extremism and religious hatred are subject to heightened surveillance by US security forces and federal authorities.",
+            "summary": "A 19-year-old individual, wearing gear marked with a swastika, opened fire in front of a mosque in Milwaukee, killing a security guard. The assailant live-streamed his attack on the internet before being apprehended by law enforcement. The US president strongly condemned this violent act. Meanwhile, local Muslim community leaders are demanding that the shooting be officially treated as a terrorist act.",
+            "plain": "IN PLAIN TERMS: A young armed man killed a guard in front of a Muslim religious center in Wisconsin while broadcasting the scene live on the internet. The community is demanding a firm response from the justice system.",
+            "stakes": [
+              "Will federal justice officially classify this shooting as an act of terrorism?",
+              "What additional security measures will be adopted to protect places of worship?",
+              "How can the online dissemination of hateful attack videos be limited?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Atentado mortal frente a una mezquita en Milwaukee, Estados Unidos",
+            "context": "Los ataques motivados por el extremismo ideológico y el odio religioso son objeto de una vigilancia reforzada por parte de las fuerzas de seguridad y las autoridades federales estadounidenses.",
+            "summary": "Un individuo de 19 años, con equipamiento marcado con una esvástica, abrió fuego frente a una mezquita en Milwaukee, matando a un guardia de seguridad. El asaltante retransmitió su ataque en directo por internet antes de ser detenido por las fuerzas del orden. El presidente estadounidense condenó firmemente este acto violento. Por su parte, los líderes de la comunidad musulmana local exigen que el tiroteo sea tratado oficialmente como un acto terrorista.",
+            "plain": "EN CLARO: Un joven armado mató a un guardia frente a un centro religioso musulmán en Wisconsin mientras transmitía la escena en directo por internet. La comunidad exige una respuesta firme de la justicia.",
+            "stakes": [
+              "¿Calificará oficialmente la justicia federal este tiroteo como un acto de terrorismo?",
+              "¿Qué medidas de seguridad adicionales se adoptarán para proteger los lugares de culto?",
+              "¿Cómo se puede limitar la difusión en línea de vídeos de ataques de carácter violento u odioso?"
+            ],
+            "chart": null
+          }
+        }
+      }
+    ]
+  },
+  "storiesAt": "2026-12-13T01:29:22.620Z",
+  "inputHash": "d784a4e7fca1c658c569de0766fb9ec41e5d7cb7",
+  "synthStatus": "ok",
+  "news": {
+    "france": [
+      {
+        "id": "a84c4c39948",
+        "title": "Au G20, un sommet dans le golf privé de Donald Trump, avec, au menu, la guerre en Ukraine, l’Iran et Nvidia",
+        "link": "https://www.ouest-france.fr/monde/etats-unis/donald-trump/au-g20-un-sommet-dans-le-golf-prive-de-donald-trump-avec-au-menu-la-guerre-en-ukraine-liran-et-nvidia-96e219ca-f686-11f1-a42a-9e0dd52ecb90?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Les dirigeants des vingt premières puissances sont attendus dimanche 13 décembre 2026 à Miami pour le sommet du G20 organisé dans le club de golf privé du président américain Donald Trump avec, au cœur des discussions, la guerre en Ukraine, l’Iran, Nvidia, et une rencontre avec le président chinois ",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjIzZDMyY2NmOWVhNWMzYmVhMjgxOGFmNTQ3MDU4M2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=484d943a458ca7568ce2176bbcab28f197b69ed01491bedf927b647407dfa3a4",
+        "publishedAt": "2026-12-13T00:59:32.000Z",
+        "source": "Ouest-France",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a062d194339",
+        "title": "Marine Le Pen : son plan de bataille",
+        "link": "https://www.lejdd.fr/sommaire/marine-le-pen-son-plan-de-bataille-191247",
+        "summary": "Exclusif - Les premiers jours d’une présidence Le Pen Riposte : « Maccarthysme d’État » : un magistrat contre-attaque Offensive : Ciotti étrille le maire de Cannes Retailleau tend la main à Lisnard Christophe Willem : libre comme un air populaire Valentin Rey : le calvaire d’une famille après la mor",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/12/23/une-multi-editions_preview_116.jpg?VersionId=HEk7X3MVSIiiXdP1CUOFdw.MVrrJmRBz",
+        "publishedAt": "2026-12-13T00:37:58.000Z",
+        "source": "Le JDD",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a123ce8a751",
+        "title": "Jean-Christophe Mitterrand, ex-conseiller aux affaires africaines et fils aîné de François Mitterrand, est mort à 79 ans",
+        "link": "https://www.lemonde.fr/disparitions/article/2026/12/13/jean-christophe-mitterrand-ex-conseiller-aux-affaires-africaines-et-fils-aine-de-francois-mitterrand-meurt-a-79-ans_6821236_3382.html",
+        "summary": "D’abord journaliste, puis figure marquante de la « Françafrique » durant les mandats de son père, avant d’être consultant, Jean-Christophe Mitterrand avait fini par être rattrapé par plusieurs affaires judiciaires dans les années 2000.",
+        "image": "https://img.lemde.fr/2026/12/12/1024/0/6144/3072/644/322/60/0/90ea855_upload-1-9pgerdnliqx7-afp-20111124-par6677237-v1003-highres-francepoliticsrightstributemitterrand.jpg",
+        "publishedAt": "2026-12-13T00:00:28.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "ad4774922ef",
+        "title": "Le Canada et l’Inde signent un accord de libre-échange « historique »",
+        "link": "https://www.lemonde.fr/international/article/2026/12/13/le-canada-et-l-inde-signent-un-accord-de-libre-echange-historique_6821207_3210.html",
+        "summary": "Cet accord commercial doit plus que doubler les échanges entre les deux pays et raviver leurs relations diplomatiques, qui s’étaient abîmées en 2023 à la suite d’un incident en lien avec la communauté sikh, très implantée au Canada.",
+        "image": "https://img.lemde.fr/2026/12/12/401/0/6500/3250/644/322/60/0/a944bc2_ftp-1-bcbvoyt9b5fr-2026-12-12t225839z-706800766-rc2l6pai9hpc-rtrmadp-3-canada-india.JPG",
+        "publishedAt": "2026-12-12T23:12:42.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "ab626659dad",
+        "title": "\"On voit que ça avance\" : le chantier titanesque de la mairie de Limoges",
+        "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-voit-que-ca-avance-le-chantier-titanesque-de-la-mairie-de-limoges_8327025.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Les images de l’incendie de la mairie de Limoges en marge des manifestations du 17 octobre avaient provoqué un choc. Un incendie criminel avait gravement endommagé l’édifice. Depuis, des travaux d’urgence se sont engagés. Une course contre la montre pour éviter l’effondrement de la façade.",
+        "image": "https://www.franceinfo.fr/pictures/KHJyMKieiV51KfIKECLlZHZHDJE/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/12/6b1da0d2462e1075681542.jpg",
+        "publishedAt": "2026-12-12T22:55:23.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a61df472500",
+        "title": "En Guadeloupe, le fléau des épaves de voitures",
+        "link": "https://www.franceinfo.fr/france/guadeloupe/en-guadeloupe-le-fleau-des-epaves-de-voitures_8327064.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "En Guadeloupe, des milliers de voitures hors d’usage sont abandonnées le long des routes, sur des terrains privés ou en pleine ville. Outre les nuisances pour les riverains, ces épaves représentent un risque sanitaire et environnemental. Des opérations d’enlèvement sont menées, tandis que les profes",
+        "image": "https://www.franceinfo.fr/pictures/6epL-uvo9pgIkhm9zwvb5H9Wq8Y/77x0:1356x719/432x243/filters:format(jpg)/2026/12/12/6b1daf7ea0d9c995324172.jpg",
+        "publishedAt": "2026-12-12T22:48:46.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a26dcf62809",
+        "title": "Au premier meeting de Natacha Polony, une ode au souverainisme qui réunit les «orphelins de parti»",
+        "link": "https://www.liberation.fr/politique/elections/au-premier-meeting-de-natacha-polony-une-ode-au-souverainisme-qui-reunit-les-orphelins-de-parti-20261212_VBFEOWNAIJFGDGUZPO6KH22ZTA/",
+        "summary": "L’ancienne essayiste, créditée de 1 % dans les sondages, a rempli une petite salle parisienne pour son premier meeting de campagne, ce samedi 12 décembre. Une heure trente de chevènementisme avec un mot à la bouche : réindustrialisation.",
+        "image": null,
+        "publishedAt": "2026-12-12T20:22:16.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a564f4eebb6",
+        "title": "« On le donnait pour mort » : la résurrection de Robert Downey Jr., des cures de détox au cachet de 80 millions de dollars",
+        "link": "https://www.lefigaro.fr/cinema/on-le-donnait-pour-mort-la-resurrection-de-robert-downey-jr-des-cures-de-detox-au-cachet-de-80-millions-de-dollars-20261212",
+        "summary": "PORTRAIT - À 61 ans, la star américaine fait son grand retour dans la saga Avengers, troquant son armure d’Iron Man pour le costume du grand méchant Dr Doom. Une consécration pour cet acteur oscarisé, dont la carrière a connu bien des rebondissements.",
+        "image": "https://i.f1g.fr/media/cms/2462x1385_crop/2026/12/11/633419decb04c735e4136b9ad701320bfb40d789b1629b7790d64bdc166cb179.jpg",
+        "publishedAt": "2026-12-12T20:21:12.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a8a94f71b48",
+        "title": "Tour en bateau et grand remplacement : à Mayotte, Marine Le Pen en terrain conquis",
+        "link": "https://www.liberation.fr/politique/elections/tour-en-bateau-et-grand-remplacement-a-mayotte-marine-le-pen-en-terrain-conquis-20261212_3QRED62D4VAQTEVUNXUGAMYTZM/",
+        "summary": "Arrivée ce samedi 12 décembre dans le département de l’océan Indien où elle est ultra-populaire, la candidate d’extrême droite a consacré le début de son déplacement à sa thématique préférée : l’immigration.",
+        "image": null,
+        "publishedAt": "2026-12-12T20:07:02.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "aaf0242a979",
+        "title": "Losseni : mécanicien à 19 ans et privé de travail à cause d’une OQTF",
+        "link": "https://www.humanite.fr/societe/immigration/losseni-mecanicien-a-19-ans-et-prive-de-travail-a-cause-dune-oqtf",
+        "summary": "Dans ce nouvel épisode de « RÉEL », le format de l’Humanité qui part à votre rencontre, @valadista, s'est rendu à Couëron, près de Nantes, pour échanger avec Losseni, 19 ans, mécanicien depuis plus de quatre ans au « Garage du Stade », aujourd'hui empêché de travailler et menacé d'expulsion par une ",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/maxresdefault-9.jpg?w=1200",
+        "publishedAt": "2026-12-12T20:01:00.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "a4e811e8e30",
+        "title": "Dérision, coups d’éclat et provocation : pourquoi les cabarets font le plein en France",
+        "link": "https://www.lefigaro.fr/culture/derision-coups-d-eclat-et-provocation-pourquoi-les-cabarets-font-le-plein-en-france-20261212",
+        "summary": "RÉCIT - En ces temps troubles, certains artistes promènent leur impertinence partout en France. Désormais soutenus par l’État, ils sont aussi invités par les revues traditionnelles comme le Moulin-Rouge ou le Crazy Horse.",
+        "image": "https://i.f1g.fr/media/cms/1424x949_crop/2026/12/11/809e21d216107c547737dea03176e6102554d5f53d6e0555baf5cac5ad1594f8.jpg",
+        "publishedAt": "2026-12-12T20:00:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a48040c26d4",
+        "title": "80 ans de Lucky Luke : comment le cow-boy solitaire a conquis des générations de lecteurs",
+        "link": "https://www.valeursactuelles.com/clubvaleurs/culture/80-ans-de-lucky-luke-comment-le-cow-boy-solitaire-a-conquis-des-generations-de-lecteurs",
+        "summary": "La première histoire du cow-boy solitaire est parue il y a quatre-vingts ans. Au-delà du formidable succès commercial, Morris et Goscinny ont façonné une icône populaire. L’article 80 ans de Lucky Luke : comment le cow-boy solitaire a conquis des générations de lecteurs est apparu en premier sur Val",
+        "image": null,
+        "publishedAt": "2026-12-12T19:01:52.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a024fccce8a",
+        "title": "À Mayotte, Marine Le Pen en terrain (quasi) conquis",
+        "link": "https://www.la-croix.com/politique/a-mayotte-marine-le-pen-en-terrain-quasi-conquis-20261212",
+        "summary": "La candidate du Rassemblement national est en visite à Mayotte les 12 et 13 décembre deux ans après le cyclone Chido. Un territoire où elle enregistre des succès électoraux qui prospèrent sur sa dénonciation de l’immigration clandestine.",
+        "image": "https://i.la-croix.com/x/2026/12/12/2612362-marine-le-pen-candidate-du-rn-a-la-presidentielle-.jpg",
+        "publishedAt": "2026-12-12T18:35:22.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "ae8a8b4c5e5",
+        "title": "Serbie : une explosion dans une usine d'explosifs fait onze morts et plus de 1 600 blessés",
+        "link": "https://www.lexpress.fr/monde/europe/serbie-une-puissante-explosion-retentit-a-proximite-dune-usine-dexplosifs-pres-de-300-blesses-admis-SHZGHD2H4JCAHLNJ4DUKCHVKAY/",
+        "summary": "",
+        "image": "https://www.lexpress.fr/resizer/v2/FTGPAH2RSBB4PFUTKSDCSLSRLE.JPG?auth=82c7686b03fa169c7885af51fb6b237201e3788a997a55d084b8d63d2aabeb44&smart=true&width=5000&height=3333",
+        "publishedAt": "2026-12-12T16:39:30.000Z",
+        "source": "L'Express",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1
+      }
+    ],
+    "monde": [
+      {
+        "id": "ac844ccbd39",
+        "title": "JD Vance warns CEOs that growing economic inequality will lead to US socialism",
+        "link": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
+        "summary": "US vice-president makes speech to executives from IBM, Anthropic and JPMorgan Chase before G20 summit in Florida JD Vance called on corporate executives Saturday to “share in the prosperity” by offering workers “good wages, good paychecks and an opportunity to advance”, warning that widening economi",
+        "image": "https://i.guim.co.uk/img/media/f3d038243ef1229d2824cce722f903303a4721f9/328_0_3250_2600/master/3250.jpg?width=140&quality=85&auto=format&fit=max&s=cf0980f9a16dde925908a48e34667730",
+        "publishedAt": "2026-12-13T01:07:39.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "a2c24d1089c",
+        "title": "Nach Amtsantritt von Eisenkot: Zusammenstöße bei Protesten in Tel Aviv",
+        "link": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html",
+        "summary": "Der Machtwechsel in Israel polarisiert: Am Abend gingen in Tel Aviv Unterstützer und Gegner des neuen Premierministers Eisenkot auf die Straße. Die Kundgebungen schlugen in Gewalt um. Die Polizei nahm mehrere Menschen fest.",
+        "image": "https://images.tagesschau.de/image/d6a56fd0-5d2e-430e-8161-07f5831d1743/AAABomzesks/AAABnSSvrFg/16x9-big/proteste-israel-184.jpg?width=1920",
+        "publishedAt": "2026-12-13T00:47:44.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a6ef43f4dbc",
+        "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+        "link": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss",
+        "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fad/live/7bfe9ab0-f63c-11f1-bbc1-63997c6f5d9c.jpg",
+        "publishedAt": "2026-12-13T00:33:20.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a33484c65c8",
+        "title": "Massive explosion rips through Serbian sky early Saturday morning",
+        "link": "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
+        "summary": "NPR's Felix Contreras speaks with veteran journalist Guy De Launey about the massive explosion at a weapon manufacturing facility near the Serbian capital Belgrade.",
+        "image": "https://media.npr.org/include/images/tracking/npr-rss-pixel.png?story=nx-s1-6076858",
+        "publishedAt": "2026-12-12T23:15:10.000Z",
+        "source": "NPR",
+        "lang": "en",
+        "country": "US",
+        "lean": -0.5
+      },
+      {
+        "id": "ae13ecdf870",
+        "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
+        "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+        "summary": "The country's Seismological Survey says it recorded more than 10 detonations within a 15-minute time span in the area.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg",
+        "publishedAt": "2026-12-12T21:08:28.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a6698641589",
+        "title": "In Gaza, Morocco balances ties with Israel and aid for Palestinians",
+        "link": "https://www.dw.com/en/in-gaza-morocco-balances-ties-with-israel-and-aid-for-palestinians/a-80200219?maca=en-rss-en-world-4025-rdf",
+        "summary": "Morocco plans to send troops to join the international stabilization force in Gaza. While Rabat has emphasized training and aid for the Palestinians, Israel expects the force to disarm Hamas. How does that fit together?",
+        "image": null,
+        "publishedAt": "2026-12-12T20:46:00.000Z",
+        "source": "Deutsche Welle",
+        "lang": "en",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "ac485d966b3",
+        "title": "Joshua outboxes Fury as decade of rivalry ends in anti-climax",
+        "link": "https://www.telegraph.co.uk/boxing/2026/12/11/tyson-fury-vs-anthony-joshua-live-updates-cardiff-fight/",
+        "summary": "Joshua outboxes Fury as decade of rivalry ends in anti-climax",
+        "image": "https://www.telegraph.co.uk/content/dam/boxing/2026/12/12/TELEMMGLPICT000515001824_17970461327800_trans_NvBQzQNjv4BqkVPXZcGmr63ftmSk-pV6qWdpMtPM7Jw5wn57UGSlrSs.jpeg",
+        "publishedAt": "2026-12-12T07:18:02.000Z",
+        "source": "The Telegraph",
+        "lang": "en",
+        "country": "GB",
+        "lean": 1.5
+      },
+      {
+        "id": "acadcaf3a36",
+        "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+        "link": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+        "summary": "The rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right lea",
+        "image": "https://i.guim.co.uk/img/media/86b5bb83dfbdc0fdbb3d146a926ae710d93172e0/366_0_3663_2930/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=fa160e5a7907f7a45ed16b0b9aee1d94",
+        "publishedAt": "2026-12-12T05:00:25.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "franceinfo (FR)",
+      "url": "https://www.francetvinfo.fr/france.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (FR)",
+      "url": "https://www.lemonde.fr/rss/une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Figaro (FR)",
+      "url": "https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Libération (FR)",
+      "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Ouest-France (FR)",
+      "url": "https://www.ouest-france.fr/rss/une",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "La Croix (FR)",
+      "url": "https://www.la-croix.com/RSS",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "L'Express (FR)",
+      "url": "https://www.lexpress.fr/rss/alaune.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Parisien (FR)",
+      "url": "https://feeds.leparisien.fr/leparisien/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "L'Humanité (FR)",
+      "url": "https://www.humanite.fr/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Valeurs actuelles (FR)",
+      "url": "https://www.valeursactuelles.com/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le JDD (FR)",
+      "url": "https://www.lejdd.fr/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/france/rss",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "The Telegraph (GB)",
+      "url": "https://www.telegraph.co.uk/rss.xml",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "Sky News (GB)",
+      "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Deutsche Welle (DE)",
+      "url": "https://rss.dw.com/rdf/rss-en-world",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Tagesschau (DE)",
+      "url": "https://www.tagesschau.de/index~rss2.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Der Spiegel (DE)",
+      "url": "https://www.spiegel.de/international/index.rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "NPR (US)",
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The New York Times (US)",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Washington Post (US)",
+      "url": "https://feeds.washingtonpost.com/rss/world",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Wall Street Journal (US)",
+      "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Fox News (US)",
+      "url": "https://moxie.foxnews.com/google-publisher/world.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Politico Europe (BE)",
+      "url": "https://www.politico.eu/feed/",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "ABC News (Australie) (AU)",
+      "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Al Jazeera (QA)",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Times of Israel (IL)",
+      "url": "https://www.timesofisrael.com/feed/",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Daily Sabah (TR)",
+      "url": "https://www.dailysabah.com/rssFeed/10",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "The Times of India (IN)",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Hindu (IN)",
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Japan Times (JP)",
+      "url": "https://www.japantimes.co.jp/feed/",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Straits Times (SG)",
+      "url": "https://www.straitstimes.com/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "South China Morning Post (HK)",
+      "url": "https://www.scmp.com/rss/91/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "El País (ES)",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "ANSA (IT)",
+      "url": "https://www.ansa.it/sito/ansait_rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Soir (BE)",
+      "url": "https://www.lesoir.be/rss/81853/cible_principale_gratuit",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "France 24 (FR)",
+      "url": "https://www.france24.com/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "RFI (FR)",
+      "url": "https://www.rfi.fr/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Euronews (FR)",
+      "url": "https://fr.euronews.com/rss?format=mrss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (International) (FR)",
+      "url": "https://www.lemonde.fr/international/rss_full.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Africanews (FR)",
+      "url": "https://www.africanews.com/feed/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Jeune Afrique (FR)",
+      "url": "https://www.jeuneafrique.com/feed/",
+      "ok": true,
+      "count": 8
+    }
+  ],
+  "meteo": {
+    "ok": false,
+    "city": "Montaigu-Vendée",
+    "source": "Open-Meteo",
+    "sourceUrl": "https://open-meteo.com/en/docs",
+    "fetchedAt": null
+  },
+  "carburants": {
+    "ok": false,
+    "prices": [],
+    "best": {},
+    "stationsVerifiees": 0,
+    "source": "prix-carburants.gouv.fr",
+    "sourceUrl": "https://www.prix-carburants.gouv.fr/rubrique/opendata/"
+  },
+  "culture": [
+    {
+      "title": "La figure de l’héroïne",
+      "discipline": "Peinture et histoire de l’art",
+      "artist": "Exposition consacrée aux représentations féminines du XIXe siècle",
+      "city": "La Roche-sur-Yon",
+      "venue": "Musée – Espace Malraux",
+      "start": "2026-11-03",
+      "end": "2027-02-07",
+      "details": "Exposition temporaire. Vérifier les horaires d’ouverture avant la visite.",
+      "source": "Ville de La Roche-sur-Yon",
+      "sourceUrl": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/",
+      "image": {
+        "url": "https://larochesuryon.fr/app/uploads/2026/11/IMG_8828-scaled.jpg",
+        "credit": "Ville de La Roche-sur-Yon",
+        "link": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/"
+      }
+    }
+  ],
+  "history": [],
+  "checks": {
+    "actualites": true,
+    "meteo": false,
+    "carburants": false
+  }
+}
