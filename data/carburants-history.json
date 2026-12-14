@@ -43,9 +43,20 @@
       "e85": 0.885,
       "gpl": 1.086,
       "stations": 9835
+    },
+    {
+      "week": "2026-12-14",
+      "measuredOn": "2026-12-14",
+      "gazole": 1.998,
+      "e10": 1.911,
+      "sp95": 1.978,
+      "sp98": 2.014,
+      "e85": 0.882,
+      "gpl": 1.084,
+      "stations": 9839
     }
   ],
-  "updated": "2026-12-07T16:05:14.020Z",
+  "updated": "2026-12-14T01:16:16.541Z",
   "scope": "France entière : moyenne des stations",
   "unit": "€/L",
   "source": "prix-carburants.gouv.fr",

@@ -1,0 +1,1878 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-14T01:16:16.542Z",
+  "status": "partielle",
+  "stories": {
+    "france": [
+      {
+        "id": "s3c58632896",
+        "topic": "politique",
+        "title": "David Lisnard rassemble à Lyon et monte dans les sondages",
+        "context": "La préparation de l'élection présidentielle de 2027 s'accélère à droite. Plusieurs figures cherchent à s'imposer pour mener leur camp politique.",
+        "summary": "Le maire de Cannes, David Lisnard, a réuni environ 15 000 partisans lors d'un rassemblement de son mouvement Nouvelle Énergie à Lyon. Le candidat adopte une ligne libérale et critique à l'égard de l'Union européenne et du gouvernement sortant, attirant l'attention de plusieurs observateurs internationaux. Selon une enquête d'opinion menée par Elabe, l'élu obtiendrait jusqu'à 21 % au premier tour en cas de candidature unique de la droite et 50,5 % au second tour face à Marine Le Pen. D'autres voix du même bord politique évoquent la possibilité d'un dialogue ou d'un rapprochement avec d'autres personnalités comme Bruno Retailleau.",
+        "plain": "EN CLAIR : Le maire de Cannes, David Lisnard, a lancé sa campagne présidentielle devant de nombreux sympathisants à Lyon. Ses propositions libérales et ses récents résultats dans les sondages font de lui une personnalité centrale dans la compétition à droite.",
+        "chart": {
+          "title": "Intentions de vote pour David Lisnard selon le sondage Elabe",
+          "unit": "%",
+          "items": [
+            {
+              "label": "Premier tour",
+              "value": 21
+            },
+            {
+              "label": "Second tour (face à M. Le Pen)",
+              "value": 50.5
+            }
+          ],
+          "source": {
+            "name": "Le JDD",
+            "link": "https://www.lejdd.fr/politique/sondage-presidentielle-2027-david-lisnard-teste-jusqua-21-au-premier-tour-et-a-505-face-a-marine-le-pen-au-second-191263"
+          }
+        },
+        "stakes": [
+          "Quelle sera la capacité de David Lisnard à rassembler l'ensemble de la droite ?",
+          "Comment s'organisera la compétition entre les différentes candidatures du centre et de la droite ?",
+          "Quel impact ce positionnement aura-t-il sur l'équilibre politique en vue de 2027 ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "A Lyon, Lisnard réussit sa démonstration de force et chasse à droite toute",
+            "link": "https://www.liberation.fr/politique/a-lyon-lisnard-reussit-sa-demonstration-de-force-et-chasse-a-droite-toute-20261213_NV26K7EDTFACDA3NSTL6ILTPO4/",
+            "publishedAt": "2026-12-13T19:18:53.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Présidentielle 2027 : à Lyon, David Lisnard lance sa campagne libérale et autoritaire à droite toute",
+            "link": "https://www.humanite.fr/politique/david-lisnard/presidentielle-2027-a-lyon-david-lisnard-lance-une-campagne-aux-contours-encore-flous-mais-a-droite-toute",
+            "publishedAt": "2026-12-13T19:21:03.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "SONDAGE. Présidentielle 2027 : David Lisnard testé jusqu’à 21 % au premier tour et à 50,5 % face à Marine Le Pen au second",
+            "link": "https://www.lejdd.fr/politique/sondage-presidentielle-2027-david-lisnard-teste-jusqua-21-au-premier-tour-et-a-505-face-a-marine-le-pen-au-second-191263",
+            "publishedAt": "2026-12-13T10:10:15.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+            "link": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+            "publishedAt": "2026-12-13T18:21:36.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Mayor of Cannes emerges as wild card in polarized French presidential race",
+            "link": "https://www.washingtonpost.com/world/2026/12/13/mayor-cannes-emerges-wild-card-polarized-french-presidential-race/",
+            "publishedAt": "2026-12-13T18:38:28.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "France’s Lisnard takes aim at Macron’s heirs — and the EU — in first major campaign rally",
+            "link": "https://www.politico.eu/article/france-david-lisnard-takes-aim-at-macron-heirs-and-eu-first-major-campaign-rally/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-13T18:43:49.000Z",
+            "lang": "en",
+            "country": "BE"
+          },
+          {
+            "name": "France 24",
+            "title": "\"Il fait du bien\" : à Lyon, le pari libéral de David Lisnard séduit les déçus de LR",
+            "link": "https://www.france24.com/fr/france/20261213-il-se-passe-quelque-chose-lyon-electeurs-de-david-lisnard-veulent-croire-nouvel-espoir-presidentielle-2027-france",
+            "publishedAt": "2026-12-13T21:34:44.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "RFI",
+            "title": "Présidentielle en France: à Lyon, David Lisnard teste sa popularité et cible Jean-Luc Mélenchon",
+            "link": "https://www.rfi.fr/fr/france/20261213-pr%C3%A9sidentielle-en-france-%C3%A0-lyon-david-lisnard-teste-sa-popularit%C3%A9-et-cible-l-extr%C3%AAme-gauche",
+            "publishedAt": "2026-12-13T20:37:04.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/p2-3-lisnard_LUN.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/politique/david-lisnard/presidentielle-2027-a-lyon-david-lisnard-lance-une-campagne-aux-contours-encore-flous-mais-a-droite-toute"
+        },
+        "i18n": {
+          "en": {
+            "title": "David Lisnard gathers crowds in Lyon and climbs in the polls",
+            "context": "Preparation for the 2027 presidential election is accelerating on the right. Several figures are seeking to establish themselves to lead their political camp.",
+            "summary": "The mayor of Cannes, David Lisnard, brought together around 15,000 supporters during a rally for his Nouvelle Énergie movement in Lyon. The candidate is adopting a liberal line that is critical of the European Union and the outgoing government, drawing the attention of several international observers. According to an opinion poll conducted by Elabe, the elected official would secure up to 21% in the first round in the event of a single right-wing candidacy and 50.5% in the second run-off against Marine Le Pen. Other voices from the same political side are mentioning the possibility of dialogue or a rapprochement with other figures such as Bruno Retailleau.",
+            "plain": "IN SHORT: The mayor of Cannes, David Lisnard, launched his presidential campaign in front of numerous sympathizers in Lyon. His liberal proposals and recent polling results make him a central figure in the right-wing competition.",
+            "stakes": [
+              "What will be David Lisnard's ability to unite the entire right?",
+              "How will the competition between the various center and right-wing candidacies be organized?",
+              "What impact will this positioning have on the political balance ahead of 2027?"
+            ],
+            "chart": {
+              "title": "Voting intentions for David Lisnard according to the Elabe poll",
+              "unit": "%",
+              "labels": [
+                "First round",
+                "Second round (against M. Le Pen)"
+              ]
+            }
+          },
+          "es": {
+            "title": "David Lisnard reúne a simpatizantes en Lyon y sube en las encuestas",
+            "context": "La preparación de las elecciones presidenciales de 2027 se acelera en la derecha. Varias figuras buscan imponerse para liderar su bando político.",
+            "summary": "El alcalde de Cannes, David Lisnard, reunió a unos 15.000 partidarios durante un mitin de su movimiento Nouvelle Énergie en Lyon. El candidato adopta una línea liberal y crítica con la Unión Europea y el gobierno saliente, atrayendo la atención de varios observadores internacionales. Según una encuesta de opinión realizada por Elabe, el político obtendría hasta un 21 % en la primera vuelta en caso de una candidatura única de la derecha y un 50,5 % en la segunda vuelta frente a Marine Le Pen. Otras voces del mismo bando político mencionan la posibilidad de un diálogo o un acercamiento con otras personalidades como Bruno Retailleau.",
+            "plain": "EN CLARO: El alcalde de Cannes, David Lisnard, lanzó su campaña presidencial ante numerosos simpatizantes en Lyon. Sus propuestas liberales y sus recientes resultados en las encuestas le convierten en una personalidad central en la competición de la derecha.",
+            "stakes": [
+              "¿Cuál será la capacidad de David Lisnard para unificar a toda la derecha?",
+              "¿Cómo se organizará la competición entre las distintas candidaturas del centro y de la derecha?",
+              "¿Qué impacto tendrá este posicionamiento en el equilibrio político de cara a 2027?"
+            ],
+            "chart": {
+              "title": "Intenciones de voto para David Lisnard según la encuesta de Elabe",
+              "unit": "%",
+              "labels": [
+                "Primera vuelta",
+                "Segunda vuelta (frente a M. Le Pen)"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "s9a454e7745",
+        "topic": "politique",
+        "title": "Les Écologistes approuvent l'accord de coalition avec La France insoumise",
+        "context": "Les partis de gauche débattent des modalités de rassemblement en vue de l'échéance présidentielle de 2027.",
+        "summary": "Les adhérents de la formation Les Écologistes se sont prononcés à 67 % en faveur d'un accord de coalition avec La France insoumise pour la présidentielle. Cette décision suscite toutefois des réticences et des débats internes. Le sénateur Yannick Jadot a vivement critiqué ce rapprochement, l'estimant problématique sur le plan politique et éthique, tandis que des divergences apparaissent dans certaines villes comme Grenoble. Les dirigeants écologistes maintiennent pour leur part que cet accord ne signifie pas un retrait de leur sensibilité dans la campagne.",
+        "plain": "EN CLAIR : Les militants du parti écologiste ont voté en majorité pour faire alliance avec La France insoumise pour la présidentielle de 2027. Cependant, ce choix crée des divisions et des débats vifs au sein de leur propre parti.",
+        "chart": null,
+        "stakes": [
+          "Comment l'alliance fonctionnera-t-elle au quotidien entre écologistes et insoumis ?",
+          "Cette coalition parviendra-t-elle à rassembler l'ensemble des électeurs de gauche ?",
+          "Quel sera l'impact des divisions internes chez Les Écologistes ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Présidentielle 2027 : après leur ralliement à Jean-Luc Mélenchon, les écologistes espèrent ne pas être dilués dans la campagne de LFI",
+            "link": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html",
+            "publishedAt": "2026-12-13T18:06:56.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Figaro",
+            "title": "Présidentielle 2027 : Jadot dénonce le « naufrage politique et moral » de Tondelier, qu’il accuse de faire de l’antisémitisme un « point de détail »",
+            "link": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jadot-denonce-le-naufrage-politique-et-moral-de-tondelier-qu-il-accuse-de-faire-de-l-antisemitisme-un-point-de-detail-20261213",
+            "publishedAt": "2026-12-13T19:54:35.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Figaro",
+            "title": "Présidentielle 2027 : à Grenoble, le ralliement aux Insoumis suscite des divergences",
+            "link": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-a-grenoble-le-ralliement-aux-insoumis-suscite-des-divergences-20261213",
+            "publishedAt": "2026-12-13T19:30:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Entre insoumis et écolos, un accord qui ne fait pas taire les doutes",
+            "link": "https://www.liberation.fr/idees-et-debats/editorial/entre-insoumis-et-ecolos-un-accord-qui-ne-fait-pas-taire-les-doutes-20261213_34DD5GCVTNCTLFUULK4IDHKXQU/",
+            "publishedAt": "2026-12-13T19:10:40.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Les Écologistes valident l’alliance avec LFI, 14 morts dans une explosion en Serbie, les gauches européennes rassemblées à Berlin… Le récap du week-end",
+            "link": "https://www.humanite.fr/politique/presidentielle-2027/les-ecologistes-valident-lalliance-avec-lfi-14-morts-dans-une-explosion-en-serbie-les-gauches-europeennes-rassemblees-a-berlin-le-recap-du-week-end",
+            "publishedAt": "2026-12-13T19:22:52.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "Deal with Greens clears possible ‘path to victory’ in French election, says Mélenchon",
+            "link": "https://www.politico.eu/article/deal-greens-path-victory-france-election-jean-luc-melenchon/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-13T14:03:30.000Z",
+            "lang": "en",
+            "country": "BE"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/13/402/0/4420/2210/644/322/60/0/38e6d14_ftp-1-h2qbp5yzv4bu-afp-e2d96yk.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/13/presidentielle-2027-apres-leur-ralliement-a-jean-luc-melenchon-les-ecologistes-esperent-ne-pas-etre-dilues-dans-la-campagne-de-lfi_6821410_823448.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "The Ecologists approve the coalition agreement with La France insoumise",
+            "context": "Left-wing parties are debating the terms of gathering ahead of the 2027 presidential deadline.",
+            "summary": "Members of the Les Écologistes formation voted 67% in favor of a coalition agreement with La France insoumise for the presidential election. However, this decision is drawing reluctance and internal debates. Senator Yannick Jadot fiercely criticized this rapprochement, deeming it problematic on a political and ethical level, while divergences are appearing in certain cities such as Grenoble. For their part, Green leaders maintain that this agreement does not mean a withdrawal of their sensitivity from the campaign.",
+            "plain": "IN SHORT: The grassroots members of the Green party voted in majority to form an alliance with La France insoumise for the 2027 presidential election. However, this choice is creating divisions and sharp debates within their own party.",
+            "stakes": [
+              "How will the alliance function on a daily basis between ecologists and the rebellious left?",
+              "Will this coalition manage to gather all left-wing voters?",
+              "What will be the impact of internal divisions within Les Écologistes?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Los Ecologistas aprueban el acuerdo de coalición con La France insoumise",
+            "context": "Los partidos de izquierda debaten las modalidades de unión de cara a las elecciones presidenciales de 2027.",
+            "summary": "Los militantes de la formación Les Écologistes votaron a favor en un 67 % de un acuerdo de coalición con La France insoumise para las presidenciales. Sin embargo, esta decisión suscita reticencias y debates internos. El senador Yannick Jadot criticó duramente este acercamiento, considerándolo problemático a nivel político y ético, mientras que surgen divergencias en ciertas ciudades como Grenoble. Por su parte, los dirigentes ecologistas sostienen que este acuerdo no significa la retirada de su sensibilidad en la campaña.",
+            "plain": "EN CLARO: Los militantes del partido ecologista votaron mayoritariamente a favor de aliarse con La France insoumise para las presidenciales de 2027. No obstante, esta elección genera divisiones y vivos debates dentro de su propio partido.",
+            "stakes": [
+              "¿Cómo funcionará la alianza en el día a día entre ecologistas e insumisos?",
+              "¿Logrará esta coalición aglutinar a todos los votantes de izquierda?",
+              "¿Cuál será el impacto de las divisiones internas en Les Écologistes?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s637cb1859b",
+        "topic": "politique",
+        "title": "Marine Le Pen axe sa campagne outre-mer sur l'immigration",
+        "context": "Les candidats à l'élection présidentielle effectuent des déplacements sur le terrain, notamment dans les territoires d'outre-mer.",
+        "summary": "Marine Le Pen a achevé son déplacement dans l'océan Indien par un rassemblement à Mayotte, axant ses interventions sur le thème de l'immigration et la critique de la gestion gouvernementale. La candidate du Rassemblement national poursuit une stratégie de campagne autonome, portée par des sondages qui la créditent de 30 % des intentions de vote. Elle suggère également de repousser les discussions sur le budget européen pour laisser cette responsabilité au futur président.",
+        "plain": "EN CLAIR : Marine Le Pen a fini sa tournée à Mayotte en concentrant son discours sur le contrôle de l'immigration. En tête des sondages, elle continue sa campagne de son côté en prévision de 2027.",
+        "chart": null,
+        "stakes": [
+          "Quel sera l'impact de ce discours sur l'électorat des départements d'outre-mer ?",
+          "Quelle place occupera la question budgétaire européenne dans la campagne ?",
+          "Comment les opposants réagiront-ils aux propositions formulées ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Emmanuel Macron achève sa visite aux Antilles, entre mea culpa et nouvelles promesses",
+            "link": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-acheve-sa-visite-aux-antilles-entre-mea-culpa-et-nouvelles-promesses_8327394.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-13T07:45:55.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Figaro",
+            "title": "Présidentielle 2027 : la nouvelle campagne en solitaire de Marine Le Pen",
+            "link": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-la-nouvelle-campagne-en-solitaire-de-marine-le-pen-20261213",
+            "publishedAt": "2026-12-13T22:32:07.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "«Marine, c’est notre tata» : à Mayotte, entre prière collective et scènes de liesse, Le Pen mise tout sur l’immigration",
+            "link": "https://www.liberation.fr/politique/elections/marine-cest-notre-tata-a-mayotte-entre-priere-collective-et-scenes-de-liesse-le-pen-mise-tout-sur-limmigration-20261213_IT67DOHYDVB6HEGSDDTVKFVFZ4/",
+            "publishedAt": "2026-12-13T18:54:32.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "Le Pen pushes for further delay to EU budget talks",
+            "link": "https://www.politico.eu/article/marine-le-pen-delay-eu-budget/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-13T15:25:04.000Z",
+            "lang": "en",
+            "country": "BE"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/zQDsw1JW6pZHNkqq7AbpNhcEplc/0x63:1200x738/432x243/filters:format(jpg)/2026/12/13/6b1e40e9046a4733989633.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-acheve-sa-visite-aux-antilles-entre-mea-culpa-et-nouvelles-promesses_8327394.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Marine Le Pen focuses her overseas campaign on immigration",
+            "context": "Candidates for the presidential election are making field trips, particularly in overseas territories.",
+            "summary": "Marine Le Pen concluded her trip to the Indian Ocean with a rally in Mayotte, focusing her speeches on the theme of immigration and criticism of governmental management. The Rassemblement national candidate is pursuing an autonomous campaign strategy, buoyed by polls crediting her with 30% of voting intentions. She also suggests postponing discussions on the European budget to leave this responsibility to the future president.",
+            "plain": "IN SHORT: Marine Le Pen finished her tour in Mayotte by concentrating her speech on immigration control. Leading in the polls, she is continuing her campaign independently in anticipation of 2027.",
+            "stakes": [
+              "What will be the impact of this speech on the electorate of overseas departments?",
+              "What place will the European budgetary issue occupy in the campaign?",
+              "How will opponents react to the proposals put forward?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Marine Le Pen centra su campaña de ultramar en la inmigración",
+            "context": "Los candidatos a las elecciones presidenciales realizan desplazamientos sobre el terreno, especialmente en los territorios de ultramar.",
+            "summary": "Marine Le Pen concluyó su viaje al océano Índico con un mitin en Mayotte, centrando sus intervenciones en el tema de la inmigración y en la crítica a la gestión gubernamental. La candidata del Rassemblement national prosigue con una estrategia de campaña autónoma, respaldada por encuestas que le otorgan un 30 % de las intenciones de voto. Asimismo, sugiere posponer los debates sobre el presupuesto europeo para dejar esa responsabilidad al futuro presidente.",
+            "plain": "EN CLARO: Marine Le Pen terminó su gira en Mayotte centrando su discurso en el control de la inmigración. A la cabeza en las encuestas, continúa su campaña por su cuenta de cara a 2027.",
+            "stakes": [
+              "¿Cuál será el impacto de este discurso en el electorado de los departamentos de ultramar?",
+              "¿Qué lugar ocupará la cuestión presupuestaria europea en la campaña?",
+              "¿Cómo reaccionarán los opositores a las propuestas formuladas?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s6c288f5c29",
+        "topic": "societe",
+        "title": "Mgr Laurent Ulrich nommé cardinal par le pape Léon XIV",
+        "context": "Le pape élève régulièrement des évêques et archevêques au rang de cardinal, leur donnant un rôle dans l'administration de l'Église et l'élection pontificale.",
+        "summary": "Le pape Léon XIV a annoncé la création de sept nouveaux cardinaux, parmi lesquels figure Mgr Laurent Ulrich, archevêque de Paris. La capitale française ne comptait plus de cardinal électeur depuis 2022. Cette décision surprise attribue à nouveau à l'archevêque parisien une responsabilité majeure au sein du collège cardinalice, qui se réunira formellement à Rome le 22 février.",
+        "plain": "EN CLAIR : Le pape Léon XIV a désigné sept nouveaux cardinaux dans le monde, dont l'archevêque de Paris Laurent Ulrich. Cela redonne à Paris un représentant parmi les cardinaux qui élisent les papes.",
+        "chart": null,
+        "stakes": [
+          "Quel sera l'impact de cette nomination sur le catholicisme en France ?",
+          "Comment la présence française influencera-t-elle les décisions au Vatican ?",
+          "Quelles seront les orientations données par la nouvelle promotion cardinalice ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "L’archevêque de Paris Laurent Ulrich nommé cardinal in extremis",
+            "link": "https://www.liberation.fr/societe/larcheveque-de-paris-laurent-ulrich-nomme-cardinal-in-extremis-20261213_PNG4WH7WL5BKJOBE7OFFOMQ6CI/",
+            "publishedAt": "2026-12-13T17:44:10.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Qui sont les sept cardinaux qui seront créés par Léon XIV le 22 février prochain ?",
+            "link": "https://www.la-croix.com/religion/qui-sont-les-sept-cardinaux-qui-seront-crees-par-leon-xiv-le-22-fevrier-prochain-20261213",
+            "publishedAt": "2026-12-13T17:37:33.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Consistoire : avec Laurent Ulrich, Léon XIV redonne un cardinal à Paris",
+            "link": "https://www.la-croix.com/religion/consistoire-avec-laurent-ulrich-leon-xiv-redonne-un-cardinal-a-paris-20261213",
+            "publishedAt": "2026-12-13T17:18:59.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Le pape Léon XIV annonce la création de sept cardinaux, dont Laurent Ulrich, archevêque de Paris",
+            "link": "https://www.lejdd.fr/Societe/le-pape-leon-xiv-annonce-la-creation-de-sept-cardinaux-dont-laurent-ulrich-archeveque-de-paris-191269",
+            "publishedAt": "2026-12-13T13:21:28.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "ANSA",
+            "title": "ll Papa nomina i primi cardinali, dalla Curia a New York 7 porpore a febbraio",
+            "link": "https://www.ansa.it/vaticano/notizie/2026/12/13/il-papa-nel-concistoro-del-22-febbraio-nominero-7-nuovi-cardinali_0c13c8ca-01d5-45c3-ad19-02b42146ef3a.html",
+            "publishedAt": "2026-12-13T21:21:20.000Z",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/13/2612911-l-archeveque-de-paris-laurent-ulrich-a-gauche-ici-.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/religion/qui-sont-les-sept-cardinaux-qui-seront-crees-par-leon-xiv-le-22-fevrier-prochain-20261213"
+        },
+        "i18n": {
+          "en": {
+            "title": "Mgr Laurent Ulrich appointed cardinal by Pope Leo XIV",
+            "context": "The Pope regularly elevates bishops and archbishops to the rank of cardinal, giving them a role in the administration of the Church and the pontifical election.",
+            "summary": "Pope Leo XIV announced the creation of seven new cardinals, among whom is Mgr Laurent Ulrich, Archbishop of Paris. The French capital had not had an elector cardinal since 2022. This surprise decision once again attributes a major responsibility to the Parisian archbishop within the College of Cardinals, which will formally meet in Rome on February 22.",
+            "plain": "IN SHORT: Pope Leo XIV has appointed seven new cardinals worldwide, including the Archbishop of Paris, Laurent Ulrich. This restores Paris's representation among the cardinals who elect popes.",
+            "stakes": [
+              "What will be the impact of this appointment on Catholicism in France?",
+              "How will the French presence influence decisions at the Vatican?",
+              "What orientations will be given by the new cardinal promotion?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Monseñor Laurent Ulrich nombrado cardenal por el papa León XIV",
+            "context": "El papa eleva regularmente a obispos y arzobispos al rango de cardenal, otorgándoles un papel en la administración de la Iglesia y en la elección pontificia.",
+            "summary": "El papa León XIV anunció la creación de siete nuevos cardenales, entre los que figura monseñor Laurent Ulrich, arzobispo de París. La capital francesa ya no contaba con un cardenal elector desde 2022. Esta decisión sorpresa atribuye de nuevo al arzobispo parisino una responsabilidad mayor dentro del colegio cardenalicio, que se reunirá formalmente en Roma el 22 de febrero.",
+            "plain": "EN CLARO: El papa León XIV ha designado a siete nuevos cardenales en todo el mundo, entre ellos el arzobispo de París, Laurent Ulrich. Esto devuelve a París un representante entre los cardenales que eligen a los papas.",
+            "stakes": [
+              "¿Cuál será el impacto de este nombramiento en el catolicismo en Francia?",
+              "¿Cómo influirá la presencia francesa en las decisiones en el Vaticano?",
+              "¿Qué orientaciones dará la nueva promoción cardenalicia?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s9832fd874b",
+        "topic": "justice",
+        "title": "Six religieux de Riaumont comparassent pour des violences sur mineurs",
+        "context": "Des affaires concernant des institutions éducatives ou religieuses font l'objet de procédures judiciaires portant sur des faits anciens d'amalgames ou de violences.",
+        "summary": "Le tribunal correctionnel de Béthune accueille le procès de six religieux issus de la communauté traditionaliste de Riaumont. Les prévenus sont poursuivis pour des violences exercées sur des enfants et adolescents accueillis par leur structure. Ces audiences interviennent dans un contexte d'écoute et de prise en compte des témoignages d'anciennes victimes.",
+        "plain": "EN CLAIR : Six religieux d'un établissement traditionaliste du Pas-de-Calais sont jugés devant le tribunal de Béthune. Il leur est reproché d'avoir commis des violences sur des enfants qu'ils accueillaient.",
+        "chart": null,
+        "stakes": [
+          "Quelles responsabilités juridiques seront établies à l'issue du procès ?",
+          "Comment les victimes seront-elles reconnues et accompagnées ?",
+          "Quel suivi institutionnel sera mis en place pour ce type d'établissement ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Affaire Riaumont : l’ombre d’« un demi-siècle de violences » sur des enfants « sans recours, rejetés de tous »",
+            "link": "https://www.lemonde.fr/societe/article/2026/12/13/affaire-riaumont-l-ombre-d-un-demi-siecle-de-violences-sur-des-enfants-sans-recours-rejetes-de-tous_6821418_3224.html",
+            "publishedAt": "2026-12-13T19:40:34.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Violences sur mineurs : six religieux de la communauté traditionaliste de Riaumont jugés à Béthune",
+            "link": "https://www.la-croix.com/societe/violences-sur-mineurs-six-religieux-de-la-communaute-traditionaliste-de-riaumont-juges-a-bethune-20261213",
+            "publishedAt": "2026-12-13T17:20:02.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/11/210/0/2303/1151/644/322/60/0/90ebd15_upload-1-yccxwlqrhwqj-aquindo-proces-riaumont.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/societe/article/2026/12/13/affaire-riaumont-l-ombre-d-un-demi-siecle-de-violences-sur-des-enfants-sans-recours-rejetes-de-tous_6821418_3224.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Six religious figures from Riaumont stand trial for violence against minors",
+            "context": "Cases concerning educational or religious institutions are subject to legal proceedings involving old allegations of abuse or violence.",
+            "summary": "The correctional court of Béthune is hosting the trial of six religious figures from the traditionalist community of Riaumont. The defendants are being prosecuted for violence exerted on children and adolescents welcomed by their structure. These hearings take place in a context of listening to and taking into account the testimonies of former victims.",
+            "plain": "EN CLASH: Six religious figures from a traditionalist establishment in Pas-de-Calais are being judged before the court of Béthune. They are accused of having committed acts of violence against children whom they accommodated.",
+            "stakes": [
+              "What legal responsibilities will be established at the end of the trial?",
+              "How will the victims be recognized and supported?",
+              "What institutional monitoring will be put in place for this type of establishment?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Seis religiosos de Riaumont juzgados por violencia contra menores",
+            "context": "Los casos relativos a instituciones educativas o religiosas son objeto de procedimientos judiciales por hechos antiguos de abusos o violencia.",
+            "summary": "El tribunal correccional de Béthune acoge el juicio de seis religiosos procedentes de la comunidad tradicionalista de Riaumont. Los acusados son procesados por violencia ejercida sobre niños y adolescentes acogidos por su estructura. Estas audiencias se desarrollan en un contexto de escucha y de toma en consideración de los testimonios de antiguas víctimas.",
+            "plain": "EN CLARO: Seis religiosos de un establecimiento tradicionalista de Paso de Calais son juzgados ante el tribunal de Béthune. Se les reprocha haber cometido actos de violencia contra los niños a los que acogían.",
+            "stakes": [
+              "¿Qué responsabilidades jurídicas se establecerán al término del juicio?",
+              "¿Cómo se reconocerá y acompañará a las víctimas?",
+              "¿Qué seguimiento institucional se establecerá para este tipo de establecimiento?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s693aa6ce07",
+        "topic": "sport",
+        "title": "Première défaite de l'équipe de France à l'Euro féminin de handball",
+        "context": "L'équipe de France féminine de handball dispute le tour principal du championnat d'Europe.",
+        "summary": "Lors de leur deuxième match du tour principal du championnat d'Europe, les joueuses de l'équipe de France se sont inclinées face à l'Allemagne sur le score de 22 à 23. Cette défaite constitue leur premier revers de la compétition. Pour accéder au dernier carré du tournoi, la sélection française devra l'emporter lors de ses prochaines rencontres.",
+        "plain": "EN CLAIR : L'équipe de France féminine de handball a perdu son premier match du championnat d'Europe contre l'Allemagne (22-23). Les Bleues devront gagner leur prochain match pour se qualifier en demi-finale.",
+        "chart": null,
+        "stakes": [
+          "Les Françaises parviendront-elles à se qualifier pour les demi-finales ?",
+          "Comment l'équipe réagira-t-elle sur le plan tactique après ce revers ?",
+          "Quel sera l'impact de ce résultat sur le classement final du groupe ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "A l’Euro féminin de handball, les Bleues subissent leur première défaite du tournoi contre l’Allemagne",
+            "link": "https://www.lemonde.fr/sport/article/2026/12/13/a-l-euro-feminin-de-handball-les-bleues-subissent-leur-premiere-defaite-du-tournoi-contre-l-allemagne_6821414_3242.html",
+            "publishedAt": "2026-12-13T19:12:07.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/13/291/0/3497/1748/644/322/60/0/5368db4_ftp-1-vazgqcsxe6tt-afp-e2e7324.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/13/a-l-euro-feminin-de-handball-les-bleues-subissent-leur-premiere-defaite-du-tournoi-contre-l-allemagne_6821414_3242.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "First defeat for the French women's handball team at the European Championship",
+            "context": "The French women's handball team is playing in the main round of the European Championship.",
+            "summary": "During their second main round match of the European Championship, the players of the French team lost to Germany by a score of 22 to 23. This defeat constitutes their first setback of the competition. To reach the final four of the tournament, the French selection will have to win their upcoming matches.",
+            "plain": "IN SHORT: The French women's handball team lost its first match of the European Championship against Germany (22-23). Les Bleues will have to win their next match to qualify for the semi-finals.",
+            "stakes": [
+              "Will the French women manage to qualify for the semi-finals?",
+              "How will the team react tactically after this setback?",
+              "What will be the impact of this result on the final group standings?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Primera derrota de la selección francesa en el Europeo femenino de balonmano",
+            "context": "La selección francesa femenina de balonmano disputa la ronda principal del campeonato de Europa.",
+            "summary": "Durante su segundo partido de la ronda principal del campeonato de Europa, las jugadoras de la selección francesa cayeron ante Alemania por un marcador de 22 a 23. Esta derrota constituye su primer revés de la competición. Para acceder a la fase final del torneo, la selección francesa tendrá que imponerse en sus próximos encuentros.",
+            "plain": "EN CLARO: La selección francesa femenina de balonmano perdió su primer partido del campeonato de Europa contra Alemania (22-23). Las jugadoras francesas tendrán que ganar su próximo partido para clasificarse a semifinales.",
+            "stakes": [
+              "¿Conseguirán las francesas clasificarse para las semifinales?",
+              "¿Cómo reaccionará el equipo a nivel táctico tras este revés?",
+              "¿Cuál será el impacto de este resultado en la clasificación final del grupo?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s871123c68f",
+        "topic": "societe",
+        "title": "Rassemblements interdits et sanctions prononcées autour des lycées",
+        "context": "Des mouvements de blocages lycéens ont entraîné des tensions et des mesures d'ordre public dans les établissements scolaires.",
+        "summary": "La préfecture de police de Paris a pris un arrêté interdisant tout rassemblement non déclaré aux abords de 16 lycées de la capitale. En parallèle, le ministère de l'Éducation nationale signale qu'environ 1 000 élèves ont fait l'objet d'exclusions à la suite des récents blocages, et qu'une trentaine de personnels sont également mis en cause.",
+        "plain": "EN CLAIR : La police a interdit les manifestations non autorisées près de 16 lycées parisiens avant les vacances. En même temps, le ministère annonce l'exclusion de 1 000 élèves liés aux blocages.",
+        "chart": null,
+        "stakes": [
+          "Ces mesures permettront-elles le retour au calme dans les établissements ?",
+          "Quelles suites disciplinaires et administratives seront données ?",
+          "Comment s'organisera la fin du trimestre scolaire dans les lycées concernés ?"
+        ],
+        "sources": [
+          {
+            "name": "Ouest-France",
+            "title": "La préfecture de police de Paris interdit « tout rassemblement non déclaré à proximité » de 16 lycées",
+            "link": "https://www.ouest-france.fr/economie/social/la-prefecture-de-police-de-paris-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-f79058b8-f73a-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-13T21:39:13.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Blocages lycéens : 1 000 élèves exclus et 30 personnels mis en cause",
+            "link": "https://www.lejdd.fr/Societe/blocages-lyceens-1-000-eleves-exclus-et-30-personnels-mis-en-cause-191266",
+            "publishedAt": "2026-12-13T10:52:23.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjQ3M2YzNmU1YmViYzQxNDEyOTA1NDYyNmYxYjllMmY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c6725a1e6501cbd5f1745eba0ef3739e0a379cfd04d9ba60fd19c7b7dcd23ba6",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/economie/social/la-prefecture-de-police-de-paris-interdit-tout-rassemblement-non-declare-a-proximite-de-16-lycees-f79058b8-f73a-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        "i18n": {
+          "en": {
+            "title": "Prohibited gatherings and sanctions around high schools",
+            "context": "High school blockade movements have led to tensions and public order measures in educational establishments.",
+            "summary": "The Paris police prefecture issued a decree banning any unauthorized gatherings around 16 high schools in the capital. Meanwhile, the Ministry of National Education reports that around 1,000 students have faced exclusions following recent blockades, and about thirty staff members are also under investigation.",
+            "plain": "IN SHORT: Police banned unauthorized protests near 16 Parisian high schools before the holidays. At the same time, the ministry announced the exclusion of 1,000 students linked to the blockades.",
+            "stakes": [
+              "Will these measures allow a return to calm in the establishments?",
+              "What disciplinary and administrative follow-up will be given?",
+              "How will the end of the school term be organized in the concerned high schools?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Concentraciones prohibidas y sanciones dictadas en torno a los institutos",
+            "context": "Los movimientos de bloqueo en los institutos han provocado tensiones y medidas de orden público en los centros educativos.",
+            "summary": "La prefectura de policía de París emitió un decreto que prohíbe cualquier concentración no declarada en las inmediaciones de 16 institutos de la capital. Paralelamente, el Ministerio de Educación Nacional señala que alrededor de 1.000 alumnos han sido objeto de exclusiones tras los recientes bloqueos, y una treintena de miembros del personal también están siendo investigados.",
+            "plain": "EN CLARO: La policía prohibió las manifestaciones no autorizadas cerca de 16 institutos parisinos antes de las vacaciones. Al mismo tiempo, el ministerio anunció la exclusión de 1.000 alumnos relacionados con los bloqueos.",
+            "stakes": [
+              "¿Permitirán estas medidas el retorno a la calma en los centros?",
+              "¿Qué consecuencias disciplinarias y administrativas se aplicarán?",
+              "¿Cómo se organizará el final del trimestre escolar en los institutos afectados?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s668a3bbfa1",
+        "topic": "culture",
+        "title": "Shana Mendes est couronnée Miss France 2027",
+        "context": "Le concours annuel d'élection de Miss France réunit des représentantes de chaque région française.",
+        "summary": "L'étudiante Shana Mendes, âgée de 19 ans et représentant la région Nord-Pas-de-Calais, a remporté l'élection de Miss France 2027 lors du concours organisé samedi. Sa victoire confirme la réussite régulière de cette région administrative dans la compétition nationale, avec cinq titres décrochés sur les douze dernières éditions.",
+        "plain": "EN CLAIR : Shana Mendes, candidate de 19 ans du Nord-Pas-de-Calais, a remporté le titre de Miss France 2027. Sa région confirme ses bons résultats au concours depuis plusieurs années.",
+        "chart": null,
+        "stakes": [
+          "Quels seront les engagements et déplacements de la nouvelle ambassadrice ?",
+          "Quel sera le rayonnement de cette élection dans la région gagnante ?",
+          "Comment l'organisation du concours fait-elle évoluer ses critères de sélection ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Miss France 2027 : Shana Mendes, Miss Nord-Pas-de-Calais, couronnée",
+            "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-13T14:50:36.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/kfg4pgnqi4FZYVn_fhoKf3Xlf8g/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/13/6b1e8fe5082bd921933121.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/miss-france-2027-shana-mendes-miss-nord-pas-de-calais-couronnee_8327673.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Shana Mendes is crowned Miss France 2027",
+            "context": "The annual Miss France pageant brings together representatives from each French region.",
+            "summary": "19-year-old student Shana Mendes, representing the Nord-Pas-de-Calais region, won the Miss France 2027 election during the contest held on Saturday. Her victory confirms the consistent success of this administrative region in the national competition, with five titles won over the past twelve editions.",
+            "plain": "IN SHORT: Shana Mendes, a 19-year-old candidate from Nord-Pas-de-Calais, won the Miss France 2027 title. Her region confirms its strong results in the contest over recent years.",
+            "stakes": [
+              "What will be the engagements and travel of the new ambassador?",
+              "What will be the impact of this election in the winning region?",
+              "How is the contest organization evolving its selection criteria?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Shana Mendes es coronada Miss Francia 2027",
+            "context": "El certamen anual de elección de Miss Francia reúne a representantes de cada región francesa.",
+            "summary": "La estudiante Shana Mendes, de 19 años y representante de la región Norte-Paso de Calais, ganó la elección de Miss Francia 2027 en el concurso celebrado el sábado. Su victoria confirma el éxito constante de esta región administrativa en la competición nacional, con cinco títulos obtenidos en las últimas doce ediciones.",
+            "plain": "EN CLARO: Shana Mendes, candidata de 19 años de Norte-Paso de Calais, ganó el título de Miss Francia 2027. Su región confirma sus buenos resultados en el concurso desde hace varios años.",
+            "stakes": [
+              "¿Cuáles serán los compromisos y desplazamientos de la nueva embajadora?",
+              "¿Qué repercusión tendrá esta elección en la región ganadora?",
+              "¿Cómo evoluciona la organización del concurso sus criterios de selección?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s9f34d6ba1f",
+        "topic": "sport",
+        "title": "Émilien Claude décroche une troisième place en biathlon au Grand-Bornand",
+        "context": "La coupe du monde de biathlon fait étape en France avec des épreuves de tir et de ski de fond.",
+        "summary": "Le biathlète français Émilien Claude s'est hissé sur le podium lors de l'épreuve de mass start organisée au Grand-Bornand. Grâce à une prestation parfaite sur le pas de tir avec 20 cibles touchées sur 20 tentatives, le sportif vosgien se classe à la troisième position derrière deux compétiteurs norvégiens.",
+        "plain": "EN CLAIR : Le Français Émilien Claude a fini 3e de la course de mass start au Grand-Bornand. Il a réalisé un sans-faute parfait au tir avec 20 cibles réussies sur 20.",
+        "chart": null,
+        "stakes": [
+          "Comment ce résultat influencera-t-il la suite de sa saison sportive ?",
+          "Quelle sera la dynamique de l'équipe de France masculine de biathlon ?",
+          "Quel est l'impact de ce podium à domicile devant le public français ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "Biathlon : le Français Émilien Claude réalise son rêve de podium au Grand-Bornand",
+            "link": "https://www.humanite.fr/sports/biathlon/biathlon-le-francais-emilien-claude-realise-son-reve-de-podium-au-grand-bornand",
+            "publishedAt": "2026-12-13T17:49:03.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_E2DP2LQ.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/sports/biathlon/biathlon-le-francais-emilien-claude-realise-son-reve-de-podium-au-grand-bornand"
+        },
+        "i18n": {
+          "en": {
+            "title": "Émilien Claude takes third place in biathlon at Le Grand-Bornand",
+            "context": "The Biathlon World Cup stops in France with shooting and cross-country skiing events.",
+            "summary": "French biathlete Émilien Claude climbed onto the podium during the mass start event held in Le Grand-Bornand. Thanks to a flawless performance on the shooting range with 20 targets hit out of 20 attempts, the Vosges athlete ranked in third position behind two Norwegian competitors.",
+            "plain": "IN SHORT: Frenchman Émilien Claude finished 3rd in the mass start race in Le Grand-Bornand. He achieved a flawless shooting performance with 20 out of 20 successful targets.",
+            "stakes": [
+              "How will this result influence the rest of his sports season?",
+              "What will be the dynamic of the French men's biathlon team?",
+              "What is the impact of this home podium in front of the French audience?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Émilien Claude consigue un tercer puesto en biatlón en Le Grand-Bornand",
+            "context": "La Copa del Mundo de biatlón hace una parada en Francia con pruebas de tiro y esquí de fondo.",
+            "summary": "El biatleta francés Émilien Claude subió al podio en la prueba de salida en masa celebrada en Le Grand-Bornand. Gracias a una actuación perfecta en el campo de tiro con 20 dianas acertadas de 20 intentos, el deportista de los Vosgos se clasifica en tercera posición por detrás de dos competidores noruegos.",
+            "plain": "EN CLARO: El francés Émilien Claude quedó 3º en la carrera de salida en masa en Le Grand-Bornand. Logró un pleno perfecto en el tiro con 20 dianas acertadas de 20.",
+            "stakes": [
+              "¿Cómo influirá este resultado en el resto de su temporada deportiva?",
+              "¿Cuál será la dinámica del equipo masculino francés de biatlón?",
+              "¿Qué impacto tiene este podio en casa ante el público francés?"
+            ],
+            "chart": null
+          }
+        }
+      }
+    ],
+    "monde": [
+      {
+        "id": "scc060f5b90",
+        "topic": "international",
+        "title": "Le sommet du G20 s'ouvre à Miami sous tension diplomatique",
+        "context": "Le G20 rassemble les dirigeants des plus grandes économies mondiales. Cette édition est organisée par le président américain Donald Trump dans ses propriétés en Floride.",
+        "summary": "Les chefs d'État et de gouvernement se réunissent à Miami pour aborder le commerce mondial et les conflits internationaux. Le président américain défend une approche axée sur la souveraineté nationale et le rejet du multilatéralisme. Les discussions s'annoncent difficiles sur les déclarations finales, alors que la Chine et plusieurs pays émergents s'opposent à certaines formulations américaines. Le président russe Vladimir Poutine doit intervenir à distance par visioconférence, provoquant des réticences chez plusieurs dirigeants européens. De son côté, le président ukrainien Volodymyr Zelensky a appelé les participants à soutenir Kiev et à ne pas oublier la responsabilité de la Russie.",
+        "plain": "EN CLAIR : Les leaders des grandes puissances se réunissent aux États-Unis pour discuter d'économie et de diplomatie. Le président américain veut imposer son rythme, mais plusieurs pays s'opposent à ses propositions, rendant un accord commun incertain.",
+        "chart": null,
+        "stakes": [
+          "Risque d'absence de déclaration commune à l'issue du sommet",
+          "Tensions entre les États-Unis et leurs partenaires commerciaux",
+          "Perspectives d'évolution des échanges diplomatiques sur le conflit en Ukraine"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "Steve Witkoff et Jared Kushner, les envoyés très spécieux de Donald Trump pour résoudre la guerre en Ukraine",
+            "link": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html",
+            "publishedAt": "2026-12-13T19:30:08.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Figaro",
+            "title": "À Miami, Donald Trump reçoit le G20 dans le rejet du multilatéralisme",
+            "link": "https://www.lefigaro.fr/international/a-miami-donald-trump-recoit-le-g20-dans-le-rejet-du-multilateralisme-20261213",
+            "publishedAt": "2026-12-13T19:45:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Burnham hopes to confront Putin over Ukraine at G20 summit",
+            "link": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit",
+            "publishedAt": "2026-12-13T20:00:12.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "NPR",
+            "title": "The era of globalism is over, says the Trump administration ahead of G20 summit",
+            "link": "https://www.npr.org/2026/12/13/nx-s1-6072193/the-era-of-globalism-is-over-says-the-trump-administration-ahead-of-g20-summit",
+            "publishedAt": "2026-12-13T22:01:49.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "U.S. President Donald Trump urges respect for Vladimir Putin as U.K. vows to ‘call out’ Russia at G20",
+            "link": "https://www.thehindu.com/news/international/us-president-donald-trump-urges-respect-for-vladimir-putin-as-uk-vows-to-call-out-russia-at-g20/article71812611.ece",
+            "publishedAt": "2026-12-14T01:04:02.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Hindu",
+            "title": "World leaders arrive for Trump-hosted G20, Putin to join on Zoom",
+            "link": "https://www.thehindu.com/news/international/world-leaders-arrive-for-trump-hosted-g20-putin-to-join-on-zoom/article71811961.ece",
+            "publishedAt": "2026-12-13T22:07:35.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "G20 risks first summit without joint declaration as China, developing nations defy the US",
+            "link": "https://www.scmp.com/news/china/diplomacy/article/3377924/g20-risks-first-summit-without-joint-declaration-china-developing-nations-defy-us",
+            "publishedAt": "2026-12-14T00:00:56.000Z",
+            "lang": "en",
+            "country": "HK"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "EN DIRECT, guerre en Ukraine : à la veille du sommet du G20 à Miami, auquel Vladimir Poutine devrait participer par visioconférence, Volodymyr Zelensky demande aux participants de ne pas oublier qui est l’agresseur",
+            "link": "https://www.lemonde.fr/international/live/2026/12/13/en-direct-guerre-en-ukraine-a-la-veille-du-sommet-du-g20-a-miami-auquel-vladimir-poutine-devrait-participer-par-visioconference-volodymyr-zelensky-demande-aux-participants-de-ne-pas-oublier-qui-est-l-agresseur_6821338_3210.html",
+            "publishedAt": "2026-12-13T20:05:15.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/01/0/0/6151/3075/644/322/60/0/3675852_ftp-1-3y1llquc2vsj-2026-12-01t192115z-689446977-rc27zoa2xcre-rtrmadp-3-ukraine-crisis-usa-congress.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/13/steve-witkoff-et-jared-kushner-les-envoyes-tres-specieux-de-donald-trump-pour-resoudre-le-conflit-ukrainien_6821415_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "G20 summit opens in Miami amid diplomatic tensions",
+            "context": "The G20 brings together the leaders of the world's largest economies. This edition is hosted by US President Donald Trump at his properties in Florida.",
+            "summary": "Heads of state and government are meeting in Miami to address global trade and international conflicts. The US president is defending an approach focused on national sovereignty and the rejection of multilateralism. Discussions are expected to be difficult regarding the final declarations, as China and several emerging countries oppose certain American formulations. Russian President Vladimir Putin is scheduled to speak remotely via videoconference, causing reluctance among several European leaders. Meanwhile, Ukrainian President Volodymyr Zelensky called on participants to support Kyiv and not forget Russia's responsibility.",
+            "plain": "IN SHORT: Leaders of major powers are gathering in the United States to discuss economy and diplomacy. The US president wants to dictate the pace, but several countries oppose his proposals, making a joint agreement uncertain.",
+            "stakes": [
+              "Risk of the absence of a joint declaration at the end of the summit",
+              "Tensions between the United States and their commercial partners",
+              "Prospects for the evolution of diplomatic talks on the conflict in Ukraine"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "La cumbre del G20 se inaugura en Miami bajo tensión diplomática",
+            "context": "El G20 reúne a los líderes de las mayores economías mundiales. Esta edición está organizada por el presidente estadounidense Donald Trump en sus propiedades de Florida.",
+            "summary": "Los jefes de Estado y de gobierno se reúnen en Miami para abordar el comercio mundial y los conflictos internacionales. El presidente estadounidense defiende un enfoque centrado en la soberanía nacional y el rechazo al multilateralismo. Las discusiones se perfilan difíciles sobre las declaraciones finales, mientras que China y varios países emergentes se oponen a ciertas formulaciones estadounidenses. Está previsto que el presidente ruso, Vladímir Putin, intervenga a distancia por videoconferencia, lo que genera reticencias entre varios dirigentes europeos. Por su parte, el presidente ucraniano, Volodímir Zelenski, instó a los participantes a apoyar a Kiev y a no olvidar la responsabilidad de Rusia.",
+            "plain": "EN CLARO: Los líderes de las grandes potencias se reúnen en Estados Unidos para debatir sobre economía y diplomacia. El presidente estadounidense quiere imponer su ritmo, pero varios países se oponen a sus propuestas, lo que hace incierto un acuerdo común.",
+            "stakes": [
+              "Riesgo de ausencia de una declaración conjunta al término de la cumbre",
+              "Tensiones entre Estados Unidos y sus socios comerciales",
+              "Perspectivas de evolución de las conversaciones diplomáticas sobre el conflicto en Ucrania"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s95b4ce6c5a",
+        "topic": "international",
+        "title": "Série d'explosions meurtrières dans une usine de défense en Serbie",
+        "context": "L'usine Prva Iskra, située dans la localité de Barič près de Belgrade, est spécialisée dans la fabrication d'explosifs militaires et civils. Le site constitue un élément central de l'industrie de défense serbe.",
+        "summary": "Une série de puissantes déflagrations a ravagé le site industriel et détruit de nombreuses habitations environnantes durant la nuit. Le bilan fait état d'au moins 14 morts et de plus de 1 700 blessés. Le gouvernement serbe a décrété trois jours de deuil national alors que des milliers de riverains ont dû être évacués. Les autorités poursuivent leurs recherches pour déterminer l'origine de la catastrophe sans exclure la piste d'un sabotage ou d'un accident. Cet événement met à l'épreuve l'appareil de sécurité du pays et son secteur de défense.",
+        "plain": "EN CLAIR : Une usine d'explosifs serbe a été détruite par une série de déflagrations catastrophiques. On déplore de nombreuses victimes et d'immenses dégâts, tandis que les enquêteurs cherchent à comprendre si c'est un accident ou un acte malveillant.",
+        "chart": null,
+        "stakes": [
+          "Impact sur la sécurité et la production des armements en Serbie",
+          "Prise en charge et relogement des milliers de riverains touchés",
+          "Risque d'escalade politique si la piste du sabotage est confirmée"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "Explosion dans une usine en Serbie : le bilan passe à 14 morts après la découverte de nouveaux corps ; le pays entame trois jours de deuil national",
+            "link": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html",
+            "publishedAt": "2026-12-13T18:36:02.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "En Serbie, la stupeur après l’explosion dévastatrice d’une usine : «Cette nuit-là fait remonter des souvenirs enfouis»",
+            "link": "https://www.liberation.fr/international/europe/en-serbie-la-stupeur-apres-lexplosion-devastatrice-dune-usine-de-munitions-que-fait-cet-endroit-au-milieu-dune-zone-industrielle-20261213_ENKARLGSZRFYNOI255HHJBQ77A/",
+            "publishedAt": "2026-12-13T18:34:36.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Explosion dans une usine en Serbie : après la catastrophe, le pays en quête d’explications",
+            "link": "https://www.la-croix.com/international/explosion-dans-une-usine-en-serbie-apres-la-catastrophe-le-pays-en-quete-d-explications-20261213",
+            "publishedAt": "2026-12-13T17:03:08.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+            "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-13T20:59:41.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "BBC News",
+            "title": "What we know about the deadly Serbia factory blast",
+            "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-13T20:26:25.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Sky News",
+            "title": "Three days of mourning begin after deadly blast at Serbia explosives factory",
+            "link": "https://news.sky.com/story/three-days-of-mourning-begin-after-deadly-blast-at-serbia-explosives-factory-13623247",
+            "publishedAt": "2026-12-13T04:06:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Visions of Apocalypse for Neighbors of Explosives Plant That Blew Up",
+            "link": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosive-factory-survivors.html",
+            "publishedAt": "2026-12-13T22:39:32.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Massive factory blasts kill at least 11, injure more than 1,700 as officials refuse to rule out 'sabotage'",
+            "link": "https://www.foxnews.com/world/massive-factory-blasts-kill-least-11-injure-more-1600-officials-refuse-rule-out-sabotage",
+            "publishedAt": "2026-12-12T14:52:57.000Z",
+            "lang": "en",
+            "country": "US"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/12/112/0/5116/2558/644/322/60/0/e715bb4_ftp-1-47kdfx9apnqb-75f6f50c25ea47229fc26246eb853b2b-0-3a86937d2cea4905b7f1ff1984fb58fa.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/13/explosion-dans-une-usine-en-serbie-le-bilan-passe-a-14-morts-apres-la-decouverte-de-nouveaux-corps-le-pays-entame-trois-jours-de-deuil-national_6821355_3211.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Series of deadly explosions at a defense factory in Serbia",
+            "context": "The Prva Iskra factory, located in the town of Barič near Belgrade, specializes in the manufacture of military and civil explosives. The site is a central element of the Serbian defense industry.",
+            "summary": "A series of powerful blasts devastated the industrial site and destroyed numerous surrounding homes during the night. The death toll stands at least 14 dead with over 1,700 injured. The Serbian government declared three days of national mourning as thousands of local residents had to be evacuated. Authorities are continuing their investigations to determine the origin of the catastrophe without ruling out the possibility of sabotage or an accident. This event tests the country's security apparatus and defense sector.",
+            "plain": "IN SHORT: A Serbian explosives factory was destroyed by a series of catastrophic blasts. Numerous casualties and immense damage are reported, while investigators seek to understand whether it was an accident or a malicious act.",
+            "stakes": [
+              "Impact on security and arms production in Serbia",
+              "Care and relocation of thousands of affected local residents",
+              "Risk of political escalation if the sabotage theory is confirmed"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Serie de explosiones mortales en una fábrica de defensa en Serbia",
+            "context": "La fábrica Prva Iskra, situada en la localidad de Barič, cerca de Belgrado, está especializada en la fabricación de explosivos militares y civiles. El sitio constituye un elemento central de la industria de defensa serbia.",
+            "summary": "Una serie de potentes detonaciones arrasó el emplazamiento industrial y destruyó numerosas viviendas de los alrededores durante la noche. El balance provisional es de al menos 14 muertos y más de 1.700 heridos. El gobierno serbio decretó tres días de luto nacional mientras miles de vecinos tuvieron que ser evacuados. Las autoridades continúan sus investigaciones para determinar el origen de la catástrofe sin descartar la pista de un sabotaje o un accidente. Este acontecimiento pone a prueba el aparato de seguridad del país y su sector de defensa.",
+            "plain": "EN CLARO: Una fábrica de explosivos serbia fue destruida por una serie de detonaciones catastróficas. Se lamentan numerosas víctimas y daños inmensos, mientras los investigadores tratan de averiguar si se trata de un accidente o de un acto malintencionado.",
+            "stakes": [
+              "Impacto en la seguridad y la producción de armamento en Serbia",
+              "Atención y realojamiento de los miles de vecinos afectados",
+              "Riesgo de escalada política si se confirma la pista del sabotaje"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sd66b7821be",
+        "topic": "international",
+        "title": "Nouveau gouvernement en Israël et révision de la diplomatie",
+        "context": "Un nouveau gouvernement dirigé par le premier ministre Gadi Eisenkot a pris ses fonctions en Israël. Cette prise de pouvoir marque le départ de Benyamin Nétanyahou après une période politique tumultueuse.",
+        "summary": "Le nouveau ministre des affaires étrangères Yaïr Lapid a exprimé une rupture diplomatique en qualifiant les souffrances de la population de Gaza de tragédie humaine. Le gouvernement souhaite rétablir des relations plus étroites avec ses alliés traditionnels, notamment les États-Unis. De son côté, Benyamin Nétanyahou a réuni des milliers de partisans à Tel-Aviv pour protester contre la nouvelle équipe au pouvoir et promettre un retour aux affaires. Le premier ministre Gadi Eisenkot doit se rendre la semaine prochaine à Mar-a-Lago pour rencontrer Donald Trump.",
+        "plain": "EN CLAIR : Un nouveau gouvernement a remplacé Benyamin Nétanyahou en Israël et adopte un langage plus modéré sur la situation humanitaire. L'ancien dirigeant conteste ce changement et promet de repasser à l'offensive.",
+        "chart": null,
+        "stakes": [
+          "Stabilité du nouveau gouvernement face aux manifestations de l'opposition",
+          "Réorientation des aliances internationales et des partenariats d'Israël",
+          "Évolution de la situation humanitaire dans la bande de Gaza"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "« Les souffrances des habitants de Gaza constituent une tragédie humaine » : le virage diplomatique du gouvernement Eisenkot",
+            "link": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html",
+            "publishedAt": "2026-12-13T19:32:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Sky News",
+            "title": "Netanyahu 'proud' of demonstrators after clashes in Tel Aviv, saying 'we've only just begun'",
+            "link": "https://news.sky.com/story/netanyahu-proud-of-demonstrators-after-violent-clashes-in-tel-aviv-13623301",
+            "publishedAt": "2026-12-13T12:24:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The New York Times",
+            "title": "A Chance for a U.S.-Israel Reset",
+            "link": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
+            "publishedAt": "2026-12-13T20:33:32.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "New Israeli leader Gadi Eisenkot set to meet Trump at Mar-a-Lago next week",
+            "link": "https://www.washingtonpost.com/world/2026/12/13/new-israeli-leader-gadi-eisenkot-set-meet-trump-mar-a-lago-next-week/",
+            "publishedAt": "2026-12-13T20:54:29.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Netanyahu, now ex-prime minister, rallies supporters against Israel’s new leader",
+            "link": "https://www.washingtonpost.com/world/2026/12/13/netanyahu-now-ex-prime-minister-rallies-supporters-against-israels-new-leader/",
+            "publishedAt": "2026-12-13T20:00:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "Trump Is Preparing to Host New Israeli Leader at Mar-a-Lago Next Week",
+            "link": "https://www.wsj.com/world/middle-east/trump-is-preparing-to-host-new-israeli-leader-at-mar-a-lago-next-week-7fddd9f1?mod=rss_worldnews",
+            "publishedAt": "2026-12-13T20:26:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
+            "link": "https://www.foxnews.com/world/netanyahu-vows-political-comeback-supporters-rally-against-israels-new-government-we-will-return",
+            "publishedAt": "2026-12-12T23:47:36.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Gaza : changement de ton de la diplomatie israélienne sous l’impulsion du nouveau gouvernement, qui qualifie « la souffrance » des Gazaouis de « tragédie humaine »",
+            "link": "https://www.lemonde.fr/international/article/2026/12/13/changement-de-ton-de-la-diplomatie-israelienne-sous-l-impulsion-du-nouveau-gouvernement-qui-reconnait-la-tragedie-humaine-a-gaza_6821417_3210.html",
+            "publishedAt": "2026-12-13T19:36:07.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/13/161/0/6000/3000/644/322/60/0/0977ce5_ftp-1-lctwqdrgbig5-afp-e2de4wh.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/13/les-souffrances-des-habitants-de-gaza-constituent-une-tragedie-humaine-le-virage-diplomatique-du-gouvernement-eisenkot_6821416_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "New government in Israel and revision of diplomacy",
+            "context": "A new government led by Prime Minister Gadi Eisenkot has taken office in Israel. This transfer of power marks the departure of Benjamin Netanyahu after a turbulent political period.",
+            "summary": "New Foreign Minister Yair Lapid expressed a diplomatic break by describing the suffering of the Gaza population as a human tragedy. The government wishes to restore closer relations with its traditional allies, notably the United States. Meanwhile, Benjamin Netanyahu gathered thousands of supporters in Tel Aviv to protest against the new ruling team and promise a return to power. Prime Minister Gadi Eisenkot is scheduled to visit Mar-a-Lago next week to meet Donald Trump.",
+            "plain": "IN SHORT: A new government has replaced Benjamin Netanyahu in Israel and is adopting more moderate language regarding the humanitarian situation. The former leader is contesting this change and promises to go back on the offensive.",
+            "stakes": [
+              "Stability of the new government facing opposition protests",
+              "Reorientation of international alliances and Israel's partnerships",
+              "Evolution of the humanitarian situation in the Gaza Strip"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Nuevo gobierno en Israel y revisión de la diplomacia",
+            "context": "Un nuevo gobierno dirigido por el primer ministro Gadi Eisenkot ha asumido el cargo en Israel. Esta toma de posesión marca la salida de Benjamín Netanyahu tras un periodo político tumultuoso.",
+            "summary": "El nuevo ministro de Asuntos Exteriores, Yair Lapid, expresó una ruptura diplomática al calificar el sufrimiento de la población de Gaza de tragedia humana. El gobierno desea restablecer relaciones más estrechas con sus aliados tradicionales, en particular Estados Unidos. Por su parte, Benjamín Netanyahu reunió a miles de partidarios en Tel Aviv para protestar contra el nuevo equipo en el poder y prometer un regreso a los negocios. El primer ministro Gadi Eisenkot tiene previsto viajar la próxima semana a Mar-a-Lago para reunirse con Donald Trump.",
+            "plain": "EN CLARO: Un nuevo gobierno ha sustituido a Benjamín Netanyahu en Israel y adopta un lenguaje más moderado sobre la situación humanitaria. El exdirigente impugna este cambio y promete volver a la ofensiva.",
+            "stakes": [
+              "Estabilidad del nuevo gobierno frente a las manifestaciones de la oposición",
+              "Reorientación de las alianzas internacionales y de las asociaciones de Israel",
+              "Evolución de la situación humanitaria en la Franja de Gaza"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s25c1253500",
+        "topic": "international",
+        "title": "Le Royaume-Uni alerte sur une intensification des attaques russes",
+        "context": "Depuis le début de l'invasion de l'Ukraine, les pays membres de l'OTAN accusent régulièrement Moscou de mener des cyberattaques et des actions de déstabilisation.",
+        "summary": "Selon un rapport déclassifié des services de renseignement britanniques, la Russie prévoit d'accentuer la pression militaire et hybride en 2027. Les autorités militaires britanniques avertissent que le Kremlin va intensifier ses attaques en Ukraine tout en ciblant les pays européens. Ces opérations incluraient des actes de sabotage, des attaques informatiques et des campagnes de désinformation. L'objectif recherché par Moscou serait de fragiliser le soutien occidental apporté à l'armée ukrainienne.",
+        "plain": "EN CLAIR : Les services de renseignement britanniques préviennent que la Russie compte multiplier les cyberattaques et les sabotages en Europe. Moscou chercherait ainsi à décourager les pays alliés de soutenir l'Ukraine.",
+        "chart": null,
+        "stakes": [
+          "Renforcement des défenses informatiques et des infrastructures européennes",
+          "Maintien de la cohésion des pays membres de l'OTAN",
+          "Risque d'escalade directe entre la Russie et les pays alliés"
+        ],
+        "sources": [
+          {
+            "name": "Sky News",
+            "title": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe",
+            "link": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561",
+            "publishedAt": "2026-12-13T22:20:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
+            "link": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
+            "publishedAt": "2026-12-14T00:01:05.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Russia to intensify Ukraine attacks and hybrid warfare in 2027, UK military chief to warn",
+            "link": "https://www.straitstimes.com/world/europe/russia-to-intensify-ukraine-attacks-and-hybrid-warfare-in-2027-uk-military-chief-to-warn",
+            "publishedAt": "2026-12-14T00:08:29.000Z",
+            "lang": "en",
+            "country": "SG"
+          }
+        ],
+        "image": {
+          "url": "https://e3.365dm.com/26/12/1920x1080/skynews-russia-moscow-red-square_7432561.jpg?20261213224809",
+          "credit": "Sky News",
+          "link": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561"
+        },
+        "i18n": {
+          "en": {
+            "title": "UK warns of an escalation in Russian attacks",
+            "context": "Since the beginning of the invasion of Ukraine, NATO member countries have regularly accused Moscow of carrying out cyberattacks and destabilization actions.",
+            "summary": "According to a declassified British intelligence report, Russia plans to increase military and hybrid pressure in 2027. British military authorities warn that the Kremlin will intensify its attacks in Ukraine while targeting European countries. These operations would include acts of sabotage, cyberattacks, and disinformation campaigns. The objective sought by Moscow would be to weaken Western support for the Ukrainian army.",
+            "plain": "IN SHORT: British intelligence services warn that Russia intends to increase cyberattacks and sabotage in Europe. Moscow is reportedly seeking to discourage allied countries from supporting Ukraine.",
+            "stakes": [
+              "Strengthening of European IT defenses and infrastructure",
+              "Maintaining the cohesion of NATO member countries",
+              "Risk of direct escalation between Russia and allied countries"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "El Reino Unido advierte sobre una intensificación de los ataques rusos",
+            "context": "Desde el inicio de la invasión de Ucrania, los países miembros de la OTAN han acusado regularmente a Moscú de llevar a cabo ciberataques y acciones de desestabilización.",
+            "summary": "Según un informe desclasificado de los servicios de inteligencia británicos, Rusia planea aumentar la presión militar e híbrida en 2027. Las autoridades militares británicas advierten que el Kremlin intensificará sus ataques en Ucrania mientras apunta a los países europeos. Estas operaciones incluirían actos de sabotaje, ataques informáticos y campañas de desinformación. El objetivo buscado por Moscú sería debilitar el apoyo occidental brindado al ejército ucraniano.",
+            "plain": "EN CLARO: Los servicios de inteligencia británicos advierten que Rusia planea multiplicar los ciberataques y sabotajes en Europa. Moscú buscaría así disuadir a los países aliados de apoyar a Ucrania.",
+            "stakes": [
+              "Refuerzo de las defensas informáticas y de las infraestructuras europeas",
+              "Mantenimiento de la cohesión de los países miembros de la OTAN",
+              "Riesgo de escalada directa entre Rusia y los países aliados"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s02ecface52",
+        "topic": "societe",
+        "title": "Vague d'hommages aux États-Unis après un meurtre dans le métro",
+        "context": "Liang Jie Cai, connu sous le nom de Jacky, était un chef cuisinier d'origine chinoise installé à New York.",
+        "summary": "Plus de cent rassemblements ont été organisés dans au moins 84 villes américaines pour honorer la mémoire du cuisinier. La victime est décédée à la suite d'une agression commise par des adolescents dans le métro de New York. Sa famille demande justice et appelle à l'unité de la population face à cette violence. Le drame suscite une vive émotion au sein de la communauté asiatique et relance les débats sur la sécurité et le traitement de la délinquance juvénile.",
+        "plain": "EN CLAIR : L'agression mortelle d'un cuisinier dans le métro de New York a provoqué une vague de rassemblements partout dans le pays. La communauté exige justice et demande un renforcement de la sécurité dans les transports.",
+        "chart": null,
+        "stakes": [
+          "Débat national sur la justice appliquée aux mineurs aux États-Unis",
+          "Protection et sentiment de sécurité des communautés minoritaires",
+          "Réponse des autorités locales face à la criminalité urbaine"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Family of chef killed in NYC subway attack calls for unity as rallies honour him across US",
+            "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-13T19:22:18.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Sky News",
+            "title": "Family of Chinese chef killed in subway attack arrive in US, Trump confirms",
+            "link": "https://news.sky.com/story/family-of-chinese-chef-killed-in-subway-attack-arrive-in-us-trump-confirms-13623244",
+            "publishedAt": "2026-12-13T00:59:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Après le meurtre brutal de Jacky Liang par des adolescents à New York, le débat sur la justice des mineurs monte aux Etats-Unis",
+            "link": "https://www.lemonde.fr/international/article/2026/12/13/apres-le-meurtre-brutal-de-jacky-liang-par-des-adolescents-a-new-york-le-debat-sur-la-justice-des-mineurs-monte-aux-etats-unis_6821412_3210.html",
+            "publishedAt": "2026-12-13T18:27:07.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/548b/live/3ae38450-f67d-11f1-a7ee-e9bb23496bbd.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Wave of tributes in the United States following a murder in the subway",
+            "context": "Liang Jie Cai, known as Jacky, was a Chinese-born chef living in New York.",
+            "summary": "More than a hundred gatherings were organized in at least 84 American cities to honor the memory of the chef. The victim died following an assault committed by teenagers in the New York subway. His family is demanding justice and calling for population unity in the face of this violence. The tragedy has sparked deep emotion within the Asian community and revived debates on security and the handling of juvenile delinquency.",
+            "plain": "IN SHORT: The fatal assault of a chef in the New York subway has sparked a wave of gatherings across the country. The community is demanding justice and calling for enhanced security in public transport.",
+            "stakes": [
+              "National debate on justice applied to minors in the United States",
+              "Protection and sense of security for minority communities",
+              "Response of local authorities to urban crime"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Ola de homenajes en Estados Unidos tras un asesinato en el metro",
+            "context": "Liang Jie Cai, conocido como Jacky, era un chef de origen chino instalado en Nueva York.",
+            "summary": "Se organizaron más de un centenar de concentraciones en al menos 84 ciudades estadounidenses para honrar la memoria del cocinero. La víctima falleció tras una agresión cometida por adolescentes en el metro de Nueva York. Su familia exige justicia y pide la unidad de la población ante esta violencia. El drama suscita una profunda emoción en el seno de la comunidad asiática y reaviva los debates sobre la seguridad y el tratamiento de la delincuencia juvenil.",
+            "plain": "EN CLARO: La agresión mortal a un cocinero en el metro de Nueva York provocó una ola de concentraciones en todo el país. La comunidad exige justicia y pide un refuerzo de la seguridad en el transporte.",
+            "stakes": [
+              "Debate nacional sobre la justicia aplicada a los menores en Estados Unidos",
+              "Protección y sentimiento de seguridad de las comunidades minoritarias",
+              "Respuesta de las autoridades locales frente a la criminalidad urbana"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s5a38b4913f",
+        "topic": "economie",
+        "title": "Accord commercial majeur scellé entre le Canada et l'Inde",
+        "context": "Les relations entre Ottawa et New Delhi s'étaient fortement dégradées en 2023 en raison de différends diplomatiques majeurs.",
+        "summary": "Le premier ministre canadien Mark Carney et le premier ministre indien Narendra Modi ont conclu un accord visant à éliminer la quasi-totalité des tarifs douaniers entre leurs nations. L'objectif affiché est de plus que doubler les échanges commerciaux bilatéraux d'ici à 2030. Cette démarche s'inscrit dans la volonté commune de tourner la page des récentes tensions politiques. L'Inde cherche ainsi à sécuriser ses approvisionnements tout en étendant ses partenariats économiques internationaux.",
+        "plain": "EN CLAIR : Le Canada et l'Inde ont signé un accord pour baisser les taxes douanières et augmenter leurs échanges commerciaux. Les deux pays tournent la page d'une crise diplomatique pour relancer leur économie.",
+        "chart": null,
+        "stakes": [
+          "Progression du volume des échanges économiques d'ici 2030",
+          "Normalisation durable des relations diplomatiques entre les deux pays",
+          "Diversification des partenaires commerciaux face aux tensions globales"
+        ],
+        "sources": [
+          {
+            "name": "Deutsche Welle",
+            "title": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+            "link": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-12T14:06:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Canada and India reach trade deal to eliminate almost all tariffs",
+            "link": "https://www.washingtonpost.com/world/2026/12/13/canada-carney-hails-historic-trade-deal-with-india/",
+            "publishedAt": "2026-12-13T15:00:00.000Z",
+            "lang": "en",
+            "country": "US"
+          }
+        ],
+        "image": {
+          "url": "https://static.dw.com/image/80206418_6.jpg",
+          "credit": "Deutsche Welle",
+          "link": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-world-4025-rdf"
+        },
+        "i18n": {
+          "en": {
+            "title": "Major trade agreement sealed between Canada and India",
+            "context": "Relations between Ottawa and New Delhi had deteriorated sharply in 2023 due to major diplomatic disputes.",
+            "summary": "Canadian Prime Minister Mark Carney and Indian Prime Minister Narendra Modi concluded an agreement aimed at eliminating almost all customs tariffs between their nations. The stated objective is to more than double bilateral trade by 2030. This move is part of the joint desire to turn the page on recent political tensions. India is thus seeking to secure its supplies while expanding its international economic partnerships.",
+            "plain": "IN SHORT: Canada and India have signed an agreement to lower customs duties and increase their trade. Both countries are turning the page on a diplomatic crisis to revive their economy.",
+            "stakes": [
+              "Growth in the volume of economic trade by 2030",
+              "Lasting normalization of diplomatic relations between the two countries",
+              "Diversification of trade partners in the face of global tensions"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Acuerdo comercial clave sellado entre Canadá y la India",
+            "context": "Las relaciones entre Ottawa y Nueva Delhi se habían deteriorado fuertemente en 2023 debido a importantes disputas diplomáticas.",
+            "summary": "El primer ministro canadiense, Mark Carney, y el primer ministro indio, Narendra Modi, concluyeron un acuerdo destinado a eliminar casi la totalidad de los aranceles aduaneros entre sus naciones. El objetivo declarado es duplicar con creces el comercio bilateral de aquí a 2030. Este paso se enmarca en la voluntad común de pasar página a las recientes tensiones políticas. La India busca así asegurar sus suministros al tiempo que amplía sus asociaciones económicas internacionales.",
+            "plain": "EN CLARO: Canadá y la India firmaron un acuerdo para bajar los aranceles aduaneros y aumentar su intercambio comercial. Ambos países pasan página a una crisis diplomática para relanzar su economía.",
+            "stakes": [
+              "Progreso del volumen de intercambios económicos de aquí a 2030",
+              "Normalización duradera de las relaciones diplomáticas entre ambos países",
+              "Diversificación de los socios comerciales frente a las tensiones globales"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s3c6f09bd2e",
+        "topic": "sante",
+        "title": "L'Union européenne s'accorde pour augmenter les taxes sur le tabac",
+        "context": "Les instances européennes cherchent régulièrement à adapter la fiscalité pour lutter contre les problèmes de santé publique liés au tabagisme.",
+        "summary": "Les vingt-sept États membres de l'Union européenne ont trouvé un accord pour réviser à la hausse les taxes applicables aux produits du tabac. La mesure inclut également pour la première fois les nouveaux produits contenant de la nicotine, tels que les cigarettes électroniques. L'objectif des gouvernements est de dissuader les jeunes de consommer ces produits et de limiter l'entrée dans l'addiction. Cette harmonisation fiscale vise à renforcer les politiques de prévention de santé publique à l'échelle du continent.",
+        "plain": "EN CLAIR : Les pays européens ont décidé d'augmenter les taxes sur le tabac et sur la cigarette électronique. L'objectif est de rendre ces produits plus chers pour empêcher notamment les jeunes de commencer à fumer.",
+        "chart": null,
+        "stakes": [
+          "Impact sur le taux de tabagisme chez les jeunes en Europe",
+          "Évolution du marché des produits de vapotage et de leurs prix",
+          "Recettes fiscales générées pour les États membres"
+        ],
+        "sources": [
+          {
+            "name": "La Croix",
+            "title": "Tabac, vapotage : l’Europe va augmenter les prix pour lutter contre la dépendance",
+            "link": "https://www.la-croix.com/sante/tabac-vapotage-l-europe-va-augmenter-les-prix-pour-lutter-contre-la-dependance-20261213",
+            "publishedAt": "2026-12-13T16:34:28.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/13/2612837-des-clients-achetent-des-produits-de-tabac-et-de-v.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/sante/tabac-vapotage-l-europe-va-augmenter-les-prix-pour-lutter-contre-la-dependance-20261213"
+        },
+        "i18n": {
+          "en": {
+            "title": "European Union agrees to increase tobacco taxes",
+            "context": "European bodies regularly seek to adapt taxation to combat public health problems linked to smoking.",
+            "summary": "The twenty-seven member states of the European Union have reached an agreement to revise upwards the taxes applicable to tobacco products. The measure also includes for the first time new nicotine-containing products, such as electronic cigarettes. The governments' objective is to deter young people from consuming these products and to limit entry into addiction. This tax harmonization aims to strengthen public health prevention policies across the continent.",
+            "plain": "IN SHORT: European countries have decided to increase taxes on tobacco and electronic cigarettes. The goal is to make these products more expensive, particularly to prevent young people from starting to smoke.",
+            "stakes": [
+              "Impact on smoking rates among youth in Europe",
+              "Evolution of the vaping products market and their prices",
+              "Tax revenues generated for member states"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "La Unión Europea acuerda aumentar los impuestos al tabaco",
+            "context": "Las instancias europeas buscan regularmente adaptar la fiscalidad para luchar contra los problemas de salud pública relacionados con el tabaquismo.",
+            "summary": "Los veintisiete Estados miembros de la Unión Europea han llegado a un acuerdo para revisar al alza los impuestos aplicables a los productos del tabaco. La medida incluye también por primera vez a los nuevos productos que contienen nicotina, como los cigarrillos electrónicos. El objetivo de los gobiernos es disuadir a los jóvenes de consumir estos productos y limitar la entrada en la adicción. Esta armonización fiscal tiene como fin reforzar las políticas de prevención de la salud pública a escala del continente.",
+            "plain": "EN CLARO: Los países europeos decidieron aumentar los impuestos sobre el tabaco y el cigarrillo electrónico. El objetivo es encarecer estos productos para evitar, entre otras cosas, que los jóvenes empiecen a fumar.",
+            "stakes": [
+              "Impacto en la tasa de tabaquismo entre los jóvenes en Europa",
+              "Evolución del mercado de los productos de vapeo y de sus precios",
+              "Ingresos fiscales generados para los Estados miembros"
+            ],
+            "chart": null
+          }
+        }
+      }
+    ]
+  },
+  "storiesAt": "2026-12-14T01:16:15.995Z",
+  "inputHash": "cf49f01e753d36088e3fef3199a4a00704b17553",
+  "synthStatus": "ok",
+  "news": {
+    "france": [
+      {
+        "id": "af89d75f88d",
+        "title": "«Cet homme a décidé de tout détruire» : en meeting à la Martinique, Mélenchon intensifie son offensive contre Lisnard",
+        "link": "https://www.lefigaro.fr/elections/presidentielles/cet-homme-a-decide-de-tout-detruire-en-meeting-a-la-martinique-melenchon-intensifie-son-offensive-contre-lisnard-20261214",
+        "summary": "REPORTAGE. Depuis l’île antillaise, l’Insoumis en chef a donné la réplique à son nouvel adversaire, qui l’avait ciblé, quelques heures plus tôt, pendant son premier raout présidentiel à Lyon.",
+        "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/14/732e63d8b33d3b5c684e99010ad2b0b758bb0d0b6c1154025699491f900f0dbd.jpg",
+        "publishedAt": "2026-12-14T01:04:53.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a0041cc8577",
+        "title": "En Colombie, six militaires tués dans une nouvelle attaque de drones chargés d’explosifs",
+        "link": "https://www.lemonde.fr/international/article/2026/12/14/en-colombie-six-militaires-tues-dans-une-nouvelle-attaque-de-drones-charges-d-explosifs_6821434_3210.html",
+        "summary": "Ces engins piégés, dont l’utilisation est de plus en plus fréquente, « constituent l’un des plus grands défis pour la sécurité nationale », a écrit le président Abelardo de la Espriella, ajoutant que son gouvernement allait se doter « de toute la technologie nécessaire pour contrer ces attaques ».",
+        "image": "https://img.lemde.fr/2026/12/13/777/0/5472/2736/644/322/60/0/4b6a304_upload-1-scr4ntc9sa4q-afp-20260922-c93b8ay-v1-highres-colombianatomilitary.jpg",
+        "publishedAt": "2026-12-14T00:05:29.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a84ed7d62e1",
+        "title": "Coupe du monde U17. « Nos jeunes méritent une chance, il y a trop d’étrangers » pointe Claudio Ranieri après le sacre de l’Italie",
+        "link": "https://www.ouest-france.fr/sport/coupe-du-monde/coupe-du-monde-u17-nos-jeunes-meritent-une-chance-il-y-a-trop-detrangers-pointe-claudio-ranieri-apres-le-sacre-de-litalie-5d2d706c-f744-11f1-b219-3f5f3696a494?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "L’Italie a remporté sa première Coupe du monde de football des moins de 17 ans, en battant l’Espagne ce dimanche 13 décembre (3-1). Après la rencontre, Claudio Ranieri, désormais en place à la Fédération italienne, demande à revoir la formation des jeunes du pays.",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGEwYjBkNmY5NmJhMDdjYWFmNWJhYjNjNDVkYTQzOWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=13fa3ee27d2889e714d1efebf4bda4fd7de05dcb278381f3cb382f3fb282ea91",
+        "publishedAt": "2026-12-13T22:54:52.000Z",
+        "source": "Ouest-France",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a9cdd37537e",
+        "title": "Présidentielle 2027 : la nouvelle campagne en solitaire de Marine Le Pen",
+        "link": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-la-nouvelle-campagne-en-solitaire-de-marine-le-pen-20261213",
+        "summary": "DÉCRYPTAGE - Alors qu’elle culmine à 30 % dans les sondages, la candidate nationaliste mène enfin la campagne présidentielle qu’elle a toujours imaginée, malgré les absences et les vents contraires.",
+        "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/13/487274954535a7f2aae336c88d3fcadedc061f3bef021b96ea1690b06e23e613.jpg",
+        "publishedAt": "2026-12-13T22:32:07.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "ad8309d2bfc",
+        "title": "\"On évite de sortir avec les enfants\" : quand les résidents font appel à des brigades privées pour sécuriser leurs logements",
+        "link": "https://www.franceinfo.fr/societe/on-evite-de-sortir-avec-les-enfants-quand-les-residents-font-appel-a-des-brigades-privees-pour-securiser-leurs-logements_8328054.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Face aux nuisances liées aux points de deal et aux dégradations dans leurs immeubles, des copropriétaires et des bailleurs font appel à des brigades privées de sécurité. À Toulouse (Haute-Garonne), France Télévisions a rencontré ces agents non armés qui patrouillent pour éloigner les groupes de jeun",
+        "image": "https://www.franceinfo.fr/pictures/G76GcyUdi1R4kaaoTd-aDpklkx0/0x9:1285x732/432x243/filters:format(jpg)/2026/12/13/6b1efe3840afd091254230.jpg",
+        "publishedAt": "2026-12-13T22:17:19.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a2c97436de2",
+        "title": "Présidentielle 2027 : Laurent Nuñez recevra mardi les formations politiques pour une «consultation» sur les dates du scrutin",
+        "link": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-un-premier-grand-meeting-a-lyon-pour-david-lisnard-un-nouveau-crash-test-20261213_F5KYSNOMLBHBNJDEMEIP6IEWNM/",
+        "summary": "Le ministre de l’Intérieur présidera cette réunion collective en fin d’après-midi à l’hôtel de Beauvau. Le premier tour est prévu le 18 avril et le second tour le 2 mai, au lendemain des défilés très politiques du 1er-Mai.",
+        "image": null,
+        "publishedAt": "2026-12-13T20:47:31.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a2dfc4e59b9",
+        "title": "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence",
+        "link": "https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html",
+        "summary": "Les salariés veulent défendre « le maintien de leurs droits sociaux » face à l’arrivée de la concurrence sur ces lignes.",
+        "image": "https://img.lemde.fr/2026/11/23/500/0/6000/3000/644/322/60/0/ddbc251_upload-1-ymfadphijgyf-cbi1359033.jpg",
+        "publishedAt": "2026-12-13T20:03:04.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "aff39ad6dca",
+        "title": "Forces spéciales : les Commandos parachutistes de l’air, 70 ans d’action spéciale au service de la France",
+        "link": "https://www.valeursactuelles.com/societe/forces-speciales-les-commandos-parachutistes-de-lair-70-ans-daction-speciale-au-service-de-la-france",
+        "summary": "Le rotor d’un hélicoptère résonne dans le secteur de Cazaux, en Gironde. L’atmosphère est électrique : une dizaine de silhouettes, cagoulés et surarmés, progresse d’un pas martial en direction de... L’article Forces spéciales : les Commandos parachutistes de l’air, 70 ans d’action spéciale au servic",
+        "image": null,
+        "publishedAt": "2026-12-13T19:30:04.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "af724295720",
+        "title": "Les Écologistes valident l’alliance avec LFI, 14 morts dans une explosion en Serbie, les gauches européennes rassemblées à Berlin… Le récap du week-end",
+        "link": "https://www.humanite.fr/politique/presidentielle-2027/les-ecologistes-valident-lalliance-avec-lfi-14-morts-dans-une-explosion-en-serbie-les-gauches-europeennes-rassemblees-a-berlin-le-recap-du-week-end",
+        "summary": "Pas de panique si vous avez décroché de l’actualité, « l’Humanité » vous fait le récap' de l’actu de ces 12 et 13 décembre 2026",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_E2D96YF.webp?w=1200",
+        "publishedAt": "2026-12-13T19:22:52.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "a3c58632896",
+        "title": "A Lyon, Lisnard réussit sa démonstration de force et chasse à droite toute",
+        "link": "https://www.liberation.fr/politique/a-lyon-lisnard-reussit-sa-demonstration-de-force-et-chasse-a-droite-toute-20261213_NV26K7EDTFACDA3NSTL6ILTPO4/",
+        "summary": "Le candidat Nouvelle Energie a réuni 15 000 personnes, selon son équipe, pour son premier meeting de campagne. Toujours flou sur son programme, il a usé son filon de candidat antisystème et livré un bingo de la droite dure, dénonçant «la violence portée par l’extrême gauche» et le «meurtre atroce» d",
+        "image": null,
+        "publishedAt": "2026-12-13T19:18:53.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a2c6cd23b29",
+        "title": "Mort de Valentin à Nîmes : plusieurs centaines de personnes participent à un hommage interdit par la préfecture",
+        "link": "https://www.franceinfo.fr/faits-divers/mort-de-valentin-a-nimes-plusieurs-centaines-de-personnes-participent-a-un-hommage-interdit-par-la-prefecture_8327847.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Environ 500 personnes se sont rassemblées dimanche à Nîmes pour rendre hommage à Valentin, mortellement poignardé dans la nuit du 5 au 6 décembre. La manifestation s'est tenue malgré son interdiction par la préfecture du Gard, confirmée samedi par la justice administrative.",
+        "image": "https://www.franceinfo.fr/pictures/JMq3uuBAeH7wwC9OeOedOFDoujI/0x0:1200x675/432x243/filters:format(jpg)/2026/12/13/6b1ece162dcee517531114.jpg",
+        "publishedAt": "2026-12-13T19:17:20.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a25913e6856",
+        "title": "Violences sexuelles dans l’Église : les évêques présentent un dispositif d’accompagnement des victimes majeures",
+        "link": "https://www.la-croix.com/religion/violences-sexuelles-dans-l-eglise-les-eveques-presentent-un-dispositif-daccompagnement-des-victimes-majeures-20261213",
+        "summary": "La Conférence des évêques de France a dévoilé samedi 12 décembre à des membres de collectifs un dispositif d’accompagnement pour les personnes majeures victimes de violences sexuelles. Au cours de la journée, la protection des lanceurs d’alerte et le caractère systémique des abus ont été abordés.",
+        "image": "https://i.la-croix.com/x/2026/12/13/2612940-assemblee-pleniere-des-eveques-de-france-a-lourdes.jpg",
+        "publishedAt": "2026-12-13T17:50:42.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "ae2b10e2db7",
+        "title": "Présidentielle 2027 : comment David Lisnard impose sa droite libérale",
+        "link": "https://www.lexpress.fr/politique/presidentielle-2027-comment-david-lisnard-impose-sa-droite-liberale-PZAHE2UUYNFWNND3HJQ2OAFIZM/",
+        "summary": "",
+        "image": "https://www.lexpress.fr/resizer/v2/VFFNHGYVONEAJCAMJW2QIGN364.jpg?auth=79c3b10c30f80c11f55c14eb79bbecd660a8fd456a43d710c98b469bb03dfda7&smart=true&width=5000&height=3333",
+        "publishedAt": "2026-12-13T17:39:26.000Z",
+        "source": "L'Express",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1
+      },
+      {
+        "id": "a5fda18d6b1",
+        "title": "Présidentielle 2027 : François-Xavier Bellamy assure que Bruno Retailleau et David Lisnard «ne seront pas candidats l’un contre l’autre»",
+        "link": "https://www.lejdd.fr/politique/presidentielle-2027-francois-xavier-bellamy-assure-que-bruno-retailleau-et-david-lisnard-ne-seront-pas-candidats-lun-contre-lautre-191278",
+        "summary": "Invité de BFMTV ce dimanche, François-Xavier Bellamy a réaffirmé son soutien à Bruno Retailleau, tout en jugeant qu’un rapprochement avec David Lisnard «ne serait pas contre-nature». L’eurodéputé LR estime que les deux hommes ne seront pas candidats l’un contre l’autre au premier tour.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/13/17/sipa_01297313_000010.jpg?VersionId=v3tETMfreykTHGeJmTEgDeaJbYEXZagA",
+        "publishedAt": "2026-12-13T17:00:18.000Z",
+        "source": "Le JDD",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      }
+    ],
+    "monde": [
+      {
+        "id": "a5ac14809f0",
+        "title": "Bondi anniversary latest updates: wreaths laid for victims at Bondi Pavilion; Tehan says Albanese missing commemorations ‘great shame’",
+        "link": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
+        "summary": "Events will be held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn , spoke to reporters earlier outside Bondi pavilion, while dressed in surf lifesavin",
+        "image": "https://i.guim.co.uk/img/media/b03f9750515e402a55ad320d2410d4c979db92cf/613_0_6110_4891/master/6110.jpg?width=140&quality=85&auto=format&fit=max&s=d6ae2943da5bc07e57a77320549b509e",
+        "publishedAt": "2026-12-14T00:59:44.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "a8c7a319b93",
+        "title": "EU-Außenministertreffen planen neues Sanktionspaket",
+        "link": "https://www.tagesschau.de/ausland/europa/eu-aussenminister-treffen-ukraine-102.html",
+        "summary": "Die EU will den wirtschaftlichen Druck auf Moskau langfristig aufrechterhalten. Dazu sind neue Sanktionen geplant. Das hätte auch Folgen für die Eishockey-WM im kommenden Jahr in Deutschland.",
+        "image": null,
+        "publishedAt": "2026-12-14T00:14:17.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a07d941c432",
+        "title": "Should India's bank customers be worried about their money?",
+        "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+        "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
+        "publishedAt": "2026-12-13T23:34:11.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a25c1253500",
+        "title": "UK says 'highly likely' Russia will intensify war in Ukraine and ramp up attacks on Europe",
+        "link": "https://news.sky.com/story/uk-says-highly-likely-russia-will-intensify-war-in-ukraine-and-ramp-up-attacks-on-europe-13623561",
+        "summary": "Russia is \"highly likely\" to intensify its war in Ukraine next year and will \"probably\" launch increasingly aggressive cyber hacks, sabotage and other attacks against the UK and fellow NATO allies, according to newly declassified British intelligence.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-russia-moscow-red-square_7432561.jpg?20261213224809",
+        "publishedAt": "2026-12-13T22:20:00.000Z",
+        "source": "Sky News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0.5
+      },
+      {
+        "id": "a5899d6e5b4",
+        "title": "Desperate Man Utd self-destruct to lose relegation six-pointer",
+        "link": "https://www.telegraph.co.uk/football/2026/12/13/crystal-palace-vs-man-utd-live-score-premier-league-updates/",
+        "summary": "Desperate Man Utd self-destruct to lose relegation six-pointer",
+        "image": "https://www.telegraph.co.uk/content/dam/football/2026/12/13/TELEMMGLPICT000515239830_17971964873680_trans_NvBQzQNjv4BqbH_IdZ11l6o3bwvUsxW67TG-m2sb63PUoCPEsfre6DI.jpeg",
+        "publishedAt": "2026-12-13T21:55:59.000Z",
+        "source": "The Telegraph",
+        "lang": "en",
+        "country": "GB",
+        "lean": 1.5
+      },
+      {
+        "id": "af08121e125",
+        "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+        "link": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss",
+        "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a046/live/463ab3f0-f72c-11f1-9e95-1bf3157f852a.jpg",
+        "publishedAt": "2026-12-13T20:59:41.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "acadcaf3a36",
+        "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+        "link": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen",
+        "summary": "Rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and free-market radical who believes he can hold back the rise of the French far-right leader ",
+        "image": "https://i.guim.co.uk/img/media/86b5bb83dfbdc0fdbb3d146a926ae710d93172e0/366_0_3663_2930/master/3663.jpg?width=140&quality=85&auto=format&fit=max&s=fa160e5a7907f7a45ed16b0b9aee1d94",
+        "publishedAt": "2026-12-13T18:21:36.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "a42289a4a9f",
+        "title": "Can India's rare earth industry challenge China's dominance?",
+        "link": "https://www.dw.com/en/can-india-s-rare-earth-industry-challenge-china-s-dominance/a-80191198?maca=en-rss-en-world-4025-rdf",
+        "summary": "India has the mineral resources but lacks China's processing capacity. New Delhi is looking abroad to form partnerships while developing rare earths at home.",
+        "image": null,
+        "publishedAt": "2026-12-13T14:33:00.000Z",
+        "source": "Deutsche Welle",
+        "lang": "en",
+        "country": "DE",
+        "lean": 0
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "franceinfo (FR)",
+      "url": "https://www.francetvinfo.fr/france.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (FR)",
+      "url": "https://www.lemonde.fr/rss/une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Figaro (FR)",
+      "url": "https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Libération (FR)",
+      "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Ouest-France (FR)",
+      "url": "https://www.ouest-france.fr/rss/une",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "La Croix (FR)",
+      "url": "https://www.la-croix.com/RSS",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "L'Express (FR)",
+      "url": "https://www.lexpress.fr/rss/alaune.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Parisien (FR)",
+      "url": "https://feeds.leparisien.fr/leparisien/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "L'Humanité (FR)",
+      "url": "https://www.humanite.fr/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Valeurs actuelles (FR)",
+      "url": "https://www.valeursactuelles.com/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le JDD (FR)",
+      "url": "https://www.lejdd.fr/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/france/rss",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "The Telegraph (GB)",
+      "url": "https://www.telegraph.co.uk/rss.xml",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "Sky News (GB)",
+      "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "Deutsche Welle (DE)",
+      "url": "https://rss.dw.com/rdf/rss-en-world",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "name": "Tagesschau (DE)",
+      "url": "https://www.tagesschau.de/index~rss2.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Der Spiegel (DE)",
+      "url": "https://www.spiegel.de/international/index.rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "NPR (US)",
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The New York Times (US)",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Washington Post (US)",
+      "url": "https://feeds.washingtonpost.com/rss/world",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Wall Street Journal (US)",
+      "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Fox News (US)",
+      "url": "https://moxie.foxnews.com/google-publisher/world.xml",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "Politico Europe (BE)",
+      "url": "https://www.politico.eu/feed/",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "ABC News (Australie) (AU)",
+      "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Al Jazeera (QA)",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Times of Israel (IL)",
+      "url": "https://www.timesofisrael.com/feed/",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Daily Sabah (TR)",
+      "url": "https://www.dailysabah.com/rssFeed/10",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "The Times of India (IN)",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Hindu (IN)",
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Japan Times (JP)",
+      "url": "https://www.japantimes.co.jp/feed/",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Straits Times (SG)",
+      "url": "https://www.straitstimes.com/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "South China Morning Post (HK)",
+      "url": "https://www.scmp.com/rss/91/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "El País (ES)",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "ANSA (IT)",
+      "url": "https://www.ansa.it/sito/ansait_rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Soir (BE)",
+      "url": "https://www.lesoir.be/rss/81853/cible_principale_gratuit",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "France 24 (FR)",
+      "url": "https://www.france24.com/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "RFI (FR)",
+      "url": "https://www.rfi.fr/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Euronews (FR)",
+      "url": "https://fr.euronews.com/rss?format=mrss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (International) (FR)",
+      "url": "https://www.lemonde.fr/international/rss_full.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Africanews (FR)",
+      "url": "https://www.africanews.com/feed/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Jeune Afrique (FR)",
+      "url": "https://www.jeuneafrique.com/feed/",
+      "ok": true,
+      "count": 5
+    }
+  ],
+  "meteo": {
+    "ok": false,
+    "city": "Montaigu-Vendée",
+    "source": "Open-Meteo",
+    "sourceUrl": "https://open-meteo.com/en/docs",
+    "fetchedAt": null
+  },
+  "carburants": {
+    "ok": false,
+    "prices": [],
+    "best": {},
+    "stationsVerifiees": 0,
+    "source": "prix-carburants.gouv.fr",
+    "sourceUrl": "https://www.prix-carburants.gouv.fr/rubrique/opendata/"
+  },
+  "culture": [
+    {
+      "title": "La figure de l’héroïne",
+      "discipline": "Peinture et histoire de l’art",
+      "artist": "Exposition consacrée aux représentations féminines du XIXe siècle",
+      "city": "La Roche-sur-Yon",
+      "venue": "Musée – Espace Malraux",
+      "start": "2026-11-03",
+      "end": "2027-02-07",
+      "details": "Exposition temporaire. Vérifier les horaires d’ouverture avant la visite.",
+      "source": "Ville de La Roche-sur-Yon",
+      "sourceUrl": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/",
+      "image": {
+        "url": "https://larochesuryon.fr/app/uploads/2026/11/IMG_8828-scaled.jpg",
+        "credit": "Ville de La Roche-sur-Yon",
+        "link": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/"
+      }
+    }
+  ],
+  "history": [],
+  "checks": {
+    "actualites": true,
+    "meteo": false,
+    "carburants": false
+  }
+}
