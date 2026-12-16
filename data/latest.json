@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-16",
-  "generatedAt": "2026-12-16T07:33:58.652Z",
+  "generatedAt": "2026-12-16T15:47:22.178Z",
   "status": "partielle",
   "stories": {
     "france": [
@@ -638,143 +638,152 @@
     ],
     "monde": [
       {
-        "id": "sb73fa0c7b2",
+        "id": "sebfee5e362",
         "topic": "international",
-        "title": "Clôture du sommet du G20 à Miami sur fond de désaccords",
-        "context": "Le sommet des dirigeants du G20 s'est tenu à Miami sous la présidence de Donald Trump. Cette réunion multilatérale annuelle rassemble les principales puissances économiques de la planète.",
-        "summary": "Les discussions se sont achevées avec l'adoption d'une déclaration finale axée sur la croissance, la dérégulation et le libre-échange. Les échanges ont toutefois été marqués par d'importantes divergences concernant le conflit en Ukraine, le changement climatique et la régulation de l'intelligence artificielle. Le président américain Donald Trump a affiché sa proximité avec le dirigeant russe Vladimir Poutine et s'en est pris au président ukrainien Volodymyr Zelensky. Plusieurs responsables européens ont exprimé des réserves face à cette position et à l'absence de mention de la guerre en Ukraine dans le texte de clôture.",
-        "plain": "EN CLAIR : Les dirigeants des plus grandes économies mondiales se sont réunis en Floride. Le sommet a mis en évidence de fortes tensions entre les États-Unis et leurs alliés européens, notamment sur le soutien à l'Ukraine et la lutte contre le réchauffement climatique.",
+        "title": "Le sommet du G20 à Miami marqué par de vives divisions",
+        "context": "Le sommet du G20 réunit chaque année les dirigeants des principales économies mondiales pour discuter des enjeux économiques et politiques globaux. L'édition organisée à Miami s'est déroulée dans un contexte de fortes rivalités diplomatiques et commerciales.",
+        "summary": "Le sommet du G20 s'est achevé sur des désaccords majeurs entre les États-Unis et plusieurs de leurs alliés stratégiques. Les échanges entre Donald Trump et Xi Jinping n'ont pas permis de débloquer les tensions commerciales ni le dossier des puces électroniques. Le président brésilien Lula da Silva a ouvertement contesté la position américaine sur le climat en refusant de signer la déclaration finale. Par ailleurs, la gestion des relations avec la Russie a provoqué des tensions au sein des délégations occidentales.",
+        "plain": "EN CLAIR : Les dirigeants des plus grandes puissances mondiales se sont réunis aux États-Unis, mais les discussions ont été très difficiles. Entre la rivalité entre l'Amérique et la Chine et les blocages sur le climat, peu d'accords concrets ont été trouvés.",
         "chart": null,
         "stakes": [
-          "Évolution de l'unité des pays occidentaux face à la Russie",
-          "Avenir des négociations internationales sur le climat",
-          "Définition de règles mondiales pour l'intelligence artificielle"
+          "Maintien de la coopération multilatérale globale",
+          "Évolution des relations commerciales entre Washington et Pékin",
+          "Définition des politiques internationales sur le climat"
         ],
         "sources": [
-          {
-            "name": "Le Monde (International)",
-            "title": "Au G20 de Miami, Donald Trump fait étalage de sa proximité avec Vladimir Poutine, au grand dam des Européens",
-            "link": "https://www.lemonde.fr/international/article/2026/12/16/au-g20-de-miami-donald-trump-fait-etalage-de-sa-proximite-avec-vladimir-poutine_6822135_3210.html",
-            "publishedAt": "2026-12-16T04:31:29.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Libération",
-            "title": "Au G20, Donald Trump impose ses termes dans l’ombre de Vladimir Poutine",
-            "link": "https://www.liberation.fr/international/amerique/au-g20-donald-trump-impose-ses-termes-dans-lombre-de-vladimir-poutine-20261216_2ZMYI7S5E5G33J7G6P73AJLY7A/",
-            "publishedAt": "2026-12-16T06:22:46.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "La Croix",
-            "title": "Trump complaisant avec Poutine, pas de régulation de l’IA, silence sur le climat… Le bilan du G20",
-            "link": "https://www.la-croix.com/international/trump-complaisant-avec-poutine-pas-de-regulation-de-l-ia-silence-sur-le-climat-le-bilan-du-g20-20261216",
-            "publishedAt": "2026-12-16T06:36:24.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
           {
             "name": "BBC News",
             "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
             "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-16T05:53:15.000Z",
+            "publishedAt": "2026-12-16T10:02:36.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
-            "name": "The New York Times",
-            "title": "G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi",
-            "link": "https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit",
-            "publishedAt": "2026-12-16T07:20:25.000Z",
+            "name": "BBC News",
+            "title": "G20 exposes rifts between Trump and allies on Russia",
+            "link": "https://www.bbc.co.uk/news/videos/c6lyw0z380x8o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-16T02:33:01.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "NPR",
+            "title": "Officer charged with murder in death of Alex Pretti. And, takeaways from G20",
+            "link": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick",
+            "publishedAt": "2026-12-16T12:21:39.000Z",
             "lang": "en",
             "country": "US"
           },
           {
-            "name": "The New York Times",
-            "title": "5 Takeaways From the G20 Summit",
-            "link": "https://www.nytimes.com/2026/12/15/us/politics/g20-summit-trump-takeaways.html",
-            "publishedAt": "2026-12-16T02:13:49.000Z",
+            "name": "NPR",
+            "title": "Takeaways from the Trump-hosted G20 summit",
+            "link": "https://www.npr.org/2026/12/15/nx-s1-6078237/trump-g20-miami-takeaways",
+            "publishedAt": "2026-12-15T17:01:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Brazil rejects G-20 declaration, as Lula confronts Trump on climate policy",
+            "link": "https://www.washingtonpost.com/world/2026/12/16/brazil-rejects-g-20-declaration-lula-confronts-trump-climate-policy/",
+            "publishedAt": "2026-12-16T10:26:34.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Russia’s inclusion at G-20 forces awkward diplomatic work-arounds",
+            "link": "https://www.washingtonpost.com/national-security/2026/12/15/russias-inclusion-g-20-forces-awkward-diplomatic-workarounds/",
+            "publishedAt": "2026-12-16T00:26:58.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "This G-20 May Mark a Low for Global Cooperation",
+            "link": "https://www.wsj.com/economy/global/g20-summit-2026-global-relationships-631b950b?mod=rss_worldnews",
+            "publishedAt": "2026-12-16T10:30:00.000Z",
             "lang": "en",
             "country": "US"
           },
           {
             "name": "The Hindu",
-            "title": "G-20 leaders adopt Doral Declaration; urge deregulation, freer trade and counter-terrorism action",
-            "link": "https://www.thehindu.com/news/international/g-20-leaders-adopt-doral-declaration-urge-deregulation-freer-trade-and-counter-terrorism-action/article71821162.ece",
-            "publishedAt": "2026-12-16T06:15:11.000Z",
+            "title": "Trump gives Xi the VIP treatment at G20, but little substance followed their meetings",
+            "link": "https://www.thehindu.com/news/international/trump-gives-xi-the-vip-treatment-at-g20-but-little-substance-followed-their-meetings/article71820028.ece",
+            "publishedAt": "2026-12-16T10:49:11.000Z",
             "lang": "en",
             "country": "IN"
-          },
-          {
-            "name": "RFI",
-            "title": "Au G20 de Miami, Donald Trump épargne Poutine et accentue la pression sur Zelensky",
-            "link": "https://www.rfi.fr/fr/monde/20261216-au-g20-de-miami-donald-trump-%C3%A9pargne-poutine-et-accentue-la-pression-sur-zelensky",
-            "publishedAt": "2026-12-16T06:42:07.000Z",
-            "lang": "fr",
-            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://img.lemde.fr/2026/12/14/219/0/5616/2808/644/322/60/0/365f9a5_ftp-1-t1rilmbg1l2r-2dea5a1875254e1c97bb9a4ba8716674-1-bbd23ac51cab4ecc90db2389e5b24e05.jpg",
-          "credit": "Le Monde (International)",
-          "link": "https://www.lemonde.fr/international/article/2026/12/16/au-g20-de-miami-donald-trump-fait-etalage-de-sa-proximite-avec-vladimir-poutine_6822135_3210.html"
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a2b/live/785240d0-f937-11f1-8195-9b194497d3ab.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
         },
         "i18n": {
           "en": {
-            "title": "Closure of the G20 summit in Miami against a backdrop of disagreements",
-            "context": "The G20 leaders' summit was held in Miami under the presidency of Donald Trump. This annual multilateral meeting brings together the world's major economic powers.",
-            "summary": "Discussions concluded with the adoption of a final declaration focused on growth, deregulation, and free trade. However, the exchanges were marked by significant divergences regarding the conflict in Ukraine, climate change, and the regulation of artificial intelligence. US President Donald Trump displayed his closeness to Russian leader Vladimir Putin and lashed out at Ukrainian President Volodymyr Zelensky. Several European officials expressed reservations regarding this position and the absence of any mention of the war in Ukraine in the closing text.",
-            "plain": "IN CLEAR: The leaders of the world's largest economies met in Florida. The summit highlighted strong tensions between the United States and their European allies, particularly over support for Ukraine and the fight against global warming.",
+            "title": "G20 Summit in Miami Marked by Deep Divisions",
+            "context": "The G20 summit brings together leaders from the world's major economies annually to address global economic and political issues. The edition held in Miami took place against a backdrop of intense diplomatic and trade rivalries.",
+            "summary": "The G20 summit concluded with major disagreements between the United States and several of its strategic allies. Talks between Donald Trump and Xi Jinping failed to resolve trade tensions or the electronic chips issue. Brazilian President Lula da Silva openly challenged the American position on climate by refusing to sign the final declaration. In addition, the management of relations with Russia caused friction within Western delegations.",
+            "plain": "IN SHORT: Leaders of the world's largest powers met in the United States, but discussions proved very difficult. Between US-China rivalry and stalemates over climate policy, few concrete agreements were reached.",
             "stakes": [
-              "Evolution of Western unity against Russia",
-              "Future of international climate negotiations",
-              "Definition of global rules for artificial intelligence"
+              "Preservation of global multilateral cooperation",
+              "Evolution of trade relations between Washington and Beijing",
+              "Definition of international climate policies"
             ],
             "chart": null
           },
           "es": {
-            "title": "Clausura de la cumbre del G20 en Miami en un contexto de desacuerdos",
-            "context": "La cumbre de líderes del G20 se celebró en Miami bajo la presidencia de Donald Trump. Esta reunión multilateral anual reúne a las principales potencias económicas del planeta.",
-            "summary": "Las discusiones concluyeron con la adopción de una declaración final centrada en el crecimiento, la desregulación y el libre comercio. No obstante, los intercambios estuvieron marcados por importantes divergencias en relación con el conflicto en Ucrania, el cambio climático y la regulación de la inteligencia artificial. El presidente estadounidense, Donald Trump, mostró su cercanía con el líder ruso, Vladímir Putin, y arremetió contra el presidente ucraniano, Volodímir Zelenski. Varios responsables europeos expresaron reservas ante esta postura y la ausencia de mención a la guerra en Ucrania en el texto de clausura.",
-            "plain": "EN CLARO: Los líderes de las mayores economías mundiales se reunieron en Florida. La cumbre puso de manifiesto fuertes tensiones entre Estados Unidos y sus aliados europeos, especialmente sobre el apoyo a Ucrania y la lucha contra el calentamiento global.",
+            "title": "La cumbre del G20 en Miami, marcada por profundas divisiones",
+            "context": "La cumbre del G20 reúne cada año a los líderes de las principales economías mundiales para debatir sobre los retos económicos y políticos globales. La edición celebrada en Miami se desarrolló en un contexto de intensas rivalidades diplomáticas y comerciales.",
+            "summary": "La cumbre del G20 concluyó con importantes desacuerdos entre Estados Unidos y varios de sus aliados estratégicos. Las conversaciones entre Donald Trump y Xi Jinping no lograron desbloquear las tensiones comerciales ni el asunto de los chips electrónicos. El presidente brasileño Lula da Silva cuestionó abiertamente la postura estadounidense sobre el clima al negarse a firmar la declaración final. Además, la gestión de las relaciones con Rusia generó tensiones dentro de las delegaciones occidentales.",
+            "plain": "EN CLARO: Los líderes de las mayores potencias mundiales se reunieron en Estados Unidos, pero las conversaciones fueron muy difíciles. Entre la rivalidad entre Washington y Pekín y los bloqueos climáticos, se alcanzaron pocos acuerdos concretos.",
             "stakes": [
-              "Evolución de la unidad de los países occidentales frente a Rusia",
-              "Futuro de las negociaciones internacionales sobre el clima",
-              "Definición de normas mundiales para la inteligencia artificial"
+              "Mantenimiento de la cooperación multilateral global",
+              "Evolución de las relaciones comerciales entre Washington y Pekín",
+              "Definición de las políticas internacionales sobre el clima"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "sa3faa89ea6",
+        "id": "s09926e652a",
         "topic": "international",
-        "title": "Début d'un vaste échange de prisonniers entre la Russie et l'Ukraine",
-        "context": "La guerre entre la Russie et l'Ukraine se poursuit sur le terrain. Des négociations menées récemment à Abou Dhabi ont préparé une opération d'échange de captifs.",
-        "summary": "La Russie et l'Ukraine ont démarré un important échange de prisonniers de guerre sur le territoire du Bélarus, portant sur 500 personnes de chaque côté lors de la première étape. L'opération vise la libération d'environ 1 000 captifs au total. Malgré cet accord, des frappes russes ont fait plusieurs morts et blessés à Kiev. Sur le plan politique, le président ukrainien Volodymyr Zelensky s'est dit prêt à quitter ses fonctions si le conflit prend fin et que son pays obtient des garanties de sécurité.",
-        "plain": "EN CLAIR : Moscou et Kiev ont commencé à s'échanger un millier de prisonniers de guerre. Même s'il s'agit d'une avancée humanitaire significative, les affrontements et les bombardements se poursuivent.",
-        "chart": null,
+        "title": "Échange massif de plus de mille prisonniers entre la Russie et l'Ukraine",
+        "context": "Depuis le début du conflit armé entre la Russie et l'Ukraine, les deux pays mènent ponctuellement des négociations humanitaires pour organiser la libération de leurs captifs. Ces opérations sont fréquemment supervisées par des intermédiaires internationaux.",
+        "summary": "La Russie et l'Ukraine ont réalisé un échange de prisonniers de guerre d'une ampleur inédite à la frontière biélorusse, impliquant plus de 1 000 personnes au total. Les opérations se sont déroulées sous l'observation d'émissaires américains venus s'assurer du bon déroulement des transferts. Chaque camp a restitué au moins 500 détenus lors de cette première phase. Cet accord s'inscrit dans un contexte où des trêves temporaires sont envisagées à l'approche des fêtes de fin d'année.",
+        "plain": "EN CLAIR : La Russie et l'Ukraine ont libéré plus d'un millier de militaires capturés après des mois de détention. C'est l'un des plus grands échanges de prisonniers observés depuis le début de la guerre.",
+        "chart": {
+          "title": "Nombre de prisonniers échangés de chaque côté",
+          "unit": "personnes",
+          "items": [
+            {
+              "label": "Prisonniers libérés par la Russie",
+              "value": 500
+            },
+            {
+              "label": "Prisonniers libérés par l'Ukraine",
+              "value": 500
+            }
+          ],
+          "source": {
+            "name": "NPR",
+            "link": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+          }
+        },
         "stakes": [
-          "Modalités d'un éventuel arrêt des hostilités",
-          "Poursuite d'autres opérations d'échange humanitaire",
-          "Nature des garanties de sécurité demandées par l'Ukraine"
+          "Instauration de trêves humanitaires durant les fêtes",
+          "Amélioration des conditions de détention des prisonniers",
+          "Maintien de canaux de négociation directe entre les belligérants"
         ],
         "sources": [
           {
-            "name": "Libération",
-            "title": "Guerre en Ukraine : sept morts à Kyiv, les émissaires de Trump au Bélarus pour un échange de prisonniers",
-            "link": "https://www.liberation.fr/international/europe/guerre-en-ukraine-sept-morts-a-kyiv-les-emissaires-de-trump-au-belarus-pour-un-echange-de-prisonniers-20261216_HL2QKISSCZAFHF6J5KC3H7CZDY/",
-            "publishedAt": "2026-12-16T07:06:27.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
             "name": "BBC News",
-            "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-15T21:32:38.000Z",
+            "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+            "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-16T14:22:58.000Z",
             "lang": "en",
             "country": "GB"
           },
@@ -795,83 +804,97 @@
             "country": "US"
           },
           {
-            "name": "Fox News",
-            "title": "Zelenskyy offers to 'go out' if Putin ends war as Trump pushes for Ukraine election",
-            "link": "https://www.foxnews.com/world/zelenskyy-offers-go-out-putin-ends-war-trump-pushes-ukraine-election",
-            "publishedAt": "2026-12-15T23:18:47.000Z",
+            "name": "The New York Times",
+            "title": "Trump’s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
+            "link": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
+            "publishedAt": "2026-12-16T15:05:34.000Z",
             "lang": "en",
             "country": "US"
           },
           {
-            "name": "The Japan Times",
-            "title": "Zelenskyy says he is ready to step down if Russia stops the war",
-            "link": "https://www.japantimes.co.jp/news/2026/12/16/world/politics/zelenskyy-step-down-russia-war/",
-            "publishedAt": "2026-12-16T05:21:00.000Z",
+            "name": "The Wall Street Journal",
+            "title": "U.S. Envoys Oversee Largest Ukraine-Russia Prisoner Swap",
+            "link": "https://www.wsj.com/world/u-s-envoys-decline-to-call-war-in-ukraine-an-invasion-16550226?mod=rss_worldnews",
+            "publishedAt": "2026-12-16T14:35:00.000Z",
             "lang": "en",
-            "country": "JP"
+            "country": "US"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "Ukraine and Russia swap more than 1,000 prisoners as Kushner and Witkoff look on",
+            "link": "https://www.politico.eu/article/ukraine-russia-swap-thousands-of-prisoners-as-steve-kushner-jared-witkoff-look-on/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-16T13:51:41.000Z",
+            "lang": "en",
+            "country": "BE"
           }
         ],
         "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
           "credit": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+          "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
         },
         "i18n": {
           "en": {
-            "title": "Start of a vast prisoner exchange between Russia and Ukraine",
-            "context": "The war between Russia and Ukraine continues on the ground. Recent negotiations held in Abu Dhabi prepared a captive exchange operation.",
-            "summary": "Russia and Ukraine have started a major prisoner of war exchange on Belarusian territory, involving 500 people on each side during the first stage. The operation targets the release of approximately 1,000 captives in total. Despite this agreement, Russian strikes have left several dead and wounded in Kyiv. Politically, Ukrainian President Volodymyr Zelensky said he was ready to leave office if the conflict ends and his country obtains security guarantees.",
-            "plain": "IN CLEAR: Moscow and Kyiv have begun exchanging a thousand prisoners of war. Even though this is a significant humanitarian breakthrough, fighting and bombardments continue.",
+            "title": "Massive Exchange of Over One Thousand Prisoners Between Russia and Ukraine",
+            "context": "Since the outbreak of the armed conflict between Russia and Ukraine, both countries have periodically held humanitarian talks to arrange the release of captives. These operations are frequently supervised by international intermediaries.",
+            "summary": "Russia and Ukraine carried out an unprecedented prisoner-of-war swap on the Belarusian border, involving over 1,000 individuals in total. Operations took place under the observation of US envoys who came to ensure the smooth conduct of the transfers. Each side handed over at least 500 detainees during this initial phase. This agreement comes amid discussions of potential temporary truces ahead of the year-end holidays.",
+            "plain": "IN SHORT: Russia and Ukraine released more than a thousand military personnel captured after months of detention. It is one of the largest prisoner exchanges observed since the war began.",
             "stakes": [
-              "Terms of a potential cessation of hostilities",
-              "Continuation of other humanitarian exchange operations",
-              "Nature of the security guarantees requested by Ukraine"
+              "Establishment of humanitarian truces during the holidays",
+              "Improvement of detention conditions for prisoners",
+              "Maintenance of direct negotiation channels between the belligerents"
             ],
-            "chart": null
+            "chart": {
+              "title": "Number of prisoners exchanged on each side",
+              "unit": "people",
+              "labels": [
+                "Prisoners released by Russia",
+                "Prisoners released by Ukraine"
+              ]
+            }
           },
           "es": {
-            "title": "Inicio de un amplio intercambio de prisioneros entre Rusia y Ucrania",
-            "context": "La guerra entre Rusia y Ucrania continúa sobre el terreno. Las negociaciones mantenidas recientemente en Abu Dabi prepararon una operación de intercambio de cautivos.",
-            "summary": "Rusia y Ucrania han iniciado un importante intercambio de prisioneros de guerra en territorio bielorruso, que abarca a 500 personas por cada bando en su primera etapa. La operación apunta a la liberación de unos 1.000 cautivos en total. A pesar de este acuerdo, los ataques rusos han dejado varios muertos y heridos en Kiev. En el plano político, el presidente ucraniano, Volodímir Zelenski, se declaró dispuesto a abandonar su cargo si el conflicto termina y su país obtiene garantías de seguridad.",
-            "plain": "EN CLARO: Moscú y Kiev han empezado a intercambiarse un millar de prisioneros de guerra. A pesar de tratarse de un avance humanitario significativo, los enfrentamientos y los bombardeos continúan.",
+            "title": "Intercambio masivo de más de mil prisioneros entre Rusia y Ucrania",
+            "context": "Desde el inicio del conflicto armado entre Rusia y Ucrania, ambos países llevan a cabo periódicamente negociaciones humanitarias para organizar la liberación de cautivos. Estas operaciones suelen estar supervisadas por mediadores internacionales.",
+            "summary": "Rusia y Ucrania llevaron a cabo un intercambio de prisioneros de guerra sin precedentes en la frontera bielorrusa, involucrando a más de 1.000 personas en total. Las operaciones se desarrollaron bajo la observación de enviados estadounidenses, encargados de supervisar el correcto desarrollo de los traslados. Cada bando entregó al menos a 500 detenidos durante esta primera fase. Este acuerdo se produce en un contexto en el que se contemplan treguas temporales con motivo de las fiestas de fin de año.",
+            "plain": "EN CLARO: Rusia y Ucrania han liberado a más de un millar de militares capturados tras meses de detención. Se trata de uno de los mayores intercambios de prisioneros registrados desde el inicio de la guerra.",
             "stakes": [
-              "Modalidades de un eventual cese de hostilidades",
-              "Continuación de otras operaciones de intercambio humanitario",
-              "Naturaleza de las garantías de seguridad solicitadas por Ucrania"
+              "Establecimiento de treguas humanitarias durante las fiestas",
+              "Mejora de las condiciones de detención de los prisioneros",
+              "Mantenimiento de canales de negociación directa entre los beligerantes"
             ],
-            "chart": null
+            "chart": {
+              "title": "Número de prisioneros intercambiados por cada bando",
+              "unit": "personas",
+              "labels": [
+                "Prisioneros liberados por Rusia",
+                "Prisioneros liberados por Ucrania"
+              ]
+            }
           }
         }
       },
       {
-        "id": "sfba90167c0",
+        "id": "s462cd9a814",
         "topic": "economie",
-        "title": "L'Union européenne et l'Inde en passe de conclure un accord commercial",
-        "context": "L'Union européenne et l'Inde négocient depuis plusieurs années pour réduire les barrières douanières. Le premier ministre indien Narendra Modi effectue un déplacement pour finaliser ce partenariat.",
-        "summary": "Le premier ministre indien Narendra Modi s'est rendu à Bruxelles afin d'officialiser un accord de libre-échange avec l'Union européenne. Ce projet vise à rapprocher des marchés représentant plus de deux milliards de personnes et plus de 20 % du produit intérieur brut mondial. L'accord a pour objectif d'accroître le volume des échanges et de stimuler les investissements réciproques. En marge du sommet du G20 à Miami, l'Inde avait également conclu un accord commercial avec les États-Unis.",
-        "plain": "EN CLAIR : L'Union européenne et l'Inde finalisent un grand accord commercial destiné à réduire les taxes sur leurs échanges. Cela vise à dynamiser le commerce et les investissements entre les deux régions.",
+        "title": "L'Union européenne et l'Inde signent un accord de libre-échange",
+        "context": "L'Union européenne et l'Inde négocient depuis plusieurs années la levée des barrières douanières pour intensifier leurs flux commerciaux. Cet accord vise à rapprocher le marché unique européen de la cinquième économie mondiale.",
+        "summary": "Le Premier ministre indien Narendra Modi s'est rendu à Bruxelles pour officialiser la création de la plus grande zone de libre-échange au monde avec l'Union européenne. Les autorités européennes prévoient une augmentation importante de leurs exportations vers l'Inde ainsi qu'une baisse substantielle des taxes douanières. Du côté indien, cet accord suscite des espoirs d'investissements mais alimente aussi des inquiétudes au sein des entreprises locales face à la concurrence européenne.",
+        "plain": "EN CLAIR : L'Europe et l'Inde ont conclu un grand accord commercial pour supprimer la plupart des taxes sur les produits qu'elles s'échangent. Cela devrait stimuler les affaires, même si certains producteurs indiens redoutent cette nouvelle concurrence.",
         "chart": null,
         "stakes": [
-          "Adaptation des entreprises indiennes aux standards européens",
-          "Renforcement des partenariats économiques de l'UE en Asie",
-          "Suivi des négociations sur le traité bilatéral d'investissement"
+          "Compétitivité des entreprises européennes sur le marché asiatique",
+          "Ouverture et modernisation de l'économie indienne",
+          "Restructuration du commerce mondial face aux politiques protectionnistes"
         ],
         "sources": [
           {
-            "name": "franceinfo",
-            "title": "Les Etats-Unis et l'Inde signent un accord commercial en marge du sommet des dirigeants du G20 à Miami",
-            "link": "https://www.franceinfo.fr/monde/usa/les-etats-unis-et-l-inde-signent-un-accord-commercial-en-marge-du-sommet-des-dirigeants-du-g20-a-miami_8329425.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-15T17:34:18.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le Monde (International)",
-            "title": "Narendra Modi, affaibli en Inde, tente de redorer son image avec une tournée diplomatique",
-            "link": "https://www.lemonde.fr/international/article/2026/12/16/en-tournee-diplomatique-le-premier-ministre-indien-narendra-modi-tente-de-redorer-son-image_6822149_3210.html",
-            "publishedAt": "2026-12-16T06:00:01.000Z",
-            "lang": "fr",
-            "country": "FR"
+            "name": "Deutsche Welle",
+            "title": "India-US trade deal: What's at stake for the Indian economy?",
+            "link": "https://www.dw.com/en/india-us-trade-deal-what-s-at-stake-for-the-indian-economy/a-80240648?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-16T14:27:00.000Z",
+            "lang": "en",
+            "country": "DE"
           },
           {
             "name": "Deutsche Welle",
@@ -882,432 +905,345 @@
             "country": "DE"
           },
           {
-            "name": "Politico Europe",
-            "title": "What Europe wins from its big India deal",
-            "link": "https://www.politico.eu/podcast/brussels-playbook-podcast/what-europe-wins-from-its-big-india-deal/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-            "publishedAt": "2026-12-16T05:05:00.000Z",
-            "lang": "en",
-            "country": "BE"
-          },
-          {
-            "name": "Al Jazeera",
-            "title": "Modi in Brussels: What’s on the agenda as EU, India set to sign trade deal?",
-            "link": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss",
-            "publishedAt": "2026-12-16T05:09:41.000Z",
-            "lang": "en",
-            "country": "QA"
+            "name": "Tagesschau",
+            "title": "Wie deutsche Firmen vom Freihandel mit Indien profitieren",
+            "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
+            "publishedAt": "2026-12-16T15:27:13.000Z",
+            "lang": "de",
+            "country": "DE"
           },
           {
             "name": "The Hindu",
-            "title": "PM Modi four-nation tour LIVE: PM heads to Brussels after concluding U.S. visit",
+            "title": "PM Modi four-nation tour LIVE: PM arrives in Brussels, expected to sign trade deal with EU",
             "link": "https://www.thehindu.com/news/national/pm-modi-four-nation-tour-narendra-modi-in-brussels-after-concluding-us-visit-live-updates-december-16-2026/article71820733.ece",
-            "publishedAt": "2026-12-16T06:45:56.000Z",
+            "publishedAt": "2026-12-16T10:41:28.000Z",
             "lang": "en",
             "country": "IN"
           },
           {
-            "name": "The Hindu",
-            "title": "Free Trade Agreement about to be signed, EU and India must conclude Bilateral Investment Treaty soon: EU Ambassador",
-            "link": "https://www.thehindu.com/news/international/free-trade-agreement-about-to-be-signed-eu-and-india-must-conclude-bilateral-investment-treaty-soon-ambassador/article71818625.ece",
-            "publishedAt": "2026-12-16T06:42:37.000Z",
-            "lang": "en",
-            "country": "IN"
+            "name": "ANSA",
+            "title": "Ue e India firmano l'accordo di libero scambio",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/ue-e-india-firmano-laccordo-di-libero-scambio_0d8f7a54-5611-413e-bb47-2880cf3b9f68.html",
+            "publishedAt": "2026-12-16T15:25:52.000Z",
+            "lang": "it",
+            "country": "IT"
           },
           {
             "name": "Euronews",
-            "title": "Accord commercial UE-Inde, la 'mère de tous les deals', pour 2 milliards de personnes",
-            "link": "https://fr.euronews.com/2026/12/16/accord-commercial-ue-inde-la-mere-de-tous-les-deals-pour-2-milliards-de-personnes",
-            "publishedAt": "2026-12-16T07:05:14.000Z",
+            "title": "Modi à Bruxelles pour signer un accord de libre-échange UE-Inde",
+            "link": "https://fr.euronews.com/video/2026/12/16/modi-a-bruxelles-pour-signer-un-accord-de-libre-echange-ue-inde-juge-gagnant-gagnant",
+            "publishedAt": "2026-12-16T14:52:31.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/7IIv3LuBXh9Zhg2xz_aet0Lwfe8/0x6:1200x681/432x243/filters:format(jpg)/2026/12/14/6b2068ed3f469060388759.jpg",
-          "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/monde/usa/les-etats-unis-et-l-inde-signent-un-accord-commercial-en-marge-du-sommet-des-dirigeants-du-g20-a-miami_8329425.html#xtor=RSS-3-%5Bfrance%5D"
+          "url": "https://images.tagesschau.de/image/bc748411-005c-4dd6-8e80-1607ba5c466d/AAABlesJxAE/AAABnSSvrFg/16x9-big/indien-802.jpg?width=1920",
+          "credit": "Tagesschau",
+          "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html"
         },
         "i18n": {
           "en": {
-            "title": "The European Union and India close to concluding a trade agreement",
-            "context": "The European Union and India have been negotiating for several years to reduce customs barriers. Indian Prime Minister Narendra Modi is making a trip to finalize this partnership.",
-            "summary": "Indian Prime Minister Narendra Modi traveled to Brussels to formalize a free trade agreement with the European Union. This project aims to bring together markets representing more than two billion people and over 20% of global gross domestic product. The objective of the agreement is to increase the volume of trade and stimulate reciprocal investments. On the sidelines of the G20 summit in Miami, India had also concluded a trade agreement with the United States.",
-            "plain": "IN CLEAR: The European Union and India are finalizing a major trade agreement designed to reduce taxes on their trade. This aims to boost trade and investment between the two regions.",
+            "title": "European Union and India Sign Free Trade Agreement",
+            "context": "The European Union and India have been negotiating for several years to lift trade barriers and intensify their commercial flows. This agreement aims to bring the European single market closer to the world's fifth-largest economy.",
+            "summary": "Indian Prime Minister Narendra Modi traveled to Brussels to formalize the establishment of the world's largest free-trade zone with the European Union. European authorities anticipate a significant rise in exports to India as well as a substantial reduction in tariffs. On the Indian side, the agreement raises hopes for investment while also fueling concerns among domestic businesses over European competition.",
+            "plain": "IN SHORT: Europe and India concluded a major trade deal to eliminate most tariffs on exchanged goods. This is expected to stimulate business, though some Indian producers fear the new competition.",
             "stakes": [
-              "Adaptation of Indian companies to European standards",
-              "Strengthening of the EU's economic partnerships in Asia",
-              "Monitoring of negotiations on the bilateral investment treaty"
+              "Competitiveness of European companies in the Asian market",
+              "Opening and modernization of the Indian economy",
+              "Restructuring of global trade in the face of protectionist policies"
             ],
             "chart": null
           },
           "es": {
-            "title": "La Unión Europea y la India a punto de concluir un acuerdo comercial",
-            "context": "La Unión Europea y la India llevan varios años negociando para reducir las barreras aduaneras. El primer ministro indio, Narendra Modi, realiza un viaje para finalizar esta asociación.",
-            "summary": "El primer ministro indio, Narendra Modi, viajó a Bruselas para oficializar un acuerdo de libre comercio con la Unión Europea. Este proyecto pretende acercar mercados que representan a más de dos mil millones de personas y más del 20% del producto interior bruto mundial. El acuerdo tiene como objetivo aumentar el volumen de intercambios y estimular las inversiones recíprocas. Al margen de la cumbre del G20 en Miami, la India también había concluido un acuerdo comercial con Estados Unidos.",
-            "plain": "EN CLARO: La Unión Europea y la India están finalizando un gran acuerdo comercial destinado a reducir los impuestos sobre sus intercambios. Esto tiene como objetivo dinamizar el comercio y las inversiones entre ambas regiones.",
+            "title": "La Unión Europea y la India firman un acuerdo de libre comercio",
+            "context": "La Unión Europea y la India llevan varios años negociando la eliminación de barreras arancelarias para intensificar sus flujos comerciales. Este acuerdo busca acercar el mercado único europeo a la quinta economía del mundo.",
+            "summary": "El primer ministro indio, Narendra Modi, viajó a Bruselas para oficializar la creación de la mayor zona de libre comercio del mundo con la Unión Europea. Las autoridades europeas prevén un aumento significativo de sus exportaciones hacia la India, así como una reducción sustancial de los aranceles aduaneros. Por parte india, el acuerdo genera esperanzas de inversión, pero también suscita preocupación entre las empresas locales ante la competencia europea.",
+            "plain": "EN CLARO: Europa y la India han alcanzado un importante acuerdo comercial para suprimir la mayor parte de los aranceles sobre los bienes que intercambian. Esto debería impulsar los negocios, aunque algunos productores indios temen la nueva competencia.",
             "stakes": [
-              "Adaptación de las empresas indias a los estándares europeos",
-              "Reforzamiento de las asociaciones económicas de la UE en Asia",
-              "Seguimiento de las negociaciones sobre el tratado bilateral de inversión"
+              "Competitividad de las empresas europeas en el mercado asiático",
+              "Apertura y modernización de la economía india",
+              "Reestructuración del comercio mundial frente a las políticas proteccionistas"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "saafca98783",
+        "id": "s5837c5ab20",
         "topic": "international",
-        "title": "Annonce d'une amnistie et d'une grâce pour plus de 1 000 détenus au Venezuela",
-        "context": "Le Venezuela traverse une situation politique tendue entre les autorités au pouvoir et l'opposition, accompagnée de pressions diplomatiques internationales.",
-        "summary": "La présidente par intérim du Venezuela, Delcy Rodríguez, a annoncé l'octroi d'une grâce présidentielle et d'une amnistie générale au profit de plus de 1 000 personnes. Cette mesure concerne notamment des opposants politiques et des membres des forces armées. Il s'agit de la libération de détenus la plus vaste enregistrée dans l'histoire récente du pays. La décision est accueillie par l'opposition comme un signe d'assouplissement de la politique gouvernementale.",
-        "plain": "EN CLAIR : Le gouvernement vénézuélien a décidé de remettre en liberté plus de 1 000 prisonniers, dont de nombreux opposants politiques. Cette annonce intervient après d'importantes pressions internes et internationales.",
+        "title": "Macron soutient Zelensky et recadre la position américaine sur la paix",
+        "context": "Lors du récent sommet du G20, des déclarations américaines avaient mis en doute la volonté du président ukrainien de négocier la fin du conflit. Cette posture a suscité des réactions immédiates parmi les alliés européens de Kiev.",
+        "summary": "Reçu à Paris par Emmanuel Macron, Volodymyr Zelensky a réaffirmé que l'Ukraine recherchait activement la paix, se disant prêt à quitter son poste si des garanties de sécurité solides étaient obtenues. Le président français a fermement répliqué aux propos de Donald Trump en rappelant que Kiev subissait l'agression et restait le seul acteur en quête d'une solution négociée. La France a également appelé les pays alliés à livrer d'urgence des intercepteurs balistiques à l'armée ukrainienne.",
+        "plain": "EN CLAIR : Les dirigeants français et ukrainiens ont vivement répondu aux critiques américaines. Ils rappellent que c'est l'Ukraine qui cherche la paix et réclament davantage de systèmes de défense pour protéger leur territoire.",
         "chart": null,
         "stakes": [
-          "Relance d'un dialogue politique entre le pouvoir et l'opposition",
-          "Évolution des sanctions économiques imposées à Caracas",
-          "Pérennité des mesures d'ouverture politique"
+          "Cohésion du soutien militaire occidental à l'Ukraine",
+          "Définition des garanties de sécurité internationales",
+          "Perspectives de négociations diplomatiques avec la Russie"
         ],
         "sources": [
           {
-            "name": "The Washington Post",
-            "title": "Venezuela’s acting president announces sweeping pardon of more than 1,000 people",
-            "link": "https://www.washingtonpost.com/world/2026/12/14/venezuelas-acting-president-announces-sweeping-pardon-more-than-1000-people/",
-            "publishedAt": "2026-12-15T03:06:49.000Z",
+            "name": "The Guardian",
+            "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+            "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+            "publishedAt": "2026-12-16T15:05:32.000Z",
             "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "The Wall Street Journal",
-            "title": "Venezuelans Sense a Democratic Opening With Political Prisoner Amnesty",
-            "link": "https://www.wsj.com/world/americas/venezuelans-sense-a-democratic-opening-with-political-prisoner-amnesty-dd303cd6?mod=rss_worldnews",
-            "publishedAt": "2026-12-15T22:41:00.000Z",
-            "lang": "en",
-            "country": "US"
+            "country": "GB"
           },
           {
             "name": "Fox News",
-            "title": "María Corina Machado declares ‘infinite victory’ as Venezuela pardons over 1,000 detainees",
-            "link": "https://www.foxnews.com/world/maria-corina-machado-declares-infinite-victory-venezuela-pardons-over-1000-detainees",
-            "publishedAt": "2026-12-15T22:27:49.000Z",
+            "title": "Zelenskyy offers to 'go out' if Putin ends war as Trump pushes for Ukraine election",
+            "link": "https://www.foxnews.com/world/zelenskyy-offers-go-out-putin-ends-war-trump-pushes-ukraine-election",
+            "publishedAt": "2026-12-15T23:18:47.000Z",
             "lang": "en",
             "country": "US"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Macron backs Zelenskiy in rebuke to Trump, touts anti-ballistic missile progress",
+            "link": "https://www.straitstimes.com/world/europe/macron-backs-zelenskiy-in-rebuke-to-trump-touts-anti-ballistic-missile-progress",
+            "publishedAt": "2026-12-16T14:24:22.000Z",
+            "lang": "en",
+            "country": "SG"
+          },
+          {
+            "name": "ANSA",
+            "title": "Macron a Trump: 'Se c'è un paese che vuole la pace, questo è l'Ucraina'",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/16/trump-scarica-zelensky-non-vuole-laccordo-deve-dimettersi-_e4938f85-80bc-4843-9f91-d9fda72e50ca.html",
+            "publishedAt": "2026-12-16T15:09:59.000Z",
+            "lang": "it",
+            "country": "IT"
+          },
+          {
+            "name": "RFI",
+            "title": "La France appelle «tous ceux qui peuvent» à livrer des intercepteurs balistiques à l'Ukraine",
+            "link": "https://www.rfi.fr/fr/europe/20261216-la-france-appelle-tous-ceux-qui-peuvent-%C3%A0-livrer-des-intercepteurs-balistiques-%C3%A0-l-ukraine",
+            "publishedAt": "2026-12-16T14:12:26.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "« S’il y a un pays qui veut la paix, c’est l’Ukraine » : Emmanuel Macron répond à Donald Trump",
+            "link": "https://www.lemonde.fr/international/video/2026/12/16/s-il-y-a-un-pays-qui-veut-la-paix-c-est-l-ukraine-emmanuel-macron-repond-a-donald-trump_6822208_3210.html",
+            "publishedAt": "2026-12-16T14:36:40.000Z",
+            "lang": "fr",
+            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://images.wsj.net/im-17672446",
-          "credit": "The Wall Street Journal",
-          "link": "https://www.wsj.com/world/americas/venezuelans-sense-a-democratic-opening-with-political-prisoner-amnesty-dd303cd6?mod=rss_worldnews"
+          "url": "https://i.guim.co.uk/img/media/684aa950f8b453d219ed34dbc60c58c8455ba2a4/467_0_3975_3180/master/3975.jpg?width=140&quality=85&auto=format&fit=max&s=0e70da7a39ac7149cde8194bff95bc20",
+          "credit": "The Guardian",
+          "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
         },
         "i18n": {
           "en": {
-            "title": "Announcement of an amnesty and pardon for over 1,000 detainees in Venezuela",
-            "context": "Venezuela is experiencing a tense political situation between the authorities in power and the opposition, accompanied by international diplomatic pressure.",
-            "summary": "Venezuela's interim president, Delcy Rodríguez, announced the granting of a presidential pardon and a general amnesty for more than 1,000 people. This measure particularly concerns political opponents and members of the armed forces. This is the largest release of detainees recorded in the country's recent history. The decision is welcomed by the opposition as a sign of a softening of government policy.",
-            "plain": "IN CLEAR: The Venezuelan government has decided to release more than 1,000 prisoners, including many political opponents. This announcement comes after significant internal and international pressure.",
+            "title": "Macron Backs Zelensky and Rebuffs US Stance on Peace",
+            "context": "During the recent G20 summit, US statements questioned the Ukrainian president's willingness to negotiate an end to the conflict. This stance prompted immediate reactions among Kyiv's European allies.",
+            "summary": "Received in Paris by Emmanuel Macron, Volodymyr Zelensky reaffirmed that Ukraine actively seeks peace, stating he would be ready to step down if robust security guarantees were secured. The French president firmly pushed back against Donald Trump's remarks, recalling that Kyiv is enduring the aggression and remains the only party seeking a negotiated settlement. France also urged allied nations to urgently supply ballistic interceptors to the Ukrainian military.",
+            "plain": "IN SHORT: French and Ukrainian leaders firmly responded to American criticisms. They emphasized that Ukraine is the side seeking peace and called for more defense systems to protect their territory.",
             "stakes": [
-              "Resumption of political dialogue between the government and the opposition",
-              "Evolution of the economic sanctions imposed on Caracas",
-              "Sustainability of the political opening measures"
+              "Cohesion of Western military support for Ukraine",
+              "Definition of international security guarantees",
+              "Prospects for diplomatic negotiations with Russia"
             ],
             "chart": null
           },
           "es": {
-            "title": "Anuncio de una amnistía y un indulto para más de 1.000 detenidos en Venezuela",
-            "context": "Venezuela atraviesa una situación política tensa entre las autoridades en el poder y la oposición, acompañada de presiones diplomáticas internacionales.",
-            "summary": "La presidenta interina de Venezuela, Delcy Rodríguez, anunció la concesión de un indulto presidencial y una amnistía general en favor de más de 1.000 personas. Esta medida concierne en particular a opositores políticos y a miembros de las fuerzas armadas. Se trata de la liberación de detenidos más amplia registrada en la historia reciente del país. La decisión es acogida por la oposición como un signo de flexibilización de la política gubernamental.",
-            "plain": "EN CLARO: El gobierno venezolano ha decidido poner en libertad a más de 1.000 prisioneros, entre ellos numerosos opositores políticos. Este anuncio se produce tras importantes presiones internas e internacionales.",
+            "title": "Macron respalda a Zelenski y replica a la postura estadounidense sobre la paz",
+            "context": "Durante la reciente cumbre del G20, declaraciones procedentes de Estados Unidos pusieron en duda la disposición del presidente ucraniano para negociar el fin del conflicto. Esta postura provocó reacciones inmediatas entre los aliados europeos de Kiev.",
+            "summary": "Recibido en París por Emmanuel Macron, Volodímir Zelenski reafirmó que Ucrania busca activamente la paz, declarándose dispuesto a dejar su cargo si se obtienen garantías de seguridad sólidas. El presidente francés rebatió firmemente las declaraciones de Donald Trump, recordando que Kiev sufre la agresión y sigue siendo el único actor en busca de una solución negociada. Francia también instó a los países aliados a suministrar con urgencia interceptores balísticos al ejército ucraniano.",
+            "plain": "EN CLARO: Los líderes de Francia y Ucrania respondieron con firmeza a las críticas estadounidenses. Recordaron que es Ucrania quien busca la paz y reclamaron más sistemas de defensa para proteger su territorio.",
             "stakes": [
-              "Reanudación de un diálogo político entre el poder y la oposición",
-              "Evolución de las sanciones económicas impuestas a Caracas",
-              "Sostenibilidad de las medidas de apertura política"
+              "Cohesión del apoyo militar occidental a Ucrania",
+              "Definición de las garantías de seguridad internacionales",
+              "Perspectivas de negociaciones diplomáticas con Rusia"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "sca3978ef5d",
-        "topic": "sciences_tech",
-        "title": "Série de cyberattaques massives en Australie et alertes au Royaume-Uni",
-        "context": "Les infrastructures numériques et la gestion informatique des chaînes logistiques représentent des cibles vulnérables face aux piratages.",
-        "summary": "Une importante vague de cyberattaques affecte plusieurs entreprises et services publics en Australie. Le réseau de supermarchés Woolworths a dû suspendre son service de vente en ligne et fait face à des perturbations de ses approvisionnements. Le premier ministre australien Anthony Albanese a convoqué une réunion extraordinaire des dirigeants régionaux pour aborder la crise. Au Royaume-Uni, le premier ministre Andy Burnham a averti que de telles attaques informatiques pourraient à l'avenir bloquer l'accès aux comptes bancaires de la population.",
-        "plain": "EN CLAIR : De grands réseaux de magasins et des services publics en Australie sont paralysés par des attaques informatiques. Ces événements amènent les gouvernements à réclamer un renforcement urgent de la protection des réseaux.",
+        "id": "sf1f82a8a2f",
+        "topic": "justice",
+        "title": "La Cour suprême américaine saisie de la condamnation de Trump",
+        "context": "L'écrivaine E. Jean Carroll avait poursuivi Donald Trump pour diffamation au civil à la suite d'accusations d'agression sexuelle. Le président américain avait été condamné à lui verser une lourde indemnité financière en 2024.",
+        "summary": "La Cour suprême des États-Unis a accepté d'examiner le recours déposé par Donald Trump visant à annuler son jugement pour diffamation. La décision initiale imposait au président américain le versement de 83,3 millions de dollars à la plaignante. Cette intervention de la plus haute juridiction américaine suspend provisoirement l'exécution de la peine et relance le débat juridique autour des affaires personnelles du chef d'État.",
+        "plain": "EN CLAIR : La Cour suprême des États-Unis va réexaminer la très lourde amende infligée à Donald Trump pour diffamation. C'est une étape cruciale dans l'un de ses principaux dossiers judiciaires.",
         "chart": null,
         "stakes": [
-          "Résilience des approvisionnements et des services indispensables",
-          "Protection des données personnelles des consommateurs",
-          "Poids économique des attaques informatiques pour le secteur privé"
+          "Portée des règles de responsabilité civile pour un président en exercice",
+          "Confirmation ou annulation des sanctions financières prononcées",
+          "Impact politique sur l'agenda judiciaire américain"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+            "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-16T15:24:44.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Guardian",
+            "title": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
+            "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+            "publishedAt": "2026-12-16T15:24:49.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "Supreme Court to hear Trump’s appeal of US$83 million E. Jean Carroll verdict",
+            "link": "https://www.scmp.com/news/world/united-states-canada/article/3378369/supreme-court-hear-trumps-appeal-us83-million-e-jean-carroll-verdict",
+            "publishedAt": "2026-12-16T15:02:20.000Z",
+            "lang": "en",
+            "country": "HK"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "US Supreme Court Agrees to Hear Trump Defamation Appeal",
+            "context": "Writer E. Jean Carroll had sued Donald Trump for civil defamation following sexual assault allegations. The US president was ordered to pay her substantial financial damages in 2024.",
+            "summary": "The Supreme Court of the United States agreed to examine Donald Trump's appeal seeking to overturn his civil defamation ruling. The original decision ordered the US president to pay $83.3 million to the plaintiff. This intervention by the nation's highest court temporarily stays the enforcement of the penalty and revives legal debate surrounding the head of state's personal lawsuits.",
+            "plain": "IN SHORT: The US Supreme Court will review the massive financial penalty imposed on Donald Trump for defamation. This marks a crucial stage in one of his major legal battles.",
+            "stakes": [
+              "Scope of civil liability rules for a sitting president",
+              "Confirmation or vacatur of the imposed financial damages",
+              "Political impact on the US judicial calendar"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "El Tribunal Supremo de EE. UU. revisará la condena por difamación a Trump",
+            "context": "La escritora E. Jean Carroll había demandado por lo civil a Donald Trump por difamación tras acusaciones de agresión sexual. El mandatario estadounidense fue condenado a pagarle una cuantiosa indemnización en 2024.",
+            "summary": "El Tribunal Supremo de Estados Unidos ha admitido a trámite el recurso presentado por Donald Trump para anular su condena por difamación. La sentencia inicial obligaba al presidente estadounidense a abonar 83,3 millones de dólares a la demandante. La intervención de la máxima instancia judicial suspende provisionalmente la ejecución de la pena y reaviva el debate jurídico en torno a los litigios personales del jefe de Estado.",
+            "plain": "EN CLARO: El Tribunal Supremo de Estados Unidos revisará la cuantiosa indemnización impuesta a Donald Trump por difamación. Se trata de un paso crucial en uno de sus principales frentes judiciales.",
+            "stakes": [
+              "Alcance de las normas de responsabilidad civil para un presidente en ejercicio",
+              "Confirmación o anulación de las sanciones financieras dictadas",
+              "Impacto político en la agenda judicial estadounidense"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s3bd2221eb7",
+        "topic": "societe",
+        "title": "Le Royaume-Uni transforme la redevance de la BBC en taxe universelle",
+        "context": "La BBC (British Broadcasting Corporation) est le diffuseur audiovisuel public du Royaume-Uni. Son modèle historique reposait sur une redevance payée par les seuls foyers équipés d'un téléviseur, un système fragilisé par le développement du streaming.",
+        "summary": "Le gouvernement britannique a annoncé une réforme globale du financement de l'audiovisuel public pour garantir la survie de la BBC. La redevance télévisuelle classique sera remplacée par une taxe universelle obligatoire pour l'ensemble des ménages du pays. Son montant annuel sera révisé à la baisse pour s'établir à environ 150 livres sterling (près de 180 euros). Les autorités justifient cette mesure par la nécessité de préserver un média d'information indépendant face aux risques de désinformation.",
+        "plain": "EN CLAIR : Tous les foyers britanniques devront désormais payer une contribution obligatoire pour la BBC, même s'ils n'ont pas de télévision. Le gouvernement affirme que c'est le seul moyen d'assurer la survie de la chaîne publique.",
+        "chart": null,
+        "stakes": [
+          "Pérennité du modèle économique de l'audiovisuel public",
+          "Acceptabilité d'un prélèvement obligatoire pour l'ensemble de la population",
+          "Lutte contre la désinformation et indépendance des médias"
         ],
         "sources": [
           {
             "name": "The Guardian",
-            "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-            "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-            "publishedAt": "2026-12-16T06:41:19.000Z",
+            "title": "New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – UK politics live",
+            "link": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+            "publishedAt": "2026-12-16T15:07:17.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
             "name": "The Guardian",
-            "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-            "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
-            "publishedAt": "2026-12-16T06:22:27.000Z",
+            "title": "BBC will die without licence fee overhaul, says Lisa Nandy",
+            "link": "https://www.theguardian.com/media/2026/dec/16/bbc-hq-to-move-out-of-london-as-part-of-major-overhaul-of-corporation",
+            "publishedAt": "2026-12-16T15:02:01.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
-            "name": "The Guardian",
-            "title": "British PM Andy Burnham warns cyber-attacks could cut off access to bank accounts",
-            "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-uk-bank-accounts-andy-burnham-warning",
-            "publishedAt": "2026-12-16T06:02:47.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "NPR",
-            "title": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
-            "link": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
-            "publishedAt": "2026-12-15T09:30:15.000Z",
+            "name": "The New York Times",
+            "title": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
+            "link": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
+            "publishedAt": "2026-12-16T14:44:02.000Z",
             "lang": "en",
             "country": "US"
           },
           {
             "name": "Politico Europe",
-            "title": "Burnham says UK bank withdrawals could be cut off by cyberattack",
-            "link": "https://www.politico.eu/article/andy-burnham-uk-bank-withdrawals-cut-off-cyberattack/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-            "publishedAt": "2026-12-16T06:00:00.000Z",
+            "title": "Burnham opts for household levy to rescue troubled BBC",
+            "link": "https://www.politico.eu/article/andy-burnham-household-levy-rescue-bbc/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-16T11:02:45.000Z",
             "lang": "en",
             "country": "BE"
           },
           {
-            "name": "Al Jazeera",
-            "title": "Australia investigates wave of cyberattacks as Albanese urges AI safeguards",
-            "link": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss",
-            "publishedAt": "2026-12-16T06:40:21.000Z",
+            "name": "The Hindu",
+            "title": "U.K. plans to charge every household to fund BBC",
+            "link": "https://www.thehindu.com/news/international/uk-plans-to-charge-every-household-to-fund-bbc/article71822005.ece",
+            "publishedAt": "2026-12-16T11:54:27.000Z",
             "lang": "en",
-            "country": "QA"
+            "country": "IN"
+          },
+          {
+            "name": "El País",
+            "title": "El Reino Unido fija una tasa universal de 180 euros al año para financiar la BBC",
+            "link": "https://elpais.com/internacional/2026-12-16/el-reino-unido-fija-una-tasa-universal-de-180-euros-al-ano-para-financiar-la-bbc.html",
+            "publishedAt": "2026-12-16T14:28:12.000Z",
+            "lang": "es",
+            "country": "ES"
           }
         ],
         "image": {
-          "url": "https://i.guim.co.uk/img/media/256c4dfcbe775b3d33b97e2f0120ad6bd311b898/361_0_5993_4796/master/5993.jpg?width=140&quality=85&auto=format&fit=max&s=75bb73f363fd9cb78a3ba7267f4cf54d",
+          "url": "https://i.guim.co.uk/img/media/a0fd76d99354071a2608c1b4eff13550d86946c6/817_635_3556_2844/master/3556.jpg?width=140&quality=85&auto=format&fit=max&s=a5eebfca24da0ff50b52a538c68df280",
           "credit": "The Guardian",
-          "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"
+          "link": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news"
         },
         "i18n": {
           "en": {
-            "title": "Series of massive cyberattacks in Australia and warnings in the UK",
-            "context": "Digital infrastructure and the IT management of supply chains represent vulnerable targets against hacking.",
-            "summary": "A major wave of cyberattacks is affecting several businesses and public services in Australia. The Woolworths supermarket chain had to suspend its online sales service and is facing supply disruptions. Australian Prime Minister Anthony Albanese called an extraordinary meeting of regional leaders to address the crisis. In the UK, Prime Minister Andy Burnham warned that such cyberattacks could in the future block access to the population's bank accounts.",
-            "plain": "IN CLEAR: Major store networks and public services in Australia are paralyzed by computer attacks. These events are leading governments to demand an urgent strengthening of network protection.",
+            "title": "UK Transforms BBC Licence Fee into Universal Tax",
+            "context": "The BBC (British Broadcasting Corporation) is the public service broadcaster of the United Kingdom. Its historical model relied on a licence fee paid only by households equipped with a television set, a mechanism weakened by the rise of streaming.",
+            "summary": "The British government announced a comprehensive reform of public broadcasting funding to safeguard the survival of the BBC. The traditional TV licence fee will be replaced by a mandatory universal tax on all households in the country. Its annual cost will be revised downwards to approximately 150 pounds sterling (nearly 180 euros). Authorities justify the measure by the need to protect an independent news outlet against the risks of disinformation.",
+            "plain": "IN SHORT: All British households will now have to pay a mandatory fee for the BBC, even if they do not own a television set. The government contends this is the only way to ensure the public broadcaster's survival.",
             "stakes": [
-              "Resilience of supplies and essential services",
-              "Protection of consumers' personal data",
-              "Economic weight of computer attacks for the private sector"
+              "Sustainability of the economic model for public service broadcasting",
+              "Public acceptability of a mandatory levy across the entire population",
+              "Fight against disinformation and media independence"
             ],
             "chart": null
           },
           "es": {
-            "title": "Serie de ciberataques masivos en Australia y alertas en el Reino Unido",
-            "context": "Las infraestructuras digitales y la gestión informática de las cadenas de suministro representan objetivos vulnerables frente a la piratería informática.",
-            "summary": "Una importante oleada de ciberataques afecta a varias empresas y servicios públicos en Australia. La cadena de supermercados Woolworths tuvo que suspender su servicio de venta en línea y se enfrenta a perturbaciones en sus suministros. El primer ministro australiano, Anthony Albanese, convocó una reunión extraordinaria de los líderes regionales para abordar la crisis. En el Reino Unido, el primer ministro Andy Burnham advirtió de que este tipo de ataques informáticos podrían en el futuro bloquear el acceso a las cuentas bancarias de la población.",
-            "plain": "EN CLARO: Grandes redes de tiendas y servicios públicos en Australia están paralizados por ataques informáticos. Estos acontecimientos llevan a los gobiernos a reclamar un refuerzo urgente de la protección de las redes.",
+            "title": "El Reino Unido transforma el canon de la BBC en un impuesto universal",
+            "context": "La BBC (British Broadcasting Corporation) es el ente público de radiodifusión del Reino Unido. Su modelo histórico se basaba en un canon sufragado exclusivamente por los hogares con televisor, un sistema debilitado por el auge del streaming.",
+            "summary": "El Gobierno británico anunció una reforma integral de la financiación del sector audiovisual público para garantizar la supervivencia de la BBC. El canon televisivo tradicional será sustituido por un impuesto universal obligatorio para todos los hogares del país. Su importe anual se reducirá hasta situarse en unas 150 libras esterlinas (cerca de 180 euros). Las autoridades justifican esta medida por la necesidad de preservar un medio de comunicación independiente frente a los riesgos de desinformación.",
+            "plain": "EN CLARO: Todos los hogares británicos tendrán que pagar a partir de ahora una contribución obligatoria para la BBC, incluso si no tienen televisor. El Gobierno sostiene que es la única vía para garantizar la supervivencia del canal público.",
             "stakes": [
-              "Resiliencia de los suministros y de los servicios indispensables",
-              "Protección de los datos personales de los consumidores",
-              "Peso económico de los ataques informáticos para el sector privado"
+              "Sostenibilidad del modelo económico de la radiodifusión pública",
+              "Aceptación social de un tributo obligatorio para el conjunto de la población",
+              "Lucha contra la desinformación e independencia de los medios"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "se0e525b01b",
-        "topic": "international",
-        "title": "Premières décisions de l'AfD à la tête de la Saxe-Anhalt en Allemagne",
-        "context": "Le parti d'extrême droite Alternative pour l'Allemagne (AfD) est accédé à la présidence du gouvernement régional de Saxe-Anhalt, marquant une première dans le paysage politique allemand.",
-        "summary": "Le nouveau ministre-président de Saxe-Anhalt, Ulrich Siegmund, a présenté devant le Parlement régional les premières orientations de son exécutif. Le programme comprend la création d'une structure dédiée aux politiques de remigration et l'interrogation de plusieurs conventions régionales. Ces annonces suscitent une vive inquiétude au sein de la société civile. Des acteurs éducatifs, universitaires et associatifs se mobilisent pour organiser des actions de résistance sur les plans pratique et symbolique.",
-        "plain": "EN CLAIR : Dans la région allemande de Saxe-Anhalt, l'extrême droite a pris la tête du pouvoir local et commence à appliquer sa politique migratoire. Des mouvements citoyens s'organisent pour contester ces mesures.",
-        "chart": null,
-        "stakes": [
-          "Impact sur le fonctionnement des institutions démocratiques allemandes",
-          "Conséquences des mesures sur l'intégration des minorités",
-          "Évolution des mobilisations de la société civile locale"
-        ],
-        "sources": [
-          {
-            "name": "BBC News",
-            "title": "AfD premier plans office to organise 'remigration' from eastern German state",
-            "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-15T17:02:38.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "Deutsche Welle",
-            "title": "Germany: Success of far-right AfD puts democracy to the test",
-            "link": "https://www.dw.com/en/germany-success-of-far-right-afd-puts-democracy-to-the-test/a-80229498?maca=en-rss-en-world-4025-rdf",
-            "publishedAt": "2026-12-15T22:06:00.000Z",
-            "lang": "en",
-            "country": "DE"
-          },
-          {
-            "name": "France 24",
-            "title": "En Saxe-Anhalt, l’AfD met ses premières mesures à l’épreuve du Parlement",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-en-saxe-anhalt-l-afd-met-ses-premi%C3%A8res-mesures-%C3%A0-l-%C3%A9preuve-du-parlement",
-            "publishedAt": "2026-12-16T00:22:54.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le Monde (International)",
-            "title": "Hartmut Rosa : « Le rêve européen reste le meilleur antidote contre la guerre, même si l’Allemagne semble ne pas toujours le comprendre »",
-            "link": "https://www.lemonde.fr/international/article/2026/12/16/hartmut-rosa-le-reve-europeen-reste-le-meilleur-antidote-contre-la-guerre-meme-si-l-allemagne-semble-ne-pas-toujours-le-comprendre_6822156_3210.html",
-            "publishedAt": "2026-12-16T07:00:23.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le Monde (International)",
-            "title": "« En Saxe-Anhalt, la société civile s’organise pour faire obstacle au pouvoir de l’AfD sur le plan symbolique et pratique »",
-            "link": "https://www.lemonde.fr/idees/article/2026/12/16/en-saxe-anhalt-la-societe-civile-s-organise-pour-faire-obstacle-au-pouvoir-de-l-afd-sur-le-plan-symbolique-et-pratique_6822154_3232.html",
-            "publishedAt": "2026-12-16T07:00:09.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71bf/live/c873c620-f887-11f1-9640-53a78e398cb4.jpg",
-          "credit": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
-        },
-        "i18n": {
-          "en": {
-            "title": "First decisions of the AfD at the head of Saxony-Anhalt in Germany",
-            "context": "The far-right Alternative for Germany (AfD) party has come to the presidency of the regional government of Saxony-Anhalt, marking a first in the German political landscape.",
-            "summary": "The new Minister-President of Saxony-Anhalt, Ulrich Siegmund, presented the first guidelines of his executive before the regional parliament. The program includes the creation of a structure dedicated to remigration policies and the questioning of several regional conventions. These announcements are causing deep concern within civil society. Educational, academic, and associative actors are mobilizing to organize resistance actions on practical and symbolic levels.",
-            "plain": "IN CLEAR: In the German region of Saxony-Anhalt, the far-right has taken over local power and is beginning to apply its migration policy. Citizen movements are organizing to contest these measures.",
-            "stakes": [
-              "Impact on the functioning of German democratic institutions",
-              "Consequences of the measures on the integration of minorities",
-              "Evolution of local civil society mobilizations"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Primeras decisiones de la AfD al frente de Sajonia-Anhalt en Alemania",
-            "context": "El partido de extrema derecha Alternativa para Alemania (AfD) ha accedido a la presidencia del gobierno regional de Sajonia-Anhalt, marcando una primicia en el panorama político alemán.",
-            "summary": "El nuevo ministro presidente de Sajonia-Anhalt, Ulrich Siegmund, presentó ante el Parlamento regional las primeras orientaciones de su ejecutivo. El programa incluye la creación de una estructura dedicada a las políticas de remigración y el cuestionamiento de varios convenios regionales. Estos anuncios suscitan una profunda preocupación en el seno de la sociedad civil. Actores educativos, universitarios y asociativos se mobilizan para organizar acciones de resistencia en los planos práctico y simbólico.",
-            "plain": "EN CLARO: En la región alemana de Sajonia-Anhalt, la extrema derecha ha tomado el poder local y comienza a aplicar su política migratoria. Movimientos ciudadanos se organizan para impugnar estas medidas.",
-            "stakes": [
-              "Impacto en el funcionamiento de las instituciones democráticas alemanas",
-              "Consecuencias de las medidas sobre la integración de las minorías",
-              "Evolución de las movilizaciones de la sociedad civil local"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sf47096f70d",
+        "id": "s686b78989e",
         "topic": "sciences_tech",
-        "title": "L'Europe approuve un budget pour financer ses propres vols spatiaux habités",
-        "context": "Les missions spatiales européennes font historiquement appel aux lanceurs et aux technologies de partenaires internationaux comme la NASA ou d'entreprises privées étrangères.",
-        "summary": "Les ministres des pays membres ont voté la réaffectation de 260 millions d'euros pour concevoir un programme européen autonome d'exploration spatiale habitée et robotique. Cette initiative vise à développer des capacités propres afin de ne plus dépendre d'organisations extérieures telles que la NASA ou la société SpaceX. La décision marque la volonté du continent de renforcer son indépendance technologique et stratégique dans le secteur de l'espace.",
-        "plain": "EN CLAIR : Les pays européens ont décidé de débloquer des fonds pour créer leur propre programme de vols spatiaux avec des astronautes. L'idée est d'assurer l'indépendance de l'Europe par rapport aux États-Unis.",
+        "title": "Encadrement de l'IA et contestation du contournement des sanctions informatiques",
+        "context": "Face aux avancées technologiques et militaires, les États-Unis cherchent à réguler le secteur des intelligences artificielles tout en restreignant les exportations de puces sophistiquées vers la Chine.",
+        "summary": "Quatre États américains ont lancé des poursuites judiciaires contre plusieurs géants de l'IA, dont OpenAI, Meta et Anthropic, afin d'imposer un contrôle indépendant sur la sécurité des algorithmes. En parallèle, des rapports indiquent que l'armée chinoise s'est approvisionnée en puces avancées Nvidia malgré les interdictions d'exportation fixées par Washington. Le Congrès américain examine également le projet de loi MATCH Act pour harmoniser les restrictions technologiques avec ses alliés.",
+        "plain": "EN CLAIR : Les technologies d'intelligence artificielle suscitent de vives inquiétudes. Aux États-Unis, des États attaquent les géants du secteur en justice, pendant que les autorités tentent de bloquer les ventes de puces vers l'armée chinoise.",
         "chart": null,
         "stakes": [
-          "Souveraineté de l'Europe en matière d'exploration spatiale",
-          "Renforcement du secteur industriel spatial européen",
-          "Pérennité des ressources financières allouées au projet"
+          "Mise en place de régulations strictes sur l'intelligence artificielle",
+          "Efficacité des embargos technologiques de Washington",
+          "Rivalité technologique et militaire entre les États-Unis et la Chine"
         ],
         "sources": [
-          {
-            "name": "BBC News",
-            "title": "Europe votes to develop independent astronaut programme",
-            "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-15T16:49:01.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "Sky News",
-            "title": "Europe agrees funds to kickstart its own human spaceflight programme",
-            "link": "https://news.sky.com/story/europe-agrees-funds-to-kickstart-human-spaceflight-programme-13624052",
-            "publishedAt": "2026-12-15T11:12:00.000Z",
-            "lang": "en",
-            "country": "GB"
-          }
-        ],
-        "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd9e/live/413b45f0-f8a2-11f1-bf9a-b5a2f62eb40e.jpg",
-          "credit": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
-        },
-        "i18n": {
-          "en": {
-            "title": "Europe approves budget to finance its own crewed space flights",
-            "context": "European space missions have historically relied on launchers and technologies from international partners like NASA or foreign private companies.",
-            "summary": "The ministers of the member countries voted to reallocate 260 million euros to design an autonomous European human and robotic space exploration program. This initiative aims to develop own capabilities so as not to depend on external organizations such as NASA or the company SpaceX. The decision marks the continent's desire to strengthen its technological and strategic independence in the space sector.",
-            "plain": "IN CLEAR: European countries have decided to release funds to create their own space flight program with astronauts. The idea is to ensure Europe's independence from the United States.",
-            "stakes": [
-              "Europe's sovereignty in space exploration",
-              "Strengthening of the European space industrial sector",
-              "Sustainability of the financial resources allocated to the project"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Europa aprueba un presupuesto para financiar sus propios vuelos espaciales tripulados",
-            "context": "Las misiones espaciales europeas han recurrido históricamente a los lanzadores y tecnologías de socios internacionales como la NASA o de empresas privadas extranjeras.",
-            "summary": "Los ministros de los países miembros votaron la reasignación de 260 millones de euros para diseñar un programa europeo autónomo de exploración espacial tripulada y robótica. Esta iniciativa pretende desarrollar capacidades propias para no depender de organizaciones exteriores como la NASA o la empresa SpaceX. La decisión marca la voluntad del continente de reforzar su independencia tecnológica y estratégica en el sector del espacio.",
-            "plain": "EN CLARO: Los países europeos han decidido desbloquear fondos para crear su propio programa de vuelos espaciales con astronautas. La idea es garantizar la independencia de Europa respecto a Estados Unidos.",
-            "stakes": [
-              "Soberanía de Europa en materia de exploración espacial",
-              "Reforzamiento del sector industrial espacial europeo",
-              "Sostenibilidad de los recursos financieros asignados al proyecto"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s1ff9c445f1",
-        "topic": "economie",
-        "title": "Nvidia sous le coup de contrôles d'exportation et de litiges judiciaires",
-        "context": "L'entreprise américaine Nvidia produit des puces électroniques indispensables au développement des systèmes d'intelligence artificielle, dont l'exportation vers la Chine est encadrée par Washington.",
-        "summary": "La société Nvidia fait l'objet d'une surveillance accrue des autorités américaines, alors que du matériel restreint continue d'alimenter le marché chinois par le biais de réseaux de contrebande et d'intermédiaires. En parallèle, l'entreprise et son conseil d'administration sont visés par des investigations judiciaires et parlementaires. Ces tensions, conjuguées aux déclarations de son PDG Jensen Huang reconnaissant plusieurs liaisons personnelles devant le Congrès, ont entraîné une nette baisse du cours des actions en bourse.",
-        "plain": "EN CLAIR : Le spécialiste des puces pour l'intelligence artificielle Nvidia traverse une crise liée à l'exportation de ses produits vers la Chine et à des enquêtes judiciaires. Son cours en bourse a nettement chuté.",
-        "chart": null,
-        "stakes": [
-          "Efficacité des contrôles américains sur les technologies critiques",
-          "Position dominante de l'entreprise sur le marché des composants de l'IA",
-          "Conséquences financières pour le secteur technologique américain"
-        ],
-        "sources": [
-          {
-            "name": "L'Express",
-            "title": "Nvidia : Jensen Huang a reconnu avoir eu d'autres liaisons avec des étrangères",
-            "link": "https://www.lexpress.fr/monde/nvidia-jensen-huang-a-reconnu-avoir-eu-dautres-liaisons-avec-des-etrangeres-7PWJWCTL2JFHRD36UUT2ZQOSTY/",
-            "publishedAt": "2026-12-16T06:12:59.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Sky News",
-            "title": "Nvidia boss admits having more affairs - as shares fall further",
-            "link": "https://news.sky.com/story/nvidia-boss-jensen-huang-admits-having-more-affairs-as-shares-fall-further-13624280",
-            "publishedAt": "2026-12-16T01:44:00.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "Deutsche Welle",
-            "title": "Can the US stop Nvidia's AI chips reaching China?",
-            "link": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-rdf",
-            "publishedAt": "2026-12-15T10:43:00.000Z",
-            "lang": "en",
-            "country": "DE"
-          },
           {
             "name": "NPR",
             "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
@@ -1317,96 +1253,151 @@
             "country": "US"
           },
           {
-            "name": "The Wall Street Journal",
-            "title": "The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips",
-            "link": "https://www.wsj.com/world/china/china-military-nvidia-chips-80cb1c1d?mod=rss_worldnews",
-            "publishedAt": "2026-12-16T02:00:00.000Z",
+            "name": "The Washington Post",
+            "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+            "link": "https://www.washingtonpost.com/world/2026/12/16/chinas-military-sought-banned-nvidia-chips-shadowy-air-base-records-show/",
+            "publishedAt": "2026-12-16T12:04:15.000Z",
             "lang": "en",
             "country": "US"
           },
           {
+            "name": "The Wall Street Journal",
+            "title": "China’s Military Orders Nvidia AI Chips for Robots and Drones Despite U.S. Bans",
+            "link": "https://www.wsj.com/world/chinas-military-orders-nvidia-ai-chips-for-robots-and-drones-despite-u-s-bans-96a692e6?mod=rss_worldnews",
+            "publishedAt": "2026-12-16T10:50:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Times of India",
+            "title": "4 US states sue OpenAI, Anthropic, Meta & Chinese AI over safety risks",
+            "link": "https://timesofindia.indiatimes.com/world/us/4-us-states-sue-openai-anthropic-meta-chinese-ai-over-safety-risks/articleshow/136794820.cms",
+            "publishedAt": "2026-12-16T14:56:45.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Four U.S. states sue American, Chinese AI giants, demand independent safety oversight",
+            "link": "https://www.thehindu.com/news/international/four-us-states-sue-american-chinese-ai-giants-demand-independent-safety-oversight/article71823432.ece",
+            "publishedAt": "2026-12-16T14:26:24.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
             "name": "The Japan Times",
-            "title": "Nvidia’s Huang admitted to sex with more foreign women, report says",
-            "link": "https://www.japantimes.co.jp/business/2026/12/16/tech/nvidia-huang-sex-foreign-women/",
-            "publishedAt": "2026-12-16T05:31:00.000Z",
+            "title": "China-exposed Japan chip stocks at risk from America’s Match Act",
+            "link": "https://www.japantimes.co.jp/business/2026/12/16/companies/japan-chip-stocks-threat/",
+            "publishedAt": "2026-12-16T08:01:00.000Z",
             "lang": "en",
             "country": "JP"
-          },
-          {
-            "name": "The Straits Times",
-            "title": "New York AG probes Nvidia board’s knowledge of Huang affairs, customer dealings, WSJ reports",
-            "link": "https://www.straitstimes.com/world/united-states/new-york-ag-probes-nvidia-boards-knowledge-of-huang-affairs-customer-dealings-wsj-reports",
-            "publishedAt": "2026-12-16T05:50:00.000Z",
-            "lang": "en",
-            "country": "SG"
-          },
-          {
-            "name": "ANSA",
-            "title": "Nvidia dimezza la capitalizzazione dai massimi storici e brucia 2.900 miliardi",
-            "link": "https://www.ansa.it/sito/notizie/economia/2026/12/15/nvidia-dimezza-la-capitalizzazione-dai-massimi-storici-e-brucia-2.900-miliardi_a7c4e1a9-1ab7-4b55-bad8-41116b7d0435.html",
-            "publishedAt": "2026-12-15T22:14:39.000Z",
-            "lang": "it",
-            "country": "IT"
           }
         ],
         "image": {
-          "url": "https://www.lexpress.fr/resizer/v2/BFHBDQG6KNAXLMRDVKGTVVUYJ4.JPG?auth=53dc19c1bab1efb0bf9ebf8122e5977f1c9f992d0731b6271cca319a43b11683&smart=true&width=2110&height=1407",
-          "credit": "L'Express",
-          "link": "https://www.lexpress.fr/monde/nvidia-jensen-huang-a-reconnu-avoir-eu-dautres-liaisons-avec-des-etrangeres-7PWJWCTL2JFHRD36UUT2ZQOSTY/"
-        },
-        "i18n": {
-          "en": {
-            "title": "Nvidia subject to export controls and legal disputes",
-            "context": "The American company Nvidia produces electronic chips essential for the development of artificial intelligence systems, the export of which to China is regulated by Washington.",
-            "summary": "Nvidia is the subject of increased monitoring by US authorities, as restricted equipment continues to supply the Chinese market through smuggling networks and intermediaries. In parallel, the company and its board of directors are targeted by judicial and parliamentary investigations. These tensions, combined with statements by its CEO Jensen Huang acknowledging several personal relationships before Congress, have led to a sharp drop in stock prices.",
-            "plain": "IN CLEAR: Artificial intelligence chip specialist Nvidia is facing a crisis linked to the export of its products to China and judicial investigations. Its stock price has fallen sharply.",
-            "stakes": [
-              "Effectiveness of US controls on critical technologies",
-              "The company's dominant position in the AI components market",
-              "Financial consequences for the American tech sector"
-            ],
-            "chart": null
+          "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/4000x2666+0+0/resize/4000x2666!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F22%2F9a%2F08b6c0e845f78a579add1e7d46f8%2Fgettyimages-2304389203.jpg",
+          "credit": "NPR",
+          "link": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny"
+        }
+      },
+      {
+        "id": "s386e5b733a",
+        "topic": "justice",
+        "title": "Le militant d'extrême droite britannique Tommy Robinson condamné avec sursis",
+        "context": "Stephen Yaxley-Lennon, connu sous le nom de Tommy Robinson, est une figure de l'extrême droite britannique. Il avait notamment été pointé du doigt lors des émeutes islamophobes qui ont secoué le Royaume-Uni en août 2024.",
+        "summary": "Un tribunal londonien a condamné Tommy Robinson à une peine de 12 mois de prison avec sursis pour le harcèlement de deux journalistes. Les juges ont estimé que ses agissements et ses menaces répétés avaient suscité une crainte réelle de violence chez les victimes, les poussant à changer leurs habitudes. Le militant évite l'incarcération immédiate mais reste soumis à une mise à l'épreuve judiciaire stricte.",
+        "plain": "EN CLAIR : Le militant d'extrême droite britannique Tommy Robinson a été condamné à un an de prison avec sursis. La justice l'a sanctionné pour avoir harcelé et menacé des journalistes.",
+        "chart": null,
+        "stakes": [
+          "Protection des journalistes face aux campagnes d'intimidation",
+          "Encadrement judiciaire des figures extrémistes sur internet",
+          "Réponse des institutions face aux discours d'incitation à la haine"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "Le militant d’extrême droite britannique Tommy Robinson condamné à un an de prison avec sursis pour avoir harcelé des journalistes",
+            "link": "https://www.lemonde.fr/international/article/2026/12/16/le-militant-d-extreme-droite-britannique-tommy-robinson-condamne-a-un-an-de-prison-avec-sursis-pour-avoir-harcele-des-journalistes_6822205_3210.html",
+            "publishedAt": "2026-12-16T14:22:02.000Z",
+            "lang": "fr",
+            "country": "FR"
           },
-          "es": {
-            "title": "Nvidia, objeto de controles de exportación y litigios judiciales",
-            "context": "La empresa estadounidense Nvidia produce chips electrónicos indispensables para el desarrollo de sistemas de inteligencia artificial, cuya exportación a China está regulada por Washington.",
-            "summary": "La empresa Nvidia es objeto de una mayor vigilancia por parte de las autoridades estadounidenses, mientras que el material restringido sigue abasteciendo al mercado chino a través de redes de contrabando e intermediarios. Paralelamente, la empresa y su consejo de administración son blanco de investigaciones judiciales y parlamentarias. Estas tensiones, combinadas con las declaraciones de su consejero delegado, Jensen Huang, en las que reconoció varias relaciones personales ante el Congreso, han provocado una clara caída de la cotización de las acciones en bolsa.",
-            "plain": "EN CLARO: El especialista en chips para inteligencia artificial Nvidia atraviesa una crisis relacionada con la exportación de sus productos a China y con investigaciones judiciales. Su cotización en bolsa ha caído notablemente.",
-            "stakes": [
-              "Eficacia de los controles estadounidenses sobre las tecnologías críticas",
-              "Posición dominante de la empresa en el mercado de componentes de IA",
-              "Consecuencias financieras para el sector tecnológico estadounidense"
-            ],
-            "chart": null
+          {
+            "name": "The Guardian",
+            "title": "‘When you move, I’ll find you’: Tommy Robinson’s intimidation playbook",
+            "link": "https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-far-right-intimidation-playbook",
+            "publishedAt": "2026-12-16T15:06:39.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
+            "link": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
+            "publishedAt": "2026-12-16T13:32:31.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "UK far-right activist Tommy Robinson handed suspended 12-month prison term",
+            "link": "https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss",
+            "publishedAt": "2026-12-16T14:58:11.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "RFI",
+            "title": "Royaume-Uni: la figure de l’extrême droite britannique Tommy Robinson condamnée à un an de prison avec sursis",
+            "link": "https://www.rfi.fr/fr/europe/20261216-royaume-uni-la-figure-de-l-extr%C3%AAme-droite-britannique-tommy-robinson-condamn%C3%A9e-%C3%A0-un-an-de-prison-avec-sursis",
+            "publishedAt": "2026-12-16T13:05:23.000Z",
+            "lang": "fr",
+            "country": "FR"
           }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/16/483/0/5000/2500/644/322/60/0/ee39e57_upload-1-h8cs0hgufg35-afp-20261216-e2nu6xq-v1-highres-britainpoliticscrimemedia.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/16/le-militant-d-extreme-droite-britannique-tommy-robinson-condamne-a-un-an-de-prison-avec-sursis-pour-avoir-harcele-des-journalistes_6822205_3210.html"
         }
       }
     ]
   },
-  "storiesAt": "2026-12-16T07:33:58.651Z",
-  "inputHash": "92ab38f2ccb582083bcdab464219956f7a2541e6",
-  "synthStatus": "ok",
+  "storiesAt": "2026-12-16T15:47:22.177Z",
+  "inputHash": null,
+  "synthStatus": "partielle",
   "news": {
     "france": [
       {
-        "id": "a3e12b59eba",
-        "title": "Judo. Responsables des équipes de France, Lucie Décosse et Daniel Fernandes ont appris leur remplacement en lisant la presse",
-        "link": "https://www.ouest-france.fr/sport/judo/judo-responsables-des-equipes-de-france-lucie-decosse-et-daniel-fernandes-ont-appris-leur-remplacement-en-lisant-la-presse-e9b458b8-f91d-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "La Fédération française de judo (FFJDA) a remis à plat l’encadrement des Bleus après le raté des Mondiaux en octobre, en annonçant lundi 14 décembre, le remplacement par Frédérique Jossinet et Alexandre Borderieux de Lucie Décosse et Daniel Fernandes. Ces derniers ont pris connaissance de cette déci",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDUwY2IzZWU3Y2U1ZDU3MDk2NzRkN2NkM2RiZTMxMDI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ce5c0fefbd7f58ec4ea4a3da16af088ec6e12cfa19a3958ec3189eada0d44c2f",
-        "publishedAt": "2026-12-16T07:25:16.000Z",
+        "id": "a6198bd066a",
+        "title": "Projet de construction de maisons sur un espace vert : « l’esprit de village » menacé dans cette commune de Maine-et-Loire ?",
+        "link": "https://www.ouest-france.fr/environnement/amenagement-du-territoire/projet-de-construction-de-maisons-sur-un-espace-vert-lesprit-de-village-menace-dans-cette-commune-de-maine-et-loire-59f44514-f952-11f1-a52f-371d48119bb9?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Des riverains se mobilisent contre le projet de construction de deux maisons sur un espace vert de Bouchemaine (Maine-et-Loire). La mairie justifie son choix.",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjQ2OTgxMGFmMGQ3YTc3ODBjYzkxZjhjOTljNDhjY2M?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=70c8bcb819f6a7fade10bae4c42153d0fbc82407f1db58072f60a9b4939fb13d",
+        "publishedAt": "2026-12-16T15:30:15.000Z",
         "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "a09c8703196",
-        "title": "Papillomavirus : l’Académie de médecine exhorte à rendre la vaccination obligatoire",
-        "link": "https://www.la-croix.com/sante/papillomavirus-l-academie-de-medecine-exhorte-a-rendre-la-vaccination-obligatoire-20261216",
-        "summary": "L’Académie nationale de médecine hausse le ton sur la vaccination anti-HPV. Mardi 15 décembre, elle a insisté pour le rendre obligatoire pour les 11-14 ans, déplorant qu’à peine 55 % des jeunes de 15 ans soient vaccinés en France.",
-        "image": "https://i.la-croix.com/x/2026/12/16/2615213-mardi-15-decembre-2026-l-academie-nationale-de-med.jpg",
-        "publishedAt": "2026-12-16T07:24:24.000Z",
+        "id": "a80aaf09aea",
+        "title": "« Le RN s’est approprié cette manifestation » : le maire de Tarbes s’oppose à la tenue du Canon français dans sa ville",
+        "link": "https://www.valeursactuelles.com/regions/occitanie/hautes-pyrenees/tarbes/societe/le-rn-s-est-approprie-cette-manifestation-le-maire-de-tarbes-s-oppose-a-la-tenue-du-canon-francais-dans-sa-ville",
+        "summary": "Le maire de Tarbes Pascal Claverie s’oppose à l’organisation d’un banquet du Canon français dans sa ville pour des raisons de date… et de menu. L’article « Le RN s’est approprié cette manifestation » : le maire de Tarbes s’oppose à la tenue du Canon français dans sa ville est apparu en premier sur V",
+        "image": null,
+        "publishedAt": "2026-12-16T15:30:00.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a1570eb0331",
+        "title": "« Et soudain, la nuit » : dans son nouveau roman, Titiou Lecoq croque la France en crise",
+        "link": "https://www.la-croix.com/culture/et-soudain-la-nuit-dans-son-nouveau-roman-titiou-lecoq-croque-la-france-en-crise-20261216",
+        "summary": "Une ville a priori sans histoires, une famille en crise, un ancien fait divers, des sangliers qui déboulent et l’extrême droite qui veut en faire son miel. Tels sont les ingrédients du nouveau roman de Titiou Lecoq.",
+        "image": "https://i.la-croix.com/x/2026/12/16/2613527-dans-et-soudain-la-nuit-de-titiou-lecoq-une-affair.jpg",
+        "publishedAt": "2026-12-16T15:26:31.000Z",
         "source": "La Croix",
         "lang": "fr",
         "country": "FR",
@@ -1414,245 +1405,233 @@
       },
       {
         "id": "a334ef041c6",
-        "title": "EN DIRECT – Hommage à Ginette Kolinka : le RN s’entête, Macron appelle à «l’esprit de décence»",
+        "title": "EN DIRECT – Hommage à Ginette Kolinka : la famille maintient sa présence, malgré la venue du RN",
         "link": "https://www.liberation.fr/politique/en-direct-hommage-a-ginette-kolinka-le-rn-sentete-macron-appelle-a-lesprit-de-decence-20261216_YIBSGXQTIFH3FOIF47L2W4FQT4/",
-        "summary": "Marine Le Pen a réaffirmé mardi que son parti serait bien présent à la cérémonie nationale pour la rescapée d’Auschwitz-Birkenau. «Les souhaits de la famille devraient conduire chacun à en tirer les conclusions», lui a opposé le chef de l’Etat.",
+        "summary": "La tension se cristallise autour de la présence du RN à l’hommage à Ginette Kolinka. En parallèle, les parlementaires poursuivent ce mercredi les discussions budgétaires et Marine Le Pen termine son déplacement à La Réunion.",
         "image": null,
-        "publishedAt": "2026-12-16T07:14:56.000Z",
+        "publishedAt": "2026-12-16T15:26:21.000Z",
         "source": "Libération",
         "lang": "fr",
         "country": "FR",
         "lean": -1.5
       },
       {
-        "id": "aa3faa89ea6",
-        "title": "Guerre en Ukraine : sept morts à Kyiv, les émissaires de Trump au Bélarus pour un échange de prisonniers",
-        "link": "https://www.liberation.fr/international/europe/guerre-en-ukraine-sept-morts-a-kyiv-les-emissaires-de-trump-au-belarus-pour-un-echange-de-prisonniers-20261216_HL2QKISSCZAFHF6J5KC3H7CZDY/",
-        "summary": "Des frappes russes ont également fait 12 blessés dans la capitale ukrainienne mardi 15 décembre au soir. Steve Witkoff et Jared Kushner se rendent dans la région ce mercredi pour soutenir la libération de 3 400 détenus des deux camps.",
+        "id": "a1a64f86607",
+        "title": "Un appel à témoins après la «disparition inquiétante» de Luka, 21 ans, lors d’une soirée en Allemagne",
+        "link": "https://www.liberation.fr/societe/police-justice/un-appel-a-temoins-apres-la-disparition-inquietante-de-luka-21-ans-lors-dune-soiree-en-allemagne-20261216_7SIQOSHXNFDTTDM2AAJQUNOS64/",
+        "summary": "Depuis le samedi 12 décembre, les proches de l’étudiant alsacien sont mobilisés pour retrouver le jeune homme disparu après une sortie en boîte de nuit, à Kehl, ville frontalière allemande.",
         "image": null,
-        "publishedAt": "2026-12-16T07:06:27.000Z",
+        "publishedAt": "2026-12-16T15:25:34.000Z",
         "source": "Libération",
         "lang": "fr",
         "country": "FR",
         "lean": -1.5
       },
       {
-        "id": "afeb66a1b6c",
-        "title": "« Avengers : Doomsday » : le règne du super-laid, prélude d’un cinéma confié à l’intelligence artificielle ?",
-        "link": "https://www.humanite.fr/culture-et-savoir/marvel/critique-avengers",
-        "summary": "Pensé avant tout pour les fans les moins regardants de la franchise, le dernier-né de Marvel laisse entrevoir ce que donnerait, esthétiquement, une industrie du cinéma post-humaine, confiée à une intelligence artificielle.",
-        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/avengers-doomsday.jpg?w=1200",
-        "publishedAt": "2026-12-16T07:05:09.000Z",
+        "id": "a83a9adb753",
+        "title": "Quatre mois après la tornade à Pomas, les artisans se mobilisent",
+        "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tornades/quatre-mois-apres-la-tornade-a-pomas-les-artisans-se-mobilisent_8332014.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Dans l'Aude, 80% du village de Pomas a été balayé par une tornade le 24 août. Alors que les sinistrés attendent encore d'être indemnisés par les assurances, les artisans ont fait don de tuiles.",
+        "image": "https://www.franceinfo.fr/pictures/NaiQFMiZ0KLB1Th3IVExbpyQvNI/0x0:1520x855/432x243/filters:format(jpg)/2026/12/16/6b22aba105c72334252173.jpg",
+        "publishedAt": "2026-12-16T15:20:27.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a845b2488fe",
+        "title": "Nicolas Maduro : ce qu’il faut savoir avant l’ouverture d’un véritable procès pour l’exemple",
+        "link": "https://www.humanite.fr/monde/donald-trump/nicolas-maduro-ce-quil-faut-savoir-avant-louverture-dun-veritable-proces-pour-lexemple",
+        "summary": "Kidnappé à Caracas par l’armée états-unienne le 3&nbsp;janvier, le président vénézuélien doit comparaître jeudi 17&nbsp;décembre à Manhattan dans le cadre de la procédure engagée par un tribunal fédéral.",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/proces-maduro.jpg?w=1200",
+        "publishedAt": "2026-12-16T15:17:48.000Z",
         "source": "L'Humanité",
         "lang": "fr",
         "country": "FR",
         "lean": -2
       },
       {
-        "id": "ae822b95585",
-        "title": "Lecanuet, Chirac, Macron, Chevènement, Bayrou, Zemmour… Les heurs divers des « troisièmes hommes »",
-        "link": "https://www.lefigaro.fr/elections/presidentielles/lecanuet-chirac-macron-chevenement-bayrou-zemmour-les-heurs-divers-des-troisiemes-hommes-20261216",
-        "summary": "ANALYSE - À chaque campagne présidentielle, un candidat surprise a surgi. Mais seuls Jacques Chirac et Emmanuel Macron ont transformé l’essai jusqu’à la victoire.",
-        "image": "https://i.f1g.fr/media/cms/1918x1079_crop/2026/12/15/7d436c9a6ba36fb7d405028c06c30bfb81332ed93f80580bd8103f3601d18c28.jpg",
-        "publishedAt": "2026-12-16T07:00:00.000Z",
+        "id": "a856fad5dbc",
+        "title": "Magasins pillés le 17 octobre : « Nous allons attaquer l’État devant la justice »",
+        "link": "https://www.lefigaro.fr/actualite-france/magasins-pilles-le-17-octobre-nous-allons-attaquer-l-etat-devant-la-justice-20261216",
+        "summary": "ENTRETIEN - Pour Me Séverine Manna, qui défend plusieurs commerçants dévalisés pendant cette journée d’émeutes, ce recours permettra à ces chefs d’entreprise d’être indemnisés, qu’ils soient assurés ou non.",
+        "image": "https://i.f1g.fr/media/cms/2843x1599_crop/2026/12/16/a7172f435c861de189efbb01ce6b1a3ae19d99baac66ea7c9b6e8845d546994a.jpg",
+        "publishedAt": "2026-12-16T15:15:00.000Z",
         "source": "Le Figaro",
         "lang": "fr",
         "country": "FR",
         "lean": 1.5
       },
       {
-        "id": "ae297749eec",
-        "title": "\"Qui suis-je pour parler aux autres ?\" : David Lisnard face au vertige de l'Elysée",
-        "link": "https://www.lexpress.fr/politique/qui-suis-je-pour-parler-aux-autres-david-lisnard-face-au-vertige-de-lelysee-PHJWTBIFM5EJDOJMMXUO5QHCSE/",
+        "id": "a3020640580",
+        "title": "« Les critiques n’étaient pas tendres, mais elles avaient raison » : Karen Taïeb raconte sa mission d’adjointe au Patrimoine de la ville de Paris",
+        "link": "https://www.lefigaro.fr/culture/les-critiques-n-etaient-pas-tendres-mais-elles-avaient-raison-karen-taieb-raconte-sa-mission-d-adjointe-au-patrimoine-de-la-ville-de-paris-20261216",
+        "summary": "L’adjointe d’Anne Hidalgo de 2018 à 2026 a été faite chevalier de la Légion d’honneur. Elle laisse une « empreinte », selon Emmanuel Grégoire, mais il n’y a personne pour prendre sa suite.",
+        "image": "https://i.f1g.fr/media/cms/2795x1572_crop/2026/12/16/5cd0ec7b6ec6b48e07221189525805e03e31e669e07b75bb54c105eeee1012cd.jpg",
+        "publishedAt": "2026-12-16T15:14:24.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "ae3b52663ff",
+        "title": "Dans le désert chinois, le laboratoire secret de la guerre du futur",
+        "link": "https://www.lexpress.fr/monde/asie/dans-le-desert-chinois-le-laboratoire-secret-de-la-guerre-du-futur-NCRJEOUTVFEHPKB6QATZOZGLSY/",
         "summary": "",
-        "image": "https://www.lexpress.fr/resizer/v2/DDSC5KP7HBBBJNPXMHTUQWWXDA.JPG?auth=4f1592733d79470a2426df9cc89ddbb997a4baf845f14f96c270954d8aad9837&smart=true&width=5423&height=3668",
-        "publishedAt": "2026-12-16T07:00:00.000Z",
+        "image": "https://www.lexpress.fr/resizer/v2/PAAVH35SKFATXB7A4KXMHL7ZNY.JPG?auth=47d6718bacca38e9bfd45bab1ed8ae61eaba30e51e9792009abcc795fdc998ff&smart=true&width=6426&height=4286",
+        "publishedAt": "2026-12-16T15:13:30.000Z",
         "source": "L'Express",
         "lang": "fr",
         "country": "FR",
         "lean": 1
       },
       {
-        "id": "ad632b88fd9",
-        "title": "« Kazakhstan : les ambitions d’une nation tournée vers l’avenir »",
-        "link": "https://www.valeursactuelles.com/monde/kazakhstan-les-ambitions-dune-nation-tournee-vers-lavenir",
-        "summary": "TRIBUNE. Pourquoi la France peut occuper une place importante dans la nouvelle page qui s’ouvre pour le développement économique et la géopolitique du Kazakhstan, qui célèbre ce 16 décembre le 35e anniversaire de son indépendance. L’article « Kazakhstan : les ambitions d’une nation tournée vers l’av",
-        "image": null,
-        "publishedAt": "2026-12-16T07:00:00.000Z",
-        "source": "Valeurs actuelles",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "add195779d0",
-        "title": "Notre palmarès 2027 des meilleures stations de ski... pour ceux qui ne skient pas",
-        "link": "https://www.lefigaro.fr/voyages/montagne/notre-palmares-2027-des-meilleures-stations-de-ski-pour-ceux-qui-ne-skient-pas-20261216",
-        "summary": "EXCLUSIF - Activités de plein air, loisirs, espaces bien-être, bonnes tables, boutiques d’art de vivre… Nous avons comparé 137 stations de montagne afin d’identifier les plus complètes pour un séjour qui ne se résume pas au ski alpin.",
-        "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/14/af15696dd220e39bd4a66478f414f36ab0673ca49c371e8fcb18f90509dcd536.jpg",
-        "publishedAt": "2026-12-16T06:50:44.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "a9fe7c14445",
-        "title": "Céline Pham, la cheffe qui fait voyager sa cuisine aux racines vietnamiennes à travers le monde",
-        "link": "https://www.lemonde.fr/le-monde-passe-a-table/article/2026/12/16/celine-pham-la-cheffe-qui-fait-voyager-sa-cuisine-aux-racines-vietnamiennes-a-travers-le-monde_6822148_6082232.html",
-        "summary": "Fondatrice en 2022 du restaurant Inari, à Arles, la trentenaire s’apprête à prendre la tête d’une table privée dans un prestigieux hôtel particulier de la place des Vosges, à Paris.",
-        "image": "https://img.lemde.fr/2026/12/07/345/0/4148/2074/644/322/60/0/bd380b4_upload-1-pgqhebe1tow1-795-nouvelles-003.jpg",
-        "publishedAt": "2026-12-16T06:00:01.000Z",
+        "id": "a6dfcfc26a9",
+        "title": "Taxe de séjour à Oléron : l’amende de Booking alourdie en appel",
+        "link": "https://www.lemonde.fr/economie/article/2026/12/16/taxe-de-sejour-a-oleron-l-amende-de-booking-alourdie-en-appel_6822217_3234.html",
+        "summary": "La plateforme de réservation de nuitée touristique est condamnée pour plusieurs manquements dont l’absence de déclaration et de reversement de la taxe de séjour entre 2020 et 2021.",
+        "image": "https://img.lemde.fr/2026/07/28/500/0/3000/1500/644/322/60/0/fe9f787_upload-1-0u8gqh3rov3p-frame-1192.jpg",
+        "publishedAt": "2026-12-16T15:09:50.000Z",
         "source": "Le Monde",
         "lang": "fr",
         "country": "FR",
         "lean": -1
       },
       {
-        "id": "a47c312ba44",
-        "title": "Narendra Modi, affaibli en Inde, tente de redorer son image avec une tournée diplomatique",
-        "link": "https://www.lemonde.fr/international/article/2026/12/16/en-tournee-diplomatique-le-premier-ministre-indien-narendra-modi-tente-de-redorer-son-image_6822149_3210.html",
-        "summary": "Le voyage diplomatique de huit jours, accompli dans quatre pays depuis le 10 décembre, est le plus long depuis 2015 pour le premier ministre indien, qui tente de retrouver les faveurs des pays occidentaux.",
-        "image": "https://img.lemde.fr/2026/12/12/450/0/5403/2701/644/322/60/0/d87765b_ftp-1-mploynrbicng-2026-12-12t215221z-56909613-rc2j6pa6ljvn-rtrmadp-3-canada-india.JPG",
-        "publishedAt": "2026-12-16T06:00:01.000Z",
+        "id": "ab1311e6c64",
+        "title": "Data centers : Plaine Commune, l’intercommunalité présidée par Bally Bagayoko, en Seine-Saint-Denis, vote un moratoire sur leur installation",
+        "link": "https://www.lemonde.fr/economie/article/2026/12/16/data-centers-plaine-commune-l-intercommunalite-presidee-par-bally-bagayoko-en-seine-saint-denis-vote-un-moratoire-sur-leur-installation_6822210_3234.html",
+        "summary": "Le territoire de Plaine Commune regroupant huit villes de Seine-Saint-Denis a voté un moratoire sur l’installation de nouveaux centres de données. La Seine-Saint-Denis a longtemps été un eldorado pour les opérateurs de data centers.",
+        "image": "https://img.lemde.fr/2026/12/16/408/0/4896/2448/644/322/60/0/f509499_upload-1-eo0jqburf7wn-2026-10-07t163419z-473616035-rc2gyna8mpun-rtrmadp-3-france-protest-lfi-mayor.JPG",
+        "publishedAt": "2026-12-16T14:58:19.000Z",
         "source": "Le Monde",
         "lang": "fr",
         "country": "FR",
         "lean": -1
       },
       {
-        "id": "aa350fdd8fe",
-        "title": "Versailles : dans les coulisses de l’hôtel de luxe du Grand Contrôle",
-        "link": "https://www.lejdd.fr/art-de-vivre/versailles-dans-les-coulisses-de-lhotel-de-luxe-du-grand-controle-191470",
-        "summary": "UNIQUE. Dormir au cœur du domaine royal, arpenter la galerie des Glaces en privé, dîner comme à la cour de Louis XVI… Le Grand Contrôle vous offre la vie de château.",
-        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/15/16/grand-lgc-le-grand-cabinet-cvincentleroux_master.jpg?VersionId=2bvYWHYe.ofMFHEz9BfMoRSzBSoGqJof",
-        "publishedAt": "2026-12-16T05:48:03.000Z",
+        "id": "a1835a790fe",
+        "title": "Soupçonné d'avoir émis sur les fréquences radio réservées aux pilotes d'aéronefs, un jeune homme interpellé dans les Hautes-Pyrénées",
+        "link": "https://www.franceinfo.fr/faits-divers/soupconne-d-avoir-emis-sur-les-frequences-radio-reservees-aux-pilotes-d-aeronefs-un-jeune-homme-interpelle-dans-les-hautes-pyrenees_8331972.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Le jeune homme de 19 ans est suspecté de lire l'alphabet international radio international, de lancer \"des insanités\" voire de \"donner des indications de vol\" sur ces fréquences captées par une quarantaine de pilotes, selon les autorités.",
+        "image": "https://www.franceinfo.fr/pictures/hwhTrLR5gqxHBeQCdVdWe5BBdZ0/432x243/filters:format(jpg)/2026/07/10/6a50ff95b5a54919169907.jpg",
+        "publishedAt": "2026-12-16T14:34:04.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "af5a5c7e8f3",
+        "title": "«Quentin Deranque était pire qu’eux» : les propos polémiques d’un chercheur du CNRS",
+        "link": "https://www.lejdd.fr/Societe/quentin-deranque-etait-pire-queux-les-propos-polemiques-dun-chercheur-du-cnrs-191557",
+        "summary": "Sur son compte X, l'historien a publié une série de messages ces derniers jours, dans lesquels il compare les meurtriers de Quentin Deranque aux résistants ayant orchestré l'épuration sauvage des collaborateurs de l'Allemagne nazie.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/16/14/sipa_01255511_000005.jpg?VersionId=3I5x8VdbL1SXwPjJzHqB_HTy3XQx0BSN",
+        "publishedAt": "2026-12-16T13:44:43.000Z",
         "source": "Le JDD",
         "lang": "fr",
         "country": "FR",
         "lean": 2
-      },
-      {
-        "id": "ac4d8801a1a",
-        "title": "Est-ce vraiment possible de commercialiser des médicaments made in France ?",
-        "link": "https://www.franceinfo.fr/sante/est-ce-vraiment-possible-de-commercialiser-des-medicaments-made-in-france_8330916.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Deux médicaments sur trois consommés en France viennent de l'étranger. Pour être moins dépendant, l'État veut relocaliser sa production depuis plusieurs années et les premiers lots 100 % made in France seront commercialisés en 2027.",
-        "image": "https://www.franceinfo.fr/pictures/Rzv9BOsBDwEjJFeiQpBBPDEy_ho/0x98:1174x758/432x243/filters:format(jpg)/2026/12/15/6b21ab0b65980651902080.jpg",
-        "publishedAt": "2026-12-15T22:45:43.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "a102dcb6741",
-        "title": "\"Ça part très, très vite\" : pourquoi des incendies se propagent dans les ports français ?",
-        "link": "https://www.franceinfo.fr/faits-divers/incendie/ca-part-tres-tres-vite-pourquoi-des-incendies-se-propagent-dans-les-ports-francais_8330838.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Dans la nuit du lundi 14 au mardi 15 décembre, quatre bateaux ont été ravagés par les flammes dans le port de Hyères (Var). Ces derniers mois, plusieurs incendies se sont propagés dans des zones similaires en France, avec des causes criminelles ou accidentelles.",
-        "image": "https://www.franceinfo.fr/pictures/VaBBru-e-rAg12yonRon4zvd3c4/42x0:1401x764/432x243/filters:format(jpg)/2026/12/15/6b21953b8417c275947644.jpg",
-        "publishedAt": "2026-12-15T22:22:17.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
       }
     ],
     "monde": [
       {
-        "id": "ab3fe4edaf1",
-        "title": "SPD sucht nach zweitem Kandidaten für Parteivorsitz",
-        "link": "https://www.tagesschau.de/video/video-1702062.html",
-        "summary": "SPD sucht nach zweitem Kandidaten für Parteivorsitz",
-        "image": "https://images.tagesschau.de/image/92c932b8-d101-4684-96ff-95544a6c8da1/AAABon203S8/AAABnSSvrFg/16x9-big/sendungsbild-1843672.jpg?width=1920",
-        "publishedAt": "2026-12-16T07:15:48.000Z",
+        "id": "a901f432ec1",
+        "title": "Kann die AfD die Medienstaatsverträge kündigen? Frank Bräutigam, ARD-Rechtsexperte",
+        "link": "https://www.tagesschau.de/video/video-1702408.html",
+        "summary": "Kann die AfD die Medienstaatsverträge kündigen? Frank Bräutigam, ARD-Rechtsexperte",
+        "image": "https://images.tagesschau.de/image/231223bf-cb2a-4bc8-9ae3-2b927af45609/AAABon93mPQ/AAABnSSvrFg/16x9-big/sendungsbild-1843888.jpg?width=1920",
+        "publishedAt": "2026-12-16T15:27:56.000Z",
         "source": "Tagesschau",
         "lang": "de",
         "country": "DE",
         "lean": 0
       },
       {
-        "id": "aafec89af7e",
-        "title": "Europe, US and Australia increasingly buy cocaine from Latin America",
-        "link": "https://www.dw.com/en/europe-us-and-australia-increasingly-buy-cocaine-from-latin-america/a-80231650?maca=en-rss-en-world-4025-rdf",
-        "summary": "Never before has so much cocaine been produced, consumed and seized worldwide. Europe's major cities face rising trafficking and drug abuse on the streets. Policymakers are struggling to find solutions.",
+        "id": "a14809ebff0",
+        "title": "US supreme court will hear Trump’s bid to toss $83m judgment won by writer E Jean Carroll in defamation case – live",
+        "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+        "summary": "Justices agree to hear US president’s appeal to throw out an $83.3m verdict against him that writer E Jean Carroll won in a defamation lawsuit Sign up for the Breaking News US email Also from the US supreme court today, justices have agreed to hear a bid by Donald Trump ’s administration to throw ou",
+        "image": "https://i.guim.co.uk/img/media/532a0c3dc148fb27435ecea760ab3f8f9a8457db/437_0_3948_3160/master/3948.jpg?width=140&quality=85&auto=format&fit=max&s=bc7beabda6d0c4b3a6059ebec21240dd",
+        "publishedAt": "2026-12-16T15:24:49.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "af1f82a8a2f",
+        "title": "Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+        "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+        "summary": "The US president was ordered in 2024 to pay $83.3m (£65.6m) to writer E Jean Carroll for defaming her.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+        "publishedAt": "2026-12-16T15:24:44.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a5837c5ab20",
+        "title": "‘If any country wants peace, it is Ukraine,’ says Macron in rebuke to Trump – Europe live",
+        "link": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news",
+        "summary": "French president hosts Zelenskyy a day after Trump suggested the Ukrainian leader was unwilling to negotiate Meanwhile, a Romanian fighter jet shot down an aerial ⁠object that breached the country’s airspace late on Tuesday , the defence ministry said, after ⁠it scrambled several fighter jets ⁠to ​m",
+        "image": "https://i.guim.co.uk/img/media/684aa950f8b453d219ed34dbc60c58c8455ba2a4/467_0_3975_3180/master/3975.jpg?width=140&quality=85&auto=format&fit=max&s=0e70da7a39ac7149cde8194bff95bc20",
+        "publishedAt": "2026-12-16T15:05:32.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "a4080715d19",
+        "title": "Iran: How war and poverty are militarizing classrooms",
+        "link": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-world-4025-rdf",
+        "summary": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into paramilitary networks.",
         "image": null,
-        "publishedAt": "2026-12-16T07:08:00.000Z",
+        "publishedAt": "2026-12-16T14:31:00.000Z",
         "source": "Deutsche Welle",
         "lang": "en",
         "country": "DE",
         "lean": 0
       },
       {
-        "id": "a462b49e15e",
-        "title": "UK inflation holds steady at 3.6% despite pressure from fuel and energy prices",
-        "link": "https://www.theguardian.com/business/2026/dec/16/uk-inflation-steady-fuel-and-energy-prices-cpi-interest-rates",
-        "summary": "Latest CPI figure comes before Bank of England officials meet to decide whether to raise interest rates Inflation remained steady at 3.6% in November despite pressure from rising fuel and energy prices over the last year. The annual rate of prices growth as measured by the consumer prices index (CPI",
-        "image": "https://i.guim.co.uk/img/media/ea5332e3e991ceb9035c58396b722bdda77ff23d/372_0_3044_2435/master/3044.jpg?width=140&quality=85&auto=format&fit=max&s=3fff82dbe661f0da7face828ee2944e1",
-        "publishedAt": "2026-12-16T07:03:28.000Z",
-        "source": "The Guardian",
-        "lang": "en",
-        "country": "GB",
-        "lean": -1.5
-      },
-      {
-        "id": "aebfee5e362",
-        "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-        "link": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-        "summary": "The two-day summit hosted at Trump's golf resort in Miami ends with the war in Ukraine dominating discussions, while yielding little progress on AI regulation.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
-        "publishedAt": "2026-12-16T05:53:15.000Z",
+        "id": "a09926e652a",
+        "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+        "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+        "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb67/live/7908c820-f94e-11f1-a11e-7d1d67700488.jpg",
+        "publishedAt": "2026-12-16T14:22:58.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
         "lean": 0
       },
       {
-        "id": "abefc86859e",
-        "title": "Why CNews, France’s answer to Fox, should have its licence revoked | Rokhaya Diallo",
-        "link": "https://www.theguardian.com/commentisfree/2026/dec/16/france-cnews-licence-revoked-regulators-presidential-elections",
-        "summary": "Outrage over a gun rampage shows why regulators must act. As presidential elections loom, there is too much at stake The life of Pengo Bossio Wangi, a young French martial artist, was violently cut short on 23 October when a gunman conducted a racially motivated drive-by shooting in the town of Trap",
-        "image": "https://i.guim.co.uk/img/media/cf0fa9759c2a8efa104a59cb2f0434b7621be0f6/1366_846_5291_4233/master/5291.jpg?width=140&quality=85&auto=format&fit=max&s=614dbe17d3c725fae2243fe35cdba857",
-        "publishedAt": "2026-12-16T05:00:28.000Z",
-        "source": "The Guardian",
-        "lang": "en",
-        "country": "GB",
-        "lean": -1.5
-      },
-      {
-        "id": "a4ae1a2045a",
-        "title": "Nvidia boss admits having more affairs - as shares fall further",
-        "link": "https://news.sky.com/story/nvidia-boss-jensen-huang-admits-having-more-affairs-as-shares-fall-further-13624280",
-        "summary": "Nvidia's chief executive has reportedly admitted to having multiple affairs with foreign nationals.",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-jensen-huang-nvidia_7434247.jpg?20261216070556",
-        "publishedAt": "2026-12-16T01:44:00.000Z",
-        "source": "Sky News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0.5
-      },
-      {
-        "id": "aa8b1553861",
-        "title": "Rayan Cherki proves worth in City’s thrashing of 10-man Bradford",
-        "link": "https://www.telegraph.co.uk/football/2026/12/15/man-city-vs-bradford-live-score-latest-carabao-cup-updates/",
-        "summary": "Rayan Cherki proves worth in City’s thrashing of 10-man Bradford",
-        "image": "https://www.telegraph.co.uk/content/dam/football/2026/12/15/TELEMMGLPICT000515421964_17973768406410_trans_NvBQzQNjv4BqCg8yu2jl2wnYCAzpCFJGoeInwyrDWHI8By_hO4V0EVA.jpeg",
-        "publishedAt": "2026-12-15T22:38:28.000Z",
+        "id": "a06089dc66c",
+        "title": "Inflation stalls unexpectedly as fuel prices fall",
+        "link": "https://www.telegraph.co.uk/business/2026/12/16/uk-inflation-cpi-interest-rates-bank-of-england-ftse-100/",
+        "summary": "Inflation stalls unexpectedly as fuel prices fall",
+        "image": "https://www.telegraph.co.uk/content/dam/business/2026/12/16/TELEMMGLPICT000513061387_17974032507880_trans_NvBQzQNjv4Bq4vNZ573PBsO3NtXu975ue8KoftXga_WIB_zTchFRwHo.jpeg",
+        "publishedAt": "2026-12-16T12:02:43.000Z",
         "source": "The Telegraph",
         "lang": "en",
         "country": "GB",
         "lean": 1.5
       },
       {
-        "id": "ab3385468a2",
-        "title": "Russia and Ukraine begin largest prisoner exchange of the war",
-        "link": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
-        "summary": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6882/live/9fe87420-f8b0-11f1-a177-cdd300155b36.jpg",
-        "publishedAt": "2026-12-15T21:32:38.000Z",
-        "source": "BBC News",
+        "id": "a889ef88586",
+        "title": "Europe agrees funds to kickstart its own human spaceflight programme",
+        "link": "https://news.sky.com/story/europe-agrees-funds-to-kickstart-human-spaceflight-programme-13624052",
+        "summary": "European governments have voted to reallocate €260m (£217m) of funds towards their own programme of human and robotic space exploration.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-european-space-agency_7434082.jpg?20261215212851",
+        "publishedAt": "2026-12-15T11:12:00.000Z",
+        "source": "Sky News",
         "lang": "en",
         "country": "GB",
-        "lean": 0
+        "lean": 0.5
       }
     ]
   },
@@ -1745,19 +1724,19 @@
       "name": "The Guardian (GB)",
       "url": "https://www.theguardian.com/world/france/rss",
       "ok": true,
-      "count": 1
+      "count": 3
     },
     {
       "name": "The Telegraph (GB)",
       "url": "https://www.telegraph.co.uk/rss.xml",
       "ok": true,
-      "count": 4
+      "count": 6
     },
     {
       "name": "Sky News (GB)",
       "url": "https://feeds.skynews.com/feeds/rss/world.xml",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "name": "Deutsche Welle (DE)",
@@ -1817,7 +1796,7 @@
       "name": "ABC News (Australie) (AU)",
       "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "name": "Al Jazeera (QA)",
@@ -1835,7 +1814,7 @@
       "name": "Daily Sabah (TR)",
       "url": "https://www.dailysabah.com/rssFeed/10",
       "ok": true,
-      "count": 6
+      "count": 8
     },
     {
       "name": "The Times of India (IN)",
