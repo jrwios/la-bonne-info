@@ -1,1373 +1,1237 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-18",
-  "generatedAt": "2026-12-18T20:17:21.873Z",
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T10:28:34.100Z",
   "status": "partielle",
   "stories": {
     "france": [
       {
-        "id": "sbbcbacc5bd",
-        "topic": "culture",
-        "title": "Décès du chanteur et compositeur William Sheller à 80 ans",
-        "context": "William Sheller était une figure de la chanson française, célèbre pour ses compositions associant variété et musique classique. L'artiste s'était retiré de la scène médiatique depuis plusieurs années.",
-        "summary": "Le chanteur et compositeur William Sheller est mort à l'âge de 80 ans, a annoncé sa fille le vendredi 18 décembre. L'artiste laisse derrière lui un répertoire prolifique marqué par des succès comme « Un homme heureux » ou « Le Carnet à spirale ». Au printemps dernier, il avait enregistré un ultime titre en duo avec Pascal Obispo. De nombreux hommages ont salué la mémoire d'un monument de la musique française.",
-        "plain": "EN CLAIR : Le chanteur et pianiste William Sheller est décédé à l'âge de 80 ans. Il a marqué plusieurs générations avec des chansons mélancoliques comme « Un homme heureux ».",
+        "id": "s8d61f5cfb6",
+        "topic": "societe",
+        "title": "Mobilisation du 19 décembre : vaste dispositif de sécurité en France",
+        "context": "La France connaît une série de contestations sociales portées notamment par des mouvements lycéens contre la hausse du coût de la vie. Le 19 décembre marque une nouvelle journée de rassemblements et le début des vacances scolaires.",
+        "summary": "Un dispositif massif de 70 000 policiers et gendarmes est déployé à travers la France pour encadrer cette journée de mobilisation qualifiée de haut risque par le gouvernement. Les autorités cherchent à éviter de nouveaux affrontements et dégradations observés lors de manifestations précédentes. La CGT a indiqué qu'elle n'appelait pas à rejoindre le rassemblement dans la capitale. De leur côté, les commerçants expriment des inquiétudes pour leur activité économique lors de ce dernier week-end avant Noël. Des spécialistes du maintien de l'ordre soulignent un durcissement des méthodes d'encadrement des défilés.",
+        "plain": "EN CLAIR : Des manifestations contre la vie chère ont lieu dans toute la France en ce premier jour de vacances. Pour éviter des violences, le gouvernement a mobilisé des dizaines de milliers de forces de l'ordre. La situation inquiète particulièrement les commerçants pendant cette période d'achats de fêtes.",
         "chart": null,
         "stakes": [
-          "Pérennité du patrimoine de la chanson française",
-          "Hommage collectif à une figure majeure de la musique",
-          "Transmission de son œuvre auprès du public"
+          "Comment le gouvernement gérera-t-il la pression sociale sans raviver les tensions ?",
+          "Quel sera l'impact financier de cette mobilisation sur les commerces de centre-ville ?",
+          "Le mouvement de contestation peut-il se maintenir durant les vacances de fin d'année ?"
         ],
         "sources": [
           {
+            "name": "franceinfo",
+            "title": "Mobilisation du 19 décembre : comment les autorités comptent-elles sécuriser les centres-villes, les centres commerciaux et les gares ?",
+            "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-comment-les-autorites-comptent-elles-securiser-les-centres-villes-les-centres-commerciaux-et-les-gares_8334807.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-19T06:00:48.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
             "name": "Le Monde",
-            "title": "William Sheller, chanteur et compositeur à l’éclectisme délicat, est mort à l’âge de 80 ans",
-            "link": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html",
-            "publishedAt": "2026-12-18T09:33:24.000Z",
+            "title": "Manifestations du 19 décembre : à quoi s’attendre pour cette nouvelle journée de mobilisation ?",
+            "link": "https://www.lemonde.fr/politique/article/2026/12/19/manifestations-du-19-decembre-a-quoi-s-attendre-pour-cette-nouvelle-journee-de-mobilisation_6823390_823448.html",
+            "publishedAt": "2026-12-19T07:04:53.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "Ouest-France",
-            "title": "« Fiers et fous de vous, nous sommes ce matin des gens malheureux » : monument de la chanson française, William Sheller est mort à 80 ans",
-            "link": "https://www.ouest-france.fr/necrologie/fiers-et-fous-de-vous-nous-sommes-ce-matin-des-gens-malheureux-monument-de-la-chanson-francaise-william-sheller-est-mort-a-80-ans-e9eb24f4-fac8-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-18T10:21:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Ouest-France",
-            "title": "« Il avait envie de faire un dernier album » : le chanteur et compositeur William Sheller est mort à 80 ans",
-            "link": "https://www.ouest-france.fr/culture/musiques/pascal-obispo-william-voulait-faire-un-nouvel-album-2811c61e-facb-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-18T10:18:18.000Z",
+            "name": "Libération",
+            "title": "EN DIRECT – Mobilisation du 19 décembre : la CGT «n’appelle pas» à rejoindre le rassemblement parisien",
+            "link": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/",
+            "publishedAt": "2026-12-19T10:05:15.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "La Croix",
-            "title": "Mort de William Sheller, chanteur et interprète inoubliable d’« Un homme heureux »",
-            "link": "https://www.la-croix.com/culture/mort-de-william-sheller-chanteur-et-interprete-d-un-homme-heureux-20261218",
-            "publishedAt": "2026-12-18T09:30:50.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "L'Humanité",
-            "title": "Mort de William Sheller, le poète au piano",
-            "link": "https://www.humanite.fr/culture-et-savoir/chanson-francaise/william-sheller-et-si-avec-la-chanson-on-emmenait-les-gens-comme-au-cinema-702294",
-            "publishedAt": "2026-12-18T09:09:13.000Z",
+            "title": "Mobilisation du 19 décembre : le dilemme des commerçants avant « la journée la plus importante de l’année »",
+            "link": "https://www.la-croix.com/economie/la-journee-la-plus-importante-de-l-annee-avant-la-mobilisation-du-19-decembre-le-dilemme-des-commercants-20261218",
+            "publishedAt": "2026-12-19T07:45:14.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "France 24",
-            "title": "Le chanteur et compositeur William Sheller est mort à 80 ans",
-            "link": "https://www.france24.com/fr/culture/20261218-le-chanteur-et-compositeur-william-sheller-est-mort-%C3%A0-80-ans",
-            "publishedAt": "2026-12-18T09:23:55.000Z",
+            "title": "Manifestations en direct : dispositif de sécurité renforcé face à la crainte d'un nouveau 17 octobre",
+            "link": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
+            "publishedAt": "2026-12-19T06:57:53.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "RFI",
-            "title": "Le chanteur et compositeur français William Sheller est mort à l'âge de 80 ans",
-            "link": "https://www.rfi.fr/fr/musique/20261218-le-chanteur-et-compositeur-fran%C3%A7ais-william-sheller-est-mort-%C3%A0-l-%C3%A2ge-de-80-ans",
-            "publishedAt": "2026-12-18T08:54:21.000Z",
+            "title": "EN DIRECT - Mobilisation du 19 décembre: les rassemblements interdits dans plusieurs centres-villes pour une journée à «haut risque»",
+            "link": "https://www.rfi.fr/fr/france/20261219-ri",
+            "publishedAt": "2026-12-19T09:46:04.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "RFI",
+            "title": "Mobilisation du 19 décembre: «La doctrine du maintien de l'ordre s'est durcie», selon l'historien Sylvain Boulouque",
+            "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261219-mobilisation-du-19-d%C3%A9cembre-la-doctrine-du-maintien-de-l-ordre-s-est-durcie",
+            "publishedAt": "2026-12-19T07:58:54.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://img.lemde.fr/2015/10/16/360/0/4320/2160/644/322/60/0/925a2ee_28480-bz7i51.jpg",
-          "credit": "Le Monde",
-          "link": "https://www.lemonde.fr/disparitions/article/2026/12/18/william-sheller-chanteur-et-compositeur-a-l-electisme-raisonne-est-mort-a-l-age-de-80-ans_6822797_3382.html"
+          "url": "https://www.franceinfo.fr/pictures/rtGylVkCM-01SvIXwlrX7p-jzyg/0x106:1024x682/432x243/filters:format(jpg)/2026/12/18/6b2504dad82a0408868590.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-comment-les-autorites-comptent-elles-securiser-les-centres-villes-les-centres-commerciaux-et-les-gares_8334807.html#xtor=RSS-3-%5Bfrance%5D"
         },
         "i18n": {
           "en": {
-            "title": "Death of singer and composer William Sheller at age 80",
-            "context": "William Sheller was a leading figure in French chanson, famous for his compositions combining variety and classical music. The artist had withdrawn from the media spotlight for several years.",
-            "summary": "Singer and composer William Sheller has died at the age of 80, his daughter announced on Friday, December 18. The artist leaves behind a prolific repertoire marked by hits such as \"Un homme heureux\" and \"Le Carnet à spirale\". Last spring, he recorded a final duet with Pascal Obispo. Many tributes have honored the memory of a monument of French music.",
-            "plain": "IN BRIEF: Singer and pianist William Sheller has passed away at the age of 80. He left his mark on several generations with melancholic songs like \"Un homme heureux\".",
+            "title": "December 19 Mobilization: Major Security Operation in France",
+            "context": "France is experiencing a series of social protests led notably by high school student movements against the rising cost of living. December 19 marks a new day of demonstrations and the start of the school holidays.",
+            "summary": "A massive force of 70,000 police officers and gendarmes has been deployed across France to police this day of protests, deemed high-risk by the government. Authorities are seeking to prevent further clashes and property damage seen in previous demonstrations. The CGT union indicated that it was not calling to join the rally in the capital. Meanwhile, retailers are expressing concerns for their economic activity during this final weekend before Christmas. Law enforcement specialists point to a hardening of crowd-control methods during marches.",
+            "plain": "IN BRIEF: Protests against the high cost of living are taking place across France on this first day of the holidays. To prevent violence, the government has mobilized tens of thousands of security forces. The situation is particularly worrying for shopkeepers during this festive shopping period.",
             "stakes": [
-              "Preservation of the French chanson heritage",
-              "Collective tribute to a major music figure",
-              "Transmission of his work to the public"
+              "How will the government manage social pressure without reigniting tensions?",
+              "What will be the financial impact of this mobilization on city-center businesses?",
+              "Can the protest movement sustain itself during the year-end holidays?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Muere el cantante y compositor William Sheller a los 80 años",
-            "context": "William Sheller fue una figura clave de la canción francesa, famoso por sus composiciones que combinaban la música variada y la clásica. El artista se había retirado de la escena mediática desde hacía varios años.",
-            "summary": "El cantante y compositor William Sheller ha muerto a la edad de 80 años, anunció su hija el viernes 18 de diciembre. El artista deja atrás un repertorio prolífico marcado por éxitos como «Un homme heureux» o «Le Carnet à spirale». La primavera pasada, grabó un último tema a dúo con Pascal Obispo. Numerosos homenajes han recordado la memoria de un monumento de la música francesa.",
-            "plain": "EN CLARO: El cantante y pianista William Sheller ha fallecido a la edad de 80 años. Dejó huella en varias generaciones con canciones melancólicas como «Un homme heureux».",
+            "title": "Movilización del 19 de diciembre: amplio dispositivo de seguridad en Francia",
+            "context": "Francia atraviesa una serie de protestas sociales impulsadas en particular por movimientos de estudiantes de secundaria contra el aumento del costo de vida. El 19 de diciembre marca una nueva jornada de concentraciones y el inicio de las vacaciones escolares.",
+            "summary": "Un dispositivo masivo de 70.000 policías y gendarmes se ha desplegado en toda Francia para supervisar esta jornada de movilización calificada de alto riesgo por el gobierno. Las autoridades buscan evitar nuevos enfrentamientos y destrozos observados en manifestaciones anteriores. La CGT indicó que no llamaba a sumarse a la concentración en la capital. Por su parte, los comerciantes expresan preocupación por su actividad económica en este último fin de semana antes de Navidad. Especialistas en orden público señalan un endurecimiento de los métodos de control de las marchas.",
+            "plain": "EN RESUMEN: Manifestaciones contra la carestía de la vida tienen lugar en toda Francia en este primer día de vacaciones. Para evitar episodios de violencia, el gobierno ha movilizado a decenas de miles de agentes de las fuerzas del orden. La situación preocupa especialmente a los comerciantes en este periodo de compras navideñas.",
             "stakes": [
-              "Perennidad del patrimonio de la canción francesa",
-              "Homenaje colectivo a una figura importante de la música",
-              "Transmisión de su obra al público"
+              "¿Cómo gestionará el gobierno la presión social sin reavivar las tensiones?",
+              "¿Cuál será el impacto financiero de esta movilización en los comercios del centro urbano?",
+              "¿Puede mantenerse el movimiento de protesta durante las vacaciones de fin de año?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "sb3e99bb5c0",
-        "topic": "justice",
-        "title": "Meurtre de Crépol : la circonstance d'agressivité raciale validée par la justice",
-        "context": "Le jeune Thomas Perotto a été tué par coup de couteau lors d'un bal populaire à Crépol en novembre 2023. Les qualifications pénales retenues contre les suspects ont fait l'objet de plusieurs recours juridiques.",
-        "summary": "La chambre de l'instruction de la cour d'appel de Grenoble a confirmé le renvoi devant les assises de onze jeunes hommes pour le meurtre de Thomas Perotto. La décision valide la circonstance aggravante de racisme envers « la race blanche et la nation française ». Cette position de la chambre d'instruction va à l'encontre des réquisitions initiales du parquet de Valence, qui ne retenait pas ce motif.",
-        "plain": "EN CLAIR : La justice a décidé que les suspects jugés pour le meurtre du jeune Thomas à Crépol le seront avec la circonstance aggravante de racisme. Cette décision s'oppose à l'avis initial du procureur.",
+        "id": "sf3bdfa281e",
+        "topic": "politique",
+        "title": "Adoption définitive du budget 2027 par le Parlement français",
+        "context": "Face à une crise fiscale et une importante dette publique, le gouvernement de Sébastien Lecornu devait faire valider son projet de budget avant le terme de l'année. La représentation nationale demeurait divisée sur les orientations budgétaires proposées.",
+        "summary": "Le Premier ministre Sébastien Lecornu a surmonté plusieurs motions de censure déposées contre son gouvernement pour faire adopter définitivement les budgets de l'État et de la Sécurité sociale. Cette étape a été franchie grâce à la décision des députés du Rassemblement national de ne pas voter les textes de censure. Le projet adopté intègre environ 47 milliards d'euros combinant baisses de dépenses et augmentations d'impôts. Bien que cette validation permette d'éviter une crise financière immédiate, la trajectoire budgétaire demeure un sujet de débat.",
+        "plain": "EN CLAIR : Le gouvernement a réussi à faire adopter le budget 2027 au Parlement juste avant les fêtes. Il a évité d'être renversé grâce à l'abstention des députés du Rassemblement national. La loi prévoit des coupes dans les dépenses et des hausses d'impôts.",
         "chart": null,
         "stakes": [
-          "Qualification juridique des motifs de crimes en justice",
-          "Prise en compte du racisme dans les procès aux assises",
-          "Attente des familles et déroulement des audiences à venir"
+          "Les réductions de dépenses prévues suffiront-elles à assainir les finances publiques ?",
+          "Jusqu'à quand la majorité relative s'assurera-t-elle de la neutralité de l'opposition ?",
+          "L'adoption du texte évitera-t-elle de nouvelles tensions financières sur les marchés ?"
         ],
         "sources": [
           {
+            "name": "The New York Times",
+            "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+            "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+            "publishedAt": "2026-12-19T05:01:06.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "France’s Government Survives No-Confidence Votes, Clearing Path for Budget",
+            "link": "https://www.wsj.com/world/europe/frances-government-survives-no-confidence-votes-clearing-path-for-budget-5bbe2f22?mod=rss_worldnews",
+            "publishedAt": "2026-12-18T21:37:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "France passes 2027 budget, but specter of financial crisis remains",
+            "link": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-18T20:29:27.000Z",
+            "lang": "en",
+            "country": "BE"
+          },
+          {
+            "name": "Euronews",
+            "title": "La France a un budget pour 2027 : le pari gagné de Sébastien Lecornu",
+            "link": "https://fr.euronews.com/2026/12/19/la-france-a-un-budget-pour-2027-le-pari-gagne-de-sebastien-lecornu",
+            "publishedAt": "2026-12-19T08:34:14.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X.jpg",
+          "credit": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Definitive Adoption of the 2027 Budget by the French Parliament",
+            "context": "Faced with a fiscal crisis and a significant public debt, Sébastien Lecornu's government had to secure approval of its draft budget before the end of the year. The National Assembly remained divided over the proposed fiscal directions.",
+            "summary": "Prime Minister Sébastien Lecornu overcame several motions of no confidence filed against his government to secure the definitive adoption of the State and Social Security budgets. This milestone was achieved thanks to the decision of the Rassemblement National lawmakers not to vote in favor of the censure motions. The adopted plan includes approximately 47 billion euros combining spending cuts and tax increases. Although this approval averts an immediate financial crisis, the fiscal trajectory remains a matter of debate.",
+            "plain": "IN BRIEF: The government succeeded in getting the 2027 budget passed in Parliament just before the holidays. It avoided being toppled thanks to the abstention of Rassemblement National lawmakers. The law includes spending cuts and tax hikes.",
+            "stakes": [
+              "Will the planned spending cuts be sufficient to restore public finances?",
+              "How long will the relative majority ensure the opposition's neutrality?",
+              "Will the passage of the legislation avert further financial tensions in the markets?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Aprobación definitiva del presupuesto de 2027 por el Parlamento francés",
+            "context": "Frente a una crisis fiscal y una elevada deuda pública, el gobierno de Sébastien Lecornu debía lograr la aprobación de su proyecto presupuestario antes de fin de año. La representación nacional continuaba dividida sobre las directrices presupuestarias propuestas.",
+            "summary": "El primer ministro Sébastien Lecornu superó varias mociones de censura presentadas contra su gobierno para lograr la aprobación definitiva de los presupuestos del Estado y de la Seguridad Social. Este paso se alcanzó gracias a la decisión de los diputados de Rassemblement National de no votar las mociones de censura. El plan aprobado contempla cerca de 47.000 millones de euros que combinan recortes de gasto y subidas de impuestos. Aunque esta ratificación permite evitar una crisis financiera inmediata, la trayectoria presupuestaria sigue siendo objeto de debate.",
+            "plain": "EN RESUMEN: El gobierno logró que el Parlamento aprobara el presupuesto de 2027 justo antes de las fiestas. Evitó ser derrocado gracias a la abstención de los diputados de Rassemblement National. La ley contempla recortes de gasto y subidas de impuestos.",
+            "stakes": [
+              "¿Serán suficientes los recortes de gasto previstos para sanear las finanzas públicas?",
+              "¿Hasta cuándo podrá la mayoría relativa asegurarse la neutralidad de la oposición?",
+              "¿Evitará la aprobación del texto nuevas tensiones financieras en los mercados?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s5baaed04b9",
+        "topic": "societe",
+        "title": "Un incendie se déclare sur un site Seveso en Alsace",
+        "context": "Les sites industriels classés Seveso sont soumis à des protocoles de sécurité très stricts en raison des risques liés au stockage de produits dangereux. L'usine concernée appartient au groupe aéronautique Safran.",
+        "summary": "Un sinistre s'est déclaré sur un site industriel du groupe Safran situé à Molsheim, dans le Bas-Rhin. L'installation étant répertoriée Seveso seuil haut, les autorités préfectorales ont rapidement déployé un périmètre de sécurité autour de la zone. Les habitants vivant à proximité ont été invités à se confiner à leur domicile par précaution. Les secours et les forces de l'ordre se sont rendus sur place pour circonscrire le feu. Au moins trois personnes ont été légèrement blessées selon un bilan provisoire.",
+        "plain": "EN CLAIR : Un incendie a touché une usine Safran en Alsace, un site classé dangereux pour l'environnement. La préfecture a demandé aux riverains de se confiner par précaution. On dénombre au moins trois blessés légers.",
+        "chart": null,
+        "stakes": [
+          "Quelles sont les causes de ce départ de feu dans un site à haut risque ?",
+          "Quel sera l'impact environnemental autour de la zone industrielle ?",
+          "L'activité de l'usine sera-t-elle interrompue durablement ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Un incendie en cours sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, trois personnes légèrement blessées",
+            "link": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-19T09:21:06.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
             "name": "Libération",
-            "title": "Affaire Crépol : la circonstance aggravante de racisme contre «la race blanche et la nation française» retenue par la justice",
-            "link": "https://www.liberation.fr/societe/police-justice/meurtre-de-thomas-perotto-a-crepol-la-circonstance-aggravante-de-racisme-contre-la-race-blanche-et-la-nation-francaise-retenue-par-la-justice-20261218_36IUROV7RBBW7GXLPA3V77KALI/",
-            "publishedAt": "2026-12-18T10:07:34.000Z",
+            "title": "Alsace : un impressionnant incendie en cours à Molsheim sur un site industriel de Safran, classé Seveso seuil haut",
+            "link": "https://www.liberation.fr/environnement/pollution/alsace-un-impressionnant-incendie-en-cours-sur-un-site-industriel-de-safran-classe-seveso-seuil-haut-20261219_BSCAHW7TQFCFRHSCNR2F6TVCBQ/",
+            "publishedAt": "2026-12-19T10:01:00.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "Ouest-France",
-            "title": "Meurtre de Thomas à Crépol : la justice valide la circonstance aggravante de racisme contre « la race blanche et la nation française »",
-            "link": "https://www.ouest-france.fr/societe/justice/meurtre-de-thomas-en-2023-a-crepol-la-chambre-de-linstruction-confirme-le-caractere-raciste-des-faits-35e04722-fabf-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-18T10:25:55.000Z",
+            "title": "Un incendie en cours sur un site industriel de Safran classé Seveso en Alsace, les habitants appelés à se confiner",
+            "link": "https://www.ouest-france.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-de-safran-classe-seveso-en-alsace-b091e23e-fb8f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-19T10:08:15.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/JBfyXVSeSGYUdIreDu6TP2hAc6w/0x0:5392x3033/432x243/filters:format(jpg)/2026/12/19/6b264c59838c5014623229.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Fire Breaks Out at a Seveso Site in Alsace",
+            "context": "Industrial sites classified as Seveso are subject to very strict safety protocols due to the risks associated with storing hazardous materials. The plant in question belongs to the aerospace group Safran.",
+            "summary": "A fire broke out at an industrial site of the Safran group located in Molsheim, in the Bas-Rhin department. Since the facility is classified as an upper-tier Seveso site, prefectural authorities quickly set up a security perimeter around the area. Nearby residents were instructed to shelter in place as a precaution. Emergency services and law enforcement arrived on-site to contain the blaze. According to a provisional toll, at least three people were slightly injured.",
+            "plain": "IN BRIEF: A fire has affected a Safran plant in Alsace, a site classified as hazardous to the environment. The prefecture requested that local residents shelter in place as a precaution. At least three people sustained minor injuries.",
+            "stakes": [
+              "What caused the fire to start in a high-risk facility?",
+              "What will be the environmental impact around the industrial zone?",
+              "Will the plant's operations be halted for an extended period?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Se declara un incendio en un complejo Seveso en Alsacia",
+            "context": "Los complejos industriales clasificados como Seveso están sujetos a protocolos de seguridad muy estrictos debido a los riesgos vinculados al almacenamiento de sustancias peligrosas. La fábrica afectada pertenece al grupo aeroespacial Safran.",
+            "summary": "Un incendio se declaró en una planta industrial del grupo Safran ubicada en Molsheim, en el departamento de Bajo Rin. Al tratarse de una instalación clasificada como Seveso de nivel alto, las autoridades de la prefectura establecieron rápidamente un perímetro de seguridad alrededor de la zona. Se instó a los residentes cercanos a permanecer confinados en sus domicilios por precaución. Los equipos de rescate y las fuerzas del orden acudieron al lugar para contener el fuego. Según un balance provisional, al menos tres personas sufrieron heridas leves.",
+            "plain": "EN RESUMEN: Un incendio afectó a una fábrica de Safran en Alsacia, un complejo clasificado como peligroso para el medio ambiente. La prefectura pidió a los vecinos confinarse por precaución. Se registran al menos tres heridos leves.",
+            "stakes": [
+              "¿Cuáles fueron las causas del inicio del fuego en una instalación de alto riesgo?",
+              "¿Cuál será el impacto medioambiental alrededor de la zona industrial?",
+              "¿Se verá interrumpida de forma prolongada la actividad de la fábrica?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sdc8bdec917",
+        "topic": "economie",
+        "title": "Le grand magasin BHV menacé de liquidation judiciaire à Paris",
+        "context": "Le Bazar de l'Hôtel de Ville est une enseigne commerciale historique installée à Paris depuis 170 ans. L'entreprise connaît de graves difficultés financières mettant en péril son activité.",
+        "summary": "À la suite d'une audience à huis clos, le tribunal des activités économiques de Paris n'a retenu aucune proposition de reprise pour le grand magasin. L'instance judiciaire a mis sa décision en délibéré au 11 janvier 2027 pour prononcer l'éventuelle liquidation judiciaire. Les organisations syndicales dénoncent la perte d'un patrimoine commercial et s'inquiètent des conséquences sociales. Ce projet de fermeture menace directement l'emploi de 650 salariés.",
+        "plain": "EN CLAIR : Faute de repreneur, le grand magasin parisien BHV se dirige vers une fermeture définitive. Le tribunal rendra sa décision le 11 janvier 2027. Cette liquidation menace 650 emplois.",
+        "chart": null,
+        "stakes": [
+          "Quel dispositif de reclassement sera proposé aux 650 salariés concernés ?",
+          "Quel sera l'impact économique sur le quartier entourant le magasin à Paris ?",
+          "Comment le secteur des grands magasins fait-il face aux mutations du commerce ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "\"Un gâchis abominable\" : après 170 ans, le BHV se dirige vers une liquidation judiciaire, les salariés désabusés",
+            "link": "https://www.franceinfo.fr/economie/commerce/un-gachis-abominable-apres-170-ans-le-bhv-se-dirige-vers-une-liquidation-judiciaire-les-salaries-desabuses_8336265.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-19T09:31:07.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "La Croix",
-            "title": "Meurtre de Crépol : la circonstance aggravante de racisme anti-Blancs validée par la justice",
-            "link": "https://www.la-croix.com/societe/meurtre-de-crepol-la-circonstance-aggravante-de-racisme-anti-blancs-validee-par-la-justice-20261218",
-            "publishedAt": "2026-12-18T10:22:25.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le JDD",
-            "title": "Meurtre de Thomas à Crépol : la circonstance aggravante de racisme contre la race blanche et la nation française confirmée",
-            "link": "https://www.lejdd.fr/Societe/meurtre-de-thomas-a-crepol-la-circonstance-aggravante-de-racisme-contre-la-race-blanche-et-la-nation-francaise-confirmee-191698",
-            "publishedAt": "2026-12-18T09:48:54.000Z",
+            "title": "« Un immense gâchis » : le BHV en route vers la liquidation judiciaire",
+            "link": "https://www.la-croix.com/economie/un-immense-gachis-le-bhv-en-route-vers-la-liquidation-judiciaire-20261219",
+            "publishedAt": "2026-12-19T08:48:43.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyN2U3ZDE0ZTEzYTJlOTYzOTk1Yzg5NWNjNjFlY2IxMGQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=1b94ea07deb305fc2aeb7c1d813c3fd2e4b89f429a911d986c1e3fdac720d9f8",
-          "credit": "Ouest-France",
-          "link": "https://www.ouest-france.fr/societe/justice/meurtre-de-thomas-en-2023-a-crepol-la-chambre-de-linstruction-confirme-le-caractere-raciste-des-faits-35e04722-fabf-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          "url": "https://www.franceinfo.fr/pictures/owqNclzU8vID7JI0xysihZK07IE/0x52:1024x628/432x243/filters:format(jpg)/2026/12/19/6b263d03955a7009146954.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/economie/commerce/un-gachis-abominable-apres-170-ans-le-bhv-se-dirige-vers-une-liquidation-judiciaire-les-salaries-desabuses_8336265.html#xtor=RSS-3-%5Bfrance%5D"
         },
         "i18n": {
           "en": {
-            "title": "Crépol murder: racial aggression circumstance validated by the justice system",
-            "context": "Young Thomas Perotto was killed by a stab wound during a public dance in Crépol in November 2023. The criminal charges brought against the suspects have been the subject of several legal appeals.",
-            "summary": "The investigation chamber of the Grenoble Court of Appeal has confirmed the referral to the assize court of eleven young men for the murder of Thomas Perotto. The decision validates the aggravating circumstance of racism against \"the white race and the French nation\". This position by the investigation chamber runs counter to the initial requests of the Valence prosecutor's office, which did not include this motive.",
-            "plain": "IN BRIEF: The courts have decided that the suspects on trial for the murder of young Thomas in Crépol will face the aggravating circumstance of racism. This decision opposes the initial opinion of the prosecutor.",
+            "title": "BHV Department Store Faces Liquidation in Paris",
+            "context": "The Bazar de l'Hôtel de Ville is a historic retail brand established in Paris for 170 years. The company is experiencing severe financial difficulties threatening its continued operations.",
+            "summary": "Following a closed-door hearing, the Paris Economic Activities Court did not accept any takeover bid for the department store. The court has reserved its decision until January 11, 2027, when it may rule on a potential liquidation. Trade unions denounce the loss of a commercial heritage and express deep concern over the social consequences. The planned closure directly threatens the jobs of 650 employees.",
+            "plain": "IN BRIEF: With no buyer found, the Parisian department store BHV is heading toward permanent closure. The court will deliver its ruling on January 11, 2027. This liquidation threatens 650 jobs.",
             "stakes": [
-              "Legal classification of crime motives in justice",
-              "Consideration of racism in assize court trials",
-              "Families' expectations and the conduct of upcoming hearings"
+              "What redeployment scheme will be offered to the 650 affected employees?",
+              "What will be the economic impact on the neighborhood surrounding the store in Paris?",
+              "How is the department store sector coping with changes in retail?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Asesinato de Crépol: la justicia valida la circunstancia de agresión racial",
-            "context": "El joven Thomas Perotto fue asesinado con una puñalada durante un baile popular en Crépol en noviembre de 2023. Las calificaciones penales presentadas contra los sospechosos han sido objeto de varios recursos legales.",
-            "summary": "La sala de instrucción del Tribunal de Apelación de Grenoble ha confirmado la remisión ante el tribunal de lo penal de once jóvenes por el asesinato de Thomas Perotto. La decisión valida la circunstancia agravante de racismo hacia «la raza blanca y la nación francesa». Esta postura de la sala de instrucción va en contra de las peticiones iniciales de la fiscalía de Valence, que no contemplaba este motivo.",
-            "plain": "EN CLARO: La justicia ha decidido que los sospechosos juzgados por el asesinato del joven Thomas en Crépol lo serán con la circunstancia agravante de racismo. Esta decisión se opone al dictamen inicial del fiscal.",
+            "title": "Los grandes almacenes BHV se enfrentan a la liquidación judicial en París",
+            "context": "El Bazar de l'Hôtel de Ville es una histórica cadena comercial establecida en París desde hace 170 años. La empresa atraviesa graves dificultades financieras que ponen en peligro su actividad.",
+            "summary": "Tras una vista a puerta cerrada, el tribunal de actividades económicas de París no admitió ninguna propuesta de compra para los grandes almacenes. El órgano judicial aplazó su decisión hasta el 11 de enero de 2027 para dictaminar la eventual liquidación judicial. Las organizaciones sindicales denuncian la pérdida de un patrimonio comercial y se muestran preocupadas por las consecuencias sociales. Este plan de cierre amenaza de forma directa los empleos de 650 trabajadores.",
+            "plain": "EN RESUMEN: A falta de comprador, los grandes almacenes parisinos BHV se dirigen hacia un cierre definitivo. El tribunal dictará su resolución el 11 de enero de 2027. Esta liquidación pone en peligro 650 puestos de trabajo.",
             "stakes": [
-              "Calificación jurídica de los motivos de los delitos en la justicia",
-              "Toma en cuenta del racismo en los juicios ante el tribunal de lo penal",
-              "Expectativas de las familias y desarrollo de las próximas audiencias"
+              "¿Qué plan de recolocación se ofrecerá a los 650 empleados afectados?",
+              "¿Cuál será el impacto económico sobre el barrio que rodea al establecimiento en París?",
+              "¿Cómo afronta el sector de los grandes almacenes las transformaciones del comercio?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "s9b00bc1fc7",
+        "id": "s51dfa9aca1",
         "topic": "economie",
-        "title": "La dette publique française atteint un nouveau niveau record",
-        "context": "La dette publique mesure l'ensemble des engagements financiers contractés par l'État et les administrations publiques. Son suivi est un indicateur économique majeur.",
-        "summary": "La dette publique de la France s'est établie à 3 631 milliards d'euros à la fin du mois de septembre, représentant 119,6 % du produit intérieur brut. Il s'agit d'un sommet inédit pour le pays depuis l'année 1946. Cette hausse intervient dans un contexte d'évolutions des taux d'emprunt d'État et de discussions autour des choix budgétaires nationaux.",
-        "plain": "EN CLAIR : La dette financière cumulée par la France a atteint un niveau jamais vu depuis la fin de la Seconde Guerre mondiale. Elle équivaut aujourd'hui à près de 120 % de la richesse produite par le pays en un an.",
+        "title": "Accord conclu pour le rachat de l'opérateur SFR",
+        "context": "Le marché français des télécommunications est dominé par quatre grands acteurs. L'opérateur SFR était jusqu'ici contrôlé par le groupe Altice dirigé par Patrick Drahi.",
+        "summary": "Un consortium réunissant Bouygues Telecom, Free et Orange est parvenu à un accord définitif avec Patrick Drahi pour le rachat de SFR. Cette conclusion intervient après six mois de négociations soutenues entre les parties. Les acquéreurs avaient au préalable trouvé un terrain d'entente avec les représentations syndicales sur le volet social. L'opération préfigure une réorganisation majeure des infrastructures et des abonnements mobiles et internet en France.",
+        "plain": "EN CLAIR : Bouygues Telecom, Free et Orange ont trouvé un accord pour racheter ensemble l'opérateur SFR. Les acheteurs avaient auparavant négocié le volet social avec les syndicats. Cette vente va restructurer le secteur du téléphone en France.",
         "chart": null,
         "stakes": [
-          "Équilibre des finances publiques et du budget national",
-          "Confiance des investisseurs et des marchés financiers",
-          "Marge de manœuvre pour le financement des services publics"
+          "Quel sera l'impact de ce rachat sur les tarifs pour les consommateurs ?",
+          "Comment les réseaux de communication seront-ils partagés entre les trois acheteurs ?",
+          "L'accord social préserva-t-il l'ensemble des emplois de l'opérateur ?"
         ],
         "sources": [
           {
             "name": "Le Monde",
-            "title": "La dette française frôle 120 % du PIB, un nouveau record historique",
-            "link": "https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html",
-            "publishedAt": "2026-12-18T07:57:23.000Z",
+            "title": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
+            "link": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
+            "publishedAt": "2026-12-19T08:54:10.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://img.lemde.fr/2026/12/17/314/0/8000/4000/644/322/60/0/17f3af9_upload-1-5d12gpi2wcwn-jmug261216077.jpg",
+          "url": "https://img.lemde.fr/2026/06/06/236/0/3376/1688/644/322/60/0/948c44c_ftp-1-ctlvdsz3sftz-2026-06-06t225552z-1492747554-rc2dchatext6-rtrmadp-3-france-telcos-m-a.JPG",
           "credit": "Le Monde",
-          "link": "https://www.lemonde.fr/politique/article/2026/12/18/nouveau-record-historique-pour-la-dette-francaise-qui-frole-120-du-pib_6822784_823448.html"
+          "link": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html"
         },
         "i18n": {
           "en": {
-            "title": "French public debt reaches a new record level",
-            "context": "Public debt measures all financial commitments contracted by the State and public administrations. Monitoring it is a major economic indicator.",
-            "summary": "France's public debt stood at 3,631 billion euros at the end of September, representing 119.6% of gross domestic product. This is an unprecedented peak for the country since 1946. This increase comes in a context of changing state borrowing rates and discussions surrounding national budgetary choices.",
-            "plain": "IN BRIEF: The cumulative financial debt of France has reached a level unseen since the end of World War II. It now equates to nearly 120% of the wealth produced by the country in a year.",
+            "title": "Agreement Reached for the Takeover of Telecom Operator SFR",
+            "context": "The French telecommunications market is dominated by four major players. The operator SFR had so far been controlled by Patrick Drahi's Altice group.",
+            "summary": "A consortium comprising Bouygues Telecom, Free, and Orange has reached a definitive agreement with Patrick Drahi to acquire SFR. The conclusion comes after six months of intense negotiations among the parties. The buyers had previously reached common ground with trade union representatives on the social aspects of the deal. The transaction points to a major reorganization of mobile and internet infrastructure and subscriptions in France.",
+            "plain": "IN BRIEF: Bouygues Telecom, Free, and Orange have reached an agreement to jointly acquire the operator SFR. The buyers had previously negotiated the social framework with trade unions. This sale will restructure the telecom sector in France.",
             "stakes": [
-              "Balance of public finances and the national budget",
-              "Confidence of investors and financial markets",
-              "Room for maneuver in financing public services"
+              "What impact will this takeover have on prices for consumers?",
+              "How will communication networks be shared among the three buyers?",
+              "Will the labor agreement preserve all jobs at the operator?"
             ],
             "chart": null
           },
           "es": {
-            "title": "La deuda pública francesa alcanza un nuevo nivel récord",
-            "context": "La deuda pública mide el conjunto de los compromisos financieros contraídos por el Estado y las administraciones públicas. Su seguimiento es un indicador económico importante.",
-            "summary": "La deuda pública de Francia se situó en 3,631 billones de euros al final del mes de septiembre, representando el 119,6 % del producto interior bruto. Se trata de un récord inédito para el país desde el año 1946. Este aumento se produce en un contexto de evolución de los tipos de interés de la deuda pública y de debates en torno a las opciones presupuestarias nacionales.",
-            "plain": "EN CLARO: La deuda financiera acumulada por Francia ha alcanzado un nivel nunca visto desde el final de la Segunda Guerra Mundial. Equivale hoy en día a casi el 120 % de la riqueza producida por el país en un año.",
+            "title": "Acuerdo para la adquisición del operador SFR",
+            "context": "El mercado francés de las telecomunicaciones está dominado por cuatro grandes operadores. El operador SFR estaba controlado hasta ahora por el grupo Altice, dirigido por Patrick Drahi.",
+            "summary": "Un consorcio integrado por Bouygues Telecom, Free y Orange alcanzó un acuerdo definitivo con Patrick Drahi para la compra de SFR. El desenlace se produce tras seis meses de intensas negociaciones entre las partes. Los compradores habían alcanzado previamente un punto de encuentro con las representaciones sindicales en materia laboral. La operación anticipa una profunda reorganización de las infraestructuras y los contratos de telefonía móvil e internet en Francia.",
+            "plain": "EN RESUMEN: Bouygues Telecom, Free y Orange alcanzaron un acuerdo para adquirir conjuntamente el operador SFR. Los compradores ya habían negociado las condiciones laborales con los sindicatos. Esta venta reestructurará el sector de las telecomunicaciones en Francia.",
             "stakes": [
-              "Equilibrio de las finanzas públicas y del presupuesto nacional",
-              "Confianza de los inversores y de los mercados financieros",
-              "Margen de maniobra para la financiación de los servicios públicos"
+              "¿Qué impacto tendrá esta compra en las tarifas para los consumidores?",
+              "¿Cómo se repartirán las redes de comunicación entre los tres compradores?",
+              "¿Preservará el acuerdo laboral la totalidad de los puestos de trabajo del operador?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "sae0cc88529",
-        "topic": "politique",
-        "title": "Échéance présidentielle 2027 : ajustements et positionnements au sein des partis",
-        "context": "Alors que l'élection présidentielle de 2027 se profile, les différentes sensibilités politiques organisent leurs alliances et leurs représentations.",
-        "summary": "Les grandes manœuvres se poursuivent en vue du scrutin de 2027. Renaud Muselier a annoncé quitter le mouvement Renaissance, désapprouvant la démarche de Gabriel Attal. À gauche, Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann, pendant que Jean-Luc Mélenchon cible principalement le Rassemblement national lors de ses rassemblements. Par ailleurs, le parti d'extrême droite maintient sa position quant à la présence de Marine Le Pen sur les bulletins de vote, indépendamment des procédures judiciaires en cours.",
-        "plain": "EN CLAIR : Les personnalités politiques préparent l'élection présidentielle de 2027. Plusieurs responsables changent de parti ou annoncent leur soutien à d'autres candidats pour peser dans le débat.",
+        "id": "s2a12571eba",
+        "topic": "societe",
+        "title": "Déroutage d'urgence d'un avion Air France vers l'Islande",
+        "context": "Sur les liaisons aériennes transatlantiques, les équipages appliquent des règles de sécurité strictes imposant d'atterrir sur l'aéroport le plus proche dès qu'une anomalie technique est détectée.",
+        "summary": "Un appareil du transporteur Air France effectuant la liaison entre Paris et Miami a dû interrompre sa trajectoire au-dessus de l'océan Atlantique. Le déclenchement d'une alarme à bord a poussé les pilotes à déclarer une situation d'urgence. L'avion a pu se poser normalement sur la piste de Keflavik, près de Reykjavik en Islande. Les 309 passagers et membres d'équipage ont été évacués en sécurité. La compagnie s'est chargée d'organiser le réacheminement des personnes bloquées.",
+        "plain": "EN CLAIR : Un avion d'Air France allant de Paris à Miami a dû se poser en urgence en Islande en raison d'une alarme déclenchée en vol. Les 309 personnes à bord ont débarqué sans problème.",
         "chart": null,
         "stakes": [
-          "Reconstitution des équilibres politiques à gauche comme au centre",
-          "Stratégies des partis face à la montée des sondages",
-          "Impact des rendez-vous judiciaires sur les candidatures déclarées"
+          "Quelle défaillance a provoqué le déclenchement de l'alarme en vol ?",
+          "Combien de temps faudra-t-il pour acheminer les passagers vers leur destination ?",
+          "Quelles vérifications techniques seront imposées avant la remise en service de l'appareil ?"
         ],
         "sources": [
           {
-            "name": "franceinfo",
-            "title": "REPORTAGE. \"À la fin ça se jouera entre eux et nous\" : Jean-Luc Mélenchon cible le RN lors de son dernier meeting en Guadeloupe",
-            "link": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-18T06:03:04.000Z",
+            "name": "Le Monde",
+            "title": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
+            "link": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
+            "publishedAt": "2026-12-19T09:10:24.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "Libération",
-            "title": "Présidentielle : Renaud Muselier quitte Renaissance et lâche Attal",
-            "link": "https://www.liberation.fr/politique/elections/presidentielle-renaud-muselier-quitte-renaissance-et-lache-attal-20261218_7UAOYDSZ75D6RJUJQVLWJZCGRQ/",
-            "publishedAt": "2026-12-18T09:27:06.000Z",
+            "title": "Un avion Air France Paris-Miami dérouté vers l’Islande après le déclenchement d’une alarme à bord",
+            "link": "https://www.liberation.fr/economie/transports/un-avion-air-france-paris-miami-deroute-vers-lislande-apres-le-declenchement-dune-alarme-a-bord-20261219_CEIP76OJIZANJGCWKXQSFNLPOA/",
+            "publishedAt": "2026-12-19T09:28:09.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
+            "name": "Ouest-France",
+            "title": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande après le déclenchement d’une alarme",
+            "link": "https://www.ouest-france.fr/economie/aeronautique/un-avion-dair-france-entre-paris-et-miami-deroute-pour-raisons-techniques-atterrit-en-urgence-en-islande-ce-vendredi-soir-093a05bc-fb2a-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-19T09:43:50.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/19/363/0/4032/2016/644/322/60/0/f02507e_upload-1-9hyycvesmg59-afp-20260918-c8p989e-v1-highres-ustraveleconomyaircraft.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Emergency Diversion of an Air France Flight to Iceland",
+            "context": "On transatlantic flight routes, flight crews adhere to strict safety regulations requiring them to land at the nearest airport as soon as a technical anomaly is detected.",
+            "summary": "An Air France aircraft operating a flight between Paris and Miami had to alter its course over the Atlantic Ocean. The activation of an on-board alarm prompted the pilots to declare an emergency. The plane was able to land normally on the runway in Keflavik, near Reykjavik, Iceland. All 309 passengers and crew members were safely evacuated. The airline took charge of organizing onward travel for the stranded passengers.",
+            "plain": "IN BRIEF: An Air France flight from Paris to Miami was forced to make an emergency landing in Iceland due to an in-flight alarm. The 309 people on board disembarked without incident.",
+            "stakes": [
+              "What technical malfunction triggered the in-flight alarm?",
+              "How long will it take to transport the passengers to their destination?",
+              "What technical checks will be required before the aircraft returns to service?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Desvío de emergencia de un avión de Air France hacia Islandia",
+            "context": "En las rutas aéreas transatlánticas, las tripulaciones aplican estrictas normas de seguridad que exigen aterrizar en el aeropuerto más cercano tan pronto como se detecte una anomalía técnica.",
+            "summary": "Una aeronave de la aerolínea Air France que cubría la ruta entre París y Miami tuvo que interrumpir su trayecto sobre el océano Atlántico. La activación de una alarma a bordo llevó a los pilotos a declarar una situación de emergencia. El avión pudo aterrizar con normalidad en la pista de Keflavik, cerca de Reikiavik, en Islandia. Los 309 pasajeros y miembros de la tripulación fueron evacuados a salvo. La compañía se encargó de gestionar el traslado de las personas bloqueadas.",
+            "plain": "EN RESUMEN: Un avión de Air France que viajaba de París a Miami tuvo que realizar un aterrizaje de emergencia en Islandia debido a una alarma activada en vuelo. Las 309 personas a bordo desembarcaron sin incidentes.",
+            "stakes": [
+              "¿Qué fallo provocó la activación de la alarma en vuelo?",
+              "¿Cuánto tiempo se tardará en trasladar a los pasajeros a su destino?",
+              "¿Qué revisiones técnicas se exigirán antes de que el aparato vuelva a operar?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sd939c18728",
+        "topic": "culture",
+        "title": "Annulation de l'avant-première du film Dune 3 en Chine",
+        "context": "Les superproductions étrangères diffusées en Chine sont soumises à un contrôle rigoureux des autorités culturelles, qui veillent au respect de leurs critères politiques.",
+        "summary": "Les projections en amont de la superproduction américaine « Dune : Troisième partie » ont été annulées dans plusieurs salles de cinéma en Chine. La décision découle d'une polémique liée à la conception d'un costume jugé inspiré de la tenue du dalaï-lama. Des exploitants de salles et des responsables officiels ont considéré que cette référence franchissait une limite inacceptable. La sortie du film reste programmée pour la fin du mois dans un contexte de vive controverse.",
+        "plain": "EN CLAIR : Des séances du film « Dune 3 » ont été supprimées en Chine à la suite d'une polémique sur un costume. Le vêtement ressemblait à celui du dalaï-lama, un sujet très sensible pour le gouvernement chinois.",
+        "chart": null,
+        "stakes": [
+          "La sortie nationale du film subira-t-elle des coupes ou des modifications ?",
+          "Quel sera le manque à gagner financier pour le studio sur ce marché ?",
+          "Jusqu'où les impératifs culturels chinois influencent-ils les créations hollywoodiennes ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
+            "link": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
+            "publishedAt": "2026-12-19T08:24:39.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Chinese premiere of Dune: Part Three cancelled",
+            "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-19T08:04:25.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "RFI",
+            "title": "«Dune 3» : l'avant-première officielle en Chine annulée après une allusion au dalaï-lama",
+            "link": "https://www.rfi.fr/fr/asie-pacifique/20261219-dune-3-l-avant-premi%C3%A8re-officielle-en-chine-annul%C3%A9e-apr%C3%A8s-une-allusion-au-dala%C3%AF-lama",
+            "publishedAt": "2026-12-19T08:06:48.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/05/500/0/6000/3000/644/322/60/0/8c54198_ftp-1-98ypdfoifpev-0ccff4ad82364cb98b2cd310e3b4c158-0-96f2a35e1ca94f9db96457d044928f0f.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html"
+        }
+      },
+      {
+        "id": "s0a9a92c73e",
+        "topic": "environnement",
+        "title": "Inondations et glissements de terrain meurtriers en Amérique latine",
+        "context": "Le phénomène météorologique El Niño entraîne une hausse des températures maritimes causant régulièrement des perturbations climatiques violentes en Amérique du Sud.",
+        "summary": "L'ouest de l'Équateur est touché par de fortes crues et des glissements de terrain occasionnés par d'importantes intempéries. Un bilan provisoire fait état de 11 personnes décédées et 12 autres portées disparues dans le pays. D'autres nations sud-américaines comme le Pérou subissent également des coulées de boue dramatiques, tandis que le Paraguay enregistre le déplacement de milliers de foyers. Les équipes de secours sont déployées dans les zones sinistrées pour venir en aide aux habitants.",
+        "plain": "EN CLAIR : Plusieurs pays d'Amérique latine font face à de terribles intempéries causées par El Niño. Les glissements de terrain et les inondations ont fait au moins 11 morts et des dizaines de milliers de déplacés.",
+        "chart": null,
+        "stakes": [
+          "Comment les secours organisent-ils l'aide d'urgence pour les populations isolées ?",
+          "Quelles mesures de reconstruction devront être engagées par les gouvernements ?",
+          "Comment faire face à la répétition de ces épisodes climatiques extrêmes ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "Équateur : 11 morts et 12 disparus après des pluies torrentielles amplifiées par El Niño",
+            "link": "https://www.humanite.fr/environnement/amerique-du-sud/equateur-11-morts-et-12-disparus-apres-des-pluies-torrentielles-amplifiees-par-el-nino",
+            "publishedAt": "2026-12-19T09:29:37.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+            "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+            "publishedAt": "2026-12-19T06:49:56.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Powerful floods leave 11 dead, 12 missing in Ecuador",
+            "link": "https://www.thehindu.com/news/international/powerful-floods-leave-11-dead-12-missing-in-ecuador/article71834147.ece",
+            "publishedAt": "2026-12-19T06:06:32.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "France 24",
+            "title": "L'Équateur frappé par des pluies et des crues meurtrières liées à El Niño",
+            "link": "https://www.france24.com/fr/am%C3%A9riques/20261219-plusieurs-morts-et-disparus-en-%C3%A9quateur-apr%C3%A8s-les-pluies-et-crues-li%C3%A9es-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o",
+            "publishedAt": "2026-12-19T06:15:50.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "RFI",
+            "title": "En Amérique latine, El Niño fait des ravages dans certains pays du continent",
+            "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-en-am%C3%A9rique-latine-el-ni%C3%B1o-fait-des-ravages-dans-certains-pays-du-continent",
+            "publishedAt": "2026-12-19T08:53:16.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/imago0890128118h.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/environnement/amerique-du-sud/equateur-11-morts-et-12-disparus-apres-des-pluies-torrentielles-amplifiees-par-el-nino"
+        }
+      },
+      {
+        "id": "s89d6c095e5",
+        "topic": "international",
+        "title": "Donald Trump menace de retirer les troupes américaines de Corée",
+        "context": "Les États-Unis stationnent des forces militaires en Corée du Sud depuis plusieurs décennies afin d'assurer la sécurité du territoire face à la Corée du Nord.",
+        "summary": "À l'occasion d'une réunion en Floride, le président américain Donald Trump a affirmé qu'il pourrait retirer les soldats américains de Corée du Sud. Il exige de Séoul une réduction du déficit commercial avec Washington et une participation accrue au financement du déploiement militaire. Parallèlement, le dirigeant américain a fait part de son intention d'organiser une rencontre avec le chef d'État nord-coréen Kim Jong-un l'année prochaine.",
+        "plain": "EN CLAIR : Donald Trump menace de faire rentrer les soldats américains basés en Corée du Sud si ce pays ne revoit pas ses accords commerciaux et son budget de défense. Il a aussi évoqué une future rencontre avec le dirigeant nord-coréen.",
+        "chart": null,
+        "stakes": [
+          "La Corée du Sud révisera-t-elle ses contributions pour maintenir l'alliance militaire ?",
+          "Quel sera l'impact de ce potentiel retrait sur la stabilité régionale en Asie ?",
+          "Un sommet entre les États-Unis et la Corée du Nord aboutira-t-il à un accord ?"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+            "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+            "publishedAt": "2026-12-19T01:17:07.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Fox News",
+            "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+            "link": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
+            "publishedAt": "2026-12-19T04:56:30.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Trump threatens to pull US troops from South Korea over trade deficit",
+            "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+            "publishedAt": "2026-12-19T08:55:02.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "The Japan Times",
+            "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
+            "link": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
+            "publishedAt": "2026-12-19T04:30:00.000Z",
+            "lang": "en",
+            "country": "JP"
+          },
+          {
+            "name": "El País",
+            "title": "Trump afirma que prevé reunirse con el líder norcoreano “el año que viene en algún momento”",
+            "link": "https://elpais.com/internacional/2026-12-19/trump-afirma-que-preve-reunirse-con-el-lider-norcoreano-el-ano-que-viene-en-algun-momento.html",
+            "publishedAt": "2026-12-19T08:53:42.000Z",
+            "lang": "es",
+            "country": "ES"
+          }
+        ],
+        "image": {
+          "url": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828",
+          "credit": "The Guardian",
+          "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+        }
+      },
+      {
+        "id": "s9abdf41454",
+        "topic": "sante",
+        "title": "Aggravation de l'épidémie de virus Ebola en RDC",
+        "context": "La République démocratique du Congo fait régulièrement face à des poussées épidémiques du virus Ebola, une maladie très contagieuse et souvent fatale.",
+        "summary": "La résurgence du virus Ebola en République démocratique du Congo a provoqué la mort de plus de 6 400 personnes depuis le printemps. Les équipes de recherche tentent d'identifier l'origine précise du déclenchement de cette vague de contaminations. L'Organisation mondiale de la santé a lancé un appel aux belligérants locaux pour obtenir une trêve humanitaire, indispensable pour mener à bien les soins. L'insécurité dans l'est du pays entrave fortement le travail des soignants sur le terrain.",
+        "plain": "EN CLAIR : L'épidémie du virus Ebola a provoqué plus de 6 400 décès en République démocratique du Congo. L'accès aux zones malades est rendu très difficile par les combats dans l'est du pays.",
+        "chart": null,
+        "stakes": [
+          "Une trêve humanitaire sera-t-elle respectée pour protéger le personnel médical ?",
+          "Quels moyens seront déployés pour empêcher la propagation de la maladie ?",
+          "Comment maintenir la surveillance sanitaire dans un contexte de conflit armé ?"
+        ],
+        "sources": [
+          {
             "name": "La Croix",
-            "title": "Présidentielle 2027 : Cazeneuve se rallie à Glucksmann ; Le Pen candidate quoi que dise la justice",
-            "link": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
-            "publishedAt": "2026-12-18T09:45:58.000Z",
+            "title": "Ebola : en RD-Congo, les chercheurs s’activent pour retracer l’origine de l’épidémie",
+            "link": "https://www.la-croix.com/international/ebola-en-rd-congo-les-chercheurs-s-activent-pour-retracer-lorigine-de-lepidemie-20261219",
+            "publishedAt": "2026-12-19T09:19:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Telegraph",
+            "title": "WHO chief appeals for conflict truce at Ebola epicentre",
+            "link": "https://www.telegraph.co.uk/global-health/science-and-disease/who-chief-appeals-for-conflict-truce-at-ebola-epicentre/",
+            "publishedAt": "2026-12-18T17:06:24.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Ebola : le photographe Philémon Barbier raconte l’épicentre de l’épidémie en République démocratique du Congo",
+            "link": "https://www.lemonde.fr/videos/video/2026/12/19/ebola-le-photographe-philemon-barbier-raconte-l-epicentre-de-l-epidemie-en-republique-democratique-du-congo_6823400_1669088.html",
+            "publishedAt": "2026-12-19T09:00:09.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/19/2615336-dans-les-locaux-de-l-institut-national-de-recherch.JPG",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/ebola-en-rd-congo-les-chercheurs-s-activent-pour-retracer-lorigine-de-lepidemie-20261219"
+        }
+      },
+      {
+        "id": "sd044e1ed07",
+        "topic": "international",
+        "title": "Destitution de la vice-présidente des Philippines Sara Duterte",
+        "context": "La vie politique aux Philippines est marquée par l'influence de puissantes familles d'élus se disputant l'exercice du pouvoir exécutif.",
+        "summary": "Le Sénat des Philippines a voté la destitution de la vice-présidente Sara Duterte au terme d'une procédure de jugement politique. La décision s'appuie sur des accusations d'enrichissement personnel non justifié. Cette destitution constitue un événement majeur qui modifie l'équilibre des forces politiques en vue des prochaines échéances électorales nationales. En dépit de cette éviction, le courant politique représenté par sa famille conserve un réseau de soutien important.",
+        "plain": "EN CLAIR : La vice-présidente des Philippines Sara Duterte a été destituée de ses fonctions par les sénateurs pour des soupçons de corruption. C'est un bouleversement important pour la politique du pays.",
+        "chart": null,
+        "stakes": [
+          "Quelle suite judiciaire sera donnée aux accusations contre l'ancienne vice-présidente ?",
+          "Comment ce jugement redistribuera-t-il les cartes pour les élections de 2028 ?",
+          "Quelle sera la réaction de ses partisans à travers le pays ?"
+        ],
+        "sources": [
+          {
+            "name": "Deutsche Welle",
+            "title": "What Sara Duterte's ouster means for Philippine politics",
+            "link": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-18T13:35:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+            "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+            "publishedAt": "2026-12-19T07:46:10.000Z",
+            "lang": "en",
+            "country": "US"
+          }
+        ],
+        "image": {
+          "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg",
+          "credit": "The New York Times",
+          "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
+        }
+      },
+      {
+        "id": "sca93d4031e",
+        "topic": "societe",
+        "title": "La ville de Paris rebaptise la place Maurice-Barrès",
+        "context": "L'attribution du nom des rues et des places dans la capitale française relève des délibérations du Conseil de Paris.",
+        "summary": "La mairie de Paris a validé le changement de nom de la place Maurice-Barrès, une personnalité associée à l'antisémitisme au début du XXe siècle. L'emplacement prend désormais le nom de place Alfred-et-Lucie-Dreyfus, comme l'a confirmé l'exécutif municipal. Cette démarche entend rendre hommage au capitaine injustement condamné et à son épouse. La décision vise à écarter une figure contestée des espaces publics de la capitale.",
+        "plain": "EN CLAIR : Le Conseil de Paris a voté le changement de nom de la place Maurice-Barrès. Elle s'appellera désormais place Alfred-et-Lucie-Dreyfus pour rendre hommage au couple.",
+        "chart": null,
+        "stakes": [
+          "Comment les choix de dénomination des rues reflètent-ils les débats de mémoire ?",
+          "D'autres noms d'artères parisiennes feront-ils l'objet de demandes de révision ?",
+          "Quelle portée symbolique cette décision offre-t-elle aux associations d'histoire ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "À Paris, la place Maurice-Barrès, figure de l'antisémitisme, va prendre le nom du couple Dreyfus",
+            "link": "https://www.franceinfo.fr/culture/a-paris-la-place-maurice-barres-figure-de-l-antisemitisme-va-prendre-le-nom-du-couple-dreyfus_8335548.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-18T17:11:40.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "Valeurs actuelles",
-            "title": "Présidentielle 2027 : derrière la percée de David Lisnard, les déçus de Nicolas Sarkozy et d’Emmanuel Macron",
-            "link": "https://www.valeursactuelles.com/clubvaleurs/politique/presidentielle-2027-derriere-la-percee-de-david-lisnard-les-decus-de-nicolas-sarkozy-et-demmanuel-macron",
-            "publishedAt": "2026-12-18T06:01:00.000Z",
+            "title": "Histoire : Lamoricière, le zouave du pape",
+            "link": "https://www.valeursactuelles.com/clubvaleurs/histoire/histoire-lamoriciere-le-zouave-du-pape",
+            "publishedAt": "2026-12-19T06:59:00.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/mrikoZnxry3QaUlL5E8y9Ukjz4M/0x81:6737x3870/432x243/filters:format(jpg)/2026/12/18/6b24c999bf681992252629.jpg",
+          "url": "https://www.franceinfo.fr/pictures/83oO3K8I8VPk4DrHfMs2GfJ5dhY/9x0:1115x622/432x243/filters:format(jpg)/2026/12/18/6b2569342ad2f212582175.jpg",
           "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/politique/melenchon/reportage-a-la-fin-ca-se-jouera-entre-eux-et-nous-jean-luc-melenchon-cible-le-rn-lors-de-son-dernier-meeting-en-guadeloupe_8334507.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "2027 presidential election: adjustments and positioning within political parties",
-            "context": "As the 2027 presidential election approaches, the various political sensitivities are organizing their alliances and representations.",
-            "summary": "Major maneuvers are continuing ahead of the 2027 ballot. Renaud Muselier has announced he is leaving the Renaissance movement, disapproving of Gabriel Attal's approach. On the left, Bernard Cazeneuve is supporting Raphaël Glucksmann's candidacy, while Jean-Luc Mélenchon is mainly targeting the National Rally during his rallies. Meanwhile, the far-right party maintains its position regarding Marine Le Pen's presence on ballots, regardless of ongoing legal proceedings.",
-            "plain": "IN BRIEF: Political figures are preparing for the 2027 presidential election. Several leaders are changing parties or announcing their support for other candidates to influence the debate.",
-            "stakes": [
-              "Reconstitution of political balances on both the left and the center",
-              "Party strategies in the face of rising poll numbers",
-              "Impact of legal appointments on declared candidacies"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Elecciones presidenciales de 2027: ajustes y posicionamientos dentro de los partidos",
-            "context": "A medida que se perfilan las elecciones presidenciales de 2027, las distintas sensibilidades políticas organizan sus alianzas y representaciones.",
-            "summary": "Las grandes maniobras continúan de cara a los comicios de 2027. Renaud Muselier ha anunciado que abandona el movimiento Renaissance, desaprobando la iniciativa de Gabriel Attal. En la izquierda, Bernard Cazeneuve apoya la candidatura de Raphaël Glucksmann, mientras que Jean-Luc Mélenchon apunta principalmente a Agrupación Nacional en sus mítines. Por otra parte, el partido de extrema derecha mantiene su postura sobre la presencia de Marine Le Pen en las papeletas de voto, independientemente de los procedimientos judiciales en curso.",
-            "plain": "EN CLARO: Las personalidades políticas preparan las elecciones presidenciales de 2027. Varios responsables cambian de partido o anuncian su apoyo a otros candidatos para influir en el debate.",
-            "stakes": [
-              "Reconstitución de los equilibrios políticos tanto en la izquierda como en el centro",
-              "Estrategias de los partidos frente al auge en los sondeos",
-              "Impacto de las citas judiciales en las candidaturas declaradas"
-            ],
-            "chart": null
-          }
+          "link": "https://www.franceinfo.fr/culture/a-paris-la-place-maurice-barres-figure-de-l-antisemitisme-va-prendre-le-nom-du-couple-dreyfus_8335548.html#xtor=RSS-3-%5Bfrance%5D"
         }
       },
       {
-        "id": "sc123b4c9ef",
-        "topic": "economie",
-        "title": "Stellantis met à l'arrêt plusieurs sites de production automobile",
-        "context": "Le groupe automobile Stellantis exploite de nombreuses usines de fabrication de véhicules à travers le monde, notamment en France et en Italie.",
-        "summary": "Face à une demande jugée insuffisante sur le marché automobile, Stellantis interrompt le fonctionnement de 40 % de ses usines en Europe et aux États-Unis. En France, les établissements de Sochaux et de Mulhouse ferment leurs portes pour une durée de trois semaines, plaçant les équipes en chômage technique. Les chaînes de montage italiennes subissent des contraintes similaires, tandis que les investisseurs observent l'évolution de la trésorerie de l'entreprise.",
-        "plain": "EN CLAIR : Faute d'acheteurs suffisants pour ses voitures, le groupe Stellantis stoppe temporairement l'activité de nombreuses usines. En France, les sites de Sochaux et Mulhouse sont fermés pendant trois semaines.",
+        "id": "sf086cbde53",
+        "topic": "environnement",
+        "title": "Arrivée de la tempête Diane sur le territoire français",
+        "context": "Durant la période hivernale, le passage de systèmes dépressifs sur la France impose une surveillance météo accrue pour prévenir les dégâts liés au vent et aux fortes pluies.",
+        "summary": "Les services météorologiques annoncent l'arrivée de la tempête Diane sur la France pour le premier week-end des vacances de fin d'année. Le phénomène doit traverser une majeure partie du pays les 19 et 20 décembre. Les prévisions font état de pluies soutenues, d'un vent violent et de risques de vagues importantes sur les littoraux. Les autorités invitent les usagers à la prudence sur les routes et dans leurs déplacements.",
+        "plain": "EN CLAIR : La tempête Diane frappe la France avec des vents forts et de grosses pluies ce week-end. Les perturbations interviennent en même temps que les premiers départs en vacances de Noël.",
         "chart": null,
         "stakes": [
-          "Maintien de l'emploi industriel et accompagnement des salariés",
-          "Capacité du secteur automobile à surmonter la baisse de la demande",
-          "Conséquences économiques pour les régions industrielles touchées"
+          "Des perturbations majeures toucheront-elles le réseau des transports pour les vacances ?",
+          "Quelles régions enregistreront les plus forts cumuls de pluie et de vent ?",
+          "Comment les services de secours s'organisent-ils face à la montée des eaux potentielle ?"
         ],
         "sources": [
           {
-            "name": "Le Monde",
-            "title": "Stellantis met en pause 40 % de ses usines en Europe et aux Etats-Unis face à une demande anémique",
-            "link": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html",
-            "publishedAt": "2026-12-18T09:30:09.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "ANSA",
-            "title": "Ripartono le vendite in Borsa su Stellantis (-5%), timori sui flussi di cassa",
-            "link": "https://www.ansa.it/sito/notizie/economia/2026/12/18/ripartono-le-vendite-in-borsa-su-stellantis-5-timori-sui-flussi-di-cassa_b4c7fb13-eca7-4928-8bf9-b155eae34056.html",
-            "publishedAt": "2026-12-18T09:56:05.000Z",
-            "lang": "it",
-            "country": "IT"
-          }
-        ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/11/24/518/0/6000/3000/644/322/60/0/f245869_ftp-1-sdwobilt1tkr-afp-d8hd963.jpg",
-          "credit": "Le Monde",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/18/stellantis-met-en-pause-40-de-ses-usines-en-europe-et-aux-etats-unis-face-a-une-demande-anemique_6822796_3234.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Stellantis shuts down several automotive production sites",
-            "context": "The automotive group Stellantis operates numerous vehicle manufacturing plants around the world, notably in France and Italy.",
-            "summary": "Faced with deemed insufficient demand in the automotive market, Stellantis is halting operations at 40% of its plants in Europe and the United States. In France, the Sochaux and Mulhouse facilities are shutting their doors for a period of three weeks, placing teams on temporary layoff. Italian assembly lines are facing similar constraints, while investors monitor the evolution of the company's cash flow.",
-            "plain": "IN BRIEF: Due to a lack of sufficient buyers for its cars, the Stellantis group is temporarily stopping activity at numerous plants. In France, the Sochaux and Mulhouse sites are closed for three weeks.",
-            "stakes": [
-              "Maintenance of industrial employment and support for employees",
-              "The automotive sector's ability to overcome falling demand",
-              "Economic consequences for affected industrial regions"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Stellantis paraliza varios centros de producción de automóviles",
-            "context": "El grupo automovilístico Stellantis opera numerosas plantas de fabricación de vehículos en todo el mundo, especialmente en Francia e Italia.",
-            "summary": "Ante una demanda considerada insuficiente en el mercado del automóvil, Stellantis interrumpe el funcionamiento del 40 % de sus fábricas en Europa y Estados Unidos. En Francia, los centros de Sochaux y Mulhouse cierran sus puertas durante un periodo de tres semanas, dejando a los equipos en desempleo técnico. Las cadenas de montaje italianas sufren restricciones similares, mientras los inversores observan la evolución de la tesorería de la empresa.",
-            "plain": "EN CLARO: A falta de compradores suficientes para sus coches, el grupo Stellantis frena temporalmente la actividad de numerosas fábricas. En Francia, los centros de Sochaux y Mulhouse están cerrados durante tres semanas.",
-            "stakes": [
-              "Mantenimiento del empleo industrial y apoyo a los empleados",
-              "Capacidad del sector del automóvil para superar la caída de la demanda",
-              "Consecuencias económicas para las regiones industriales afectadas"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sd5112b5d84",
-        "topic": "culture",
-        "title": "Débat autour de la création de nouveaux vitraux à Notre-Dame de Paris",
-        "context": "La reconstruction et la réorganisation interne de la cathédrale Notre-Dame de Paris suscitent des consultations et des avis divers sur l'aménagement artistique.",
-        "summary": "Stéphane Bern a exprimé des réserves critiques concernant l'attribution du projet de création de nouveaux vitraux destinés à remplacer des baies dessinées par Viollet-le-Duc à Notre-Dame de Paris. Il conteste le caractère légal de la procédure et qualifie la décision de choix unilatéral. L'enveloppe budgétaire associée au projet s'élève à 7,5 millions d'euros.",
-        "plain": "EN CLAIR : L'animateur Stéphane Bern s'oppose au remplacement de vitraux anciens à Notre-Dame de Paris, dénonçant un projet sans concertation d'un coût de 7,5 millions d'euros.",
-        "chart": null,
-        "stakes": [
-          "Protection du patrimoine architectural et des œuvres anciennes",
-          "Transparence dans les choix artistiques financés pour la cathédrale",
-          "Respect des avis d'experts du patrimoine historique"
-        ],
-        "sources": [
-          {
-            "name": "Le JDD",
-            "title": "Nouveaux vitraux de Notre-Dame : Stéphane Bern dénonce un « fait du prince » à 7,5 millions d’euros",
-            "link": "https://www.lejdd.fr/Societe/nouveaux-vitraux-de-notre-dame-stephane-bern-denonce-un-fait-du-prince-a-75-millions-deuros-191686",
-            "publishedAt": "2026-12-18T08:38:44.000Z",
+            "name": "Ouest-France",
+            "title": "Tempête Diane : pluie, vent, neige, fortes vagues… Les prévisions météo d’un week-end agité en France",
+            "link": "https://www.ouest-france.fr/meteo/tempete/tempete-diane-pluie-vent-neige-fortes-vagues-a-quoi-faut-il-sattendre-en-france-ce-week-end-3f22e85c-faf2-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-19T09:14:33.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/18/08/sipa_01329474_000029.jpg?VersionId=1hJmlrl4l0O8M4zMFb.LbIY.YhkvOEtB",
-          "credit": "Le JDD",
-          "link": "https://www.lejdd.fr/Societe/nouveaux-vitraux-de-notre-dame-stephane-bern-denonce-un-fait-du-prince-a-75-millions-deuros-191686"
-        },
-        "i18n": {
-          "en": {
-            "title": "Debate surrounding the creation of new stained glass windows at Notre-Dame de Paris",
-            "context": "The reconstruction and internal reorganization of the Notre-Dame de Paris cathedral are generating consultations and diverse opinions on artistic layout.",
-            "summary": "Stéphane Bern has expressed critical reservations regarding the attribution of the project to create new stained glass windows intended to replace bays designed by Viollet-le-Duc at Notre-Dame de Paris. He contests the legal nature of the procedure and describes the decision as a unilateral choice. The budget associated with the project amounts to 7.5 million euros.",
-            "plain": "IN BRIEF: TV host Stéphane Bern is opposed to replacing old stained glass windows at Notre-Dame de Paris, denouncing a project without consultation costing 7.5 million euros.",
-            "stakes": [
-              "Protection of architectural heritage and ancient works",
-              "Transparency in the artistic choices funded for the cathedral",
-              "Respect for the opinions of historical heritage experts"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Debate en torno a la creación de nuevas vidrieras en Notre-Dame de París",
-            "context": "La reconstrucción y reorganización interna de la catedral de Notre-Dame de París suscitan consultas y opiniones diversas sobre la ordenación artística.",
-            "summary": "Stéphane Bern ha expresado reservas críticas respecto a la adjudicación del proyecto de creación de nuevas vidrieras destinadas a sustituir los ventanales diseñados por Viollet-le-Duc en Notre-Dame de París. Cuestiona la legalidad del procedimiento y califica la decisión de elección unilateral. El presupuesto asociado al proyecto asciende a 7,5 millones de euros.",
-            "plain": "EN CLARO: El presentador Stéphane Bern se opone a la sustitución de vidrieras antiguas en Notre-Dame de París, denunciando un proyecto sin concertación con un coste de 7,5 millones de euros.",
-            "stakes": [
-              "Protección del patrimonio arquitectónico y de las obras antiguas",
-              "Transparencia en las opciones artísticas financiadas para la catedral",
-              "Respeto a los dictámenes de los expertos en patrimonio histórico"
-            ],
-            "chart": null
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNWNkNTYyMWE2YmVlYTQ4YzA1YWRkMzllNjcxMzgzNjM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=bcbfe002a849afde8dfeb5a2f66fe6628012f50001102259e2db3715aace1a9a",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/meteo/tempete/tempete-diane-pluie-vent-neige-fortes-vagues-a-quoi-faut-il-sattendre-en-france-ce-week-end-3f22e85c-faf2-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        }
+      },
+      {
+        "id": "s02946592a9",
+        "topic": "environnement",
+        "title": "Un séisme de magnitude 4 ressenti dans le Béarn",
+        "context": "Le sous-sol du Béarn, notamment à proximité de la zone gazière de Lacq dont l'extraction s'est arrêtée en 2013, enregistre une activité sismique occasionnelle.",
+        "summary": "Une secousse sismique de magnitude 4 s'est produite dans le sud-ouest de la France peu avant minuit, le 19 décembre. Le séisme a été nettement ressenti par les riverains à Pau et dans les communes environnantes. Les habitants ont rapporté avoir observé des vibrations et des déplacements de meubles légers dans leurs logements. Les spécialistes rappellent que le secteur lié à l'ancien gisement de gaz naturel conserve des contraintes géologiques résiduelles.",
+        "plain": "EN CLAIR : La terre a tremblé dans le Béarn vendredi soir avec un séisme de magnitude 4 près de Pau. Le phénomène est lié aux fragilités géologiques de la zone de Lacq.",
+        "chart": null,
+        "stakes": [
+          "Des répliques d'intensité équivalente sont-elles envisageables dans le secteur ?",
+          "Des dégâts importants ont-ils été constatés sur le bâti local ?",
+          "Quel niveau de surveillance scientifique reste appliqué sur l'ancien site de Lacq ?"
+        ],
+        "sources": [
+          {
+            "name": "La Croix",
+            "title": "« Mes meubles ont bougé » : pourquoi un séisme de magnitude 4 a été ressenti à Pau",
+            "link": "https://www.la-croix.com/societe/mes-meubles-ont-bouge-pourquoi-un-seisme-de-magnitude-4-a-ete-ressenti-a-pau-20261219",
+            "publishedAt": "2026-12-19T09:17:21.000Z",
+            "lang": "fr",
+            "country": "FR"
           }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/19/2618312-nicolas-auermaxppp-22052001-illustration-sur-la-vi.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/societe/mes-meubles-ont-bouge-pourquoi-un-seisme-de-magnitude-4-a-ete-ressenti-a-pau-20261219"
         }
       }
     ],
     "monde": [
       {
-        "id": "sdde8b217d8",
+        "id": "s56a59c23a5",
         "topic": "international",
-        "title": "Impasse à l'ONU pour la succession du secrétaire général",
-        "context": "Le mandat de l'actuel secrétaire général des Nations unies, António Guterres, s'achève à la fin du mois. Le Conseil de sécurité dispose normalement de temps pour choisir un successeur, mais les discussions bloquent.",
-        "summary": "À la suite d'un onzième vote infructueux au sein du Conseil de sécurité, les États membres n'ont toujours pas réussi à désigner un nouveau dirigeant pour l'organisation. Selon plusieurs médias, cette situation d'impasse s'explique par des rivalités entre les membres permanents du Conseil, titulaires du droit de veto. Faute d'accord avant l'échéance, l'institution pourrait devoir nommer une direction par intérim pour éviter une vacance du pouvoir. Les observateurs qualifient cette indécision de symbole d'une paralysie plus large de l'institution internationale.",
-        "plain": "EN CLAIR : Les pays membres des Nations unies n'arrivent pas à se mettre d'accord sur le prochain chef de l'organisation alors que le mandat actuel se termine dans quelques jours. Si aucun accord n'est trouvé très vite, l'ONU devra être dirigée par un responsable temporaire.",
+        "title": "Escalade des combats et attaques de drones en mer Noire",
+        "context": "La guerre entre la Russie et l'Ukraine se poursuit sur plusieurs fronts maritimes et terrestres. Ces affrontements perturbent de plus en plus la circulation marchande en mer Noire.",
+        "summary": "Trois navires de commerce ont été ciblés par des attaques de drones au large des côtes roumaines en mer Noire, une action attribuée à la Russie par les autorités de Roumanie. En parallèle, l'armée ukrainienne a indiqué avoir touché un pont ferroviaire stratégique relié à la Crimée. De son côté, la Russie a mené de nouvelles frappes de drones et de missiles sur la région de Zaporijia et a signalé des attaques sur son propre territoire dans les régions de Rostov et Krasnodar.",
+        "plain": "EN CLAIR : Les affrontements entre l'Ukraine et la Russie touchent désormais des navires marchands en mer Noire. Cette situation accroît les dangers pour le commerce et la navigation dans la région.",
         "chart": null,
         "stakes": [
-          "Comment l'ONU assurera-t-elle sa gouvernance en cas de vacance du pouvoir ?",
-          "Les divisions au sein du Conseil de sécurité risquent-elles de paralyser l'action diplomatique globale ?",
-          "Quelle sera la capacité du futur secrétaire général à réformer l'institution ?"
-        ],
-        "sources": [
-          {
-            "name": "Deutsche Welle",
-            "title": "Why UN's search for a new leader has proven to be so difficult",
-            "link": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-world-4025-rdf",
-            "publishedAt": "2026-12-18T08:29:00.000Z",
-            "lang": "en",
-            "country": "DE"
-          },
-          {
-            "name": "The Wall Street Journal",
-            "title": "The U.N. ​Is About to Be Leaderless, Reflecting Its Broader Paralysis",
-            "link": "https://www.wsj.com/world/middle-east/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-0130d323?mod=rss_worldnews",
-            "publishedAt": "2026-12-17T22:50:00.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "France 24",
-            "title": "Intérim en vue à la tête de l'ONU, qui peine à trouver son nouveau secrétaire général",
-            "link": "https://www.france24.com/fr/am%C3%A9riques/20261218-interim-nations-unies-onu-successeur-antonio-guterres-impasse",
-            "publishedAt": "2026-12-18T10:28:56.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le Monde (International)",
-            "title": "Succession d’Antonio Guterres à l’ONU : une alarmante impasse",
-            "link": "https://www.lemonde.fr/idees/article/2026/12/18/succession-d-antonio-guterres-a-l-onu-une-alarmante-impasse_6822801_3232.html",
-            "publishedAt": "2026-12-18T09:45:09.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://images.wsj.net/im-49904046",
-          "credit": "The Wall Street Journal",
-          "link": "https://www.wsj.com/world/middle-east/the-u-n-is-about-to-be-leaderless-reflecting-its-broader-paralysis-0130d323?mod=rss_worldnews"
-        },
-        "i18n": {
-          "en": {
-            "title": "UN deadlock over the successor to the Secretary-General",
-            "context": "The mandate of the current United Nations Secretary-General, António Guterres, ends at the end of the month. The Security Council normally has time to choose a successor, but discussions are stalled.",
-            "summary": "Following an eleventh unsuccessful vote in the Security Council, member states have still failed to appoint a new leader for the organization. According to several media outlets, this deadlock is explained by rivalries between the permanent members of the Council, who hold veto power. Lacking an agreement before the deadline, the institution may have to appoint an interim leadership to avoid a power vacuum. Observers describe this indecision as a symbol of a broader paralysis within the international institution.",
-            "plain": "IN CLEAR: United Nations member countries cannot agree on the organization's next head as the current mandate ends in a few days. If no agreement is reached very quickly, the UN will have to be led by a temporary official.",
-            "stakes": [
-              "How will the UN ensure its governance in the event of a power vacuum?",
-              "Do divisions within the Security Council risk paralyzing global diplomatic action?",
-              "What will be the future Secretary-General's capacity to reform the institution?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Bloqueo en la ONU para la sucesión del secretario general",
-            "context": "El mandato del actual secretario general de las Naciones Unidas, António Guterres, finaliza a finales de mes. El Consejo de Seguridad normalmente dispone de tiempo para elegir a un sucesor, pero las discusiones están estancadas.",
-            "summary": "Tras una undécima votación infructuosa en el seno del Consejo de Seguridad, los Estados miembros aún no han logrado designar a un nuevo dirigente para la organización. Según varios medios de comunicación, este callejón sin salida se explica por las rivalidades entre los miembros permanentes del Consejo, titulares del derecho de veto. A falta de acuerdo antes del plazo, la institución podría tener que nombrar una dirección interina para evitar un vacío de poder. Los observadores califican esta indecisión como símbolo de una parálisis más amplia de la institución internacional.",
-            "plain": "EN CLARO: Los países miembros de las Naciones Unidas no logran ponerse de acuerdo sobre el próximo jefe de la organización mientras el mandato actual termina en pocos días. Si no se encuentra un acuerdo muy pronto, la ONU tendrá que ser dirigida por un responsable temporal.",
-            "stakes": [
-              "¿Cómo garantizará la ONU su gobernanza en caso de vacío de poder?",
-              "¿Las divisiones en el seno del Consejo de Seguridad corren el riesgo de paralizar la acción diplomática global?",
-              "¿Cuál será la capacidad del futuro secretario general para reformar la institución?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sed25a07e5e",
-        "topic": "international",
-        "title": "Nouvelle frappe ukrainienne contre le pont de Crimée",
-        "context": "Le pont de Crimée est une infrastructure ferroviaire et routière stratégique reliant la péninsule annexée au territoire russe. Il a déjà été la cible de plusieurs attaques depuis le début du conflit russo-ukrainien.",
-        "summary": "L'armée ukrainienne a mené une nouvelle attaque par drones contre le pont de Crimée durant la nuit. Les autorités d'occupation russes ont confirmé la frappe et annoncé la suspension temporaire de la circulation routière et ferroviaire sur l'ouvrage. Bien que l'ampleur exacte des dégâts physiques reste pour l'instant indéterminée, les services d'urgence russes ont été dépêchés sur place. Cette opération intervient un mois après une précédente frappe ayant endommagé une section de la structure.",
-        "plain": "EN CLAIR : L'Ukraine a de nouveau attaqué le pont stratégique qui relie la Russie à la Crimée. Le trafic y a été interrompu par les autorités russes le temps d'évaluer les dégâts.",
-        "chart": null,
-        "stakes": [
-          "Quelles seront les conséquences logistiques pour l'approvisionnement des troupes russes ?",
-          "Comment la Russie va-t-elle réagir à cette nouvelle atteinte à ses infrastructures ?",
-          "Ce ciblage répété influencera-t-il la dynamique des combats sur le front ?"
+          "Quelles seront les conséquences de ces frappes sur la sécurité du transport maritime en mer Noire ?",
+          "L'extension des attaques à des zones proches des pays voisins risque-t-elle de raviver les tensions diplomatiques régionales ?"
         ],
         "sources": [
           {
             "name": "Le Monde (International)",
-            "title": "EN DIRECT, guerre en Ukraine : l’armée ukrainienne a de nouveau attaqué le pont de Crimée",
-            "link": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html",
-            "publishedAt": "2026-12-18T07:24:09.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "L'Express",
-            "title": "Guerre en Ukraine : le pont de Crimée de nouveau frappé par Kiev",
-            "link": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-le-pont-de-crimee-de-nouveau-frappe-par-kiev-DDQEZLAJCVA4JBVIV5PFOZAFPM/",
-            "publishedAt": "2026-12-18T07:26:23.000Z",
+            "title": "EN DIRECT, guerre en Ukraine : les attaques russes menées sur Zaporijia vendredi soir font un mort",
+            "link": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-le-point-sur-la-situation_6821338_3210.html",
+            "publishedAt": "2026-12-19T05:41:37.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "BBC News",
-            "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+            "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
             "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-18T09:30:56.000Z",
+            "publishedAt": "2026-12-19T05:13:33.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
-            "name": "The Guardian",
-            "title": "Ukraine launches fresh strike on Kerch bridge linking annexed Crimea to Russia",
-            "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-            "publishedAt": "2026-12-18T10:34:15.000Z",
-            "lang": "en",
-            "country": "GB"
+            "name": "Tagesschau",
+            "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
+            "link": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+            "publishedAt": "2026-12-19T08:27:03.000Z",
+            "lang": "de",
+            "country": "DE"
           },
           {
             "name": "Politico Europe",
-            "title": "Ukraine strikes Crimean Bridge again, Russian authorities say",
-            "link": "https://www.politico.eu/article/ukraine-strikes-crimean-bridge-again-halting-traffic/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-            "publishedAt": "2026-12-18T08:50:33.000Z",
+            "title": "Three ships hit by drones off Romania’s Black Sea coast",
+            "link": "https://www.politico.eu/article/three-ships-hit-by-drones-black-sea-coast-romania/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-19T10:05:15.000Z",
             "lang": "en",
             "country": "BE"
           },
           {
             "name": "The Straits Times",
-            "title": "Ukraine attacks Crimean Bridge, Moscow-installed official says",
-            "link": "https://www.straitstimes.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says",
-            "publishedAt": "2026-12-18T07:11:36.000Z",
+            "title": "Three injured, fire breaks out at enterprise in drone attacks on southern Russia, authorities say",
+            "link": "https://www.straitstimes.com/world/europe/three-injured-fire-breaks-out-at-enterprise-in-drone-attacks-on-southern-russia-authorities-say",
+            "publishedAt": "2026-12-19T08:38:25.000Z",
             "lang": "en",
             "country": "SG"
           }
         ],
         "image": {
-          "url": "https://img.lemde.fr/2026/12/18/335/0/9700/4850/644/322/60/0/b70907f_upload-1-nv8eo65ix32f-afp-20261119-d82b9cu-v1-highres-ukrainerussiaconflictwarcrimea.jpg",
+          "url": "https://img.lemde.fr/2026/12/19/389/0/3627/1813/644/322/60/0/105defc_ftp-1-dir9xi54cgb7-2026-12-19t090851z-365170397-rc2mapatgk4b-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG",
           "credit": "Le Monde (International)",
-          "link": "https://www.lemonde.fr/international/live/2026/12/18/en-direct-guerre-en-ukraine-l-armee-ukrainienne-a-de-nouveau-attaque-le-pont-de-crimee_6821338_3210.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "New Ukrainian strike against the Crimean Bridge",
-            "context": "The Crimean Bridge is a strategic rail and road infrastructure connecting the annexed peninsula to Russian territory. It has already been the target of several attacks since the beginning of the Russian-Ukrainian conflict.",
-            "summary": "The Ukrainian military carried out a new drone attack against the Crimean Bridge during the night. Russian occupation authorities confirmed the strike and announced the temporary suspension of road and rail traffic on the structure. Although the exact extent of physical damage remains undetermined for now, Russian emergency services were dispatched to the scene. This operation comes a month after a previous strike that damaged a section of the structure.",
-            "plain": "IN CLEAR: Ukraine has once again attacked the strategic bridge connecting Russia to Crimea. Traffic was interrupted there by Russian authorities while assessing the damage.",
-            "stakes": [
-              "What will the logistical consequences be for the supply of Russian troops?",
-              "How will Russia react to this new blow to its infrastructure?",
-              "Will this repeated targeting influence the dynamics of combat on the front line?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Nuevo ataque ucraniano contra el puente de Crimea",
-            "context": "El puente de Crimea es una infraestructura ferroviaria y de carreteras estratégica que une la península anexionada con el territorio ruso. Ya ha sido blanco de varios ataques desde el inicio del conflicto ruso-ucraniano.",
-            "summary": "El ejército ucraniano llevó a cabo un nuevo ataque con drones contra el puente de Crimea durante la noche. Las autoridades de ocupación rusas confirmaron el ataque y anunciaron la suspensión temporal del tráfico de carreteras y ferroviario en la obra. Aunque la magnitud exacta de los daños físicos sigue por ahora indeterminada, los servicios de emergencia rusos fueron desplegados en el lugar. Esta operación se produce un mes después de un ataque anterior que dañó una sección de la estructura.",
-            "plain": "EN CLARO: Ucrania ha atacado de nuevo el puente estratégico que conecta a Rusia con Crimea. El tráfico fue interrumpido allí por las autoridades rusas mientras evalúan los daños.",
-            "stakes": [
-              "¿Cuáles serán las consecuencias logísticas para el suministro de las tropas rusas?",
-              "¿Cómo reaccionará Rusia a este nuevo atentado contra sus infraestructuras?",
-              "¿Influirá este reiterado ataque en la dinámica de los combates en el frente?"
-            ],
-            "chart": null
-          }
+          "link": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-le-point-sur-la-situation_6821338_3210.html"
         }
       },
       {
-        "id": "s546f421aee",
-        "topic": "justice",
-        "title": "Le Congrès américain surmonte le veto présidentiel sur l'affaire Epstein",
-        "context": "Une loi sur la transparence exigeant la publication de documents liés à l'affaire Epstein avait été adoptée par le Parlement américain. Le président Donald Trump y avait apposé son veto, affirmant vouloir protéger la vie privée des victimes et éviter des poursuites abusives.",
-        "summary": "Le Congrès des États-Unis a voté à une large majorité pour annuler le veto présidentiel posé par Donald Trump sur le texte concernant les dossiers Epstein. Cette décision, soutenue par des élus démocrates et républicains, constitue un désaveu politique rare pour le président américain. De son côté, Donald Trump a affirmé n'avoir rien à cacher malgré son opposition initiale au texte. Les documents concernés par cette loi de transparence doivent désormais être rendus publics selon les modalités prévues.",
-        "plain": "EN CLAIR : Les députés et sénateurs américains ont rejeté le blocage du président Donald Trump sur une loi dévoilant des documents secrets de l'affaire Epstein. Les dossiers devront donc être publiés malgré l'opposition de la présidence.",
+        "id": "s837429dd48",
+        "topic": "international",
+        "title": "Sanctions et manœuvres militaires des États-Unis ciblant Cuba",
+        "context": "Cuba subit une profonde crise économique marquée par d'importantes pénuries d'énergie, alors que ses relations avec Washington continuent de se dégrader.",
+        "summary": "Les États-Unis ont annoncé de nouvelles sanctions économiques ciblant plusieurs personnalités et entreprises cubaines des secteurs financier et énergétique. En parallèle, l'armée américaine prépare l'envoi de centaines de soldats vers la base de Guantánamo pour des exercices d'entraînement. Ces décisions interviennent après des déclarations de Donald Trump prédisant un effondrement prochain des autorités politiques de l'île.",
+        "plain": "EN CLAIR : Washington renforce la pression sur Cuba par des sanctions financières et des mouvements de troupes à Guantánamo. L'île affronte déjà de graves difficultés économiques.",
         "chart": null,
         "stakes": [
-          "Quelles révélations l'ouverture de ces dossiers va-t-elle engendrer ?",
-          "Comment ce désaveu parlementaire va-t-il impacter l'autorité politique de Donald Trump ?",
-          "Le débat sur la protection de la vie privée des victimes rebondira-t-il devant la justice ?"
+          "Quelles seront les conséquences de ces sanctions sur le quotidien de la population cubaine ?",
+          "Ces manœuvres militaires préfigurent-elles un changement plus radical de la politique américaine envers Cuba ?"
         ],
         "sources": [
           {
-            "name": "L'Express",
-            "title": "Affaire Epstein : le Congrès inflige un camouflet à Donald Trump en surmontant son veto",
-            "link": "https://www.lexpress.fr/monde/amerique/affaire-epstein-trump-met-son-veto-a-un-texte-exigeant-la-publication-de-documents-lies-a-epstein-55L4ENF7EFFYJFZXC566IJYUGY/",
-            "publishedAt": "2026-12-18T08:10:20.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "BBC News",
-            "title": "Trump says he has 'nothing to hide' after Congress overrides Epstein files veto",
-            "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-18T09:47:36.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "Deutsche Welle",
-            "title": "US Congress overrides Trump's veto of Epstein files bill",
-            "link": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-world-4025-rdf",
-            "publishedAt": "2026-12-17T19:15:00.000Z",
-            "lang": "en",
-            "country": "DE"
-          },
-          {
-            "name": "Tagesschau",
-            "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
-            "link": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
-            "publishedAt": "2026-12-18T09:39:20.000Z",
-            "lang": "de",
-            "country": "DE"
-          },
-          {
-            "name": "NPR",
-            "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-            "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-            "publishedAt": "2026-12-17T12:13:24.000Z",
-            "lang": "en",
-            "country": "US"
-          }
-        ],
-        "image": {
-          "url": "https://www.lexpress.fr/resizer/v2/VGMT2CKT6VENVAZK3DRW43AYOY.JPG?auth=6e7c70aeee3c0b716dbc429eca664741cb52168d01bd24377639c40f6ef012a2&smart=true&width=5798&height=3865",
-          "credit": "L'Express",
-          "link": "https://www.lexpress.fr/monde/amerique/affaire-epstein-trump-met-son-veto-a-un-texte-exigeant-la-publication-de-documents-lies-a-epstein-55L4ENF7EFFYJFZXC566IJYUGY/"
-        },
-        "i18n": {
-          "en": {
-            "title": "US Congress overrides presidential veto on the Epstein affair",
-            "context": "A transparency law requiring the publication of documents related to the Epstein affair had been passed by the US Parliament. President Donald Trump had vetoed it, claiming he wanted to protect the privacy of the victims and avoid abusive lawsuits.",
-            "summary": "The United States Congress voted by a large majority to override the presidential veto cast by Donald Trump on the text concerning the Epstein files. This decision, supported by both Democratic and Republican lawmakers, constitutes a rare political rebuke for the US president. For his part, Donald Trump claimed he had nothing to hide despite his initial opposition to the text. The documents concerned by this transparency law must now be made public according to the stipulated procedures.",
-            "plain": "IN CLEAR: American lawmakers and senators rejected President Donald Trump's blocking of a law releasing secret documents from the Epstein affair. The files must therefore be published despite the presidency's opposition.",
-            "stakes": [
-              "What revelations will the opening of these files generate?",
-              "How will this parliamentary rebuke impact Donald Trump's political authority?",
-              "Will the debate on protecting the victims' privacy bounce back in court?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "El Congreso estadounidense supera el veto presidencial sobre el caso Epstein",
-            "context": "El Parlamento estadounidense había adoptado una ley de transparencia que exigía la publicación de documentos relacionados con el caso Epstein. El presidente Donald Trump la había vetado, afirmando querer proteger la vida privada de las víctimas y evitar demandas abusivas.",
-            "summary": "El Congreso de los Estados Unidos votó por amplia mayoría para anular el veto presidencial interpuesto por Donald Trump sobre el texto relativo a los expedientes Epstein. Esta decisión, respaldada por legisladores demócratas y republicanos, constituye un raro revés político para el presidente estadounidense. Por su parte, Donald Trump afirmó no tener nada que ocultar a pesar de su oposición inicial al texto. Los documentos afectados por esta ley de transparencia deben hacerse públicos ahora según las modalidades previstas.",
-            "plain": "EN CLARO: Los diputados y senadores estadounidenses rechazaron el bloqueo del presidente Donald Trump a una ley que desvela documentos secretos del caso Epstein. Los expedientes deberán ser publicados a pesar de la oposición de la presidencia.",
-            "stakes": [
-              "¿Qué revelaciones generará la apertura de estos expedientes?",
-              "¿Cómo impactará este revés parlamentario en la autoridad política de Donald Trump?",
-              "¿Rebotará en los tribunales el debate sobre la protección de la vida privada de las víctimas?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s60f2044f71",
-        "topic": "politique",
-        "title": "Destitution de la vice-présidente Sara Duterte aux Philippines",
-        "context": "Sara Duterte occupait le poste de vice-présidente des Philippines après avoir été l'alliée politique du président Bongbong Marcos. Des accusations d'enrichissement injustifié ont conduit à l'ouverture d'une procédure de destitution à son encontre.",
-        "summary": "Le Sénat des Philippines a reconnu la vice-présidente Sara Duterte coupable d'accumulation de richesses d'origine non justifiée à l'issue de son procès en destitution. Cette condamnation entraîne sa démission forcée ainsi qu'une interdiction définitive d'exercer des fonctions publiques. L'intéressée a déclaré qu'elle n'était pas surprise par ce verdict et qu'elle n'avait pas cherché à faire pression sur les sénateurs. Ce jugement écarte la principale favorite de la course à l'élection présidentielle prévue en 2028.",
-        "plain": "EN CLAIR : La vice-présidente des Philippines a été révoquée de son poste par le Sénat pour des accusations de richesse inexpliquée. Elle ne pourra plus jamais se présenter à des élections, ce qui bouleverse la vie politique du pays.",
-        "chart": null,
-        "stakes": [
-          "Quel sera l'impact de ce jugement sur l'équilibre politique de l'archipel ?",
-          "Comment les partisans de l'ancienne vice-présidente vont-ils réagir à cette exclusion ?",
-          "De quelle manière cette décision redéfinit-elle la course présidentielle de 2028 ?"
-        ],
-        "sources": [
-          {
-            "name": "BBC News",
-            "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-            "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-18T07:05:36.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "Sky News",
-            "title": "Philippines' vice president removed from post",
-            "link": "https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830",
-            "publishedAt": "2026-12-17T11:08:00.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "NPR",
-            "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-            "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
-            "publishedAt": "2026-12-17T10:22:33.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "The Washington Post",
-            "title": "Sara Duterte convicted in Philippines impeachment trial, will be removed from office",
-            "link": "https://www.washingtonpost.com/world/2026/12/17/sara-duterte-convicted-philippines-impeachment-trial/",
-            "publishedAt": "2026-12-17T10:24:17.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "Al Jazeera",
-            "title": "Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss",
-            "publishedAt": "2026-12-18T08:59:27.000Z",
-            "lang": "en",
-            "country": "QA"
-          },
-          {
-            "name": "Le Monde (International)",
-            "title": "Le Sénat philippin destitue et rend inéligible la vice-présidente Sara Duterte",
-            "link": "https://www.lemonde.fr/international/article/2026/12/18/le-senat-philippin-destitue-et-rend-ineligible-la-vice-presidente-sara-duterte_6822789_3210.html",
-            "publishedAt": "2026-12-18T08:48:37.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg",
-          "credit": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
-        },
-        "i18n": {
-          "en": {
-            "title": "Impeachment of Vice President Sara Duterte in the Philippines",
-            "context": "Sara Duterte held the position of Vice President of the Philippines after having been the political ally of President Bongbong Marcos. Accusations of unjustified enrichment led to the opening of impeachment proceedings against her.",
-            "summary": "The Senate of the Philippines found Vice President Sara Duterte guilty of accumulating wealth from unverified origins at the end of her impeachment trial. This conviction entails her forced resignation as well as a permanent ban from holding public office. The individual concerned stated that she was not surprised by this verdict and that she had not sought to pressure the senators. This judgment sidelines the leading favorite in the presidential race scheduled for 2028.",
-            "plain": "IN CLEAR: The Vice President of the Philippines was removed from office by the Senate over accusations of unexplained wealth. She will never again be able to run for elections, which disrupts the country's political life.",
-            "stakes": [
-              "What will the impact of this judgment be on the political balance of the archipelago?",
-              "How will the former vice president's supporters react to this exclusion?",
-              "In what way does this decision redefine the 2028 presidential race?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Destitución de la vicepresidenta Sara Duterte en Filipinas",
-            "context": "Sara Duterte ocupaba el cargo de vicepresidenta de Filipinas tras haber sido aliada política del presidente Bongbong Marcos. Acusaciones de enriquecimiento injustificado condujeron a la apertura de un procedimiento de destitución en su contra.",
-            "summary": "El Senado de Filipinas declaró a la vicepresidenta Sara Duterte culpable de acumulación de riqueza de origen no justificado al término de su juicio político. Esta condena conlleva su dimisión forzosa, así como una prohibición definitiva de ejercer funciones públicas. La interesada declaró que no le sorprendía este veredicto y que no había intentado presionar a los senadores. Este fallo aparta a la principal favorita de la carrera a la elección presidencial prevista para 2028.",
-            "plain": "EN CLARO: La vicepresidenta de Filipinas fue destituida de su cargo por el Senado debido a acusaciones de riqueza inexplicable. Ya no podrá presentarse nunca más a elecciones, lo que altera la vida política del país.",
-            "stakes": [
-              "¿Cuál será el impacto de este fallo en el equilibrio político del archipiélago?",
-              "¿Cómo reaccionarán los partidarios de la exvicepresidenta ante esta exclusión?",
-              "¿De qué manera esta decisión redefine la carrera presidencial de 2028?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sa8cde5b0fd",
-        "topic": "sciences_tech",
-        "title": "L'Union européenne inflige une amende record à TikTok",
-        "context": "L'Union européenne a renforcé ses règles concernant le numérique et la protection des mineurs sur les plateformes internet. Une enquête approfondie avait été ouverte en 2024 sur le fonctionnement de l'application TikTok.",
-        "summary": "Les autorités de régulation de l'Union européenne ont infligé une amende de 1,9 milliard d'euros à la plateforme TikTok. Il est reproché au réseau social d'utiliser des fonctionnalités favorisant l'addiction des utilisateurs, comme le défilement infini ou la lecture automatique des vidéos. L'UE exige l'arrêt immédiat de ces mécanismes de conception. La direction de TikTok a exprimé son ferme désaccord avec cette décision et a annoncé son intention d'interjeter appel.",
-        "plain": "EN CLAIR : L'Europe a condamné TikTok à payer 1,9 milliard d'euros pour avoir conçu son application de manière à rendre les utilisateurs accros. Le réseau social conteste cette sanction et va faire appel.",
-        "chart": null,
-        "stakes": [
-          "TikTok sera-t-il contraint de modifier en profondeur le fonctionnement de son application ?",
-          "Cette sanction incitera-t-elle d'autres plateformes à changer leurs fonctionnalités ?",
-          "Comment le recours juridique de l'entreprise va-t-il se dérouler face à la réglementation européenne ?"
-        ],
-        "sources": [
-          {
-            "name": "BBC News",
-            "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-            "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-17T14:03:48.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "Sky News",
-            "title": "TikTok fined record £1.6bn by EU",
-            "link": "https://news.sky.com/story/tiktok-fined-record-16bn-by-eu-13624220",
-            "publishedAt": "2026-12-17T00:01:00.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "NPR",
-            "title": "The EU fines TikTok $2 billion over its 'addictive' design",
-            "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok",
-            "publishedAt": "2026-12-17T22:09:22.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "The Hindu",
-            "title": "EU’s record fine on TikTok over its ‘addictive design’ | Explained",
-            "link": "https://www.thehindu.com/sci-tech/technology/eus-record-fine-on-tik-tok-over-its-addictive-design-explained/article71830380.ece",
-            "publishedAt": "2026-12-18T08:25:12.000Z",
-            "lang": "en",
-            "country": "IN"
-          }
-        ],
-        "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
-          "credit": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-        },
-        "i18n": {
-          "en": {
-            "title": "European Union imposes record fine on TikTok",
-            "context": "The European Union has strengthened its rules regarding digital technology and the protection of minors on internet platforms. An in-depth investigation had been opened in 2024 into the functioning of the TikTok application.",
-            "summary": "European Union regulatory authorities have imposed a 1.9 billion euro fine on the TikTok platform. The social network is criticized for using features that promote user addiction, such as infinite scrolling or automatic video playback. The EU demands the immediate cessation of these design mechanisms. TikTok's management expressed strong disagreement with this decision and announced its intention to appeal.",
-            "plain": "IN CLEAR: Europe has fined TikTok 1.9 billion euros for designing its application in a way that makes users addicted. The social network contests this sanction and will appeal.",
-            "stakes": [
-              "Will TikTok be forced to deeply modify the functioning of its application?",
-              "Will this sanction encourage other platforms to change their features?",
-              "How will the company's legal recourse unfold in the face of European regulation?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "La Unión Europea impone una multa récord a TikTok",
-            "context": "La Unión Europea ha reforzado sus normas sobre lo digital y la protección de menores en las plataformas de internet. En 2024 se había abierto una investigación en profundidad sobre el funcionamiento de la aplicación TikTok.",
-            "summary": "Las autoridades de regulación de la Unión Europea impusieron una multa de 1.900 millones de euros a la plataforma TikTok. Se le reprocha a la red social el uso de funcionalidades que favorecen la adicción de los usuarios, como el desplazamiento infinito o la reproducción automática de vídeos. La UE exige el cese inmediato de estos mecanismos de diseño. La dirección de TikTok expresó su firme desacuerdo con esta decisión y anunció su intención de apelar.",
-            "plain": "EN CLARO: Europa ha condenado a TikTok a pagar 1.900 millones de euros por haber diseñado su aplicación de manera que los usuarios se vuelvan adictos. La red social impugna esta sanción y recurrirá.",
-            "stakes": [
-              "¿Se verá obligado TikTok a modificar profundamente el funcionamiento de su aplicación?",
-              "¿Incentivará esta sanción a otras plataformas a cambiar sus funcionalidades?",
-              "¿Cómo se desarrollará el recurso legal de la empresa frente a la normativa europea?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sda4686ccf1",
-        "topic": "politique",
-        "title": "Projet de suppression de la Chambre des lords au Royaume-Uni",
-        "context": "Le Parlement britannique est historiquement composé de deux chambres : la Chambre des communes, élue, et la Chambre des lords, dont les membres non élus siègent à vie. Des tentatives de réforme de cette institution vieille de 700 ans ont régulièrement eu lieu par le passé.",
-        "summary": "Le Premier ministre britannique Andy Burnham a proposé de remplacer la Chambre des lords par un Sénat composé de 400 membres représentatifs des nations et régions du pays. Selon les annonces gouvernementales, cette nouvelle instance conserverait l'expertise de la chambre haute tout en découlant d'un processus électoral. Le chef du gouvernement a déclaré vouloir travailler en concertation avec le roi Charles III et les partis politiques. Les opposants politiques qualifient ce projet d'inabouti, tandis que la portée de la réforme suscite de vifs débats.",
-        "plain": "EN CLAIR : Le Premier ministre britannique veut supprimer la Chambre des lords, vieux Sénat non élu, pour la remplacer par un Sénat élu par les citoyens. Ce changement majeur suscite de nombreuses discussions politiques au Royaume-Uni.",
-        "chart": null,
-        "stakes": [
-          "Le gouvernement britannique parviendra-t-il à réunir un consensus autour de cette réforme ?",
-          "Comment sera organisée la transition vers la nouvelle chambre haute ?",
-          "Quel sera l'équilibre des powers au sein du futur Parlement britannique ?"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "title": "Burnham says he will ‘work closely’ with the king over Lords reform – UK politics live",
-            "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-            "publishedAt": "2026-12-18T10:34:05.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "The Guardian",
-            "title": "UK senate would have 400 members, says PM as he vows to consult King Charles",
-            "link": "https://www.theguardian.com/politics/2026/dec/18/burnham-proposes-400-member-uk-senate-consult-king-charles-lords",
-            "publishedAt": "2026-12-18T08:52:43.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "NPR",
-            "title": "British Prime Minister proposes abolishing the unelected House of Lords",
-            "link": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
-            "publishedAt": "2026-12-18T09:06:24.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "The Washington Post",
-            "title": "U.K.’s Burnham seeks to replace 700-year-old House of Lords with elected senate",
-            "link": "https://www.washingtonpost.com/world/2026/12/17/uks-burnham-seeks-replace-700-year-old-house-lords-with-elected-senate/",
-            "publishedAt": "2026-12-17T17:33:39.000Z",
+            "name": "The Wall Street Journal",
+            "title": "U.S. Sending Marines to Guantanamo Bay as Trump Hangs Military Threat Over Havana",
+            "link": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd?mod=rss_worldnews",
+            "publishedAt": "2026-12-19T01:00:00.000Z",
             "lang": "en",
             "country": "US"
           },
           {
             "name": "Fox News",
-            "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
-            "link": "https://www.foxnews.com/world/uk-prime-minister-proposes-abolishing-centuries-old-chamber-parliament",
-            "publishedAt": "2026-12-17T16:10:37.000Z",
+            "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
+            "link": "https://www.foxnews.com/world/trump-administration-ramps-pressure-cuban-regime-new-round-sanctions",
+            "publishedAt": "2026-12-19T01:41:23.000Z",
             "lang": "en",
             "country": "US"
           },
           {
-            "name": "Al Jazeera",
-            "title": "UK plans to abolish 700-year-old House of Lords: What happens next?",
-            "link": "https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next?traffic_source=rss",
-            "publishedAt": "2026-12-18T10:10:17.000Z",
+            "name": "Fox News",
+            "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
+            "link": "https://www.foxnews.com/world/washington-ramps-high-level-planning-possible-military-operation-cuba-report",
+            "publishedAt": "2026-12-18T02:34:54.000Z",
             "lang": "en",
-            "country": "QA"
+            "country": "US"
           },
           {
-            "name": "The Straits Times",
-            "title": "UK PM Burnham wants consensus on new Senate after rare intervention by King",
-            "link": "https://www.straitstimes.com/world/europe/uk-pm-burnham-wants-consensual-path-to-new-400-member-senate",
-            "publishedAt": "2026-12-18T08:10:37.000Z",
+            "name": "Fox News",
+            "title": "Pentagon poised to send hundreds of US troops to Guantánamo Bay amid rising Cuba pressure",
+            "link": "https://www.foxnews.com/world/pentagon-poised-send-hundreds-us-troops-guantanamo-bay-rising-cuba-pressure",
+            "publishedAt": "2026-12-17T23:43:47.000Z",
             "lang": "en",
-            "country": "SG"
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "‘Something very dramatic and positive will happen in Cuba’: Trump",
+            "link": "https://www.thehindu.com/news/international/something-very-dramatic-and-positive-will-happen-in-cuba-trump/article71834096.ece",
+            "publishedAt": "2026-12-19T05:10:07.000Z",
+            "lang": "en",
+            "country": "IN"
           }
         ],
         "image": {
-          "url": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/437_69_2694_2157/master/2694.jpg?width=140&quality=85&auto=format&fit=max&s=17e287692f952546070f206e7ab99299",
-          "credit": "The Guardian",
-          "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates"
-        },
-        "i18n": {
-          "en": {
-            "title": "Project to abolish the House of Lords in the United Kingdom",
-            "context": "The British Parliament has historically been composed of two chambers: the House of Commons, which is elected, and the House of Lords, whose non-elected members sit for life. Attempts to reform this 700-year-old institution have regularly occurred in the past.",
-            "summary": "British Prime Minister Andy Burnham proposed replacing the House of Lords with a Senate composed of 400 members representing the country's nations and regions. According to government announcements, this new body would retain the expertise of the upper house while stemming from an electoral process. The head of government stated his desire to work in consultation with King Charles III and the political parties. Political opponents describe this project as unfinished, while the scope of the reform sparks fierce debates.",
-            "plain": "IN CLEAR: The British Prime Minister wants to abolish the House of Lords, an old unelected Senate, and replace it with a Senate elected by citizens. This major change is sparking numerous political discussions in the United Kingdom.",
-            "stakes": [
-              "Will the British government manage to build a consensus around this reform?",
-              "How will the transition to the new upper house be organized?",
-              "What will the balance of powers be within the future British Parliament?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Proyecto de supresión de la Cámara de los Lores en el Reino Unido",
-            "context": "El Parlamento británico se compone históricamente de dos cámaras: la Cámara de los Comunes, electa, y la Cámara de los Lores, cuyos miembros no electos ocupan su escaño de por vida. En el pasado se han producido regularmente intentos de reformar esta institución de 700 años de antigüedad.",
-            "summary": "El primer ministro británico, Andy Burnham, propuso sustituir la Cámara de los Lores por un Senado compuesto por 400 miembros representativos de las naciones y regiones del país. Según los anuncios gubernamentales, esta nueva instancia conservaría la experiencia de la cámara alta al tiempo que derivaría de un proceso electoral. El jefe del Gobierno declaró su deseo de trabajar en concertación con el rey Carlos III y los partidos políticos. Los opositores políticos califican este proyecto de inacabado, mientras que el alcance de la reforma suscita vivos debates.",
-            "plain": "EN CLARO: El primer ministro británico quiere suprimir la Cámara de los Lores, antiguo Senado no electo, para sustituirlo por un Senado elegido por los ciudadanos. Este cambio importante suscita numerosas discusiones políticas en el Reino Unido.",
-            "stakes": [
-              "¿Logrará el Gobierno británico reunir un consenso en torno a esta reforma?",
-              "¿Cómo se organizará la transición hacia la nueva cámara alta?",
-              "¿Cuál será el equilibrio de poderes en el seno del futuro Parlamento británico?"
-            ],
-            "chart": null
-          }
+          "url": "https://images.wsj.net/im-40465742",
+          "credit": "The Wall Street Journal",
+          "link": "https://www.wsj.com/politics/national-security/trump-cuba-marines-guantanamo-948ffdcd?mod=rss_worldnews"
         }
       },
       {
-        "id": "s50dc5e0fc3",
-        "topic": "international",
-        "title": "Le Japon révise sa stratégie de défense et ses dépenses militaires",
-        "context": "La constitution japonaise impose traditionnellement des limites strictes à l'usage de la force militaire. Cependant, l'évolution de l'environnement sécuritaire en Asie de l'Est incitait le gouvernement à revoir sa politique.",
-        "summary": "Le gouvernement japonais a validé une révision majeure de sa doctrine de sécurité nationale et annoncé une hausse record de son budget de défense. La Première ministre a justifié ce choix par un sentiment de crise face aux évolutions géopolitiques régionales et a désigné la Chine comme un défi stratégique majeur. Les nouvelles directives prévoient le développement de capacités de frappe préventive. La Corée du Nord a vivement critiqué ces mesures, accusant le Japon de redevenir un État belliqueux.",
-        "plain": "EN CLAIR : Le Japon a décidé d'augmenter fortement son budget militaire et de changer ses règles de défense pour faire face aux tensions dans la région. Ses voisins, dont la Corée du Nord, ont aussitôt dénoncé cette décision.",
+        "id": "sc01f818c0f",
+        "topic": "politique",
+        "title": "Contestation autour de la publication des dossiers Epstein aux États-Unis",
+        "context": "L'affaire Jeffrey Epstein fait l'objet de demandes de transparence administrative et judiciaire de la part du Parlement américain.",
+        "summary": "Le Congrès américain a rejeté le veto posé par le président Donald Trump sur la loi exigeant la publication de documents secrets liés à l'affaire Epstein. Bien que le texte soit officiellement entré en vigueur, l'administration présidentielle envisage d'engager des poursuites judiciaires. Selon plusieurs experts juridiques, cette contestation pourrait retarder l'accès du public aux informations contenues dans ces dossiers.",
+        "plain": "EN CLAIR : Le Parlement américain a annulé l'opposition du président à la diffusion de documents sur l'affaire Epstein. Mais des recours devant les tribunaux risquent de retarder leur publication.",
         "chart": null,
         "stakes": [
-          "Comment la Chine et les pays voisins réagiront-ils sur le plan diplomatique et militaire ?",
-          "Le Japon parviendra-t-il à financer cette hausse inédite des dépenses de défense ?",
-          "Quel sera l'impact de ce changement sur la stabilité sécuritaire en Asie-Pacifique ?"
+          "Les recours en justice permettront-ils d'obtenir un délai dans la diffusion des documents ?",
+          "Comment cette opposition entre le Congrès et la présidence influencera-t-elle les débats politiques futurs ?"
         ],
         "sources": [
           {
-            "name": "The Guardian",
-            "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-            "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
-            "publishedAt": "2026-12-18T10:14:12.000Z",
+            "name": "BBC News",
+            "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+            "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-19T03:33:24.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
-            "name": "The New York Times",
-            "title": "With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion",
-            "link": "https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html",
-            "publishedAt": "2026-12-18T10:35:22.000Z",
+            "name": "The Guardian",
+            "title": "Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – as it happened",
+            "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+            "publishedAt": "2026-12-19T02:55:44.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Deutsche Welle",
+            "title": "What will happen to Epstein files after Congress overrides Trump veto?",
+            "link": "https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-18T19:17:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "The Japan Times",
+            "title": "Trump’s grip on Republicans weakened by Epstein veto",
+            "link": "https://www.japantimes.co.jp/news/2026/12/19/world/politics/trump-republicans-weakened-epstein-veto/",
+            "publishedAt": "2026-12-19T02:38:00.000Z",
+            "lang": "en",
+            "country": "JP"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5dc/live/8234cd50-fb50-11f1-a65a-110f865d5ef2.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+        }
+      },
+      {
+        "id": "s1360364da0",
+        "topic": "international",
+        "title": "Tensions logistiques et attaques contre des infrastructures au Moyen-Orient",
+        "context": "Les attaques menées autour de la péninsule arabique perturbent la circulation maritime ainsi que la distribution d'énergie.",
+        "summary": "Les rebelles houthistes du Yémen ont affirmé avoir visé plusieurs raffineries, centrales électriques et sites gaziers en Arabie saoudite. Parallèlement, l'intensification des tirs visant des navires dans le détroit d'Ormuz perturbe le transport de marchandises. Ces attaques contraignent des centres commerciaux comme Dubaï à recourir à des livraisons par avion ou par camion pour approvisionner leur marché.",
+        "plain": "EN CLAIR : Les attaques visant les voies maritimes et l'énergie au Moyen-Orient ralentissent les transports. Des villes doivent utiliser la route ou les avions pour acheminer leurs produits.",
+        "chart": null,
+        "stakes": [
+          "Ces attaques auront-elles un impact prolongé sur le marché mondial des hydrocarbures ?",
+          "Les circuits de livraison alternatifs réussiront-ils à prévenir les pénuries alimentaires ou matérielles ?"
+        ],
+        "sources": [
+          {
+            "name": "The Washington Post",
+            "title": "With little progress made against U.S. blockade, Iran escalates attacks",
+            "link": "https://www.washingtonpost.com/world/2026/12/19/with-little-progress-made-against-us-blockade-iran-escalates-attacks/",
+            "publishedAt": "2026-12-19T10:00:00.000Z",
             "lang": "en",
             "country": "US"
           },
           {
-            "name": "The Times of India",
-            "title": "N Korea slams Japan's military modernisation, warns of growing regional threat",
-            "link": "https://timesofindia.indiatimes.com/world/rest-of-world/north-korea-slams-japans-military-modernisation-warns-of-growing-regional-threat/articleshow/136846784.cms",
-            "publishedAt": "2026-12-18T09:37:33.000Z",
+            "name": "The Wall Street Journal",
+            "title": "Dubai Is Going to Extremes to Get Christmas Trees and Turkeys in Wartime",
+            "link": "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=rss_worldnews",
+            "publishedAt": "2026-12-18T18:17:00.000Z",
             "lang": "en",
-            "country": "IN"
-          },
-          {
-            "name": "The Japan Times",
-            "title": "Japan approves sweeping overhaul of its security policy",
-            "link": "https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/",
-            "publishedAt": "2026-12-18T08:36:00.000Z",
-            "lang": "en",
-            "country": "JP"
-          },
-          {
-            "name": "South China Morning Post",
-            "title": "North Korea blasts Japan’s ‘conspiratorial way’ to build nuclear submarines",
-            "link": "https://www.scmp.com/news/asia/east-asia/article/3378626/north-korea-blasts-japans-conspiratorial-way-build-nuclear-submarines",
-            "publishedAt": "2026-12-18T10:00:30.000Z",
-            "lang": "en",
-            "country": "HK"
-          }
-        ],
-        "image": {
-          "url": "https://i.guim.co.uk/img/media/e689158a6a7a041a11675180d58a839ca6294f94/86_0_4846_3878/master/4846.jpg?width=140&quality=85&auto=format&fit=max&s=4ff91d1a7eaf4d4564625efae0af70eb",
-          "credit": "The Guardian",
-          "link": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict"
-        },
-        "i18n": {
-          "en": {
-            "title": "Japan revises its defense strategy and military spending",
-            "context": "The Japanese constitution traditionally imposes strict limits on the use of military force. However, the changing security environment in East Asia prompted the government to review its policy.",
-            "summary": "The Japanese government approved a major overhaul of its national security doctrine and announced a record increase in its defense budget. The Prime Minister justified this choice by a sense of crisis in the face of regional geopolitical developments and designated China as a major strategic challenge. The new guidelines provide for the development of preemptive strike capabilities. North Korea sharply criticized these measures, accusing Japan of becoming a bellicose state once again.",
-            "plain": "IN SHORT: Japan has decided to significantly increase its military budget and change its defense rules to cope with tensions in the region. Its neighbors, including North Korea, immediately denounced this decision.",
-            "stakes": [
-              "How will China and neighboring countries react diplomatically and militarily?",
-              "Will Japan manage to finance this unprecedented rise in defense spending?",
-              "What will be the impact of this change on security stability in the Asia-Pacific?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Japón revisa su estrategia de defensa y su gasto militar",
-            "context": "La constitución japonesa impone tradicionalmente límites estrictos al uso de la fuerza militar. Sin embargo, la evolución del entorno de seguridad en el este de Asia incitó al gobierno a revisar su política.",
-            "summary": "El gobierno japonés aprobó una revisión importante de su doctrina de seguridad nacional y anunció un aumento récord en su presupuesto de defensa. La primera ministra justificó esta elección por un sentimiento de crisis ante los acontecimientos geopolíticos regionales y designó a China como un desafío estratégico importante. Las nuevas directrices prevén el desarrollo de capacidades de ataque preventivo. Corea del Norte criticó duramente estas medidas, acusando a Japón de convertirse de nuevo en un Estado belicoso.",
-            "plain": "EN CLARO: Japón ha decidido aumentar considerablemente su presupuesto militar y cambiar sus reglas de defensa para hacer frente a las tensiones en la región. Sus vecinos, incluida Corea del Norte, denunciaron inmediatamente esta decisión.",
-            "stakes": [
-              "¿Cómo reaccionarán China y los países vecinos a nivel diplomático y militar?",
-              "¿Logrará Japón financiar este aumento sin precedentes en el gasto de defensa?",
-              "¿Cuál será el impacto de este cambio en la estabilidad de la seguridad en Asia-Pacífico?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s8b0ee5c0a4",
-        "topic": "societe",
-        "title": "Naufrage d'une embarcation de migrants au large de Lampedusa",
-        "context": "L'île italienne de Lampedusa est l'un des principaux points d'arrivée en Méditerranée pour les embarcations de migrants tentant de rejoindre l'Europe.",
-        "summary": "Une embarcation pneumatique transportant des migrants a percuté des rochers en s'approchant de la côte de Lampedusa. Le naufrage a coûté la vie à au moins 14 personnes, dont plusieurs enfants âgés de 5 à 10 ans selon les autorités et les marins. Les secours ont réussi à secourir plus de 30 survivants, tandis que des recherches en mer se poursuivent pour retrouver d'éventuels disparus. Ce drame survient au moment de la Journée internationale des migrants.",
-        "plain": "EN CLAIR : Un bateau de migrants a percuté des rochers près d'une île italienne, provoquant la mort d'au moins 14 personnes, dont des enfants. Plus de 30 rescapés ont pu être sauvés par les secours.",
-        "chart": null,
-        "stakes": [
-          "Quelles mesures de sécurité maritime seront renforcées sur ces routes migratoires ?",
-          "Comment les autorités italiennes vont-elles gérer l'accueil des survivants ?",
-          "Ce drame relancera-t-il le débat sur la gestion de l'asile au niveau européen ?"
-        ],
-        "sources": [
-          {
-            "name": "Libération",
-            "title": "Italie : au moins 14 personnes tuées dans le naufrage d’une embarcation de migrants au large de Lampedusa",
-            "link": "https://www.liberation.fr/international/europe/italie-au-moins-14-personnes-tuees-dans-le-naufrage-dune-embarcation-de-migrants-au-large-de-lampedusa-20261218_VAUFCBXCIBGAXD7NDKT62IGX34/",
-            "publishedAt": "2026-12-18T10:33:56.000Z",
-            "lang": "fr",
-            "country": "FR"
+            "country": "US"
           },
           {
             "name": "The Hindu",
-            "title": "14 migrants drown in shipwreck off Italy’s Lampedusa, 32 rescued",
-            "link": "https://www.thehindu.com/news/international/14-migrants-drown-in-shipwreck-off-italys-lampedusa-32-rescued/article71830578.ece",
-            "publishedAt": "2026-12-18T09:57:25.000Z",
+            "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia",
+            "link": "https://www.thehindu.com/news/international/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia/article71834119.ece",
+            "publishedAt": "2026-12-19T05:09:37.000Z",
             "lang": "en",
             "country": "IN"
-          },
-          {
-            "name": "The Straits Times",
-            "title": "Ten migrants die as dinghy hits rocks off Italy's Lampedusa",
-            "link": "https://www.straitstimes.com/world/europe/four-dead-32-survivors-from-migrant-shipwreck-off-italys-lampedusa-ansa-says",
-            "publishedAt": "2026-12-18T08:05:13.000Z",
-            "lang": "en",
-            "country": "SG"
-          },
-          {
-            "name": "ANSA",
-            "title": "Gommone con migranti a bordo contro la scogliera a Lampedusa, almeno 14 morti",
-            "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/gommone-con-migranti-a-bordo-contro-la-scogliera-a-lampedusa-almeno-14-morti_96342136-aa0e-4895-a866-eb2905301958.html",
-            "publishedAt": "2026-12-18T10:09:23.000Z",
-            "lang": "it",
-            "country": "IT"
           }
         ],
         "image": {
-          "url": "https://th-i.thgim.com/public/incoming/ofzooe/article71830595.ece/alternates/LANDSCAPE_1200/Europe_Migrants_41926.jpg-db842.jpg",
-          "credit": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/14-migrants-drown-in-shipwreck-off-italys-lampedusa-32-rescued/article71830578.ece"
-        },
-        "i18n": {
-          "en": {
-            "title": "Migrant boat shipwreck off the coast of Lampedusa",
-            "context": "The Italian island of Lampedusa is one of the main arrival points in the Mediterranean for migrant boats trying to reach Europe.",
-            "summary": "A rubber boat carrying migrants struck rocks as it approached the coast of Lampedusa. The shipwreck cost the lives of at least 14 people, including several children aged 5 to 10 according to authorities and sailors. Rescue workers managed to save more than 30 survivors, while searches at sea continue to find any missing persons. This tragedy occurs at the time of International Migrants Day.",
-            "plain": "IN SHORT: A migrant boat hit rocks near an Italian island, causing the deaths of at least 14 people, including children. More than 30 survivors were rescued by emergency teams.",
-            "stakes": [
-              "What maritime security measures will be reinforced on these migration routes?",
-              "How will Italian authorities manage the reception of survivors?",
-              "Will this tragedy revive the debate on the management of asylum at the European level?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Naufragio de una embarcación de migrantes frente a las costas de Lampedusa",
-            "context": "La isla italiana de Lampedusa es uno de los principales puntos de llegada en el Mediterráneo para las embarcaciones de migrantes que intentan llegar a Europa.",
-            "summary": "Una embarcación neumática que transportaba migrantes chocó contra unas rocas al acercarse a la costa de Lampedusa. El naufragio costó la vida a al menos 14 personas, incluidos varios niños de entre 5 y 10 años, según las autoridades y los marineros. Los equipos de rescate lograron salvar a más de 30 supervivientes, mientras continúan las labores de búsqueda en el mar para encontrar a posibles desaparecidos. Esta tragedia ocurre coincidiendo con el Día Internacional del Migrante.",
-            "plain": "EN CLARO: Un barco de migrantes chocó contra unas rocas cerca de una isla italiana, causando la muerte de al menos 14 personas, incluidos niños. Más de 30 supervivientes pudieron ser rescatados por los servicios de emergencia.",
-            "stakes": [
-              "¿Qué medidas de seguridad marítima se reforzarán en estas rutas migratorias?",
-              "¿Cómo gestionarán las autoridades italianas la acogida de los supervivientes?",
-              "¿Reavivará esta tragedia el debate sobre la gestión del asilo a nivel europeo?"
-            ],
-            "chart": null
-          }
+          "url": "https://images.wsj.net/im-95873330",
+          "credit": "The Wall Street Journal",
+          "link": "https://www.wsj.com/world/middle-east/dubai-is-going-to-extremes-to-get-christmas-trees-and-turkeys-in-wartime-a4449568?mod=rss_worldnews"
         }
       }
     ]
   },
-  "storiesAt": "2026-12-18T10:45:56.028Z",
-  "inputHash": "cd751c706c750aaf3e9c2c27e88ad90c7c3858b8",
-  "synthStatus": "absente",
+  "storiesAt": "2026-12-19T10:28:34.099Z",
+  "inputHash": "e72c0c4824967f8a9a73f985f07caf0836e849fc",
+  "synthStatus": "ok",
   "news": {
     "france": [
       {
-        "id": "a33b22881e0",
-        "title": "Amazon liquide ses stocks : la légendaire cocotte en fonte Le Creuset passe à prix fou ce samedi 19 décembre",
-        "link": "https://www.lefigaro.fr/bons-plans/maison/amazon-liquide-ses-stocks-la-legendaire-cocotte-en-fonte-le-creuset-passe-a-prix-fou-ce-samedi-19-decembre-20261218",
-        "summary": "La qualité des cocottes en fonte émaillée Le Creuset n’est plus à démontrer, mais elle se paie assez cher. Amazon permet d’adoucir la note avec cette promo énorme (-43 %), qui touche le format ovale XXL pour 8 personnes.",
-        "image": "https://i.f1g.fr/media/cms/1200x800_crop/2026/12/14/9a5a8f59525787f17d8f262dec8e50916c4a16c8f6d2396e79eb975b6c3a3556.jpg",
-        "publishedAt": "2026-12-18T19:54:00.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "a618a1587fe",
-        "title": "Consommer du sucre a un impact sur la santé mentale : voici pourquoi ces chercheurs appellent à revoir absolument les recommandations",
-        "link": "https://www.ouest-france.fr/leditiondusoir/2026-12-18/consommer-du-sucre-a-un-impact-sur-la-sante-mentale-voici-pourquoi-ces-chercheurs-appellent-a-revoir-absolument-les-recommandations-dfc9ee14-118c-41c2-974d-e9017d0aed6f?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "Le fructose constitue une grande partie des sucres ajoutés que nous consommons quotidiennement. Plusieurs études ont établi un lien entre la malabsorption du fructose, qui touche environ 60 % de la population, et des modifications du microbiote intestinal ainsi qu’une tendance plus marquée à l’anxié",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMGRjYjUyMjI3MGRmMzk4YmMzNmEwZWYwNDMwNTBiOTc?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c0656363e30c78c93ac65a8c1ac0bc9881134d37aaa0f5c1d0a193879e3ea9d0",
-        "publishedAt": "2026-12-18T19:50:05.000Z",
-        "source": "Ouest-France",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "a66741d504f",
-        "title": "EN DIRECT – Budget 2027 : le PLFSS définitivement adopté après le rejet d’une deuxième motion de censure",
-        "link": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-sebastien-lecornu-en-passe-de-faire-passer-son-budget-20261218_IZ6ENIKZR5COLN3EPRVRAA6FRE/",
-        "summary": "Le Premier ministre est soumis aux dernières motions de censure déposées par le PS et LFI après l’utilisation du 49.3, vendredi 18 décembre. Il entend toutefois soumettre le PLF au Conseil constitutionnel sur plusieurs point, notamment la rétroactivité fiscale sur les indemnités de rupture de contra",
-        "image": null,
-        "publishedAt": "2026-12-18T19:49:37.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "a09de5ad422",
-        "title": "«Pourquoi déménager? De toute façon, c’est dangereux partout» : à Kiev et Izyoum, les Ukrainiens pris au piège de l’hiver de la guerre",
-        "link": "https://www.lefigaro.fr/international/pourquoi-demenager-de-toute-facon-c-est-dangereux-partout-a-kiev-et-izyoum-les-ukrainiens-pris-au-piege-de-l-hiver-de-la-guerre-20261218",
-        "summary": "REPORTAGE - Pour la sixième année consécutive, l’Ukraine en guerre entre dans l’hiver. La crainte que celui-ci soit plus éprouvant que les précédents n’a rien d’infondé.",
-        "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/18/036b0018d1fe4bface591d12b96077ab4d3a60279b321029b4284e708c24528a.jpg",
-        "publishedAt": "2026-12-18T19:45:00.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "a2cdeb7f3d4",
-        "title": "Coupe de France. Les premiers qualifiés pour les 16es de finale de la compétition",
-        "link": "https://www.ouest-france.fr/sport/football/coupe-de-france/coupe-de-france-les-premiers-qualifies-pour-les-16es-de-finale-de-la-competition-35f4c054-fb18-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "L’année 2026 de football dans l’Hexagone se termine par les 32es de finale de la Coupe de France, ces vendredi 18, samedi 19 et dimanche 20 décembre. Avec l’entrée des Ligue 1, 64 équipes visent une qualification en 16es de finale.",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYjczYjE2NDExYWMyM2NiMTQ0ZjllMDM4MDg1YWRmYzM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=936010c739e2c88ddef8adb6da9323b0ec9726f6ad002030fe190bf424e30b78",
-        "publishedAt": "2026-12-18T19:41:25.000Z",
-        "source": "Ouest-France",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "afb903bf60a",
-        "title": "Attentat contre la basilique de Nice : Brahim Aouissaoui condamné en appel à la perpétuité réelle",
-        "link": "https://www.liberation.fr/societe/police-justice/attentat-contre-la-basilique-de-nice-en-appel-laccusation-requiert-la-confirmation-de-la-perpetuite-reelle-20261218_AZ2G2MIK6ZDODIYDXOD6KPTT74/",
-        "summary": "La cour d’assises spéciale d’appel de Paris a suivi, ce vendredi 18 décembre, les peines requises par l’avocate générale contre l’accusé, qui avait tué trois personnes à Nice le 29 octobre 2020.",
-        "image": null,
-        "publishedAt": "2026-12-18T19:34:01.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "a77d76b2437",
-        "title": "« Votre objectif n’est pas l’écologie, mais le portefeuille ! » : jusqu’à 225 euros pour quatre heures, la Ville de Paris adopte la hausse des tarifs de stationnement",
-        "link": "https://www.valeursactuelles.com/regions/ile-de-france/paris/na/societe/votre-objectif-nest-pas-lecologie-mais-le-portefeuille-jusqua-225-euros-pour-quatre-heures-la-ville-de-paris-adopte-la-hausse-des-tarifs-de-stationnement",
-        "summary": "Le Conseil de Paris s'est prononcé aujourd'hui en faveur d'une hausse spectaculaire des prix du stationnement dans la capitale pour les non-résidents. Une annonce qui provoque une levée de boucliers. L’article « Votre objectif n&rsquo;est pas l&rsquo;écologie, mais le portefeuille ! » : jusqu&rsquo;",
-        "image": null,
-        "publishedAt": "2026-12-18T19:32:49.000Z",
-        "source": "Valeurs actuelles",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "a02d456b4d7",
-        "title": "Dans le détroit d’Ormuz, au moins 200 attaques contre des navires commerciaux depuis le début de la guerre",
-        "link": "https://www.lemonde.fr/international/article/2026/12/18/dans-le-detroit-d-ormuz-au-moins-200-attaques-contre-des-navires-commerciaux-depuis-le-debut-de-la-guerre_6822884_3210.html",
-        "summary": "Selon les dernières analyses, le nombre de passages par le détroit atteint 58 % du volume qu'il atteignait avant la guerre déclenchée fin février.",
-        "image": "https://img.lemde.fr/2026/12/02/82/0/5500/2750/644/322/60/0/2958fb3_ftp-1-gmtdkcto4wwp-2026-12-02t070925z-1416132405-rc2hzoagnc8r-rtrmadp-3-iran-crisis-oman-hormuz.JPG",
-        "publishedAt": "2026-12-18T19:25:58.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "a5d1202279b",
-        "title": "Présidentielle 2027 : Cazeneuve veut « aider » Glucksmann ; Attal assure que Poutine « souhaite » Le Pen",
-        "link": "https://www.la-croix.com/politique/presidentielle-2027-jour-121-candidats-programmes-propositions-election-aujourdhui-20261218",
-        "summary": "L’ancien premier ministre Bernard Cazeneuve officialise son soutien à Raphaël Glucksmann. Le RN estime qu’une condamnation définitive de Marine Le Pen ne poserait aucun problème éthique pour sa candidate. Suivez l’actualité de la campagne du vendredi 18 décembre.",
-        "image": "https://i.la-croix.com/x/2026/12/18/2617632-l-ancien-premier-ministre-socialiste-bernard-cazen.jpg",
-        "publishedAt": "2026-12-18T19:09:23.000Z",
+        "id": "af5dae6c82a",
+        "title": "L’Irlande affronte son passé de censure, en exhumant des milliers de livres interdits",
+        "link": "https://www.la-croix.com/culture/l-irlande-affronte-son-passe-de-censure-en-exhumant-des-milliers-de-livres-interdits-20261219",
+        "summary": "À partir de janvier 2027, le public pourra consulter des ouvrages jugés « obscènes » ou « indécents » et interdits entre 1929 et 1998, ainsi que les registres des censeurs.",
+        "image": "https://i.la-croix.com/x/2026/12/19/2616757-des-ouvrages-autrefois-interdits-par-le-comite-sur.jpg",
+        "publishedAt": "2026-12-19T10:11:54.000Z",
         "source": "La Croix",
         "lang": "fr",
         "country": "FR",
         "lean": 0.5
       },
       {
-        "id": "a4503600da2",
-        "title": "Le BHV sera liquidé en janvier, près de 660 salariés vont être licenciés",
-        "link": "https://www.lemonde.fr/economie/article/2026/12/18/le-bhv-sera-liquide-en-janvier-pres-de-660-salaries-vont-etre-licencies_6822882_3234.html",
-        "summary": "Le tribunal des activités économiques de Paris, qui tenait vendredi une audience à huis clos, n’a retenu aucune des offres de reprise du grand magasin parisien. La liquidation judiciaire sera officiellement annoncée le 11 janvier 2027, selon l’avocat des salariés.",
-        "image": "https://img.lemde.fr/2026/12/18/1197/0/7490/3745/644/322/60/0/8dd6c8c_upload-1-fk3t02symce9-afp-20251006-77uy8g4-v1-highres-franceeconomy.jpg",
-        "publishedAt": "2026-12-18T18:52:15.000Z",
-        "source": "Le Monde",
+        "id": "aaa031efbec",
+        "title": "Un incendie en cours sur un site industriel de Safran classé Seveso en Alsace, les habitants appelés à se confiner",
+        "link": "https://www.ouest-france.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-de-safran-classe-seveso-en-alsace-b091e23e-fb8f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "La préfecture signale un incendie dans un site industriel de Safran à Molsheim, en Alsace, classé Seveso, ce samedi 19 décembre. Au moins trois blessés légers sont à déplorer, et les personnes à proximité sont appelées à se confiner. D’importants moyens sont mobilisés.",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMGVjMTBlNmM5NzRlNzIyMzJiMzVmZGMzM2JiODMxMGI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d22da06257eb631663a53cd0a10c361017e92d7eb4c927b7f01c4443fe436b1b",
+        "publishedAt": "2026-12-19T10:08:15.000Z",
+        "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
-        "lean": -1
+        "lean": 0
       },
       {
-        "id": "acfc596a599",
-        "title": "Rachat de SFR : les syndicats parviennent à arracher un accord avec Altice et les trois potentiels repreneurs",
-        "link": "https://www.humanite.fr/social-et-economie/accords-dentreprise/rachat-de-sfr-les-syndicats-parviennent-a-arracher-un-accord-avec-altice-et-les-trois-potentiels-repreneurs",
-        "summary": "Après des mois de négociations sur le sort des quelque 8&nbsp;000 salariés de SFR, les syndicats ont signé vendredi deux accords sociaux avec Altice France, maison mère de l’opérateur, et ses trois repreneurs potentiels.",
-        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/SFR-Nego.jpg?w=1200",
-        "publishedAt": "2026-12-18T18:31:04.000Z",
+        "id": "ab045f0ac8f",
+        "title": "EN DIRECT – Mobilisation du 19 décembre : la CGT «n’appelle pas» à rejoindre le rassemblement parisien",
+        "link": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/",
+        "summary": "Syndicats, gilets jaunes et étudiants ont coché ce samedi, premier jour des vacances de Noël, pour relancer la mobilisation sociale. Redoutant un 17 octobre bis, les autorités redoublent de vigilance, interdisant les parcours de manifestation dans les centres-villes.",
+        "image": null,
+        "publishedAt": "2026-12-19T10:05:15.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a719380ad0e",
+        "title": "Top des ventes de livres : «Je suis d’accord avec toutes les pancartes», sous le sapin les cartons",
+        "link": "https://www.liberation.fr/culture/livres/top-des-ventes-de-livres-je-suis-daccord-avec-toutes-les-pancartes-sous-le-sapin-les-cartons-20261219_726LVUXRDJGIDNAQC73EGP2AHM/",
+        "summary": "Derrière le programme de Jean-Luc Mélenchon, toujours premier, un recueil de 130 slogans, témoin de la mobilisation lycéenne et étudiante, atteint la septième place.",
+        "image": null,
+        "publishedAt": "2026-12-19T10:05:00.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "ad3c8c3572c",
+        "title": "RSA, APL… La donation d’un bien immobilier peut-elle se transformer en cadeau empoisonné et faire perdre les aides ? On vous répond",
+        "link": "https://www.ouest-france.fr/economie/succession/rsa-apl-la-donation-dun-bien-immobilier-peut-elle-se-transformer-en-cadeau-empoisonne-et-faire-perdre-les-aides-on-vous-repond-be15c47e-c896-11f1-9522-1f9ae0711c0a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Nombreux sont les Français qui songent à faire une donation de leur vivant à leurs enfants ou petits-enfants, encouragés en cela par la fiscalité et les discours du gouvernement. Mais à vouloir bien faire, ils peuvent aussi mettre en difficulté leurs héritiers les plus fragiles financièrement, en le",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNWI4NjhlNmMzZTk0ZWFmNDA0NGQ2ZjkxZTcwODcyZGE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e7dcbeeb18f48f23a187028b5ce930fb04f110e9b79285a3157f304032bbbba2",
+        "publishedAt": "2026-12-19T10:00:12.000Z",
+        "source": "Ouest-France",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "aaf0038098b",
+        "title": "A Rennes, les bouleversements du monde dans l’oeil du photographe Guillaume Herbaut",
+        "link": "https://www.lexpress.fr/culture/a-rennes-les-bouleversements-du-monde-dans-loeil-du-photographe-guillaume-herbaut-PZMXUSMQCZBMDGJUFPY25WH47Y/",
+        "summary": "",
+        "image": "https://www.lexpress.fr/resizer/v2/RVBSP2FKVZGW3JF6BXIFIDGLU4.jpg?auth=338586d136f4951b35b88645b1b23ba84a08e3bc7fc42219f50713de6c33a21a&smart=true&width=2604&height=1394",
+        "publishedAt": "2026-12-19T10:00:00.000Z",
+        "source": "L'Express",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1
+      },
+      {
+        "id": "a13211db341",
+        "title": "Un militaire américain impliqué dans la capture de Maduro reconnu coupable pour des paris sur sa chute",
+        "link": "https://www.humanite.fr/monde/nicolas-maduro/un-militaire-americain-implique-dans-la-capture-de-maduro-reconnu-coupable-pour-des-paris-sur-sa-chute",
+        "summary": "Un soldat américain a été reconnu coupable de fraude par un tribunal fédéral de Manhattan ce 18 décembre pour avoir parié sur la chute du président vénézuélien Nicolas Maduro alors qu’il faisait partie de l’équipe assignée à sa capture.",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-11.00.20.jpeg?w=1200",
+        "publishedAt": "2026-12-19T10:00:00.000Z",
         "source": "L'Humanité",
         "lang": "fr",
         "country": "FR",
         "lean": -2
       },
       {
-        "id": "aca93d4031e",
-        "title": "À Paris, la place Maurice-Barrès, figure de l'antisémitisme, va prendre le nom du couple Dreyfus",
-        "link": "https://www.franceinfo.fr/culture/a-paris-la-place-maurice-barres-figure-de-l-antisemitisme-va-prendre-le-nom-du-couple-dreyfus_8335548.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Elle \"sera rebaptisée place Alfred-et-Lucie-Dreyfus\", a annoncé le maire Emmanuel Grégoire sur Instagram. Cette décision intervient après le vote du Conseil de Paris, vendredi, favorable à ce changement de nom.",
-        "image": "https://www.franceinfo.fr/pictures/83oO3K8I8VPk4DrHfMs2GfJ5dhY/9x0:1115x622/432x243/filters:format(jpg)/2026/12/18/6b2569342ad2f212582175.jpg",
-        "publishedAt": "2026-12-18T17:11:40.000Z",
+        "id": "abbf78a0553",
+        "title": "Jean-Paul Hévin, le chocolatier qui ne se veut pas se faire croquer",
+        "link": "https://www.valeursactuelles.com/clubvaleurs/economie/jean-paul-hevin-le-chocolatier-qui-ne-se-veut-pas-se-faire-croquer",
+        "summary": "Trente-huit ans après l’ouverture de sa première boutique, à Paris, le pâtissier-confiseur soutient la filière cacao au Cameroun et au Togo pour maintenir la qualité des fèves. Tout en préparant l'après. L’article Jean-Paul Hévin, le chocolatier qui ne se veut pas se faire croquer est apparu en prem",
+        "image": null,
+        "publishedAt": "2026-12-19T10:00:00.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "adc8bdec917",
+        "title": "\"Un gâchis abominable\" : après 170 ans, le BHV se dirige vers une liquidation judiciaire, les salariés désabusés",
+        "link": "https://www.franceinfo.fr/economie/commerce/un-gachis-abominable-apres-170-ans-le-bhv-se-dirige-vers-une-liquidation-judiciaire-les-salaries-desabuses_8336265.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Après une audience à huis clos au tribunal des activités économiques de Paris, la décision a été mise en délibéré au 11 janvier. Les syndicats dénoncent un immense gâchis, alors que 650 salariés s'apprêtent à perdre leur emploi.",
+        "image": "https://www.franceinfo.fr/pictures/owqNclzU8vID7JI0xysihZK07IE/0x52:1024x628/432x243/filters:format(jpg)/2026/12/19/6b263d03955a7009146954.jpg",
+        "publishedAt": "2026-12-19T09:31:07.000Z",
         "source": "franceinfo",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "ae4c9fa2f30",
-        "title": "La bouillabaisse, un plat de poissons incontournable lié à l'histoire de Marseille",
-        "link": "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/la-bouillabaisse-un-plat-de-poissons-incontournable-lie-a-l-histoire-de-marseille_8335455.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "À Marseille (Bouches-du-Rhône), Benjamin Mathieu, champion du monde de bouillabaisse 2026, explique comment réaliser cette soupe de poissons, dont l'origine remonte à l'Antiquité.",
-        "image": "https://www.franceinfo.fr/pictures/rTsfVbKfhM1pwKkOvoraKCKRwAE/0x0:1527x858/432x243/filters:format(jpg)/2026/12/18/6b255fca42909937104230.jpg",
-        "publishedAt": "2026-12-18T16:57:27.000Z",
+        "id": "ac344edc658",
+        "title": "«J’ai l’impression que la montagne m’appartient» : du ski classique aux pratiques nouvelles, amateurs et experts retrouvent la passion",
+        "link": "https://www.lefigaro.fr/voyages/j-ai-l-impression-que-la-montagne-m-appartient-du-ski-classique-aux-pratiques-nouvelles-amateurs-et-experts-retrouvent-la-passion-20261219",
+        "summary": "DÉCRYPTAGE - Le sifflement des carres dans une courbe parfaite, la trace dans la poudreuse vierge, le craquement du bois sous les spatules… Alors que la France reprend la tête des destinations de ski, la glisse plaisir revient en force. Et elle s’adresse à tous les niveaux.",
+        "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/10/940dcea943bfcff175bb41af1413cd672dc8b1d76bb29059467d4ab7722c4ea5.jpg",
+        "publishedAt": "2026-12-19T09:30:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a5baaed04b9",
+        "title": "Un incendie en cours sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, trois personnes légèrement blessées",
+        "link": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Un périmètre de sécurité a été mis en place par la gendarmerie autour du site.",
+        "image": "https://www.franceinfo.fr/pictures/JBfyXVSeSGYUdIreDu6TP2hAc6w/0x0:5392x3033/432x243/filters:format(jpg)/2026/12/19/6b264c59838c5014623229.jpg",
+        "publishedAt": "2026-12-19T09:21:06.000Z",
         "source": "franceinfo",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "af7bb49c222",
-        "title": "Ventes de livres : Sarah Knafo talonnée par Jean-Luc Mélenchon, le surprenant duel de 2026",
-        "link": "https://www.lexpress.fr/culture/livre/ventes-de-livres-sarah-knafo-talonnee-par-jean-luc-melenchon-le-surprenant-duel-de-2026-2CW7ZT32LBEY3DZ5ZRYEZSEN4M/",
-        "summary": "",
-        "image": "https://www.lexpress.fr/resizer/v2/B52SZ5F7LNFP5MEZJ43W22JRDQ.JPG?auth=1aee2497c2a41bcc9115d86349d6b2a8223ca5abcdf33eef432434c19812941c&smart=true&width=3045&height=2030",
-        "publishedAt": "2026-12-18T16:07:57.000Z",
-        "source": "L'Express",
+        "id": "a2a12571eba",
+        "title": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
+        "link": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
+        "summary": "« L’appareil s’est posé normalement à Keflavik à 20 h 11 où les passagers sont actuellement pris en charge », a fait savoir la compagnie aérienne, précisant que les passagers seraient réacheminés à Paris samedi 19 décembre.",
+        "image": "https://img.lemde.fr/2026/12/19/363/0/4032/2016/644/322/60/0/f02507e_upload-1-9hyycvesmg59-afp-20260918-c8p989e-v1-highres-ustraveleconomyaircraft.jpg",
+        "publishedAt": "2026-12-19T09:10:24.000Z",
+        "source": "Le Monde",
         "lang": "fr",
         "country": "FR",
-        "lean": 1
+        "lean": -1
+      },
+      {
+        "id": "a51dfa9aca1",
+        "title": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
+        "link": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
+        "summary": "Juste après avoir trouvé, au terme de six mois de bras de fer, un terrain d’entente avec les syndicats de SFR sur le volet social de la vente de l’opérateur, le trio d’acheteurs, composé de Bouygues, Orange et Free, a signé le contrat définitif d’acquisition du numéro deux français des télécoms.",
+        "image": "https://img.lemde.fr/2026/06/06/236/0/3376/1688/644/322/60/0/948c44c_ftp-1-ctlvdsz3sftz-2026-06-06t225552z-1492747554-rc2dchatext6-rtrmadp-3-france-telcos-m-a.JPG",
+        "publishedAt": "2026-12-19T08:54:10.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a031618563f",
+        "title": "Dioclétien, le dernier grand persécuteur des chrétiens",
+        "link": "https://www.lefigaro.fr/histoire/diocletien-le-dernier-grand-persecuteur-des-chretiens-20261219",
+        "summary": "PORTRAIT - Entré dans l’histoire comme l’oppresseur des chrétiens, Dioclétien fut avant tout un réformateur attaché à préserver l’unité et la stabilité d’un Empire romain en crise.",
+        "image": "https://i.f1g.fr/media/cms/2259x1271_crop/2026/12/08/45ae659295c2f34ea0c871348bc4805d840fc21f83f0f43c3d24870ce98fb19b.jpg",
+        "publishedAt": "2026-12-19T08:30:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
       }
     ],
     "monde": [
       {
-        "id": "a9c6fb3e141",
-        "title": "Luigi Mangione sentencing updates: Brian Thompson’s family gives emotional impact statements - live",
-        "link": "https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates",
-        "summary": "Mangione faces a potential life sentence after he pleaded guilty to federal stalking charges Mangione to be sentenced in Manhattan at the Manhattan courthouse Luigi Mangione is expected to wear normal attire to court rather than jail garb. Continue reading...",
-        "image": "https://i.guim.co.uk/img/media/7df582b882ca12ff992d390e68810bede4b6591f/333_0_3180_2544/master/3180.jpg?width=140&quality=85&auto=format&fit=max&s=6357bd20d7d83992b2f11b4fdc867643",
-        "publishedAt": "2026-12-18T19:47:39.000Z",
+        "id": "a6ddf8ffc8b",
+        "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
+        "link": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
+        "summary": "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus • Can the House of Lords be abolished? Andy Burnham “welcomes” Buckingham Palace’s comments about his plans to abolish the House of Lords, Yvette Cooper has said, adding that th",
+        "image": "https://i.guim.co.uk/img/media/713b0aa5a846c0911557beec18a71b2ab07fb069/209_43_4011_3209/master/4011.jpg?width=140&quality=85&auto=format&fit=max&s=e882dbeb949366bcc3f57e51bed6455e",
+        "publishedAt": "2026-12-19T09:58:56.000Z",
         "source": "The Guardian",
         "lang": "en",
         "country": "GB",
         "lean": -1.5
       },
       {
-        "id": "a41267e9a6c",
-        "title": "Dobrindt will Arbeitsgruppe zu AfD-Verbotsverfahren offenbar nicht einberufen",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/dobrindt-afd-verbotsverfahren-104.html",
-        "summary": "Der Bundesrat fordert die Bundesregierung auf, eine Arbeitsgruppe zum rechtlichen Umgang mit der AfD einzurichten. Innenminister Dobrindt hält diese aber für \"wenig sinnvoll\" - und will der Forderung offenbar nicht nachkommen.",
-        "image": "https://images.tagesschau.de/image/c3907391-f9b2-4709-a2f9-2395d2869aed/AAABooqeG6s/AAABnSSvrFg/16x9-big/dobrindt-600.jpg?width=1920",
-        "publishedAt": "2026-12-18T19:25:47.000Z",
+        "id": "a868e2d71a4",
+        "title": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
+        "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
+        "summary": "Die Autobranche steckt in der Krise. Niedersachsen ist mit dem angeschlagenen VW-Konzern besonders betroffen. Doch für manche Beschäftigte liegt in der Krise auch eine Chance. Von Helmut Eickhoff.",
+        "image": "https://images.tagesschau.de/image/74aadf4e-3b65-40df-b495-d2c6cbc36d0f/AAABomWT1SQ/AAABnSSvrFg/16x9-big/dogan-104.jpg?width=1920",
+        "publishedAt": "2026-12-19T09:53:39.000Z",
         "source": "Tagesschau",
         "lang": "de",
         "country": "DE",
         "lean": 0
       },
       {
-        "id": "a874a58cf88",
-        "title": "What'll happen with Epstein files after Congress overrides Trump veto?",
-        "link": "https://www.dw.com/en/what-ll-happen-with-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-world-4025-rdf",
-        "summary": "In a historic vote, the US Congress overturned the president's veto of the Epstein Files Transparence Act II, which has now gone into effect. What's next?",
-        "image": null,
-        "publishedAt": "2026-12-18T19:17:00.000Z",
-        "source": "Deutsche Welle",
-        "lang": "en",
-        "country": "DE",
-        "lean": 0
-      },
-      {
-        "id": "acdce1ee2cb",
-        "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-        "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
-        "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b91/live/e2ad5c60-fb00-11f1-ab45-c5c33df3b5a5.jpg",
-        "publishedAt": "2026-12-18T19:09:26.000Z",
+        "id": "afe8e7746ef",
+        "title": "Chinese premiere of Dune: Part Three cancelled",
+        "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+        "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
+        "publishedAt": "2026-12-19T08:04:25.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a17e5ba8e30",
+        "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
+        "link": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf",
+        "summary": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.",
+        "image": null,
+        "publishedAt": "2026-12-19T07:24:00.000Z",
+        "source": "Deutsche Welle",
+        "lang": "en",
+        "country": "DE",
         "lean": 0
       },
       {
@@ -1376,11 +1240,23 @@
         "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
         "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-        "publishedAt": "2026-12-18T18:22:59.000Z",
+        "publishedAt": "2026-12-19T05:13:33.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
         "lean": 0
+      },
+      {
+        "id": "ab8a6c918c6",
+        "title": "US soldier who bet over $400k on Maduro's capture found guilty of wire fraud",
+        "link": "https://news.sky.com/story/us-soldier-who-helped-capture-nicolas-maduro-guilty-of-wire-fraud-after-betting-over-400k-on-his-removal-13625528",
+        "summary": "A US soldier who was on the team that captured Nicolas Maduro has been found guilty of wire fraud after betting on the Venezuelan leader's removal on Polymarket.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-gannon-ken-van-dyke_7437053.jpg?20261219015658",
+        "publishedAt": "2026-12-19T01:51:00.000Z",
+        "source": "Sky News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0.5
       },
       {
         "id": "af3a8ef6141",
@@ -1393,18 +1269,6 @@
         "lang": "en",
         "country": "GB",
         "lean": 1.5
-      },
-      {
-        "id": "abe6d53a41c",
-        "title": "German states back motion which could lead to ban of far-right AfD party",
-        "link": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362",
-        "summary": "Germany’s upper house of parliament has backed a non-binding motion which could lead to a ban on the far-right Alternative for Germany (AfD) party.",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-germany-afd_7436663.jpg?20261218155551",
-        "publishedAt": "2026-12-18T15:46:00.000Z",
-        "source": "Sky News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0.5
       },
       {
         "id": "aa7aa415826",
@@ -1497,7 +1361,7 @@
       "name": "BBC News (GB)",
       "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
       "ok": true,
-      "count": 8
+      "count": 4
     },
     {
       "name": "The Guardian (GB)",
@@ -1509,19 +1373,19 @@
       "name": "The Guardian (GB)",
       "url": "https://www.theguardian.com/world/france/rss",
       "ok": true,
-      "count": 4
+      "count": 1
     },
     {
       "name": "The Telegraph (GB)",
       "url": "https://www.telegraph.co.uk/rss.xml",
       "ok": true,
-      "count": 8
+      "count": 4
     },
     {
       "name": "Sky News (GB)",
       "url": "https://feeds.skynews.com/feeds/rss/world.xml",
       "ok": true,
-      "count": 7
+      "count": 4
     },
     {
       "name": "Deutsche Welle (DE)",
@@ -1538,14 +1402,14 @@
     {
       "name": "Der Spiegel (DE)",
       "url": "https://www.spiegel.de/international/index.rss",
-      "ok": true,
-      "count": 1
+      "ok": false,
+      "count": 0
     },
     {
       "name": "NPR (US)",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 8
+      "count": 5
     },
     {
       "name": "The New York Times (US)",
@@ -1557,7 +1421,7 @@
       "name": "The Washington Post (US)",
       "url": "https://feeds.washingtonpost.com/rss/world",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "name": "The Wall Street Journal (US)",
@@ -1598,8 +1462,8 @@
     {
       "name": "Daily Sabah (TR)",
       "url": "https://www.dailysabah.com/rssFeed/10",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 3
     },
     {
       "name": "The Times of India (IN)",
