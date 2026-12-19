@@ -1,132 +1,130 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-19",
-  "generatedAt": "2026-12-19T10:28:34.100Z",
+  "generatedAt": "2026-12-19T15:23:28.318Z",
   "status": "partielle",
   "stories": {
     "france": [
       {
-        "id": "s8d61f5cfb6",
+        "id": "s2f13e2dd69",
         "topic": "societe",
-        "title": "Mobilisation du 19 décembre : vaste dispositif de sécurité en France",
-        "context": "La France connaît une série de contestations sociales portées notamment par des mouvements lycéens contre la hausse du coût de la vie. Le 19 décembre marque une nouvelle journée de rassemblements et le début des vacances scolaires.",
-        "summary": "Un dispositif massif de 70 000 policiers et gendarmes est déployé à travers la France pour encadrer cette journée de mobilisation qualifiée de haut risque par le gouvernement. Les autorités cherchent à éviter de nouveaux affrontements et dégradations observés lors de manifestations précédentes. La CGT a indiqué qu'elle n'appelait pas à rejoindre le rassemblement dans la capitale. De leur côté, les commerçants expriment des inquiétudes pour leur activité économique lors de ce dernier week-end avant Noël. Des spécialistes du maintien de l'ordre soulignent un durcissement des méthodes d'encadrement des défilés.",
-        "plain": "EN CLAIR : Des manifestations contre la vie chère ont lieu dans toute la France en ce premier jour de vacances. Pour éviter des violences, le gouvernement a mobilisé des dizaines de milliers de forces de l'ordre. La situation inquiète particulièrement les commerçants pendant cette période d'achats de fêtes.",
+        "title": "Journée de mobilisation contre la vie chère et fort dispositif policier",
+        "context": "Après une vague de contestations à l'automne et des heurts en octobre, de nouvelles manifestations ont été appelées le samedi 19 décembre. Dans plusieurs villes de France, les autorités ont pris des arrêtés d'interdiction de manifester en centre-ville.",
+        "summary": "Des rassemblements se sont tenus dans plusieurs villes françaises contre la vie chère, encadrés par 70 000 policiers et gendarmes mobilisés selon le ministère de l'Intérieur. À Paris, Marseille, Toulouse et Bordeaux, les forces de l'ordre sont intervenues pour disperser des cortèges sauvages à l'aide de gaz lacrymogènes et de charges. Les autorités font état de 3 600 manifestants au niveau national et de nombreuses interpellations, notamment à Paris place de la République. Certains médias et manifestants dénoncent la brutalité des interventions policières, tandis que le gouvernement met en avant la nécessité de préserver l'ordre public et les commerces.",
+        "plain": "EN CLAIR : Des manifestations contre la hausse des prix ont eu lieu dans plusieurs grandes villes. Pour éviter des débordements, les préfectures avaient interdit l'accès aux centres-villes et déployé un très important dispositif de sécurité.",
         "chart": null,
         "stakes": [
-          "Comment le gouvernement gérera-t-il la pression sociale sans raviver les tensions ?",
-          "Quel sera l'impact financier de cette mobilisation sur les commerces de centre-ville ?",
-          "Le mouvement de contestation peut-il se maintenir durant les vacances de fin d'année ?"
+          "Quelle réponse politique apporter aux revendications sur le pouvoir d'achat ?",
+          "Comment concilier le droit de manifester et le maintien de l'ordre public ?",
+          "Quel impact ces mouvements auront-ils sur le climat social ?"
         ],
         "sources": [
           {
-            "name": "franceinfo",
-            "title": "Mobilisation du 19 décembre : comment les autorités comptent-elles sécuriser les centres-villes, les centres commerciaux et les gares ?",
-            "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-comment-les-autorites-comptent-elles-securiser-les-centres-villes-les-centres-commerciaux-et-les-gares_8334807.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-19T06:00:48.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
             "name": "Le Monde",
-            "title": "Manifestations du 19 décembre : à quoi s’attendre pour cette nouvelle journée de mobilisation ?",
-            "link": "https://www.lemonde.fr/politique/article/2026/12/19/manifestations-du-19-decembre-a-quoi-s-attendre-pour-cette-nouvelle-journee-de-mobilisation_6823390_823448.html",
-            "publishedAt": "2026-12-19T07:04:53.000Z",
+            "title": "EN DIRECT, mobilisations du 19 décembre : à Paris, des centaines de manifestants dispersés à Montmartre et de nombreuses interpellations place de la République",
+            "link": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-suivez-cette-journee-de-manifestations-classee-a-haut-risque-par-les-autorites-70-000-policiers-et-gendarmes-mobilises-dans-tout-le-pays_6823412_823448.html",
+            "publishedAt": "2026-12-19T11:12:49.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "Libération",
-            "title": "EN DIRECT – Mobilisation du 19 décembre : la CGT «n’appelle pas» à rejoindre le rassemblement parisien",
+            "title": "EN DIRECT – Mobilisation du 19 décembre : des tensions avec la police dans les centres-villes de Toulouse, Bordeaux et Marseille, arrosés de gaz lacrymogènes",
             "link": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/",
-            "publishedAt": "2026-12-19T10:05:15.000Z",
+            "publishedAt": "2026-12-19T15:00:11.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "La Croix",
-            "title": "Mobilisation du 19 décembre : le dilemme des commerçants avant « la journée la plus importante de l’année »",
-            "link": "https://www.la-croix.com/economie/la-journee-la-plus-importante-de-l-annee-avant-la-mobilisation-du-19-decembre-le-dilemme-des-commercants-20261218",
-            "publishedAt": "2026-12-19T07:45:14.000Z",
+            "title": "EN DIRECT. Mobilisation du 19 décembre : 3 600 manifestants en France, selon le ministère de l’Intérieur, 70 000 policiers mobilisés",
+            "link": "https://www.la-croix.com/societe/en-direct-mobilisation-du-19-decembre-70-000-policiers-mobilises-la-cgt-n-appelle-pas-a-rejoindre-le-rassemblement-a-paris-20261219",
+            "publishedAt": "2026-12-19T12:07:54.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "France 24",
-            "title": "Manifestations en direct : dispositif de sécurité renforcé face à la crainte d'un nouveau 17 octobre",
-            "link": "https://www.france24.com/fr/france/20261219-manifestations-en-direct-important-dispositif-de-s%C3%A9curit%C3%A9-face-%C3%A0-la-crainte-d-un-nouveau-17-octobre",
-            "publishedAt": "2026-12-19T06:57:53.000Z",
+            "name": "L'Humanité",
+            "title": "La police charge un cortège sauvage sur la place de la République, à Paris",
+            "link": "https://www.humanite.fr/-/-/la-police-charge-un-cortege-sauvage-sur-la-place-de-la-republique-a-paris",
+            "publishedAt": "2026-12-19T15:01:21.000Z",
             "lang": "fr",
             "country": "FR"
+          },
+          {
+            "name": "The New York Times",
+            "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
+            "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+            "publishedAt": "2026-12-19T14:13:35.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "France deploys police nationwide ahead of cost-of-living protests",
+            "link": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss",
+            "publishedAt": "2026-12-19T13:26:57.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "The Hindu",
+            "title": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping",
+            "link": "https://www.thehindu.com/news/international/french-cities-ramp-updefences-on-concern-new-unrest-could-disrupt-christmas-shopping/article71835267.ece",
+            "publishedAt": "2026-12-19T13:33:00.000Z",
+            "lang": "en",
+            "country": "IN"
           },
           {
             "name": "RFI",
-            "title": "EN DIRECT - Mobilisation du 19 décembre: les rassemblements interdits dans plusieurs centres-villes pour une journée à «haut risque»",
+            "title": "EN DIRECT - Mobilisation du 19 décembre: un début de mobilisation timide face à un dispositif policier de grande ampleur",
             "link": "https://www.rfi.fr/fr/france/20261219-ri",
             "publishedAt": "2026-12-19T09:46:04.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "RFI",
-            "title": "Mobilisation du 19 décembre: «La doctrine du maintien de l'ordre s'est durcie», selon l'historien Sylvain Boulouque",
-            "link": "https://www.rfi.fr/fr/podcasts/le-grand-invit%C3%A9-international/20261219-mobilisation-du-19-d%C3%A9cembre-la-doctrine-du-maintien-de-l-ordre-s-est-durcie",
-            "publishedAt": "2026-12-19T07:58:54.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/rtGylVkCM-01SvIXwlrX7p-jzyg/0x106:1024x682/432x243/filters:format(jpg)/2026/12/18/6b2504dad82a0408868590.jpg",
-          "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-comment-les-autorites-comptent-elles-securiser-les-centres-villes-les-centres-commerciaux-et-les-gares_8334807.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "December 19 Mobilization: Major Security Operation in France",
-            "context": "France is experiencing a series of social protests led notably by high school student movements against the rising cost of living. December 19 marks a new day of demonstrations and the start of the school holidays.",
-            "summary": "A massive force of 70,000 police officers and gendarmes has been deployed across France to police this day of protests, deemed high-risk by the government. Authorities are seeking to prevent further clashes and property damage seen in previous demonstrations. The CGT union indicated that it was not calling to join the rally in the capital. Meanwhile, retailers are expressing concerns for their economic activity during this final weekend before Christmas. Law enforcement specialists point to a hardening of crowd-control methods during marches.",
-            "plain": "IN BRIEF: Protests against the high cost of living are taking place across France on this first day of the holidays. To prevent violence, the government has mobilized tens of thousands of security forces. The situation is particularly worrying for shopkeepers during this festive shopping period.",
-            "stakes": [
-              "How will the government manage social pressure without reigniting tensions?",
-              "What will be the financial impact of this mobilization on city-center businesses?",
-              "Can the protest movement sustain itself during the year-end holidays?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Movilización del 19 de diciembre: amplio dispositivo de seguridad en Francia",
-            "context": "Francia atraviesa una serie de protestas sociales impulsadas en particular por movimientos de estudiantes de secundaria contra el aumento del costo de vida. El 19 de diciembre marca una nueva jornada de concentraciones y el inicio de las vacaciones escolares.",
-            "summary": "Un dispositivo masivo de 70.000 policías y gendarmes se ha desplegado en toda Francia para supervisar esta jornada de movilización calificada de alto riesgo por el gobierno. Las autoridades buscan evitar nuevos enfrentamientos y destrozos observados en manifestaciones anteriores. La CGT indicó que no llamaba a sumarse a la concentración en la capital. Por su parte, los comerciantes expresan preocupación por su actividad económica en este último fin de semana antes de Navidad. Especialistas en orden público señalan un endurecimiento de los métodos de control de las marchas.",
-            "plain": "EN RESUMEN: Manifestaciones contra la carestía de la vida tienen lugar en toda Francia en este primer día de vacaciones. Para evitar episodios de violencia, el gobierno ha movilizado a decenas de miles de agentes de las fuerzas del orden. La situación preocupa especialmente a los comerciantes en este periodo de compras navideñas.",
-            "stakes": [
-              "¿Cómo gestionará el gobierno la presión social sin reavivar las tensiones?",
-              "¿Cuál será el impacto financiero de esta movilización en los comercios del centro urbano?",
-              "¿Puede mantenerse el movimiento de protesta durante las vacaciones de fin de año?"
-            ],
-            "chart": null
-          }
+          "url": "https://img.lemde.fr/2026/12/19/319/0/3388/1694/644/322/60/0/a175d68_ftp-1-bjrsycgt5eiv-2026-12-19t133651z-2029919086-rc21bpapyl34-rtrmadp-3-france-protest.JPG",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-suivez-cette-journee-de-manifestations-classee-a-haut-risque-par-les-autorites-70-000-policiers-et-gendarmes-mobilises-dans-tout-le-pays_6823412_823448.html"
         }
       },
       {
-        "id": "sf3bdfa281e",
-        "topic": "politique",
-        "title": "Adoption définitive du budget 2027 par le Parlement français",
-        "context": "Face à une crise fiscale et une importante dette publique, le gouvernement de Sébastien Lecornu devait faire valider son projet de budget avant le terme de l'année. La représentation nationale demeurait divisée sur les orientations budgétaires proposées.",
-        "summary": "Le Premier ministre Sébastien Lecornu a surmonté plusieurs motions de censure déposées contre son gouvernement pour faire adopter définitivement les budgets de l'État et de la Sécurité sociale. Cette étape a été franchie grâce à la décision des députés du Rassemblement national de ne pas voter les textes de censure. Le projet adopté intègre environ 47 milliards d'euros combinant baisses de dépenses et augmentations d'impôts. Bien que cette validation permette d'éviter une crise financière immédiate, la trajectoire budgétaire demeure un sujet de débat.",
-        "plain": "EN CLAIR : Le gouvernement a réussi à faire adopter le budget 2027 au Parlement juste avant les fêtes. Il a évité d'être renversé grâce à l'abstention des députés du Rassemblement national. La loi prévoit des coupes dans les dépenses et des hausses d'impôts.",
+        "id": "s202ad03dc0",
+        "topic": "economie",
+        "title": "Adoption définitive du budget 2027 après le rejet de motions de censure",
+        "context": "Le projet de loi de finances et le budget de la sécurité sociale pour 2027 ont fait l'objet d'un long parcours parlementaire. Le gouvernement a engagé sa responsabilité pour faire valider ces textes sans vote final direct.",
+        "summary": "L'Assemblée nationale a définitivement adopté les budgets de l'État et de la sécurité sociale pour 2027 suite au rejet de quatre motions de censure. L'exécutif indique que ces textes prévoient 47 milliards d'euros d'économies et d'augmentations d'impôts afin de redresser les finances publiques. Le ministre de l'Économie a déclaré que cette adoption avait permis de rassurer les marchés financiers. Toutefois, les représentants des secteurs économiques touchés par les baisses de dépenses publiques expriment des inquiétudes quant aux conséquences de ces arbitrages budgétaires.",
+        "plain": "EN CLAIR : Le gouvernement a réussi à faire valider le budget de la France pour l'année 2027 malgré l'opposition des députés. Ce plan prévoit plusieurs milliards d'euros de coupes budgétaires et de nouvelles taxes.",
         "chart": null,
         "stakes": [
-          "Les réductions de dépenses prévues suffiront-elles à assainir les finances publiques ?",
-          "Jusqu'à quand la majorité relative s'assurera-t-elle de la neutralité de l'opposition ?",
-          "L'adoption du texte évitera-t-elle de nouvelles tensions financières sur les marchés ?"
+          "Le gouvernement parviendra-t-il à réduire durablement le déficit public ?",
+          "Quelles seront les répercussions des économies sur les services publics et les entreprises ?",
+          "L'exécutif parviendra-t-il à maintenir sa stabilité politique ?"
         ],
         "sources": [
+          {
+            "name": "La Croix",
+            "title": "Budget 2027 : derrière le satisfecit gouvernemental, l’inquiétude des secteurs touchés par les baisses de dépenses",
+            "link": "https://www.la-croix.com/economie/budget-2027-derriere-le-satisfecit-gouvernemental-l-inquietude-des-secteurs-touches-par-les-baisses-de-depenses-20261219",
+            "publishedAt": "2026-12-19T12:26:33.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Express",
+            "title": "Le budget 2027 définitivement adopté après quatre motions de censure rejetées",
+            "link": "https://www.lexpress.fr/economie/politique-economique/le-budget-2027-definitivement-adopte-apres-quatre-motions-de-censure-rejetees-GYEGO6BQK5ALDDSTY65KG64VQE/",
+            "publishedAt": "2026-12-19T13:37:40.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
           {
             "name": "The New York Times",
             "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
             "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-            "publishedAt": "2026-12-19T05:01:06.000Z",
+            "publishedAt": "2026-12-19T14:13:35.000Z",
             "lang": "en",
             "country": "US"
           },
@@ -145,133 +143,97 @@
             "publishedAt": "2026-12-18T20:29:27.000Z",
             "lang": "en",
             "country": "BE"
-          },
-          {
-            "name": "Euronews",
-            "title": "La France a un budget pour 2027 : le pari gagné de Sébastien Lecornu",
-            "link": "https://fr.euronews.com/2026/12/19/la-france-a-un-budget-pour-2027-le-pari-gagne-de-sebastien-lecornu",
-            "publishedAt": "2026-12-19T08:34:14.000Z",
-            "lang": "fr",
-            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://static01.nyt.com/images/2026/12/19/multimedia/19int-france-budget-01-vlbz/19int-france-budget-01-vlbz-mediumSquareAt3X.jpg",
-          "credit": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Definitive Adoption of the 2027 Budget by the French Parliament",
-            "context": "Faced with a fiscal crisis and a significant public debt, Sébastien Lecornu's government had to secure approval of its draft budget before the end of the year. The National Assembly remained divided over the proposed fiscal directions.",
-            "summary": "Prime Minister Sébastien Lecornu overcame several motions of no confidence filed against his government to secure the definitive adoption of the State and Social Security budgets. This milestone was achieved thanks to the decision of the Rassemblement National lawmakers not to vote in favor of the censure motions. The adopted plan includes approximately 47 billion euros combining spending cuts and tax increases. Although this approval averts an immediate financial crisis, the fiscal trajectory remains a matter of debate.",
-            "plain": "IN BRIEF: The government succeeded in getting the 2027 budget passed in Parliament just before the holidays. It avoided being toppled thanks to the abstention of Rassemblement National lawmakers. The law includes spending cuts and tax hikes.",
-            "stakes": [
-              "Will the planned spending cuts be sufficient to restore public finances?",
-              "How long will the relative majority ensure the opposition's neutrality?",
-              "Will the passage of the legislation avert further financial tensions in the markets?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Aprobación definitiva del presupuesto de 2027 por el Parlamento francés",
-            "context": "Frente a una crisis fiscal y una elevada deuda pública, el gobierno de Sébastien Lecornu debía lograr la aprobación de su proyecto presupuestario antes de fin de año. La representación nacional continuaba dividida sobre las directrices presupuestarias propuestas.",
-            "summary": "El primer ministro Sébastien Lecornu superó varias mociones de censura presentadas contra su gobierno para lograr la aprobación definitiva de los presupuestos del Estado y de la Seguridad Social. Este paso se alcanzó gracias a la decisión de los diputados de Rassemblement National de no votar las mociones de censura. El plan aprobado contempla cerca de 47.000 millones de euros que combinan recortes de gasto y subidas de impuestos. Aunque esta ratificación permite evitar una crisis financiera inmediata, la trayectoria presupuestaria sigue siendo objeto de debate.",
-            "plain": "EN RESUMEN: El gobierno logró que el Parlamento aprobara el presupuesto de 2027 justo antes de las fiestas. Evitó ser derrocado gracias a la abstención de los diputados de Rassemblement National. La ley contempla recortes de gasto y subidas de impuestos.",
-            "stakes": [
-              "¿Serán suficientes los recortes de gasto previstos para sanear las finanzas públicas?",
-              "¿Hasta cuándo podrá la mayoría relativa asegurarse la neutralidad de la oposición?",
-              "¿Evitará la aprobación del texto nuevas tensiones financieras en los mercados?"
-            ],
-            "chart": null
-          }
+          "url": "https://i.la-croix.com/x/2026/12/19/2618377-le-president-des-chambres-de-commerce-et-d-industr.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/economie/budget-2027-derriere-le-satisfecit-gouvernemental-l-inquietude-des-secteurs-touches-par-les-baisses-de-depenses-20261219"
         }
       },
       {
-        "id": "s5baaed04b9",
-        "topic": "societe",
-        "title": "Un incendie se déclare sur un site Seveso en Alsace",
-        "context": "Les sites industriels classés Seveso sont soumis à des protocoles de sécurité très stricts en raison des risques liés au stockage de produits dangereux. L'usine concernée appartient au groupe aéronautique Safran.",
-        "summary": "Un sinistre s'est déclaré sur un site industriel du groupe Safran situé à Molsheim, dans le Bas-Rhin. L'installation étant répertoriée Seveso seuil haut, les autorités préfectorales ont rapidement déployé un périmètre de sécurité autour de la zone. Les habitants vivant à proximité ont été invités à se confiner à leur domicile par précaution. Les secours et les forces de l'ordre se sont rendus sur place pour circonscrire le feu. Au moins trois personnes ont été légèrement blessées selon un bilan provisoire.",
-        "plain": "EN CLAIR : Un incendie a touché une usine Safran en Alsace, un site classé dangereux pour l'environnement. La préfecture a demandé aux riverains de se confiner par précaution. On dénombre au moins trois blessés légers.",
+        "id": "sfce1af1f62",
+        "topic": "environnement",
+        "title": "Incendie maîtrisé sur un site industriel classé Seveso à Molsheim",
+        "context": "Le site de l'équipementier aéronautique Safran à Molsheim, dans le Bas-Rhin, est classé Seveso seuil haut en raison de la nature des produits qui y sont stockés. Ces installations font l'objet d'une surveillance particulière et de règles de sécurité renforcées.",
+        "summary": "Un incendie s'est déclaré samedi 19 décembre au matin dans un bâtiment de stockage du groupe Safran à Molsheim. L'intervention de 71 pompiers et 35 engins a permis de maîtriser rapidement les flammes. Les autorités dénombrent cinq blessés légers parmi le personnel et les intervenants. La préfecture du Bas-Rhin a indiqué que les analyses menées sur place ne révélaient aucun risque de toxicité dans les fumées et a levé le confinement de la population.",
+        "plain": "EN CLAIR : Un feu a touché une usine d'équipements aéronautiques en Alsace samedi matin. L'incendie a été rapidement maîtrisé par les pompiers sans provoquer de pollution toxique pour la population locale.",
         "chart": null,
         "stakes": [
-          "Quelles sont les causes de ce départ de feu dans un site à haut risque ?",
-          "Quel sera l'impact environnemental autour de la zone industrielle ?",
-          "L'activité de l'usine sera-t-elle interrompue durablement ?"
+          "Comment évaluer les dégâts matériels et l'impact sur la production du site ?",
+          "Quelles sont les causes à l'origine du départ de feu dans ce bâtiment ?",
+          "Les dispositifs de sécurité industrielle ont-ils fonctionné de manière optimale ?"
         ],
         "sources": [
           {
             "name": "franceinfo",
-            "title": "Un incendie en cours sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, trois personnes légèrement blessées",
+            "title": "Un incendie sur un site industriel classé Seveso dans le Bas-Rhin fait quatre blessés",
+            "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/un-incendie-sur-un-site-industriel-classe-seveso-dans-le-bas-rhin-fait-quatre-blesses_8336487.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-19T12:29:50.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "franceinfo",
+            "title": "Un incendie sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, cinq personnes légèrement blessées",
             "link": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-19T09:21:06.000Z",
+            "publishedAt": "2026-12-19T11:52:12.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde",
+            "title": "Ce que l’on sait de l’incendie qui a touché le site industriel de Safran classé Seveso à Molsheim",
+            "link": "https://www.lemonde.fr/societe/article/2026/12/19/un-incendie-en-cours-sur-le-site-industriel-de-safran-classe-seveso-a-molsheim-trois-blesses-legers-selon-la-prefecture_6823408_3224.html",
+            "publishedAt": "2026-12-19T10:31:38.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "Libération",
-            "title": "Alsace : un impressionnant incendie en cours à Molsheim sur un site industriel de Safran, classé Seveso seuil haut",
+            "title": "Alsace : l’impressionnant incendie à Molsheim sur un site industriel de Safran classé Seveso est maîtrisé",
             "link": "https://www.liberation.fr/environnement/pollution/alsace-un-impressionnant-incendie-en-cours-sur-un-site-industriel-de-safran-classe-seveso-seuil-haut-20261219_BSCAHW7TQFCFRHSCNR2F6TVCBQ/",
-            "publishedAt": "2026-12-19T10:01:00.000Z",
+            "publishedAt": "2026-12-19T13:58:34.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "Ouest-France",
-            "title": "Un incendie en cours sur un site industriel de Safran classé Seveso en Alsace, les habitants appelés à se confiner",
-            "link": "https://www.ouest-france.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-de-safran-classe-seveso-en-alsace-b091e23e-fb8f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-19T10:08:15.000Z",
+            "name": "La Croix",
+            "title": "Alsace : incendie maîtrisé sur un site industriel de Safran",
+            "link": "https://www.la-croix.com/societe/alsace-un-incendie-en-cours-sur-un-site-industriel-de-safran-les-riverains-appeles-a-se-confiner-20261219",
+            "publishedAt": "2026-12-19T10:27:38.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/JBfyXVSeSGYUdIreDu6TP2hAc6w/0x0:5392x3033/432x243/filters:format(jpg)/2026/12/19/6b264c59838c5014623229.jpg",
+          "url": "https://www.franceinfo.fr/pictures/YbPTAER3sI_Ranygqj-Zi_xvgT0/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b2677d209dfd451219579.jpg",
           "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "Fire Breaks Out at a Seveso Site in Alsace",
-            "context": "Industrial sites classified as Seveso are subject to very strict safety protocols due to the risks associated with storing hazardous materials. The plant in question belongs to the aerospace group Safran.",
-            "summary": "A fire broke out at an industrial site of the Safran group located in Molsheim, in the Bas-Rhin department. Since the facility is classified as an upper-tier Seveso site, prefectural authorities quickly set up a security perimeter around the area. Nearby residents were instructed to shelter in place as a precaution. Emergency services and law enforcement arrived on-site to contain the blaze. According to a provisional toll, at least three people were slightly injured.",
-            "plain": "IN BRIEF: A fire has affected a Safran plant in Alsace, a site classified as hazardous to the environment. The prefecture requested that local residents shelter in place as a precaution. At least three people sustained minor injuries.",
-            "stakes": [
-              "What caused the fire to start in a high-risk facility?",
-              "What will be the environmental impact around the industrial zone?",
-              "Will the plant's operations be halted for an extended period?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Se declara un incendio en un complejo Seveso en Alsacia",
-            "context": "Los complejos industriales clasificados como Seveso están sujetos a protocolos de seguridad muy estrictos debido a los riesgos vinculados al almacenamiento de sustancias peligrosas. La fábrica afectada pertenece al grupo aeroespacial Safran.",
-            "summary": "Un incendio se declaró en una planta industrial del grupo Safran ubicada en Molsheim, en el departamento de Bajo Rin. Al tratarse de una instalación clasificada como Seveso de nivel alto, las autoridades de la prefectura establecieron rápidamente un perímetro de seguridad alrededor de la zona. Se instó a los residentes cercanos a permanecer confinados en sus domicilios por precaución. Los equipos de rescate y las fuerzas del orden acudieron al lugar para contener el fuego. Según un balance provisional, al menos tres personas sufrieron heridas leves.",
-            "plain": "EN RESUMEN: Un incendio afectó a una fábrica de Safran en Alsacia, un complejo clasificado como peligroso para el medio ambiente. La prefectura pidió a los vecinos confinarse por precaución. Se registran al menos tres heridos leves.",
-            "stakes": [
-              "¿Cuáles fueron las causas del inicio del fuego en una instalación de alto riesgo?",
-              "¿Cuál será el impacto medioambiental alrededor de la zona industrial?",
-              "¿Se verá interrumpida de forma prolongada la actividad de la fábrica?"
-            ],
-            "chart": null
-          }
+          "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/un-incendie-sur-un-site-industriel-classe-seveso-dans-le-bas-rhin-fait-quatre-blesses_8336487.html#xtor=RSS-3-%5Bfrance%5D"
         }
       },
       {
-        "id": "sdc8bdec917",
+        "id": "sd49218013d",
         "topic": "economie",
-        "title": "Le grand magasin BHV menacé de liquidation judiciaire à Paris",
-        "context": "Le Bazar de l'Hôtel de Ville est une enseigne commerciale historique installée à Paris depuis 170 ans. L'entreprise connaît de graves difficultés financières mettant en péril son activité.",
-        "summary": "À la suite d'une audience à huis clos, le tribunal des activités économiques de Paris n'a retenu aucune proposition de reprise pour le grand magasin. L'instance judiciaire a mis sa décision en délibéré au 11 janvier 2027 pour prononcer l'éventuelle liquidation judiciaire. Les organisations syndicales dénoncent la perte d'un patrimoine commercial et s'inquiètent des conséquences sociales. Ce projet de fermeture menace directement l'emploi de 650 salariés.",
-        "plain": "EN CLAIR : Faute de repreneur, le grand magasin parisien BHV se dirige vers une fermeture définitive. Le tribunal rendra sa décision le 11 janvier 2027. Cette liquidation menace 650 emplois.",
+        "title": "Le grand magasin parisien BHV menacé de liquidation judiciaire",
+        "context": "Institution du commerce parisien créée il y a 170 ans, le Bazar de l'Hôtel de Ville (BHV) traverse de graves difficultés financières depuis plusieurs mois. Une procédure d'examen de sa situation financière est en cours devant la justice commerciale.",
+        "summary": "La direction du BHV a annoncé la mise en liquidation judiciaire de l'enseigne emblématique, faute d'avoir trouvé un repreneur. Cette décision place environ 650 salariés sous la menace directe d'une perte d'emploi. Les représentants syndicaux dénoncent un gâchis social et économique pour ce grand magasin historique. Le tribunal des activités économiques de Paris a examiné le dossier à huis clos et a mis sa décision formelle en délibéré au 11 janvier.",
+        "plain": "EN CLAIR : Faute de repreneur financier, le grand magasin parisien BHV se dirige vers une fermeture définitive. Près de 650 employés risquent d'être licenciés dans les prochaines semaines.",
         "chart": null,
         "stakes": [
-          "Quel dispositif de reclassement sera proposé aux 650 salariés concernés ?",
-          "Quel sera l'impact économique sur le quartier entourant le magasin à Paris ?",
-          "Comment le secteur des grands magasins fait-il face aux mutations du commerce ?"
+          "Quel avenir et quelles mesures d'accompagnement seront proposés aux 650 salariés ?",
+          "Comment transformer les grands commerces de centre-ville face aux évolutions de la consommation ?",
+          "Quelle enseigne reprendra les locaux commerciaux stratégiques occupés par le magasin ?"
         ],
         "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Le BHV, grand magasin historique, placé en liquidation judiciaire : 650 emplois menacés",
+            "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-bhv-grand-magasin-historique-place-en-liquidation-judiciaire-650-emplois-menaces_8336559.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-19T14:06:53.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
           {
             "name": "franceinfo",
             "title": "\"Un gâchis abominable\" : après 170 ans, le BHV se dirige vers une liquidation judiciaire, les salariés désabusés",
@@ -279,115 +241,121 @@
             "publishedAt": "2026-12-19T09:31:07.000Z",
             "lang": "fr",
             "country": "FR"
-          },
-          {
-            "name": "La Croix",
-            "title": "« Un immense gâchis » : le BHV en route vers la liquidation judiciaire",
-            "link": "https://www.la-croix.com/economie/un-immense-gachis-le-bhv-en-route-vers-la-liquidation-judiciaire-20261219",
-            "publishedAt": "2026-12-19T08:48:43.000Z",
-            "lang": "fr",
-            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/owqNclzU8vID7JI0xysihZK07IE/0x52:1024x628/432x243/filters:format(jpg)/2026/12/19/6b263d03955a7009146954.jpg",
+          "url": "https://www.franceinfo.fr/pictures/MB8mchrEcrnGtrYxOzffgFkR_Lg/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b268f5c49939802784242.jpg",
           "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/economie/commerce/un-gachis-abominable-apres-170-ans-le-bhv-se-dirige-vers-une-liquidation-judiciaire-les-salaries-desabuses_8336265.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "BHV Department Store Faces Liquidation in Paris",
-            "context": "The Bazar de l'Hôtel de Ville is a historic retail brand established in Paris for 170 years. The company is experiencing severe financial difficulties threatening its continued operations.",
-            "summary": "Following a closed-door hearing, the Paris Economic Activities Court did not accept any takeover bid for the department store. The court has reserved its decision until January 11, 2027, when it may rule on a potential liquidation. Trade unions denounce the loss of a commercial heritage and express deep concern over the social consequences. The planned closure directly threatens the jobs of 650 employees.",
-            "plain": "IN BRIEF: With no buyer found, the Parisian department store BHV is heading toward permanent closure. The court will deliver its ruling on January 11, 2027. This liquidation threatens 650 jobs.",
-            "stakes": [
-              "What redeployment scheme will be offered to the 650 affected employees?",
-              "What will be the economic impact on the neighborhood surrounding the store in Paris?",
-              "How is the department store sector coping with changes in retail?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Los grandes almacenes BHV se enfrentan a la liquidación judicial en París",
-            "context": "El Bazar de l'Hôtel de Ville es una histórica cadena comercial establecida en París desde hace 170 años. La empresa atraviesa graves dificultades financieras que ponen en peligro su actividad.",
-            "summary": "Tras una vista a puerta cerrada, el tribunal de actividades económicas de París no admitió ninguna propuesta de compra para los grandes almacenes. El órgano judicial aplazó su decisión hasta el 11 de enero de 2027 para dictaminar la eventual liquidación judicial. Las organizaciones sindicales denuncian la pérdida de un patrimonio comercial y se muestran preocupadas por las consecuencias sociales. Este plan de cierre amenaza de forma directa los empleos de 650 trabajadores.",
-            "plain": "EN RESUMEN: A falta de comprador, los grandes almacenes parisinos BHV se dirigen hacia un cierre definitivo. El tribunal dictará su resolución el 11 de enero de 2027. Esta liquidación pone en peligro 650 puestos de trabajo.",
-            "stakes": [
-              "¿Qué plan de recolocación se ofrecerá a los 650 empleados afectados?",
-              "¿Cuál será el impacto económico sobre el barrio que rodea al establecimiento en París?",
-              "¿Cómo afronta el sector de los grandes almacenes las transformaciones del comercio?"
-            ],
-            "chart": null
-          }
+          "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-bhv-grand-magasin-historique-place-en-liquidation-judiciaire-650-emplois-menaces_8336559.html#xtor=RSS-3-%5Bfrance%5D"
         }
       },
       {
-        "id": "s51dfa9aca1",
+        "id": "sd85a3e7fd7",
         "topic": "economie",
-        "title": "Accord conclu pour le rachat de l'opérateur SFR",
-        "context": "Le marché français des télécommunications est dominé par quatre grands acteurs. L'opérateur SFR était jusqu'ici contrôlé par le groupe Altice dirigé par Patrick Drahi.",
-        "summary": "Un consortium réunissant Bouygues Telecom, Free et Orange est parvenu à un accord définitif avec Patrick Drahi pour le rachat de SFR. Cette conclusion intervient après six mois de négociations soutenues entre les parties. Les acquéreurs avaient au préalable trouvé un terrain d'entente avec les représentations syndicales sur le volet social. L'opération préfigure une réorganisation majeure des infrastructures et des abonnements mobiles et internet en France.",
-        "plain": "EN CLAIR : Bouygues Telecom, Free et Orange ont trouvé un accord pour racheter ensemble l'opérateur SFR. Les acheteurs avaient auparavant négocié le volet social avec les syndicats. Cette vente va restructurer le secteur du téléphone en France.",
+        "title": "Orange confie à Suez le démantèlement et le recyclage du réseau cuivre",
+        "context": "L'opérateur de télécommunications Orange prépare la fermeture définitive de son réseau historique de lignes en cuivre d'ici 2030, au profit du déploiement généralisé de la fibre optique.",
+        "summary": "Orange a sélectionné le groupe Suez pour assurer l'enlèvement et le traitement du cuivre issu de son ancien réseau téléphonique. Le métal ainsi récupéré sera revendu sur les marchés mondiaux des matières premières. La valeur totale de ce gisement de métal est estimée à environ 9 milliards d'euros. Cette opération d'envergure doit s'échelonner jusqu'à l'échéance fixée de la fin du réseau cuivre.",
+        "plain": "EN CLAIR : Orange fait retirer ses anciens câbles téléphoniques en cuivre pour les remplacer par la fibre. Le groupe Suez se chargera de recycler ce métal dont la revente pourrait rapporter jusqu'à 9 milliards d'euros.",
         "chart": null,
         "stakes": [
-          "Quel sera l'impact de ce rachat sur les tarifs pour les consommateurs ?",
-          "Comment les réseaux de communication seront-ils partagés entre les trois acheteurs ?",
-          "L'accord social préserva-t-il l'ensemble des emplois de l'opérateur ?"
+          "Comment Suez organisera-t-il la valorisation de cette quantité de cuivre ?",
+          "Le calendrier du passage complet à la fibre optique sera-t-il respecté d'ici 2030 ?",
+          "Quelles seront les retombées économiques pour l'opérateur de télécoms ?"
         ],
         "sources": [
           {
-            "name": "Le Monde",
-            "title": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
-            "link": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
-            "publishedAt": "2026-12-19T08:54:10.000Z",
+            "name": "La Croix",
+            "title": "Démantèlement du réseau de cuivre d’Orange : un magot à 9 milliards qui suscite des convoitises",
+            "link": "https://www.la-croix.com/economie/le-cuivre-d-orange-un-magot-a-9-milliards-qui-suscite-des-convoitises-20261219",
+            "publishedAt": "2026-12-19T11:45:00.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://img.lemde.fr/2026/06/06/236/0/3376/1688/644/322/60/0/948c44c_ftp-1-ctlvdsz3sftz-2026-06-06t225552z-1492747554-rc2dchatext6-rtrmadp-3-france-telcos-m-a.JPG",
-          "credit": "Le Monde",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Agreement Reached for the Takeover of Telecom Operator SFR",
-            "context": "The French telecommunications market is dominated by four major players. The operator SFR had so far been controlled by Patrick Drahi's Altice group.",
-            "summary": "A consortium comprising Bouygues Telecom, Free, and Orange has reached a definitive agreement with Patrick Drahi to acquire SFR. The conclusion comes after six months of intense negotiations among the parties. The buyers had previously reached common ground with trade union representatives on the social aspects of the deal. The transaction points to a major reorganization of mobile and internet infrastructure and subscriptions in France.",
-            "plain": "IN BRIEF: Bouygues Telecom, Free, and Orange have reached an agreement to jointly acquire the operator SFR. The buyers had previously negotiated the social framework with trade unions. This sale will restructure the telecom sector in France.",
-            "stakes": [
-              "What impact will this takeover have on prices for consumers?",
-              "How will communication networks be shared among the three buyers?",
-              "Will the labor agreement preserve all jobs at the operator?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Acuerdo para la adquisición del operador SFR",
-            "context": "El mercado francés de las telecomunicaciones está dominado por cuatro grandes operadores. El operador SFR estaba controlado hasta ahora por el grupo Altice, dirigido por Patrick Drahi.",
-            "summary": "Un consorcio integrado por Bouygues Telecom, Free y Orange alcanzó un acuerdo definitivo con Patrick Drahi para la compra de SFR. El desenlace se produce tras seis meses de intensas negociaciones entre las partes. Los compradores habían alcanzado previamente un punto de encuentro con las representaciones sindicales en materia laboral. La operación anticipa una profunda reorganización de las infraestructuras y los contratos de telefonía móvil e internet en Francia.",
-            "plain": "EN RESUMEN: Bouygues Telecom, Free y Orange alcanzaron un acuerdo para adquirir conjuntamente el operador SFR. Los compradores ya habían negociado las condiciones laborales con los sindicatos. Esta venta reestructurará el sector de las telecomunicaciones en Francia.",
-            "stakes": [
-              "¿Qué impacto tendrá esta compra en las tarifas para los consumidores?",
-              "¿Cómo se repartirán las redes de comunicación entre los tres compradores?",
-              "¿Preservará el acuerdo laboral la totalidad de los puestos de trabajo del operador?"
-            ],
-            "chart": null
+          "url": "https://i.la-croix.com/x/2026/12/19/26179342-orange-et-suez-ont-annonce-mi-decembre-2026-un-par.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/economie/le-cuivre-d-orange-un-magot-a-9-milliards-qui-suscite-des-convoitises-20261219"
+        }
+      },
+      {
+        "id": "s5401717d0a",
+        "topic": "economie",
+        "title": "Signature d'accords sociaux concernant les salariés chez l'opérateur SFR",
+        "context": "La maison mère Altice France mène des négociations syndicales dans le cadre de la réorganisation et de la restructuration des activités de l'opérateur téléphonique SFR.",
+        "summary": "Les organisations syndicales de SFR ont signé deux accords sociaux majeurs avec la direction d'Altice France. Ces textes font suite à plusieurs mois de négociations portant sur l'avenir de la grille des emplois. La démarche concerne l'ensemble des 8 000 salariés travaillant pour l'opérateur de télécommunications. Les détails précis des garanties de maintien de l'emploi n'ont pas été intégralement divulgués.",
+        "plain": "EN CLAIR : Les syndicats et la direction de SFR ont trouvé un terrain d'entente. Ils ont signé des accords pour encadrer l'avenir professionnel des 8 000 employés de l'entreprise.",
+        "chart": null,
+        "stakes": [
+          "Les emplois des 8 000 salariés seront-ils préservés sur le long terme ?",
+          "Quelles sont les conditions financières et sociales prévues dans ces accords ?",
+          "Comment SFR compte-t-il se repositionner sur le marché des télécoms ?"
+        ],
+        "sources": [
+          {
+            "name": "Ouest-France",
+            "title": "Rachat de SFR : deux accords sociaux signés concernant l’avenir des 8 000 salariés de l’opérateur téléphonique",
+            "link": "https://www.ouest-france.fr/high-tech/sfr/rachat-de-sfr-deux-accords-sociaux-signes-concernant-lavenir-des-8-000-salaries-de-loperateur-telephonique-d2f280da-fbb3-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-19T14:59:55.000Z",
+            "lang": "fr",
+            "country": "FR"
           }
+        ],
+        "image": {
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGY2MThlNjAzMWI2NzE1NDBkZGRiYmQ0ZWJjZWRiYjY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7a9c9dd6dae1b542377dcb88f2c0f111075aba4a1664a93baf27298cdeca372a",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/high-tech/sfr/rachat-de-sfr-deux-accords-sociaux-signes-concernant-lavenir-des-8-000-salaries-de-loperateur-telephonique-d2f280da-fbb3-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        }
+      },
+      {
+        "id": "s4d8c078690",
+        "topic": "environnement",
+        "title": "La tempête Diane frappe l'ouest et le littoral atlantique de la France",
+        "context": "Les dépressions hivernales en Atlantique entraînent régulièrement de fortes intempéries sur la façade occidentale de la France, perturbant les réseaux et les événements en extérieur.",
+        "summary": "La tempête Diane aborde le territoire national dans la nuit du samedi 19 au dimanche 20 décembre, depuis la Bretagne jusqu'à la Nouvelle-Aquitaine. Les services météorologiques prévoient des rafales violentes, d'importantes précipitations et des vagues pouvant atteindre 10 à 12 mètres de hauteur sur le littoral. En Bretagne et sur les côtes de l'Ouest, plusieurs animations publiques et marchés de Noël ont dû être annulés par précaution.",
+        "plain": "EN CLAIR : Une forte tempête baptisée Diane touche la côte atlantique avec des vents puissants et de très hautes vagues. Plusieurs festivités de fin d'année ont été annulées en raison du danger.",
+        "chart": null,
+        "stakes": [
+          "Quels seront les dégâts matériels sur les infrastructures côtières et terrestres ?",
+          "La tempête causera-t-elle des coupures d'électricité ou des perturbations de transports ?",
+          "Les dispositifs de prévention municipaux suffiront-ils à éviter les accidents ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Rafales, pluies, vagues jusqu’à 10 mètres : la tempête Diane sur le point de toucher le pays, de la Bretagne jusqu’à la Nouvelle-Aquitaine",
+            "link": "https://www.liberation.fr/environnement/climat/rafales-pluies-vagues-jusqua-10-metres-la-tempete-diane-sur-le-point-de-toucher-le-pays-de-la-bretagne-jusqua-la-nouvelle-aquitaine-20261219_V336772OSNAYNLD2OWDXQVBEAE/",
+            "publishedAt": "2026-12-19T11:28:01.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "El País",
+            "title": "Toda España menos Canarias y Navarra, bajo aviso por la borrasca ‘Diane’",
+            "link": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html",
+            "publishedAt": "2026-12-19T12:40:46.000Z",
+            "lang": "es",
+            "country": "ES"
+          }
+        ],
+        "image": {
+          "url": "https://imagenes.elpais.com/resizer/v2/OCXLOBNMN5PB3IGXYZA4FQERJ4.jpg?auth=7d9ab57602f6f4d85d3ed4cbe7ca37af3be3e9967558403eebc26cb6eb444b75",
+          "credit": "El País",
+          "link": "https://elpais.com/el-tiempo/2026-12-19/toda-espana-menos-canarias-y-navarra-bajo-aviso-por-la-borrasca-diane.html"
         }
       },
       {
         "id": "s2a12571eba",
         "topic": "societe",
-        "title": "Déroutage d'urgence d'un avion Air France vers l'Islande",
-        "context": "Sur les liaisons aériennes transatlantiques, les équipages appliquent des règles de sécurité strictes imposant d'atterrir sur l'aéroport le plus proche dès qu'une anomalie technique est détectée.",
-        "summary": "Un appareil du transporteur Air France effectuant la liaison entre Paris et Miami a dû interrompre sa trajectoire au-dessus de l'océan Atlantique. Le déclenchement d'une alarme à bord a poussé les pilotes à déclarer une situation d'urgence. L'avion a pu se poser normalement sur la piste de Keflavik, près de Reykjavik en Islande. Les 309 passagers et membres d'équipage ont été évacués en sécurité. La compagnie s'est chargée d'organiser le réacheminement des personnes bloquées.",
-        "plain": "EN CLAIR : Un avion d'Air France allant de Paris à Miami a dû se poser en urgence en Islande en raison d'une alarme déclenchée en vol. Les 309 personnes à bord ont débarqué sans problème.",
+        "title": "Atterrissage d'urgence en Islande pour un vol Air France Paris-Miami",
+        "context": "Les vols transatlantiques disposent de procédures strictes de déroutement vers des aéroports de dégagement en cas d'alerte de sécurité ou d'anomalie technique détectée en vol.",
+        "summary": "Un avion de la compagnie Air France effectuant la liaison entre Paris et Miami a dû atterrir en urgence sur l'aéroport de Keflavik, en Islande, le vendredi 18 décembre. L'appareil transportait 293 passagers lorsqu'une alarme s'est déclenchée dans la soute. L'atterrissage s'est déroulé normalement et les passagers ont été pris en charge sur place. La compagnie aérienne a organisé la prise en charge et le réacheminement des voyageurs vers Paris.",
+        "plain": "EN CLAIR : Un avion d'Air France parti de Paris pour rejoindre les États-Unis s'est posé d'urgence en Islande après le déclenchement d'une alarme. Aucun blessé n'est à déplorer parmi les 293 passagers.",
         "chart": null,
         "stakes": [
-          "Quelle défaillance a provoqué le déclenchement de l'alarme en vol ?",
-          "Combien de temps faudra-t-il pour acheminer les passagers vers leur destination ?",
-          "Quelles vérifications techniques seront imposées avant la remise en service de l'appareil ?"
+          "Quelle est l'origine exacte du déclenchement de l'alarme en soute ?",
+          "Quels ont été les coûts et la logistique de prise en charge pour la compagnie ?",
+          "L'appareil a-t-il pu reprendre ses vols commerciaux après vérification ?"
         ],
         "sources": [
           {
@@ -399,18 +367,10 @@
             "country": "FR"
           },
           {
-            "name": "Libération",
-            "title": "Un avion Air France Paris-Miami dérouté vers l’Islande après le déclenchement d’une alarme à bord",
-            "link": "https://www.liberation.fr/economie/transports/un-avion-air-france-paris-miami-deroute-vers-lislande-apres-le-declenchement-dune-alarme-a-bord-20261219_CEIP76OJIZANJGCWKXQSFNLPOA/",
-            "publishedAt": "2026-12-19T09:28:09.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Ouest-France",
-            "title": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande après le déclenchement d’une alarme",
-            "link": "https://www.ouest-france.fr/economie/aeronautique/un-avion-dair-france-entre-paris-et-miami-deroute-pour-raisons-techniques-atterrit-en-urgence-en-islande-ce-vendredi-soir-093a05bc-fb2a-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-19T09:43:50.000Z",
+            "name": "Euronews",
+            "title": "Un vol Air France Paris-Miami dérouté vers l'Islande après une alerte à bord",
+            "link": "https://fr.euronews.com/2026/12/19/un-vol-air-france-paris-miami-deroute-vers-lislande-apres-une-alerte-a-bord",
+            "publishedAt": "2026-12-19T12:16:49.000Z",
             "lang": "fr",
             "country": "FR"
           }
@@ -419,376 +379,109 @@
           "url": "https://img.lemde.fr/2026/12/19/363/0/4032/2016/644/322/60/0/f02507e_upload-1-9hyycvesmg59-afp-20260918-c8p989e-v1-highres-ustraveleconomyaircraft.jpg",
           "credit": "Le Monde",
           "link": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Emergency Diversion of an Air France Flight to Iceland",
-            "context": "On transatlantic flight routes, flight crews adhere to strict safety regulations requiring them to land at the nearest airport as soon as a technical anomaly is detected.",
-            "summary": "An Air France aircraft operating a flight between Paris and Miami had to alter its course over the Atlantic Ocean. The activation of an on-board alarm prompted the pilots to declare an emergency. The plane was able to land normally on the runway in Keflavik, near Reykjavik, Iceland. All 309 passengers and crew members were safely evacuated. The airline took charge of organizing onward travel for the stranded passengers.",
-            "plain": "IN BRIEF: An Air France flight from Paris to Miami was forced to make an emergency landing in Iceland due to an in-flight alarm. The 309 people on board disembarked without incident.",
-            "stakes": [
-              "What technical malfunction triggered the in-flight alarm?",
-              "How long will it take to transport the passengers to their destination?",
-              "What technical checks will be required before the aircraft returns to service?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Desvío de emergencia de un avión de Air France hacia Islandia",
-            "context": "En las rutas aéreas transatlánticas, las tripulaciones aplican estrictas normas de seguridad que exigen aterrizar en el aeropuerto más cercano tan pronto como se detecte una anomalía técnica.",
-            "summary": "Una aeronave de la aerolínea Air France que cubría la ruta entre París y Miami tuvo que interrumpir su trayecto sobre el océano Atlántico. La activación de una alarma a bordo llevó a los pilotos a declarar una situación de emergencia. El avión pudo aterrizar con normalidad en la pista de Keflavik, cerca de Reikiavik, en Islandia. Los 309 pasajeros y miembros de la tripulación fueron evacuados a salvo. La compañía se encargó de gestionar el traslado de las personas bloqueadas.",
-            "plain": "EN RESUMEN: Un avión de Air France que viajaba de París a Miami tuvo que realizar un aterrizaje de emergencia en Islandia debido a una alarma activada en vuelo. Las 309 personas a bordo desembarcaron sin incidentes.",
-            "stakes": [
-              "¿Qué fallo provocó la activación de la alarma en vuelo?",
-              "¿Cuánto tiempo se tardará en trasladar a los pasajeros a su destino?",
-              "¿Qué revisiones técnicas se exigirán antes de que el aparato vuelva a operar?"
-            ],
-            "chart": null
-          }
         }
       },
       {
-        "id": "sd939c18728",
-        "topic": "culture",
-        "title": "Annulation de l'avant-première du film Dune 3 en Chine",
-        "context": "Les superproductions étrangères diffusées en Chine sont soumises à un contrôle rigoureux des autorités culturelles, qui veillent au respect de leurs critères politiques.",
-        "summary": "Les projections en amont de la superproduction américaine « Dune : Troisième partie » ont été annulées dans plusieurs salles de cinéma en Chine. La décision découle d'une polémique liée à la conception d'un costume jugé inspiré de la tenue du dalaï-lama. Des exploitants de salles et des responsables officiels ont considéré que cette référence franchissait une limite inacceptable. La sortie du film reste programmée pour la fin du mois dans un contexte de vive controverse.",
-        "plain": "EN CLAIR : Des séances du film « Dune 3 » ont été supprimées en Chine à la suite d'une polémique sur un costume. Le vêtement ressemblait à celui du dalaï-lama, un sujet très sensible pour le gouvernement chinois.",
-        "chart": null,
-        "stakes": [
-          "La sortie nationale du film subira-t-elle des coupes ou des modifications ?",
-          "Quel sera le manque à gagner financier pour le studio sur ce marché ?",
-          "Jusqu'où les impératifs culturels chinois influencent-ils les créations hollywoodiennes ?"
-        ],
-        "sources": [
-          {
-            "name": "Le Monde (International)",
-            "title": "« Dune. Troisième partie » : l’avant-première officielle annulée en Chine après une polémique sur un costume inspiré du dalaï-lama",
-            "link": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html",
-            "publishedAt": "2026-12-19T08:24:39.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "BBC News",
-            "title": "Chinese premiere of Dune: Part Three cancelled",
-            "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-19T08:04:25.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "RFI",
-            "title": "«Dune 3» : l'avant-première officielle en Chine annulée après une allusion au dalaï-lama",
-            "link": "https://www.rfi.fr/fr/asie-pacifique/20261219-dune-3-l-avant-premi%C3%A8re-officielle-en-chine-annul%C3%A9e-apr%C3%A8s-une-allusion-au-dala%C3%AF-lama",
-            "publishedAt": "2026-12-19T08:06:48.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/12/05/500/0/6000/3000/644/322/60/0/8c54198_ftp-1-98ypdfoifpev-0ccff4ad82364cb98b2cd310e3b4c158-0-96f2a35e1ca94f9db96457d044928f0f.jpg",
-          "credit": "Le Monde (International)",
-          "link": "https://www.lemonde.fr/culture/article/2026/12/19/dune-troisieme-partie-l-avant-premiere-officielle-annulee-en-chine-apres-une-polemique-sur-un-costume-inspire-du-dalai-lama_6823396_3246.html"
-        }
-      },
-      {
-        "id": "s0a9a92c73e",
-        "topic": "environnement",
-        "title": "Inondations et glissements de terrain meurtriers en Amérique latine",
-        "context": "Le phénomène météorologique El Niño entraîne une hausse des températures maritimes causant régulièrement des perturbations climatiques violentes en Amérique du Sud.",
-        "summary": "L'ouest de l'Équateur est touché par de fortes crues et des glissements de terrain occasionnés par d'importantes intempéries. Un bilan provisoire fait état de 11 personnes décédées et 12 autres portées disparues dans le pays. D'autres nations sud-américaines comme le Pérou subissent également des coulées de boue dramatiques, tandis que le Paraguay enregistre le déplacement de milliers de foyers. Les équipes de secours sont déployées dans les zones sinistrées pour venir en aide aux habitants.",
-        "plain": "EN CLAIR : Plusieurs pays d'Amérique latine font face à de terribles intempéries causées par El Niño. Les glissements de terrain et les inondations ont fait au moins 11 morts et des dizaines de milliers de déplacés.",
-        "chart": null,
-        "stakes": [
-          "Comment les secours organisent-ils l'aide d'urgence pour les populations isolées ?",
-          "Quelles mesures de reconstruction devront être engagées par les gouvernements ?",
-          "Comment faire face à la répétition de ces épisodes climatiques extrêmes ?"
-        ],
-        "sources": [
-          {
-            "name": "L'Humanité",
-            "title": "Équateur : 11 morts et 12 disparus après des pluies torrentielles amplifiées par El Niño",
-            "link": "https://www.humanite.fr/environnement/amerique-du-sud/equateur-11-morts-et-12-disparus-apres-des-pluies-torrentielles-amplifiees-par-el-nino",
-            "publishedAt": "2026-12-19T09:29:37.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "The Guardian",
-            "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-            "link": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-            "publishedAt": "2026-12-19T06:49:56.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "The Hindu",
-            "title": "Powerful floods leave 11 dead, 12 missing in Ecuador",
-            "link": "https://www.thehindu.com/news/international/powerful-floods-leave-11-dead-12-missing-in-ecuador/article71834147.ece",
-            "publishedAt": "2026-12-19T06:06:32.000Z",
-            "lang": "en",
-            "country": "IN"
-          },
-          {
-            "name": "France 24",
-            "title": "L'Équateur frappé par des pluies et des crues meurtrières liées à El Niño",
-            "link": "https://www.france24.com/fr/am%C3%A9riques/20261219-plusieurs-morts-et-disparus-en-%C3%A9quateur-apr%C3%A8s-les-pluies-et-crues-li%C3%A9es-au-ph%C3%A9nom%C3%A8ne-el-ni%C3%B1o",
-            "publishedAt": "2026-12-19T06:15:50.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "RFI",
-            "title": "En Amérique latine, El Niño fait des ravages dans certains pays du continent",
-            "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-en-am%C3%A9rique-latine-el-ni%C3%B1o-fait-des-ravages-dans-certains-pays-du-continent",
-            "publishedAt": "2026-12-19T08:53:16.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/imago0890128118h.jpg?w=1200",
-          "credit": "L'Humanité",
-          "link": "https://www.humanite.fr/environnement/amerique-du-sud/equateur-11-morts-et-12-disparus-apres-des-pluies-torrentielles-amplifiees-par-el-nino"
-        }
-      },
-      {
-        "id": "s89d6c095e5",
-        "topic": "international",
-        "title": "Donald Trump menace de retirer les troupes américaines de Corée",
-        "context": "Les États-Unis stationnent des forces militaires en Corée du Sud depuis plusieurs décennies afin d'assurer la sécurité du territoire face à la Corée du Nord.",
-        "summary": "À l'occasion d'une réunion en Floride, le président américain Donald Trump a affirmé qu'il pourrait retirer les soldats américains de Corée du Sud. Il exige de Séoul une réduction du déficit commercial avec Washington et une participation accrue au financement du déploiement militaire. Parallèlement, le dirigeant américain a fait part de son intention d'organiser une rencontre avec le chef d'État nord-coréen Kim Jong-un l'année prochaine.",
-        "plain": "EN CLAIR : Donald Trump menace de faire rentrer les soldats américains basés en Corée du Sud si ce pays ne revoit pas ses accords commerciaux et son budget de défense. Il a aussi évoqué une future rencontre avec le dirigeant nord-coréen.",
-        "chart": null,
-        "stakes": [
-          "La Corée du Sud révisera-t-elle ses contributions pour maintenir l'alliance militaire ?",
-          "Quel sera l'impact de ce potentiel retrait sur la stabilité régionale en Asie ?",
-          "Un sommet entre les États-Unis et la Corée du Nord aboutira-t-il à un accord ?"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian",
-            "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
-            "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
-            "publishedAt": "2026-12-19T01:17:07.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "Fox News",
-            "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
-            "link": "https://www.foxnews.com/world/trump-threatens-pull-us-troops-south-korea-trade-military-costs",
-            "publishedAt": "2026-12-19T04:56:30.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "Al Jazeera",
-            "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-            "link": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
-            "publishedAt": "2026-12-19T08:55:02.000Z",
-            "lang": "en",
-            "country": "QA"
-          },
-          {
-            "name": "The Japan Times",
-            "title": "Trump threatens to pull U.S. troops from South Korea over trade deficit",
-            "link": "https://www.japantimes.co.jp/news/2026/12/19/asia-pacific/politics/trump-us-troops-south-korea/",
-            "publishedAt": "2026-12-19T04:30:00.000Z",
-            "lang": "en",
-            "country": "JP"
-          },
-          {
-            "name": "El País",
-            "title": "Trump afirma que prevé reunirse con el líder norcoreano “el año que viene en algún momento”",
-            "link": "https://elpais.com/internacional/2026-12-19/trump-afirma-que-preve-reunirse-con-el-lider-norcoreano-el-ano-que-viene-en-algun-momento.html",
-            "publishedAt": "2026-12-19T08:53:42.000Z",
-            "lang": "es",
-            "country": "ES"
-          }
-        ],
-        "image": {
-          "url": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=140&quality=85&auto=format&fit=max&s=3b36015f74147d91b08914053d50c828",
-          "credit": "The Guardian",
-          "link": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
-        }
-      },
-      {
-        "id": "s9abdf41454",
+        "id": "se21c2871c1",
         "topic": "sante",
-        "title": "Aggravation de l'épidémie de virus Ebola en RDC",
-        "context": "La République démocratique du Congo fait régulièrement face à des poussées épidémiques du virus Ebola, une maladie très contagieuse et souvent fatale.",
-        "summary": "La résurgence du virus Ebola en République démocratique du Congo a provoqué la mort de plus de 6 400 personnes depuis le printemps. Les équipes de recherche tentent d'identifier l'origine précise du déclenchement de cette vague de contaminations. L'Organisation mondiale de la santé a lancé un appel aux belligérants locaux pour obtenir une trêve humanitaire, indispensable pour mener à bien les soins. L'insécurité dans l'est du pays entrave fortement le travail des soignants sur le terrain.",
-        "plain": "EN CLAIR : L'épidémie du virus Ebola a provoqué plus de 6 400 décès en République démocratique du Congo. L'accès aux zones malades est rendu très difficile par les combats dans l'est du pays.",
+        "title": "Préparation du CHU de Rennes à l'aide à mourir",
+        "context": "Le projet de loi sur la fin de vie prévoit la mise en place de l'aide à mourir dans le système de santé français à l'horizon du mois de janvier 2027.",
+        "summary": "Au CHU de Rennes, les équipes médicales et administratives ont entamé une phase d'organisation interne en vue de l'entrée en vigueur de l'aide à mourir en 2027. Les réflexions menées au sein de l'établissement visent à concilier le respect des demandes des patients et la liberté de conscience des personnels soignants. Le centre hospitalier établit des protocoles d'accompagnement pour cadrer l'intervention des équipes de soins.",
+        "plain": "EN CLAIR : Les hôpitaux français anticipent la loi sur la fin de vie prévue pour 2027. Le CHU de Rennes élabore déjà des règles pour accompagner les patients tout en respectant le choix des soignants.",
         "chart": null,
         "stakes": [
-          "Une trêve humanitaire sera-t-elle respectée pour protéger le personnel médical ?",
-          "Quels moyens seront déployés pour empêcher la propagation de la maladie ?",
-          "Comment maintenir la surveillance sanitaire dans un contexte de conflit armé ?"
-        ],
-        "sources": [
-          {
-            "name": "La Croix",
-            "title": "Ebola : en RD-Congo, les chercheurs s’activent pour retracer l’origine de l’épidémie",
-            "link": "https://www.la-croix.com/international/ebola-en-rd-congo-les-chercheurs-s-activent-pour-retracer-lorigine-de-lepidemie-20261219",
-            "publishedAt": "2026-12-19T09:19:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "The Telegraph",
-            "title": "WHO chief appeals for conflict truce at Ebola epicentre",
-            "link": "https://www.telegraph.co.uk/global-health/science-and-disease/who-chief-appeals-for-conflict-truce-at-ebola-epicentre/",
-            "publishedAt": "2026-12-18T17:06:24.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "Le Monde (International)",
-            "title": "Ebola : le photographe Philémon Barbier raconte l’épicentre de l’épidémie en République démocratique du Congo",
-            "link": "https://www.lemonde.fr/videos/video/2026/12/19/ebola-le-photographe-philemon-barbier-raconte-l-epicentre-de-l-epidemie-en-republique-democratique-du-congo_6823400_1669088.html",
-            "publishedAt": "2026-12-19T09:00:09.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://i.la-croix.com/x/2026/12/19/2615336-dans-les-locaux-de-l-institut-national-de-recherch.JPG",
-          "credit": "La Croix",
-          "link": "https://www.la-croix.com/international/ebola-en-rd-congo-les-chercheurs-s-activent-pour-retracer-lorigine-de-lepidemie-20261219"
-        }
-      },
-      {
-        "id": "sd044e1ed07",
-        "topic": "international",
-        "title": "Destitution de la vice-présidente des Philippines Sara Duterte",
-        "context": "La vie politique aux Philippines est marquée par l'influence de puissantes familles d'élus se disputant l'exercice du pouvoir exécutif.",
-        "summary": "Le Sénat des Philippines a voté la destitution de la vice-présidente Sara Duterte au terme d'une procédure de jugement politique. La décision s'appuie sur des accusations d'enrichissement personnel non justifié. Cette destitution constitue un événement majeur qui modifie l'équilibre des forces politiques en vue des prochaines échéances électorales nationales. En dépit de cette éviction, le courant politique représenté par sa famille conserve un réseau de soutien important.",
-        "plain": "EN CLAIR : La vice-présidente des Philippines Sara Duterte a été destituée de ses fonctions par les sénateurs pour des soupçons de corruption. C'est un bouleversement important pour la politique du pays.",
-        "chart": null,
-        "stakes": [
-          "Quelle suite judiciaire sera donnée aux accusations contre l'ancienne vice-présidente ?",
-          "Comment ce jugement redistribuera-t-il les cartes pour les élections de 2028 ?",
-          "Quelle sera la réaction de ses partisans à travers le pays ?"
-        ],
-        "sources": [
-          {
-            "name": "Deutsche Welle",
-            "title": "What Sara Duterte's ouster means for Philippine politics",
-            "link": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf",
-            "publishedAt": "2026-12-18T13:35:00.000Z",
-            "lang": "en",
-            "country": "DE"
-          },
-          {
-            "name": "The New York Times",
-            "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-            "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-            "publishedAt": "2026-12-19T07:46:10.000Z",
-            "lang": "en",
-            "country": "US"
-          }
-        ],
-        "image": {
-          "url": "https://static01.nyt.com/images/2026/12/17/multimedia/17int-phillippines-vote-cbtm/17int-phillippines-vote-cbtm-mediumSquareAt3X.jpg",
-          "credit": "The New York Times",
-          "link": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html"
-        }
-      },
-      {
-        "id": "sca93d4031e",
-        "topic": "societe",
-        "title": "La ville de Paris rebaptise la place Maurice-Barrès",
-        "context": "L'attribution du nom des rues et des places dans la capitale française relève des délibérations du Conseil de Paris.",
-        "summary": "La mairie de Paris a validé le changement de nom de la place Maurice-Barrès, une personnalité associée à l'antisémitisme au début du XXe siècle. L'emplacement prend désormais le nom de place Alfred-et-Lucie-Dreyfus, comme l'a confirmé l'exécutif municipal. Cette démarche entend rendre hommage au capitaine injustement condamné et à son épouse. La décision vise à écarter une figure contestée des espaces publics de la capitale.",
-        "plain": "EN CLAIR : Le Conseil de Paris a voté le changement de nom de la place Maurice-Barrès. Elle s'appellera désormais place Alfred-et-Lucie-Dreyfus pour rendre hommage au couple.",
-        "chart": null,
-        "stakes": [
-          "Comment les choix de dénomination des rues reflètent-ils les débats de mémoire ?",
-          "D'autres noms d'artères parisiennes feront-ils l'objet de demandes de révision ?",
-          "Quelle portée symbolique cette décision offre-t-elle aux associations d'histoire ?"
+          "Les établissements de santé seront-ils prêts d'ici l'échéance de janvier 2027 ?",
+          "Comment garantir le droit de clause de conscience des professionnels de santé ?",
+          "Quels moyens financiers et humains seront alloués à ces nouveaux protocoles ?"
         ],
         "sources": [
           {
             "name": "franceinfo",
-            "title": "À Paris, la place Maurice-Barrès, figure de l'antisémitisme, va prendre le nom du couple Dreyfus",
-            "link": "https://www.franceinfo.fr/culture/a-paris-la-place-maurice-barres-figure-de-l-antisemitisme-va-prendre-le-nom-du-couple-dreyfus_8335548.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-18T17:11:40.000Z",
+            "title": "REPORTAGE. \"Respecter les libertés du patient et du personnel\" : comment le CHU de Rennes s'organise pour mettre en place l'aide à mourir",
+            "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-respecter-les-libertes-du-patient-et-du-personnel-comment-le-chu-de-rennes-s-organise-pour-mettre-en-place-l-aide-a-mourir_8315604.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-19T08:51:44.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/6Jcc8Gpv4bnbF9a34CSPyvPeKfc/0x223:4000x2473/432x243/filters:format(jpg)/2026/12/18/6b2568a2a080c684029688.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-respecter-les-libertes-du-patient-et-du-personnel-comment-le-chu-de-rennes-s-organise-pour-mettre-en-place-l-aide-a-mourir_8315604.html#xtor=RSS-3-%5Bfrance%5D"
+        }
+      },
+      {
+        "id": "s58b3735fda",
+        "topic": "politique",
+        "title": "Tensions au sein du centre et de la droite en vue de 2027",
+        "context": "À un an et demi de la présidentielle de 2027, les différentes personnalités de la majorité et de la droite multiplient les déclarations et les rassemblements politiques.",
+        "summary": "Les manœuvres et prises de parole s'intensifient entre les prétendants de droite et du centre pour l'échéance présidentielle. David Lisnard, fondateur du mouvement Nouvelle Énergie, a vivement critiqué François Bayrou, l'accusant de peser négativement sur la vie politique. Parallèlement, Marine Le Pen a réuni environ 2 000 sympathisants lors d'un déplacement à Colmar en Alsace. Les instituts de sondage soulignent que le paysage électoral demeure très indécis et sujet à de fortes évolutions.",
+        "plain": "EN CLAIR : Les leaders politiques de droite et du centre s'affrontent publiquement en prévision de l'élection présidentielle de 2027. Les candidats multiplient les meetings et les déclarations hostiles envers leurs rivaux.",
+        "chart": null,
+        "stakes": [
+          "La droite et le centre parviendront-ils à désigner des candidatures uniques ?",
+          "Quelle sera la stratégie du Rassemblement national pour élargir son électorat ?",
+          "Comment évolueront les intentions de vote à l'approche de la campagne ?"
+        ],
+        "sources": [
+          {
+            "name": "Valeurs actuelles",
+            "title": "Présidentielle 2027 : « Il faut partir maintenant », David Lisnard somme François Bayrou d’arrêter de « squatter la République »",
+            "link": "https://www.valeursactuelles.com/politique/presidentielle-2027-il-faut-partir-maintenant-david-lisnard-somme-francois-bayrou-darreter-de-squatter-la-republique",
+            "publishedAt": "2026-12-19T14:10:00.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "Valeurs actuelles",
-            "title": "Histoire : Lamoricière, le zouave du pape",
-            "link": "https://www.valeursactuelles.com/clubvaleurs/histoire/histoire-lamoriciere-le-zouave-du-pape",
-            "publishedAt": "2026-12-19T06:59:00.000Z",
+            "title": "« Rien n’est plus français que la convivialité » : à Colmar, Marine Le Pen chante Noël et l’art de vivre",
+            "link": "https://www.valeursactuelles.com/politique/marine-le-pen-colmar",
+            "publishedAt": "2026-12-19T11:10:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "France 24",
+            "title": "Présidentielle 2027 : une bataille encore très ouverte pour l’Élysée",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-pr%C3%A9sidentielle-2027-une-bataille-encore-tr%C3%A8s-ouverte-pour-l-%C3%A9lys%C3%A9e",
+            "publishedAt": "2026-12-19T14:12:12.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/83oO3K8I8VPk4DrHfMs2GfJ5dhY/9x0:1115x622/432x243/filters:format(jpg)/2026/12/18/6b2569342ad2f212582175.jpg",
-          "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/culture/a-paris-la-place-maurice-barres-figure-de-l-antisemitisme-va-prendre-le-nom-du-couple-dreyfus_8335548.html#xtor=RSS-3-%5Bfrance%5D"
+          "url": "https://s.france24.com/media/display/ba0c1118-fbb2-11f1-937c-216aed18483f/w:1024/p:16x9/FR-20261219-140452-141545-CS.jpg",
+          "credit": "France 24",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261219-pr%C3%A9sidentielle-2027-une-bataille-encore-tr%C3%A8s-ouverte-pour-l-%C3%A9lys%C3%A9e"
         }
       },
       {
-        "id": "sf086cbde53",
-        "topic": "environnement",
-        "title": "Arrivée de la tempête Diane sur le territoire français",
-        "context": "Durant la période hivernale, le passage de systèmes dépressifs sur la France impose une surveillance météo accrue pour prévenir les dégâts liés au vent et aux fortes pluies.",
-        "summary": "Les services météorologiques annoncent l'arrivée de la tempête Diane sur la France pour le premier week-end des vacances de fin d'année. Le phénomène doit traverser une majeure partie du pays les 19 et 20 décembre. Les prévisions font état de pluies soutenues, d'un vent violent et de risques de vagues importantes sur les littoraux. Les autorités invitent les usagers à la prudence sur les routes et dans leurs déplacements.",
-        "plain": "EN CLAIR : La tempête Diane frappe la France avec des vents forts et de grosses pluies ce week-end. Les perturbations interviennent en même temps que les premiers départs en vacances de Noël.",
+        "id": "s29774d2913",
+        "topic": "sport",
+        "title": "La FFF utilise la data pour repérer les joueurs binationaux",
+        "context": "Les sélections nationales de football mènent des politiques actives pour observer et recruter les joueurs à la double nationalité évoluant dans les championnats étrangers.",
+        "summary": "La Fédération Française de Football (FFF) met en place un dispositif technologique basé sur l'analyse de données (data) pour repérer les jeunes joueurs binationaux à travers le monde. L'instance estime avoir pris du retard ces dernières années face à la concurrence d'autres sélections nationales. L'objectif déclaré est de n'échapper à aucun talent éligible pour porter le maillot des équipes de France de jeunes ou de l'équipe A.",
+        "plain": "EN CLAIR : La Fédération française de football va utiliser des outils informatiques d'analyse de données pour repérer les joueurs ayant la double nationalité et tenter de les convaincre de jouer pour la France.",
         "chart": null,
         "stakes": [
-          "Des perturbations majeures toucheront-elles le réseau des transports pour les vacances ?",
-          "Quelles régions enregistreront les plus forts cumuls de pluie et de vent ?",
-          "Comment les services de secours s'organisent-ils face à la montée des eaux potentielle ?"
+          "Cet outil informatique permettra-t-il d'enrayer le départ des talents vers d'autres nations ?",
+          "Quels critères éthiques et sportifs encadreront l'utilisation de ces données ?",
+          "Quelles seront les retombées stratégiques pour la sélection tricolore à long terme ?"
         ],
         "sources": [
           {
             "name": "Ouest-France",
-            "title": "Tempête Diane : pluie, vent, neige, fortes vagues… Les prévisions météo d’un week-end agité en France",
-            "link": "https://www.ouest-france.fr/meteo/tempete/tempete-diane-pluie-vent-neige-fortes-vagues-a-quoi-faut-il-sattendre-en-france-ce-week-end-3f22e85c-faf2-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-19T09:14:33.000Z",
+            "title": "Comment dénicher les meilleurs binationaux ? La FFF met en place un nouvel outil avec la data pour n’en rater aucun",
+            "link": "https://www.ouest-france.fr/sport/football/comment-denicher-les-meilleurs-binationaux-la-fff-met-en-place-un-nouvel-outil-avec-la-data-pour-nen-rater-aucun-367f06a2-fbb2-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-19T14:24:50.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNWNkNTYyMWE2YmVlYTQ4YzA1YWRkMzllNjcxMzgzNjM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=bcbfe002a849afde8dfeb5a2f66fe6628012f50001102259e2db3715aace1a9a",
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZWI2ZmYzNzE5NTY0ZjY5YWZhYzU4YzY2YjdiMDllMjQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c503b3ad683a4d48b4f6ef54e381886b121b8ed793a627c45f3beba7803db763",
           "credit": "Ouest-France",
-          "link": "https://www.ouest-france.fr/meteo/tempete/tempete-diane-pluie-vent-neige-fortes-vagues-a-quoi-faut-il-sattendre-en-france-ce-week-end-3f22e85c-faf2-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-        }
-      },
-      {
-        "id": "s02946592a9",
-        "topic": "environnement",
-        "title": "Un séisme de magnitude 4 ressenti dans le Béarn",
-        "context": "Le sous-sol du Béarn, notamment à proximité de la zone gazière de Lacq dont l'extraction s'est arrêtée en 2013, enregistre une activité sismique occasionnelle.",
-        "summary": "Une secousse sismique de magnitude 4 s'est produite dans le sud-ouest de la France peu avant minuit, le 19 décembre. Le séisme a été nettement ressenti par les riverains à Pau et dans les communes environnantes. Les habitants ont rapporté avoir observé des vibrations et des déplacements de meubles légers dans leurs logements. Les spécialistes rappellent que le secteur lié à l'ancien gisement de gaz naturel conserve des contraintes géologiques résiduelles.",
-        "plain": "EN CLAIR : La terre a tremblé dans le Béarn vendredi soir avec un séisme de magnitude 4 près de Pau. Le phénomène est lié aux fragilités géologiques de la zone de Lacq.",
-        "chart": null,
-        "stakes": [
-          "Des répliques d'intensité équivalente sont-elles envisageables dans le secteur ?",
-          "Des dégâts importants ont-ils été constatés sur le bâti local ?",
-          "Quel niveau de surveillance scientifique reste appliqué sur l'ancien site de Lacq ?"
-        ],
-        "sources": [
-          {
-            "name": "La Croix",
-            "title": "« Mes meubles ont bougé » : pourquoi un séisme de magnitude 4 a été ressenti à Pau",
-            "link": "https://www.la-croix.com/societe/mes-meubles-ont-bouge-pourquoi-un-seisme-de-magnitude-4-a-ete-ressenti-a-pau-20261219",
-            "publishedAt": "2026-12-19T09:17:21.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://i.la-croix.com/x/2026/12/19/2618312-nicolas-auermaxppp-22052001-illustration-sur-la-vi.jpg",
-          "credit": "La Croix",
-          "link": "https://www.la-croix.com/societe/mes-meubles-ont-bouge-pourquoi-un-seisme-de-magnitude-4-a-ete-ressenti-a-pau-20261219"
+          "link": "https://www.ouest-france.fr/sport/football/comment-denicher-les-meilleurs-binationaux-la-fff-met-en-place-un-nouvel-outil-avec-la-data-pour-nen-rater-aucun-367f06a2-fbb2-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         }
       }
     ],
@@ -1011,30 +704,30 @@
       }
     ]
   },
-  "storiesAt": "2026-12-19T10:28:34.099Z",
-  "inputHash": "e72c0c4824967f8a9a73f985f07caf0836e849fc",
-  "synthStatus": "ok",
+  "storiesAt": "2026-12-19T15:23:28.315Z",
+  "inputHash": null,
+  "synthStatus": "partielle",
   "news": {
     "france": [
       {
-        "id": "af5dae6c82a",
-        "title": "L’Irlande affronte son passé de censure, en exhumant des milliers de livres interdits",
-        "link": "https://www.la-croix.com/culture/l-irlande-affronte-son-passe-de-censure-en-exhumant-des-milliers-de-livres-interdits-20261219",
-        "summary": "À partir de janvier 2027, le public pourra consulter des ouvrages jugés « obscènes » ou « indécents » et interdits entre 1929 et 1998, ainsi que les registres des censeurs.",
-        "image": "https://i.la-croix.com/x/2026/12/19/2616757-des-ouvrages-autrefois-interdits-par-le-comite-sur.jpg",
-        "publishedAt": "2026-12-19T10:11:54.000Z",
-        "source": "La Croix",
+        "id": "a01ae5d7881",
+        "title": "La police charge un cortège sauvage sur la place de la République, à Paris",
+        "link": "https://www.humanite.fr/-/-/la-police-charge-un-cortege-sauvage-sur-la-place-de-la-republique-a-paris",
+        "summary": "À quelques dizaines de mètres de la Place de la République, une femme convulse, allongée par terre. « Street-medic ! » hurle quelqu’un. La police vient de charger un cortège sauvage, dispersant tout le monde à coup de lacrymos. « Je n’ai jamais vu un tel dispositif policier, grimace Maxime, 19 ans, ",
+        "image": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672",
+        "publishedAt": "2026-12-19T15:01:21.000Z",
+        "source": "L'Humanité",
         "lang": "fr",
         "country": "FR",
-        "lean": 0.5
+        "lean": -2
       },
       {
-        "id": "aaa031efbec",
-        "title": "Un incendie en cours sur un site industriel de Safran classé Seveso en Alsace, les habitants appelés à se confiner",
-        "link": "https://www.ouest-france.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-de-safran-classe-seveso-en-alsace-b091e23e-fb8f-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "La préfecture signale un incendie dans un site industriel de Safran à Molsheim, en Alsace, classé Seveso, ce samedi 19 décembre. Au moins trois blessés légers sont à déplorer, et les personnes à proximité sont appelées à se confiner. D’importants moyens sont mobilisés.",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMGVjMTBlNmM5NzRlNzIyMzJiMzVmZGMzM2JiODMxMGI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d22da06257eb631663a53cd0a10c361017e92d7eb4c927b7f01c4443fe436b1b",
-        "publishedAt": "2026-12-19T10:08:15.000Z",
+        "id": "a66d8cfc383",
+        "title": "« The Floor » : France 2 annonce une date pour le retour du jeu présenté par Cyril Féraud",
+        "link": "https://programmetv.ouest-france.fr/chaines/programme-tv-france-2-4/the-floor-france-2-annonce-une-date-pour-le-retour-du-jeu-presente-par-cyril-feraud-eb744724-fa1e-11f1-bc35-f5b0b2963f67?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Les fêtes à peine terminées, les candidats vont déjà devoir se creuser les méninges ! France 2 a dévoilé la date de retour de « The Floor, à la conquête du sol ». Pour cette cinquième saison, Cyril Féraud retrouvera 100 nouveaux participants prêts à tout pour s’emparer du plateau et tenter de décroc",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjE1NDdhNmE2NTQzNjVkMjI1ZjI5MTA1MTkzZWFmYWI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=d6e3a6b06a5d6d7b99c59bf96690f5b0d236344967f7617c8a568866c62f033e",
+        "publishedAt": "2026-12-19T15:00:14.000Z",
         "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
@@ -1042,205 +735,205 @@
       },
       {
         "id": "ab045f0ac8f",
-        "title": "EN DIRECT – Mobilisation du 19 décembre : la CGT «n’appelle pas» à rejoindre le rassemblement parisien",
+        "title": "EN DIRECT – Mobilisation du 19 décembre : des tensions avec la police dans les centres-villes de Toulouse, Bordeaux et Marseille, arrosés de gaz lacrymogènes",
         "link": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/",
-        "summary": "Syndicats, gilets jaunes et étudiants ont coché ce samedi, premier jour des vacances de Noël, pour relancer la mobilisation sociale. Redoutant un 17 octobre bis, les autorités redoublent de vigilance, interdisant les parcours de manifestation dans les centres-villes.",
+        "summary": "Redoutant un 17 octobre bis, les autorités ont interdit les manifestations dans les centres-villes. A Paris, Bordeaux ou Marseille, des cortèges sauvages tentent d’y pénétrer provoquant des affrontements avec les forces de l’ordre.",
         "image": null,
-        "publishedAt": "2026-12-19T10:05:15.000Z",
+        "publishedAt": "2026-12-19T15:00:11.000Z",
         "source": "Libération",
         "lang": "fr",
         "country": "FR",
         "lean": -1.5
       },
       {
-        "id": "a719380ad0e",
-        "title": "Top des ventes de livres : «Je suis d’accord avec toutes les pancartes», sous le sapin les cartons",
-        "link": "https://www.liberation.fr/culture/livres/top-des-ventes-de-livres-je-suis-daccord-avec-toutes-les-pancartes-sous-le-sapin-les-cartons-20261219_726LVUXRDJGIDNAQC73EGP2AHM/",
-        "summary": "Derrière le programme de Jean-Luc Mélenchon, toujours premier, un recueil de 130 slogans, témoin de la mobilisation lycéenne et étudiante, atteint la septième place.",
-        "image": null,
-        "publishedAt": "2026-12-19T10:05:00.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "ad3c8c3572c",
-        "title": "RSA, APL… La donation d’un bien immobilier peut-elle se transformer en cadeau empoisonné et faire perdre les aides ? On vous répond",
-        "link": "https://www.ouest-france.fr/economie/succession/rsa-apl-la-donation-dun-bien-immobilier-peut-elle-se-transformer-en-cadeau-empoisonne-et-faire-perdre-les-aides-on-vous-repond-be15c47e-c896-11f1-9522-1f9ae0711c0a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "Nombreux sont les Français qui songent à faire une donation de leur vivant à leurs enfants ou petits-enfants, encouragés en cela par la fiscalité et les discours du gouvernement. Mais à vouloir bien faire, ils peuvent aussi mettre en difficulté leurs héritiers les plus fragiles financièrement, en le",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNWI4NjhlNmMzZTk0ZWFmNDA0NGQ2ZjkxZTcwODcyZGE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e7dcbeeb18f48f23a187028b5ce930fb04f110e9b79285a3157f304032bbbba2",
-        "publishedAt": "2026-12-19T10:00:12.000Z",
-        "source": "Ouest-France",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "aaf0038098b",
-        "title": "A Rennes, les bouleversements du monde dans l’oeil du photographe Guillaume Herbaut",
-        "link": "https://www.lexpress.fr/culture/a-rennes-les-bouleversements-du-monde-dans-loeil-du-photographe-guillaume-herbaut-PZMXUSMQCZBMDGJUFPY25WH47Y/",
+        "id": "a535b8c19e1",
+        "title": "Paris ou province, vote RN ou LFI : ce que regarder un film en VO ou VF dit des fractures françaises",
+        "link": "https://www.lexpress.fr/idees-et-debats/paris-ou-province-vote-rn-ou-lfi-ce-que-regarder-un-film-en-vo-ou-vf-dit-des-fractures-francaises-XJLLGSSUZVGPXAHOGH3XSB5UFU/",
         "summary": "",
-        "image": "https://www.lexpress.fr/resizer/v2/RVBSP2FKVZGW3JF6BXIFIDGLU4.jpg?auth=338586d136f4951b35b88645b1b23ba84a08e3bc7fc42219f50713de6c33a21a&smart=true&width=2604&height=1394",
-        "publishedAt": "2026-12-19T10:00:00.000Z",
+        "image": "https://www.lexpress.fr/resizer/v2/XDEFBKFRRFAGJCGOQNHMXQS7PQ.JPG?auth=40bc09f0548712bf45f1730849eb8f850e64e8504aecbf7d7265d2e320e265d7&smart=true&width=5160&height=3440",
+        "publishedAt": "2026-12-19T15:00:00.000Z",
         "source": "L'Express",
         "lang": "fr",
         "country": "FR",
         "lean": 1
       },
       {
-        "id": "a13211db341",
-        "title": "Un militaire américain impliqué dans la capture de Maduro reconnu coupable pour des paris sur sa chute",
-        "link": "https://www.humanite.fr/monde/nicolas-maduro/un-militaire-americain-implique-dans-la-capture-de-maduro-reconnu-coupable-pour-des-paris-sur-sa-chute",
-        "summary": "Un soldat américain a été reconnu coupable de fraude par un tribunal fédéral de Manhattan ce 18 décembre pour avoir parié sur la chute du président vénézuélien Nicolas Maduro alors qu’il faisait partie de l’équipe assignée à sa capture.",
-        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-19-at-11.00.20.jpeg?w=1200",
-        "publishedAt": "2026-12-19T10:00:00.000Z",
-        "source": "L'Humanité",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -2
-      },
-      {
-        "id": "abbf78a0553",
-        "title": "Jean-Paul Hévin, le chocolatier qui ne se veut pas se faire croquer",
-        "link": "https://www.valeursactuelles.com/clubvaleurs/economie/jean-paul-hevin-le-chocolatier-qui-ne-se-veut-pas-se-faire-croquer",
-        "summary": "Trente-huit ans après l’ouverture de sa première boutique, à Paris, le pâtissier-confiseur soutient la filière cacao au Cameroun et au Togo pour maintenir la qualité des fèves. Tout en préparant l'après. L’article Jean-Paul Hévin, le chocolatier qui ne se veut pas se faire croquer est apparu en prem",
+        "id": "af1214d5909",
+        "title": "Bourse : des entreprises victimes de l’IA ? Les survivants de la « SaaSpocalypse »",
+        "link": "https://www.valeursactuelles.com/clubvaleurs/bourse/bourse-des-entreprises-victimes-de-lia-les-survivants-de-la-saaspocalypse",
+        "summary": "Promises à la casse en début d’année par l’intelligence artificielle, les entreprises de services du numérique rebondissent. Au moment où les semi-conducteurs commencent à tanguer. L’article Bourse : des entreprises victimes de l&rsquo;IA ? Les survivants de la « SaaSpocalypse » est apparu en premie",
         "image": null,
-        "publishedAt": "2026-12-19T10:00:00.000Z",
+        "publishedAt": "2026-12-19T15:00:00.000Z",
         "source": "Valeurs actuelles",
         "lang": "fr",
         "country": "FR",
         "lean": 2
       },
       {
-        "id": "adc8bdec917",
-        "title": "\"Un gâchis abominable\" : après 170 ans, le BHV se dirige vers une liquidation judiciaire, les salariés désabusés",
-        "link": "https://www.franceinfo.fr/economie/commerce/un-gachis-abominable-apres-170-ans-le-bhv-se-dirige-vers-une-liquidation-judiciaire-les-salaries-desabuses_8336265.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Après une audience à huis clos au tribunal des activités économiques de Paris, la décision a été mise en délibéré au 11 janvier. Les syndicats dénoncent un immense gâchis, alors que 650 salariés s'apprêtent à perdre leur emploi.",
-        "image": "https://www.franceinfo.fr/pictures/owqNclzU8vID7JI0xysihZK07IE/0x52:1024x628/432x243/filters:format(jpg)/2026/12/19/6b263d03955a7009146954.jpg",
-        "publishedAt": "2026-12-19T09:31:07.000Z",
-        "source": "franceinfo",
+        "id": "a5401717d0a",
+        "title": "Rachat de SFR : deux accords sociaux signés concernant l’avenir des 8 000 salariés de l’opérateur téléphonique",
+        "link": "https://www.ouest-france.fr/high-tech/sfr/rachat-de-sfr-deux-accords-sociaux-signes-concernant-lavenir-des-8-000-salaries-de-loperateur-telephonique-d2f280da-fbb3-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Après des mois de négociations sur le sort des quelque 8 000 salariés de SFR, les syndicats ont signé ce vendredi 18 décembre deux accords sociaux avec Altice France, maison mère de l’opérateur, et ses trois repreneurs potentiels.",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZGY2MThlNjAzMWI2NzE1NDBkZGRiYmQ0ZWJjZWRiYjY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7a9c9dd6dae1b542377dcb88f2c0f111075aba4a1664a93baf27298cdeca372a",
+        "publishedAt": "2026-12-19T14:59:55.000Z",
+        "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "ac344edc658",
-        "title": "«J’ai l’impression que la montagne m’appartient» : du ski classique aux pratiques nouvelles, amateurs et experts retrouvent la passion",
-        "link": "https://www.lefigaro.fr/voyages/j-ai-l-impression-que-la-montagne-m-appartient-du-ski-classique-aux-pratiques-nouvelles-amateurs-et-experts-retrouvent-la-passion-20261219",
-        "summary": "DÉCRYPTAGE - Le sifflement des carres dans une courbe parfaite, la trace dans la poudreuse vierge, le craquement du bois sous les spatules… Alors que la France reprend la tête des destinations de ski, la glisse plaisir revient en force. Et elle s’adresse à tous les niveaux.",
-        "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/10/940dcea943bfcff175bb41af1413cd672dc8b1d76bb29059467d4ab7722c4ea5.jpg",
-        "publishedAt": "2026-12-19T09:30:00.000Z",
+        "id": "a9f5ebb6d4b",
+        "title": "« Les visiteurs viennent chercher l’émerveillement » : à Noël, les châteaux misent plus que jamais sur la tradition",
+        "link": "https://www.lefigaro.fr/culture/patrimoine/les-visiteurs-viennent-chercher-l-emerveillement-a-noel-les-chateaux-misent-plus-que-jamais-sur-la-tradition-20261219",
+        "summary": "REPORTAGE - De Cheverny à Vaux-le-Vicomte en passant par Breteuil, ces grandes demeures historiques n’ont renoncé ni au sapin ni à la crèche et profitent de la période pour magnifier leur décor. L’investissement en vaut la peine.",
+        "image": "https://i.f1g.fr/media/cms/3000x1997_crop/2026/12/18/e56ccabddb6270441ceb37d3f31a90b81549c0e18593a3218fed7fcd83f26062.jpg",
+        "publishedAt": "2026-12-19T14:30:00.000Z",
         "source": "Le Figaro",
         "lang": "fr",
         "country": "FR",
         "lean": 1.5
       },
       {
-        "id": "a5baaed04b9",
-        "title": "Un incendie en cours sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, trois personnes légèrement blessées",
-        "link": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Un périmètre de sécurité a été mis en place par la gendarmerie autour du site.",
-        "image": "https://www.franceinfo.fr/pictures/JBfyXVSeSGYUdIreDu6TP2hAc6w/0x0:5392x3033/432x243/filters:format(jpg)/2026/12/19/6b264c59838c5014623229.jpg",
-        "publishedAt": "2026-12-19T09:21:06.000Z",
+        "id": "a5dd6fd6966",
+        "title": "BD : cinq albums d’heroic fantasy pour rêver sous le sapin",
+        "link": "https://www.la-croix.com/culture/bd-cinq-albums-d-heroic-fantasy-pour-rever-sous-le-sapin-20261219",
+        "summary": "Couvertures mystérieuses et discrètement dorées, univers foisonnant entre donjons et dragons : le genre de la fantaisie médiévale est en vogue dans le 9e art. Cinq d’entre eux feront des heureux à Noël, pour certains, dès 11 ans.",
+        "image": "https://i.la-croix.com/x/2026/12/19/2614562-la-dragonne-et-le-drole-alex-w-inker.jpg",
+        "publishedAt": "2026-12-19T14:08:43.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "ad49218013d",
+        "title": "Le BHV, grand magasin historique, placé en liquidation judiciaire : 650 emplois menacés",
+        "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-bhv-grand-magasin-historique-place-en-liquidation-judiciaire-650-emplois-menaces_8336559.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Que vont devenir les salariés du BHV ? L'emblématique grand magasin parisien va être placé en liquidation judiciaire. La direction l'a acté vendredi 18 décembre, faute de repreneur.",
+        "image": "https://www.franceinfo.fr/pictures/MB8mchrEcrnGtrYxOzffgFkR_Lg/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b268f5c49939802784242.jpg",
+        "publishedAt": "2026-12-19T14:06:53.000Z",
         "source": "franceinfo",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "a2a12571eba",
-        "title": "Un avion d’Air France reliant Paris à Miami a atterri en urgence en Islande",
-        "link": "https://www.lemonde.fr/economie/article/2026/12/19/un-avion-d-air-france-reliant-paris-a-miami-a-atterri-en-urgence-en-islande_6823402_3234.html",
-        "summary": "« L’appareil s’est posé normalement à Keflavik à 20 h 11 où les passagers sont actuellement pris en charge », a fait savoir la compagnie aérienne, précisant que les passagers seraient réacheminés à Paris samedi 19 décembre.",
-        "image": "https://img.lemde.fr/2026/12/19/363/0/4032/2016/644/322/60/0/f02507e_upload-1-9hyycvesmg59-afp-20260918-c8p989e-v1-highres-ustraveleconomyaircraft.jpg",
-        "publishedAt": "2026-12-19T09:10:24.000Z",
-        "source": "Le Monde",
+        "id": "aaa09704bf8",
+        "title": "RIP Magic, Pellegrini, French 79, Falty DL... La playlist du cahier musique de «Libération»",
+        "link": "https://www.liberation.fr/culture/musique/rip-magic-pellegrini-french-79-falty-dl-la-playlist-du-cahier-musique-de-liberation-20261219_F4EXPLZCJRE5XKUI24HFJXKKOU/",
+        "summary": "Chaque week-end, la web radio de «Tsugi» accompagne le cahier musique de «Libération»",
+        "image": null,
+        "publishedAt": "2026-12-19T14:05:00.000Z",
+        "source": "Libération",
         "lang": "fr",
         "country": "FR",
-        "lean": -1
+        "lean": -1.5
       },
       {
-        "id": "a51dfa9aca1",
-        "title": "Bouygues Telecom, Free et Orange concluent un accord final avec Patrick Drahi pour racheter SFR",
-        "link": "https://www.lemonde.fr/economie/article/2026/12/19/bouygues-telecom-free-et-orange-concluent-un-accord-final-avec-patrick-drahi-pour-racheter-sfr_6823398_3234.html",
-        "summary": "Juste après avoir trouvé, au terme de six mois de bras de fer, un terrain d’entente avec les syndicats de SFR sur le volet social de la vente de l’opérateur, le trio d’acheteurs, composé de Bouygues, Orange et Free, a signé le contrat définitif d’acquisition du numéro deux français des télécoms.",
-        "image": "https://img.lemde.fr/2026/06/06/236/0/3376/1688/644/322/60/0/948c44c_ftp-1-ctlvdsz3sftz-2026-06-06t225552z-1492747554-rc2dchatext6-rtrmadp-3-france-telcos-m-a.JPG",
-        "publishedAt": "2026-12-19T08:54:10.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "a031618563f",
-        "title": "Dioclétien, le dernier grand persécuteur des chrétiens",
-        "link": "https://www.lefigaro.fr/histoire/diocletien-le-dernier-grand-persecuteur-des-chretiens-20261219",
-        "summary": "PORTRAIT - Entré dans l’histoire comme l’oppresseur des chrétiens, Dioclétien fut avant tout un réformateur attaché à préserver l’unité et la stabilité d’un Empire romain en crise.",
-        "image": "https://i.f1g.fr/media/cms/2259x1271_crop/2026/12/08/45ae659295c2f34ea0c871348bc4805d840fc21f83f0f43c3d24870ce98fb19b.jpg",
-        "publishedAt": "2026-12-19T08:30:00.000Z",
+        "id": "ae56d0d09cf",
+        "title": "Phénomène populaire, actrice autodidacte, prétendante aux Oscars : Inde Navarrette, la nouvelle idée fixe de Hollywood",
+        "link": "https://www.lefigaro.fr/culture/phenomene-populaire-actrice-autodidacte-pretendante-aux-oscars-inde-navarrette-la-nouvelle-idee-fixe-de-hollywood-20261219",
+        "summary": "PORTRAIT - Révélée par le film d’horreur à succès Obsession, la comédienne de 25 ans, surgie de nulle part, est la sensation du moment. Star des détournements sur les réseaux sociaux, elle suscite les convoitises des studios et est bien partie pour faire du bruit dans la course aux Oscars.",
+        "image": "https://i.f1g.fr/media/cms/1973x1110_crop/2026/12/18/5243b07a893d89d55705ca56d92494e51f689a098311bf9655f3dacb0431b17e.jpg",
+        "publishedAt": "2026-12-19T14:04:47.000Z",
         "source": "Le Figaro",
         "lang": "fr",
         "country": "FR",
         "lean": 1.5
+      },
+      {
+        "id": "a2fa6b23b02",
+        "title": "\"On veut aider et soutenir la famille comme on peut\" : ils se mobilisent pour retrouver Luka Gaugein",
+        "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/on-veut-aider-et-soutenir-la-famille-comme-on-peut-ils-se-mobilisent-pour-retrouver-luka-gaugein_8336517.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Une opération de recherche est en cours, samedi 19 décembre, du côté français et allemand pour retrouver Luka. Ce jeune homme de 21 ans a disparu dans la nuit du 11 au 12 décembre. La dernière fois qu'il a été aperçu, c'était à la sortie d'une boîte de nuit, dans la ville allemande de Kehl.",
+        "image": "https://www.franceinfo.fr/pictures/b_iSGcIFk5n8-P1aj9OVNtBCKGA/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b267f6faa260276579373.jpg",
+        "publishedAt": "2026-12-19T13:02:18.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a98246c23d6",
+        "title": "Au Liban, l’épreuve de force entre le Hezbollah et les autorités ravive les fractures de la société : « Pourquoi jouer la carte de la rue ? »",
+        "link": "https://www.lemonde.fr/international/article/2026/12/19/au-liban-l-epreuve-de-force-entre-le-hezbollah-et-les-autorites-ravive-les-fractures-de-la-societe-pourquoi-jouer-la-carte-de-la-rue_6823423_3210.html",
+        "summary": "Le parti chiite multiplie manifestations et blocages des routes pour empêcher l’Etat de lui interdire ses activités militaires. La crise ravive les divisions confessionnelles et politiques dans une société ébranlée par la guerre.",
+        "image": "https://img.lemde.fr/2026/12/15/194/0/6870/3435/644/322/60/0/9b0dd11_ftp-1-thdunqggwy7o-2026-12-15t125836z-1181136981-rc2c8paaetxs-rtrmadp-3-lebanon-security-hezbollah-protests.JPG",
+        "publishedAt": "2026-12-19T13:00:11.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a55a6fa4808",
+        "title": "« Frontières », un organe d’influence à but très lucratif pour Erik Tegnér : « Je suis plus chef d’entreprise que journaliste »",
+        "link": "https://www.lemonde.fr/politique/article/2026/12/19/frontieres-un-organe-d-influence-a-but-lucratif-pour-erik-tegner-je-suis-plus-chef-d-entreprise-que-journaliste_6823418_823448.html",
+        "summary": "« La machine “Frontières” » (2/2). Ventes d’actions au groupe Bolloré, dons défiscalisés, passage sur CNews facturés, diversification de ses activités commerciales : l’ambitieux multientrepreneur d’extrême droite sait mettre à profit ses sociétés pour récolter de l’argent, souvent en échange d’actio",
+        "image": "https://img.lemde.fr/2026/06/18/573/0/6000/3000/644/322/60/0/b3c079e_upload-1-4endx8e1asxg-000-b2vk3nr.jpg",
+        "publishedAt": "2026-12-19T12:39:27.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
       }
     ],
     "monde": [
       {
-        "id": "a6ddf8ffc8b",
-        "title": "Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords",
-        "link": "https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords",
-        "summary": "Yvette Cooper says prime minister has talked about need to debate ‘reasonable points’ raised by palace and build consensus • Can the House of Lords be abolished? Andy Burnham “welcomes” Buckingham Palace’s comments about his plans to abolish the House of Lords, Yvette Cooper has said, adding that th",
-        "image": "https://i.guim.co.uk/img/media/713b0aa5a846c0911557beec18a71b2ab07fb069/209_43_4011_3209/master/4011.jpg?width=140&quality=85&auto=format&fit=max&s=e882dbeb949366bcc3f57e51bed6455e",
-        "publishedAt": "2026-12-19T09:58:56.000Z",
-        "source": "The Guardian",
-        "lang": "en",
-        "country": "GB",
-        "lean": -1.5
-      },
-      {
-        "id": "a868e2d71a4",
-        "title": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
-        "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
-        "summary": "Die Autobranche steckt in der Krise. Niedersachsen ist mit dem angeschlagenen VW-Konzern besonders betroffen. Doch für manche Beschäftigte liegt in der Krise auch eine Chance. Von Helmut Eickhoff.",
-        "image": "https://images.tagesschau.de/image/74aadf4e-3b65-40df-b495-d2c6cbc36d0f/AAABomWT1SQ/AAABnSSvrFg/16x9-big/dogan-104.jpg?width=1920",
-        "publishedAt": "2026-12-19T09:53:39.000Z",
-        "source": "Tagesschau",
-        "lang": "de",
-        "country": "DE",
-        "lean": 0
-      },
-      {
-        "id": "afe8e7746ef",
-        "title": "Chinese premiere of Dune: Part Three cancelled",
-        "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-        "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/005e/live/55e3ba60-fb71-11f1-aa84-c5e0a8522751.jpg",
-        "publishedAt": "2026-12-19T08:04:25.000Z",
+        "id": "a19d5fb45d9",
+        "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+        "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+        "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
+        "publishedAt": "2026-12-19T15:05:05.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
         "lean": 0
       },
       {
-        "id": "a17e5ba8e30",
-        "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
-        "link": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf",
-        "summary": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and the opposition.",
+        "id": "a53fe845d8c",
+        "title": "Berliner Polizei nimmt islamistischen Gefährder vorsorglich fest",
+        "link": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html",
+        "summary": "Die Berliner Polizei hat einen 23-jährigen islamistischen Gefährder vorsorglich festgenommen. Der Mann soll gegen polizeiliche Auflagen verstoßen haben. Die Festnahme erfolgte in der Nacht zum zehnten Jahrestag des Terroranschlags am Breitscheidplatz.",
+        "image": "https://images.tagesschau.de/image/d0a6c6d3-3c21-4ad8-b929-4bf4ef763010/AAABoo7U13s/AAABnSSvrFg/16x9-big/rbb-polizei-168.jpg?width=1920",
+        "publishedAt": "2026-12-19T15:01:44.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a33b58c9362",
+        "title": "Three die in Derry house fire",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
+        "summary": "Two others receiving hospital treatment for smoke inhalation from blaze attended by more than 30 firefighters Three people have died after a house fire broke out in the Creggan area of Derry. At the height of the blaze in the early hours of Saturday, six fire engines and more than 30 firefighters at",
+        "image": "https://i.guim.co.uk/img/media/393299996d74341c1d21fcd86943d2585a9c1d45/762_0_5258_4207/master/5258.jpg?width=140&quality=85&auto=format&fit=max&s=0d30c9b90dd71fddfc54413d499cffa0",
+        "publishedAt": "2026-12-19T14:48:23.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "ab555c62798",
+        "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
+        "link": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf",
+        "summary": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security concerns persist.",
         "image": null,
-        "publishedAt": "2026-12-19T07:24:00.000Z",
+        "publishedAt": "2026-12-19T12:34:00.000Z",
         "source": "Deutsche Welle",
         "lang": "en",
         "country": "DE",
         "lean": 0
       },
       {
-        "id": "aa23ede57b5",
-        "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-        "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-        "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
-        "publishedAt": "2026-12-19T05:13:33.000Z",
+        "id": "aed1af532a8",
+        "title": "German states back commission to assess possible ban on far-right AfD",
+        "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+        "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/92cd/live/c3fc1920-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+        "publishedAt": "2026-12-19T10:16:49.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
@@ -1361,7 +1054,7 @@
       "name": "BBC News (GB)",
       "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "name": "The Guardian (GB)",
@@ -1409,7 +1102,7 @@
       "name": "NPR (US)",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "name": "The New York Times (US)",
@@ -1433,7 +1126,7 @@
       "name": "Fox News (US)",
       "url": "https://moxie.foxnews.com/google-publisher/world.xml",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "name": "Politico Europe (BE)",
