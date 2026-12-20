@@ -1,39 +1,22 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19T19:27:08.883Z",
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-20T10:33:41.899Z",
   "status": "partielle",
   "stories": {
     "france": [
       {
         "id": "sf876728d28",
         "topic": "societe",
-        "title": "Dixième journée de mobilisation contre la vie chère en France",
-        "context": "Un mouvement de protestation contre le coût de la vie organise régulièrement des journées d'action nationale. Les autorités avaient imposé des interdictions de manifester dans plusieurs centres-villes afin d'éviter les débordements.",
-        "summary": "Une nouvelle journée de contestation s'est déroulée le samedi 19 décembre à travers la France. Selon le ministère de l'Intérieur, 73 000 manifestants ont été dénombrés dans le pays, tandis que 70 000 policiers et gendarmes étaient mobilisés. Des cortèges non autorisés et des tensions se sont produits à Paris ou Marseille. Les syndicats et organisateurs dénoncent des restrictions au droit de manifester et un déploiement sécuritaire massif, alors que certains commerçants déplorent l'impact économique des perturbations.",
-        "plain": "EN CLAIR : Des dizaines de milliers de personnes ont défilé en France pour protester contre la hausse du coût de la vie. Les rassemblements se sont déroulés sous une présence policière importante et des interdictions de manifester dans les centres-villes.",
-        "chart": {
-          "title": "Participation et forces de l'ordre lors de la journée du 19 décembre",
-          "unit": "personnes",
-          "items": [
-            {
-              "label": "Manifestants (ministère de l'Intérieur)",
-              "value": 73000
-            },
-            {
-              "label": "Policiers et gendarmes mobilisés",
-              "value": 70000
-            }
-          ],
-          "source": {
-            "name": "Libération",
-            "link": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/"
-          }
-        },
+        "title": "Mobilisation nationale du 19 décembre contre la vie chère et dégradations",
+        "context": "Des appels à manifester contre l'augmentation du coût de la vie et la politique budgétaire ont donné lieu à des rassemblements dans plusieurs villes de France. Les autorités avaient déployé d'importants effectifs policiers et interdit certains cortèges dans la capitale.",
+        "summary": "Selon le journal L'Humanité, la journée de contestation du 19 décembre a réuni 100 000 manifestants sur l'ensemble du territoire national. La presse anglo-saxonne, dont The Washington Post et Fox News, rapporte le déploiement de 70 000 policiers et évalue le nombre d'arrestations entre 650 et 662 personnes. Face aux affrontements et aux dégâts signalés par le ministère de l'Intérieur, le Premier ministre a annoncé la présentation en février d'un projet de loi ciblant la responsabilité financière des casseurs. De son côté, l'Union des métiers et des industries de l'hôtellerie (Umih) déplore une activité commerciale fortement perturbée à Paris.",
+        "plain": "EN CLAIR : Des dizaines de milliers de personnes ont défilé en France pour protester contre la hausse des prix. Après des heurts avec les forces de l'ordre, le gouvernement souhaite faire voter une loi pour obliger les auteurs de dégradations à payer les dégâts.",
+        "chart": null,
         "stakes": [
-          "Quelle sera l'évolution de la contestation sociale à l'approche de la présidentielle ?",
-          "Comment équilibrer le maintien de l'ordre public et la liberté de manifester ?",
-          "Quel est l'impact économique de ces rassemblements sur les commerces de centre-ville ?"
+          "Quelles seront les modalités d'application de la future loi sur la réparation des dégâts ?",
+          "Comment évoluera la contestation sociale face aux tensions sur le pouvoir d'achat ?",
+          "Quel sera l'impact économique de ces rassemblements pour les commerçants des centres-villes ?"
         ],
         "sources": [
           {
@@ -46,25 +29,9 @@
           },
           {
             "name": "Libération",
-            "title": "EN DIRECT – Mobilisation du 19 décembre : 73 000 manifestants face à 70 000 policiers et gendarmes ce samedi, selon le ministère de l’Intérieur",
-            "link": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/",
-            "publishedAt": "2026-12-19T18:46:35.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Libération",
-            "title": "«Il faut lutter contre la peur qu’on voudrait nous imposer» : sous haute surveillance policière, un samedi 19 décembre marqué par une mobilisation en baisse",
-            "link": "https://www.liberation.fr/societe/il-fallait-etre-la-pour-lutter-contre-la-peur-quon-voudrait-nous-imposer-sous-haute-surveillance-policiere-ce-samedi-19-decembre-marque-par-une-mobilisation-en-baisse-20261219_PRY6CU73T5D5DPCIXZHJZSI6AQ/",
-            "publishedAt": "2026-12-19T18:11:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "La Croix",
-            "title": "Mobilisation du 19 décembre : « Je ne m’arrêterai jamais », à Paris, les irréductibles d’un mouvement qui s’essouffle",
-            "link": "https://www.la-croix.com/societe/manifestations-du-19-decembre-je-ne-m-arreterai-jamais-a-paris-les-irreductibles-dun-mouvement-qui-sessouffle-20261219",
-            "publishedAt": "2026-12-19T17:56:55.000Z",
+            "title": "Après une nouvelle journée de manifestations, le projet de loi «casseurs-payeurs» annoncé en février à l’Assemblée",
+            "link": "https://www.liberation.fr/politique/apres-une-nouvelle-journee-de-manifestations-le-projet-de-loi-casseurs-payeurs-annonce-en-fevrier-a-lassemblee-20261220_5EOZAFMEDBFMHITEL6ULHNBYGQ/",
+            "publishedAt": "2026-12-20T08:01:40.000Z",
             "lang": "fr",
             "country": "FR"
           },
@@ -77,1077 +44,331 @@
             "country": "FR"
           },
           {
+            "name": "L'Humanité",
+            "title": "19 décembre : à Paris avec les cortèges interdits : « Le gouvernement est en train de préparer le terrain à l’arrivée du RN »",
+            "link": "https://www.humanite.fr/social-et-economie/19-decembre/19-decembre-a-paris-avec-les-corteges-interdits-le-gouvernement-est-en-train-de-preparer-le-terrain-a-larrivee-du-rn",
+            "publishedAt": "2026-12-19T16:56:29.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Police and courts crack down on France’s pre-Christmas protests",
+            "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+            "publishedAt": "2026-12-19T19:19:10.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
             "name": "Sky News",
-            "title": "Hundreds arrested as protesters take to streets of France for cost-of-living demonstrations",
+            "title": "Hundreds arrested in French cost-of-living protests",
             "link": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
             "publishedAt": "2026-12-19T18:37:00.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
-            "name": "The New York Times",
-            "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-            "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-            "publishedAt": "2026-12-19T14:13:35.000Z",
+            "name": "The Washington Post",
+            "title": "France deploys 70,000 police to stanch protests over high costs",
+            "link": "https://www.washingtonpost.com/world/2026/12/19/france-deploys-70000-police-staunch-protests-over-high-costs/",
+            "publishedAt": "2026-12-19T21:45:00.000Z",
             "lang": "en",
             "country": "US"
           },
           {
-            "name": "ANSA",
-            "title": "A Parigi e in diverse città francesi manifestazioni sotto alta tensione",
-            "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/19/al-via-a-parigi-e-in-diverse-citta-francesi-manifestazioni-sotto-alta-tensione_ebb01043-2282-4658-89fa-b313c51dae0b.html",
-            "publishedAt": "2026-12-19T18:32:39.000Z",
-            "lang": "it",
-            "country": "IT"
+            "name": "Fox News",
+            "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
+            "link": "https://www.foxnews.com/world/france-arrests-hundreds-protesters-70000-officers-deployed-manage-pre-christmas-unrest",
+            "publishedAt": "2026-12-20T01:48:46.000Z",
+            "lang": "en",
+            "country": "US"
           }
         ],
         "image": {
           "url": "https://www.franceinfo.fr/pictures/xf4OoBs909e3EdNcIi33n3gI6ms/0x0:5186x2917/432x243/filters:format(jpg)/2026/12/19/6b26c91fcbd91856753960.jpg",
           "credit": "franceinfo",
           "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-c-est-une-journee-de-commerce-completement-gachee-a-paris-deplore-l-umih_8336781.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "Tenth day of mobilization against the high cost of living in France",
-            "context": "A protest movement against the cost of living regularly organizes national days of action. The authorities had imposed bans on demonstrations in several city centers to avoid unrest.",
-            "summary": "A new day of protest took place on Saturday, December 19 across France. According to the Ministry of the Interior, 73,000 demonstrators were counted in the country, while 70,000 police officers and gendarmes were mobilized. Unauthorized processions and tensions occurred in Paris and Marseille. Trade unions and organizers denounced restrictions on the right to demonstrate and a massive security deployment, while some merchants deplored the economic impact of the disruptions.",
-            "plain": "IN SHORT: Tens of thousands of people marched in France to protest against the rising cost of living. The rallies took place under a heavy police presence and bans on demonstrating in city centers.",
-            "stakes": [
-              "What will be the evolution of social protest as the presidential election approaches?",
-              "How to balance the maintenance of public order and the freedom to demonstrate?",
-              "What is the economic impact of these gatherings on downtown businesses?"
-            ],
-            "chart": {
-              "title": "Turnout and law enforcement forces during the December 19 mobilization",
-              "unit": "people",
-              "labels": [
-                "Demonstrators (Ministry of the Interior)",
-                "Police and gendarmes mobilized"
-              ]
-            }
-          },
-          "es": {
-            "title": "Décima jornada de movilización contra el encarecimiento de la vida en Francia",
-            "context": "Un movimiento de protesta contra el coste de la vida organiza regularmente jornadas de acción nacional. Las autoridades habían impuesto prohibiciones de manifestación en varios centros urbanos para evitar altercados.",
-            "summary": "Una nueva jornada de protesta tuvo lugar el sábado 19 de diciembre en toda Francia. Según el Ministerio del Interior, se contabilizaron 73.000 manifestantes en el país, mientras que 70.000 policías y gendarmes fueron mobilizados. Se produjeron marchas no autorizadas y tensiones en París o Marsella. Los sindicatos y organizadores denuncian restricciones al derecho de manifestación y un despliegue de seguridad masivo, mientras que algunos comerciantes lamentan el impacto económico de las perturbaciones.",
-            "plain": "EN CLARO: Decenas de miles de personas desfilaron en Francia para protestar contra el aumento del coste de la vida. Las concentraciones se desarrollaron bajo una fuerte presencia policial y prohibiciones de manifestarse en los centros de las ciudades.",
-            "stakes": [
-              "¿Cuál será la evolución de la protesta social a medida que se acercan las elecciones presidenciales?",
-              "¿Cómo equilibrar el mantenimiento del orden público y la libertad de manifestación?",
-              "¿Cuál es el impacto económico de estas concentraciones en los comercios del centro urbano?"
-            ],
-            "chart": {
-              "title": "Participación y fuerzas del orden durante la jornada del 19 de diciembre",
-              "unit": "personas",
-              "labels": [
-                "Manifestantes (Ministerio del Interior)",
-                "Policías y gendarmes mobilizados"
-              ]
-            }
-          }
         }
       },
       {
-        "id": "s89ffc07f58",
+        "id": "s21d6783d43",
         "topic": "politique",
-        "title": "Adoption définitive du budget 2027 en France après plusieurs motions de censure",
-        "context": "Le Parlement français examinait le projet de loi de finances pour l'année 2027 dans un contexte de fortes tensions politiques et de déficit budgétaire.",
-        "summary": "Le gouvernement mené par le Premier ministre Sébastien Lecornu a validé l'adoption définitive du budget 2027. Ce vote survient après le rejet de quatre motions de censure déposées par les oppositions à l'Assemblée nationale. La loi prévoit notamment des réductions de dépenses publiques et des hausses de recettes fiscales à hauteur de 47 milliards d'euros. Le pouvoir exécutif entend désormais concentrer ses travaux sur la publication des décrets d'application.",
-        "plain": "EN CLAIR : Le gouvernement a réussi à faire adopter le budget de l'État pour 2027 en échappant aux motions de censure de l'opposition. Le texte prévoit d'importantes économies financières et des ajustements fiscaux.",
-        "chart": null,
+        "title": "Évolution des sondages et tensions en vue de la présidentielle 2027",
+        "context": "À plus de deux ans de l'échéance présidentielle de 2027, les différentes formations politiques mènent leurs travaux de positionnement et cherchent à rassembler les parrainages nécessaires. Les enquêtes d'opinion mesurent la popularité des candidats déclarés ou pressentis.",
+        "summary": "Les récents sondages d'opinion montrent des dynamiques contrastées au sein des figures politiques de droite et du centre. D'après une enquête Ipsos BVA citée par Valeurs actuelles, David Lisnard enregistre une hausse de satisfaction auprès de 24 % des sondés. Un sondage Odoxa pour la Cnams publié par Le JDD indique que 56 % des artisans et commerçants accordent leur confiance à Marine Le Pen, contre 34 % pour David Lisnard. Parallèlement, la presse souligne les difficultés d'Édouard Philippe et de Bruno Retailleau dans les intentions de vote, ainsi que les obstacles logistiques pour rassembler les 500 parrainages d'élus.",
+        "plain": "EN CLAIR : Les personnalités politiques préparent déjà la succession à l'Élysée. Les derniers sondages montrent que Marine Le Pen et David Lisnard gagnent du terrain auprès de certaines populations, tandis d'autres candidats peinent à décoller.",
+        "chart": {
+          "title": "Confiance des artisans et commerçants pour la présidence",
+          "unit": "%",
+          "items": [
+            {
+              "label": "Marine Le Pen",
+              "value": 56
+            },
+            {
+              "label": "David Lisnard",
+              "value": 34
+            }
+          ],
+          "source": {
+            "name": "Le JDD",
+            "link": "https://www.lejdd.fr/economie/sondage-exclusif-marine-le-pen-a-la-confiance-de-56-des-artisans-et-commercants-191782"
+          }
+        },
         "stakes": [
-          "La réussite du gouvernement à maintenir sa stabilité budgétaire jusqu'aux prochaines échéances électorales.",
-          "L'impact des 47 milliards d'euros d'économies et de hausses fiscales sur les ménages et les entreprises.",
-          "La capacité de l'exécutif à publier rapidement l'ensemble des décrets d'application."
+          "Les candidats moins bien placés réussiront-ils à inverser la tendance avant 2027 ?",
+          "Comment l'accès aux 500 parrainages va-t-il sélectionner les prétendants officiels ?",
+          "Quels thèmes économiques et sociaux s'imposeront durant la campagne ?"
         ],
         "sources": [
           {
+            "name": "franceinfo",
+            "title": "\"On a merdé sur la com\" : la campagne présidentielle d'Edouard Philippe dans le creux de la vague ?",
+            "link": "https://www.franceinfo.fr/elections/on-a-merde-sur-la-com-la-campagne-presidentielle-d-edouard-philippe-dans-le-creux-de-la-vague_8334696.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-20T06:03:29.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
             "name": "L'Express",
-            "title": "Le budget 2027 définitivement adopté après quatre motions de censure rejetées",
-            "link": "https://www.lexpress.fr/economie/politique-economique/le-budget-2027-definitivement-adopte-apres-quatre-motions-de-censure-rejetees-GYEGO6BQK5ALDDSTY65KG64VQE/",
-            "publishedAt": "2026-12-19T13:37:40.000Z",
+            "title": "Marine Le Pen, la candidate granitique : les leçons du baromètre Toluna-Harris Interactive-M6-RTL-L’Express",
+            "link": "https://www.lexpress.fr/politique/marine-le-pen-la-candidate-granitique-les-lecons-du-barometre-toluna-harris-interactive-m6-rtl-HM2MYWIORFBUTP7BL6TTU637XQ/",
+            "publishedAt": "2026-12-20T09:36:23.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "Présidentielle 2027 : David Lisnard signe une spectaculaire progression dans l’opinion, selon un sondage",
+            "link": "https://www.valeursactuelles.com/politique/presidentielle-2027-david-lisnard-signe-une-spectaculaire-progression-dans-lopinion-selon-un-sondage",
+            "publishedAt": "2026-12-20T10:02:00.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "Le JDD",
-            "title": "Budget bouclé, 400 décrets en suspens : la dernière ligne droite de Sébastien Lecornu",
-            "link": "https://www.lejdd.fr/politique/budget-boucle-400-decrets-en-suspens-la-derniere-ligne-droite-de-sebastien-lecornu-191755",
-            "publishedAt": "2026-12-19T19:13:20.000Z",
+            "title": "Présidentielle 2027 : Zemmour, Villepin, Polony… le casse-tête des 500 parrainages",
+            "link": "https://www.lejdd.fr/politique/presidentielle-2027-zemmour-villepin-polony-le-casse-tete-des-500-parrainages-191746",
+            "publishedAt": "2026-12-20T07:45:05.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "The New York Times",
-            "title": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
-            "link": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
-            "publishedAt": "2026-12-19T14:13:35.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "The Wall Street Journal",
-            "title": "France’s Government Survives No-Confidence Votes, Clearing Path for Budget",
-            "link": "https://www.wsj.com/world/europe/frances-government-survives-no-confidence-votes-clearing-path-for-budget-5bbe2f22?mod=rss_worldnews",
-            "publishedAt": "2026-12-18T21:37:00.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "Politico Europe",
-            "title": "France passes 2027 budget, but specter of financial crisis remains",
-            "link": "https://www.politico.eu/article/france-passes-2027-budget-but-specter-of-financial-crisis-remains/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-            "publishedAt": "2026-12-18T20:29:27.000Z",
-            "lang": "en",
-            "country": "BE"
-          }
-        ],
-        "image": {
-          "url": "https://www.lexpress.fr/resizer/v2/M6OOWLZW6NCCDBWFHMLHP4SOVE.JPG?auth=0d67a185b9103e47578007fcaf1faac91dff4cc689bcc8adf5464c32ce88bf9d&smart=true&width=4678&height=3120",
-          "credit": "L'Express",
-          "link": "https://www.lexpress.fr/economie/politique-economique/le-budget-2027-definitivement-adopte-apres-quatre-motions-de-censure-rejetees-GYEGO6BQK5ALDDSTY65KG64VQE/"
-        },
-        "i18n": {
-          "en": {
-            "title": "Final adoption of the 2027 budget in France after several motions of censure",
-            "context": "The French Parliament was examining the 2027 finance bill in a context of high political tensions and budgetary deficit.",
-            "summary": "The government led by Prime Minister Sébastien Lecornu validated the final adoption of the 2027 budget. This vote comes after the rejection of four motions of censure tabled by the opposition in the National Assembly. The law notably provides for public expenditure reductions and tax revenue increases amounting to 47 billion euros. The executive branch now intends to focus its work on the publication of implementing decrees.",
-            "plain": "IN SHORT: The government successfully passed the state budget for 2027 by evading the opposition's motions of censure. The text provides for significant financial savings and tax adjustments.",
-            "stakes": [
-              "The government's success in maintaining budgetary stability until the next electoral deadlines.",
-              "The impact of the 47 billion euros in savings and tax increases on households and businesses.",
-              "The executive's ability to quickly publish all implementing decrees."
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Aprobación definitiva del presupuesto de 2027 en Francia tras varias mociones de censura",
-            "context": "El Parlamento francés examinaba el proyecto de ley de finanzas para el año 2027 en un contexto de fuertes tensiones políticas y déficit presupuestario.",
-            "summary": "El gobierno dirigido por el primer ministro Sébastien Lecornu validó la adopción definitiva del presupuesto de 2027. Esta votación se produce tras el rechazo de cuatro mociones de censura presentadas por la oposición en la Asamblea Nacional. La ley prevé en particular reducciones de gastos públicos y aumentos de ingresos fiscales por valor de 47.000 millones de euros. El poder ejecutivo pretende ahora centrar sus trabajos en la publicación de los decretos de aplicación.",
-            "plain": "EN CLARO: El gobierno logró sacar adelante el presupuesto del Estado para 2027 eludiendo las mociones de censura de la oposición. El texto prevé importantes ahorros financieros y ajustes fiscales.",
-            "stakes": [
-              "El éxito del gobierno en mantener su estabilidad presupuestaria hasta los próximos plazos electorales.",
-              "El impacto de los 47.000 millones de euros de ahorro y aumentos fiscales en los hogares y las empresas.",
-              "La capacidad del ejecutivo para publicar rápidamente todos los decretos de aplicación."
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sd49218013d",
-        "topic": "economie",
-        "title": "Placement en liquidation judiciaire du grand magasin parisien BHV",
-        "context": "Créé il y a 170 ans, le BHV Marais est l'un des grands magasins emblématiques du commerce de la capitale française.",
-        "summary": "La direction de l'enseigne a pris la décision de placer l'établissement en liquidation judiciaire le vendredi 18 décembre. Cette démarche fait suite à l'échec de la recherche d'un repreneur en mesure de satisfaire aux exigences de reprise. L'arrêt des activités menace directement 650 emplois au sein du magasin. Les salariés s'interrogent désormais sur les modalités d'accompagnement social à venir.",
-        "plain": "EN CLAIR : Le célèbre magasin parisien BHV ferme ses portes après l'échec des négociations pour trouver un repreneur. Cette décision met en danger les emplois de 650 salariés.",
-        "chart": null,
-        "stakes": [
-          "Quel avenir social et quel accompagnement pour les 650 salariés concernés ?",
-          "Comment évoluera le secteur des grands magasins face à la baisse de la fréquentation ?",
-          "Quel réaménagement économique pour le quartier historique du Marais à Paris ?"
-        ],
-        "sources": [
-          {
-            "name": "franceinfo",
-            "title": "Le BHV, grand magasin historique, placé en liquidation judiciaire : 650 emplois menacés",
-            "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-bhv-grand-magasin-historique-place-en-liquidation-judiciaire-650-emplois-menaces_8336559.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-19T15:52:21.000Z",
+            "name": "Le JDD",
+            "title": "SONDAGE EXCLUSIF. Marine Le Pen a la confiance de 56 % des artisans et commerçants",
+            "link": "https://www.lejdd.fr/economie/sondage-exclusif-marine-le-pen-a-la-confiance-de-56-des-artisans-et-commercants-191782",
+            "publishedAt": "2026-12-20T06:22:04.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "RFI",
-            "title": "France: magasin emblématique de Paris, le BHV Marais se dirige vers une liquidation judiciaire",
-            "link": "https://www.rfi.fr/fr/france/20261219-france-magasin-embl%C3%A9matique-de-paris-le-bhv-marais-va-%C3%AAtre-plac%C3%A9-en-liquidation-judiciaire",
-            "publishedAt": "2026-12-19T17:24:16.000Z",
+            "name": "Le JDD",
+            "title": "Présidentielle 2027 : Philippe et Retailleau font campagne à l’ombre de Lisnard",
+            "link": "https://www.lejdd.fr/politique/presidentielle-2027-philippe-et-retailleau-font-campagne-a-lombre-de-lisnard-191740",
+            "publishedAt": "2026-12-20T06:15:05.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/MB8mchrEcrnGtrYxOzffgFkR_Lg/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b268f5c49939802784242.jpg",
+          "url": "https://www.franceinfo.fr/pictures/80BZmPz7Xh-MnQBjRhnQUdGWcpk/0x614:5898x3932/432x243/filters:format(jpg)/2026/12/18/6b2542d0897fa271425096.jpg",
           "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/le-bhv-grand-magasin-historique-place-en-liquidation-judiciaire-650-emplois-menaces_8336559.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "Judicial liquidation placement of the Parisian department store BHV",
-            "context": "Created 170 years ago, BHV Marais is one of the iconic department stores of the French capital's commerce.",
-            "summary": "The management of the brand made the decision to place the establishment in judicial liquidation on Friday, December 18. This step follows the failure to find a buyer able to meet the takeover requirements. The cessation of activities directly threatens 650 jobs within the store. Employees are now wondering about the upcoming social support arrangements.",
-            "plain": "IN SHORT: The famous Parisian store BHV is closing its doors after the failure of negotiations to find a buyer. This decision endangers the jobs of 650 employees.",
-            "stakes": [
-              "What social future and what support for the 650 employees concerned?",
-              "How will the department store sector evolve in the face of declining footfall?",
-              "What economic redevelopment for the historic Marais district in Paris?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Puesta en liquidación judicial de los grandes almacenes parisinos BHV",
-            "context": "Creado hace 170 años, el BHV Marais es uno de los grandes almacenes emblemáticos del comercio de la capital francesa.",
-            "summary": "La dirección de la marca tomó la decisión de poner el establecimiento en liquidación judicial el viernes 18 de diciembre. Este paso se produce tras el fracaso en la búsqueda de un comprador capaz de cumplir con los requisitos de adquisición. El cese de actividades amenaza directamente a 650 empleos dentro de la tienda. Los empleados se preguntan ahora sobre las modalidades de apoyo social venideras.",
-            "plain": "EN CLARO: La famosa tienda parisina BHV cierra sus puertas tras el fracaso de las negociaciones para encontrar un comprador. Esta decisión pone en peligro los empleos de 650 trabajadores.",
-            "stakes": [
-              "¿Qué futuro social y qué acompañamiento para los 650 empleados afectados?",
-              "¿Cómo evolucionará el sector de los grandes almacenes ante la caída de la afluencia?",
-              "¿Qué reordenación económica para el distrito histórico del Marais en París?"
-            ],
-            "chart": null
-          }
+          "link": "https://www.franceinfo.fr/elections/on-a-merde-sur-la-com-la-campagne-presidentielle-d-edouard-philippe-dans-le-creux-de-la-vague_8334696.html#xtor=RSS-3-%5Bfrance%5D"
         }
       },
       {
-        "id": "s3d0f2ed4eb",
-        "topic": "international",
-        "title": "Attaques de drones contre trois navires marchands en mer Noire",
-        "context": "La navigation commerciale en mer Noire fait l'objet de vives tensions sécuritaires depuis le début du conflit armé entre la Russie et l'Ukraine.",
-        "summary": "Trois navires marchands ont été touchés par des frappes de drones le vendredi 18 décembre à proximité des côtes de la Roumanie, pays membre de l'OTAN (l'Organisation du traité de l'Atlantique nord). L'un des bâtiments a subi un incendie et son capitaine est porté disparu. Les autorités roumaines et l'Union européenne ont vivement condamné ces agressions qu'elles attribuent à la Russie. Un protocole d'urgence est à l'étude au niveau européen pour répondre aux menaces pesant sur les voies maritimes.",
-        "plain": "EN CLAIR : Trois navires de commerce ont été ciblés par des drones au large de la Roumanie. Les dirigeants européens dénoncent une action de la Russie et préparent des mesures de soutien sécuritaire.",
+        "id": "se2938b2e0b",
+        "topic": "sport",
+        "title": "Finale de l'Euro de handball féminin entre la France et l'Allemagne",
+        "context": "L'équipe de France féminine de handball dispute le Championnat d'Europe (Euro) organisé en Pologne. Les joueuses tricolores se sont hissées jusqu'au dernier stade de la compétition continentale.",
+        "summary": "La sélection française féminine de handball affronte l'équipe d'Allemagne en finale du Championnat d'Europe à Katowice. Il s'agit de la quatrième confrontation entre les deux formations en l'espace d'un mois. La presse sportive qualifie cette affiche continentale d'affrontement classique du handball féminin européen.",
+        "plain": "EN CLAIR : Les joueuses de l'équipe de France de handball jouent la finale du championnat d'Europe contre l'Allemagne. C'est le quatrième match opposant les deux équipes depuis un mois.",
         "chart": null,
         "stakes": [
-          "Quel risque d'escalade militaire à la frontière des pays de l'OTAN ?",
-          "Comment garantir la sécurité du commerce et du transport maritime en mer Noire ?",
-          "Quelles sanctions ou réponses diplomatiques l'Union européenne va-t-elle adopter ?"
+          "L'équipe de France parviendra-t-elle à décrocher le titre européen ?",
+          "Comment cette finale influencera-t-elle la hiérarchie du handball féminin ?",
+          "Quelle sera la capacité de récupération des joueuses après l'enchaînement des matchs ?"
         ],
         "sources": [
           {
-            "name": "Le Monde (International)",
-            "title": "EN DIRECT, guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence »",
-            "link": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
-            "publishedAt": "2026-12-19T18:48:05.000Z",
+            "name": "Le Monde",
+            "title": "France-Allemagne : la « finale rêvée » des Bleues à l’Euro, aux airs de nouveau « classique » du handball",
+            "link": "https://www.lemonde.fr/sport/article/2026/12/20/france-allemagne-la-finale-revee-des-bleues-a-l-euro-aux-airs-de-nouveau-classique-du-handball_6823730_3242.html",
+            "publishedAt": "2026-12-20T10:00:09.000Z",
             "lang": "fr",
             "country": "FR"
-          },
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/13/64/0/4674/2337/644/322/60/0/3a8e9b4_ftp-1-bfknc193ie3j-afp-e2e7328.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/20/france-allemagne-la-finale-revee-des-bleues-a-l-euro-aux-airs-de-nouveau-classique-du-handball_6823730_3242.html"
+        }
+      },
+      {
+        "id": "sddd2596d9d",
+        "topic": "economie",
+        "title": "Accord pour le rachat de l'opérateur SFR par ses concurrents",
+        "context": "Le secteur des télécommunications en France est marqué par une forte concurrence entre quatre grands opérateurs. Le groupe Altice France, propriétaire de SFR, cherchait à céder sa filiale.",
+        "summary": "Les opérateurs de télécommunications Bouygues Telecom, Iliad (maison mère de Free) et Orange ont conclu un accord avec Altice France en vue du rachat de SFR. Le montant de cette transaction s'élève à 20,35 milliards d'euros. Le projet prévoit le partage et la reprise des activités de l'opérateur par ses trois concurrents historiques.",
+        "plain": "EN CLAIR : Les trois grands concurrents de SFR se sont mis d'accord pour acheter l'opérateur pour plus de 20 milliards d'euros. Cette vente va modifier le marché de la téléphonie et d'Internet en France.",
+        "chart": null,
+        "stakes": [
+          "Quelle sera la décision des autorités de la concurrence concernant ce rachat ?",
+          "Quelles seront les conséquences pour les abonnés et les prix des forfaits ?",
+          "Comment s'organisera la répartition des réseaux et des employés entre les trois acheteurs ?"
+        ],
+        "sources": [
           {
             "name": "Libération",
-            "title": "Trois navires attaqués par des drones russes en mer Noire, Bucarest réplique, les alliés européens se consultent",
-            "link": "https://www.liberation.fr/international/europe/trois-navires-attaques-par-des-drones-russes-en-mer-noire-bucarest-replique-les-allies-europeens-se-consultent-20261219_X4WOGZCKF5B5JEIPCTVMNDQSSM/",
-            "publishedAt": "2026-12-19T17:29:17.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "La Croix",
-            "title": "Que sait-on de l’attaque russe sur trois navires marchands en mer Noire ?",
-            "link": "https://www.la-croix.com/international/que-sait-on-de-l-attaque-russe-sur-trois-navires-marchands-en-mer-noire-20261219",
-            "publishedAt": "2026-12-19T15:37:10.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "BBC News",
-            "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-            "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-19T17:22:40.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "The Hindu",
-            "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
-            "link": "https://www.thehindu.com/news/international/romanian-president-blames-russia-for-drone-attacks-against-3-ships-in-black-sea/article71836070.ece",
-            "publishedAt": "2026-12-19T16:52:57.000Z",
-            "lang": "en",
-            "country": "IN"
-          },
-          {
-            "name": "The Straits Times",
-            "title": "Romania’s president blames Russia for drone strikes on ships in the Black Sea",
-            "link": "https://www.straitstimes.com/world/europe/romanian-president-blames-russia-for-drone-strikes-on-ships-in-the-black-sea",
-            "publishedAt": "2026-12-19T13:16:41.000Z",
-            "lang": "en",
-            "country": "SG"
-          },
-          {
-            "name": "RFI",
-            "title": "La Roumanie accuse la Russie après des frappes de drones contre trois navires marchands en mer Noire",
-            "link": "https://www.rfi.fr/fr/europe/20261219-la-roumanie-accuse-la-russie-apr%C3%A8s-des-frappes-de-drones-contre-trois-navires-marchands-en-mer-noire",
-            "publishedAt": "2026-12-19T15:10:04.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le Monde (International)",
-            "title": "La Roumanie accuse la Russie d’attaques de drones en mer Noire, l’UE condamne « ces actions irresponsables »",
-            "link": "https://www.lemonde.fr/international/article/2026/12/19/la-roumanie-accuse-la-russie-d-attaques-de-drones-en-mer-noire-l-ue-condamne-ces-actions-irresponsables_6823436_3210.html",
-            "publishedAt": "2026-12-19T16:39:46.000Z",
+            "title": "Vente de SFR : un pas de plus vers l’acquisition de l’opérateur par ses rivaux Bouygues, Free et Orange",
+            "link": "https://www.liberation.fr/economie/social/vente-de-sfr-un-pas-de-plus-vers-lacquisition-de-loperateur-par-ses-rivaux-bouygues-free-et-orange-20261220_XZVLJ4QWCZHKHHVBYQ73F2LVZY/",
+            "publishedAt": "2026-12-20T08:46:41.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/12/16/448/0/5392/2696/644/322/60/0/b5d343b_ftp-1-gj24byfru6zt-afp-e2qz7aj.jpg",
-          "credit": "Le Monde (International)",
-          "link": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Drone attacks against three merchant vessels in the Black Sea",
-            "context": "Commercial navigation in the Black Sea has been the subject of acute security tensions since the beginning of the armed conflict between Russia and Ukraine.",
-            "summary": "Three merchant vessels were hit by drone strikes on Friday, December 18 near the coasts of Romania, a NATO (North Atlantic Treaty Organization) member country. One of the ships suffered a fire and its captain is reported missing. Romanian authorities and the European Union strongly condemned these attacks, attributing them to Russia. An emergency protocol is under study at the European level to respond to threats weighing on maritime routes.",
-            "plain": "IN SHORT: Three commercial ships were targeted by drones off the coast of Romania. European leaders denounce an action by Russia and are preparing security support measures.",
-            "stakes": [
-              "What risk of military escalation on the border of NATO countries?",
-              "How to guarantee the security of commerce and maritime transport in the Black Sea?",
-              "What sanctions or diplomatic responses will the European Union adopt?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Ataques con drones contra tres buques mercantes en el mar Negro",
-            "context": "La navegación comercial en el mar Negro es objeto de intensas tensiones de seguridad desde el inicio del conflicto armado entre Rusia y Ucrania.",
-            "summary": "Tres buques mercantes fueron alcanzados por ataques de drones el viernes 18 de diciembre cerca de las costas de Rumanía, país miembro de la OTAN (Organización del Tratado del Atlántico Norte). Uno de los barcos sufrió un incendio y su capitán figura como desaparecido. Las autoridades rumanas y la Unión Europea condenaron enérgicamente estas agresiones que atribuyen a Rusia. Se está estudiando un protocolo de emergencia a nivel europeo para responder a las amenazas que pesan sobre las rutas marítimas.",
-            "plain": "EN CLARO: Tres barcos de comercio fueron blanco de drones frente a las costas de Rumanía. Los dirigentes europeos denuncian una acción de Rusia y preparan medidas de apoyo a la seguridad.",
-            "stakes": [
-              "¿Qué riesgo de escalada militar en la frontera de los países de la OTAN?",
-              "¿Cómo garantizar la seguridad del comercio y del transporte marítimo en el mar Negro?",
-              "¿Qué sanciones o respuestas diplomáticas adoptará la Unión Europea?"
-            ],
-            "chart": null
-          }
-        }
+        "image": null
       },
       {
-        "id": "sfce1af1f62",
-        "topic": "environnement",
-        "title": "Incendie maîtrisé dans une usine classée Seveso à Molsheim",
-        "context": "La directive européenne Seveso encadre les sites industriels manipulant des substances potentiellement dangereuses pour l'environnement et la sécurité.",
-        "summary": "Un incendie s'est déclaré le samedi 19 décembre au matin sur un site de stockage du groupe aéronautique Safran à Molsheim, dans le Bas-Rhin. L'installation est classée Seveso seuil haut en raison de ses activités industrielles. L'intervention des pompiers a permis de maîtriser le sinistre, qui a fait cinq blessés légers parmi le personnel. La préfecture a indiqué que les fumées dégagées ne présentaient pas de toxicité pour les riverains.",
-        "plain": "EN CLAIR : Un feu s'est déclaré dans une usine du groupe Safran dans le Bas-Rhin. Le sinistre a été éteint sans provoquer de blessures graves ni de pollution toxique.",
+        "id": "saa12ecf4ef",
+        "topic": "economie",
+        "title": "Cyberattaque ciblant le fichier fidélité des magasins E. Leclerc",
+        "context": "Les grandes enseignes de distribution gèrent des bases de données contenant des informations personnelles sur leurs clients inscrits aux programmes de fidélité.",
+        "summary": "Le groupe de grande distribution E. Leclerc a prévenu sa clientèle qu'une cyberattaque avait ciblé les données de son système de fidélité le 18 décembre. L'entreprise indique que l'incident technique est sous contrôle et précise que les coordonnées bancaires de ses clients n'ont pas été compromises lors de cette intrusion.",
+        "plain": "EN CLAIR : Les supermarchés Leclerc ont subi un piratage informatique touchant la carte de fidélité des clients. L'entreprise affirme que le problème est réglé et que les informations bancaires restent en sécurité.",
         "chart": null,
         "stakes": [
-          "Quelles sont les causes exactes du départ de feu sur ce site Seveso ?",
-          "Quelles mesures de sécurité supplémentaires seront adoptées par l'industriel ?",
-          "Comment garantir la transparence des analyses sanitaires et environnementales pour les habitants ?"
+          "Quelles données personnelles précises ont été obtenues par les pirates ?",
+          "Quel est le risque de tentatives de hameçonnage pour les clients concernés ?",
+          "Comment le groupe va-t-il renforcer la protection de ses systèmes d'information ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Le groupe E. Leclerc victime d’une cyberattaque visant les données des clients de son programme de fidélité",
+            "link": "https://www.liberation.fr/economie/economie-numerique/le-groupe-e-leclerc-victime-dune-cyberattaque-visant-les-donnees-des-clients-de-son-programme-de-fidelite-20261220_2C2G2QXIEJGW5IWLC27B74IZ3M/",
+            "publishedAt": "2026-12-20T09:53:47.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": null
+      },
+      {
+        "id": "sdb87af84e7",
+        "topic": "environnement",
+        "title": "Incendie et mesure de confinement sur un site industriel classé Seveso en Alsace",
+        "context": "Les sites industriels classés Seveso sont des établissements présentant des risques d'accidents majeurs, soumis à des règles de sécurité et de prévention très strictes.",
+        "summary": "Un incendie s'est déclaré le samedi 19 décembre dans une usine du groupe Safran située dans le Bas-Rhin, un établissement classé Seveso. La gravité du sinistre a nécessité l'intervention de près d'une centaine de sapeurs-pompiers, causé des blessures légères et conduit les autorités à ordonner un confinement préventif des riverains.",
+        "plain": "EN CLAIR : Un feu s'est déclaré dans une usine chimique et industrielle Safran en Alsace. Des habitants ont dû rester chez eux par sécurité pendant que les pompiers éteignaient l'incendie.",
+        "chart": null,
+        "stakes": [
+          "Quelle est l'origine exacte du départ de feu dans cette usine ?",
+          "Quels sont les impacts environnementaux et sanitaires des fumées dégagées ?",
+          "Quand les installations industrielles concernées pourront-elles redémarrer ?"
         ],
         "sources": [
           {
             "name": "franceinfo",
-            "title": "Dans le Bas-Rhin, un incendie sur un site industriel classé Seveso fait quatre blessés",
-            "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/un-incendie-sur-un-site-industriel-classe-seveso-dans-le-bas-rhin-fait-quatre-blesses_8336487.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-19T15:20:25.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "franceinfo",
-            "title": "Un incendie sur un site industriel classé Seveso seuil haut dans le Bas-Rhin, cinq personnes légèrement blessées",
-            "link": "https://www.franceinfo.fr/faits-divers/incendie/un-incendie-en-cours-sur-un-site-industriel-classe-seveso-seuil-haut-dans-le-bas-rhin-les-personnes-a-proximite-invitees-a-se-confiner_8336301.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-19T11:52:12.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Euronews",
-            "title": "Alsace : cinq blessés dans l'incendie d'une usine Safran classée à haut risque",
-            "link": "https://fr.euronews.com/2026/12/19/alsace-cinq-blesses-dans-lincendie-dune-usine-safran-classee-a-haut-risque",
-            "publishedAt": "2026-12-19T15:13:09.000Z",
+            "title": "Incendie dans une usine classée Seveso en Alsace : des blessés et des habitants confinés",
+            "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendie-dans-une-usine-classee-seveso-en-alsace-des-blesses-et-des-habitants-confines_8336832.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-19T21:15:07.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/YbPTAER3sI_Ranygqj-Zi_xvgT0/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b2677d209dfd451219579.jpg",
+          "url": "https://www.franceinfo.fr/pictures/4Qfz2tErHnknqxksUmv33k_Ygss/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/19/6b26d7c80ffd0470667170.jpg",
           "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/un-incendie-sur-un-site-industriel-classe-seveso-dans-le-bas-rhin-fait-quatre-blesses_8336487.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "Contained fire in a Seveso-classified plant in Molsheim",
-            "context": "The European Seveso directive regulates industrial sites handling substances potentially dangerous to the environment and safety.",
-            "summary": "A fire broke out on the morning of Saturday, December 19 at a storage site of the aerospace group Safran in Molsheim, in the Bas-Rhin department. The facility is classified as high-threshold Seveso due to its industrial activities. Firefighters' intervention brought the blaze under control, which resulted in five minor injuries among the staff. The prefecture indicated that the smoke released presented no toxicity for local residents.",
-            "plain": "IN SHORT: A fire broke out in a Safran group factory in Bas-Rhin. The blaze was extinguished without causing serious injuries or toxic pollution.",
-            "stakes": [
-              "What are the exact causes of the fire outbreak at this Seveso site?",
-              "What additional security measures will be adopted by the industrialist?",
-              "How to guarantee the transparency of health and environmental analyses for the inhabitants?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Incendio controlado en una fábrica clasificada Seveso en Molsheim",
-            "context": "La directiva europea Seveso regula los sitios industriales que manipulan sustancias potencialmente peligrosas para el medio ambiente y la seguridad.",
-            "summary": "Un incendio se declaró el sábado 19 de diciembre por la mañana en un centro de almacenamiento del grupo aeroespacial Safran en Molsheim, en el departamento de Bajo Rin. La instalación está clasificada como Seveso umbral alto debido a sus actividades industriales. La intervención de los bomberos permitió controlar el siniestro, que causó cinco heridos leves entre el personal. La prefectura indicó que el humo emitido no presentaba toxicidad para los vecinos.",
-            "plain": "EN CLARO: Se declaró un fuego en una fábrica del grupo Safran en el Bajo Rin. El siniestro fue apagado sin provocar lesiones graves ni contaminación tóxica.",
-            "stakes": [
-              "¿Cuáles son las causas exactas del inicio del fuego en este sitio Seveso?",
-              "¿Qué medidas de seguridad adicionales adoptará el industrial?",
-              "¿Cómo garantizar la transparencia de los análisis sanitarios y medioambientales para los habitantes?"
-            ],
-            "chart": null
-          }
+          "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendie-dans-une-usine-classee-seveso-en-alsace-des-blesses-et-des-habitants-confines_8336832.html#xtor=RSS-3-%5Bfrance%5D"
         }
       },
       {
-        "id": "s84c5cc4ca6",
-        "topic": "politique",
-        "title": "Débats et déclarations autour de la préparation de la présidentielle 2027",
-        "context": "Bien que l'échéance présidentielle française soit fixée à 2027, les différentes formations politiques mènent déjà des discussions stratégiques et des propositions théoriques.",
-        "summary": "Les échanges politiques se multiplient à droite comme à gauche en vue du scrutin présidentiel de 2027. David Lisnard a formulé une proposition visant à étendre la déchéance de nationalité aux binationaux condamnés pour délinquance grave et répétée, tout en s'opposant vivement aux positions de François Bayrou. Dans le même temps, des analyses soulignent les difficultés de la gauche face au vieillissement de l'électorat, tandis que les mouvements d'opposition ajustent leurs alliances stratégiques.",
-        "plain": "EN CLAIR : Les leaders politiques français multiplient les propositions et les critiques réciproques en vue de l'élection présidentielle de 2027.",
+        "id": "s94f9d73bf1",
+        "topic": "economie",
+        "title": "Appel des commerçants indépendants au décalage du calendrier des soldes",
+        "context": "Les soldes d'hiver constituent une période commerciale réglementée par l'État, dont la date de démarrage fixe le rythme des promotions dans les magasins physiques.",
+        "summary": "Constatant une baisse nette de la fréquentation dans les centres-villes, le président de la Confédération des commerçants de France a réitéré sa demande d'un report des soldes d'hiver. L'organisation professionnelle souhaite que le gouvernement décale le début des promotions de trois semaines afin de permettre aux commerçants de préserver leurs marges plus longtemps.",
+        "plain": "EN CLAIR : Les représentants des commerçants de centre-ville demandent au gouvernement de repousser les soldes d'hiver de trois semaines pour leur laisser le temps de vendre leurs produits au prix normal.",
         "chart": null,
         "stakes": [
-          "Comment les propositions sur la nationalité et la sécurité vont-elles structurer le débat électoral ?",
-          "Quelle réponse la gauche apportera-t-elle à l'évolution démographique des votants ?",
-          "Comment se positionneront les partis face aux candidatures émergentes ?"
-        ],
-        "sources": [
-          {
-            "name": "Le Monde",
-            "title": "Présidentielle 2027 : « Si le vieillissement électoral s’impose à l’ensemble des partis, c’est à la gauche qu’il porte plus préjudice »",
-            "link": "https://www.lemonde.fr/idees/article/2026/12/19/presidentielle-2027-si-le-vieillissement-electoral-s-impose-a-l-ensemble-des-partis-c-est-a-la-gauche-qu-il-porte-plus-prejudice_6823429_3232.html",
-            "publishedAt": "2026-12-19T16:00:06.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "La Croix",
-            "title": "Élargir les cas de déchéance de nationalité, décryptage de la proposition de David Lisnard",
-            "link": "https://www.la-croix.com/politique/elargir-les-cas-de-decheance-de-nationalite-decryptage-de-la-proposition-de-david-lisnard-20261219",
-            "publishedAt": "2026-12-19T17:02:38.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "L'Express",
-            "title": "Présidentielle 2027 : les doutes de Bruno Retailleau sur le phénomène Lisnard",
-            "link": "https://www.lexpress.fr/politique/lr/presidentielle-2027-les-doutes-de-bruno-retailleau-sur-le-phenomene-lisnard-QLUXGJ2H3NHLDGBE4U6ZT2VLVU/",
-            "publishedAt": "2026-12-19T16:00:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Valeurs actuelles",
-            "title": "Présidentielle 2027 : « Il faut partir maintenant », David Lisnard somme François Bayrou d’arrêter de « squatter la République »",
-            "link": "https://www.valeursactuelles.com/politique/presidentielle-2027-il-faut-partir-maintenant-david-lisnard-somme-francois-bayrou-darreter-de-squatter-la-republique",
-            "publishedAt": "2026-12-19T14:10:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le JDD",
-            "title": "Présidentielle 2027 : Sarah Knafo, fidèle à Zemmour et courtisée par toute la droite",
-            "link": "https://www.lejdd.fr/politique/presidentielle-2027-sarah-knafo-fidele-a-zemmour-et-courtisee-par-toute-la-droite-191737",
-            "publishedAt": "2026-12-19T19:00:03.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/509a7d4_upload-1-13zrfn8yht4r-frame-875.jpg",
-          "credit": "Le Monde",
-          "link": "https://www.lemonde.fr/idees/article/2026/12/19/presidentielle-2027-si-le-vieillissement-electoral-s-impose-a-l-ensemble-des-partis-c-est-a-la-gauche-qu-il-porte-plus-prejudice_6823429_3232.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Debates and declarations surrounding the preparation for the 2027 presidential election",
-            "context": "Although the French presidential deadline is set for 2027, the various political formations are already conducting strategic discussions and theoretical proposals.",
-            "summary": "Political exchanges are multiplying both on the right and the left ahead of the 2027 presidential ballot. David Lisnard put forward a proposal aimed at extending the forfeiture of nationality to dual nationals convicted of serious and repeated delinquency, while strongly opposing François Bayrou's positions. At the same time, analyses highlight the left's difficulties in the face of the aging electorate, while opposition movements adjust their strategic alliances.",
-            "plain": "IN SHORT: French political leaders are multiplying proposals and mutual criticisms with a view to the 2027 presidential election.",
-            "stakes": [
-              "How will proposals on nationality and security structure the electoral debate?",
-              "What response will the left provide to the demographic evolution of voters?",
-              "How will parties position themselves in the face of emerging candidacies?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Debates y declaraciones en torno a la preparación de las presidenciales de 2027",
-            "context": "Aunque el plazo presidencial francés está fijado para 2027, las distintas formaciones políticas ya llevan a cabo discusiones estratégicas y propuestas teóricas.",
-            "summary": "Los intercambios políticos se multiplican tanto en la derecha como en la izquierda de cara a los comicios presidenciales de 2027. David Lisnard formuló una propuesta destinada a ampliar la retirada de la nacionalidad a los binacionales condenados por delincuencia grave y reiterada, al tiempo que se oponía firmemente a las posturas de François Bayrou. Al mismo tiempo, los análisis señalan las dificultades de la izquierda ante el envejecimiento del electorado, mientras los movimientos de oposición ajustan sus alianzas estratégicas.",
-            "plain": "EN CLARO: Los líderes políticos franceses multiplican las propuestas y las críticas recíprocas con vistas a las elecciones presidenciales de 2027.",
-            "stakes": [
-              "¿Cómo estructurarán las propuestas sobre la nacionalidad y la seguridad el debate electoral?",
-              "¿Qué respuesta dará la izquierda a la evolución demográfica de los votantes?",
-              "¿Cómo se posicionarán los partidos frente a las candidaturas emergentes?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s54358e75fd",
-        "topic": "societe",
-        "title": "Au moins 19 morts dans le naufrage d'un canot au large de Lampedusa",
-        "context": "L'île italienne de Lampedusa constitue l'un des principaux points d'arrivée des embarcations de migrants traversant la mer Méditerranée depuis le nord de l'Afrique.",
-        "summary": "Un canot pneumatique transportant 49 personnes et parti des côtes libyennes s'est brisé contre les rochers de Lampedusa dans la nuit du vendredi 18 décembre. Le bilan provisoire s'élève à 19 victimes, parmi lesquelles figurent des femmes et des enfants. Les secours ont pu secourir 32 rescapés, tandis que des recherches se poursuivent pour retrouver d'éventuels disparus. L'événement a suscité de vives réactions de la Croix-Rouge et des autorités italiennes sur la sécurité en mer.",
-        "plain": "EN CLAIR : Une embarcation de migrants s'est écrasée contre des rochers près d'une île italienne. Le drame a fait au moins 19 morts et relance le débat sur les traversées maritimes.",
-        "chart": null,
-        "stakes": [
-          "Quelles réponses européennes pour éviter de nouveaux drames meurtriers en Méditerranée ?",
-          "Comment lutter plus efficacement contre les réseaux de passeurs informels ?",
-          "Quel soutien humanitaire apporter aux rescapés et aux zones d'accueil insulaires ?"
-        ],
-        "sources": [
-          {
-            "name": "BBC News",
-            "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-            "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-18T16:24:32.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "The Hindu",
-            "title": "Death toll in migrant shipwreck off Italy rises to 19, including nine children",
-            "link": "https://www.thehindu.com/news/international/death-toll-in-migrant-shipwreck-off-italy-rises-to-19-including-nine-children/article71835559.ece",
-            "publishedAt": "2026-12-19T14:34:32.000Z",
-            "lang": "en",
-            "country": "IN"
-          },
-          {
-            "name": "South China Morning Post",
-            "title": "Italy death toll in migrant shipwreck rises to 17, all women and children",
-            "link": "https://www.scmp.com/news/world/europe/article/3378721/italy-death-toll-migrant-shipwreck-rises-17-all-women-and-children",
-            "publishedAt": "2026-12-19T12:02:47.000Z",
-            "lang": "en",
-            "country": "HK"
-          },
-          {
-            "name": "ANSA",
-            "title": "Naufragio a Lampedusa, i morti salgono a 19. Piantedosi: 'Nessuna sottovalutazione'",
-            "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/19/naufragio-a-lampedusa-i-morti-salgono-a-19.-piantedosi-nessuna-sottovalutazione_2cc5aef9-708c-4b5d-84ef-2ec78846f88c.html",
-            "publishedAt": "2026-12-19T18:47:13.000Z",
-            "lang": "it",
-            "country": "IT"
-          },
-          {
-            "name": "Euronews",
-            "title": "Lampedusa : le bilan du naufrage d'une embarcation de migrants grimpe à 19 morts",
-            "link": "https://fr.euronews.com/2026/12/19/lampedusa-le-bilan-du-naufrage-dune-embarcation-de-migrants-grimpe-a-19-morts",
-            "publishedAt": "2026-12-19T16:34:02.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le Monde (International)",
-            "title": "A Lampedusa, deux nouveaux corps retrouvés après le naufrage d’un canot contre les rochers de l’île, portant le bilan à 19 morts",
-            "link": "https://www.lemonde.fr/international/article/2026/12/19/a-lampedusa-deux-nouveaux-corps-retrouves-apres-le-naufrage-d-un-canot-contre-les-rochers-de-l-ile-portant-le-bilan-a-17-morts_6823417_3210.html",
-            "publishedAt": "2026-12-19T12:06:22.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0c1/live/43ccbcb0-fb07-11f1-b462-6bbda1ac84cb.jpg",
-          "credit": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
-        },
-        "i18n": {
-          "en": {
-            "title": "At least 19 dead in dinghy shipwreck off Lampedusa",
-            "context": "The Italian island of Lampedusa is one of the main arrival points for migrant boats crossing the Mediterranean Sea from North Africa.",
-            "summary": "A rubber dinghy carrying 49 people, which set off from the Libyan coast, broke apart against the rocks of Lampedusa on the night of Friday, December 18. The provisional death toll stands at 19 victims, including women and children. Rescuers were able to save 32 survivors, while searches continue to find any missing persons. The event has sparked strong reactions from the Red Cross and Italian authorities regarding maritime safety.",
-            "plain": "IN SHORT: A migrant boat crashed against rocks near an Italian island. The tragedy left at least 19 dead and revives the debate on maritime crossings.",
-            "stakes": [
-              "What European responses can prevent further deadly tragedies in the Mediterranean?",
-              "How to more effectively combat informal smuggling networks?",
-              "What humanitarian support should be provided to survivors and insular reception areas?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Al menos 19 muertos en el naufragio de una patera frente a Lampedusa",
-            "context": "La isla italiana de Lampedusa es uno de los principales puntos de llegada de las embarcaciones de migrantes que cruzan el mar Mediterráneo desde el norte de África.",
-            "summary": "Una embarcación neumática que transportaba a 49 personas y había zarpado de las costas libias se estrelló contra las rocas de Lampedusa en la noche del viernes 18 de diciembre. El balance provisional asciende a 19 víctimas, entre las que figuran mujeres y niños. Los equipos de rescate pudieron salvar a 32 supervivientes, mientras continúan las búsqueda para encontrar a posibles desaparecidos. El suceso ha suscitado fuertes reacciones de la Cruz Roja y de las autoridades italianas sobre la seguridad en el mar.",
-            "plain": "EN CLARO: Una embarcación de migrantes chocó contra unas rocas cerca de una isla italiana. El drama dejó al menos 19 muertos y reaviva el debate sobre las travesías marítimas.",
-            "stakes": [
-              "¿Qué respuestas europeas para evitar nuevos dramas mortales en el Mediterráneo?",
-              "¿Cómo luchar con mayor eficacia contra las redes de traficantes informales?",
-              "¿Qué apoyo humanitario se debe brindar a los supervivientes y a las zonas de acogida insulares?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s14c39f4727",
-        "topic": "justice",
-        "title": "Retenue de la circonstance d'aggravation pour racisme par la justice",
-        "context": "La qualification juridique d'une infraction permet à la justice d'alourdir les peines encourues lorsque des motifs discriminatoires sont établis.",
-        "summary": "La justice a retenu la circonstance aggravante de racisme dans le cadre d'une procédure criminelle concernant un meurtre survenu à Crépol en 2023. Cette décision relance les débats médiatiques et juridiques autour de la notion de racisme anti-Blancs. Tandis que des commentateurs estiment que ce motif doit être reconnu par le droit sans distinction d'origine, d'autres observateurs soutiennent que l'usage de cette expression repose sur des représentations controversées.",
-        "plain": "EN CLAIR : La justice a retenu un motif raciste dans le dossier d'un drame survenu en 2023. Cette décision alimente les discussions sur l'application des lois contre les discriminations.",
-        "chart": null,
-        "stakes": [
-          "Comment les juges caractérisent-ils les motifs discriminatoires dans le droit pénal ?",
-          "Quelle influence cette décision aura-t-elle sur la jurisprudence des procès futurs ?",
-          "Comment ce débat juridique s'inscrit-il dans le climat politique français ?"
-        ],
-        "sources": [
-          {
-            "name": "La Croix",
-            "title": "« Racisme anti-Blancs » : comment cette notion controversée s’impose dans le débat",
-            "link": "https://www.la-croix.com/societe/racisme-anti-blancs-comment-cette-notion-controversee-s-impose-dans-le-debat-20261219",
-            "publishedAt": "2026-12-19T13:16:20.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Valeurs actuelles",
-            "title": "Olivier Maulin : « Le racisme fantôme »",
-            "link": "https://www.valeursactuelles.com/clubvaleurs/culture/olivier-maulin-le-racisme-fantome",
-            "publishedAt": "2026-12-19T19:00:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://i.la-croix.com/x/2026/12/18/2617930-une-stele-erigee-en-memoire-de-thomas-perotto-pres.jpg",
-          "credit": "La Croix",
-          "link": "https://www.la-croix.com/societe/racisme-anti-blancs-comment-cette-notion-controversee-s-impose-dans-le-debat-20261219"
-        },
-        "i18n": {
-          "en": {
-            "title": "Judiciary includes aggravating circumstance of racism",
-            "context": "The legal characterization of an offense allows the justice system to increase potential penalties when discriminatory motives are established.",
-            "summary": "The judiciary has included the aggravating circumstance of racism in criminal proceedings concerning a murder that occurred in Crépol in 2023. This decision has reignited media and legal debates surrounding the notion of anti-white racism. While some commentators believe this motive must be recognized by law without distinction of origin, other observers argue that the use of this expression relies on controversial representations.",
-            "plain": "IN SHORT: The justice system included a racist motive in the case of a tragedy that occurred in 2023. This decision fuels discussions on the enforcement of anti-discrimination laws.",
-            "stakes": [
-              "How do judges characterize discriminatory motives in criminal law?",
-              "What influence will this decision have on the jurisprudence of future trials?",
-              "How does this legal debate fit into the French political climate?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "La justicia retiene la circunstancia agravante por racismo",
-            "context": "La calificación jurídica de una infracción permite a la justicia endurecer las penas aplicables cuando se establecen motivos discriminatorios.",
-            "summary": "La justicia ha retenido la circunstancia agravante de racismo en el marco de un procedimiento penal relativo a un homicidio ocurrido en Crépol en 2023. Esta decisión reaviva los debates mediáticos y jurídicos en torno a la noción de racismo anti-blancos. Mientras que algunos comentaristas consideran que este motivo debe ser reconocido por el derecho sin distinción de origen, otros observadores sostienen que el uso de esta expresión se basa en representaciones controvertidas.",
-            "plain": "EN CLARO: La justicia retuvo un motivo racista en el expediente de un drama ocurrido en 2023. Esta decisión alimenta las discusiones sobre la aplicación de las leyes contra las discriminaciones.",
-            "stakes": [
-              "¿Cómo caracterizan los jueces los motivos discriminatorios en el derecho penal?",
-              "¿Qué influencia tendrá esta decisión en la jurisprudencia de futuros juicios?",
-              "¿Cómo se integra este debate jurídico en el clima político francés?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "scc53c71ad4",
-        "topic": "international",
-        "title": "Les États régionaux allemands étudient l'interdiction du parti AfD",
-        "context": "En Allemagne, la Loi fondamentale permet de demander l'interdiction d'une formation politique jugée contraire aux principes démocratiques.",
-        "summary": "Douze des seize Länder allemands se sont prononcés en faveur d'une motion visant à évaluer la possibilité constitutionnelle de bannir le parti d'extrême droite Alternative pour l'Allemagne (AfD). La mesure vise à charger une commission d'analyser la conformité du parti avec les exigences légales. Cette initiative suscite d'intenses discussions : ses partisans mettent en avant la défense de la démocratie, tandis que ses contradicteurs craignent de renforcer la popularité de l'organisation.",
-        "plain": "EN CLAIR : La majorité des régions allemandes souhaite étudier la possibilité légale d'interdire le parti d'extrême droite AfD pour atteinte aux règles constitutionnelles.",
-        "chart": null,
-        "stakes": [
-          "La Cour constitutionnelle allemande sera-t-elle saisie d'une procédure de bannissement ?",
-          "Quels risques politiques comporterait une interdiction pour la stabilité du pays ?",
-          "Comment la décision influencera-t-elle le paysage politique allemand avant les prochaines élections ?"
-        ],
-        "sources": [
-          {
-            "name": "L'Express",
-            "title": "En Allemagne, les Lander ouvrent la voie à une possible interdiction de l'AfD",
-            "link": "https://www.lexpress.fr/monde/europe/en-allemagne-les-lander-ouvrent-la-voie-a-une-possible-interdiction-de-lafd-XXNQEQLBNZFWFCBKHSZLEDYMUA/",
-            "publishedAt": "2026-12-19T15:28:42.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "BBC News",
-            "title": "German states back commission to assess possible ban on far-right AfD",
-            "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-19T10:16:49.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "Sky News",
-            "title": "German states back motion which could lead to ban of far-right AfD party",
-            "link": "https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362",
-            "publishedAt": "2026-12-18T15:46:00.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "Politico Europe",
-            "title": "German states approve step toward possible ban of far-right AfD",
-            "link": "https://www.politico.eu/article/german-states-approve-step-toward-a-possible-ban-of-far-right-afd-intensifying-long-running-debate/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-            "publishedAt": "2026-12-18T12:25:32.000Z",
-            "lang": "en",
-            "country": "BE"
-          },
-          {
-            "name": "El País",
-            "title": "Alemania, frente al dilema de frenar a la extrema derecha de AfD, que ya está en el poder",
-            "link": "https://elpais.com/internacional/2026-12-19/alemania-frente-al-dilema-de-frenar-a-la-extrema-derecha-de-afd-ya-en-el-poder.html",
-            "publishedAt": "2026-12-19T17:36:47.000Z",
-            "lang": "es",
-            "country": "ES"
-          }
-        ],
-        "image": {
-          "url": "https://www.lexpress.fr/resizer/v2/VDV3ZC2DHVA4TBDTVUBGIPXWJM.JPG?auth=65905d6203740383cf83953f2a02c849b377f22485868a2a546c50ccab594333&smart=true&width=6090&height=4060",
-          "credit": "L'Express",
-          "link": "https://www.lexpress.fr/monde/europe/en-allemagne-les-lander-ouvrent-la-voie-a-une-possible-interdiction-de-lafd-XXNQEQLBNZFWFCBKHSZLEDYMUA/"
-        },
-        "i18n": {
-          "en": {
-            "title": "German regional states study banning the AfD party",
-            "context": "In Germany, the Basic Law allows for requests to ban a political formation deemed contrary to democratic principles.",
-            "summary": "Twelve of the sixteen German federal states have voted in favor of a motion aimed at assessing the constitutional possibility of banning the far-right Alternative for Germany (AfD) party. The measure aims to task a commission with analyzing the party's compliance with legal requirements. This initiative has sparked intense discussions: its supporters emphasize the defense of democracy, while its opponents fear it could boost the organization's popularity.",
-            "plain": "IN SHORT: The majority of German regions want to study the legal possibility of banning the far-right AfD party for violating constitutional rules.",
-            "stakes": [
-              "Will the German Constitutional Court be petitioned with a ban procedure?",
-              "What political risks would a ban entail for the country's stability?",
-              "How will the decision influence the German political landscape ahead of the upcoming elections?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Los estados federados alemanes estudian la prohibición del partido AfD",
-            "context": "En Alemania, la Ley Fundamental permite solicitar la prohibición de una formación política considerada contraria a los principios democráticos.",
-            "summary": "Doce de los dieciséis estados federados alemanes se han pronunciado a favor de una moción destinada a evaluar la posibilidad constitucional de prohibir el partido de extrema derecha Alternativa para Alemania (AfD). La medida busca encargar a una comisión que analice la conformidad del partido con los requisitos legales. Esta iniciativa suscita intensos debates: sus partidarios destacan la defensa de la democracia, mientras que sus detractores temen que refuerce la popularidad de la organización.",
-            "plain": "EN CLARO: La mayoría de las regiones alemanas desea estudiar la posibilidad legal de prohibir el partido de extrema derecha AfD por vulnerar las normas constitucionales.",
-            "stakes": [
-              "¿Será recurrido el Tribunal Constitucional alemán con un procedimiento de prohibición?",
-              "¿Qué riesgos políticos comportaría una prohibición para la estabilidad del país?",
-              "¿Cómo influirá la decisión en el panorama político alemán de cara a las próximas elecciones?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s3465e3a8ab",
-        "topic": "environnement",
-        "title": "Suspension des activités de la mine de cuivre Los Bronces au Chili",
-        "context": "Le Chili est l'un des premiers producteurs mondiaux de cuivre, un minerai stratégique utilisé massivement dans l'industrie et les technologies.",
-        "summary": "La justice et les autorités environnementales du Chili ont ordonné l'arrêt temporaire des opérations sur le site minier de Los Bronces, situé à proximité de Santiago. Cette mesure fait suite à un déversement d'eau polluée contenant des concentrations excessives de manganèse. La contamination a contraint six usines de traitement de l'eau potable à interrompre leurs activités par précaution pour approvisionner la population.",
-        "plain": "EN CLAIR : Une importante mine de cuivre chilienne doit arrêter ses activités pendant dix jours après une fuite de produits chimiques ayant menacé le réseau d'eau potable de la capitale.",
-        "chart": null,
-        "stakes": [
-          "Quels sont les impacts environnementaux à long terme sur la ressource en eau de la région ?",
-          "Quelle sanction ou réparation financière sera imposée à la compagnie minière ?",
-          "Comment concilier l'exploitation des métaux stratégiques et la préservation de la santé publique ?"
-        ],
-        "sources": [
-          {
-            "name": "Le Monde (International)",
-            "title": "Au Chili, la justice ordonne l’arrêt des activités dans l’une des plus grandes mines de cuivre près de Santiago, en raison d’un déversement polluant",
-            "link": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html",
-            "publishedAt": "2026-12-19T17:07:52.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "BBC News",
-            "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-            "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-19T19:07:20.000Z",
-            "lang": "en",
-            "country": "GB"
-          }
-        ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/12/19/459/0/5500/2750/644/322/60/0/c556d3d_upload-1-2gfunfkk7ihv-2024-04-26t181703z-954502716-rc2m7s9lc6g4-rtrmadp-3-anglo-american-m-a-bhp-group-au.JPG",
-          "credit": "Le Monde (International)",
-          "link": "https://www.lemonde.fr/international/article/2026/12/19/au-chili-la-justice-ordonne-l-arret-des-activites-dans-l-une-des-plus-grandes-mines-de-cuivre-pres-de-santiago-en-raison-d-un-deversement-polluant_6823438_3210.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Suspension of operations at the Los Bronces copper mine in Chile",
-            "context": "Chile is one of the world's leading producers of copper, a strategic mineral used extensively in industry and technology.",
-            "summary": "Chile's judiciary and environmental authorities have ordered the temporary shutdown of operations at the Los Bronces mining site, located near Santiago. This measure follows a polluted water spill containing excessive concentrations of manganese. The contamination forced six drinking water treatment plants to suspend their operations as a precaution to supply the population.",
-            "plain": "IN SHORT: A major Chilean copper mine must stop operations for ten days following a chemical leak that threatened the capital's drinking water supply.",
-            "stakes": [
-              "What are the long-term environmental impacts on the region's water resources?",
-              "What sanction or financial compensation will be imposed on the mining company?",
-              "How to reconcile the extraction of strategic metals with the preservation of public health?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Suspensión de las actividades de la mina de cobre Los Bronces en Chile",
-            "context": "Chile es uno de los principales productores mundiales de cobre, un mineral estratégico utilizado de forma masiva en la industria y las tecnologías.",
-            "summary": "La justicia y las autoridades medioambientales de Chile han ordenado el cese temporal de las operaciones en el yacimiento minero de Los Bronces, situado cerca de Santiago. Esta medida se produce tras un vertido de agua contaminada con concentraciones excesivas de manganeso. La contaminación obligó a seis plantas de tratamiento de agua potable a interrumpir sus actividades por precaución para abastecer a la población.",
-            "plain": "EN CLARO: Una importante mina de cobre chilena debe detener sus actividades durante diez días tras una fuga de productos químicos que amenazó la red de agua potable de la capital.",
-            "stakes": [
-              "¿Cuáles son los impactos medioambientales a largo plazo sobre los recursos hídricos de la región?",
-              "¿Qué sanción o reparación financiera se impondrá a la compañía minera?",
-              "¿Cómo conciliar la explotación de metales estratégicos y la preservación de la salud pública?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s309b41b52f",
-        "topic": "international",
-        "title": "L'administration américaine ouvre la voie à l'expulsion de réfugiés somaliens",
-        "context": "Le statut de réfugié octroyé par les États-Unis permet à des ressortissants étrangers d'éviter un renvoi vers des zones de conflit.",
-        "summary": "Le département d'État des États-Unis a entamé des procédures visant à révoquer le maintien de près de 4 500 réfugiés somaliens ne disposant pas du statut de résident permanent. L'administration invoque des raisons de sécurité nationale pour justifier cette mesure collective. Cette décision s'inscrit dans un durcissement global de la politique migratoire américaine, qui suscite des inquiétudes chez les organisations de défense des droits humains.",
-        "plain": "EN CLAIR : Le gouvernement américain a décidé d'engager le renvoi de plusieurs milliers de réfugiés originaires de Somalie en avançant des motifs de sécurité.",
-        "chart": null,
-        "stakes": [
-          "Quel sort juridique et humanitaire attend les réfugiés visés par les ordonnances d'expulsion ?",
-          "Comment les tribunaux américains apprécieront-ils la légalité de cette décision administrative ?",
-          "Quelles seront les répercussions diplomatiques sur les relations entre les États-Unis et la Somalie ?"
-        ],
-        "sources": [
-          {
-            "name": "BBC News",
-            "title": "US says thousands of Somali refugees could be deported",
-            "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-19T07:27:23.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "The Guardian",
-            "title": "Rubio says Somali refugees in US without permanent residence status can be deported",
-            "link": "https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department",
-            "publishedAt": "2026-12-19T16:16:45.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "The Washington Post",
-            "title": "Trump administration paves way to deport more than 4,000 Somali refugees",
-            "link": "https://www.washingtonpost.com/politics/2026/12/19/trump-administration-paves-way-deport-more-than-4000-somali-refugees/",
-            "publishedAt": "2026-12-19T13:57:12.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "El País",
-            "title": "La Administración Trump alega que miles de refugiados somalíes son una amenaza para EE UU y ordena la deportación",
-            "link": "https://elpais.com/us/2026-12-19/la-administracion-trump-alega-que-miles-de-refugiados-somalies-son-una-amenaza-para-ee-uu-y-ordena-la-deportacion.html",
-            "publishedAt": "2026-12-19T15:43:37.000Z",
-            "lang": "es",
-            "country": "ES"
-          },
-          {
-            "name": "RFI",
-            "title": "États-Unis: l'administration Trump ouvre la voie à l'expulsion de milliers de réfugiés somaliens",
-            "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261219-%C3%A9tats-unis-l-administration-trump-ouvre-la-voie-%C3%A0-l-expulsion-de-milliers-de-r%C3%A9fugi%C3%A9s-somaliens",
-            "publishedAt": "2026-12-19T17:42:07.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d5f1/live/c31d2760-fb71-11f1-ac4f-8f30bb2726a5.jpg",
-          "credit": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
-        },
-        "i18n": {
-          "en": {
-            "title": "US administration paves the way for expulsion of Somali refugees",
-            "context": "Refugee status granted by the United States allows foreign nationals to avoid being returned to conflict zones.",
-            "summary": "The United States Department of State has initiated procedures aimed at revoking the residency status of nearly 4,500 Somali refugees who do not hold permanent resident status. The administration cites national security reasons to justify this collective measure. This decision is part of a broader tightening of US migration policy, which is raising concerns among human rights defense organizations.",
-            "plain": "IN SHORT: The US government has decided to initiate the deportation of several thousand refugees from Somalia, citing security grounds.",
-            "stakes": [
-              "What legal and humanitarian fate awaits the refugees targeted by the deportation orders?",
-              "How will US courts assess the legality of this administrative decision?",
-              "What will the diplomatic repercussions be on relations between the United States and Somalia?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "La administración estadounidense abre la vía a la expulsión de refugiados somalíes",
-            "context": "El estatus de refugiado otorgado por Estados Unidos permite a los ciudadanos extranjeros evitar el retorno a zonas de conflicto.",
-            "summary": "El Departamento de Estado de Estados Unidos ha iniciado procedimientos dirigidos a revocar la permanencia de cerca de 4.500 refugiados somalíes que no disponen de la condición de residentes permanentes. La administración invoca razones de seguridad nacional para justificar esta medida colectiva. Esta decisión se enmarca en un endurecimiento global de la política migratoria estadounidense, lo que genera inquietud entre las organizaciones de defensa de los derechos humanos.",
-            "plain": "EN CLARO: El gobierno estadounidense ha decidido iniciar la expulsión de varios miles de refugiados procedentes de Somalia aduciendo motivos de seguridad.",
-            "stakes": [
-              "¿Qué destino jurídico y humanitario aguarda a los refugiados señalados por las órdenes de expulsión?",
-              "¿Cómo valorarán los tribunales estadounidenses la legalidad de esta decisión administrativa?",
-              "¿Cuáles serán las repercusiones diplomáticas en las relaciones entre Estados Unidos y Somalia?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s3a9484ca7b",
-        "topic": "sport",
-        "title": "Polémique sur les tests de féminité dans les compétitions de judo",
-        "context": "Les instances sportives internationales appliquent des réglementations biologiques pour déterminer l'éligibilité des athlètes dans les catégories féminines.",
-        "summary": "La judokate française Romane Dicko a indiqué avoir été contrainte de se soumettre à un test de féminité en marge du Masters mondial de Douchanbé, au Tadjikistan. Ces contrôles biologiques, proscrits en France par la législation nationale, sont imposés par la Fédération internationale de judo dans le cadre du parcours de qualification pour les Jeux olympiques de 2028. L'affaire relance le débat sur le respect de la vie privée des sportives de haut niveau.",
-        "plain": "EN CLAIR : Une championne française de judo a dû effectuer un test biologique d'éligibilité sexuelle imposé par les règlements sportifs internationaux avant un tournoi.",
-        "chart": null,
-        "stakes": [
-          "Comment concilier les lois nationales et les directives des fédérations sportives internationales ?",
-          "Quelles règles d'éligibilité biologique seront retenues pour les futurs Jeux olympiques ?",
-          "Quel est l'impact éthique et psychologique de ces exigences médicales sur les athlètes ?"
-        ],
-        "sources": [
-          {
-            "name": "RFI",
-            "title": "«Il n'y avait pas le choix»: la judokate française Romane Dicko obligée à passer un test de féminité en vue des JO 2028",
-            "link": "https://www.rfi.fr/fr/sports/20261219-il-n-y-avait-pas-le-choix-la-judokate-fran%C3%A7aise-romane-dicko-oblig%C3%A9e-%C3%A0-passer-un-test-de-f%C3%A9minit%C3%A9-en-vue-des-jo-2028",
-            "publishedAt": "2026-12-19T18:18:43.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Euronews",
-            "title": "Judo spectaculaire et moments en or au Masters mondial de Douchanbé",
-            "link": "https://fr.euronews.com/2026/12/19/judo-spectaculaire-et-moments-en-or-au-masters-mondial-de-douchanbe",
-            "publishedAt": "2026-12-19T18:33:24.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://s.rfi.fr/media/display/c7768b7c-fbcf-11f1-afa9-93f4f5b28d02/w:1024/p:16x9/AP24215526421836.jpg",
-          "credit": "RFI",
-          "link": "https://www.rfi.fr/fr/sports/20261219-il-n-y-avait-pas-le-choix-la-judokate-fran%C3%A7aise-romane-dicko-oblig%C3%A9e-%C3%A0-passer-un-test-de-f%C3%A9minit%C3%A9-en-vue-des-jo-2028"
-        },
-        "i18n": {
-          "en": {
-            "title": "Controversy over gender verification tests in judo competitions",
-            "context": "International sports bodies apply biological regulations to determine athlete eligibility in women's categories.",
-            "summary": "French judoka Romane Dicko stated she was forced to submit to a gender verification test on the sidelines of the Dushanbe World Masters in Tajikistan. These biological checks, prohibited in France by national legislation, are imposed by the International Judo Federation as part of the qualification pathway for the 2028 Olympic Games. The affair has reignited the debate on respect for the privacy of high-level female athletes.",
-            "plain": "IN SHORT: A French judo champion had to undergo a biological sex eligibility test imposed by international sports regulations ahead of a tournament.",
-            "stakes": [
-              "How to reconcile national laws and the directives of international sports federations?",
-              "What biological eligibility rules will be adopted for the upcoming Olympic Games?",
-              "What is the ethical and psychological impact of these medical requirements on athletes?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Polémica sobre las pruebas de feminidad en las competiciones de yudo",
-            "context": "Las instancias deportivas internacionales aplican normativas biológicas para determinar la elegibilidad de los atletas en las categorías femeninas.",
-            "summary": "La yudoca francesa Romane Dicko indicó que se vio obligada a someterse a una prueba de feminidad al margen del Masters Mundial de Dusambé, en Tayikistán. Estos controles biológicos, prohibidos en Francia por la legislación nacional, son impuestos por la Federación Internacional de Yudo en el marco del proceso de clasificación para los Juegos Olímpicos de 2028. El asunto reaviva el debate sobre el respeto a la vida privada de las deportistas de alto nivel.",
-            "plain": "EN CLARO: Una campeona francesa de yudo tuvo que someterse a una prueba biológica de elegibilidad sexual impuesta por los reglamentos deportivos internacionales antes de un torneo.",
-            "stakes": [
-              "¿Cómo conciliar las leyes nacionales y las directrices de las federaciones deportivas internacionales?",
-              "¿Qué normas de elegibilidad biológica se adoptarán para los futuros Juegos Olímpicos?",
-              "¿Cuál es el impacto ético y psicológico de estas exigencias médicas en los atletas?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s61f5b2ecff",
-        "topic": "culture",
-        "title": "Mort du dessinateur belge François Walthéry, créateur de Natacha",
-        "context": "François Walthéry était une figure majeure de la bande dessinée franco-belge, célèbre pour ses contributions aux séries humoristiques et d'aventure.",
-        "summary": "Le dessinateur de bande dessinée François Walthéry s'est éteint le samedi 19 décembre à Liège, à l'âge de 80 ans. Il était particulièrement connu pour avoir donné naissance au personnage de Natacha, l'une des premières hôtesses de l'air héroïnes de la BD franco-belge, lancée au début des années 1970. Son œuvre et son style ont marqué plusieurs générations de lecteurs et d'auteurs.",
-        "plain": "EN CLAIR : Le dessinateur belge de la célèbre série de bande dessinée « Natacha » est décédé à l'âge de 80 ans.",
-        "chart": null,
-        "stakes": [
-          "Comment l'héritage artistique de la bande dessinée franco-belge classique est-il transmis ?",
-          "Quel avenir pour la reprise et la conservation des séries de François Walthéry ?",
-          "Comment s'organise l'hommage des institutions de la bande dessinée ?"
-        ],
-        "sources": [
-          {
-            "name": "Le Monde",
-            "title": "François Walthéry, auteur de bande dessinée et père de « Natacha », est mort",
-            "link": "https://www.lemonde.fr/disparitions/article/2026/12/19/francois-walthery-auteur-de-bande-dessinee-et-pere-de-natacha-est-mort_6823441_3382.html",
-            "publishedAt": "2026-12-19T17:31:50.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/09/30/0/0/4961/2480/644/322/60/0/89a1f5b_upload-1-rnmvf6xypbdq-grk8141767.jpg",
-          "credit": "Le Monde",
-          "link": "https://www.lemonde.fr/disparitions/article/2026/12/19/francois-walthery-auteur-de-bande-dessinee-et-pere-de-natacha-est-mort_6823441_3382.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Death of Belgian cartoonist François Walthéry, creator of Natacha",
-            "context": "François Walthéry was a major figure in Franco-Belgian comics, famous for his contributions to humorous and adventure series.",
-            "summary": "Comic book artist François Walthéry passed away on Saturday, December 19, in Liège at the age of 80. He was particularly known for creating the character Natacha, one of the first female flight attendant heroines in Franco-Belgian comics, launched in the early 1970s. His work and style have left a mark on several generations of readers and authors.",
-            "plain": "IN SHORT: The Belgian artist of the famous comic book series \"Natacha\" has died at the age of 80.",
-            "stakes": [
-              "How is the artistic heritage of classic Franco-Belgian comics being transmitted?",
-              "What is the future for the continuation and preservation of François Walthéry's series?",
-              "How are tributes from comic book institutions being organized?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Muerte del dibujante belga François Walthéry, creador de Natacha",
-            "context": "François Walthéry fue una figura importante del cómic franco-belga, famoso por sus contribuciones a las series humorísticas y de aventuras.",
-            "summary": "El dibujante de cómics François Walthéry falleció el sábado 19 de diciembre en Lieja, a la edad de 80 años. Era especialmente conocido por dar vida al personaje de Natacha, una de las primeras azafatas heroínas del cómic franco-belga, lanzada a principios de los años 70. Su obra y su estilo han marcado a varias generaciones de lectores y autores.",
-            "plain": "EN CLARO: El dibujante belga de la famosa serie de historietas \"Natacha\" ha fallecido a los 80 años.",
-            "stakes": [
-              "¿Cómo se transmite el legado artístico del cómic franco-belga clásico?",
-              "¿Qué futuro le espera a la continuación y conservación de las series de François Walthéry?",
-              "¿Cómo se organizan los homenajes de las instituciones del cómic?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sd22cfd21f6",
-        "topic": "environnement",
-        "title": "Passage de la dépression Diane et intempéries sur la France",
-        "context": "La météo hivernale en France est régulièrement perturbée par des dépressions atlantiques apportant vents forts et précipitations.",
-        "summary": "La dépression atmosphérique nommée Diane a traversé le territoire français au cours du week-end du 19 décembre. Météo-France a suivi la progression des vents violents qui devaient atteindre leur intensité maximale sur la façade atlantique dans la nuit de samedi à dimanche. Le passage de la tempête a provoqué des dysfonctionnements sur le réseau ferroviaire et l'interruption temporaire de liaisons de transport.",
-        "plain": "EN CLAIR : Une forte dépression météo s'est déplacée sur la France, provoquant de fortes rafales de vent et des perturbations dans les transports.",
-        "chart": null,
-        "stakes": [
-          "Quels sont les dégâts matériels causés sur les infrastructures de transport et d'énergie ?",
-          "Comment les services publics anticipent-ils les épisodes météorologiques de fin d'année ?",
-          "Quand le trafic ferroviaire reviendra-t-il à la normale ?"
+          "Le gouvernement accédera-t-il à la demande de modification des dates de soldes ?",
+          "Quel serait l'impact d'un report sur la consommation d'après-fêtes ?",
+          "Comment les commerces de centre-ville peuvent-ils faire face à la baisse de clientèle ?"
         ],
         "sources": [
           {
             "name": "Ouest-France",
-            "title": "Dépression Diane : le pic attendu dans la nuit de samedi à dimanche sur toute la façade atlantique, la vigilance reste de mise",
-            "link": "https://www.ouest-france.fr/meteo/tempete/depression-diane-le-pic-attendu-dans-la-nuit-de-samedi-a-dimanche-sur-toute-la-facade-atlantique-la-vigilance-reste-de-mise-4bf8df90-fbd4-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-19T18:30:37.000Z",
+            "title": "« Les centres-villes ont été désertés » : la Confédération des commerçants de France demande de reculer les soldes de trois semaines",
+            "link": "https://www.ouest-france.fr/economie/commerce/les-centres-villes-ont-ete-desertes-la-confederation-des-commercants-de-france-demande-de-reculer-les-soldes-de-trois-semaines-244cadee-fc53-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-20T09:54:55.000Z",
             "lang": "fr",
             "country": "FR"
-          },
-          {
-            "name": "Le JDD",
-            "title": "Météo de Noël 2026 : froid, gelées, neige… À quoi s’attendre les 24 et 25 décembre ?",
-            "link": "https://www.lejdd.fr/Societe/meteo-de-noel-2026-froid-gelees-neige-a-quoi-sattendre-les-24-et-25-decembre-191731",
-            "publishedAt": "2026-12-19T18:16:32.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "El País",
-            "title": "La borrasca ‘Diane’ provoca incidencias en Renfe e interrumpe la circulación entre Madrid y Andalucía",
-            "link": "https://elpais.com/economia/2026-12-19/la-borrasca-diane-provoca-incidencias-en-renfe-e-interrumpe-la-circulacion-entre-madrid-y-andalucia.html",
-            "publishedAt": "2026-12-19T16:32:21.000Z",
-            "lang": "es",
-            "country": "ES"
           }
         ],
         "image": {
-          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMzY2Y2EwMDA5NmQ1YWQ5MTU2NmNiY2I5NjE4YTI0OWE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a8172b611b390eb143725c1a3f7866a52542434398dac106198f8dade9bdecd9",
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTI2ZDNiOWJjZGRiYzE5N2Y5YTdiOTU4YWE5MGViZDM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=226a132ebf31e3128f459fd6f6d38cb46aa5c7fe8cad6cbc8ad98e50856175aa",
           "credit": "Ouest-France",
-          "link": "https://www.ouest-france.fr/meteo/tempete/depression-diane-le-pic-attendu-dans-la-nuit-de-samedi-a-dimanche-sur-toute-la-facade-atlantique-la-vigilance-reste-de-mise-4bf8df90-fbd4-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-        },
-        "i18n": {
-          "en": {
-            "title": "Passage of Depression Diane and severe weather over France",
-            "context": "Winter weather in France is regularly disrupted by Atlantic low-pressure systems bringing strong winds and precipitation.",
-            "summary": "The atmospheric depression named Diane crossed French territory over the weekend of December 19. Météo-France tracked the progression of violent winds, which were expected to reach peak intensity on the Atlantic coast during the night from Saturday to Sunday. The storm's passage caused malfunctions in the railway network and the temporary interruption of transport links.",
-            "plain": "IN SHORT: A strong weather depression has moved over France, causing heavy wind gusts and transportation disruptions.",
-            "stakes": [
-              "What material damage has been caused to transport and energy infrastructure?",
-              "How are public services anticipating year-end weather events?",
-              "When will rail traffic return to normal?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Paso de la depresión Diana y temporal en Francia",
-            "context": "El clima invernal en Francia se ve regularmente perturbado por depresiones atlánticas que traen fuertes vientos y precipitaciones.",
-            "summary": "La depresión atmosférica llamada Diana cruzó el territorio francés durante el fin de semana del 19 de diciembre. Météo-France siguió la progresión de los vientos violentos, que debían alcanzar su intensidad máxima en la fachada atlántica durante la noche del sábado al domingo. El paso de la tormenta provocó fallos en la red ferroviaria y la interrupción temporal de los enlaces de transporte.",
-            "plain": "EN CLARO: Una fuerte depresión meteorológica se desplazó por Francia, provocando fuertes rachas de viento y perturbaciones en el transporte.",
-            "stakes": [
-              "¿Cuáles son los daños materiales causados en las infraestructuras de transporte y energía?",
-              "¿Cómo anticipan los servicios públicos los episodios meteorológicos de fin de año?",
-              "¿Cuándo volverá a la normalidad el tráfico ferroviario?"
-            ],
-            "chart": null
+          "link": "https://www.ouest-france.fr/economie/commerce/les-centres-villes-ont-ete-desertes-la-confederation-des-commercants-de-france-demande-de-reculer-les-soldes-de-trois-semaines-244cadee-fc53-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        }
+      },
+      {
+        "id": "s67f463bac9",
+        "topic": "environnement",
+        "title": "Tensions des exploitants agricoles face à la prolifération des sangliers en Côte-d'Or",
+        "context": "La gestion de la faune sauvage fait l'objet de débats récurrents entre le monde agricole et les décideurs locaux concernant la prise en charge des dégâts sur les cultures.",
+        "summary": "Dans le département de la Côte-d'Or, des agriculteurs expriment leur désarroi face aux destructions répétées provoquées par les sangliers dans leurs champs. Selon leurs témoignages, entre 10 et 15 exploitations agricoles ont été entièrement ravagées. Les professionnels dénoncent un manque d'efficacité dans la régulation des populations de grand gibier après une saison estivale marquée par de très faibles rendements.",
+        "plain": "EN CLAIR : En Côte-d'Or, des agriculteurs protestent contre les ravages provoqués par les sangliers dans leurs cultures. Ils demandent des mesures plus fortes pour réduire le nombre d'animaux.",
+        "chart": null,
+        "stakes": [
+          "Quelles indemnisations seront versées aux exploitants touchés par ces dégâts ?",
+          "Quelles nouvelles mesures de régulation de la faune seront décidées ?",
+          "Comment concilier les impératifs agricoles et la gestion de la chasse ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "REPORTAGE. \"Entre 10 et 15 exploitations complètement détruites\" : en Côte-d’Or, des agriculteurs à bout face aux dégâts causés par les sangliers",
+            "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-entre-10-et-15-exploitations-completement-detruites-en-cote-d-or-des-agriculteurs-a-bout-face-aux-degats-causes-par-les-sangliers_8305593.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-20T07:43:13.000Z",
+            "lang": "fr",
+            "country": "FR"
           }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/F1U3BcDpRzGed5aZtFDPWfxBHIY/0x0:1600x900/432x243/filters:format(jpg)/2026/12/19/6b26a33cbfbb9490641598.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-entre-10-et-15-exploitations-completement-detruites-en-cote-d-or-des-agriculteurs-a-bout-face-aux-degats-causes-par-les-sangliers_8305593.html#xtor=RSS-3-%5Bfrance%5D"
+        }
+      },
+      {
+        "id": "sd57988b252",
+        "topic": "environnement",
+        "title": "Alerte météo pour risque élevé d'avalanches dans plusieurs massifs alpins",
+        "context": "Les fortes chutes de neige ou les variations de température en montagne augmentent le risque d'instabilité du manteau neigeux dans les reliefs.",
+        "summary": "Météo France a émis un bulletin d'alerte signalant un risque fort d'avalanches, évalué à 4 sur une échelle de 5, pour la journée du dimanche. Les autorités appellent à la plus grande prudence dans plusieurs zones montagneuses des Alpes, en particulier dans les massifs de l'Oisans, du Champsaur et du Pelvoux.",
+        "plain": "EN CLAIR : Météo France met en garde contre un risque très élevé d'avalanches de 4 sur 5 ce dimanche dans plusieurs secteurs des Alpes.",
+        "chart": null,
+        "stakes": [
+          "Quelles consignes de sécurité seront données aux pratiquants de sports d'hiver ?",
+          "Comment les stations de montagne adaptent-elles l'accès aux pistes ?",
+          "Comment évolueront les conditions météorologiques dans les jours à venir ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Météo France alerte sur un fort risque d'avalanches dimanche dans plusieurs massifs des Alpes",
+            "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/avalanches/meteo-france-alerte-sur-un-fort-risque-d-avalanches-dimanche-dans-plusieurs-massifs-des-alpes_8337219.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-20T06:26:58.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/RkPL3KzEPwkEsPoyNOMAPHK8xr4/0x0:1632x918/432x243/filters:format(jpg)/2021/12/11/phps13deR.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/avalanches/meteo-france-alerte-sur-un-fort-risque-d-avalanches-dimanche-dans-plusieurs-massifs-des-alpes_8337219.html#xtor=RSS-3-%5Bfrance%5D"
         }
       }
     ],
@@ -1351,228 +572,264 @@
       }
     ]
   },
-  "storiesAt": "2026-12-19T19:27:08.883Z",
-  "inputHash": "5aabd53afeee8e5c1de86f31d6d7378065ffef4e",
-  "synthStatus": "ok",
+  "storiesAt": "2026-12-20T10:33:41.898Z",
+  "inputHash": null,
+  "synthStatus": "partielle",
   "news": {
     "france": [
       {
-        "id": "aa363ca39f3",
-        "title": "Budget bouclé, 400 décrets en suspens : la dernière ligne droite de Sébastien Lecornu",
-        "link": "https://www.lejdd.fr/politique/budget-boucle-400-decrets-en-suspens-la-derniere-ligne-droite-de-sebastien-lecornu-191755",
-        "summary": "EXCLUSIF. Après avoir survécu au marathon budgétaire, le Premier ministre entend consacrer ses derniers mois à Matignon à l’application des lois votées et à ses ultimes chantiers législatifs. Dans les coulisses d’un chef de gouvernement qui n’entend pas lever le pied, même à Noël.",
-        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/19/20/sipa_01330686_000049_master.jpg?VersionId=ZcKQWxUBGD2GrXr5k_vaBdc7NLXv3zWz",
-        "publishedAt": "2026-12-19T19:13:20.000Z",
-        "source": "Le JDD",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "a1533dadb6f",
-        "title": "Une femme étranglée après une dispute, son compagnon en garde à vue près de Perpignan",
-        "link": "https://www.ouest-france.fr/faits-divers/feminicide/une-femme-etranglee-apres-une-dispute-son-compagnon-en-garde-a-vue-pres-de-perpignan-f6c7d346-fbdd-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "Une femme de 32 ans est morte étranglée vendredi 18 décembre 2026 dans les Pyrénées-Orientales. Son compagnon, un chauffeur-livreur de 49 ans, a été interpellé après avoir confessé l’avoir tuée.",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTA4MTY0NDkxNTNmZWM0MTRiZTEyMmZlNDQ2MDRhODk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ebaa15fedb411ed025564a44ae7ae518a8b48e774cf821c77bb9c92c92e9b0a2",
-        "publishedAt": "2026-12-19T19:07:37.000Z",
+        "id": "aa4c5700223",
+        "title": "RÉCIT. Un jeune fermier tué chez lui d’une rafale de mitraillette : on vous raconte l’affaire mystérieuse qui a terrifié la Bretagne en 1946",
+        "link": "https://www.ouest-france.fr/culture/histoire/recit-le-mystere-de-la-salle-verte-un-meurtre-a-la-mitraillette-qui-a-terrifie-la-bretagne-dapres-guerre-ed32fdd8-5f25-11f1-9999-e3952a64b830?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Un jeune cultivateur assassiné dans la cour de sa ferme, d’anciens résistants au comportement déviant, des pillages et des armes en libre circulation : l’historienne Annick Le Douget a mené une enquête sur un crime survenu il y a quatre-vingts ans dans le contexte de l’après-guerre. Le magazine « Br",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYmMyZGNhN2M3ZGNhZjY1NTk1N2QxNDU1NWU2NzdmYjY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a3a884a1cc936b4a467752867d77e97d7a65e1894fe86f4782a015e32e47c503",
+        "publishedAt": "2026-12-20T10:15:05.000Z",
         "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "ac692274b7a",
-        "title": "Olivier Maulin : « Le racisme fantôme »",
-        "link": "https://www.valeursactuelles.com/clubvaleurs/culture/olivier-maulin-le-racisme-fantome",
-        "summary": "CHRONIQUE. L’intelligentsia continue de nier le racisme anti-Blancs en dépit des évidences. L’article Olivier Maulin : « Le racisme fantôme » est apparu en premier sur Valeurs actuelles .",
-        "image": null,
-        "publishedAt": "2026-12-19T19:00:00.000Z",
-        "source": "Valeurs actuelles",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "a3d0f2ed4eb",
-        "title": "EN DIRECT, guerre en Ukraine : après l’attaque de navires marchands en mer Noire, l’UE prépare un « protocole d’urgence »",
-        "link": "https://www.lemonde.fr/international/live/2026/12/19/en-direct-guerre-en-ukraine-apres-l-attaque-de-navires-marchands-en-mer-noire-l-ue-prepare-un-protocole-d-urgence_6821338_3210.html",
-        "summary": "« Nous élaborons actuellement un protocole d’urgence de l’UE visant à coordonner les interventions afin d’apporter un soutien rapide aux Etats membres confrontés à des actes hostiles ne constituant pas pour autant une attaque armée. Nous allons également accélérer la mise en place du pôle de sécurit",
-        "image": "https://img.lemde.fr/2026/12/16/448/0/5392/2696/644/322/60/0/b5d343b_ftp-1-gj24byfru6zt-afp-e2qz7aj.jpg",
-        "publishedAt": "2026-12-19T18:48:05.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "ab045f0ac8f",
-        "title": "EN DIRECT – Mobilisation du 19 décembre : 73 000 manifestants face à 70 000 policiers et gendarmes ce samedi, selon le ministère de l’Intérieur",
-        "link": "https://www.liberation.fr/societe/en-direct-mobilisation-du-19-decembre-20261219_NWJFK6IINVB7LD3TFDPAMNGRRM/",
-        "summary": "Redoutant un 17 octobre bis, les autorités ont interdit les manifestations dans les centres-villes. A Paris, Bordeaux ou Marseille, des cortèges sauvages ont tenté d’y pénétrer, provoquant des affrontements avec les forces de l’ordre.",
-        "image": null,
-        "publishedAt": "2026-12-19T18:46:35.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "aac47ff10ac",
-        "title": "Lidl : top 5 des appareils de cuisine Silvercrest à moins de 50 € pour s’équiper à petit prix",
-        "link": "https://www.lefigaro.fr/bons-plans/lidl-top-5-des-appareils-de-cuisine-silvercrest-a-moins-de-50-pour-s-equiper-a-petit-prix-20261219",
-        "summary": "Conserver ses plats maison, préparer un rôti fondant, mixer une soupe veloutée ou réussir un riz dès le premier essai, voilà de quoi alléger votre quotidien en cuisine. Disponibles chez Lidl à prix canon, ces cinq indispensables Silvercrest misent sur des fonctions astucieuses et une prise en main f",
-        "image": "https://i.f1g.fr/media/cms/1200x800_crop/2026/12/15/e79565b70cd26da22eef540b3de04c0850f2e712ef9cb6f5d6c357e79da1c5bd.jpg",
-        "publishedAt": "2026-12-19T18:43:00.000Z",
+        "id": "a44cc46c42d",
+        "title": "Lénine, Staline et Mao : quand les régimes totalitaires lançaient les jeunes contre leurs parents",
+        "link": "https://www.lefigaro.fr/vox/histoire/lenine-staline-et-mao-quand-les-regimes-totalitaires-lancaient-les-jeunes-contre-leurs-parents-20261220",
+        "summary": "GRAND RÉCIT – Mathilde Panot a exhorté les jeunes LFI à menacer leurs parents de couper les ponts s’ils ne votent pas pour Mélenchon. Or, dresser des jeunes intolérants ou fanatisés contre leurs pères et mères est une pratique éprouvée des dictatures.",
+        "image": "https://i.f1g.fr/media/cms/1918x1079_crop/2026/12/20/e89dd230ca04aa09da27867429f3fde52c8cb9da01a236fb67675db55f772ac0.jpg",
+        "publishedAt": "2026-12-20T10:06:18.000Z",
         "source": "Le Figaro",
         "lang": "fr",
         "country": "FR",
         "lean": 1.5
       },
       {
-        "id": "a1fb9ca43ae",
-        "title": "Les renseignements américains attribuent à la Russie les explosions dans une usine d’armement en Serbie, qui ont fait 16 morts et 1700 blessés",
-        "link": "https://www.lefigaro.fr/international/les-renseignements-americains-attribuent-a-la-russie-les-explosions-dans-une-usine-d-armement-en-serbie-qui-ont-fait-16-morts-et-1700-blesses-20261219",
-        "summary": "Cette attribution intervient une semaine avant l’élection d’un nouveau président en Serbie.",
-        "image": null,
-        "publishedAt": "2026-12-19T18:42:14.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "af876728d28",
-        "title": "Mobilisation du 19 décembre : \"C'est une journée de commerce complètement gâchée à Paris\", déplore l'Umih",
-        "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-c-est-une-journee-de-commerce-completement-gachee-a-paris-deplore-l-umih_8336781.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Le président de l'Union des métiers et des industries de l'hôtellerie de Paris-Île-de-France déplore les conséquences de la mobilisation du 19 décembre sur les commerces de la capitale",
-        "image": "https://www.franceinfo.fr/pictures/xf4OoBs909e3EdNcIi33n3gI6ms/0x0:5186x2917/432x243/filters:format(jpg)/2026/12/19/6b26c91fcbd91856753960.jpg",
-        "publishedAt": "2026-12-19T18:13:54.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "a86e46a115f",
-        "title": "«Il faut lutter contre la peur qu’on voudrait nous imposer» : sous haute surveillance policière, un samedi 19 décembre marqué par une mobilisation en baisse",
-        "link": "https://www.liberation.fr/societe/il-fallait-etre-la-pour-lutter-contre-la-peur-quon-voudrait-nous-imposer-sous-haute-surveillance-policiere-ce-samedi-19-decembre-marque-par-une-mobilisation-en-baisse-20261219_PRY6CU73T5D5DPCIXZHJZSI6AQ/",
-        "summary": "De Marseille à Paris en passant par Nice, «Libération» a sillonné les cortèges, autorisés ou non, venus protester contre la vie chère. Déployées massivement, les forces de l’ordre ont inlassablement poursuivi les manifs sauvages.",
-        "image": null,
-        "publishedAt": "2026-12-19T18:11:00.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "af707bc4b89",
-        "title": "Mobilisés malgré la censure : débrief de la journée de mobilisation du 19 décembre",
-        "link": "https://www.humanite.fr/social-et-economie/censure/mobilises-malgre-la-censure-debrief-de-la-journee-de-mobilisation-du-19-decembre",
-        "summary": "Chiffres clés, cortèges dispersés dans Paris, rassemblements en région… Théo Bourrieau et Kevin Pelladeaud débriefent la journée de mobilisation du 19 décembre qui a réuni 100 000 manifestants partout en France.",
-        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/maxresdefault-2.jpg?w=1200",
-        "publishedAt": "2026-12-19T18:04:43.000Z",
-        "source": "L'Humanité",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -2
-      },
-      {
-        "id": "aa429580a0c",
-        "title": "Mobilisation du 19 décembre : « Je ne m’arrêterai jamais », à Paris, les irréductibles d’un mouvement qui s’essouffle",
-        "link": "https://www.la-croix.com/societe/manifestations-du-19-decembre-je-ne-m-arreterai-jamais-a-paris-les-irreductibles-dun-mouvement-qui-sessouffle-20261219",
-        "summary": "Le dixième samedi de mobilisation contre la vie chère, samedi 19 décembre, a rassemblé 73 000 personnes dans toute la France, dont 2500 à Paris lors de l’unique mobilisation autorisée par la préfecture. Si ces chiffres témoignent d’un essoufflement, certains manifestants entendent poursuivre le mouv",
-        "image": "https://i.la-croix.com/x/2026/12/19/2618491-a-paris-2500-personnes-ont-pris-part-a-la-manifest.jpg",
-        "publishedAt": "2026-12-19T17:56:55.000Z",
+        "id": "a7c0babd287",
+        "title": "Algérie : Christophe Gleizes s’apprête à passer un nouveau Noël en détention",
+        "link": "https://www.la-croix.com/international/algerie-christophe-gleizes-s-apprete-a-passer-un-nouveau-noel-en-detention-20261220",
+        "summary": "En détention depuis plus de 540 jours, le journaliste reçoit quelques visites, et passe beaucoup de temps à lire, en attendant une hypothétique grâce présidentielle. Son sort semble suspendu à plusieurs exigences formulées par Alger.",
+        "image": "https://i.la-croix.com/x/2026/12/19/2617646-une-banderole-en-soutien-au-journaliste-christophe.jpg",
+        "publishedAt": "2026-12-20T10:03:27.000Z",
         "source": "La Croix",
         "lang": "fr",
         "country": "FR",
         "lean": 0.5
       },
       {
-        "id": "a61f5b2ecff",
-        "title": "François Walthéry, auteur de bande dessinée et père de « Natacha », est mort",
-        "link": "https://www.lemonde.fr/disparitions/article/2026/12/19/francois-walthery-auteur-de-bande-dessinee-et-pere-de-natacha-est-mort_6823441_3382.html",
-        "summary": "Surtout connu pour son personnage d’hôtesse de l’air, qui a été repris par de nombreux scénaristes, le dessinateur s’est éteint le samedi 19 décembre, à Liège, à l’âge de 80 ans.",
-        "image": "https://img.lemde.fr/2026/09/30/0/0/4961/2480/644/322/60/0/89a1f5b_upload-1-rnmvf6xypbdq-grk8141767.jpg",
-        "publishedAt": "2026-12-19T17:31:50.000Z",
+        "id": "a73b26297a1",
+        "title": "EN DIRECT, guerre en Ukraine : la ville de Zaporijia « est soumise à des bombardements constants et brutaux de la part de la Russie », déplore Volodymyr Zelensky",
+        "link": "https://www.lemonde.fr/international/live/2026/12/20/en-direct-guerre-en-ukraine-la-ville-de-zaporijia-est-soumise-a-des-bombardements-constants-et-brutaux-de-la-part-de-la-russie-deplore-volodymyr-zelensky_6823647_3210.html",
+        "summary": "Au total, au cours des dernières vingt-quatre heures, quatre personnes ont été tuées dans l’oblast et 65 ont été blessées, précise le président ukrainien sur Telegram. Plus tôt dans la matinée, les autorités russes ont confirmé une nouvelle attaque contre le pont de Kertch en Crimée.",
+        "image": "https://img.lemde.fr/2026/12/19/516/0/6192/3096/644/322/60/0/e837a46_ftp-1-s1cqvems5xah-2026-12-19t085710z-374581822-rc2mapa9zfqu-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG",
+        "publishedAt": "2026-12-20T10:02:11.000Z",
         "source": "Le Monde",
         "lang": "fr",
         "country": "FR",
         "lean": -1
       },
       {
-        "id": "a252211c9ea",
-        "title": "Dans les Pyrénées-Orientales, un homme soupçonné du meurtre de son ex-conjointe à Bompas interpellé et placé en garde à vue",
-        "link": "https://www.franceinfo.fr/faits-divers/meurtres/dans-les-pyrenees-orientales-un-homme-soupconne-du-meurtre-de-son-ex-conjointe-a-bompas-interpelle-et-place-en-garde-a-vue_8336739.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Selon les premiers éléments de l'enquête, le suspect a assuré aux gendarmes avoir étranglé son ex-conjointe puis avoir placé son corps dans le coffre de sa voiture, rapporte ICI Roussillon.",
-        "image": "https://www.franceinfo.fr/pictures/O31lLy__awvHA7gXx9G31MOV8TA/0x139:3400x2052/432x243/filters:format(jpg)/2026/12/19/6b26be74143b6515049229.jpg",
-        "publishedAt": "2026-12-19T17:27:42.000Z",
+        "id": "abef0e27d41",
+        "title": "Présidentielle 2027 : David Lisnard signe une spectaculaire progression dans l’opinion, selon un sondage",
+        "link": "https://www.valeursactuelles.com/politique/presidentielle-2027-david-lisnard-signe-une-spectaculaire-progression-dans-lopinion-selon-un-sondage",
+        "summary": "SONDAGE. Selon le dernier baromètre Ipsos BVA pour La Tribune Dimanche, publié samedi 19 décembre, 24 % des Français seraient satisfaits de voir David Lisnard accéder à l’Élysée. Le candidat de Nouvelle Énergie a doublé son score depuis septembre. L’article Présidentielle 2027 : David Lisnard signe ",
+        "image": null,
+        "publishedAt": "2026-12-20T10:02:00.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "ae2938b2e0b",
+        "title": "France-Allemagne : la « finale rêvée » des Bleues à l’Euro, aux airs de nouveau « classique » du handball",
+        "link": "https://www.lemonde.fr/sport/article/2026/12/20/france-allemagne-la-finale-revee-des-bleues-a-l-euro-aux-airs-de-nouveau-classique-du-handball_6823730_3242.html",
+        "summary": "L’équipe de France féminine de handball retrouve les Allemandes, dimanche à Katowice (Pologne), en finale de la compétition continentale. Leur quatrième affrontement en moins d’un mois face à une équipe invaincue dans la compétition.",
+        "image": "https://img.lemde.fr/2026/12/13/64/0/4674/2337/644/322/60/0/3a8e9b4_ftp-1-bfknc193ie3j-afp-e2e7328.jpg",
+        "publishedAt": "2026-12-20T10:00:09.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "ad7fc0d805d",
+        "title": "Près de Rennes, l’ancienne mine de plomb de Pont-Péan se réinvente",
+        "link": "https://www.lexpress.fr/culture/pres-de-rennes-lancienne-mine-de-plomb-de-pont-pean-se-reinvente-ZL4BAR4UINCAPESYBGGGDSEA3U/",
+        "summary": "",
+        "image": "https://www.lexpress.fr/resizer/v2/T5FZCSWEHNF2NKHLXQMEJORESI.jpg?auth=020e7e003952391bcb39dab9da8f186b3e835925dfd495a35c540f8b09cf027b&smart=true&width=768&height=269",
+        "publishedAt": "2026-12-20T10:00:00.000Z",
+        "source": "L'Express",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1
+      },
+      {
+        "id": "ace1e3c2524",
+        "title": "Tanzanite, la pierre précieuse qui fait tourner la tête des voyageurs",
+        "link": "https://www.lefigaro.fr/voyages/guides/tanzanite-la-pierre-precieuse-qui-fait-tourner-la-tete-des-voyageurs-20261220",
+        "summary": "Surnommée la « pierre d’une seule génération » en raison de la rareté extrême de son gisement unique, extraite au pied du toit de l’Afrique, cette gemme bleu violet est devenue l’emplette incontournable des voyageurs. Encore faut-il ne pas se faire avoir en l’achetant.",
+        "image": "https://i.f1g.fr/media/cms/2777x1851_crop/2026/12/14/45a5401e30d6ae75b186afc46445fccb13d25dfdbdc6fe8206dc1f4fab2d82cd.jpg",
+        "publishedAt": "2026-12-20T10:00:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "aaa12ecf4ef",
+        "title": "Le groupe E. Leclerc victime d’une cyberattaque visant les données des clients de son programme de fidélité",
+        "link": "https://www.liberation.fr/economie/economie-numerique/le-groupe-e-leclerc-victime-dune-cyberattaque-visant-les-donnees-des-clients-de-son-programme-de-fidelite-20261220_2C2G2QXIEJGW5IWLC27B74IZ3M/",
+        "summary": "L’entreprise de grande distribution a annoncé dans un mail envoyé à ses clients avoir été piratée le vendredi 18 décembre. Elle affirme que l’incident est «maîtrisé» et que les informations bancaires ne sont pas concernées.",
+        "image": null,
+        "publishedAt": "2026-12-20T09:53:47.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "ab90beab571",
+        "title": "Intermittents du spectacle : seuls 0,16 % des employeurs ont été contrôlés en 2024",
+        "link": "https://www.lejdd.fr/economie/intermittents-du-spectacle-seuls-016-des-employeurs-ont-ete-controles-en-2024-191829",
+        "summary": "Alors que le déficit du régime des intermittents du spectacle a atteint 1,35 milliard d’euros en 2024, la Cour des comptes dénonce l’insuffisance des contrôles exercés sur les employeurs. Les magistrats financiers préconisent de renforcer la surveillance du secteur.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/20/10/sipa_00831196_000015.jpg?VersionId=7czGUDJhSZQc7Idgd290E8VZcAMF_c2J",
+        "publishedAt": "2026-12-20T09:33:00.000Z",
+        "source": "Le JDD",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "afbf7343070",
+        "title": "Le Stade français assure un retour gagnant au Stade de France, à l’image des délocalisations rémunératrices prisées par les clubs du Top 14",
+        "link": "https://www.liberation.fr/sports/rugby/le-stade-francais-assure-un-retour-gagnant-a-limage-des-delocalisations-remuneratrices-prisees-par-les-clubs-du-top-14-20261220_2V7A3KXOHZFDLFVY3GZYC6LNUE/",
+        "summary": "Comme l’équipe parisienne, vainqueure samedi 19 décembre face à Toulouse, plusieurs clubs de rugby squattent ponctuellement des enceintes plus grandes, entre prestige, ferveur populaire et visées économiques.",
+        "image": null,
+        "publishedAt": "2026-12-20T09:32:22.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a8ab87d8ec2",
+        "title": "Le Messie de Dune au cinéma : chef-d’œuvre ou trahison ? L’avis du biographe de Frank Herbert",
+        "link": "https://www.humanite.fr/culture-et-savoir/cinema/le-messie-de-dune-au-cinema-chef-doeuvre-ou-trahison-lavis-du-biographe-de-frank-herbert",
+        "summary": "À l'occasion de la sortie au cinéma de l'adaptation du Messie de Dune par Denis Villeneuve, nous recevons Nicolas Allard, essayiste et biographe de Frank Herbert. Esthétiquement somptueux mais infidèle sur certains points ? Nicolas Allard revient sur les libertés prises par Denis Villeneuve vis-à-vi",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/x480-4.jpeg?w=853",
+        "publishedAt": "2026-12-20T08:00:00.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "a67f463bac9",
+        "title": "REPORTAGE. \"Entre 10 et 15 exploitations complètement détruites\" : en Côte-d’Or, des agriculteurs à bout face aux dégâts causés par les sangliers",
+        "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-entre-10-et-15-exploitations-completement-detruites-en-cote-d-or-des-agriculteurs-a-bout-face-aux-degats-causes-par-les-sangliers_8305593.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Après un été aux rendements historiquement bas, les agriculteurs doivent faire face à de nouvelles pertes. En Côte-d’Or, ils dénoncent une régulation insuffisante des sangliers et pointent la responsabilité des chasseurs.",
+        "image": "https://www.franceinfo.fr/pictures/F1U3BcDpRzGed5aZtFDPWfxBHIY/0x0:1600x900/432x243/filters:format(jpg)/2026/12/19/6b26a33cbfbb9490641598.jpg",
+        "publishedAt": "2026-12-20T07:43:13.000Z",
         "source": "franceinfo",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "af4d194bcef",
-        "title": "Guerre en Iran : les démocrates veulent enquêter sur les décisions de Donald Trump",
-        "link": "https://www.lexpress.fr/monde/amerique/guerre-en-iran-les-democrates-veulent-enqueter-sur-les-decisions-de-donald-trump-KBOCKL6FSNFD3LJK2XAEVHMQW4/",
-        "summary": "",
-        "image": "https://www.lexpress.fr/resizer/v2/SY6GFFQH25HS5AMFVW6S3ZUBOU.JPG?auth=c9dad609259121b5dc48596e8a23670979446d43ffebee85cb26151face73de9&smart=true&width=5500&height=3667",
-        "publishedAt": "2026-12-19T16:09:04.000Z",
-        "source": "L'Express",
+        "id": "ad57988b252",
+        "title": "Météo France alerte sur un fort risque d'avalanches dimanche dans plusieurs massifs des Alpes",
+        "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/avalanches/meteo-france-alerte-sur-un-fort-risque-d-avalanches-dimanche-dans-plusieurs-massifs-des-alpes_8337219.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Le risque est de 4 sur 5 pour la journée de dimanche. Les massifs de l'Oisans, du Champsaur, du Pelvoux sont particulièrement concernés.",
+        "image": "https://www.franceinfo.fr/pictures/RkPL3KzEPwkEsPoyNOMAPHK8xr4/0x0:1632x918/432x243/filters:format(jpg)/2021/12/11/phps13deR.jpg",
+        "publishedAt": "2026-12-20T06:26:58.000Z",
+        "source": "franceinfo",
         "lang": "fr",
         "country": "FR",
-        "lean": 1
+        "lean": 0
       }
     ],
     "monde": [
       {
-        "id": "ae38d62729d",
-        "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-        "link": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-        "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e886/live/7fcbac60-fbdb-11f1-b462-6bbda1ac84cb.jpg",
-        "publishedAt": "2026-12-19T19:07:20.000Z",
-        "source": "BBC News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0
-      },
-      {
-        "id": "abefb144b51",
-        "title": "Tasmania’s ancient pines reveal 2,000 years of summer temperatures – and a dramatic recent rise",
-        "link": "https://www.theguardian.com/environment/2026/dec/20/tasmanias-ancient-pines-reveal-2000-years-of-summer-temperatures-and-a-dramatic-recent-rise",
-        "summary": "Scientists have used growth rings from Huon and King Billy pines to reconstruct 2,000 years of Tasmanian summer temperatures, revealing an unprecedented recent increase Get our breaking news email , free app or daily news podcast Some of the trees were long dead, lying where they fell hundreds or ev",
-        "image": "https://i.guim.co.uk/img/media/6ce34bd8316cbd78b881ffd4be7974665fafff9f/126_0_3780_3024/master/3780.jpg?width=140&quality=85&auto=format&fit=max&s=66f23befeb7da072aa38cd186ab8e067",
-        "publishedAt": "2026-12-19T19:00:45.000Z",
+        "id": "aa12a9a4c7d",
+        "title": "‘It’s booming’: coach travel to step into its own this Christmas as rail services grind to a halt",
+        "link": "https://www.theguardian.com/travel/2026/dec/20/its-booming-coach-travel-to-step-into-its-own-this-christmas-as-rail-services-grind-to-a-halt",
+        "summary": "‘Cinderella’ mode of transport attracting new operators and routes in Great Britain as travellers lured by cheapness, comfort and convenience Come Christmas, there is one mode of transport that sparkles – and it’s not the sleigh. As trains stop for engineering work across Britain’s railways, it is t",
+        "image": "https://i.guim.co.uk/img/media/2a8b1960f19bced167b87df89d8274a24de2afb8/1025_0_6827_5464/master/6827.jpg?width=140&quality=85&auto=format&fit=max&s=295c239a747a1862a6e716446f56345c",
+        "publishedAt": "2026-12-20T10:00:03.000Z",
         "source": "The Guardian",
         "lang": "en",
         "country": "GB",
         "lean": -1.5
       },
       {
-        "id": "a3f49ba0a99",
-        "title": "Hundreds arrested as protesters take to streets of France for cost-of-living demonstrations",
-        "link": "https://news.sky.com/story/hundreds-arrested-as-protesters-take-to-streets-of-france-for-cost-of-living-demonstrations-13625889",
-        "summary": "French police have arrested 370 people nationwide after protesters defied bans to participate in demonstrations over the cost of living.",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paris-france-demonstation_7437816.jpg?20261219184816",
-        "publishedAt": "2026-12-19T18:37:00.000Z",
+        "id": "adcf2668ee1",
+        "title": "Pläne des Verkehrsministers zur Ticketschranke für die Bahn",
+        "link": "https://www.tagesschau.de/inland/gesellschaft/bahn-bilger-ticketschranke-100.html",
+        "summary": "In Ländern wie Frankreich und Großbritannien ist der Zugang zum Bahnsteig nur mit Fahrkarte möglich. In Deutschland wird meist erst im Zug kontrolliert. Der Verkehrsminister ist offen für Änderungen - und will Schranken testen.",
+        "image": "https://images.tagesschau.de/image/0d4ca62b-abdb-4a3f-8e18-3a30a7541c14/AAABopLiVAU/AAABnSSvrFg/16x9-big/ticketschranke-104.jpg?width=1920",
+        "publishedAt": "2026-12-20T09:57:16.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a4c839b1315",
+        "title": "Iran bans sale of GTA 6 over violence and nudity",
+        "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+        "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb19/live/fd3fb1c0-fc4c-11f1-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-20T09:37:08.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "aa7e25b2563",
+        "title": "Austrian aid group supports Romania's poorest children",
+        "link": "https://www.dw.com/en/austrian-aid-group-supports-romania-s-poorest-children/a-80266729?maca=en-rss-en-world-4025-rdf",
+        "summary": "Romania has largely ended its notorious system of institutional childcare, but poverty and lack of education continue to be a problem for more than a million children. An Austrian aid organization is trying to help.",
+        "image": null,
+        "publishedAt": "2026-12-20T08:07:00.000Z",
+        "source": "Deutsche Welle",
+        "lang": "en",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a6adcc81649",
+        "title": "Australia's department for national security hit by cyber attack",
+        "link": "https://news.sky.com/story/australias-department-for-national-security-hit-by-cyber-attack-13625974",
+        "summary": "Australia's Department of Home Affairs says it is responding to a cyber attack, marking the latest incident in a spate of online hacks in the country.",
+        "image": "https://e3.365dm.com/26/11/1920x1080/skynews-cyber-attack-hacking_7410430.jpg?20261119125423",
+        "publishedAt": "2026-12-20T04:30:00.000Z",
         "source": "Sky News",
         "lang": "en",
         "country": "GB",
         "lean": 0.5
       },
       {
-        "id": "a216c8d5b0a",
-        "title": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
-        "link": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
-        "summary": "Samstag ist es in der Westhälfte neben Wolken vor allem von Niedersachsen bis ins nördliche Baden-Württemberg länger sonnig. Im Osten und Südosten fällt dagegen gebietsweise Regen. 2 bis 13 Grad.",
-        "image": "https://images.tagesschau.de/image/e7904a01-0786-494a-996d-b1dfd43b3049/AAABoo-AI0g/AAABnSSvrFg/16x9-big/teaserbild-124.jpg?width=1920",
-        "publishedAt": "2026-12-19T18:28:44.000Z",
-        "source": "Tagesschau",
-        "lang": "de",
-        "country": "DE",
-        "lean": 0
+        "id": "a918d16f25f",
+        "title": "Intelligent nuisance Gakpo has last word against Spurs again",
+        "link": "https://www.telegraph.co.uk/football/2026/12/19/liverpool-vs-tottenham-live-score-premier-league-updates/",
+        "summary": "Intelligent nuisance Gakpo has last word against Spurs again",
+        "image": "https://www.telegraph.co.uk/content/dam/football/2026/12/19/TELEMMGLPICT000515785322_17977091077420_trans_NvBQzQNjv4BqQgU7do4DKJa37l2rQGhYsFfJF0EM4dK0APHdPHIua_0.jpeg",
+        "publishedAt": "2026-12-19T20:18:01.000Z",
+        "source": "The Telegraph",
+        "lang": "en",
+        "country": "GB",
+        "lean": 1.5
+      },
+      {
+        "id": "a91a106bd0a",
+        "title": "Police and courts crack down on France’s pre-Christmas protests",
+        "link": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+        "summary": "Planned march through Paris is banned, while police check bags at train stations and use teargas against demonstrators French police using teargas clashed with protesters on Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on a critical shopping day ",
+        "image": "https://i.guim.co.uk/img/media/d9c32eac280734e0ef363eb8db6aa159c8e71176/989_0_5200_4160/master/5200.jpg?width=140&quality=85&auto=format&fit=max&s=605e47bff1495fc45d1bf6cdd213c93a",
+        "publishedAt": "2026-12-19T19:19:10.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
       },
       {
         "id": "a19d5fb45d9",
@@ -1585,42 +842,6 @@
         "lang": "en",
         "country": "GB",
         "lean": 0
-      },
-      {
-        "id": "a47846f6f77",
-        "title": "Ruthless Root leaves South Africa needing a miracle",
-        "link": "https://www.telegraph.co.uk/cricket/2026/12/19/south-africa-england-first-test-day-three-live-latest/",
-        "summary": "Ruthless Root leaves South Africa needing a miracle",
-        "image": "https://www.telegraph.co.uk/content/dam/cricket/2026/12/19/TELEMMGLPICT000515727047_17976957609170_trans_NvBQzQNjv4Bq7NCKEDQrwWyAthKDTA3tuYHLy8OwpBpcaHnVSPkdvOM.jpeg",
-        "publishedAt": "2026-12-19T17:20:37.000Z",
-        "source": "The Telegraph",
-        "lang": "en",
-        "country": "GB",
-        "lean": 1.5
-      },
-      {
-        "id": "a88f1c8c0ea",
-        "title": "Sudan war still world's largest humanitarian crisis",
-        "link": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf",
-        "summary": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the conflict.",
-        "image": null,
-        "publishedAt": "2026-12-19T16:49:00.000Z",
-        "source": "Deutsche Welle",
-        "lang": "en",
-        "country": "DE",
-        "lean": 0
-      },
-      {
-        "id": "a441bd2091e",
-        "title": "As in-laws take their property, these widows have no time to mourn",
-        "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-        "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/6240x4160+0+0/resize/6240x4160!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3f%2Fff%2Fe30d86024d0abeb27a5e8f0b97e9%2Fkenya-widows-43.jpg",
-        "publishedAt": "2026-12-19T11:58:09.000Z",
-        "source": "NPR",
-        "lang": "en",
-        "country": "US",
-        "lean": -0.5
       }
     ]
   },
@@ -1701,7 +922,7 @@
       "name": "BBC News (GB)",
       "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "The Guardian (GB)",
@@ -1712,14 +933,14 @@
     {
       "name": "The Guardian (GB)",
       "url": "https://www.theguardian.com/world/france/rss",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 1
     },
     {
       "name": "The Telegraph (GB)",
       "url": "https://www.telegraph.co.uk/rss.xml",
       "ok": true,
-      "count": 5
+      "count": 3
     },
     {
       "name": "Sky News (GB)",
@@ -1731,7 +952,7 @@
       "name": "Deutsche Welle (DE)",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "ok": true,
-      "count": 8
+      "count": 5
     },
     {
       "name": "Tagesschau (DE)",
@@ -1749,7 +970,7 @@
       "name": "NPR (US)",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 6
+      "count": 4
     },
     {
       "name": "The New York Times (US)",
@@ -1761,13 +982,13 @@
       "name": "The Washington Post (US)",
       "url": "https://feeds.washingtonpost.com/rss/world",
       "ok": true,
-      "count": 7
+      "count": 5
     },
     {
       "name": "The Wall Street Journal (US)",
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "ok": true,
-      "count": 8
+      "count": 6
     },
     {
       "name": "Fox News (US)",
@@ -1779,7 +1000,7 @@
       "name": "Politico Europe (BE)",
       "url": "https://www.politico.eu/feed/",
       "ok": true,
-      "count": 8
+      "count": 3
     },
     {
       "name": "ABC News (Australie) (AU)",
