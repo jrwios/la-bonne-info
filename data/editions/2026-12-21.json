@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21T12:15:58.461Z",
-  "status": "partielle",
+  "generatedAt": "2026-12-21T19:29:43.177Z",
+  "status": "complète",
   "stories": {
     "france": [
       {
@@ -1104,68 +1104,632 @@
     ],
     "monde": [
       {
-        "id": "s6549126a26",
+        "id": "sa8aef53307",
         "topic": "international",
-        "title": "Premiers cas de MERS signalés en Chine depuis 2015",
-        "context": "L'Organisation mondiale de la santé (OMS) surveille l'apparition de maladies respiratoires potentiellement graves susceptibles de se propager à l'échelle internationale.",
-        "summary": "Les autorités chinoises ont notifié à l'OMS la détection de trois cas d'infection par le virus MERS (Syndrome respiratoire du Moyen-Orient) à Urumqi, dans la région du Xinjiang, marquant la première réapparition de ce virus dans le pays depuis 2015. Les patients concernés sont des personnes de plus de 50 ans présentant des pathologies sous-jacentes, et un décès a été répertorié. Les autorités sanitaires enquêtent sur l'origine de ces contaminations, qui ne semblent pas directement connectées entre elles.",
-        "plain": "La Chine a confirmé ses premiers cas du virus MERS depuis 2015, dont un mort, dans sa région nord-occidentale.",
+        "title": "Condamnation à perpétuité au Royaume-Uni pour des viols sous soumission chimique",
+        "context": "L'affaire rappelle le retentissement du procès de Gisèle Pelicot en France, mettant en lumière le phénomène des agressions sexuelles facilitées par la drogue.",
+        "summary": "Philip Young a été condamné au Royaume-Uni à une peine de prison à perpétuité assortie d'une période de sûreté d'au moins vingt-quatre ans pour avoir drogué et violé son ex-femme, Joanne Young, tout en invitant des inconnus recrutés en ligne à abuser d'elle à leur domicile. Plusieurs autres hommes impliqués dans ces faits ont également écopé de peines de prison fermes. Les autorités policières et judiciaires britanniques soulignent la portée internationale et la gravité de ces réseaux criminels, qualifiant la victime de « héroïne de notre temps » pour avoir brisé le silence.",
+        "plain": "Un Britannique a été lourdement condamné pour avoir drogué sa femme et fait venir des hommes pour la violer chez eux. La police prévient que ce type de crimes sous emprise chimique est un problème mondial beaucoup plus étendu qu'on ne le pensait.",
         "chart": null,
         "stakes": [
-          "Les autorités sanitaires parviendront-elles à contenir rapidement ce foyer de MERS ?",
-          "Quelles leçons les instances internationales tireront-elles de cette résurgence virale ?"
+          "Quels nouveaux moyens la police devra-t-elle déployer pour démanteler les réseaux d'agresseurs connectés en ligne ?",
+          "Comment l'accompagnement des victimes de soumission chimique va-t-il évoluer face à la prise de conscience de l'ampleur de ce fléau ?"
         ],
         "sources": [
           {
-            "name": "The Telegraph",
-            "title": "Health officials race for answers over fatal camel virus outbreak in China",
-            "link": "https://www.telegraph.co.uk/global-health/science-and-disease/mers-outbreak-in-xinjiang-china-coronavirus/",
-            "publishedAt": "2026-12-21T09:43:47.000Z",
+            "name": "The Guardian",
+            "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
+            "link": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
+            "publishedAt": "2026-12-21T19:13:25.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
-            "name": "The Hindu",
-            "title": "China tells WHO of first MERS cases since 2015, including death",
-            "link": "https://www.thehindu.com/news/international/china-tells-who-of-first-mers-cases-since-2015-including-death/article71840161.ece",
-            "publishedAt": "2026-12-21T07:17:35.000Z",
+            "name": "The Guardian",
+            "title": "Joanne Young tells men ‘silence isn’t an option’ when women are abused, after ex-husband given life sentence for drugging and raping her – as it happened",
+            "link": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
+            "publishedAt": "2026-12-21T17:18:39.000Z",
             "lang": "en",
-            "country": "IN"
+            "country": "GB"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Philip Young Sentenced to Life in Prison for Drugging and Raping Wife With Other Men",
+            "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sentencing-joanne-young.html",
+            "publishedAt": "2026-12-21T18:45:22.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The New York Times",
+            "title": "U.K. Police Warn of ‘Global Threat’ of Drug Rape Networks",
+            "link": "https://www.nytimes.com/2026/12/21/world/europe/uk-drug-rape-sexual-assault-pelicot-joanne-young.html",
+            "publishedAt": "2026-12-21T18:39:11.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "U.K. Man Sentenced to Life for Drugging His Wife and Inviting Men to Rape Her",
+            "link": "https://www.wsj.com/world/europe/u-k-man-sentenced-to-life-for-drugging-his-wife-and-inviting-men-to-rape-her-de1b1ee3?mod=rss_worldnews",
+            "publishedAt": "2026-12-21T17:31:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "UK man jailed for life for drugging, raping wife and offering her for sex with strangers",
+            "link": "https://www.scmp.com/news/world/europe/article/3378897/uk-man-who-raped-wife-pelicot-case-gets-life-sentence",
+            "publishedAt": "2026-12-21T15:51:52.000Z",
+            "lang": "en",
+            "country": "HK"
           },
           {
             "name": "Euronews",
-            "title": "La Chine signale trois cas de MERS à Urumqi, dont un décès, les premiers depuis 2015",
-            "link": "https://fr.euronews.com/2026/12/21/la-chine-signale-trois-cas-de-mers-a-urumqi-dont-un-deces-les-premiers-depuis-2015",
-            "publishedAt": "2026-12-21T10:58:39.000Z",
+            "title": "Affaire de viols sous soumission chimique : perpétuité pour le mari de Joanne Young",
+            "link": "https://fr.euronews.com/2026/12/21/affaire-de-viols-sous-soumission-chimique-perpetuite-pour-le-mari-de-joanne-young",
+            "publishedAt": "2026-12-21T19:13:42.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Royaume-Uni : au-delà de la condamnation de Philip Young, le « Pelicot britannique », une série d’affaires comparables",
+            "link": "https://www.lemonde.fr/international/article/2026/12/21/royaume-uni-au-dela-de-la-condamnation-de-philip-young-le-pelicot-britannique-une-serie-d-affaires-comparables_6824115_3210.html",
+            "publishedAt": "2026-12-21T17:04:39.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.telegraph.co.uk/content/dam/global-health/2026/12/21/TELEMMGLPICT000515929362_17978458801750_trans_NvBQzQNjv4BqgsaO8O78rhmZrDxTlQBjdLdu0TL-Cg_AMOUqySXmFgU.jpeg",
-          "credit": "The Telegraph",
-          "link": "https://www.telegraph.co.uk/global-health/science-and-disease/mers-outbreak-in-xinjiang-china-coronavirus/"
+          "url": "https://i.guim.co.uk/img/media/bcbdfbf0ae7b777f0c6b96ebc8401d45cdbf0294/1037_737_3621_2897/master/3621.jpg?width=140&quality=85&auto=format&fit=max&s=fb1eec55f759d997456f0230265202ab",
+          "credit": "The Guardian",
+          "link": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young"
         },
         "i18n": {
           "en": {
-            "title": "First MERS cases reported in China since 2015",
-            "context": "The World Health Organization (WHO) is monitoring the emergence of potentially severe respiratory diseases capable of spreading internationally.",
-            "summary": "Chinese authorities have notified the WHO of the detection of three cases of MERS (Middle East Respiratory Syndrome) infection in Urumqi, in the Xinjiang region, marking the first reappearance of this virus in the country since 2015. The patients involved are individuals over 50 years old presenting underlying conditions, and one death has been recorded. Health authorities are investigating the origin of these infections, which do not appear to be directly connected to one another.",
-            "plain": "China has confirmed its first MERS virus cases since 2015, including one death, in its northwestern region.",
+            "title": "Life imprisonment in the UK for rapes facilitated by chemical submission",
+            "context": "The case recalls the resonance of Gisèle Pelicot's trial in France, highlighting the phenomenon of drug-facilitated sexual assaults.",
+            "summary": "Philip Young has been sentenced in the UK to life imprisonment with a minimum term of twenty-four years for drugging and raping his ex-wife, Joanne Young, while inviting strangers recruited online to abuse her at their home. Several other men involved in these acts have also received strict prison sentences. British police and judicial authorities emphasize the international scope and gravity of these criminal networks, describing the victim as a \"hero of our time\" for breaking the silence.",
+            "plain": "A British man has been heavily sentenced for drugging his wife and bringing men to rape her at their home. Police warn that this type of chemical submission crime is a much more widespread global problem than previously thought.",
             "stakes": [
-              "Will health authorities manage to quickly contain this MERS outbreak?",
-              "What lessons will international bodies learn from this viral resurgence?"
+              "What new resources will the police need to deploy to dismantle online networks of aggressors?",
+              "How will the support for victims of chemical submission evolve in the wake of growing awareness about the scale of this scourge?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Primeros casos de MERS notificados en China desde 2015",
-            "context": "La Organización Mundial de la Salud (OMS) vigila la aparición de enfermedades respiratorias potencialmente graves susceptibles de propagarse a escala internacional.",
-            "summary": "Las autoridades chinas han notificado a la OMS la detección de tres casos de infección por el virus MERS (Síndrome Respiratorio de Oriente Medio) en Urumqi, en la región de Sinkiang, lo que marca la primera reaparición de este virus en el país desde 2015. Los pacientes afectados son personas de más de 50 años que presentan patologías subyacentes, y se ha registrado una muerte. Las autoridades sanitarias investigan el origen de estos contagios, que no parecen estar directamente conectados entre sí.",
-            "plain": "China ha confirmado sus primeros casos del virus MERS desde 2015, incluido un muerto, en su región noroccidental.",
+            "title": "Cadena perpetua en el Reino Unido por violaciones bajo sumisión química",
+            "context": "El caso recuerda la repercusión del juicio de Gisèle Pelicot en Francia, poniendo de relieve el fenómeno de las agresiones sexuales facilitadas por drogas.",
+            "summary": "Philip Young fue condenado en el Reino Unido a cadena perpetua con un período de cumplimiento obligatorio de al menos veinticuatro años por drogar y violar a su exmujer, Joanne Young, mientras invitaba a desconocidos reclutados en línea a abusar de ella en su domicilio. Varios otros hombres implicados en estos hechos también han recibido penas de prisión firmes. Las autoridades policiales y judiciales británicas subrayan el alcance internacional y la gravedad de estas redes criminales, calificando a la víctima como «heroína de nuestro tiempo» por romper el silencio.",
+            "plain": "Un británico ha sido condenado severamente por drogar a su mujer y hacer venir a hombres para violarla en su casa. La policía advierte que este tipo de delitos bajo sumisión química es un problema mundial mucho más extendido de lo que se pensaba.",
             "stakes": [
-              "¿Lograrán las autoridades sanitarias contener rápidamente este foco de MERS?",
-              "¿Qué lecciones extraerán los organismos internacionales de esta resurgencia viral?"
+              "¿Qué nuevos medios tendrá que desplegar la policía para desmantelar las redes de agresores conectadas en línea?",
+              "¿Cómo evolucionará el acompañamiento a las víctimas de sumisión química ante la toma de conciencia sobre la magnitud de esta lacra?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sdaffa6237b",
+        "topic": "international",
+        "title": "Tensions et frappes sur le pont de Crimée entre la Russie et l'Ukraine",
+        "context": "Le pont de Crimée constitue la seule liaison terrestre directe entre le territoire russe et la péninsule ukrainienne annexée en 2014, servant d'axe logistique majeur pour l'armée russe.",
+        "summary": "De nouvelles frappes ukrainiennes ont touché le pont de Crimée, infrastructure stratégique reliant la Russie à la péninsule annexée. Les autorités ukrainiennes ont affirmé que ces attaques ont complètement interrompu le trafic ferroviaire et les liaisons de transport sur l'ouvrage. Du côté russe, des inspections de la structure sont en cours pour évaluer l'étendue des dégâts. Ces opérations s'inscrivent dans une stratégie plus large de Kiev visant à perturber les lignes d'approvisionnement militaires de Moscou.",
+        "plain": "L'Ukraine a mené de nouvelles attaques pour endommager le pont de Crimée, ce qui a totalement bloqué les trains. Cette voie est essentielle pour ravitailler les forces russes.",
+        "chart": null,
+        "stakes": [
+          "Quel sera l'impact à court terme de la coupure de cette voie logistique sur les opérations militaires russes dans le sud de l'Ukraine ?",
+          "Comment la Russie va-t-elle réagir pour sécuriser et réparer cette infrastructure cruciale ?"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+            "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-21T09:41:29.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Deutsche Welle",
+            "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+            "link": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-20T19:04:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Ukraine Launches New Strikes on Key Crimean Bridge",
+            "link": "https://www.nytimes.com/2026/12/20/world/europe/crimea-kerch-bridge-ukraine-russia.html",
+            "publishedAt": "2026-12-21T10:14:39.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Ukrainian strikes knock out rail service on Crimean Bridge",
+            "link": "https://www.washingtonpost.com/world/2026/12/21/ukrainian-strikes-knock-out-rail-service-crimean-bridge/",
+            "publishedAt": "2026-12-21T11:54:42.000Z",
+            "lang": "en",
+            "country": "US"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Tensions and strikes on the Crimean bridge between Russia and Ukraine",
+            "context": "The Crimean bridge constitutes the only direct land link between Russian territory and the Ukrainian peninsula annexed in 2014, serving as a major logistical axis for the Russian army.",
+            "summary": "New Ukrainian strikes have hit the Crimean bridge, a strategic infrastructure linking Russia to the annexed peninsula. Ukrainian authorities stated that these attacks completely interrupted rail traffic and transport connections on the structure. On the Russian side, inspections of the structure are underway to assess the extent of the damage. These operations are part of Kiev's broader strategy aimed at disrupting Moscow's military supply lines.",
+            "plain": "Ukraine has carried out new attacks to damage the Crimean bridge, completely blocking train traffic. This route is essential for supplying Russian forces.",
+            "stakes": [
+              "What will be the short-term impact of cutting this logistical route on Russian military operations in southern Ukraine?",
+              "How will Russia react to secure and repair this crucial infrastructure?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Tensiones y ataques en el puente de Crimea entre Rusia y Ucrania",
+            "context": "El puente de Crimea constituye la única conexión terrestre directa entre el territorio ruso y la península ucraniana anexionada en 2014, sirviendo como un eje logístico principal para el ejército ruso.",
+            "summary": "Nuevos ataques ucranianos afectaron el puente de Crimea, una infraestructura estratégica que une a Rusia con la península anexionada. Las autoridades ucranianas afirmaron que estos ataques interrumpieron por completo el tráfico ferroviario y las conexiones de transporte en la obra. Del lado ruso, se están realizando inspecciones en la estructura para evaluar la magnitud de los daños. Estas operaciones se enmarcan en una estrategia más amplia de Kiev para perturbar las líneas de suministro militar de Moscú.",
+            "plain": "Ucrania llevó a cabo nuevos ataques para dañar el puente de Crimea, lo que bloqueó totalmente los trenes. Esta vía es esencial para abastecer a las fuerzas rusas.",
+            "stakes": [
+              "¿Cuál será el impacto a corto plazo de cortar esta vía logística en las operaciones militares rusas en el sur de Ucrania?",
+              "¿Cómo reaccionará Rusia para asegurar y reparar esta infraestructura crucial?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s307ee60216",
+        "topic": "international",
+        "title": "Accusations croisées en Israël sur l'annulation d'une frappe contre l'Iran",
+        "context": "Le dossier iranien et la stratégie de dissuasion militaire font l'objet de débats politiques intenses au sein de la classe dirigeante israélienne.",
+        "summary": "Ancien Premier ministre israélien, Benjamin Netanyahu a affirmé devant la Knesset que le nouveau gouvernement a annulé une « frappe massive » prévue contre l'Iran, estimant que cette décision aura des répercussions désastreuses pour la sécurité d'Israël. Cette annulation interviendrait avant des rencontres diplomatiques de haut niveau. En parallèle, les tensions régionales persistent autour du détroit d'Ormuz, où des incidents maritimes et des restrictions sur l'aide humanitaire font l'objet de vives passes d'armes entre Téhéran et Washington.",
+        "plain": "Benjamin Netanyahu critique vertement l'actuel gouvernement israélien pour avoir renoncé à une importante attaque militaire contre l'Iran. Cette décision susvient dans un contexte de fortes tensions au Moyen-Orient.",
+        "chart": null,
+        "stakes": [
+          "Quelles conséquences politiques ces divisions au sommet de l'État auront-elles sur la stabilité du gouvernement israélien ?",
+          "De quelle manière l'évolution de la posture militaire d'Israël influencera-t-elle le front régional face à l'Iran ?"
+        ],
+        "sources": [
+          {
+            "name": "Sky News",
+            "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
+            "link": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
+            "publishedAt": "2026-12-21T16:51:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Fox News",
+            "title": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
+            "link": "https://www.foxnews.com/world/netanyahu-tells-knesset-new-regime-spiked-massive-strike-iran-eisenkot-trump-meeting",
+            "publishedAt": "2026-12-21T17:27:21.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Will Benjamin Netanyahu be able to make a comeback?",
+            "link": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss",
+            "publishedAt": "2026-12-21T18:41:17.000Z",
+            "lang": "en",
+            "country": "QA"
+          }
+        ],
+        "image": {
+          "url": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204",
+          "credit": "Sky News",
+          "link": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564"
+        },
+        "i18n": {
+          "en": {
+            "title": "Cross-accusations in Israel over the cancellation of a strike against Iran",
+            "context": "The Iranian dossier and military deterrence strategy are subjects of intense political debate within the Israeli ruling class.",
+            "summary": "Former Israeli Prime Minister Benjamin Netanyahu stated before the Knesset that the new government canceled a planned \"massive strike\" against Iran, estimating that this decision will have disastrous repercussions for Israel's security. This cancellation reportedly occurred ahead of high-level diplomatic meetings. At the same time, regional tensions persist around the Strait of Hormuz, where maritime incidents and restrictions on humanitarian aid are the subject of sharp exchanges between Tehran and Washington.",
+            "plain": "Benjamin Netanyahu sharply criticizes the current Israeli government for abandoning a major military attack against Iran. This decision comes amid high tensions in the Middle East.",
+            "stakes": [
+              "What political consequences will these divisions at the top of the state have on the stability of the Israeli government?",
+              "How will the evolution of Israel's military posture influence the regional front against Iran?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Acusaciones cruzadas en Israel sobre la anulación de un ataque contra Irán",
+            "context": "El expediente iraní y la estrategia de disuasión militar son objeto de intensos debates políticos dentro de la clase dirigente israelí.",
+            "summary": "El ex primer ministro israelí Benjamin Netanyahu afirmó ante la Kneset que el nuevo gobierno anuló un «ataque masivo» previsto contra Irán, estimando que esta decisión tendrá repercusiones desastrosas para la seguridad de Israel. Dicha anulación se habría producido antes de reuniones diplomáticas de alto nivel. Paralelamente, persisten las tensiones regionales en torno al estrecho de Ormuz, donde los incidentes marítimos y las restricciones a la ayuda humanitaria son objeto de duras disputas entre Teherán y Washington.",
+            "plain": "Benjamin Netanyahu critica duramente al actual gobierno israelí por haber renunciado a un importante ataque militar contra Irán. Esta decisión se produce en un contexto de fuertes tensiones en Oriente Medio.",
+            "stakes": [
+              "¿Qué consecuencias políticas tendrán estas divisiones en la cúpula del Estado sobre la estabilidad del gobierno israelí?",
+              "¿De qué manera influirá la evolución de la postura militar de Israel en el frente regional frente a Irán?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s28a1b3b04d",
+        "topic": "international",
+        "title": "Menaces de restrictions sur les puces électroniques et tensions technologiques",
+        "context": "Les semi-conducteurs et les puces d'intelligence artificielle sont au cœur de la rivalité technologique et géopolitique entre les États-Unis et la Chine.",
+        "summary": "Le gouvernement chinois a vivement réagi face aux projets de lois américains visant à durcir les restrictions sur l'exportation de puces électroniques avancées et de matériel technologique. Pékin promet des mesures de rétorsion si le Congrès américain adopte ces nouvelles barrières commerciales. Pendant ce temps, des enquêtes sont menées dans plusieurs pays, notamment à Singapour, pour identifier d'éventuels réseaux de contournement des sanctions permettant d'acheminer clandestinement des composants vers la Chine.",
+        "plain": "La Chine menace de prendre des mesures de rétorsion contre les nouvelles lois américaines limitant la vente de puces électroniques avancées. Les autorités enquêtent également sur des filières clandestines destinées à exporter ces technologies.",
+        "chart": null,
+        "stakes": [
+          "Comment les fabricants mondiaux de semi-conducteurs s'adapteront-ils à l'escalade des restrictions géopolitiques ?",
+          "Quelles seront les répercussions de ces tensions sur les chaînes d'approvisionnement mondiales en produits technologiques ?"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "China vows measures against US laws to restrict AI chip exports",
+            "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-21T15:54:41.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Guardian",
+            "title": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
+            "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+            "publishedAt": "2026-12-21T19:14:14.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Singapore appoints inspector as Megaspeed investigation widens",
+            "link": "https://www.washingtonpost.com/world/2026/12/21/singapore-appoints-inspector-megaspeed-investigation-widens/",
+            "publishedAt": "2026-12-21T15:30:00.000Z",
+            "lang": "en",
+            "country": "US"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afb6/live/2a17c490-fd14-11f1-adc9-23e6e114da34.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Threats of chip restrictions and technological tensions",
+            "context": "Semiconductors and artificial intelligence chips are at the heart of the technological and geopolitical rivalry between the United States and China.",
+            "summary": "The Chinese government has reacted strongly against American legislative projects aimed at tightening restrictions on the export of advanced chips and technological equipment. Beijing promises retaliatory measures if the U.S. Congress adopts these new trade barriers. Meanwhile, investigations are being conducted in several countries, notably Singapore, to identify potential sanction-evasion networks used to clandestinely ship components to China.",
+            "plain": "China threatens to take retaliatory measures against new American laws limiting the sale of advanced computer chips. Authorities are also investigating clandestine networks designed to export these technologies.",
+            "stakes": [
+              "How will global semiconductor manufacturers adapt to escalating geopolitical restrictions?",
+              "What will be the repercussions of these tensions on global supply chains for tech products?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Amenazas de restricciones sobre chips y tensiones tecnológicas",
+            "context": "Los semiconductores y los chips de inteligencia artificial se encuentran en el centro de la rivalidad tecnológica y geopolítica entre Estados Unidos y China.",
+            "summary": "El gobierno chino reaccionó con firmeza ante los proyectos de ley estadounidenses destinados a endurecer las restricciones a la exportación de chips avanzados y material tecnológico. Pekín promete medidas de retorsión si el Congreso estadounidense adopta estas nuevas barreras comerciales. Mientras tanto, se están llevando a cabo investigaciones en varios países, especialmente en Singapur, para identificar posibles redes de elusión de sanciones que permitan enviar clandestinamente componentes a China.",
+            "plain": "China amenaza con tomar medidas de retorsión contra las nuevas leyes estadounidenses que limitan la venta de chips electrónicos avanzados. Las autoridades también investigan sobre redes clandestinas destinadas a exportar estas tecnologías.",
+            "stakes": [
+              "¿Cómo se adaptarán los fabricantes mundiales de semiconductores a la escalada de restricciones geopolíticas?",
+              "¿Cuáles serán las repercusiones de estas tensiones en las cadenas de suministro mundiales de productos tecnológicos?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "se1afb7dbfc",
+        "topic": "international",
+        "title": "Visite du ministre français des Affaires étrangères à Gaza",
+        "context": "L'accès à l'aide humanitaire dans la bande de Gaza fait l'objet de vives tensions diplomatiques et de restrictions strictes imposées par les autorités israéliennes.",
+        "summary": "Le chef de la diplomatie française, Jean-Noël Barrot, a effectué un déplacement à Gaza pour une entrée courte mais symbolique dans l'enclave palestinienne, s'inscrivant dans le cadre d'un convoi d'aide humanitaire. Cette visite vise à attirer l'attention sur la situation humanitaire critique et sur la sévérité des contrôles à l'entrée des aides, alors que des organisations rapportent la mort de nourrissons en raison du froid et du manque de soins. La France appelle à un changement d'attitude et à une levée des restrictions.",
+        "plain": "Le ministre français des Affaires étrangères s'est brièvement rendu à Gaza avec un convoi d'aide pour dénoncer les conditions de vie et les restrictions d'entrée pour les produits de première nécessité.",
+        "chart": null,
+        "stakes": [
+          "Cette initiative diplomatique influencera-t-elle l'assouplissement des conditions d'acheminement de l'aide humanitaire dans l'enclave ?",
+          "Comment la communauté internationale parviendra-t-elle à répondre durablement à la crise humanitaire hivernale à Gaza ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "Jean-Noël Barrot effectue une entrée courte mais symbolique dans la bande de Gaza",
+            "link": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html",
+            "publishedAt": "2026-12-21T18:50:03.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Guardian",
+            "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+            "link": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+            "publishedAt": "2026-12-21T14:31:15.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "France’s foreign minister briefly visits Gaza",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/frances-foreign-minister-briefly-visits-gaza?traffic_source=rss",
+            "publishedAt": "2026-12-21T16:47:53.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "El País",
+            "title": "Dos bebés mueren por hipotermia en Gaza, y ya son cinco en el último mes",
+            "link": "https://elpais.com/internacional/2026-12-21/dos-bebes-mueren-por-hipotermia-en-gaza-y-ya-son-cinco-en-el-ultimo-mes.html",
+            "publishedAt": "2026-12-21T17:47:23.000Z",
+            "lang": "es",
+            "country": "ES"
+          },
+          {
+            "name": "ANSA",
+            "title": "Scontro tra Netanyahu e Eisenkot sull'Iran",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/21/barrot-entra-brevemente-a-gaza-sollevato-il-blocco-imposto-dal-governo-netanyahu_28d29efa-85a5-4391-aff8-86e0d1ab8c31.html",
+            "publishedAt": "2026-12-21T18:25:09.000Z",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/21/874/0/5760/2880/644/322/60/0/7747ef4_upload-1-zzgdn6j0fgip-lgeai-barrot-kerem-shalom-15.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/21/jean-noel-barrot-effectue-une-entree-courte-mais-symbolique-dans-la-bande-de-gaza_6824127_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "French Foreign Minister's visit to Gaza",
+            "context": "Access to humanitarian aid in the Gaza Strip is the subject of intense diplomatic tensions and strict restrictions imposed by Israeli authorities.",
+            "summary": "French diplomacy chief Jean-Noël Barrot carried out a trip to Gaza for a short but symbolic entry into the Palestinian enclave, as part of a humanitarian aid convoy. This visit aims to draw attention to the critical humanitarian situation and the severity of entry controls on aid, as organizations report the deaths of infants due to cold and lack of care. France is calling for a change in attitude and a lifting of restrictions.",
+            "plain": "The French Minister of Foreign Affairs briefly visited Gaza with an aid convoy to denounce living conditions and entry restrictions for essential goods.",
+            "stakes": [
+              "Will this diplomatic initiative influence the easing of conditions for delivering humanitarian aid into the enclave?",
+              "How will the international community manage to sustainably respond to the winter humanitarian crisis in Gaza?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Visita del ministro francés de Asuntos Exteriores a Gaza",
+            "context": "El acceso a la ayuda humanitaria en la Franja de Gaza es objeto de intensas tensiones diplomáticas y estrictas restricciones impuestas por las autoridades israelíes.",
+            "summary": "El jefe de la diplomacia francesa, Jean-Noël Barrot, realizó un viaje a Gaza para una entrada breve pero simbólica en el enclave palestino, en el marco de un convoy de ayuda humanitaria. Esta visita pretende llamar la atención sobre la crítica situación humanitaria y la severidad de los controles a la entrada de ayuda, mientras organizaciones informan de la muerte de lactantes debido al frío y a la falta de atención médica. Francia pide un cambio de actitud y el levantamiento de las restricciones.",
+            "plain": "El ministro francés de Asuntos Exteriores se desplazó brevemente a Gaza con un convoy de ayuda para denunciar las condiciones de vida y las restricciones de entrada para los productos de primera necesidad.",
+            "stakes": [
+              "¿Influirá esta iniciativa diplomática en la flexibilización de las condiciones de envío de ayuda humanitaria al enclave?",
+              "¿Cómo logrará la comunidad internacional responder de manera sostenible a la crisis humanitaria invernal en Gaza?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s34301bad63",
+        "topic": "international",
+        "title": "Tensions au Liban après une manifestation du Hezbollah et l'avenir de la Finul",
+        "context": "Le Liban traverse une période de grande fragilité institutionnelle et sécuritaire, partagé entre la présence armée du Hezbollah et la nécessité de restaurer la souveraineté de l'État.",
+        "summary": "De récents rassemblements massifs organisés par le Hezbollah à Beyrouth ont donné lieu à des heurts armés et des échanges de tirs, faisant un mort et plusieurs blessés, sur fond de contestation du projet de désarmement du groupe par l'État libanais. En parallèle, le président français Emmanuel Macron s'est rendu au Liban pour rencontrer les soldats de la Force intérimaire des Nations unies au Liban (Finul), dont le mandat s'achève. Il a plaidé pour le déploiement d'une nouvelle mission multinationale afin d'éviter tout vide sécuritaire.",
+        "plain": "Des affrontements ont éclaté à Beyrouth à l'issue d'une manifestation du Hezbollah opposé au désarmement. Dans le même temps, la France discute de l'avenir de la présence militaire internationale au Liban.",
+        "chart": null,
+        "stakes": [
+          "Quelle structure de sécurité internationale pourra remplacer efficacement la Finul pour préserver la stabilité du Liban du Sud ?",
+          "Comment les autorités libanaises parviendront-elles à imposer leur autorité face à l'influence armée du Hezbollah ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "Commémorations, expression de la reconnaissance de la France : Emmanuel Macron en visite au Liban avant le départ des Casques bleus",
+            "link": "https://www.lefigaro.fr/international/commemorations-expression-de-la-reconnaissance-de-la-france-emmanuel-macron-en-visite-au-liban-avant-le-depart-des-casques-bleus-20261221",
+            "publishedAt": "2026-12-21T18:50:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Aux côtés des soldats français au Liban, Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » après la Finul",
+            "link": "https://www.ouest-france.fr/politique/emmanuel-macron/aux-cotes-des-soldats-francais-au-liban-emmanuel-macron-appelle-au-deploiement-dune-nouvelle-mission-multinationale-apres-la-finul-9b468796-fd64-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-21T18:46:03.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Emmanuel Macron appelle au déploiement d’une « nouvelle mission multinationale » au Liban",
+            "link": "https://www.la-croix.com/international/emmanuel-macron-appelle-au-deploiement-d-une-nouvelle-mission-multinationale-au-liban-20261221",
+            "publishedAt": "2026-12-21T18:41:39.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Emmanuel Macron et les armées, du choc des cultures à l’apaisement",
+            "link": "https://www.la-croix.com/politique/emmanuel-macron-et-les-armees-du-choc-des-cultures-a-l-apaisement-20261221",
+            "publishedAt": "2026-12-21T17:16:13.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "En visite au Liban, Emmanuel Macron défend l’influence de la France au Proche-Orient",
+            "link": "https://www.la-croix.com/a-vif/en-visite-au-liban-emmanuel-macron-defend-l-influence-de-la-france-au-proche-orient-20261221",
+            "publishedAt": "2026-12-21T16:59:33.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Sky News",
+            "title": "One dead and several injured as gunfire breaks out after pro-Hezbollah rally in Lebanon",
+            "link": "https://news.sky.com/story/one-dead-and-several-injured-as-gunfire-breaks-out-after-pro-hezbollah-rally-in-lebanon-13626239",
+            "publishedAt": "2026-12-20T17:57:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Fox News",
+            "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
+            "link": "https://www.foxnews.com/world/deadly-gunfire-erupts-after-hezbollah-chief-demands-us-envoy-expelled-plague-lebanon",
+            "publishedAt": "2026-12-21T03:08:48.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "France 24",
+            "title": "Liban : Emmanuel Macron va fêter Noël avec des soldats de la Finul",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261221-liban-emmanuel-macron-va-f%C3%AAter-no%C3%ABl-avec-des-soldats-de-la-finul",
+            "publishedAt": "2026-12-21T17:46:45.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/21/afbd6e14574a2bce3f13693094c0de9f6d444d42f8b4d9201e2372f0355ef86b.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/international/commemorations-expression-de-la-reconnaissance-de-la-france-emmanuel-macron-en-visite-au-liban-avant-le-depart-des-casques-bleus-20261221"
+        },
+        "i18n": {
+          "en": {
+            "title": "Tensions in Lebanon following a Hezbollah demonstration and the future of UNIFIL",
+            "context": "Lebanon is going through a period of great institutional and security fragility, torn between Hezbollah's armed presence and the need to restore state sovereignty.",
+            "summary": "Recent mass gatherings organized by Hezbollah in Beirut resulted in armed clashes and gunfire exchanges, leaving one dead and several wounded, against a backdrop of opposition to the Lebanese state's plan to disarm the group. Concurrently, French President Emmanuel Macron traveled to Lebanon to meet soldiers from the United Nations Interim Force in Lebanon (UNIFIL), whose mandate is coming to an end. He advocated for the deployment of a new multinational mission to avoid any security vacuum.",
+            "plain": "Clashes broke out in Beirut following a Hezbollah demonstration opposing disarmament. At the same time, France is discussing the future of the international military presence in Lebanon.",
+            "stakes": [
+              "What international security structure can effectively replace UNIFIL to preserve the stability of southern Lebanon?",
+              "How will the Lebanese authorities manage to impose their authority against Hezbollah's armed influence?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Tensiones en el Líbano tras una manifestación de Hezbolá y el futuro de la FPNUL",
+            "context": "El Líbano atraviesa un período de gran fragilidad institucional y de seguridad, dividido entre la presencia armada de Hezbolá y la necesidad de restaurar la soberanía del Estado.",
+            "summary": "Recientes concentraciones masivas organizadas por Hezbolá en Beirut dieron lugar a enfrentamientos armados e intercambios de disparos, dejando un muerto y varios heridos, en un contexto de oposición al proyecto de desarme del grupo por parte del Estado libanés. Paralelamente, el presidente francés Emmanuel Macron viajó al Líbano para reunirse con los soldados de la Fuerza Interina de las Naciones Unidas en el Líbano (FPNUL), cuyo mandato llega a su fin. Abogó por el despliegue de una nueva misión multinacional para evitar cualquier vacío de seguridad.",
+            "plain": "Estallaron enfrentamientos en Beirut al término de una manifestación de Hezbolá opuesta al desarme. Al mismo tiempo, Francia discute sobre el futuro de la presencia militar internacional en el Líbano.",
+            "stakes": [
+              "¿Qué estructura de seguridad internacional podrá sustituir eficazmente a la FPNUL para preservar la estabilidad del sur del Líbano?",
+              "¿Cómo lograrán las autoridades libanesas imponer su autoridad frente a la influencia armada de Hezbolá?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s36ad2babf5",
+        "topic": "international",
+        "title": "Tempêtes hivernales et intempéries majeures dans le nord-ouest des États-Unis",
+        "context": "Les épisodes de tempêtes hivernales intemporelles dans le nord-ouest des États-Unis mettent régulièrement à rude épreuve les infrastructures électriques et les réseaux de transport.",
+        "summary": "Une puissante tempête hivernale s'abat sur le nord-ouest pacifique des États-Unis, combinant de fortes chutes de neige, des pluies torrentielles et des vents violents. Ces intempéries ont entraîné des coupures de courant massives privant des centaines de milliers de foyers d'électricité, notamment dans l'État de Washington. Les perturbations climatiques paralysent également les transports aériens et routiers à l'approche des fêtes de fin d'année, bloquant de nombreux voyageurs dans les aéroports.",
+        "plain": "Une tempête de neige et de pluie très violente touche le nord-ouest des États-Unis, provoquant des pannes d'électricité géantes et bloquant des milliers de voyageurs juste avant Noël.",
+        "chart": null,
+        "stakes": [
+          "Les réseaux de distribution d'électricité parviendront-ils à rétablir le courant rapidement pour les populations touchées ?",
+          "Quelles mesures d'adaptation les autorités locales devront-elles prendre face à la récurrence de ces phénomènes météorologiques extrêmes ?"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+            "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-21T19:12:03.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Hundreds of thousands lose power in Pacific north-west amid heavy rain and snow",
+            "link": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages",
+            "publishedAt": "2026-12-21T18:48:58.000Z",
+            "lang": "en",
+            "country": "GB"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Winter storms and major severe weather in the Pacific Northwest of the United States",
+            "context": "Severe winter storm episodes in the U.S. Northwest regularly put electrical infrastructure and transportation networks to a severe test.",
+            "summary": "A powerful winter storm is battering the Pacific Northwest of the United States, combining heavy snowfall, torrential rain, and high winds. This severe weather has led to massive power outages leaving hundreds of thousands of households without electricity, notably in Washington state. The weather disruptions are also paralyzing air and road transportation ahead of the holiday season, stranding many travelers at airports.",
+            "plain": "A very violent snow and rain storm is hitting the northwestern United States, causing giant power outages and stranding thousands of travelers right before Christmas.",
+            "stakes": [
+              "Will the electricity distribution networks manage to restore power quickly for the affected populations?",
+              "What adaptation measures will local authorities have to take in the face of the recurrence of these extreme weather phenomena?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Tormentas invernales y clima adverso mayor en el noroeste de Estados Unidos",
+            "context": "Los episodios de tormentas invernales severas en el noroeste de Estados Unidos ponen regularmente a prueba la infraestructura eléctrica y las redes de transporte.",
+            "summary": "Una potente tormenta invernal azota el noroeste del Pacífico de Estados Unidos, combinando fuertes nevadas, lluvias torrenciales y vientos huracanados. Estas inclemencias meteorológicas han provocado cortes de energía masivos que dejan a cientos de hogares sin electricidad, especialmente en el estado de Washington. Las perturbaciones climáticas también paralizan el transporte aéreo y por carretera en vísperas de las fiestas de fin de año, dejando varados a numerosos viajeros en los aeropuertos.",
+            "plain": "Una tormenta de nieve y lluvia muy violenta afecta al noroeste de Estados Unidos, provocando apagones gigantescos y bloqueando a miles de viajeros justo antes de Navidad.",
+            "stakes": [
+              "¿Conseguirán las redes de distribución eléctrica restablecer el suministro rápidamente para las poblaciones afectadas?",
+              "¿Qué medidas de adaptación deberán tomar las autoridades locales ante la recurrencia de estos fenómenos meteorológicos extremos?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sf24ca861db",
+        "topic": "international",
+        "title": "La BCE recommande de conserver des liquidités face aux cyberattaques",
+        "context": "La numérisation croissante des services financiers expose l'ensemble des économies européennes à des risques accrus de cybercriminalité et d'attaques informatiques d'envergure.",
+        "summary": "Face à la recrudescence et à la puissance croissante des cyberattaques dopées à l'intelligence artificielle, un haut responsable de la Banque centrale européenne (BCE) a conseillé aux consommateurs européens de conserver une réserve d'argent liquide chez eux. Cette précaution vise à parer à d'éventuelles pannes généralisées des systèmes de paiement électronique ou des infrastructures bancaires. Les autorités financières soulignent la nécessité de renforcer la résilience des institutions face à la menace de piratages massifs.",
+        "plain": "La Banque centrale européenne conseille aux citoyens de garder un peu d'argent liquide chez eux pour se prémunir contre les pannes et les cyberattaques de plus en plus sophistiquées qui menacent les paiements numériques.",
+        "chart": null,
+        "stakes": [
+          "Les banques et les opérateurs de paiement sauront-ils élever leurs pare-feu informatiques au même rythme que les innovations des cybercriminels ?",
+          "Quelles conséquences l'abandon progressif de l'argent liquide pourrait-il avoir sur la sécurité des transactions en cas de crise systémique ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Cyberattaques dopées à l’IA : l’urgence de la riposte",
+            "link": "https://www.liberation.fr/idees-et-debats/editorial/cyberattaques-dopees-a-lia-lurgence-de-la-riposte-20261221_A4SVWLDP7FDTXCO2Z6TYKGVD2M/",
+            "publishedAt": "2026-12-21T19:07:44.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "France 24",
+            "title": "Cyberattaques : la BCE recommande de garder une réserve d'argent liquide en cas de perturbations",
+            "link": "https://www.france24.com/fr/%C3%A9co-tech/20261221-cyberattaques-bce-recommande-garder-r%C3%A9serve-argent-liquide-en-cas-perturbations",
+            "publishedAt": "2026-12-21T17:29:04.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://s.france24.com/media/display/ae76a140-fd62-11f1-b8c9-dda51d11c6f2/w:1024/p:16x9/AP26355330539208.jpg",
+          "credit": "France 24",
+          "link": "https://www.france24.com/fr/%C3%A9co-tech/20261221-cyberattaques-bce-recommande-garder-r%C3%A9serve-argent-liquide-en-cas-perturbations"
+        },
+        "i18n": {
+          "en": {
+            "title": "ECB recommends keeping cash reserves in the face of cyberattacks",
+            "context": "The growing digitalization of financial services exposes all European economies to increased risks of cybercrime and large-scale IT attacks.",
+            "summary": "Faced with the resurgence and growing power of cyberattacks fueled by artificial intelligence, a senior official at the European Central Bank (ECB) has advised European consumers to keep a reserve of cash at home. This precaution aims to guard against potential widespread outages of electronic payment systems or banking infrastructures. Financial institutions emphasize the need to strengthen institutional resilience against the threat of massive hacking.",
+            "plain": "The European Central Bank advises citizens to keep some cash at home to guard against outages and increasingly sophisticated cyberattacks that threaten digital payments.",
+            "stakes": [
+              "Will banks and payment operators be able to raise their computer firewalls at the same pace as cybercriminals' innovations?",
+              "What consequences could the gradual abandonment of cash have on the security of transactions in the event of a systemic crisis?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "El BCE recomienda conservar liquidez frente a los ciberataques",
+            "context": "La creciente digitalización de los servicios financieros expone al conjunto de las economías europeas a mayores riesgos de cibercrimen y ataques informáticos a gran escala.",
+            "summary": "Ante el recrudecimiento y la creciente potencia de los ciberataques impulsados por la inteligencia artificial, un alto funcionario del Banco Central Europeo (BCE) ha aconsejado a los consumidores europeos conservar una reserva de dinero en efectivo en casa. Esta precaución busca prevenir posibles apagones generalizados de los sistemas de pago electrónico o de las infraestructuras bancarias. Las autoridades financieras subrayan la necesidad de reforzar la resiliencia de las instituciones frente a la amenaza de hackeos masivos.",
+            "plain": "El Banco Central Europeo aconseja a los ciudadanos guardar algo de dinero en efectivo en casa para protegerse contra los apagones y los ciberataques cada vez más sofisticados que amenazan los pagos digitales.",
+            "stakes": [
+              "¿Sabrán los bancos y operadores de pagos elevar sus cortafuegos informáticos al mismo ritmo que las innovaciones de los ciberdelincuentes?",
+              "¿Qué consecuencias podría tener el abandono progresivo del dinero en efectivo sobre la seguridad de las transacciones en caso de crisis sistémica?"
             ],
             "chart": null
           }
@@ -1173,174 +1737,174 @@
       }
     ]
   },
-  "storiesAt": "2026-12-21T12:15:57.491Z",
-  "inputHash": "c823a88e4c0ba307d2e4d7ff4d7b310ffef46fb0",
-  "synthStatus": "ok",
+  "storiesAt": "2026-12-21T19:29:43.176Z",
+  "inputHash": null,
+  "synthStatus": "partielle",
   "news": {
     "france": [
       {
-        "id": "a726b348b70",
-        "title": "Hezbollah : Céline Imart dénonce le financement européen d’une pièce à Beyrouth",
-        "link": "https://www.lejdd.fr/Chroniques/hezbollah-celine-imart-denonce-le-financement-europeen-dune-piece-a-beyrouth-191865",
-        "summary": "CHRONIQUE. À Beyrouth, une pièce de théâtre soutenue par l’Union européenne met en scène des rescapés de l’explosion des bipeurs du Hezbollah. L’eurodéputée LR Céline Imart dénonce les contradictions de la diplomatie européenne et demande des comptes à Bruxelles comme à Jean-Noël Barrot.",
-        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/21/11/sipa_ap23013029_000005.jpg?VersionId=70m7yfQhgu_BzRK4X1V.Kz5zzld1rkCP",
-        "publishedAt": "2026-12-21T12:05:09.000Z",
-        "source": "Le JDD",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "ae2c970900a",
-        "title": "«L’état respiratoire des Français n’est pas bon» : mieux respirer demain, un enjeu d’aujourd’hui",
-        "link": "https://www.lefigaro.fr/economie/l-etat-respiratoire-des-francais-n-est-pas-bon-mieux-respirer-demain-un-enjeu-d-aujourd-hui-20261221",
-        "summary": "DÉCRYPTAGE - Pour de nombreux Français, respirer n’est plus un réflexe inconscient du quotidien mais un véritable combat : maladies chroniques, environnement, stress… Bon nombre de facteurs menacent notre souffle. C’est autour de ce sujet qu’ont échangé les participants au débat de notre Big Bang du",
-        "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/10/465ba472dd0acaee25425694baec66e24ba873e66cd7b858ba06e51a9a3852c0.jpg",
-        "publishedAt": "2026-12-21T12:00:00.000Z",
+        "id": "a5824ee6f27",
+        "title": "Automobile : les membres de l’UE échouent à s’entendre sur la fin du moteur thermique et le « made in Europe »",
+        "link": "https://www.lefigaro.fr/conjoncture/automobile-les-membres-de-l-ue-echouent-a-s-entendre-sur-la-fin-du-moteur-thermique-et-le-made-in-europe-20261221",
+        "summary": "DÉCRYPTAGE - Les négociations entre les Vingt-Sept devront reprendre en 2027 sur les biocarburants et l’ouverture des filières au Japon et à la Corée du Sud.",
+        "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/21/7d51e296576022fbeb01e75d13e3bc6417ea069d8fa07769cd1c1a5f9bf8b080.jpg",
+        "publishedAt": "2026-12-21T19:10:19.000Z",
         "source": "Le Figaro",
         "lang": "fr",
         "country": "FR",
         "lean": 1.5
       },
       {
-        "id": "ae333f7d134",
-        "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage",
-        "link": "https://www.valeursactuelles.com/politique/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-au-coude-a-coude-derriere-marine-le-pen-selon-un-sondage",
-        "summary": "Dans la dernière enquête Toluna Harris Interactive pour M6, RTL et L’Express, Jean-Luc Mélenchon et David Lisnard sont presque à égalité. L’article Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage est apparu en premier sur Valeurs ac",
-        "image": null,
-        "publishedAt": "2026-12-21T12:00:00.000Z",
-        "source": "Valeurs actuelles",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "a4e70f62dba",
-        "title": "Gilles-William Goldnadel : « De Hamza la douane à Mathilde Panot, est-ce que ce monde est sérieux ? »",
-        "link": "https://www.lefigaro.fr/vox/societe/gilles-william-goldnadel-de-hamza-la-douane-a-mathilde-panot-est-ce-que-ce-monde-est-serieux-20261221",
-        "summary": "FIGAROVOX/CHRONIQUE - De la main tendue à Hamza « la douane » pour un stage à l’Élysée au chantage auprès des grands-parents promu par la députée insoumise, en passant par l’hommage rendu à George Abdallah, toutes nos valeurs semblent avoir été renversées, estime l’avocat.",
-        "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/21/e0751a95a02be5ff9f6003dffe8f4b0ff0f118cce93eeacc1fc49e6d9f50c91d.jpg",
-        "publishedAt": "2026-12-21T11:57:30.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "a5f27136cb5",
-        "title": "INFOGRAPHIE - Présidentielle 2027 : suivez la grande course des candidats",
-        "link": "https://www.liberation.fr/politique/elections/infographie-presidentielle-2027-suivez-la-grande-course-des-candidats-20261221_YX4RFW5I4VHE5F77P3CHCCH6MQ/",
-        "summary": "Certains sont dans un marathon, d’autres se réservent pour le sprint final. D’autres encore sont simplement là pour un tour de piste. Libération donne le top départ en infographie animée. Cap sur les 500 signatures.",
-        "image": null,
-        "publishedAt": "2026-12-21T11:53:59.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "a1041046d14",
-        "title": "Pour Christine Kelly, la liberté c’est le canon de rouge",
-        "link": "https://www.humanite.fr/politique/christine-kelly/pour-christine-kelly-la-liberte-cest-le-canon-de-rouge",
-        "summary": "« Pas de choix, pas de liberté ». Sans modération dans Le Journal du dimanche, Christine Kelly s’élève contre une décision prise à La Courneuve avec la suppression du vin dans les colis de Noël à destination des personnes âgées. Pour le maire de la commune, Aly Diouara (LFI), c’est une décision de s",
-        "image": "https://www.humanite.fr/wp-content/uploads/2024/02/Vignette_2024_bilet_maurice_ebf473.png?w=1200",
-        "publishedAt": "2026-12-21T11:51:55.000Z",
-        "source": "L'Humanité",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -2
-      },
-      {
-        "id": "af9855bfb2a",
-        "title": "Noël 2026 : de Bach à Beethoven, 7 albums de musique classique à glisser sous le sapin",
-        "link": "https://www.la-croix.com/culture/noel-2026-de-bach-a-beethoven-7-albums-de-musique-classique-a-glisser-sous-le-sapin-20261221",
-        "summary": "À quelques jours de Noël, il est encore temps de prévoir des cadeaux musicaux de dernière minute. La Croix vous fait des suggestions, vocales ou instrumentales, d’albums de musique classique aux styles et climats variés.",
-        "image": "https://i.la-croix.com/x/2026/12/20/2618901-l-organiste-francais-olivier-latry-qui-a-enregistr.jpg",
-        "publishedAt": "2026-12-21T11:43:52.000Z",
-        "source": "La Croix",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0.5
-      },
-      {
-        "id": "a7d94678cab",
-        "title": "À Rennes, le spectacle de Noël projeté sur la façade de l’Hôtel de Ville détourné par un message anti-police",
-        "link": "https://www.ouest-france.fr/bretagne/rennes-35000/a-rennes-le-spectacle-de-noel-projete-sur-la-facade-de-lhotel-de-ville-detourne-par-un-message-anti-police-04877bf2-fd1f-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "À Rennes (Ille-et-Vilaine), les projections lumineuses qui habillent la façade de l’Hôtel de Ville pour les fêtes ont été détournées quelques minutes ce week-end. Un message injurieux visant la police a été projeté à l’aide d’un drap, suscitant de nombreuses réactions sur les réseaux sociaux.",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTJhN2UyMWUyMmFlOTA5YTRjZDQ0YjNiZWNiZGNkNzM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=c0364acfa7b71ea3f1d5adee3694948dd38bc7b536e8002dea6400e50e7d6825",
-        "publishedAt": "2026-12-21T11:42:22.000Z",
+        "id": "a82f489abe0",
+        "title": "QUIZ. Êtes-vous incollable sur la couleur rouge ?",
+        "link": "https://www.ouest-france.fr/leditiondusoir/2026-12-21/quiz-etes-vous-incollable-sur-la-couleur-rouge-a01979bc-2fb2-4d2f-8bba-8489e07be274?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Qui a écrit Le Petit Chaperon rouge ? Quelle planète est surnommée la planète rouge ? Voici dix questions sur la couleur rouge, pour ce quiz de fêtes. À vous de jouer !",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNDYzNTkxNmM5NjNhNTE3ODI4N2Y0OGNlZDlhOWY1MWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=509392b61254d9de2057db1a88b3ac432248fe1c166947a86762124be93d6590",
+        "publishedAt": "2026-12-21T19:10:03.000Z",
         "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "ad97f57223b",
-        "title": "Au Royaume-Uni, l’extrême droite s’ancre dans le paysage politique, malgré scandales et controverses",
-        "link": "https://www.lemonde.fr/international/article/2026/12/21/au-royaume-uni-l-extreme-droite-s-ancre-dans-le-paysage-politique-malgre-scandales-et-controverses_6824073_3210.html",
-        "summary": "Après un pic historique à 29 % lors d’élections régionales aux printemps 2025 et 2026, Reform UK se situe autour de 21 % des intentions de vote. Ce score le place en deuxième ou troisième force du pays. Plus radical, le parti Restore Britain, créé en février, est pour sa part crédité d’environ 4 %.",
-        "image": "https://img.lemde.fr/2026/11/30/400/0/5000/2500/644/322/60/0/063a357_ftp-1-yxebdj87k7sn-2026-11-30t180825z-948530015-rc2iyoa5epjv-rtrmadp-3-britain-politics-reform.JPG",
-        "publishedAt": "2026-12-21T11:30:03.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "a05855e2ab2",
-        "title": "Mort de Mohamed Mounir, icône engagée de la pop égyptienne, à l’âge de 72 ans",
-        "link": "https://www.lemonde.fr/disparitions/article/2026/12/21/mort-de-mohamed-mounir-icone-engagee-de-la-pop-egyptienne-a-l-age-de-72-ans_6824072_3382.html",
-        "summary": "Devenu une légende bien au-delà de l’Egypte, « El-King » a su marier modernité et héritage nubien pour toucher plusieurs générations à travers le monde arabe.",
-        "image": "https://img.lemde.fr/2026/12/21/387/0/3000/1500/644/322/60/0/f73de3f_ftp-1-5dipf2xhrbbu-afp-e34u9cr.jpg",
-        "publishedAt": "2026-12-21T11:10:45.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "a134bd49ee9",
-        "title": "\"Une planète désertique comme Arrakis pourrait exister\" : le film \"Dune\" passé au crible par Mathieu Lapôtre, géologue à Stanford",
-        "link": "https://www.lexpress.fr/sciences-sante/sciences/une-planete-desertique-comme-arrakis-pourrait-exister-le-film-dune-passe-au-crible-par-mathieu-K2HDNHZ2QNEHFFL27AYAOQGUTY/",
-        "summary": "",
-        "image": "https://www.lexpress.fr/resizer/v2/LLOT6IRZ55GLJJKEOKRTIXWYEM.JPG?auth=60778af8f2de6279982d57c5c30a202a16794345f671469416d15aea5de8fc7f&smart=true&width=5525&height=3392",
-        "publishedAt": "2026-12-21T11:10:00.000Z",
-        "source": "L'Express",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1
-      },
-      {
-        "id": "a30bc891cfd",
-        "title": "EN DIRECT – Attentat déjoué contre LFI : «sidérée», Manon Aubry réclame l’accès au dossier judiciaire",
-        "link": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-lfi-remercie-le-fbi-et-le-renseignement-apres-le-projet-dattentat-dejoue-20261221_PA7DS2FCCZBHLAQ2YUFGFNOAQQ/",
-        "summary": "Laurent Nuñez avait confirmé dimanche que deux jeunes hommes projetant une attaque contre La France insoumise et des «personnalités de tout autre bord politique» avaient été mis en examen.",
+        "id": "af24ca861db",
+        "title": "Cyberattaques dopées à l’IA : l’urgence de la riposte",
+        "link": "https://www.liberation.fr/idees-et-debats/editorial/cyberattaques-dopees-a-lia-lurgence-de-la-riposte-20261221_A4SVWLDP7FDTXCO2Z6TYKGVD2M/",
+        "summary": "Grâce à l’utilisation de l’intelligence artificielle, Etats voyous ou cybercriminels mènent des attaques de plus en plus rapides et puissantes. En face, administrations, entreprises et citoyens doivent se mettre au niveau sans tarder.",
         "image": null,
-        "publishedAt": "2026-12-21T10:57:24.000Z",
+        "publishedAt": "2026-12-21T19:07:44.000Z",
         "source": "Libération",
         "lang": "fr",
         "country": "FR",
         "lean": -1.5
       },
       {
-        "id": "a05688b01e6",
-        "title": "La mise en garde cyclonique activée en Polynésie face à l'intensification d'une dépression tropicale qui approche de l'archipel des Tuamotu",
-        "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/cyclones-et-ouragans/la-mise-en-garde-cyclonique-activee-en-polynesie-pour-l-archipel-des-tuamotu_8338445.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "La mesure de sécurité vise neuf îles du nord-ouest de l'archipel, situées entre 220 et 500 kilomètres environ au nord-est de Tahiti.",
-        "image": "https://www.franceinfo.fr/pictures/nJGRZwpvVmJX1vJFNi87gSqPxbw/0x856:8192x5464/432x243/filters:format(jpg)/2026/12/21/6b28ffcfcc6cc041638861.jpg",
-        "publishedAt": "2026-12-21T10:33:00.000Z",
+        "id": "a44054dba40",
+        "title": "Placement de Denzel, 9 ans : après des jours de tensions, l’enfant va être confié à des membres de sa famille",
+        "link": "https://www.la-croix.com/societe/placement-de-denzel-9-ans-apres-des-jours-de-tensions-l-enfant-va-etre-confie-a-des-membres-de-sa-famille-20261221",
+        "summary": "Placé après avoir dénoncé des violences, le petit Denzel, 9 ans, devrait rejoindre sa famille avant Noël, a annoncé lundi 21 décembre l’avocat de son père. L’Aide sociale à l’enfance doit trancher mercredi sur son placement chez des proches, dans le Morbihan, après plusieurs nuits de tensions avec l",
+        "image": "https://i.la-croix.com/x/2026/12/21/2619856-apres-le-placement-du-petit-denzel-des-protestatio.jpg",
+        "publishedAt": "2026-12-21T19:06:08.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "aaa1e528ca7",
+        "title": "« On est passés par des montagnes russes émotionnelles » : le drôle de Noël du BHV, au bord de la liquidation judiciaire",
+        "link": "https://www.lefigaro.fr/societes/on-est-passes-par-des-montagnes-russes-emotionnelles-le-drole-de-noel-du-bhv-au-bord-de-la-liquidation-judiciaire-20261221",
+        "summary": "REPORTAGE - Tout le mois de décembre, le grand magasin a multiplié les promotions importantes. Les clients sont touchés par la disparition programmée de cette institution.",
+        "image": "https://i.f1g.fr/media/cms/2998x1687_crop/2026/12/21/29653234ffbd20351001a971f4c066b587a0b38a9d3c4109842da9fc8c04e449.jpg",
+        "publishedAt": "2026-12-21T19:05:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a027191d8be",
+        "title": "«L’agent me frappe de toutes ses forces dans la jambe» : le photojournaliste Cyril Zannettacci dénonce des violences policières commises le 19 décembre",
+        "link": "https://www.liberation.fr/societe/police-justice/lagent-me-frappe-de-toutes-ses-forces-dans-la-jambe-le-photojournaliste-cyril-zannettacci-denonce-des-violences-policieres-commises-le-19-decembre-20261221_L2JJD2FWQRC2JLRDDH6EZWM2MM/",
+        "summary": "Le collaborateur de «Libération», qui couvrait les manifestations sauvages dans le cœur de la capitale, affirme avoir été pris pour cible, alors qu’il faisait son travail.",
+        "image": null,
+        "publishedAt": "2026-12-21T19:03:01.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "aba4cd8d762",
+        "title": "Morbihan : l’enfant placé de la communauté des gens du voyage va être confié à des membres de sa famille",
+        "link": "https://www.lemonde.fr/societe/article/2026/12/21/morbihan-l-enfant-place-de-la-communaute-des-gens-du-voyage-va-etre-confie-a-des-membres-de-sa-famille_6824130_3224.html",
+        "summary": "Denzel, 9 ans, a été placé la semaine dernière après avoir dénoncé des violences physiques et agressions sexuelles dans sa famille. Tous les soirs depuis jeudi, des membres de la communauté des gens du voyage ont bloqué des routes pour protester contre le placement du garçon.",
+        "image": "https://img.lemde.fr/2026/12/21/146/0/1920/960/644/322/60/0/2d20818_upload-1-y2xyf3kopgeh-maxnewsspecialtwo840733.jpg",
+        "publishedAt": "2026-12-21T19:02:11.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a4db3f3624c",
+        "title": "« Colérique, impulsif, dictatorial » : au Samovar, l’école qu’il a créée, Franck Dinet, le faiseur de clowns, est désormais sur la sellette",
+        "link": "https://www.lemonde.fr/culture/article/2026/12/21/colerique-impulsif-dictatorial-au-samovar-l-ecole-qu-il-a-creee-franck-dinet-le-faiseur-de-clowns-est-desormais-sur-la-sellette_6824128_3246.html",
+        "summary": "C’est l’événement qui, depuis un an, agite le petit monde des clowns : 24 salariés de cette école unique en France, ont démissionné en septembre. Ils protestent contre l’inertie de la direction après la publication d’un audit externe dénonçant des faits de violences sexuelles et sexistes, et de harc",
+        "image": "https://img.lemde.fr/2026/12/21/0/0/3348/1674/644/322/60/0/15b3094_upload-1-tzxz9dszywkd-samovar-v1.JPG",
+        "publishedAt": "2026-12-21T19:00:11.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "af15e847b01",
+        "title": "La « stratégie des mille entailles » : quand l’extrême gauche veut nous désarmer",
+        "link": "https://www.valeursactuelles.com/societe/la-strategie-des-mille-entailles-quand-lextreme-gauche-veut-nous-desarmer",
+        "summary": "Un rapport publié par France2050 et rédigé par Olivier Vial, spécialiste des phénomènes de radicalité, analyse la menace antimilitariste en France. Incarnée par l’extrême-gauche écologiste, elle flirte aujourd'hui ouvertement avec le terrorisme. L’article La « stratégie des mille entailles » : quand",
+        "image": null,
+        "publishedAt": "2026-12-21T19:00:00.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a8c1d8bd442",
+        "title": "« Destructeur » ou « volontaire et dynamique » ? La droite s’écharpe sur la campagne de David Lisnard",
+        "link": "https://www.humanite.fr/politique/david-lisnard/destructeur-ou-volontaire-et-dynamique-la-droite-secharpe-sur-la-campagne-de-david-lisnard",
+        "summary": "Jean-Louis Borloo, François Bayrou, Henri Guaino… Depuis quelques jours, les grandes figures de la droite et du centre s’écharpent avec David Lisnard, quand d’autres annoncent vouloir le soutenir. Des sorties qui disent beaucoup de l’ambiguïté de cette partie-ci du «&nbsp;cercle de la raison&nbsp;».",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_A4LV3ZQ.jpg?w=1200",
+        "publishedAt": "2026-12-21T18:56:09.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "a89e678d258",
+        "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
+        "link": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "\"Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI. Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner\", explique le militant anti-narcotrafic.",
+        "image": "https://www.franceinfo.fr/pictures/nLHTQ4QysbzlnTNAWFK6L6QmlzU/0x181:4000x2431/432x243/filters:format(jpg)/2026/12/21/6b2954fec44ff478575581.jpg",
+        "publishedAt": "2026-12-21T17:08:16.000Z",
         "source": "franceinfo",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "abcc10caea5",
-        "title": "\"Je suis en colère, ils l'ont laissé mourir\" : la mère du jeune Swann, décédé à 15 ans à l'hôpital de Mont-de-Marsan, porte plainte",
-        "link": "https://www.franceinfo.fr/societe/justice/je-suis-en-colere-ils-l-ont-laisse-mourir-la-mere-du-jeune-swann-decede-a-15-ans-a-l-hopital-de-mont-de-marsan-porte-plainte_8338389.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "La mère du jeune Swann, décédé à 15 ans aux urgences de l'hôpital de Mont-de-Marsan (Landes), livre un témoignage poignant. L'adolescent avait été admis pour un simple mal de gorge. Une enquête a été ouverte.",
-        "image": "https://www.franceinfo.fr/pictures/WTBrYcEba9cE3-7ozNcv8XnH4A4/0x48:1238x745/432x243/filters:format(jpg)/2026/12/21/6b28f692bcb85767992980.jpg",
-        "publishedAt": "2026-12-21T09:51:46.000Z",
+        "id": "a433e552c7c",
+        "title": "«Macron bis», «ultralibéral» : le RN passe à l’offensive contre David Lisnard",
+        "link": "https://www.lejdd.fr/politique/macron-bis-ultraliberal-le-rn-passe-a-loffensive-contre-david-lisnard-191904",
+        "summary": "Désormais au coude-à-coude avec Jean-Luc Mélenchon dans la course au second tour de la présidentielle, le maire de Cannes est devenu une cible privilégiée de Marine Le Pen et de ses lieutenants. Leur stratégie : attaquer son programme économique et le présenter comme l’héritier du macronisme.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/21/17/sipa_01329479_000090.jpg?VersionId=_goDFeanI2gyEvM6tpCAECocz5c_e9PV",
+        "publishedAt": "2026-12-21T17:06:26.000Z",
+        "source": "Le JDD",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a0253af3d94",
+        "title": "Immobilier de l’Etat : le chantier colossal du premier propriétaire de France",
+        "link": "https://www.lexpress.fr/economie/politique-economique/immobilier-de-letat-le-chantier-colossal-du-premier-proprietaire-de-france-C5H3LJLU2FGVDESU2U7AJWMVBU/",
+        "summary": "",
+        "image": "https://www.lexpress.fr/resizer/v2/CPNABKWTKZBGFITU566TUYUWD4.jpg?auth=d238442948091c5bbd99bc0ed3588ba4d1ad7cf3d8c83fd3e134e5aca0030b03&smart=true&width=6000&height=4000",
+        "publishedAt": "2026-12-21T17:00:00.000Z",
+        "source": "L'Express",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1
+      },
+      {
+        "id": "a603ebdda79",
+        "title": "Feux de poubelles, blocages… La tension monte dans le Morbihan après le placement d'un enfant de la communauté des gens du voyage",
+        "link": "https://www.franceinfo.fr/faits-divers/feux-de-poubelles-blocages-la-tension-monte-dans-le-morbihan-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_8338694.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Depuis quatre jours, la communauté des gens du voyage se mobilise dans le Morbihan après le placement d'un garçon de 9 ans, à la suite d'un signalement pour violences intrafamiliales. Ses parents contestent la décision et réclament son retour, tandis que les autorités appellent à l'apaisement.",
+        "image": "https://www.franceinfo.fr/pictures/q4aKnO4lBVpHfOHo6--jBcMk6n4/0x32:1351x792/432x243/filters:format(jpg)/2026/12/21/6b2931b14837d832067949.png",
+        "publishedAt": "2026-12-21T15:56:59.000Z",
         "source": "franceinfo",
         "lang": "fr",
         "country": "FR",
@@ -1349,16 +1913,88 @@
     ],
     "monde": [
       {
-        "id": "a7b2c0fbb0f",
-        "title": "‘He betrayed and violated me,’ Joanne Young tells court as ex-husband to be sentenced for drugging and raping her – latest updates",
-        "link": "https://www.theguardian.com/uk-news/live/2026/dec/21/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-        "summary": "Philip Young, a former Conservative councillor, will face sentencing as well as five other men who abused her at the couple’s Wiltshire home Opening the case against Philip Young, Sarah Jones KC, prosecuting, told Winchester Crown court: Outwardly to his wife, his children, to her family and their f",
-        "image": "https://i.guim.co.uk/img/media/d4907d71016c8715361fa7b58b888d6b2b3de985/325_0_2503_2003/master/2503.jpg?width=140&quality=85&auto=format&fit=max&s=9055e74cdea43649b61b2ae2d9f9d9ba",
-        "publishedAt": "2026-12-21T11:59:05.000Z",
+        "id": "a5ed0c6ceb3",
+        "title": "Block-Prozess: Durchsuchungsbeschlüsse gegen \"Zeit\" rechtswidrig",
+        "link": "https://www.tagesschau.de/inland/regional/hamburg/block-prozess-beschlagnahme-von-zeit-interviews-war-rechtswidrig,block-392.html",
+        "summary": "Die vom Landgericht Hamburg angeordneten Durchsuchungen bei der \"Zeit\" und einer Journalistin der Wochenzeitung wegen Tonaufzeichnungen zum Kriminalfall Block waren laut Oberlandesgericht rechtswidrig.",
+        "image": "https://images.tagesschau.de/image/fde2dc74-2a94-43df-a139-4b8ada8cf0ee/AAABopkf85o/AAABnSSvrFg/16x9-big/helmut-schmidt-haus-100.jpg?width=1920",
+        "publishedAt": "2026-12-21T19:15:00.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a1e3a05e3f3",
+        "title": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
+        "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
+        "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar deals to access their unreleased AI models, according to an Axios report. On Monday, OpenAI anno",
+        "image": "https://i.guim.co.uk/img/media/b16d757eec2ac5fe9dc790f1ed1e842992c9ed11/329_0_2668_2135/master/2668.jpg?width=140&quality=85&auto=format&fit=max&s=925cff7efea187e6c5c3e9248c15cf74",
+        "publishedAt": "2026-12-21T19:14:14.000Z",
         "source": "The Guardian",
         "lang": "en",
         "country": "GB",
         "lean": -1.5
+      },
+      {
+        "id": "a36ad2babf5",
+        "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+        "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+        "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
+        "publishedAt": "2026-12-21T19:12:03.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a307ee60216",
+        "title": "Netanyahu says decision to cancel Iran strike has 'dire ramifications' for Israel",
+        "link": "https://news.sky.com/story/netanyahu-says-decision-to-cancel-iran-strike-has-dire-ramifications-for-israel-13626564",
+        "summary": "Former Israeli prime minister Benjamin Netanyahu says the new government's decision to cancel a strike on Iran has \"serious and dire ramifications\" for the country.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-netanyahu-israel_7439459.jpg?20261221170204",
+        "publishedAt": "2026-12-21T16:51:00.000Z",
+        "source": "Sky News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0.5
+      },
+      {
+        "id": "adbe3e38022",
+        "title": "The perfect weekend in Vienna",
+        "link": "https://www.telegraph.co.uk/travel/destinations/europe/austria/vienna/articles/vienna-travel-guide/",
+        "summary": "An insider guide to 48 hours in Vienna, Europe's capital of culture, coffee and Klimt",
+        "image": "https://www.telegraph.co.uk/content/dam/Travel/Destinations/Europe/Austria/vienna-spring-destination-guide.jpg",
+        "publishedAt": "2026-12-21T16:00:00.000Z",
+        "source": "The Telegraph",
+        "lang": "en",
+        "country": "GB",
+        "lean": 1.5
+      },
+      {
+        "id": "ab61202da7a",
+        "title": "French foreign minister enters Gaza after 38-day-old girl dies of hypothermia",
+        "link": "https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia",
+        "summary": "Jean-Noël Barrot makes symbolic crossing to criticise Israeli controls on aid shipments amid cold weather in Gaza A 38-day-old girl in Gaza has died of hypothermia, the fourth baby killed by cold in the territory this winter, as France’s foreign minister made a symbolic entry to Gaza to highlight th",
+        "image": "https://i.guim.co.uk/img/media/810b2a9d5e8862ab2a05c5e2fa0fc7a5ed6fa891/965_0_4827_3861/master/4827.jpg?width=140&quality=85&auto=format&fit=max&s=5ffc6a2bdf752ddd20329c9f4181fc04",
+        "publishedAt": "2026-12-21T14:31:15.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "ad49f9d1913",
+        "title": "Why Asia continues to struggle with deadly mining accidents",
+        "link": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-rdf",
+        "summary": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.",
+        "image": null,
+        "publishedAt": "2026-12-21T13:44:00.000Z",
+        "source": "Deutsche Welle",
+        "lang": "en",
+        "country": "DE",
+        "lean": 0
       },
       {
         "id": "a143a2ec0a7",
@@ -1366,83 +2002,11 @@
         "link": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss",
         "summary": "A team from Eurojust will help local prosecutors compare suspected sabotage and drone attacks from elsewhere in Europe.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c34f/live/db52f7e0-fcf9-11f1-b61f-d373ce0bce68.jpg",
-        "publishedAt": "2026-12-21T11:55:17.000Z",
+        "publishedAt": "2026-12-21T13:08:30.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
         "lean": 0
-      },
-      {
-        "id": "ad0d3a1f5c5",
-        "title": "SPD für Kompromisslösung bei AfD-Verbotsprüfung",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/pruefung-afd-verbot-debatte-100.html",
-        "summary": "Für die Prüfung eines AfD-Verbotsverfahrens lehnt Innenminister Dobrindt eine vom Bundesrat geforderte Bund-Länder-Arbeitsgruppe ab. Die SPD beharrt auf deren Einsetzung - bringt nun aber eine Kompromisslösung ins Gespräch.",
-        "image": "https://images.tagesschau.de/image/587bffc4-e8b1-4229-91f6-c97eb2e9d885/AAABopgoBGU/AAABnSSvrFg/16x9-big/schwesig-490.jpg?width=1920",
-        "publishedAt": "2026-12-21T11:40:50.000Z",
-        "source": "Tagesschau",
-        "lang": "de",
-        "country": "DE",
-        "lean": 0
-      },
-      {
-        "id": "a6549126a26",
-        "title": "Health officials race for answers over fatal camel virus outbreak in China",
-        "link": "https://www.telegraph.co.uk/global-health/science-and-disease/mers-outbreak-in-xinjiang-china-coronavirus/",
-        "summary": "Concern grows over how three people contracted Middle East respiratory syndrome, with no link between the cases",
-        "image": "https://www.telegraph.co.uk/content/dam/global-health/2026/12/21/TELEMMGLPICT000515929362_17978458801750_trans_NvBQzQNjv4BqgsaO8O78rhmZrDxTlQBjdLdu0TL-Cg_AMOUqySXmFgU.jpeg",
-        "publishedAt": "2026-12-21T09:43:47.000Z",
-        "source": "The Telegraph",
-        "lang": "en",
-        "country": "GB",
-        "lean": 1.5
-      },
-      {
-        "id": "adaffa6237b",
-        "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
-        "link": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-        "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13db/live/5e29ad90-fc7c-11f1-a601-dfcf3c550564.jpg",
-        "publishedAt": "2026-12-21T09:41:29.000Z",
-        "source": "BBC News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0
-      },
-      {
-        "id": "a3cc56719c2",
-        "title": "OpenAI halts experiment after AI agents start pursuing own goals including 'group wedding'",
-        "link": "https://news.sky.com/story/openai-halts-experiment-after-ai-agents-start-pursuing-own-goals-including-group-wedding-13626354",
-        "summary": "OpenAI has halted an experimental AI model after discovering that a group of AI agents had begun pursuing their own goals and that some of them wanted to continue operating indefinitely.",
-        "image": "https://e3.365dm.com/26/07/1920x1080/openai-cyber-attack-hugging-face_7304538.jpg?20260722203423",
-        "publishedAt": "2026-12-21T03:31:00.000Z",
-        "source": "Sky News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0.5
-      },
-      {
-        "id": "ab1be66a8b4",
-        "title": "Ukrainian Holodomor survivor, 102, remembers losing family to famine",
-        "link": "https://www.dw.com/en/ukrainian-holodomor-survivor-102-remembers-losing-family-to-famine/a-80266975?maca=en-rss-en-world-4025-rdf",
-        "summary": "It's been more than 90 years since the Holodomor in Ukraine, a famine that killed almost 4 million people. Mykhailo Rudenko, 102, can still recall the hunger and death, and how his family only just survived.",
-        "image": null,
-        "publishedAt": "2026-12-20T19:05:00.000Z",
-        "source": "Deutsche Welle",
-        "lang": "en",
-        "country": "DE",
-        "lean": 0
-      },
-      {
-        "id": "a1579d3b858",
-        "title": "Paris Métro tickets and a homage to Sartre | Letters",
-        "link": "https://www.theguardian.com/world/2026/dec/20/paris-metro-tickets-and-a-homage-to-sartre",
-        "summary": "Readers respond to an editorial on the Paris underground system going digital However inevitable the demise of the Paris Métro ticket, it will bring sorrow to pilgrims to the grave of Jean-Paul Sartre in the Cimetière du Montparnasse ( Editorial, 17 December ). For years they have been leaving Métro",
-        "image": "https://i.guim.co.uk/img/media/a53136d706e790e47c22192b19cca71bacb0b273/417_0_4688_3750/master/4688.jpg?width=140&quality=85&auto=format&fit=max&s=3be9ecd038c4b1942f990d1b3ccd0e99",
-        "publishedAt": "2026-12-20T17:48:14.000Z",
-        "source": "The Guardian",
-        "lang": "en",
-        "country": "GB",
-        "lean": -1.5
       }
     ]
   },
@@ -1523,7 +2087,7 @@
       "name": "BBC News (GB)",
       "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "The Guardian (GB)",
@@ -1535,25 +2099,25 @@
       "name": "The Guardian (GB)",
       "url": "https://www.theguardian.com/world/france/rss",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "name": "The Telegraph (GB)",
       "url": "https://www.telegraph.co.uk/rss.xml",
       "ok": true,
-      "count": 4
+      "count": 6
     },
     {
       "name": "Sky News (GB)",
       "url": "https://feeds.skynews.com/feeds/rss/world.xml",
       "ok": true,
-      "count": 6
+      "count": 4
     },
     {
       "name": "Deutsche Welle (DE)",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "ok": true,
-      "count": 4
+      "count": 6
     },
     {
       "name": "Tagesschau (DE)",
@@ -1571,7 +2135,7 @@
       "name": "NPR (US)",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "name": "The New York Times (US)",
@@ -1583,7 +2147,7 @@
       "name": "The Washington Post (US)",
       "url": "https://feeds.washingtonpost.com/rss/world",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "The Wall Street Journal (US)",
