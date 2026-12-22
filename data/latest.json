@@ -1,120 +1,484 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-22",
-  "generatedAt": "2026-12-22T11:59:16.763Z",
+  "generatedAt": "2026-12-22T17:19:04.786Z",
   "status": "partielle",
   "stories": {
     "france": [
       {
-        "id": "s89e678d258",
+        "id": "s64ec040f5f",
         "topic": "politique",
-        "title": "Amine Kessaci quitte Les Écologistes après l'accord avec La France insoumise",
-        "context": "En vue de l'élection présidentielle de 2027, les partis de gauche négocient des alliances et des stratégies communes, provoquant des désaccords au sein de leurs formations respectives.",
-        "summary": "Le militant antinarcotrafic Amine Kessaci a annoncé son départ du parti Les Écologistes et de ses fonctions de porte-parole. Cette décision fait suite à l'accord conclu entre son mouvement et La France insoumise (LFI) en vue de l'élection présidentielle. Si certains médias soulignent son opposition frontale à l'alliance avec Jean-Luc Mélenchon, d'autres évoquent la possibilité d'un ralliement futur à Raphaël Glucksmann. Son départ illustre les tensions internes générées par les arbitrages stratégiques de la gauche.",
-        "plain": "Amine Kessaci a choisi de quitter Les Écologistes pour protester contre l'alliance passée avec Jean-Luc Mélenchon et La France insoumise. Cette rupture met en lumière les désaccords profonds que provoquent ces choix d'union à l'approche de la présidentielle.",
+        "title": "Présidentielle 2027 : consignes budgétaires et renforcement de la sécurité des candidats",
+        "context": "À l'approche de l'échéance présidentielle de 2027, le pouvoir exécutif fixe les règles budgétaires et sécuritaires du scrutin. Les ministères et les autorités locales reçoivent des instructions précises.",
+        "summary": "Selon une circulaire de Bercy, le ministère de l'Économie demande aux ministères de reporter leurs engagements financiers majeurs après la présidentielle. Cette consigne vise à préserver les marges de manœuvre budgétaires du gouvernement issu des urnes. Parallèlement, le ministre de l'Intérieur Laurent Nuñez a donné des consignes strictes aux préfets pour la sécurité. Il exige qu'aucun déplacement ni aucune réunion politique ne soient empêchés durant la campagne. Une vigilance accrue est également demandée autour des permanences électorales et des sièges de campagne.",
+        "plain": "EN CLAIR : Le gouvernement prépare le terrain avant l'élection présidentielle de 2027. Les dépenses ministérielles d'ampleur sont gelées et la sécurité de l'ensemble des candidats est renforcée.",
         "chart": null,
         "stakes": [
-          "Quelles seront les conséquences de ces départs sur l'équilibre des forces au sein de la coalition de gauche ?",
-          "Comment les partis politiques concilieront-ils leurs lignes divergentes d'ici 2027 ?"
+          "Préservation des capacités financières du futur gouvernement",
+          "Garantie du déroulement démocratique de la campagne électorale",
+          "Protection des sièges de campagne et des réunions politiques"
         ],
         "sources": [
           {
             "name": "franceinfo",
-            "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
-            "link": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-22T08:42:09.000Z",
+            "title": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
+            "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-22T17:01:18.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "Le Monde",
-            "title": "Présidentielle 2027 : Amine Kessaci quitte Les Ecologistes, refusant l’alliance avec La France insoumise et Jean-Luc Mélenchon",
-            "link": "https://www.lemonde.fr/politique/article/2026/12/22/amine-kessaci-quitte-les-ecologistes-a-marseille-refusant-l-alliance-avec-la-france-insoumise-et-jean-luc-melenchon_6824485_823448.html",
-            "publishedAt": "2026-12-22T09:57:47.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "La Croix",
-            "title": "Présidentielle 2027 : Amine Kessaci quitte Les Écologistes ; Édouard Philippe optimiste malgré tout",
-            "link": "https://www.la-croix.com/politique/presidentielle-2027-jour-117-candidats-programmes-propositions-election-aujourdhui-20261222",
-            "publishedAt": "2026-12-22T09:30:29.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "L'Humanité",
-            "title": "Présidentielle 2027 : après l’accord avec Mélenchon, Amine Kessaci quitte le porte-parolat des Écologistes et pourrait rallier Glucksmann",
-            "link": "https://www.humanite.fr/politique/jean-luc-melenchon/presidentielle-2027-apres-laccord-avec-melenchon-amine-kessaci-quitte-le-porte-parolat-des-ecologistes-et-pourrait-rallier-glucksmann",
-            "publishedAt": "2026-12-22T08:55:03.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le JDD",
-            "title": "Accord avec LFI : le militant anti-narcotrafic Amine Kessaci quitte le parti Les Écologistes",
-            "link": "https://www.lejdd.fr/politique/accord-avec-lfi-le-militant-anti-narcotrafic-amine-kessaci-quitte-le-parti-les-ecologistes-191931",
-            "publishedAt": "2026-12-22T11:06:50.000Z",
+            "title": "Budget 2027 : les ministres priés de reporter les « engagements structurants » après l’élection présidentielle",
+            "link": "https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html",
+            "publishedAt": "2026-12-22T16:23:24.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/TeZfUROcrDbJckErohu3a9C5oYk/0x235:4000x2485/432x243/filters:format(jpg)/2026/12/21/6b2954fec44ff478575581.jpg",
+          "url": "https://www.franceinfo.fr/pictures/2QwIPpBbPQwlH9xXbWwv7ZWjYgs/0x360:5000x3172/432x243/filters:format(jpg)/2026/12/22/6b2aa0fa7e849732482935.jpg",
           "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "Amine Kessaci leaves Les Écologistes after the agreement with La France insoumise",
-            "context": "Ahead of the 2027 presidential election, left-wing parties are negotiating alliances and common strategies, causing disagreements within their respective formations.",
-            "summary": "Anti-drug trafficking activist Amine Kessaci has announced his departure from Les Écologistes party and his duties as spokesperson. This decision follows the agreement reached between his movement and La France insoumise (LFI) ahead of the presidential election. While some media outlets highlight his frontal opposition to the alliance with Jean-Luc Mélenchon, others mention the possibility of a future rally behind Raphaël Glucksmann. His departure illustrates the internal tensions generated by the left's strategic trade-offs.",
-            "plain": "Amine Kessaci has chosen to leave Les Écologistes to protest against the alliance made with Jean-Luc Mélenchon and La France insoumise. This break highlights the deep disagreements caused by these choices of union as the presidential election approaches.",
-            "stakes": [
-              "What will be the consequences of these departures on the balance of power within the left-wing coalition?",
-              "How will political parties reconcile their diverging lines by 2027?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Amine Kessaci abandona Los Ecologistas tras el acuerdo con La Francia Insumisa",
-            "context": "De cara a las elecciones presidenciales de 2027, los partidos de izquierda negocian alianzas y estrategias comunes, lo que provoca desacuerdos en el seno de sus respectivas formaciones.",
-            "summary": "El activista contra el narcotráfico Amine Kessaci ha anunciado su salida del partido Los Ecologistas y de sus funciones como portavoz. Esta decisión se produce tras el acuerdo alcanzado entre su movimiento y La Francia Insumisa (LFI) de cara a las elecciones presidenciales. Mientras que algunos medios subrayan su oposición frontal a la alianza con Jean-Luc Mélenchon, otros mencionan la posibilidad de un futuro acercamiento a Raphaël Glucksmann. Su salida ilustra las tensiones internas generadas por las decisiones estratégicas de la izquierda.",
-            "plain": "Amine Kessaci ha decidido abandonar Los Ecologistas para protestar contra la alianza acordada con Jean-Luc Mélenchon y La Francia Insumisa. Esta ruptura pone de relieve los profundos desacuerdos que provocan estas opciones de unión a medida que se acercan las elecciones presidenciales.",
-            "stakes": [
-              "¿Cuáles serán las consecuencias de estas salidas en el equilibrio de fuerzas dentro de la coalición de izquierda?",
-              "¿Cómo conciliarán los partidos políticos sus líneas divergentes de aquí a 2027?"
-            ],
-            "chart": null
-          }
+          "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bfrance%5D"
         }
       },
       {
-        "id": "se1f42cf52a",
-        "topic": "international",
-        "title": "Gadi Eisenkot rencontre Donald Trump pour redéfinir les relations israélo-américaines",
-        "context": "Les relations entre Washington et Tel-Aviv ont connu des tensions sous les gouvernements précédents, nécessitant une réévaluation des priorités stratégiques régionales.",
-        "summary": "Le nouveau Premier ministre israélien, Gadi Eisenkot, s'est rendu aux États-Unis pour s'entretenir avec le président Donald Trump dans sa résidence de Mar-a-Lago, marquant leur première rencontre officielle en personne. Selon la presse, les discussions portent principalement sur la stratégie face à l'Iran, la gestion de la bande de Gaza et la situation en Syrie. D'après certaines sources, cette visite vise à panser les désaccords passés de l'ère Netanyahu et à rebâtir la relation bilatérale. Parallèlement, des polémiques internes en Israël entourent l'annulation de certaines opérations militaires décidées par l'ancienne administration.",
-        "plain": "Le nouveau chef du gouvernement israélien rencontre Donald Trump aux États-Unis pour accorder leurs violons sur le dossier iranien et la situation au Proche-Orient. Cette visite cherche à apaiser les tensions diplomatiques accumulées ces derniers mois.",
+        "id": "s0173467138",
+        "topic": "politique",
+        "title": "Présidentielle 2027 : Amine Kessaci quitte Les Écologistes et soutient Raphaël Glucksmann",
+        "context": "Les alliances de la gauche pour l'élection présidentielle de 2027 créent des tensions internes au sein des partis. Le militant marseillais Amine Kessaci conteste publiquement la ligne électorale de son mouvement.",
+        "summary": "Le militant engagé contre le narcotrafic Amine Kessaci a annoncé son départ du parti Les Écologistes. Il refuse l'accord passé par sa formation avec La France insoumise, affirmant qu'il ne pourrait pas militer pour ce rassemblement. Dans la foulée de sa démission, il a officialisé son soutien au candidat Raphaël Glucksmann. Amine Kessaci a reçu le candidat social-démocrate à Marseille pour sceller cette alliance. Son départ illustre les clivages suscités par les stratégies de rassemblement à gauche.",
+        "plain": "EN CLAIR : Un responsable écologiste quitte son parti pour protester contre l'alliance avec La France insoumise. Il décide de rejoindre la campagne présidentielle de Raphaël Glucksmann.",
         "chart": null,
         "stakes": [
-          "Cette rencontre permettra-t-elle une coordination militaire renforcée entre les deux alliés ?",
-          "Quels impacts ces arbitrages auront-ils sur la stabilité régionale au Moyen-Orient ?"
+          "Conséquences des alliances de la gauche sur l'unité des Écologistes",
+          "Évolution de la candidature de Raphaël Glucksmann",
+          "Portée du positionnement des figures de la société civile"
         ],
         "sources": [
           {
-            "name": "La Croix",
-            "title": "Guerre au Moyen-Orient : Macron rencontre les autorités Libanaises ; Trump reçoit Eisenkot",
-            "link": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-297-moyen-orient-bilan-resume-aujourdhui-20261222",
-            "publishedAt": "2026-12-22T10:44:35.000Z",
+            "name": "Le Monde",
+            "title": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
+            "link": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html",
+            "publishedAt": "2026-12-22T15:06:40.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
+            "name": "Libération",
+            "title": "EN DIRECT – Election présidentielle 2027 : Amine Kessaci annonce son ralliement à Raphaël Glucksmann",
+            "link": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
+            "publishedAt": "2026-12-22T16:05:40.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "Présidentielle 2027 : Amine Kessaci claque la porte des Écologistes",
+            "link": "https://www.valeursactuelles.com/politique/presidentielle-2027-amine-kessaci-claque-la-porte-des-ecologistes",
+            "publishedAt": "2026-12-22T14:02:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/22/136/0/1616/808/644/322/60/0/8b92dd1_upload-1-d5cuzc2zgqaw-fke6020.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/22/presidentielle-2027-amine-kessaci-annonce-son-soutien-a-raphael-glucksmann-et-quitte-les-ecologistes_6824485_823449.html"
+        }
+      },
+      {
+        "id": "s08f5f357fc",
+        "topic": "economie",
+        "title": "Canal+ menace de réduire son financement au cinéma après une hausse fiscale",
+        "context": "Le groupe Canal+ constitue le premier financeur privé de la filière cinématographique en France. L'adoption du budget de l'État pour 2027 modifie la fiscalité pesant sur la chaîne.",
+        "summary": "À la suite du vote du budget 2027, Canal+ menace de résilier ses accords de financement avec la filière du cinéma. Le groupe proteste contre la hausse de la TVA appliquée à ses abonnements. Un sénateur chargé de la culture déplore une décision qui pourrait déstabiliser l'ensemble du système cinématographique français. La chaîne impose ainsi un rapport de force avec le gouvernement et les professionnels du secteur. L'issue des discussions déterminera le volume des investissements futurs dans les productions de films.",
+        "plain": "EN CLAIR : La chaîne Canal+ conteste l'augmentation d'une taxe inscrite dans le nouveau budget. Elle menace en retour de couper ses financements accordés à la création de films français.",
+        "chart": null,
+        "stakes": [
+          "Stabilité financière du modèle de soutien au cinéma français",
+          "Équilibre entre fiscalité des médias et investissement culturel",
+          "Avenir des négociations entre Canal+ et le secteur cinématographique"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Danger pour le cinéma : la hausse de la TVA de Canal+ peut \"déstabiliser le système\", déplore un sénateur chargé de la culture",
+            "link": "https://www.franceinfo.fr/culture/cinema/danger-pour-le-cinema-la-hausse-de-la-tva-de-canal-peut-destabiliser-le-systeme-deplore-un-senateur-charge-de-la-culture_8340341.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-22T16:55:54.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Cinéma : Canal+ peut-il mettre ses menaces à exécution ?",
+            "link": "https://www.la-croix.com/culture/cinema-canal-peut-il-mettre-ses-menaces-a-execution-20261222",
+            "publishedAt": "2026-12-22T16:27:32.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/HZgVxyLiTcNdI0nlbzfZfpJhonw/0x0:5418x3047/432x243/filters:format(jpg)/2026/12/22/6b2aa76023776704289062.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/culture/cinema/danger-pour-le-cinema-la-hausse-de-la-tva-de-canal-peut-destabiliser-le-systeme-deplore-un-senateur-charge-de-la-culture_8340341.html#xtor=RSS-3-%5Bfrance%5D"
+        }
+      },
+      {
+        "id": "sdf31935cdb",
+        "topic": "sport",
+        "title": "La France privée de la Coupe du monde de fleuret par la fédération",
+        "context": "La Fédération internationale d'escrime a réintégré les athlètes russes et bélarusses dans ses compétitions officielles en juin. La France applique pour sa part la réglementation européenne encadrant les sanctions sportives.",
+        "summary": "La France s'est vu retirer l'organisation de l'épreuve de la Coupe du monde de fleuret par la fédération internationale. Les autorités françaises ont refusé d'accueillir les escrimeurs russes avec leur hymne et leur drapeau national. Paris s'en tient au train de sanctions adopté par la Commission européenne concernant les symboles officiels russes. La fédération internationale exigeait une réintégration pleine et entière des athlètes pour maintenir l'événement. Faute d'accord sur ce protocole, la compétition ne se déroulera pas sur le territoire français.",
+        "plain": "EN CLAIR : La France devait accueillir une étape de la Coupe du monde d'escrime mais l'événement lui a été retiré. Les autorités françaises ont refusé la présence des symboles nationaux russes.",
+        "chart": null,
+        "stakes": [
+          "Conflit entre les règles sportives internationales et les sanctions européennes",
+          "Impact sur le calendrier des événements sportifs accueillis en France",
+          "Application des consignes diplomatiques lors des compétitions internationales"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "La France privée de l’organisation de la Coupe du monde de fleuret pour avoir refusé la participation des Russes avec leur hymne et leur drapeau",
+            "link": "https://www.lemonde.fr/sport/article/2026/12/22/la-france-privee-de-l-organisation-de-la-coupe-du-monde-de-fleuret-pour-avoir-refuse-la-participation-des-russes-avec-leur-hymne-et-leur-drapeau_6824521_3242.html",
+            "publishedAt": "2026-12-22T15:20:43.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Escrime : obligée de recevoir des fleurettistes russes, la France renonce à accueillir l’épreuve de Coupe du monde de fleuret",
+            "link": "https://www.liberation.fr/sports/escrime-obligee-de-recevoir-des-fleurettistes-russes-la-france-renonce-a-accueillir-lepreuve-de-coupe-du-monde-de-fleuret-20261222_UGXKBH3GBBDBFDKZFA5LML3KPA/",
+            "publishedAt": "2026-12-22T16:50:32.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/22/0/0/3695/1847/644/322/60/0/86d7b67_upload-1-ajvkao7yfeq5-sipahub60182767-000009.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/sport/article/2026/12/22/la-france-privee-de-l-organisation-de-la-coupe-du-monde-de-fleuret-pour-avoir-refuse-la-participation-des-russes-avec-leur-hymne-et-leur-drapeau_6824521_3242.html"
+        }
+      },
+      {
+        "id": "s589910383c",
+        "topic": "sciences_tech",
+        "title": "Cyberattaque d'ampleur contre l'organisme délivrant les cartes de presse",
+        "context": "Les attaques informatiques ciblant les institutions et les entreprises se multiplient en France et en Europe. L'organisme chargé de la gestion des cartes professionnelles des journalistes a été directement visé.",
+        "summary": "La Commission de la carte de presse et des journalistes professionnels a été victime d'un piratage de son système informatique. Cette intrusion massive expose les données personnelles de milliers de journalistes en France. Les professionnels concernés expriment leur vive inquiétude quant à la sécurité et à l'utilisation de leurs informations. Les zones d'ombre restent nombreuses au lendemain de cette attaque quant au mode opératoire des pirates. Les représentants de la presse s'alarment des conséquences directes de ce vol de données.",
+        "plain": "EN CLAIR : Des pirates informatiques ont attaqué le site qui gère les cartes de presse en France. Les données personnelles de milliers de journalistes se retrouvent exposées.",
+        "chart": null,
+        "stakes": [
+          "Protection des données personnelles des professionnels des médias",
+          "Renforcement des systèmes de sécurité des organismes nationaux",
+          "Évaluation de l'ampleur et de la provenance de l'attaque informatique"
+        ],
+        "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "«Ce hacking me met en danger» : après la cyberattaque de la Commission de la carte de presse, des milliers de journalistes français exposés",
+            "link": "https://www.lefigaro.fr/secteur/high-tech/ce-hacking-me-met-en-danger-apres-la-cyberattaque-de-la-commission-de-la-carte-de-presse-des-milliers-de-journalistes-francais-exposes-20261222",
+            "publishedAt": "2026-12-22T16:12:45.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "RFI",
+            "title": "Cyberattaques en France: des milliers de journalistes exposés après un piratage du site de la CCIJP",
+            "link": "https://www.rfi.fr/fr/france/20261222-cyberattaques-en-france-des-milliers-de-journalistes-expos%C3%A9s-apr%C3%A8s-un-piratage-du-site-de-la-ccijp",
+            "publishedAt": "2026-12-22T15:50:25.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/22/3db14373006a5f6905471a58e84f6b8e60e8beae111620a51a607cfcac94ddd3.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/secteur/high-tech/ce-hacking-me-met-en-danger-apres-la-cyberattaque-de-la-commission-de-la-carte-de-presse-des-milliers-de-journalistes-francais-exposes-20261222"
+        }
+      },
+      {
+        "id": "s8a7a475a6b",
+        "topic": "international",
+        "title": "Emmanuel Macron au Liban pour affirmer le soutien français à la reconstruction",
+        "context": "Le Liban traverse une crise politique et sécuritaire profonde. La France y déploie des forces armées sous la bannière de l'ONU et maintient un dialogue diplomatique constant avec les autorités locales.",
+        "summary": "Le président Emmanuel Macron s'est rendu au Liban pour adresser ses vœux de Noël aux Casques bleus français de la Finul. Lors de ce déplacement, il a rencontré le président libanais Joseph Aoun pour réaffirmer la position de Paris. Le chef de l'État a assuré que la France resterait aux côtés du Liban pour soutenir la souveraineté et la reconstruction du pays. Cette visite intervient alors que le gouvernement libanais fait face aux pressions politiques du Hezbollah. Emmanuel Macron a également évoqué la possibilité d'une nouvelle mission multinationale dans la région.",
+        "plain": "EN CLAIR : Emmanuel Macron s'est rendu auprès des soldats français stationnés au Liban. Il a promis que la France accompagnerait le pays dans sa reconstruction.",
+        "chart": null,
+        "stakes": [
+          "Rôle diplomatique de la France dans la stabilité du Proche-Orient",
+          "Sécurité et avenir de la mission des Casques bleus français",
+          "Conditions de la reconstruction institutionnelle et économique libanaise"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "Rencontre avec Joseph Aoun, « déploiement d’une nouvelle mission multinationale », rendez-vous pris avec Gadi Eisenkot… Ce qu’il faut retenir du voyage d’Emmanuel Macron au Liban",
+            "link": "https://www.humanite.fr/monde/emmanuel-macron/accord-de-paix-finul-rencontre-avec-le-president-les-enjeux-du-deplacement-demmanuel-macron-au-liban",
+            "publishedAt": "2026-12-22T15:45:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "« La France demeurera aux côtés du Liban » : pour son dernier Noël, Macron au soutien du pays du Cèdre",
+            "link": "https://www.valeursactuelles.com/monde/la-france-demeurera-aux-cotes-du-liban-pour-son-dernier-noel-macron-au-soutien-du-pays-du-cedre",
+            "publishedAt": "2026-12-22T12:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "France 24",
+            "title": "Liban : Emmanuel Macron s'adresse aux soldats de la Finul et aux Libanais",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-liban-emmanuel-macron-s-adresse-aux-soldats-de-la-finul-et-aux-libanais",
+            "publishedAt": "2026-12-22T16:43:45.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "France 24",
+            "title": "\"La France soutient la reconstruction\" du Liban assure Macron en quittant Beyrouth",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-la-france-soutient-la-reconstruction-du-liban-assure-macron-en-quittant-beyrouth",
+            "publishedAt": "2026-12-22T16:12:51.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/p15-macron-liban_MAR.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/monde/emmanuel-macron/accord-de-paix-finul-rencontre-avec-le-president-les-enjeux-du-deplacement-demmanuel-macron-au-liban"
+        }
+      },
+      {
+        "id": "s98543d7eef",
+        "topic": "economie",
+        "title": "TotalEnergies suspend la vente de GPL dans 250 stations après des blessures",
+        "context": "Le gaz de pétrole liquéfié est utilisé comme alternative aux carburants traditionnels par de nombreux conducteurs. Sa distribution nécessite des équipements maintenant le gaz sous forte pression à basse température.",
+        "summary": "Le groupe TotalEnergies a décidé de suspendre la vente de GPL dans 250 stations-service réparties sur le territoire français. L'entreprise a pris cette mesure au début du mois à la suite de plusieurs incidents matériels. Les dysfonctionnements constatés lors du ravitaillement ont causé des brûlures par le froid chez des usagers. Le groupe met en avant une disposition de sécurité le temps d'analyser l'origine des défaillances. Cette interruption temporaire crée des difficultés de ravitaillement pour les automobilistes utilisateurs de GPL.",
+        "plain": "EN CLAIR : TotalEnergies ferme temporairement les pompes à GPL dans 250 stations après des accidents. Des usagers ont subi des brûlures provoquées par le froid du carburant.",
+        "chart": null,
+        "stakes": [
+          "Sécurité des automobilistes lors de l'utilisation des pompes GPL",
+          "Détection et correction des pannes sur le réseau de distribution",
+          "Maintien de l'approvisionnement pour les usagers de véhicules GPL"
+        ],
+        "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "Carburants : TotalEnergies suspend la vente de GPL dans 250 stations-service après des incidents",
+            "link": "https://www.lefigaro.fr/societes/carburants-totalenergies-suspend-la-vente-de-gpl-dans-250-stations-service-apres-des-incidents-20261222",
+            "publishedAt": "2026-12-22T16:21:51.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/3000x2021_crop/2026/12/22/7e24aacec63ebeb30793e0b50854356bf0954f20bdd6b4f885ff91d3fe5342cd.JPG",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/societes/carburants-totalenergies-suspend-la-vente-de-gpl-dans-250-stations-service-apres-des-incidents-20261222"
+        }
+      },
+      {
+        "id": "s9cda721a3e",
+        "topic": "economie",
+        "title": "Le gouvernement prolonge la période des soldes d'hiver pour soutenir le commerce",
+        "context": "Les périodes de soldes sont encadrées par la loi pour permettre d'écouler les stocks. Les récentes fermetures temporaires et dégradations lors de mouvements sociaux ont pesé sur le chiffre d'affaires des magasins.",
+        "summary": "Le Premier ministre Sébastien Lecornu a décidé de prolonger la durée des soldes d'hiver. Cette mesure vise à soutenir les commerçants affectés par les perturbations survenues ces dernières semaines. L'annonce suscite des réactions contrastées au sein des organisations de professionnels du secteur. Certains acteurs saluent une chance de compenser la baisse de fréquentation récente des boutiques. D'autres doutent de l'efficacité réelle de l'extension de la période des soldes sur les ventes.",
+        "plain": "EN CLAIR : Le gouvernement rallonge la durée des soldes d'hiver pour aider les magasins pénalisés par les blocages récents. La décision divise les commerçants.",
+        "chart": null,
+        "stakes": [
+          "Compensation des pertes financières subies par les commerces de détail",
+          "Efficacité de l'extension réglementaire sur la consommation des ménages",
+          "Gestion des stocks des enseignes à la sortie de la période festive"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "La prolongation des soldes d’hiver par le gouvernement divise les professionnels du commerce",
+            "link": "https://www.lemonde.fr/economie/article/2026/12/22/la-prolongation-des-soldes-d-hiver-par-le-gouvernement-divise-les-professionnels-du-commerce_6824530_3234.html",
+            "publishedAt": "2026-12-22T15:42:30.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/22/500/0/6000/3000/644/322/60/0/adfb71c_upload-1-4racwtv0tior-afp-20240110-34ea7cp-v1-highres-franceeconomysales.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/22/la-prolongation-des-soldes-d-hiver-par-le-gouvernement-divise-les-professionnels-du-commerce_6824530_3234.html"
+        }
+      },
+      {
+        "id": "scd9b618d06",
+        "topic": "environnement",
+        "title": "Normandie : un plan pour sauver la pêche au bulot face à l'effondrement des stocks",
+        "context": "Le bulot est un coquillage emblématique de la côte normande et sert d'indicateur sur l'état du milieu marin. La ressource subit une diminution drastique imputée aux évolutions du climat.",
+        "summary": "En baie de Granville, la pêche annuelle au bulot a chuté de 14 000 tonnes à moins de 2 000 tonnes. Face à ce constat alarmant, les scientifiques et les professionnels qualifient le coquillage de sentinelle du climat. Pour éviter la disparition totale de la ressource, l'État et les marins-pêcheurs ont mis au point un plan d'urgence. Cet accord prévoit une réduction progressive de la flotte de pêche à partir de 2027. L'objectif est de permettre la régénération de l'espèce tout en réorganisant la filière locale.",
+        "plain": "EN CLAIR : La pêche au bulot s'est effondrée en Normandie en raison du dérèglement climatique. L'État et les marins vont réduire le nombre de bateaux pour protéger l'espèce.",
+        "chart": {
+          "title": "Évolution des captures annuelles de bulots en baie de Granville",
+          "unit": "tonnes par an",
+          "items": [
+            {
+              "label": "Volume historique",
+              "value": 14000
+            },
+            {
+              "label": "Volume actuel",
+              "value": 2000
+            }
+          ],
+          "source": {
+            "name": "franceinfo",
+            "link": "https://www.franceinfo.fr/environnement/crise-climatique/reportage-le-bulot-c-est-vraiment-une-sentinelle-climat-face-a-la-rarefaction-du-coquillage-les-pecheurs-normands-contraints-de-reduire-leur-flotte_8338940.html#xtor=RSS-3-%5Bfrance%5D"
+          }
+        },
+        "stakes": [
+          "Préservation des ressources marines face au réchauffement des eaux",
+          "Avenir économique et maintien des emplois de la filière pêche en Normandie",
+          "Reconstitution des stocks de coquillages en baie de Granville"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "REPORTAGE. \"Le bulot, c'est vraiment une sentinelle du climat\" : face à la raréfaction du coquillage, les pêcheurs normands contraints de réduire leur flotte",
+            "link": "https://www.franceinfo.fr/environnement/crise-climatique/reportage-le-bulot-c-est-vraiment-une-sentinelle-climat-face-a-la-rarefaction-du-coquillage-les-pecheurs-normands-contraints-de-reduire-leur-flotte_8338940.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-22T14:16:24.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/9kt3eMfWhYjFqJHW8vADjK5DaSo/0x260:5000x3072/432x243/filters:format(jpg)/2026/12/21/6b296b0c3f121302831362.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/environnement/crise-climatique/reportage-le-bulot-c-est-vraiment-une-sentinelle-climat-face-a-la-rarefaction-du-coquillage-les-pecheurs-normands-contraints-de-reduire-leur-flotte_8338940.html#xtor=RSS-3-%5Bfrance%5D"
+        }
+      },
+      {
+        "id": "sfcd521be5f",
+        "topic": "environnement",
+        "title": "Landes : progression inquiétante du nématode du pin dans les massifs forestiers",
+        "context": "Le nématode du pin est un ver microscopique parasite qui provoque le dessèchement rapide des arbres. Découvert pour la première fois en France l'an dernier, ce ravageur menace les forêts de résineux.",
+        "summary": "Un an après sa première apparition sur le territoire national, le nématode du pin continue de s'étendre. Le parasite gagne du terrain dans le sud-ouest de la France, principalement dans les Landes et le Béarn. Les autorités sanitaires et les acteurs forestiers poursuivent leurs actions de lutte pour contenir sa propagation. Des mesures de surveillance accrue et de restriction des mouvements de bois sont appliquées dans les zones touchées. Le secteur craint des destructions massives de parcelles si le ver microscopique n'est pas stoppé.",
+        "plain": "EN CLAIR : Un ver parasite microscopique se répand dans les forêts du Sud-Ouest de la France. Les autorités renforcent la surveillance pour éviter des destructions massives de pins.",
+        "chart": null,
+        "stakes": [
+          "Protection du massif forestier des Landes et de la biodiversité",
+          "Conséquences financières pour la filière industrielle du bois",
+          "Efficacité des mesures sanitaires pour stopper le parasite"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Dans les Landes, la lutte se poursuit contre le nématode du pin, parasite invisible capable de décimer des forêts",
+            "link": "https://www.franceinfo.fr/environnement/dans-les-landes-la-lutte-se-poursuit-contre-le-nematode-du-pin-parasite-invisible-capable-de-decimer-des-forets_8340206.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-22T16:21:08.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/M0lRBtHFJCQEUwIGlAK9FKh_BcQ/92x0:1407x740/432x243/filters:format(jpg)/2026/12/22/6b2a90145cc28219706711.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/environnement/dans-les-landes-la-lutte-se-poursuit-contre-le-nematode-du-pin-parasite-invisible-capable-de-decimer-des-forets_8340206.html#xtor=RSS-3-%5Bfrance%5D"
+        }
+      },
+      {
+        "id": "s30f0762b92",
+        "topic": "culture",
+        "title": "Notre-Dame de Paris : contestation autour du remplacement des vitraux d'origine",
+        "context": "La restauration de la cathédrale Notre-Dame de Paris suscite des arbitrages artistiques entre respect du patrimoine historique et intégration de créations contemporaines.",
+        "summary": "Dans une lettre adressée à Emmanuel Macron, Julie Marcombes, descendante de l'architecte Eugène Viollet-le-Duc, exige le maintien des vitraux d'origine. Cette démarche intervient dix jours après l'inauguration des nouvelles verrières contemporaines au sein du monument. La signataire réclame le réinstallation des œuvres dessinées au XIXe siècle lors de la restauration historique de la cathédrale. Ce courrier relance la vive controverse entre défenseurs du patrimoine d'origine et partisans du renouveau artistique. L'exécutif se trouve interpellé sur le respect des choix architecturaux historiques.",
+        "plain": "EN CLAIR : Une descendante de l'architecte Viollet-le-Duc écrit à Emmanuel Macron. Elle demande le retour des vitraux d'origine à Notre-Dame à la place des créations récentes.",
+        "chart": null,
+        "stakes": [
+          "Arbitrage entre préservation du patrimoine et création artistique contemporaine",
+          "Respect des conceptions architecturales historiques d'Eugène Viollet-le-Duc",
+          "Gestion des controverses culturelles entourant la réouverture de Notre-Dame"
+        ],
+        "sources": [
+          {
+            "name": "Valeurs actuelles",
+            "title": "Notre-Dame : dans une lettre adressée à Macron, la descendante de Viollet-le-Duc exige la réinstallation des vitraux d’origine",
+            "link": "https://www.valeursactuelles.com/societe/notre-dame-dans-une-lettre-adressee-a-emmanuel-macron-la-descendante-deugene-viollet-le-duc-exige-la-reinstallation-des-vitraux-dorigine",
+            "publishedAt": "2026-12-22T16:01:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.valeursactuelles.com/assets/uploads/2026/12/SIPA_01323853_000045-1200x630.jpg",
+          "credit": "Valeurs actuelles",
+          "link": "https://www.valeursactuelles.com/societe/notre-dame-dans-une-lettre-adressee-a-emmanuel-macron-la-descendante-deugene-viollet-le-duc-exige-la-reinstallation-des-vitraux-dorigine"
+        }
+      },
+      {
+        "id": "sca801e3479",
+        "topic": "sport",
+        "title": "Disparition de Bernard Bosquier, figure du football français des années 1960 et 1970",
+        "context": "Bernard Bosquier a marqué l'histoire du football tricolore par son parcours en club et son rôle de défenseur au sein de la sélection nationale.",
+        "summary": "L'ancien défenseur international français Bernard Bosquier est mort à l'âge de 84 ans. Durant sa carrière sportive, il a construit un palmarès étoffé, remportant plusieurs titres de champion de France avec l'AS Saint-Étienne puis avec l'Olympique de Marseille. Sélectionné à 42 reprises en équipe de France, il a notamment pris part à la Coupe du monde de 1966 disputée en Angleterre. Le monde du sport rend hommage à l'un des défenseurs centraux emblématiques du championnat français. Ses anciens clubs et la fédération ont salué la mémoire d'un joueur d'exception.",
+        "plain": "EN CLAIR : L'ancien footballeur international Bernard Bosquier est mort à 84 ans. Il avait été plusieurs fois champion de France avec Saint-Étienne et Marseille.",
+        "chart": null,
+        "stakes": [
+          "Hommage à une figure majeure du football professionnel français",
+          "Mémoire des grandes heures de l'AS Saint-Étienne et de l'Olympique de Marseille",
+          "Reconnaissance du parcours des internationaux tricolores des années 1960"
+        ],
+        "sources": [
+          {
+            "name": "Ouest-France",
+            "title": "Football. L’ancien défenseur international français Bernard Bosquier, passé par Saint-Étienne et Marseille, est mort à 84 ans",
+            "link": "https://www.ouest-france.fr/sport/football/equipe-de-france/football-lancien-defenseur-international-francais-bernard-bosquier-passe-par-saint-etienne-et-marseille-est-mort-a-84-ans-8533277a-fe27-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-22T16:56:39.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyODBlNTY0MmMxZDkwMGU3MDVkMmVmNmFiYWQ5NDE1MmE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=2797b290c36eef4775b985bf195ee8092a587b2ce2c0c2252478ec325eacb5a4",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/sport/football/equipe-de-france/football-lancien-defenseur-international-francais-bernard-bosquier-passe-par-saint-etienne-et-marseille-est-mort-a-84-ans-8533277a-fe27-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        }
+      }
+    ],
+    "monde": [
+      {
+        "id": "s035a7d26f7",
+        "topic": "international",
+        "title": "Proche-Orient : premier sommet entre Gadi Eisenkot et Donald Trump",
+        "context": "Gadi Eisenkot a pris la tête du gouvernement israélien le 10 décembre. Sa diplomatie cherche à renouveler les relations avec Washington dans un contexte de tensions régionales aiguës avec l'Iran.",
+        "summary": "Le nouveau Premier ministre israélien Gadi Eisenkot s'est rendu en Floride pour sa première rencontre officielle avec le président américain Donald Trump. Les échanges portent prioritairement sur la stratégie à adopter face à l'Iran, la situation sécuritaire dans la bande de Gaza et les arrangements aux frontières. Alors que l'ancien Premier ministre Benyamin Nétanyahou critique l'annulation de certaines frappes contre Téhéran, M. Eisenkot cherche à réaligner la position de son pays avec Washington. Cette visite intervient alors que des frappes de drones et des attaques de missiles se poursuivent dans la région, notamment en Irak et dans le golfe Persique.",
+        "plain": "EN CLAIR : Le nouveau dirigeant israélien rencontre le président américain pour s'accorder sur la suite des opérations militaires et diplomatiques au Proche-Orient. Ce rendez-vous vise à stabiliser une alliance stratégique mise à rude épreuve et à définir une posture commune face à l'Iran.",
+        "chart": null,
+        "stakes": [
+          "L'évolution du soutien militaire et diplomatique américain à Israël",
+          "La définition d'une stratégie commune face au programme nucléaire et aux actions de l'Iran",
+          "L'avenir des plans de trêve et de reconstruction dans la bande de Gaza"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "«Eisenkot n’est pas aux antipodes de Nétanyahou» : avec le nouveau gouvernement, quel avenir pour l’alliance israélo-américaine ?",
+            "link": "https://www.liberation.fr/international/amerique/eisenkot-nest-pas-aux-antipodes-de-netanyahou-avec-le-nouveau-gouvernement-quel-avenir-pour-lalliance-israelo-americaine-20261222_RPP4IFO4IBGFFOX6AVYCQLYCLM/",
+            "publishedAt": "2026-12-22T16:25:25.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+            "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-22T14:07:48.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
             "name": "The Guardian",
-            "title": "Trump and Eisenkot to meet in Florida amid far-right violence in Israel | First Thing",
-            "link": "https://www.theguardian.com/us-news/2026/dec/22/first-thing-trump-eisenkot-meet-florida-far-right-violence-israel",
-            "publishedAt": "2026-12-22T11:41:12.000Z",
+            "title": "New Israeli PM arrives in Florida for first meeting with Trump to discuss Iran and Gaza – live",
+            "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+            "publishedAt": "2026-12-22T16:56:59.000Z",
             "lang": "en",
             "country": "GB"
           },
@@ -125,14 +489,6 @@
             "publishedAt": "2026-12-22T08:13:00.000Z",
             "lang": "en",
             "country": "GB"
-          },
-          {
-            "name": "Tagesschau",
-            "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
-            "link": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
-            "publishedAt": "2026-12-22T11:47:00.000Z",
-            "lang": "de",
-            "country": "DE"
           },
           {
             "name": "The Washington Post",
@@ -151,154 +507,132 @@
             "country": "US"
           },
           {
-            "name": "The Hindu",
-            "title": "Trump, Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-            "link": "https://www.thehindu.com/news/international/trump-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/article71844008.ece",
-            "publishedAt": "2026-12-22T06:13:44.000Z",
-            "lang": "en",
-            "country": "IN"
+            "name": "France 24",
+            "title": "Gadi Eisenkot aux États-Unis pour rencontrer Donald Trump",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-gadi-eisenkot-aux-%C3%A9tats-unis-pour-rencontrer-donald-trump",
+            "publishedAt": "2026-12-22T16:17:29.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Gadi Eisenkot, le premier ministre israélien, va rencontrer Donald Trump aux Etats-Unis",
+            "link": "https://www.lemonde.fr/international/article/2026/12/22/gadi-eisenkot-le-premier-ministre-israelien-va-rencontrer-donald-trump-aux-etats-unis_6824531_3210.html",
+            "publishedAt": "2026-12-22T15:53:54.000Z",
+            "lang": "fr",
+            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://i.la-croix.com/x/2026/12/22/2620053-une-maison-detruite-dans-le-sud-du-liban-dans-une-.jpg",
-          "credit": "La Croix",
-          "link": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-297-moyen-orient-bilan-resume-aujourdhui-20261222"
-        },
-        "i18n": {
-          "en": {
-            "title": "Gadi Eisenkot meets Donald Trump to redefine US-Israeli relations",
-            "context": "Relations between Washington and Tel Aviv experienced tensions under previous governments, requiring a reassessment of regional strategic priorities.",
-            "summary": "The new Israeli Prime Minister, Gadi Eisenkot, traveled to the United States to meet with President Donald Trump at his Mar-a-Lago residence, marking their first official in-person meeting. According to the press, discussions focus primarily on strategy regarding Iran, the management of the Gaza Strip, and the situation in Syria. According to certain sources, this visit aims to mend past disagreements from the Netanyahu era and rebuild the bilateral relationship. At the same time, internal controversies in Israel surround the cancellation of certain military operations decided by the former administration.",
-            "plain": "The new head of the Israeli government is meeting Donald Trump in the United States to coordinate their positions on the Iranian dossier and the situation in the Middle East. This visit seeks to ease the diplomatic tensions accumulated in recent months.",
-            "stakes": [
-              "Will this meeting allow for enhanced military coordination between the two allies?",
-              "What impacts will these decisions have on regional stability in the Middle East?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Gadi Eisenkot se reúne con Donald Trump para redefinir las relaciones israelí-estadounidenses",
-            "context": "Las relaciones entre Washington y Tel Aviv sufrieron tensiones bajo los gobiernos anteriores, lo que hizo necesario reevaluar las prioridades estratégicas regionales.",
-            "summary": "El nuevo primer ministro israelí, Gadi Eisenkot, viajó a Estados Unidos para reunirse con el presidente Donald Trump en su residencia de Mar-a-Lago, lo que marca su primer encuentro oficial en persona. Según la prensa, las discusiones se centran principalmente en la estrategia frente a Irán, la gestión de la Franja de Gaza y la situación en Siria. De acuerdo con ciertas fuentes, esta visita busca sanar los desacuerdos pasados de la era Netanyahu y reconstruir la relación bilateral. Paralelamente, se registran polémicas internas en Israel en torno a la cancelación de ciertas operaciones militares decididas por la administración anterior.",
-            "plain": "El nuevo jefe del gobierno israelí se reúne con Donald Trump en Estados Unidos para sintonizar sus posturas sobre el expediente iraní y la situación en Oriente Medio. Esta visita busca apaciguar las tensiones diplomáticas acumuladas en los últimos meses.",
-            "stakes": [
-              "¿Permitirá este encuentro una mayor coordinación militar entre ambos aliados?",
-              "¿Qué impacto tendrán estas decisiones en la estabilidad regional en Oriente Medio?"
-            ],
-            "chart": null
-          }
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/58cc9160-fe01-11f1-b16b-6d56b4275ee4.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
         }
       },
       {
-        "id": "sd97a9ef28b",
-        "topic": "international",
-        "title": "Le Conseil de sécurité de l'ONU choisit Catherine Pollard comme secrétaire générale par intérim",
-        "context": "Le secrétariat général de l'Organisation des nations unies (ONU) fait face à des blocages politiques entre ses membres permanents pour désigner un successeur à António Guterres.",
-        "summary": "Face à l'impossibilité pour les membres permanents du Conseil de sécurité de s'entendre sur un nom définitif, l'ONU a acté une solution de transition. Le Conseil de sécurité a recommandé de placer la haute fonctionnaire Catherine Pollard, originaire de Guyana et responsable de la gestion au sein de l'organisation, à la tête de l'institution à partir du 1er janvier. Cette nomination par intérim doit permettre d'assurer la continuité des activités de l'organisme international en attendant un consensus politique.",
-        "plain": "L'ONU se dote d'une direction par intérim, incarnée par Catherine Pollard, faute d'accord entre les grandes puissances pour nommer un nouveau secrétaire général. Cette solution temporaire débutera au premier jour de l'année.",
+        "id": "s635c3d45dd",
+        "topic": "justice",
+        "title": "Argentine : l'équipe médicale de Diego Maradona condamnée pour homicide",
+        "context": "La légende du football Diego Maradona est décédée le 25 novembre 2020 à l'âge de 60 ans des suites d'un arrêt cardiaque. Il se remettait alors à domicile d'une intervention chirurgicale au cerveau.",
+        "summary": "Un tribunal argentin situé à San Isidro a rendu son verdict dans le procès relatif au décès de Diego Maradona. Six professionnels de santé constituant son équipe soignante ont été reconnus coupables d'homicide, par négligence ou par omission, pour manquement à leurs devoirs. Le neurochirurgien Leopoldo Luque et la psychiatre Agustina Cosachov figurent parmi les principaux condamnés, recevant des peines allant jusqu'à dix ans de prison. La justice a estimé que la prise en charge médicale à domicile présentait de graves déficiences qui ont directement contribué à la mort du champion.",
+        "plain": "EN CLAIR : La justice argentine a tranché sur les responsabilités entourant le décès de l'icône du football Diego Maradona. Six soignants ont été condamnés à des peines de prison pour ne pas avoir apporté les soins nécessaires durant sa convalescence.",
         "chart": null,
         "stakes": [
-          "Cette direction par intérim parviendra-t-elle à surmonter les blocages géopolitiques actuels au sein de l'ONU ?",
-          "Quel profil finira par s'imposer pour la succession définitive à la tête de l'organisation ?"
+          "La responsabilité pénale du personnel soignant dans le suivi médical à domicile",
+          "Les normes d'encadrement des soins de santé pour les personnalités vulnérables",
+          "L'aboutissement judiciaire d'une affaire ayant profondément marqué l'opinion publique argentine"
         ],
         "sources": [
           {
-            "name": "Tagesschau",
-            "title": "Pollard folgt auf Guterres – aber nur als Übergangslösung",
-            "link": "https://www.tagesschau.de/video/video-1705286.html",
-            "publishedAt": "2026-12-22T10:33:44.000Z",
-            "lang": "de",
-            "country": "DE"
+            "name": "La Croix",
+            "title": "Mort de Maradona : six professionnels de santé reconnus coupables et condamnés",
+            "link": "https://www.la-croix.com/international/mort-de-maradona-trois-professionnels-de-sante-ecopent-de-8-a-10-ans-de-prison-20261222",
+            "publishedAt": "2026-12-22T16:55:28.000Z",
+            "lang": "fr",
+            "country": "FR"
           },
           {
-            "name": "NPR",
-            "title": "UN Security Council backs interim secretary-general",
-            "link": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
-            "publishedAt": "2026-12-22T04:12:42.000Z",
-            "lang": "en",
-            "country": "US"
+            "name": "L'Humanité",
+            "title": "Six ans après la mort de Diego Maradona, la justice argentine condamne les médecins de la légende du football",
+            "link": "https://www.humanite.fr/monde/argentine/six-ans-apres-la-mort-de-diego-maradona-la-justice-argentine-tranche-sur-la-negligence-de-ses-medecins",
+            "publishedAt": "2026-12-22T15:42:37.000Z",
+            "lang": "fr",
+            "country": "FR"
           },
-          {
-            "name": "The Washington Post",
-            "title": "U.N. agrees to temporarily appoint Guyana’s Catherine Pollard as ‘caretaker’ chief",
-            "link": "https://www.washingtonpost.com/world/2026/12/21/un-agrees-temporarily-appoint-guyanas-catherine-powell-caretaker-chief/",
-            "publishedAt": "2026-12-21T22:53:06.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "Al Jazeera",
-            "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
-            "link": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
-            "publishedAt": "2026-12-22T09:25:20.000Z",
-            "lang": "en",
-            "country": "QA"
-          },
-          {
-            "name": "The Hindu",
-            "title": "Who is Catherine Pollard, the UN’s interim chief?",
-            "link": "https://www.thehindu.com/videos/who-is-catherine-pollard-the-uns-interim-chief/article71844122.ece",
-            "publishedAt": "2026-12-22T06:55:33.000Z",
-            "lang": "en",
-            "country": "IN"
-          }
-        ],
-        "image": {
-          "url": "https://images.tagesschau.de/image/e9b5e97b-424e-49c9-bb84-39e2b4d30bd1/AAABop1MzNU/AAABnSSvrFg/16x9-big/catherine-pollard-102.jpg?width=1920",
-          "credit": "Tagesschau",
-          "link": "https://www.tagesschau.de/video/video-1705286.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "UN Security Council chooses Catherine Pollard as interim Secretary-General",
-            "context": "The Secretariat of the United Nations (UN) is facing political blockades among its permanent members to appoint a successor to António Guterres.",
-            "summary": "Given the impossibility for the permanent members of the Security Council to agree on a definitive name, the UN has enacted a transitional solution. The Security Council has recommended placing senior official Catherine Pollard, originally from Guyana and responsible for management within the organization, at the head of the institution starting January 1st. This interim appointment is intended to ensure the continuity of the international body's activities while awaiting political consensus.",
-            "plain": "The UN is adopting an interim leadership, embodied by Catherine Pollard, in the absence of an agreement between the major powers to appoint a new Secretary-General. This temporary solution will begin on the first day of the year.",
-            "stakes": [
-              "Will this interim leadership manage to overcome the current geopolitical blockades within the UN?",
-              "What profile will ultimately emerge for the definitive succession at the head of the organization?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "El Consejo de Seguridad de la ONU elige a Catherine Pollard como secretaria general interina",
-            "context": "La Secretaría General de la Organización de las Naciones Unidas (ONU) se enfrenta a bloqueos políticos entre sus miembros permanentes para designar a un sucesor de António Guterres.",
-            "summary": "Ante la imposibilidad de que los miembros permanentes del Consejo de Seguridad se pongan de acuerdo sobre un nombre definitivo, la ONU ha adoptado una solución de transición. El Consejo de Seguridad ha recomendado situar a la alta funcionaria Catherine Pollard, originaria de Guyana y responsable de gestión dentro de la organización, al frente de la institución a partir del 1 de enero. Este nombramiento interino debe garantizar la continuidad de las actividades del organismo internacional a la espera de un consenso político.",
-            "plain": "La ONU se dota de una dirección interina, encarnada por Catherine Pollard, a falta de un acuerdo entre las grandes potencias para nombrar a un nuevo secretario general. Esta solución temporal comenzará el primer día del año.",
-            "stakes": [
-              "¿Logrará esta dirección interina superar los actuales bloqueos geopolíticos en el seno de la ONU?",
-              "¿Qué perfil terminará por imponerse para la sucesión definitiva al frente de la organización?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s1ee2b4c97a",
-        "topic": "international",
-        "title": "Le Congrès américain adopte des restrictions sur l'exportation de puces électroniques vers la Chine",
-        "context": "La rivalité technologique et commerciale entre les États-Unis et la Chine se cristallise autour de l'approvisionnement en semi-conducteurs avancés indispensables à l'intelligence artificielle.",
-        "summary": "Le Congrès américain a voté un projet de loi visant à limiter drastiquement l'exportation de composants informatiques avancés pour freiner les ambitions technologiques de Pékin, à la suite notamment d'un scandale impliquant des fuites de puces Nvidia. Si les législateurs américains défendent la mesure pour des raisons de sécurité nationale, l'Union européenne et la Chine ont vivement critiqué cette législation, Pékin menaçant de prendre des mesures de rétorsion et qualifiant le texte d'injuste.",
-        "plain": "Les États-Unis ont voté une loi pour restreindre l'exportation de leurs puces électroniques vers la Chine afin de limiter son avance dans l'intelligence artificielle. Cette décision suscite de fortes critiques de la part de Pékin et des inquiétudes en Europe.",
-        "chart": null,
-        "stakes": [
-          "Ces restrictions perturberont-elles durablement les chaînes d'approvisionnement mondiales des technologies ?",
-          "Quelles seront les mesures de rétorsion adoptées par la Chine face à ces barrières commerciales ?"
-        ],
-        "sources": [
           {
             "name": "BBC News",
-            "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-            "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-22T11:42:30.000Z",
+            "title": "Six members of Maradona's medical team guilty of contributing to his death",
+            "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-22T16:48:48.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
             "name": "The Guardian",
-            "title": "Trump administration ‘places profits over national interests’, says Democrat after House votes to limit AI chip exports – US politics live",
-            "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-            "publishedAt": "2026-12-22T11:38:34.000Z",
+            "title": "Six members of Diego Maradona’s medical team convicted over footballer’s death",
+            "link": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death",
+            "publishedAt": "2026-12-22T15:57:53.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Maradona doctors given prison terms of up to 10 years over his death",
+            "link": "https://www.aljazeera.com/sports/2026/12/22/maradona-doctors-given-prison-terms-of-up-to-10-years-over-his-death?traffic_source=rss",
+            "publishedAt": "2026-12-22T16:40:36.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "Maradona doctors given prison terms of up to 10 years over football legend’s death",
+            "link": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
+            "publishedAt": "2026-12-22T16:30:17.000Z",
+            "lang": "en",
+            "country": "HK"
+          },
+          {
+            "name": "El País",
+            "title": "La Justicia argentina condena a penas de hasta 10 años al equipo médico de Maradona por homicidio",
+            "link": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html",
+            "publishedAt": "2026-12-22T15:52:25.000Z",
+            "lang": "es",
+            "country": "ES"
+          },
+          {
+            "name": "RFI",
+            "title": "Procès de la mort du footballeur Diego Maradona: dix, neuf et huit ans de prison pour les trois professionnels de santé",
+            "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-proc%C3%A8s-de-la-mort-du-footballeur-diego-maradona-dix-neuf-et-huit-ans-de-prison-pour-les-trois-professionnels-de-sant%C3%A9",
+            "publishedAt": "2026-12-22T15:51:59.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/22/2620514-un-fan-du-joueur-de-football-diego-maradona-devant.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/mort-de-maradona-trois-professionnels-de-sante-ecopent-de-8-a-10-ans-de-prison-20261222"
+        }
+      },
+      {
+        "id": "s1ee2b4c97a",
+        "topic": "sciences_tech",
+        "title": "Commerce : nouvelles restrictions américaines sur les puces vers la Chine",
+        "context": "Les puces informatiques à haute performance sont au cœur de la compétition technologique et militaire mondiale, la maîtrise des composants avancés étant essentielle au développement de l'intelligence artificielle.",
+        "summary": "Le Congrès américain a adopté un projet de loi renforçant le contrôle des exportations de puces informatiques de pointe afin d'empêcher leur acquisition par des nations adverses. En réaction, le gouvernement chinois a dénoncé une violation des règles du commerce international et promis de prendre des contre-mesures. Les alliés de Washington, notamment en Europe, s'inquiètent également des répercussions de ces mesures unilatérales sur leurs propres industries. Selon plusieurs experts, ce durcissement réglementaire risque de freiner le calendrier de lancement de certains modèles d'intelligence artificielle en Chine.",
+        "plain": "EN CLAIR : Les États-Unis ont voté de nouvelles lois pour empêcher l'exportation de composants informatiques très avancés vers la Chine. Pékin menace de répliquer, contestant ces blocages technologiques.",
+        "chart": null,
+        "stakes": [
+          "Le ralentissement des capacités d'innovation technologique et d'IA en Chine",
+          "Les retombées économiques pour les fabricants mondiaux de semi-conducteurs",
+          "L'aggravation des tensions commerciales entre Washington et Pékin"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "China and EU criticise US move to restrict AI chip exports",
+            "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-22T14:38:28.000Z",
             "lang": "en",
             "country": "GB"
           },
@@ -311,34 +645,42 @@
             "country": "GB"
           },
           {
-            "name": "The Wall Street Journal",
-            "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
-            "link": "https://www.wsj.com/tech/congress-cracks-down-on-u-s-ai-chips-to-china-what-you-need-to-know-7a1f6790?mod=rss_worldnews",
-            "publishedAt": "2026-12-22T10:48:00.000Z",
+            "name": "NPR",
+            "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+            "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+            "publishedAt": "2026-12-22T13:19:50.000Z",
             "lang": "en",
             "country": "US"
           },
           {
-            "name": "The Hindu",
-            "title": "U.S. lawmakers pass chip export restrictions aimed at China",
-            "link": "https://www.thehindu.com/news/international/us-lawmakers-pass-chip-export-restrictions-aimed-at-china/article71844117.ece",
-            "publishedAt": "2026-12-22T07:15:53.000Z",
+            "name": "The Wall Street Journal",
+            "title": "Congress Cracks Down on U.S. AI Chips to China: What You Need to Know",
+            "link": "https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?mod=rss_worldnews",
+            "publishedAt": "2026-12-22T13:24:00.000Z",
             "lang": "en",
-            "country": "IN"
+            "country": "US"
           },
           {
-            "name": "The Hindu",
-            "title": "China calls new U.S. chip export restrictions ‘egregious’",
-            "link": "https://www.thehindu.com/news/international/china-calls-new-us-chip-export-restrictions-egregious/article71844094.ece",
-            "publishedAt": "2026-12-22T06:46:28.000Z",
-            "lang": "en",
-            "country": "IN"
+            "name": "France 24",
+            "title": "Restrictions sur l'exportation des puces américaines : Pékin menace de prendre des \"contre-mesures\"",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-restrictions-sur-l-exportation-des-puces-am%C3%A9ricaines-p%C3%A9kin-menace-de-prendre-des-contre-mesures",
+            "publishedAt": "2026-12-22T16:44:30.000Z",
+            "lang": "fr",
+            "country": "FR"
           },
           {
-            "name": "Le Monde (International)",
-            "title": "Les Etats-Unis veulent restreindre les exportations de puces informatiques, l’Europe dénonce une « atteinte massive » à sa « souveraineté politique et économique »",
-            "link": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-veulent-restreindre-les-exportations-de-puces-informatiques-l-europe-denonce-une-atteinte-massive-a-sa-souverainete-politique-et-economique_6824499_3234.html",
-            "publishedAt": "2026-12-22T11:38:30.000Z",
+            "name": "France 24",
+            "title": "États-Unis : Le Congrès adopte des restrictions à l'exportation de puces",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-%C3%A9tats-unis-le-congr%C3%A8s-adopte-des-restrictions-%C3%A0-l-exportation-de-puces",
+            "publishedAt": "2026-12-22T16:41:07.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "RFI",
+            "title": "Restriction des exportations de puces électroniques: «un enjeu considérable aussi bien pour l'Europe que pour la Chine»",
+            "link": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261222-restriction-des-exportations-de-puces-%C3%A9lectroniques-un-enjeu-consid%C3%A9rable-aussi-bien-pour-l-europe-que-pour-la-chine",
+            "publishedAt": "2026-12-22T14:53:28.000Z",
             "lang": "fr",
             "country": "FR"
           }
@@ -347,209 +689,179 @@
           "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
           "credit": "BBC News",
           "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-        },
-        "i18n": {
-          "en": {
-            "title": "US Congress adopts restrictions on microchip exports to China",
-            "context": "The technological and commercial rivalry between the United States and China centers around the supply of advanced semiconductors essential for artificial intelligence.",
-            "summary": "The US Congress has passed a bill aimed at drastically limiting the export of advanced computer components to curb Beijing's technological ambitions, following notably a scandal involving Nvidia chip leaks. While US lawmakers defend the measure for national security reasons, the European Union and China have strongly criticized this legislation, with Beijing threatening retaliatory measures and calling the text unfair.",
-            "plain": "The United States has passed a law to restrict the export of its electronic chips to China in order to limit its lead in artificial intelligence. This decision has sparked strong criticism from Beijing and concerns in Europe.",
-            "stakes": [
-              "Will these restrictions lastingly disrupt global technology supply chains?",
-              "What retaliatory measures will China adopt in response to these trade barriers?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "El Congreso estadounidense adopta restricciones a la exportación de microchips a China",
-            "context": "La rivalidad tecnológica y comercial entre Estados Unidos y China se cristaliza en torno al suministro de semiconductores avanzados, indispensables para la inteligencia artificial.",
-            "summary": "El Congreso de Estados Unidos ha votado un proyecto de ley destinado a limitar drásticamente la exportación de componentes informáticos avanzados para frenar las ambiciones tecnológicas de Pekín, tras un escándalo que implicó fugas de chips de Nvidia. Aunque los legisladores estadounidenses defienden la medida por razones de seguridad nacional, la Unión Europea y China han criticado duramente esta legislación; Pekín amenaza con tomar medidas de retorsión y califica el texto de injusto.",
-            "plain": "Estados Unidos ha aprobado una ley para restringir la exportación de sus chips electrónicos a China con el fin de limitar su ventaja en inteligencia artificial. Esta decisión suscita duras críticas por parte de Pekín y preocupación en Europa.",
-            "stakes": [
-              "¿Perturbarán estas restricciones de manera duradera las cadenas mundiales de suministro tecnológico?",
-              "¿Qué medidas de represalia adoptará China frente a estas barreras comerciales?"
-            ],
-            "chart": null
-          }
         }
       },
       {
-        "id": "s0ac0449b14",
-        "topic": "international",
-        "title": "La France et Emmanuel Macron au centre de la diplomatie libanaise",
-        "context": "Le Liban traverse des crises politiques et sécuritaires chroniques, sur fond de tensions avec le Hezbollah et de présence de forces internationales de maintien de la paix.",
-        "summary": "En déplacement au Liban à l'approche des fêtes de fin d'année, le président français Emmanuel Macron a rencontré des responsables politiques locaux, dont le président Joseph Aoun, ainsi que des Casques bleus français de la Force intérimaire des Nations unies au Liban (Finul). Paris plaide pour la mise en place d'une « mission multinationale » nouvelle génération pour sécuriser la région frontalière. Parallèlement, des enquêtes judiciaires internes au Liban, notamment concernant les explosions du port de Beyrouth, bousculent l'ordre politique traditionnel en visant des personnalités jusqu'alors intouchables.",
-        "plain": "Emmanuel Macron s'est rendu au Liban pour rencontrer les autorités et les soldats français de l'ONU, proposant une nouvelle mission internationale de sécurité. Sur place, la justice locale bouscule également les habitudes en poursuivant des dignitaires jusqu'ici protégés.",
+        "id": "s109b3f7f67",
+        "topic": "economie",
+        "title": "Sénégal : le FMI valide un prêt de 2 milliards de dollars",
+        "context": "Confronté à un fort endettement et à d'importantes difficultés budgétaires, le Sénégal menait depuis plusieurs mois des négociations financières exigeantes avec les bailleurs internationaux.",
+        "summary": "Le Fonds monétaire international (FMI) a donné son approbation définitive au déblocage d'une aide financière de 2 milliards de dollars en faveur du Sénégal. Ce programme prévoit un versement immédiat d'environ 366 millions de dollars, validé après le vote du budget national pour l'année 2027. L'accord doit permettre au pays de négocier la restructuration de sa dette et d'attirer d'autres soutiens extérieurs. Toutefois, l'aboutissement de ces tractations s'inscrit dans un climat de vive rivalité politique entre la présidence sénégalaise et l'opposition.",
+        "plain": "EN CLAIR : Le FMI accorde une aide financière de 2 milliards de dollars au Sénégal pour soutenir ses comptes publics et gérer son endettement. Ce prêt d'urgence intervient dans un contexte politique interne qui reste sous tension.",
         "chart": null,
         "stakes": [
-          "La proposition française d'une nouvelle force multinationale sera-t-elle acceptée par les parties prenantes libanaises et régionales ?",
-          "Les actions de la justice libanaise marqueront-elles une rupture durable avec l'impunité politique ?"
+          "La stabilisation des finances publiques et du niveau de la dette sénégalaise",
+          "L'application des réformes économiques réclamées par les institutions internationales",
+          "La préservation de la stabilité politique face aux mesures d'austérité budgétaire"
         ],
         "sources": [
           {
-            "name": "Le Monde (International)",
-            "title": "Au Liban, six ans après les explosions au port de Beyrouth, une décision judiciaire met à nu l’incompétence du système politique et sécuritaire",
-            "link": "https://www.lemonde.fr/international/article/2026/12/22/au-liban-six-ans-apres-les-explosions-au-port-de-beyrouth-une-decision-judiciaire-met-a-nu-l-incompetence-du-systeme-politique-et-securitaire_6824498_3210.html",
-            "publishedAt": "2026-12-22T11:30:10.000Z",
+            "name": "Le Monde",
+            "title": "Sénégal : le FMI donne son approbation définitive pour débloquer une aide de 2 milliards de dollars",
+            "link": "https://www.lemonde.fr/afrique/article/2026/12/22/senegal-le-fmi-donne-son-approbation-definitive-pour-debloquer-une-aide-de-2-milliards-de-dollars_6824516_3212.html",
+            "publishedAt": "2026-12-22T14:12:09.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "Le Monde (International)",
-            "title": "La France rouvre son consulat à Benghazi, espérant regagner de l’influence dans l’Est libyen",
-            "link": "https://www.lemonde.fr/afrique/article/2026/12/22/la-france-rouvre-son-consulat-a-benghazi-esperant-regagner-de-l-influence-dans-l-est-libyen_6824495_3212.html",
-            "publishedAt": "2026-12-22T11:23:24.000Z",
+            "name": "Libération",
+            "title": "Au Sénégal, deux milliards de dollars du FMI et une crise politique loin d’être réglée",
+            "link": "https://www.liberation.fr/international/afrique/au-senegal-deux-milliards-de-dollars-du-fmi-et-une-crise-politique-loin-detre-reglee-20261222_6QY2L4HQAFC27IOLRLGSXPT5N4/",
+            "publishedAt": "2026-12-22T16:56:50.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "La Croix",
-            "title": "Guerre au Moyen-Orient : Macron rencontre les autorités Libanaises ; Trump reçoit Eisenkot",
-            "link": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-297-moyen-orient-bilan-resume-aujourdhui-20261222",
-            "publishedAt": "2026-12-22T10:44:35.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "L'Humanité",
-            "title": "Rencontre avec le président Aoun, tensions avec le Hezbollah, « déploiement d’une nouvelle mission multinationale »… Les enjeux du second jour d’Emmanuel Macron au Liban",
-            "link": "https://www.humanite.fr/monde/emmanuel-macron/accord-de-paix-finul-rencontre-avec-le-president-les-enjeux-du-deplacement-demmanuel-macron-au-liban",
-            "publishedAt": "2026-12-22T09:38:22.000Z",
-            "lang": "fr",
-            "country": "FR"
+            "name": "Al Jazeera",
+            "title": "Senegal secures $2 billion IMF bailout amid unpaid Olympic wages",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/senegal-secures-2-billion-imf-bailout-amid-unpaid-olympic-wages?traffic_source=rss",
+            "publishedAt": "2026-12-22T15:22:51.000Z",
+            "lang": "en",
+            "country": "QA"
           },
           {
             "name": "France 24",
-            "title": "Emmanuel Macron rencontre des maires de villes et villages dans le sud du Liban",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-emmanuel-macron-rencontre-des-maires-de-villes-et-villages-dans-le-sud-du-liban",
-            "publishedAt": "2026-12-22T10:40:55.000Z",
+            "title": "Le FMI valide un prêt de 2 milliards de dollars pour le Sénégal",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-le-fm-valide-un-pr%C3%AAt-de-2-milliards-de-dollars-pour-le-s%C3%A9n%C3%A9gal",
+            "publishedAt": "2026-12-22T16:59:47.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "France 24",
-            "title": "Au Liban, Macron plaide pour le déploiement d'une nouvelle \"mission multinationale\" après la Finul",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-au-liban-macron-plaide-pour-le-d%C3%A9ploiement-d-une-nouvelle-mission-multinationale-apr%C3%A8s-la-finul",
-            "publishedAt": "2026-12-22T10:05:51.000Z",
+            "name": "Jeune Afrique",
+            "title": "Le FMI approuve le prêt de 2 milliards de dollars au Sénégal : « une étape importante » mais le plus dur reste à faire",
+            "link": "https://www.jeuneafrique.com/1873455/economie-entreprises/le-fmi-approuve-le-pret-de-2-milliards-de-dollars-au-senegal-une-etape-importante-mais-le-plus-dur-reste-a-faire/",
+            "publishedAt": "2026-12-22T12:00:00.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://img.lemde.fr/2026/12/21/0/0/5472/2736/644/322/60/0/f3e7632_ftp-1-heiwhqgevy3l-860c92e604fa422f913842a7839e17ff-0-8b82939c93e44b548b5ba7322ca58a37.jpg",
-          "credit": "Le Monde (International)",
-          "link": "https://www.lemonde.fr/international/article/2026/12/22/au-liban-six-ans-apres-les-explosions-au-port-de-beyrouth-une-decision-judiciaire-met-a-nu-l-incompetence-du-systeme-politique-et-securitaire_6824498_3210.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "France and Emmanuel Macron at the center of Lebanese diplomacy",
-            "context": "Lebanon is going through chronic political and security crises, against the backdrop of tensions with Hezbollah and the presence of international peacekeeping forces.",
-            "summary": "During a visit to Lebanon ahead of the year-end holidays, French President Emmanuel Macron met with local political leaders, including President Joseph Aoun, as well as French peacekeepers from the United Nations Interim Force in Lebanon (UNIFIL). Paris is advocating for the establishment of a new-generation \"multinational mission\" to secure the border region. At the same time, internal judicial investigations in Lebanon, notably concerning the Beirut port explosions, are shaking up the traditional political order by targeting figures who were previously untouchable.",
-            "plain": "Emmanuel Macron traveled to Lebanon to meet local authorities and French UN soldiers, proposing a new international security mission. On the ground, local justice is also shaking up habits by prosecuting dignitaries who were previously protected.",
-            "stakes": [
-              "Will the French proposal for a new multinational force be accepted by Lebanese and regional stakeholders?",
-              "Will the actions of the Lebanese judiciary mark a lasting break with political impunity?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Francia y Emmanuel Macron en el centro de la diplomacia libanesa",
-            "context": "Líbano atraviesa crisis políticas y de seguridad crónicas, en un contexto de tensiones con Hezbolá y de presencia de fuerzas internacionales de mantenimiento de la paz.",
-            "summary": "Durante una visita a Líbano antes de las fiestas de fin de año, el presidente francés Emmanuel Macron se reunió con líderes políticos locales, incluido el presidente Joseph Aoun, así como con los cascos azules franceses de la Fuerza Provisional de las Naciones Unidas para el Líbano (FPNUL). París defiende la creación de una «misión multinacional» de nueva generación para asegurar la región fronteriza. Paralelamente, las investigaciones judiciales internas en Líbano, especialmente las relativas a las explosiones en el puerto de Beirut, sacuden el orden político tradicional al apuntar a personalidades hasta entonces intocables.",
-            "plain": "Emmanuel Macron ha viajado a Líbano para reunirse con las autoridades y los soldados franceses de la ONU, proponiendo una nueva misión internacional de seguridad. Sobre el terreno, la justicia local también altera los hábitos al procesar a dignatarios hasta ahora protegidos.",
-            "stakes": [
-              "¿Será aceptada por las partes interesadas libanesas y regionales la propuesta francesa de una nueva fuerza multinacional?",
-              "¿Marcarán las acciones de la justicia libanesa una ruptura duradera con la impunidad política?"
-            ],
-            "chart": null
-          }
+          "url": "https://img.lemde.fr/2026/12/03/927/0/7056/3528/644/322/60/0/ae2513b_ftp-1-2zvh18uwylzc-5f85bee2e1d2480298fa7dc9d75bceb7-0-57b63fd010494da793a7e401e67cc54d.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/afrique/article/2026/12/22/senegal-le-fmi-donne-son-approbation-definitive-pour-debloquer-une-aide-de-2-milliards-de-dollars_6824516_3212.html"
         }
-      }
-    ],
-    "monde": [
+      },
       {
-        "id": "sb449cbe544",
-        "topic": "international",
-        "title": "Regain de tensions au Moyen-Orient après une frappe américaine ciblée en Irak",
-        "context": "Les opérations militaires se poursuivent dans la région de manière indirecte entre les forces américaines et diverses milices affiliées à l'Iran. La présence de ces groupes armés au Moyen-Orient suscite de fréquentes attaques croisées.",
-        "summary": "Une frappe menée par un drone a visé un véhicule sur une autoroute dans le sud de l'Irak, provoquant la mort de trois ressortissants iraniens et d'un Irakien. Les autorités d'Irak ont immédiatement ouvert une enquête pour éclaircir les circonstances de l'attaque. De son côté, le gouvernement iranien accuse formellement les États-Unis d'être à l'origine de ce bombardement. Des médias américains rapportent que l'opération visait des membres de milices soutenues par Téhéran.",
-        "plain": "EN CLAIR : Une attaque de drone en Irak a tué plusieurs personnes, ce qui suscite de nouvelles accusations de la part de l'Iran contre l'armée américaine. Cet événement accroît l'instabilité militaire dans la zone.",
+        "id": "s38aafaa5d3",
+        "topic": "societe",
+        "title": "Inde : catastrophe mortelle dans une mine de charbon au Bengale",
+        "context": "L'extraction minière en Asie du Sud reste régulièrement touchée par d'importants accidents en raison de failles de sécurité et de la vétusté de certaines installations.",
+        "summary": "Une explosion est survenue dans une mine de charbon du Bengale-Occidental, en Inde, provoquant la mort d'au moins 42 personnes et laissant des dizaines de travailleurs portés disparus. Alors que les secours s'efforcent de récupérer les corps dans la houillère de Chinakuri, les familles expriment leur colère face à la lenteur des opérations. Cet événement relance les débats sur la responsabilité des exploitants privés et le respect des normes de sécurité pour la protection des ouvriers dans le secteur extractif indien.",
+        "plain": "EN CLAIR : Une coupure dramatique a eu lieu dans une mine de charbon indienne après une explosion mortelle. Le drame ravive les critiques sur les failles de sécurité qui menacent quotidiennement la vie des mineurs.",
         "chart": null,
         "stakes": [
-          "Le risque d'escalade militaire directe entre Washington et les milices régionales",
-          "L'impact sur la stabilité politique et la souveraineté de l'Irak",
-          "Les répercussions sur les négociations de sécurité régionales"
+          "Le renforcement des contrôles de sécurité dans l'industrie minière en Inde",
+          "La responsabilité légale des entreprises privées d'extraction",
+          "L'indemnisation et la prise en charge des familles de victimes"
         ],
         "sources": [
           {
-            "name": "The Washington Post",
-            "title": "U.S. forces launch strike in Iraq against Iranian-backed militia, official says",
-            "link": "https://www.washingtonpost.com/world/2026/12/21/us-forces-launch-strike-iraq-against-iran-backed-militia-official-says/",
-            "publishedAt": "2026-12-21T19:09:08.000Z",
-            "lang": "en",
-            "country": "US"
+            "name": "Le Monde (International)",
+            "title": "En Inde, l’explosion meurtrière d’une mine de charbon ravive la polémique sur la sécurité des exploitations",
+            "link": "https://www.lemonde.fr/international/article/2026/12/22/en-inde-l-explosion-meurtriere-d-une-mine-de-charbon-ravive-la-polemique-sur-la-securite-des-exploitations_6824519_3210.html",
+            "publishedAt": "2026-12-22T15:00:06.000Z",
+            "lang": "fr",
+            "country": "FR"
           },
           {
-            "name": "Fox News",
-            "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
-            "link": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq",
-            "publishedAt": "2026-12-21T20:25:51.000Z",
+            "name": "Deutsche Welle",
+            "title": "Why Asia continues to struggle with deadly mining accidents",
+            "link": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-21T13:44:00.000Z",
             "lang": "en",
-            "country": "US"
+            "country": "DE"
           },
           {
             "name": "Al Jazeera",
-            "title": "Iran blames US for Iraq strike that killed three Iranians and an Iraqi",
-            "link": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss",
-            "publishedAt": "2026-12-22T10:54:11.000Z",
+            "title": "India’s coal mine disaster: Families clash with government over delays",
+            "link": "https://www.aljazeera.com/news/2026/12/22/indias-deadly-coal-mine-disaster-families-clash-with-police-over-delays?traffic_source=rss",
+            "publishedAt": "2026-12-22T15:55:13.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Grieving families receive bodies of miners killed in India blast",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/grieving-families-receive-bodies-of-miners-killed-in-india-blast?traffic_source=rss",
+            "publishedAt": "2026-12-22T14:58:17.000Z",
             "lang": "en",
             "country": "QA"
           }
         ],
         "image": {
-          "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/06/931/523/Iraq-3.png?ve=1&tl=1",
-          "credit": "Fox News",
-          "link": "https://www.foxnews.com/world/three-iranians-killed-suspected-us-drone-strike-baghdad-basra-highway-southern-iraq"
-        },
-        "i18n": {
-          "en": {
-            "title": "Renewed tensions in the Middle East following a targeted US strike in Iraq",
-            "context": "Military operations continue in the region indirectly between US forces and various Iran-affiliated militias. The presence of these armed groups in the Middle East frequently triggers cross-attacks.",
-            "summary": "A drone strike targeted a vehicle on a highway in southern Iraq, resulting in the deaths of three Iranian nationals and one Iraqi. Iraqi authorities immediately launched an investigation to clarify the circumstances of the attack. For its part, the Iranian government formally accuses the United States of being behind the bombing. American media report that the operation targeted members of militias backed by Tehran.",
-            "plain": "A drone attack in Iraq killed several people, sparking fresh accusations from Iran against the US military. This event increases military instability in the area.",
-            "stakes": [
-              "The risk of direct military escalation between Washington and regional militias",
-              "The impact on Iraq's political stability and sovereignty",
-              "The repercussions for regional security negotiations"
-            ],
-            "chart": null
+          "url": "https://img.lemde.fr/2026/12/22/551/0/6611/3305/644/322/60/0/f36b2db_ftp-1-o5je2cm8ova0-afp-e38h33k.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/22/en-inde-l-explosion-meurtriere-d-une-mine-de-charbon-ravive-la-polemique-sur-la-securite-des-exploitations_6824519_3210.html"
+        }
+      },
+      {
+        "id": "s6549126a26",
+        "topic": "sante",
+        "title": "Chine : enquête sur de rares cas mortels du virus MERS",
+        "context": "Le syndrome respiratoire du Moyen-Orient (MERS) est un coronavirus grave transmis à l'humain principalement par les dromadaires et les chameaux.",
+        "summary": "Les autorités sanitaires en Chine et l'Organisation mondiale de la santé enquêtent sur le signalement de trois cas de MERS dans le nord-ouest du pays, ayant entraîné un décès. Ces contaminations intriguent les épidémiologistes car aucun des patients concernés n'a rapporté de contact direct avec des animaux porteurs. Il s'agit des premiers cas recensés sur le territoire chinois depuis plus de dix ans. Les chercheurs s'efforcent de déterminer le mode exact de transmission pour écarter tout risque de propagation.",
+        "plain": "EN CLAIR : Trois personnes ont contracté le virus du MERS en Chine, dont une est décédée, sans contact avéré avec des dromadaires. Les scientifiques cherchent à comprendre l'origine de ces contaminations rares.",
+        "chart": null,
+        "stakes": [
+          "L'identification de la source d'infection et des modes de transmission du MERS",
+          "La prévention contre une éventuelle propagation épidémique",
+          "La réactivité des systèmes de surveillance sanitaire internationale"
+        ],
+        "sources": [
+          {
+            "name": "The Telegraph",
+            "title": "Health officials race for answers over fatal camel virus outbreak in China",
+            "link": "https://www.telegraph.co.uk/global-health/science-and-disease/mers-outbreak-in-xinjiang-china-coronavirus/",
+            "publishedAt": "2026-12-21T09:43:47.000Z",
+            "lang": "en",
+            "country": "GB"
           },
-          "es": {
-            "title": "Repunte de las tensiones en Oriente Medio tras un ataque estadounidense selectivo en Irak",
-            "context": "Las operaciones militares continúan en la región de forma indirecta entre las fuerzas estadounidenses y varias milicias afiliadas a Irán. La presencia de estos grupos armados en Oriente Medio suscita frecuentes ataques cruzados.",
-            "summary": "Un ataque con dron tuvo como objetivo un vehículo en una autopista del sur de Irak, lo que provocó la muerte de tres ciudadanos iraníes y un iraquí. Las autoridades de Irak abrieron inmediatamente una investigación para esclarecer las circunstancias del ataque. Por su parte, el gobierno iraní acusa formalmente a Estados Unidos de estar detrás de este bombardeo. Medios estadounidenses informan de que la operación tenía como objetivo a miembros de milicias apoyadas por Teherán.",
-            "plain": "Un ataque con dron en Irak mató a varias personas, lo que suscita nuevas acusaciones por parte de Irán contra el ejército estadounidense. Este acontecimiento incrementa la inestabilidad militar en la zona.",
-            "stakes": [
-              "El riesgo de una escalada militar directa entre Washington y las milicias regionales",
-              "El impacto en la estabilidad política y la soberanía de Irak",
-              "Las repercusiones en las negociaciones de seguridad regional"
-            ],
-            "chart": null
+          {
+            "name": "The New York Times",
+            "title": "What to Know About the Mysterious New MERS Cases in China",
+            "link": "https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html",
+            "publishedAt": "2026-12-22T14:28:54.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "China reports first MERS virus cases in over a decade",
+            "link": "https://www.washingtonpost.com/world/2026/12/22/china-reports-first-mers-virus-cases-over-decade/",
+            "publishedAt": "2026-12-22T12:29:38.000Z",
+            "lang": "en",
+            "country": "US"
           }
+        ],
+        "image": {
+          "url": "https://www.telegraph.co.uk/content/dam/global-health/2026/12/21/TELEMMGLPICT000515929362_17978458801750_trans_NvBQzQNjv4BqgsaO8O78rhmZrDxTlQBjdLdu0TL-Cg_AMOUqySXmFgU.jpeg",
+          "credit": "The Telegraph",
+          "link": "https://www.telegraph.co.uk/global-health/science-and-disease/mers-outbreak-in-xinjiang-china-coronavirus/"
         }
       },
       {
         "id": "s2d9ea86f11",
         "topic": "international",
-        "title": "Inquiétudes sur la sécurité du Groenland face aux spéculations de manoeuvres américaines",
-        "context": "La souveraineté du Groenland fait l'objet d'une attention géopolitique accrue de la part des grandes puissances, notamment en raison de sa position stratégique en Arctique. L'île dispose d'un statut d'autonomie au sein du royaume du Danemark.",
-        "summary": "Le Premier ministre du Groenland, Jens-Frederik Nielsen, a déclaré que son gouvernement a préparé des plans d'urgence en réaction aux craintes d'une intervention des États-Unis. Ces déclarations surviennent alors que des responsables politiques locaux redoutaient des actions unilatérales américaines similaires à d'autres opérations internationales menées par l'administration Trump. Cette prise de parole souligne le climat de méfiance et la volonté des autorités locales de préserver l'autonomie du territoire.",
-        "plain": "EN CLAIR : Le gouvernement du Groenland a révélé avoir préparé des mesures de secours par peur d'une intervention militaire américaine. Cette annonce illustre la préoccupation des autorités locales pour leur sécurité.",
+        "title": "Groenland : le Premier ministre redoutait une arrestation américaine",
+        "context": "Les récentes déclarations américaines affichant un intérêt pour le Groenland suscitent des inquiétudes quant à la souveraineté de ce territoire autonome rattaché au Danemark.",
+        "summary": "Le Premier ministre du Groenland, Jens-Frederik Nielsen, a révélé que son gouvernement avait élaboré des plans d'urgence par crainte d'une intervention militaire ou d'une arrestation de ses dirigeants par les États-Unis. Ces inquiétudes sont survenues après une opération menée par les forces américaines au Venezuela contre le président Nicolas Maduro. Les déclarations répétées à Washington exprimant la volonté de prendre le contrôle du Groenland alimentent les tensions et inquiètent les alliés de l'OTAN.",
+        "plain": "EN CLAIR : Le dirigeant du Groenland a expliqué que son gouvernement s'était préparé à l'éventualité d'une capture par les forces américaines. Cette déclaration traduit la vive nervosité de l'île face aux intentions de Washington.",
         "chart": null,
         "stakes": [
-          "La préservation de la souveraineté et de l'autonomie du Groenland",
-          "Les relations stratégiques au sein de l'alliance de l'OTAN",
-          "Les rivalités géopolitiques dans la région arctique"
+          "Le respect de la souveraineté territoriale au sein des pays membres de l'OTAN",
+          "La stabilité géopolitique et la sécurité stratégique dans la zone arctique",
+          "Les relations diplomatiques entre le Groenland, le Danemark et les États-Unis"
         ],
         "sources": [
           {
@@ -581,388 +893,301 @@
           "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/35cc/live/78cb51f0-fdd8-11f1-b462-6bbda1ac84cb.jpg",
           "credit": "BBC News",
           "link": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss"
-        },
-        "i18n": {
-          "en": {
-            "title": "Concerns over Greenland's security amid speculation of US maneuvers",
-            "context": "Greenland's sovereignty is subject to increased geopolitical attention from major powers, notably due to its strategic position in the Arctic. The island holds autonomous status within the Kingdom of Denmark.",
-            "summary": "Greenland's Prime Minister, Jens-Frederik Nielsen, stated that his government has prepared contingency plans in response to fears of a US intervention. These statements come as local political officials feared unilateral American actions similar to other international operations conducted by the Trump administration. This speech highlights the climate of distrust and the determination of local authorities to preserve the territory's autonomy.",
-            "plain": "IN SHORT: The Greenlandic government has revealed it has prepared relief measures out of fear of a US military intervention. This announcement illustrates the local authorities' concern for their security.",
-            "stakes": [
-              "The preservation of Greenland's sovereignty and autonomy",
-              "Strategic relations within the NATO alliance",
-              "Geopolitical rivalries in the Arctic region"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Preocupación por la seguridad de Groenlandia ante las especulaciones de maniobras estadounidenses",
-            "context": "La soberanía de Groenlandia es objeto de una mayor atención geopolítica por parte de las grandes potencias, debido especialmente a su posición estratégica en el Ártico. La isla cuenta con un estatus de autonomía dentro del Reino de Dinamarca.",
-            "summary": "El primer ministro de Groenlandia, Jens-Frederik Nielsen, declaró que su gobierno ha preparado planes de emergencia en respuesta a los temores de una intervención de Estados Unidos. Estas declaraciones se producen mientras los responsables políticos locales temían acciones unilaterales estadounidenses similares a otras operaciones internacionales llevadas a cabo por la administración Trump. Esta intervención subraya el clima de desconfianza y la voluntad de las autoridades locales de preservar la autonomía del territorio.",
-            "plain": "EN CLASE: El gobierno de Groenlandia reveló que ha preparado medidas de socorro por miedo a una intervención militar estadounidense. Este anuncio ilustra la preocupación de las autoridades locales por su seguridad.",
-            "stakes": [
-              "La preservación de la soberanía y la autonomía de Groenlandia",
-              "Las relaciones estratégicas dentro de la alianza de la OTAN",
-              "Las rivalidades geopolíticas en la región ártica"
-            ],
-            "chart": null
-          }
         }
       },
       {
-        "id": "sce5fc3b5a3",
+        "id": "s5ebccaf053",
         "topic": "international",
-        "title": "Amplification des attaques russes sur la région stratégique de Zaporijia en Ukraine",
-        "context": "La guerre en Ukraine se concentre sur plusieurs fronts stratégiques où les infrastructures civiles et industrielles subissent d'importantes frappes. La ville de Zaporijia abrite d'importantes usines et un nœud logistique majeur.",
-        "summary": "La ville et la région de Zaporijia subissent une nette intensification des attaques russes, les autorités ukrainiennes ayant dénombré plus de 750 frappes en une seule journée. Ces bombardements visent des infrastructures essentielles et des sites industriels clés, provoquant des coupures d'électricité et menaçant l'emploi dans les aciéries locales. En réponse, l'armée ukrainienne s'efforce de renforcer ses défenses anti-drones et réadapte ses matériels blindés sur le front.",
-        "plain": "EN CLAIR : La ville industrielle ukrainienne de Zaporijia subit d'intenses bombardements de l'armée russe. Les frappes endommagent les réseaux d'énergie et perturbent gravement la vie des habitants.",
+        "title": "ONU : nomination d'une secrétaire générale par intérim faute de consensus",
+        "context": "Le mandat du Secrétaire général António Guterres arrivant à son terme à la fin du mois, les pays membres devaient s'accorder sur la désignation de son successeur.",
+        "summary": "En raison de désaccords persistants entre les grandes puissances siégeant au Conseil de sécurité, l'ONU n'a pas réussi à désigner le successeur d'António Guterres. Afin de prévenir tout vide institutionnel au 1er janvier, le Conseil a validé la nomination temporaire de Catherine Pollard, originaire du Guyana, pour assurer la direction par intérim de l'organisation. Cette situation sans précédent met en évidence les profondes divisions géopolitiques qui entravent le fonctionnement des instances décisionnelles de l'ONU.",
+        "plain": "EN CLAIR : Faute d'accord entre les grandes puissances mondiales pour choisir le prochain chef des Nations unies, une diplomate assurera la direction par intérim. Ce blocage inédit illustre la paralysie des négociations au Conseil de sécurité.",
         "chart": null,
         "stakes": [
-          "La résistance des infrastructures énergétiques et industrielles ukrainiennes",
-          "La capacité de défense de la ligne de front dans le secteur de Zaporijia",
-          "Les conséquences économiques pour les populations locales"
+          "La capacité de l'ONU à maintenir une gouvernance globale malgré les divisions",
+          "L'influence des grandes puissances dans le choix des dirigeants internationaux",
+          "Le périmètre des décisions accordées à une direction intérimaire"
         ],
         "sources": [
           {
-            "name": "BBC News",
-            "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
-            "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-21T18:35:49.000Z",
-            "lang": "en",
-            "country": "GB"
+            "name": "Le JDD",
+            "title": "ONU : ce que la succession de Guterres engage pour la France",
+            "link": "https://www.lejdd.fr/International/onu-ce-que-la-succession-de-guterres-engage-pour-la-france-192033",
+            "publishedAt": "2026-12-22T16:41:12.000Z",
+            "lang": "fr",
+            "country": "FR"
           },
           {
-            "name": "The New York Times",
-            "title": "Russian Attacks Bring Cold and Layoffs to Ukraine’s ‘Heart of Steel’",
-            "link": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-            "publishedAt": "2026-12-22T10:37:37.000Z",
+            "name": "NPR",
+            "title": "UN Security Council backs interim secretary-general",
+            "link": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+            "publishedAt": "2026-12-22T04:12:42.000Z",
             "lang": "en",
             "country": "US"
           },
           {
-            "name": "Le Monde (International)",
-            "title": "Guerre en Ukraine : dans les ateliers où l’armée ukrainienne transforme ses blindés en « hérissons » antidrones",
-            "link": "https://www.lemonde.fr/international/article/2026/12/22/guerre-en-ukraine-dans-les-ateliers-ou-l-armee-ukrainienne-transforme-ses-blindes-en-herissons-antidrones_6824482_3210.html",
-            "publishedAt": "2026-12-22T09:30:11.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le Monde (International)",
-            "title": "EN DIRECT, guerre en Ukraine : la Russie a lancé plus de 750 frappes sur la région de Zaporijia lundi, selon les autorités ukrainiennes",
-            "link": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-la-russie-a-lance-plus-de-750-frappes-sur-la-region-de-zaporijia-lundi-selon-les-autorites-ukrainiennes_6823647_3210.html",
-            "publishedAt": "2026-12-22T08:41:34.000Z",
-            "lang": "fr",
-            "country": "FR"
+            "name": "The Washington Post",
+            "title": "U.N. agrees to temporarily appoint Guyana’s Catherine Pollard as ‘caretaker’ chief",
+            "link": "https://www.washingtonpost.com/world/2026/12/21/un-agrees-temporarily-appoint-guyanas-catherine-powell-caretaker-chief/",
+            "publishedAt": "2026-12-21T22:53:06.000Z",
+            "lang": "en",
+            "country": "US"
           }
         ],
         "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba3c/live/151e1e70-fd5c-11f1-83aa-1be806eb3ef7.jpg",
-          "credit": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
-        },
-        "i18n": {
-          "en": {
-            "title": "Amplification of Russian attacks on the strategic Zaporizhzhia region in Ukraine",
-            "context": "The war in Ukraine is concentrated on several strategic fronts where civilian and industrial infrastructure suffer significant strikes. The city of Zaporizhzhia hosts major factories and a key logistics hub.",
-            "summary": "The city and region of Zaporizhzhia are experiencing a clear intensification of Russian attacks, with Ukrainian authorities counting more than 750 strikes in a single day. These bombardments target essential infrastructure and key industrial sites, causing power outages and threatening employment in local steel mills. In response, the Ukrainian army is working to strengthen its anti-drone defenses and is readapting its armored equipment on the front line.",
-            "plain": "IN SHORT: The Ukrainian industrial city of Zaporizhzhia is suffering intense bombardments by the Russian army. The strikes are damaging energy networks and severely disrupting the lives of residents.",
-            "stakes": [
-              "The resilience of Ukrainian energy and industrial infrastructure",
-              "The defense capacity of the front line in the Zaporizhzhia sector",
-              "The economic consequences for local populations"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Amplificación de los ataques rusos en la región estratégica de Zaporiyia en Ucrania",
-            "context": "La guerra en Ucrania se concentra en varios frentes estratégicos donde las infraestructuras civiles e industriales sufren importantes ataques. La ciudad de Zaporiyia alberga importantes fábricas y un importante centro logístico.",
-            "summary": "La ciudad y la región de Zaporiyia sufren una clara intensificación de los ataques rusos, habiendo contado las autoridades ucranianas más de 750 ataques en un solo día. Estos bombardeos tienen como objetivo infraestructuras esenciales y sitios industriales clave, provocando cortes de electricidad y amenazando el empleo en las acerías locales. En respuesta, el ejército ucraniano se esfuerza por reforzar sus defensas antidrones y readapta sus equipos blindados en el frente.",
-            "plain": "EN CLARO: La ciudad industrial ucraniana de Zaporiyia sufre intensos bombardeos del ejército ruso. Los ataques dañan las redes energéticas y perturban gravemente la vida de los habitantes.",
-            "stakes": [
-              "La resistencia de las infraestructuras energéticas e industriales ucranianas",
-              "La capacidad de defensa de la línea del frente en el sector de Zaporiyia",
-              "Las consecuencias económicas para las poblaciones locales"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sde629e31bf",
-        "topic": "environnement",
-        "title": "Météorologie mondiale : l'ONU prévoit un phénomène El Niño très intense",
-        "context": "L'Organisation météorologique mondiale (OMM), une agence des Nations unies, suit les évolutions des cycles climatiques globaux et leur impact sur les températures de la planète. Ses bulletins servent de référence pour les prévisions climatiques mondiales.",
-        "summary": "L'Organisation météorologique mondiale avertit que le phénomène climatique El Niño devrait se maintenir avec une forte intensité jusqu'en mars 2027. Selon la secrétaire générale de l'instance onusienne, l'année 2026 figurera parmi les plus chaudes enregistrées, et 2027 pourrait atteindre des niveaux de chaleur encore supérieurs. Les spécialistes soulignent la combinaison croissante entre ce phénomène naturel et les tendances de fond du réchauffement de la planète.",
-        "plain": "EN CLAIR : Les services météo des Nations unies prévoient que le phénomène El Niño durera jusqu'au printemps 2027. Cela risque de faire monter encore davantage les températures mondiales ces deux prochaines années.",
-        "chart": null,
-        "stakes": [
-          "L'augmentation globale des températures moyennes mondiales",
-          "L'impact sur la fréquence des événements climatiques extrêmes",
-          "La gestion des crises sociales et économiques liées au climat"
-        ],
-        "sources": [
-          {
-            "name": "Le Monde",
-            "title": "Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
-            "link": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html",
-            "publishedAt": "2026-12-22T11:24:22.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "RFI",
-            "title": "Davide Faranda, climatologue: «on ne fait pas le lien entre le climat et les colères sociales»",
-            "link": "https://www.rfi.fr/fr/environnement/20261222-davide-faranda-climatologue-on-ne-fait-pas-le-lien-entre-le-climat-et-les-col%C3%A8res-sociales",
-            "publishedAt": "2026-12-22T06:58:46.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/12/18/487/0/5845/2922/644/322/60/0/653db5c_ftp-1-ysahasrnzoo1-afp-e2vt4af.jpg",
-          "credit": "Le Monde",
-          "link": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Global weather: UN predicts a very intense El Niño phenomenon",
-            "context": "The World Meteorological Organization (WMO), a United Nations agency, monitors global climate cycle developments and their impact on planetary temperatures. Its bulletins serve as a reference for global climate forecasts.",
-            "summary": "The World Meteorological Organization warns that the El Niño climate phenomenon is expected to persist with high intensity until March 2027. According to the Secretary-General of the UN body, 2026 will rank among the warmest years recorded, and 2027 could reach even higher temperature levels. Specialists emphasize the growing combination of this natural phenomenon with underlying global warming trends.",
-            "plain": "IN SHORT: United Nations weather services predict that the El Niño phenomenon will last until spring 2027. This risks driving global temperatures even higher over the next two years.",
-            "stakes": [
-              "The global increase in average world temperatures",
-              "The impact on the frequency of extreme weather events",
-              "The management of climate-related social and economic crises"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Meteorología mundial: la ONU prevé un fenómeno El Niño muy intenso",
-            "context": "La Organización Meteorológica Mundial (OMM), una agencia de las Naciones Unidas, sigue la evolución de los ciclos climáticos globales y su impacto en las temperaturas del planeta. Sus boletines sirven de referencia para las previsiones climáticas mundiales.",
-            "summary": "La Organización Meteorológica Mundial advierte que se espera que el fenómeno climático El Niño se mantenga con gran intensidad hasta marzo de 2027. Según la secretaria general del organismo de la ONU, el año 2026 figurará entre los más cálidos registrados, y 2027 podría alcanzar niveles de calor aún superiores. Los especialistas subrayan la combinación creciente entre este fenómeno natural y las tendencias de fondo del calentamiento global.",
-            "plain": "EN CLARO: Los servicios meteorológicos de las Naciones Unidas prevén que el fenómeno El Niño dure hasta la primavera de 2027. Esto corre el riesgo de hacer subir aún más las temperaturas mundiales en los próximos dos años.",
-            "stakes": [
-              "El aumento global de las temperaturas medias mundiales",
-              "El impacto en la frecuencia de los fenómenos meteorológicos extremos",
-              "La gestión de las crisis sociales y económicas relacionadas con el clima"
-            ],
-            "chart": null
-          }
+          "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2022/07/21/16/pourquoi-les-nations-unies-restent-indispensables.jpg?VersionId=7.8l57U5c48E0hTRpmXn86U8i5EAl3mV",
+          "credit": "Le JDD",
+          "link": "https://www.lejdd.fr/International/onu-ce-que-la-succession-de-guterres-engage-pour-la-france-192033"
         }
       }
     ]
   },
-  "storiesAt": "2026-12-22T11:59:16.762Z",
-  "inputHash": "0ccaa9df71099f127885236baa7f9e223a6b78f4",
+  "storiesAt": "2026-12-22T17:19:04.785Z",
+  "inputHash": "5e83d600b8e4c8368d7ae96cb206d20fc13196ce",
   "synthStatus": "ok",
   "news": {
     "france": [
       {
-        "id": "a9aca4c394d",
-        "title": "Une femme de 35 ans placée en garde à vue à Bordeaux, suspectée d’avoir mortellement poignardé son ex-conjoint",
-        "link": "https://www.ouest-france.fr/faits-divers/meurtres/une-femme-de-35-ans-placee-en-garde-a-vue-a-bordeaux-suspectee-davoir-mortellement-poignarde-son-ex-conjoint-b88f2cfe-fdfa-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "Une femme de 35 ans a été interpellée et placée en garde à vue à Bordeaux, lundi 22 décembre. Elle est suspectée d’avoir mortellement poignardé son ex-conjoint qu’elle avait déjà agressé à l’arme blanche au mois de juin.",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOTI2MDI0YjM2MjhkMGQ4NjI3NzAwNjkwNGZmZDFhMDU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=74e6a60243135364ad30a321d9cd80baf485a66310f582cddb2033f5440da564",
-        "publishedAt": "2026-12-22T11:51:21.000Z",
+        "id": "a64ec040f5f",
+        "title": "DIRECT. Présidentielle 2027 : Laurent Nuñez demande aux préfets qu'\"aucun déplacement\" ni \"aucune réunion politique\" ne soient empêchés",
+        "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-amine-kessaci-quitte-le-parti-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8339774.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Le ministre de l'Intérieur leur demande également de porter \"une attention toute particulière aux permanences électorales et aux sièges de campagne en y assurant une vigilance accrue\".",
+        "image": "https://www.franceinfo.fr/pictures/2QwIPpBbPQwlH9xXbWwv7ZWjYgs/0x360:5000x3172/432x243/filters:format(jpg)/2026/12/22/6b2aa0fa7e849732482935.jpg",
+        "publishedAt": "2026-12-22T17:01:18.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a4578a0fc7c",
+        "title": "« I play Rocky » de Peter Farelly : un uppercut qui fait du bien sur les débuts de Sylvester Stallone",
+        "link": "https://www.ouest-france.fr/cinema/i-play-rocky-de-peter-farelly-un-uppercut-qui-fait-du-bien-sur-les-debuts-de-sylvester-stallone-332f3926-f93d-11f1-8d3c-6c4c1e8f88a2?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Voilà un excellent feel good movie. Un vrai cadeau de Noël. Peter Farrelly raconte la naissance du film «Rocky» et les débuts de celui qui deviendra une star mondiale : Sylvester Stallone. Pour l’interpréter, le réalisateur a déniché une pépite : Anthony Ippolito. Plus vrai que nature. En salles ce ",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyODhlNTA0OTVlOWE5ZjU3Yjc3NDM5NTg5MmQ4YzZhZjU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=821b73f92ed3748921de8d8583c76b6f825c83129bf12d151eb5a94fa4581b86",
+        "publishedAt": "2026-12-22T17:00:52.000Z",
         "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "a8e02a6e996",
-        "title": "Ukraine : les 5 matériels emblématiques cédés par la France depuis 2022",
-        "link": "https://www.lejdd.fr/International/ukraine-les-5-materiels-emblematiques-cedes-par-la-france-depuis-2022-191934",
-        "summary": "Paris a renforcé les capacités militaires de Kiev depuis le début du conflit. Entre prélèvements sur les parcs des armées et commandes auprès des industriels, retour sur cinq équipements emblématiques de ce soutien.",
-        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/22/12/sipa_ap23052747_000004.jpg?VersionId=drSgnVz9stEjZYpAFHGwEngX5AvMrqH6",
-        "publishedAt": "2026-12-22T11:50:17.000Z",
+        "id": "ac6673020fa",
+        "title": "Disparition de Luka : «Je suis persuadé qu’il est vivant», le combat d’un père",
+        "link": "https://www.lejdd.fr/Societe/disparition-de-luka-je-suis-persuade-quil-est-vivant-le-combat-dun-pere-191958",
+        "summary": "TÉMOIGNAGE. Disparu à la sortie d’une discothèque de Kehl, le 12 décembre, Luka, 21 ans, reste introuvable. Son père, Stève Gaugein, revient pour le JDD sur cette nuit, dénonce les défaillances de la coopération policière franco-allemande et interpelle les candidats à la présidentielle.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/22/15/img_20261222_151036.jpeg?VersionId=y2dzywhW8aOpYNwM127XRR0wPuON1BTa",
+        "publishedAt": "2026-12-22T17:00:07.000Z",
         "source": "Le JDD",
         "lang": "fr",
         "country": "FR",
         "lean": 2
       },
       {
-        "id": "a02f46df999",
-        "title": "«Une semaine en plus, ça ne va rien changer» : les commerçants dubitatifs face à la prolongation des soldes d’hiver",
-        "link": "https://www.liberation.fr/economie/conso/une-semaine-en-plus-ca-ne-va-rien-changer-les-commercants-dubitatifs-face-a-la-prolongation-des-soldes-dhiver-20261222_7E3XKF6CGVGJ7FAP6CCSWMLHAA/",
-        "summary": "Sébastien Lecornu a annoncé lundi 21 décembre que la période se prolongerait jusqu’au 9 février. Une décision saluée par les fédérations de professionnels éprouvées par des semaines de mobilisation sociale, mais qui ne convainc pas tout le monde.",
-        "image": null,
-        "publishedAt": "2026-12-22T11:45:02.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "a9604d65885",
-        "title": "David Fincher : «Nous sommes là pour transmettre des émotions à des inconnus»",
-        "link": "https://www.liberation.fr/culture/cinema/david-fincher-nous-sommes-la-pour-transmettre-des-emotions-a-des-inconnus-20261222_JIO4MSR2HVATXDGGQ7FWIUMHPE/",
-        "summary": "Le cinéaste s’épanche sur sa formation, sa collaboration détonante avec Quentin Tarantino, qui signe le scénario des «Nouvelles Mésaventures de Cliff Booth», et sur la méticulosité quasi obsessionnelle de sa réalisation.",
-        "image": null,
-        "publishedAt": "2026-12-22T11:39:13.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "a6347d238bb",
-        "title": "Sexistes, racistes… Sur les falaises de la Drôme, les noms des voies d’escalade ne font plus rire",
-        "link": "https://www.la-croix.com/sport/sexistes-racistes-sur-les-falaises-de-la-drome-les-noms-des-voies-d-escalade-ne-font-plus-rire-20261222",
-        "summary": "Laissés au choix de leurs « ouvreurs », les noms de certaines voies d’escalade alimentent des stéréotypes racistes ou sexistes. Un travail de révision a été engagé dans le département de la Drôme, où 44 voies sont concernées.",
-        "image": "https://i.la-croix.com/x/2026/12/22/2619575-dans-la-drome-un-travail-de-revision-des-noms-des-.jpeg",
-        "publishedAt": "2026-12-22T11:36:49.000Z",
-        "source": "La Croix",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0.5
-      },
-      {
-        "id": "a0ac0449b14",
-        "title": "Au Liban, six ans après les explosions au port de Beyrouth, une décision judiciaire met à nu l’incompétence du système politique et sécuritaire",
-        "link": "https://www.lemonde.fr/international/article/2026/12/22/au-liban-six-ans-apres-les-explosions-au-port-de-beyrouth-une-decision-judiciaire-met-a-nu-l-incompetence-du-systeme-politique-et-securitaire_6824498_3210.html",
-        "summary": "Dans un pays habitué à l’impunité, l’arrestation de neuf dignitaires et la délivrance de mandats d’arrêt par contumace contre cinq autres accusés, considérés jusqu’ici comme intouchables, provoquent un coup de tonnerre.",
-        "image": "https://img.lemde.fr/2026/12/21/0/0/5472/2736/644/322/60/0/f3e7632_ftp-1-heiwhqgevy3l-860c92e604fa422f913842a7839e17ff-0-8b82939c93e44b548b5ba7322ca58a37.jpg",
-        "publishedAt": "2026-12-22T11:30:10.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "ab3bc73ceb8",
-        "title": "«De gré ou de force, tout le monde va investir» : la ruée d’épargnants français vers l’IA, nouvel eldorado à risque",
-        "link": "https://www.lefigaro.fr/secteur/high-tech/de-gre-ou-de-force-tout-le-monde-va-investir-la-ruee-d-epargnants-francais-vers-l-ia-nouvel-eldorado-a-risque-20261222",
-        "summary": "ENQUÊTE - À la recherche de gains rapides ou convaincus que les progrès de la technologie pourraient faire durablement fructifier leur épargne, les investisseurs français s’orientent de plus en plus vers les entreprises liées à l’intelligence artificielle.",
-        "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/21/592a00a1bcf6287860a35ff2e84fc90643cc71cc9d9c7716472ebc8206d3d25f.jpg",
-        "publishedAt": "2026-12-22T11:30:00.000Z",
+        "id": "ac9172de754",
+        "title": "Safari au Serengeti : vous allez peut-être partir au pire moment (et rater la migration)",
+        "link": "https://www.lefigaro.fr/voyages/guides/safari-au-serengeti-vous-allez-peut-etre-partir-au-pire-moment-et-rater-la-migration-20261222",
+        "summary": "Quand partir, où observer la grande migration, combien coûte un safari ? Les informations à connaître avant de découvrir le plus célèbre des parcs nationaux de Tanzanie",
+        "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/17/d6f5eba9e26d9d322336bc896dbb2923f825fce315e17e177377d296c46ae5ce.jpg",
+        "publishedAt": "2026-12-22T17:00:00.000Z",
         "source": "Le Figaro",
         "lang": "fr",
         "country": "FR",
         "lean": 1.5
       },
       {
-        "id": "ade629e31bf",
-        "title": "Climat : El Niño devrait rester « très intense » jusqu’en mars 2027, selon l’ONU",
-        "link": "https://www.lemonde.fr/planete/article/2026/12/22/climat-el-nino-devrait-rester-tres-intense-jusqu-en-mars-2027-selon-l-onu_6824496_3244.html",
-        "summary": "« 2026 sera l’une des années les plus chaudes jamais enregistrées, et 2027 devrait être encore plus chaude », a d’ores et déjà assuré la secrétaire générale de l’Organisation météorologique mondiale.",
-        "image": "https://img.lemde.fr/2026/12/18/487/0/5845/2922/644/322/60/0/653db5c_ftp-1-ysahasrnzoo1-afp-e2vt4af.jpg",
-        "publishedAt": "2026-12-22T11:24:22.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "ae7ba9a3523",
-        "title": "Une mosaïque \"magistrale\" du temps d'Alexandre le Grand découverte en Grèce",
-        "link": "https://www.franceinfo.fr/culture/patrimoine/archeologie/une-mosaique-magistrale-du-temps-d-alexandre-le-grand-decouverte-en-grece_8339855.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "La mosaïque, composée de milliers de petits galets, est située dans le gymnase où Aristote aurait fait l'éducation d'Alexandre le Grand.",
-        "image": "https://www.franceinfo.fr/pictures/PbWyaLTgAFqxO__aT1dBVGYvG60/0x105:1384x884/432x243/filters:format(jpg)/2026/12/22/6b2a4c868a947621851686.jpg",
-        "publishedAt": "2026-12-22T11:24:00.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "aba2e7cc294",
-        "title": "Yasine Lemkiti, le cheminot victime de racisme après avoir fait une annonce à bord d’un train en arabe… mais aussi en anglais et en espagnol",
-        "link": "https://www.humanite.fr/social-et-economie/racisme/yasine-lemkiti-le-cheminot-victime-de-racisme-apres-avoir-fait-une-annonce-a-bord-dun-train-en-arabe-mais-aussi-en-anglais-et-en-espagnol",
-        "summary": "Pour avoir effectué une annonce à bord d’un train en langue arabe, après celles en français, anglais et espagnol, ce chef de bord de la SNCF subit un déferlement de commentaires à caractère raciste et même de menaces.",
-        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/yasine-lemkiti-1.jpg?w=1200",
-        "publishedAt": "2026-12-22T11:19:26.000Z",
-        "source": "L'Humanité",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -2
-      },
-      {
-        "id": "a0d81e62f21",
-        "title": "Une famille de Singapour, un bouillon de culture dans une cité-État contrastée",
-        "link": "https://www.lefigaro.fr/cinema/une-famille-de-singapour-un-bouillon-de-culture-dans-une-cite-etat-contrastee-20261222",
-        "summary": "CRITIQUE - Après Ilo Ilo et Wet Season, Anthony Chen clôt sa trilogie centrée sur les transformations familiales. Un film choral et social de haut vol.",
-        "image": "https://i.f1g.fr/media/cms/3000x1622_crop/2026/12/21/a3fd287a46b7bce7edac820e1917fcb833b6ad5c8aef27dc59bc6a75aede233c.jpg",
-        "publishedAt": "2026-12-22T11:15:00.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "a13460252af",
-        "title": "Le Congrès de Nouvelle-Calédonie vote des réformes pour sauver les comptes sociaux",
-        "link": "https://www.franceinfo.fr/france/nouvelle-caledonie-iles-loyaute/le-congres-de-nouvelle-caledonie-vote-des-reformes-pour-sauver-les-comptes-sociaux_8339891.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "La réforme des retraites déplafonne les cotisations et acte le principe d'un prélèvement exceptionnel sur les pensions.",
-        "image": "https://www.franceinfo.fr/pictures/KaaJR1jLEC2jbivwzvk9ZfnFzj8/0x0:5000x2812/432x243/filters:format(jpg)/2026/12/22/6b2a58463f25b127614561.jpg",
-        "publishedAt": "2026-12-22T11:01:20.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "a4476904069",
-        "title": "Présidentielle 2027 : Jean-Luc Mélenchon est-il malin ou bêtement obstiné ? Par Gérald Bronner",
-        "link": "https://www.lexpress.fr/idees-et-debats/presidentielle-2027-jean-luc-melenchon-est-il-malin-ou-betement-obstine-par-gerald-bronner-FZOERFBOO5COJBOBP2CE7CRNXM/",
+        "id": "a913c471398",
+        "title": "\"L’IA bouleverse les fondements de notre sécurité numérique\" : les leçons du général Nakasone, ex-directeur de la NSA",
+        "link": "https://www.lexpress.fr/economie/high-tech/lia-bouleverse-les-fondements-de-notre-securite-numerique-les-lecons-du-general-nakasone-ex-R2JULIKMEZBS5LM7YVOUUAVO34/",
         "summary": "",
-        "image": "https://www.lexpress.fr/resizer/v2/YJYY6Z7NSRCUXMVCKID3YVNXSU.JPG?auth=2eb173eeb5870666b4714621c778e7f977b4d2a3115b91c55817c0be1fa9b6fb&smart=true&width=2330&height=1553",
-        "publishedAt": "2026-12-22T11:00:00.000Z",
+        "image": "https://www.lexpress.fr/resizer/v2/LRUCAU6AYNAYDD2YTDMCLF4MXY.jpg?auth=b53e3bf9da3a0e692e61e87d41e5f0dba507a60a88b40663f2728a93a5c4ba0a&smart=true&width=4000&height=2670",
+        "publishedAt": "2026-12-22T17:00:00.000Z",
         "source": "L'Express",
         "lang": "fr",
         "country": "FR",
         "lean": 1
       },
       {
-        "id": "a104e02f108",
-        "title": "Procès de Hubert Falco : les arrangements familiaux qui embarrassent l’ancien maire de Toulon",
-        "link": "https://www.valeursactuelles.com/regions/provence-alpes-cote-dazur/var/toulon/politique/proces-de-hubert-falco-les-arrangements-familiaux-qui-embarrassent-lancien-maire-de-toulon",
-        "summary": "Un simple texto d’anniversaire, pas de Noël en famille, mais des carrières accélérées à la métropole : sept heures d’audience ont exposé les contrastes de cette famille recomposée devant le tribunal correctionnel de Toulon. Quinze mois de prison avec sursis a été requis à l’encontre de l’ancien mair",
+        "id": "a9822f023be",
+        "title": "Après avoir promu les énergies renouvelables, l’Australie relance ses projets d’énergies fossiles",
+        "link": "https://www.lefigaro.fr/conjoncture/apres-avoir-promu-les-energies-renouvelables-l-australie-relance-ses-projets-d-energies-fossiles-20261222",
+        "summary": "L’Australie, qui a coprésidé la COP31 en novembre dernier, pousse au développement des énergies renouvelables dans le monde. Mais lance des nouveaux projets fossiles sur son territoire.",
+        "image": "https://i.f1g.fr/media/cms/3000x2003_crop/2026/12/22/1921ef321c2605268853d625bbeaf5c04a2ce3902627d6ff5ae8d50b8ff6aca7.jpg",
+        "publishedAt": "2026-12-22T16:58:06.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a017ee8ce06",
+        "title": "Déserts scolaires et zones hors Sécu : bienvenue dans la France de David Lisnard",
+        "link": "https://www.humanite.fr/politique/david-lisnard/deserts-scolaires-et-zones-hors-secu-bienvenue-dans-la-france-de-david-lisnard",
+        "summary": "Ce n’est pas le moindre paradoxe de cette campagne présidentielle de voir ressurgir les idées de mise en concurrence et de privatisation des biens publics. Comme si elles étaient la réponse aux maux de notre époque. Comme si, surtout, elles n’étaient pas pour une bonne part à l’origine de ces dernie",
+        "image": "https://www.humanite.fr/wp-content/uploads/2024/02/Vignette_2024_editorial_sebastien_d6c039.png?w=1200",
+        "publishedAt": "2026-12-22T16:57:46.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "aad1806cb21",
+        "title": "Au Sénégal, deux milliards de dollars du FMI et une crise politique loin d’être réglée",
+        "link": "https://www.liberation.fr/international/afrique/au-senegal-deux-milliards-de-dollars-du-fmi-et-une-crise-politique-loin-detre-reglee-20261222_6QY2L4HQAFC27IOLRLGSXPT5N4/",
+        "summary": "Le Fonds monétaire international a donné son feu vert, lundi, à un prêt très attendu par Dakar. Les négociations ont viré à l’affrontement entre le président Bassirou Diomaye Faye et son ancien Premier ministre Ousmane Sonko.",
         "image": null,
-        "publishedAt": "2026-12-22T11:00:00.000Z",
+        "publishedAt": "2026-12-22T16:56:50.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a08f5f357fc",
+        "title": "Danger pour le cinéma : la hausse de la TVA de Canal+ peut \"déstabiliser le système\", déplore un sénateur chargé de la culture",
+        "link": "https://www.franceinfo.fr/culture/cinema/danger-pour-le-cinema-la-hausse-de-la-tva-de-canal-peut-destabiliser-le-systeme-deplore-un-senateur-charge-de-la-culture_8340341.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Après l'adoption du budget 2027, le premier financeur privé du cinéma menace de résilier ses accords avec la filière.",
+        "image": "https://www.franceinfo.fr/pictures/HZgVxyLiTcNdI0nlbzfZfpJhonw/0x0:5418x3047/432x243/filters:format(jpg)/2026/12/22/6b2aa76023776704289062.jpg",
+        "publishedAt": "2026-12-22T16:55:54.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a635c3d45dd",
+        "title": "Mort de Maradona : six professionnels de santé reconnus coupables et condamnés",
+        "link": "https://www.la-croix.com/international/mort-de-maradona-trois-professionnels-de-sante-ecopent-de-8-a-10-ans-de-prison-20261222",
+        "summary": "Le procès de la mort de Diego Maradona a livré son verdict mardi 22 décembre à San Isidro, près de Buenos Aires. Six professionnels de santé ont été condamnés pour leur rôle dans le décès du champion argentin, dont son ex-médecin Leopoldo Luque, qui a écopé de dix ans de prison.",
+        "image": "https://i.la-croix.com/x/2026/12/22/2620514-un-fan-du-joueur-de-football-diego-maradona-devant.jpg",
+        "publishedAt": "2026-12-22T16:55:28.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "ac594cb3a86",
+        "title": "Entre 30 et 40 millions d’euros en 2027 : la Lituanie va taxer les superprofits des compagnies pétrolières pour financer son réarmement",
+        "link": "https://www.liberation.fr/international/europe/entre-30-et-40-millions-deuros-en-2027-la-lituanie-va-taxer-les-superprofits-des-compagnies-petrolieres-pour-financer-son-rearmement-20261222_AP7P3FBWV5CCJLIO2W5O2VBDYQ/",
+        "summary": "Le Parlement lituanien a adopté ce mardi 22 décembre une taxe de 36 % sur les bénéfices exceptionnels des groupes pétroliers. Face à la menace russe, le pays balte prévoit de consacrer 5 % de son PIB à la défense.",
+        "image": null,
+        "publishedAt": "2026-12-22T16:50:53.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "aebe65e78b4",
+        "title": "Budget 2027 : les ministres priés de reporter les « engagements structurants » après l’élection présidentielle",
+        "link": "https://www.lemonde.fr/politique/article/2026/12/22/budget-2027-les-ministres-pries-de-reporter-les-engagements-structurants-apres-la-presidentielle_6824536_823448.html",
+        "summary": "Dans une circulaire publiée mardi, Bercy demande aux ministères de ne pas engager de dépense majeure avant l’élection présidentielle afin de « garantir au gouvernement issu des élections les marges de manœuvre utiles aux orientations qu’il aura définies ».",
+        "image": "https://img.lemde.fr/2026/12/17/0/0/8000/4000/644/322/60/0/0bdd745_upload-1-eavzkyihlj0k-jmug261216031.jpg",
+        "publishedAt": "2026-12-22T16:23:24.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a30f0762b92",
+        "title": "Notre-Dame : dans une lettre adressée à Macron, la descendante de Viollet-le-Duc exige la réinstallation des vitraux d’origine",
+        "link": "https://www.valeursactuelles.com/societe/notre-dame-dans-une-lettre-adressee-a-emmanuel-macron-la-descendante-deugene-viollet-le-duc-exige-la-reinstallation-des-vitraux-dorigine",
+        "summary": "Dix jours après l’inauguration des nouveaux vitraux de Notre-Dame, Julie Marcombes, une descendante de Viollet-le-Duc, interpelle Emmanuel Macron dans une lettre transmise au Figaro et réclame le retour des œuvres originales. L’article Notre-Dame : dans une lettre adressée à Macron, la descendante d",
+        "image": null,
+        "publishedAt": "2026-12-22T16:01:00.000Z",
         "source": "Valeurs actuelles",
         "lang": "fr",
         "country": "FR",
         "lean": 2
+      },
+      {
+        "id": "a9cda721a3e",
+        "title": "La prolongation des soldes d’hiver par le gouvernement divise les professionnels du commerce",
+        "link": "https://www.lemonde.fr/economie/article/2026/12/22/la-prolongation-des-soldes-d-hiver-par-le-gouvernement-divise-les-professionnels-du-commerce_6824530_3234.html",
+        "summary": "La mesure prise par le premier ministre, Sébastien Lecornu, lundi, vise à soutenir les commerçants pénalisés ces dernières semaines par les dégradations et les fermetures temporaires en marge des mobilisations sociales.",
+        "image": "https://img.lemde.fr/2026/12/22/500/0/6000/3000/644/322/60/0/adfb71c_upload-1-4racwtv0tior-afp-20240110-34ea7cp-v1-highres-franceeconomysales.jpg",
+        "publishedAt": "2026-12-22T15:42:30.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
       }
     ],
     "monde": [
       {
-        "id": "ab8eb646b3c",
-        "title": "Besuch in Mar-a-Lago: Israels neuer Premier Eisenkot trifft Trump",
-        "link": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html",
-        "summary": "Israels neuer Premier Eisenkot trifft US-Präsident Trump zu einem ersten persönlichen Gespräch. Nach turbulenten Jahren in den US-israelischen Beziehungen steht eine Neujustierung an. Eisenkot selbst dämpfte die Erwartungen. Von Julio Segador.",
-        "image": "https://images.tagesschau.de/image/c82fcaa2-58cf-4590-baab-bd1771fa421c/AAABop2ThT0/AAABnSSvrFg/16x9-big/gadi-eisenkot-124.jpg?width=1920",
-        "publishedAt": "2026-12-22T11:47:00.000Z",
-        "source": "Tagesschau",
-        "lang": "de",
-        "country": "DE",
-        "lean": 0
-      },
-      {
-        "id": "a782e93e9d4",
-        "title": "Mohammed Hassan jailed for eight years after sexually assaulting Joanne Young – latest updates",
-        "link": "https://www.theguardian.com/uk-news/live/2026/dec/22/joanne-young-philip-young-sentencing-drug-rape-wife-latest-news-updates",
-        "summary": "The judge says he considers this an ‘exceptional case which requires a sentence above the top of the sentencing range’ Before passing his sentence, Mr Justice Saini mentioned the difficulties faced by police and the courts in tracking down the internet history central to a case of this nature. “I co",
-        "image": "https://i.guim.co.uk/img/media/d9d34391109c42056ae91f71bde29b93894ac3e9/0_282_1100_880/master/1100.jpg?width=140&quality=85&auto=format&fit=max&s=5457f862a0189c448c15583c8d8be55f",
-        "publishedAt": "2026-12-22T11:43:16.000Z",
+        "id": "ae61c792cf3",
+        "title": "New Israeli PM arrives in Florida for first meeting with Trump to discuss Iran and Gaza – live",
+        "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+        "summary": "In Eisenkot’s first appearance on the world stage, he carries Israel’s battered reputation and strained ties with Washington into this first meeting with the US president Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting in",
+        "image": "https://i.guim.co.uk/img/media/0aa0bf03ec75ab6c1ec07bfb8b1a9a17717b8534/171_0_1705_1365/master/1705.jpg?width=140&quality=85&auto=format&fit=max&s=a57bf1e7f191c96d921c0da9b96cb3ed",
+        "publishedAt": "2026-12-22T16:56:59.000Z",
         "source": "The Guardian",
         "lang": "en",
         "country": "GB",
         "lean": -1.5
       },
       {
-        "id": "a1ee2b4c97a",
-        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-        "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-        "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9283/live/4fd835b0-fdba-11f1-b2a6-1bb9d5928d38.jpg",
-        "publishedAt": "2026-12-22T11:42:30.000Z",
+        "id": "a971764b4e0",
+        "title": "Democrats vow to block sale of American Red Cross HQ to Trump library foundation",
+        "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+        "summary": "The price is reportedly a quarter of the property's value - but a US government agency says \"all applicable laws\" were followed.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31c1/live/54116960-fdf8-11f1-aeca-836e7cd560a6.jpg",
+        "publishedAt": "2026-12-22T16:56:57.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
         "lean": 0
+      },
+      {
+        "id": "a9d7fc467ab",
+        "title": "Syrische Mutter mit Kind hängt am Flughafen München fest",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-nach-syrien-mutter-und-tochter-am-flughafen-muenchen-100.html",
+        "summary": "Zum ersten Mal seit dem Sturz des Assad-Regimes sollen eine Frau und ein Kind nach Syrien abgeschoben werden. Bislang wurden lediglich Männer in das Land abgeschoben, die \"strafrechtlich in Erscheinung getreten\" waren.",
+        "image": "https://images.tagesschau.de/image/a278ab6a-963f-4225-8fe6-0083ba35dbcf/AAABop6MJTE/AAABnSSvrFg/16x9-big/polizei-flughafen-102.jpg?width=1920",
+        "publishedAt": "2026-12-22T16:44:09.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a15de227fba",
+        "title": "Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?",
+        "link": "https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-world-4025-rdf",
+        "summary": "Power moves on the Horn of Africa threaten to rattle the entire region. The lay of the land looks much like a complex game of chess, with the Sudan war seemingly drawing its neighbor Ethiopia into a wider conflict.",
+        "image": null,
+        "publishedAt": "2026-12-22T16:42:00.000Z",
+        "source": "Deutsche Welle",
+        "lang": "en",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a80cd6461c4",
+        "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+        "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+        "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/712f/live/882bfd80-fe27-11f1-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-22T15:18:27.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a166933ea4f",
+        "title": "Packed in cages, cowering and soiled – the ducks and geese force-fed and fattened for foie gras",
+        "link": "https://www.theguardian.com/environment/2026/dec/22/ducks-geese-force-fed-foie-gras-cages-cowering-soiled",
+        "summary": "For many, the delicacy is the star of the table at Christmas and new year but the brutal feeding process used to enlarge the birds’ liver is hard to stomach At first sight, it looks idyllic. Crowds of curious grey geese with skirts of white feathers come to the fence. During the day they roam outsid",
+        "image": "https://i.guim.co.uk/img/media/1deb7115583e8cfc010b57ae53faf4ff2ffd9776/433_0_3713_2971/master/3713.jpg?width=140&quality=85&auto=format&fit=max&s=279cf442b0a4bd19581c17eb2795b6a6",
+        "publishedAt": "2026-12-22T13:00:05.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
       },
       {
         "id": "a8a82d65c93",
@@ -977,30 +1202,6 @@
         "lean": 0.5
       },
       {
-        "id": "a75d29b637a",
-        "title": "All of a flutter: the new Swan Lake leaping from Bordeaux to Yorkshire – in pictures",
-        "link": "https://www.theguardian.com/stage/gallery/2026/dec/22/rachel-beaujean-swan-lake-opera-bordeaux-northern-ballet-in-pictures",
-        "summary": "Dutch choreographer Rachel Beaujean’s ballet, using Tchaikovsky’s famed music, brings together the National Opera of Bordeaux (pictured) and Leeds-based Northern Ballet, who will perform and tour the work in 2027. Take a look at its journey from sequin-sewing to centre-stage Continue reading...",
-        "image": "https://i.guim.co.uk/img/media/edd76a777fa0be618cb005642a63b31fc070cbe0/1021_0_6688_5351/master/6688.jpg?width=140&quality=85&auto=format&fit=max&s=7123ad288d04131a2c2dfcc557627cf3",
-        "publishedAt": "2026-12-22T08:00:00.000Z",
-        "source": "The Guardian",
-        "lang": "en",
-        "country": "GB",
-        "lean": -1.5
-      },
-      {
-        "id": "aa3fe04110f",
-        "title": "Young leaders sought for UK-France scheme",
-        "link": "https://www.bbc.co.uk/news/articles/c9p881g1n1z2o?at_medium=RSS&at_campaign=rss",
-        "summary": "Jersey professionals under 40 can apply for a leadership programme linking the UK and France.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cd44/live/ac4c4260-5e32-11f0-82bc-dd28581cdb62.jpg",
-        "publishedAt": "2026-12-22T06:57:19.000Z",
-        "source": "BBC News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0
-      },
-      {
         "id": "a9fe2f3cff4",
         "title": "Ten-man Villa beat Chelsea on night of VAR chaos",
         "link": "https://www.telegraph.co.uk/football/2026/12/21/chelsea-vs-aston-villa-live-score-updates-premier-league/",
@@ -1011,18 +1212,6 @@
         "lang": "en",
         "country": "GB",
         "lean": 1.5
-      },
-      {
-        "id": "ad49f9d1913",
-        "title": "Why Asia continues to struggle with deadly mining accidents",
-        "link": "https://www.dw.com/en/why-asia-continues-to-struggle-with-deadly-mining-accidents/a-80270270?maca=en-rss-en-world-4025-rdf",
-        "summary": "From India and Pakistan to Indonesia, being a miner often means putting your life on the line. DW looks into safety and oversight issues contributing to the human cost of resource extraction.",
-        "image": null,
-        "publishedAt": "2026-12-21T13:44:00.000Z",
-        "source": "Deutsche Welle",
-        "lang": "en",
-        "country": "DE",
-        "lean": 0
       }
     ]
   },
@@ -1115,7 +1304,7 @@
       "name": "The Guardian (GB)",
       "url": "https://www.theguardian.com/world/france/rss",
       "ok": true,
-      "count": 3
+      "count": 5
     },
     {
       "name": "The Telegraph (GB)",
@@ -1127,13 +1316,13 @@
       "name": "Sky News (GB)",
       "url": "https://feeds.skynews.com/feeds/rss/world.xml",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "Deutsche Welle (DE)",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "ok": true,
-      "count": 2
+      "count": 6
     },
     {
       "name": "Tagesschau (DE)",
@@ -1151,7 +1340,7 @@
       "name": "NPR (US)",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 3
+      "count": 8
     },
     {
       "name": "The New York Times (US)",
