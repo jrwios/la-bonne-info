@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-23",
-  "generatedAt": "2026-12-23T17:00:07.812Z",
-  "status": "partielle",
+  "generatedAt": "2026-12-23T21:03:23.548Z",
+  "status": "complète",
   "stories": {
     "france": [
       {
@@ -1078,213 +1078,943 @@
     ],
     "monde": [
       {
-        "id": "s86bfbb70fd",
+        "id": "s75ec242b05",
         "topic": "international",
-        "title": "Vives tensions diplomatiques et manœuvres militaires entre Washington et Cuba",
-        "context": "Les relations entre Washington et La Havane connaissent un regain de tension après la perte d'influence des alliés régionaux du gouvernement cubain et le renforcement du dispositif militaire américain.",
-        "summary": "Les États-Unis ont intensifié leur pression diplomatique et militaire sur Cuba en effectuant des exercices d'entraînement de grande ampleur à la base de Guantanamo. Des responsables américains ont prévenu que toutes les options restaient sur la table concernant l'île, évoquant la présence présumée de centres de renseignement russes et chinois. Parallèlement, des spéculations grandissent dans la presse quant à d'éventuelles frappes ciblées contre Cuba ou des opérations contre les réseaux de transport maritime dans la région.",
-        "plain": "EN CLAIR : L'armée américaine a lancé des manœuvres autour de la base de Guantanamo pour accentuer la pression sur le gouvernement cubain. Washington évoque des risques sécuritaires liés à la présence d'installations étrangères sur l'île.",
+        "title": "Guerre en Ukraine : frappes massives à l'approche du cessez-le-feu",
+        "context": "La Russie, l'Ukraine et les États-Unis avaient négocié une trêve temporaire de 48 heures pour les fêtes de fin d'année. Le premier arrêt des combats devait entrer en vigueur le mercredi 24 décembre en fin de soirée.",
+        "summary": "Des attaques russes de grande ampleur ont visé plusieurs villes ukrainiennes, dont la capitale Kiev, quelques heures avant le début théorique de la trêve. Ces bombardements de missiles et de drones ont causé la mort d'au moins 14 à 19 personnes et provoqué d'importantes coupures d'électricité, touchant notamment les bureaux de la Croix-Rouge. L'armée russe a particulièrement ciblé les ponts et les infrastructures logistiques. En parallèle, l'entreprise SpaceX a confirmé avoir restreint la vitesse de son réseau Starlink en Ukraine afin d'empêcher son utilisation non autorisée sur des drones militaires.",
+        "plain": "EN CLAIR : Alors qu'un arrêt des combats était prévu pour Noël, l'armée russe a intensifié ses bombardements sur les villes ukrainiennes. Ces attaques ont fait de nombreuses victimes civiles et endommagé des infrastructures essentielles, illustrant la fragilité de la trêve.",
         "chart": null,
         "stakes": [
-          "Évolution de l'équilibre géopolitique dans la zone Caraïbe",
-          "Risque d'escalade militaire directe entre Washington et La Havane",
-          "Influence des puissances rivales russe et chinoise en Amérique latine"
+          "Respect et viabilité des trêves temporaires conclues pour les fêtes",
+          "Sécurité des populations civiles et des infrastructures humanitaires",
+          "Régulation de l'usage militaire des technologies privées de télécommunication"
         ],
         "sources": [
           {
+            "name": "Le Monde (International)",
+            "title": "EN DIRECT, guerre en Ukraine : le premier cessez-le-feu devrait commencer mercredi à 23 heures",
+            "link": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html",
+            "publishedAt": "2026-12-23T19:50:26.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
             "name": "La Croix",
-            "title": "Avec leurs manœuvres militaires, les États-Unis accentuent la pression sur Cuba",
-            "link": "https://www.la-croix.com/international/avec-leurs-manouvres-militaires-les-etats-unis-accentuent-la-pression-sur-cuba-20261223",
-            "publishedAt": "2026-12-23T16:40:26.000Z",
+            "title": "Guerre en Ukraine : frappes russes sur Kiev… Le bilan du mercredi 23 décembre",
+            "link": "https://www.la-croix.com/international/ukraine-russie-jour-1764-point-conflit-ukrainien-poutine-aujourdhui-20261223",
+            "publishedAt": "2026-12-23T19:08:51.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "L'Express",
-            "title": "Cuba : Washington fait monter la pression et prépare le terrain à d’éventuelles frappes",
-            "link": "https://www.lexpress.fr/monde/amerique/cuba-washington-fait-monter-la-pression-et-prepare-le-terrain-a-deventuelles-frappes-5Y4IF537BVHMPCLD4FMBIZ5X5M/",
-            "publishedAt": "2026-12-23T14:11:31.000Z",
-            "lang": "fr",
-            "country": "FR"
+            "name": "BBC News",
+            "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+            "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-23T18:43:15.000Z",
+            "lang": "en",
+            "country": "GB"
           },
           {
-            "name": "Fox News",
-            "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
-            "link": "https://www.foxnews.com/world/waltz-fires-parting-shots-un-warns-cubas-communist-rulers-ahead-white-house-move",
-            "publishedAt": "2026-12-23T11:27:48.000Z",
+            "name": "The New York Times",
+            "title": "Russia Attacks Ukraine Ahead of Christmas Truce",
+            "link": "https://www.nytimes.com/2026/12/23/world/europe/ukraine-kyiv-zaporizhzhia-russia-ceasefire.html",
+            "publishedAt": "2026-12-23T18:59:06.000Z",
             "lang": "en",
             "country": "US"
           },
           {
             "name": "Fox News",
-            "title": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
-            "link": "https://www.foxnews.com/world/us-marines-launch-guantanamo-bay-drills-crush-hemispheric-threats-cuba-tension",
-            "publishedAt": "2026-12-23T01:30:12.000Z",
+            "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
+            "link": "https://www.foxnews.com/world/russian-missiles-kill-civilians-ukraine-hours-before-holiday-ceasefire",
+            "publishedAt": "2026-12-23T15:19:55.000Z",
             "lang": "en",
             "country": "US"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Russia strikes Kyiv offices of International Committee of the Red Cross, Ukrainian minister says",
+            "link": "https://www.straitstimes.com/world/europe/russia-strikes-kyiv-offices-of-international-committee-of-the-red-cross-ukrainian-minister-says",
+            "publishedAt": "2026-12-23T19:09:12.000Z",
+            "lang": "en",
+            "country": "SG"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "Russian attacks kill at least 19 in Ukraine, hours before Christmas ceasefire",
+            "link": "https://www.scmp.com/news/world/russia-central-asia/article/3379174/russian-attacks-kill-least-19-ukraine-hours-christmas-ceasefire",
+            "publishedAt": "2026-12-23T16:34:26.000Z",
+            "lang": "en",
+            "country": "HK"
+          },
+          {
+            "name": "El País",
+            "title": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
+            "link": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html",
+            "publishedAt": "2026-12-23T18:00:18.000Z",
+            "lang": "es",
+            "country": "ES"
           }
         ],
         "image": {
-          "url": "https://i.la-croix.com/x/2026/12/23/2621203-un-membre-de-l-opposition-cubaine-en-exil-a-doral-.jpg",
-          "credit": "La Croix",
-          "link": "https://www.la-croix.com/international/avec-leurs-manouvres-militaires-les-etats-unis-accentuent-la-pression-sur-cuba-20261223"
+          "url": "https://img.lemde.fr/2026/12/23/482/0/5787/2893/644/322/60/0/82ba4a2_ftp-1-fomxjnbeuww8-afp-e3bp96w.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "War in Ukraine: massive strikes as ceasefire approaches",
+            "context": "Russia, Ukraine, and the United States had negotiated a temporary 48-hour truce for the year-end holidays. The initial cessation of hostilities was scheduled to take effect late in the evening on Wednesday, December 24.",
+            "summary": "Large-scale Russian attacks targeted several Ukrainian cities, including the capital Kyiv, just hours before the theoretical start of the truce. These missile and drone bombardments caused the deaths of at least 14 to 19 people and triggered major power outages, particularly affecting Red Cross offices. The Russian military specifically targeted bridges and logistical infrastructure. Concurrently, SpaceX confirmed it had restricted the speed of its Starlink network in Ukraine to prevent its unauthorized use on military drones.",
+            "plain": "IN SHORT: While a halt to the fighting was planned for Christmas, the Russian army intensified its bombardments on Ukrainian cities. These attacks caused numerous civilian casualties and damaged essential infrastructure, illustrating the fragility of the truce.",
+            "stakes": [
+              "Respect and viability of temporary truces concluded for the holidays",
+              "Safety of civilian populations and humanitarian infrastructure",
+              "Regulation of the military use of private telecommunication technologies"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Guerra en Ucrania: ataques masivos ante la proximidad del alto el fuego",
+            "context": "Rusia, Ucrania y Estados Unidos habían negociado una tregua temporal de 48 horas para las fiestas de fin de año. El primer cese de hostilidades debía entrar en vigor el miércoles 24 de diciembre por la noche.",
+            "summary": "Ataques rusos a gran escala tuvieron como objetivo varias ciudades ucranianas, incluida la capital Kiev, pocas horas antes del inicio teórico de la tregua. Estos bombardeos con misiles y drones causaron la muerte de al menos entre 14 y 19 personas y provocaron importantes cortes de electricidad, afectando en particular a las oficinas de la Cruz Roja. El ejército ruso apuntó especialmente contra puentes e infraestructuras logísticas. Paralelamente, la empresa SpaceX confirmó que había restringido la velocidad de su red Starlink en Ucrania para impedir su uso no autorizado en drones militares.",
+            "plain": "EN CLASE: Mientras se había previsto un cese de los combates por Navidad, el ejército ruso intensificó sus bombardeos sobre las ciudades ucranianas. Estos ataques dejaron numerosas víctimas civiles y dañaron infraestructuras esenciales, lo que ilustra la fragilidad de la tregua.",
+            "stakes": [
+              "Respeto y viabilidad de las treguas temporales concluidas para las festividades",
+              "Seguridad de las poblaciones civiles y de las infraestructuras humanitarias",
+              "Regulación del uso militar de las tecnologías privadas de telecomunicación"
+            ],
+            "chart": null
+          }
         }
       },
       {
-        "id": "sf832080bea",
-        "topic": "sante",
-        "title": "Fin de l'épidémie d'Ebola au Kenya mais tensions persistantes en RDC",
-        "context": "L'épidémie d'Ebola constitue une menace sanitaire récurrente en Afrique centrale et de l'Est, nécessitant des protocoles stricts de suivi et de quarantaine pour éviter toute propagation à grande échelle.",
-        "summary": "Le ministère de la Santé du Kenya a officiellement déclaré la fin de l'épidémie d'Ebola dans le pays, après 42 jours consécutifs sans aucun nouveau cas répertorié. Le foyer initial avait touché neuf personnes et causé deux décès, tous en lien avec un premier patient venu de République démocratique du Congo. Toutefois, l'Organisation mondiale de la santé alerte sur la situation en RDC, où la reprise des combats armés entrave les équipes médicales et menace les efforts d'endiguement du virus.",
-        "plain": "EN CLAIR : Le Kenya est désormais débarrassé du virus Ebola après plusieurs semaines sans aucun malade décelé. En revanche, en République démocratique du Congo voisine, les affrontements armés gênent le travail des soignants contre la maladie.",
+        "id": "sa2e7b51567",
+        "topic": "culture",
+        "title": "Mort de Clint Eastwood, figure emblématique du cinéma américain",
+        "context": "Clint Eastwood s'était révélé au grand public dans des westerns italiens avant d'imposer son style à Hollywood. Sa carrière sur les écrans comme acteur et réalisateur s'étend sur plus de sept décennies.",
+        "summary": "Le comédien et réalisateur américain Clint Eastwood est décédé à l'âge de 96 ans de causes naturelles. Acteur célèbre pour ses rôles de personnages ambivalents et d'inspecteurs inflexibles, il s'était également imposé comme un cinéaste majeur, récompensé par plusieurs Oscars. Sa disparition a suscité de nombreux hommages au sein de l'industrie du cinéma et auprès du monde culturel international. Les observateurs retiennent une œuvre prolifique qui a questionné les grands mythes de la société américaine.",
+        "plain": "EN CLAIR : L'acteur et réalisateur américain Clint Eastwood est mort à l'âge de 96 ans. Géant du septième art, il laisse derrière lui une immense carrière qui a profondément marqué l'histoire du cinéma mondial.",
         "chart": null,
         "stakes": [
-          "Maintien de la surveillance épidémiologique aux frontières en Afrique de l'Est",
-          "Impact des conflits armés sur la réponse sanitaire d'urgence",
-          "Capacités de coordination des agences internationales de santé"
+          "Pérennité de l'héritage artistique d'un monument du cinéma",
+          "Impact culturel de son œuvre sur les représentations du héros américain",
+          "Évolution de l'industrie cinématographique hollywoodienne après la disparition de ses icônes"
         ],
         "sources": [
           {
+            "name": "Le Figaro",
+            "title": "Rejeté à Hollywood avant d’en devenir une icône : Clint Eastwood, des westerns spaghettis aux grands classiques américains",
+            "link": "https://www.lefigaro.fr/cinema/rejete-a-hollywood-avant-d-en-devenir-une-icone-clint-eastwood-des-westerns-spaghettis-aux-grands-classiques-americains-20261223",
+            "publishedAt": "2026-12-23T20:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "EN DIRECT – Mort de Clint Eastwood : «Il occupait une place tout à fait unique dans l’histoire du cinéma», salue Martin Scorsese",
+            "link": "https://www.liberation.fr/culture/cinema/en-direct-mort-de-clint-eastwood-un-geant-dhollywood-sen-est-alle-20261223_K5K53S3XBZEZVEZGH7GX55KPPQ/",
+            "publishedAt": "2026-12-23T19:57:56.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Clint Eastwood, mort d’un géant prolifique et complexe",
+            "link": "https://www.humanite.fr/culture-et-savoir/cinema/clint-eastwood-mort-dun-geant-prolifique-et-complexe",
+            "publishedAt": "2026-12-23T18:18:41.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Clint Eastwood, un siècle de légende américaine",
+            "link": "https://www.lejdd.fr/culture/clint-eastwood-un-siecle-de-legende-americaine-192084",
+            "publishedAt": "2026-12-23T10:55:30.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
             "name": "BBC News",
-            "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-            "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-23T11:09:01.000Z",
+            "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+            "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-23T16:02:19.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
             "name": "Deutsche Welle",
-            "title": "DR Congo: Fighting threatens efforts to contain Ebola",
-            "link": "https://www.dw.com/en/dr-congo-fighting-threatens-efforts-to-contain-ebola/a-80287510?maca=en-rss-en-world-4025-rdf",
-            "publishedAt": "2026-12-23T13:41:00.000Z",
+            "title": "Clint Eastwood, Hollywood star and director, dies at 96",
+            "link": "https://www.dw.com/en/clint-eastwood-hollywood-star-and-director-dies-at-96/a-80283173?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-23T07:57:00.000Z",
             "lang": "en",
             "country": "DE"
           },
           {
+            "name": "Deutsche Welle",
+            "title": "Clint Eastwood, Oscar-winning director and actor, dies at 96",
+            "link": "https://www.dw.com/en/clint-eastwood-oscar-winning-director-and-actor-dies-at-96/a-80283027?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-23T04:01:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "ANSA",
+            "title": "Addio a Clint Eastwood. Hollywood listata a lutto, da Schwarzy a Spielberg",
+            "link": "https://www.ansa.it/sito/notizie/cultura/2026/12/23/laddio-a-clint-eastwood-hollywood-listata-a-lutto-da-schwarzy-a-spielberg_15499491-d14a-467a-b72f-b7974d055f8d.html",
+            "publishedAt": "2026-12-23T19:45:24.000Z",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/23/80e17a882eb71b0ff75381215a93d5ba3ea7a917e64bb480092ef924026c8af7.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/cinema/rejete-a-hollywood-avant-d-en-devenir-une-icone-clint-eastwood-des-westerns-spaghettis-aux-grands-classiques-americains-20261223"
+        },
+        "i18n": {
+          "en": {
+            "title": "Death of Clint Eastwood, iconic figure of American cinema",
+            "context": "Clint Eastwood rose to prominence in spaghetti westerns before establishing his style in Hollywood. His screen career as both an actor and director spans more than seven decades.",
+            "summary": "American actor and director Clint Eastwood has passed away at the age of 96 from natural causes. Renowned for his roles as ambivalent characters and inflexible inspectors, he also established himself as a major filmmaker, winning multiple Oscars. His passing has elicited numerous tributes within the film industry and the international cultural world. Observers remember a prolific body of work that questioned the grand myths of American society.",
+            "plain": "IN SHORT: American actor and director Clint Eastwood has died at the age of 96. A giant of the seventh art, he leaves behind an immense career that has profoundly marked the history of world cinema.",
+            "stakes": [
+              "Durability of the artistic legacy of a cinema monument",
+              "Cultural impact of his work on the representations of the American hero",
+              "Evolution of the Hollywood film industry after the passing of its icons"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Muere Clint Eastwood, figura emblemática del cine estadounidense",
+            "context": "Clint Eastwood se dio a conocer al gran público en los spaghetti westerns antes de imponer su estilo en Hollywood. Su carrera en las pantallas como actor y director abarca más de siete décadas.",
+            "summary": "El actor y director estadounidense Clint Eastwood falleció a la edad de 96 años por causas naturales. Famoso por sus papeles de personajes ambivalentes e inspectores inflexibles, también se consagró como un cineasta de gran importancia, galardonado con varios premios Óscar. Su desaparición ha suscitado numerosos homenajes en el seno de la industria cinematográfica y del mundo cultural internacional. Los observadores destacan una obra prolífica que cuestionó los grandes mitos de la sociedad estadounidense.",
+            "plain": "EN CLARO: El actor y director estadounidense Clint Eastwood ha muerto a la edad de 96 años. Gigante del séptimo arte, deja atrás una inmensa carrera que ha marcado profundamente la historia del cine mundial.",
+            "stakes": [
+              "Perpetuidad del legado artístico de un monumento del cine",
+              "Impacto cultural de su obra en las representaciones del héroe estadounidense",
+              "Evolución de la industria cinematográfica de Hollywood tras la desaparición de sus iconos"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s2751d19d40",
+        "topic": "international",
+        "title": "Rencontre diplomatique entre Donald Trump et le Premier ministre israélien",
+        "context": "Le nouveau Premier ministre israélien Gadi Eisenkot s'est rendu aux États-Unis pour échanger avec le président Donald Trump. Cette première entrevue officielle visait à ajuster les positions des deux pays alliés au Moyen-Orient.",
+        "summary": "À l'issue de leurs discussions en Floride, le président américain Donald Trump a affirmé qu'aucun plan d'action militaire immédiat n'était envisagé contre l'Iran. De son côté, Gadi Eisenkot a défendu une stratégie axée sur les leviers économiques et commerciaux plutôt que sur des frappes armées directes. Les échanges ont également abordé la situation sécuritaire au Liban, en Syrie et dans la bande de Gaza. Les deux dirigeants ont affiché leur volonté d'ouvrir une nouvelle étape dans les relations diplomatiques entre Washington et Tel-Aviv.",
+        "plain": "EN CLAIR : Le nouveau chef du gouvernement israélien a rencontré le président américain pour définir leur stratégie commune au Moyen-Orient. Ils ont convenu qu'une intervention militaire immédiate contre l'Iran n'était pas la priorité.",
+        "chart": null,
+        "stakes": [
+          "Évolution de la stratégie commune américano-israélienne face à l'Iran",
+          "Recherche d'accords de stabilisation ou de cessez-le-feu à Gaza et au Liban",
+          "Réalignement de la diplomatie israélienne après le changement de gouvernement"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+            "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-23T15:26:37.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "NPR",
+            "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+            "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+            "publishedAt": "2026-12-23T06:11:14.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Eisenkot Strikes a New Tone to Reset Israel’s Relationship With the U.S.",
+            "link": "https://www.nytimes.com/2026/12/23/world/middleeast/eisenkot-israel-trump-mar-a-lago.html",
+            "publishedAt": "2026-12-23T19:17:55.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Trump says no ‘immediate’ Iran plan after meeting new Israeli premier",
+            "link": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+            "publishedAt": "2026-12-23T00:45:53.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Eisenkot advisor reveals new strategy to counter Iran beyond military strikes",
+            "link": "https://www.foxnews.com/world/eisenkot-advisor-reveals-new-strategy-counter-iran-beyond-military-strikes",
+            "publishedAt": "2026-12-23T19:18:36.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Trump says 'no immediate plan' on Iran after Eisenkot talks, leaders touch on Israel unrest",
+            "link": "https://www.foxnews.com/world/trump-signals-strong-start-eisenkot-meeting-think-were-going-do-very-well",
+            "publishedAt": "2026-12-22T22:33:21.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "ANSA",
+            "title": "Reset Trump-Eisenkot, 'nessun attacco immediato all'Iran'",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/reset-trump-eisenkot-nessun-attacco-immediato-alliran_94a8a15d-3316-4f35-8283-63dbdd27cb80.html",
+            "publishedAt": "2026-12-23T20:18:38.000Z",
+            "lang": "it",
+            "country": "IT"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Ce qu’il faut retenir de la première rencontre entre Donald Trump et Gadi Eisenkot, le nouveau premier ministre israélien",
+            "link": "https://www.lemonde.fr/international/video/2026/12/23/ce-qu-il-faut-retenir-de-la-premiere-rencontre-entre-donald-trump-et-gadi-eisenkot-le-nouveau-premier-ministre-israelien_6824915_3210.html",
+            "publishedAt": "2026-12-23T18:26:21.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Diplomatic meeting between Donald Trump and the Israeli Prime Minister",
+            "context": "The new Israeli Prime Minister Gadi Eisenkot traveled to the United States to meet with President Donald Trump. This first official meeting aimed to align the positions of the two allied countries in the Middle East.",
+            "summary": "Following their discussions in Florida, US President Donald Trump stated that no immediate military action plan was being considered against Iran. Meanwhile, Gadi Eisenkot defended a strategy focused on economic and commercial levers rather than direct armed strikes. The talks also addressed the security situation in Lebanon, Syria, and the Gaza Strip. Both leaders expressed their desire to open a new phase in diplomatic relations between Washington and Tel Aviv.",
+            "plain": "IN SHORT: The new head of the Israeli government met with the US president to define their shared strategy in the Middle East. They agreed that an immediate military intervention against Iran was not the priority.",
+            "stakes": [
+              "Evolution of the shared US-Israeli strategy regarding Iran",
+              "Search for stabilization or ceasefire agreements in Gaza and Lebanon",
+              "Realignment of Israeli diplomacy following the change in government"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Encuentro diplomático entre Donald Trump y el Primer Ministro israelí",
+            "context": "El nuevo Primer Ministro israelí, Gadi Eisenkot, viajó a Estados Unidos para reunirse con el presidente Donald Trump. Esta primera entrevista oficial tenía como objetivo ajustar las posturas de los dos países aliados en Oriente Medio.",
+            "summary": "Al término de sus conversaciones en Florida, el presidente estadounidense Donald Trump afirmó que no se contemplaba ningún plan de acción militar inmediato contra Irán. Por su parte, Gadi Eisenkot defendió una estrategia centrada en las palancas económicas y comerciales en lugar de en ataques armados directos. Los intercambios también abordaron la situación de seguridad en el Líbano, Siria y la Franja de Gaza. Ambos dirigentes manifestaron su voluntad de abrir una nueva etapa en las relaciones diplomáticas entre Washington y Tel Aviv.",
+            "plain": "EN CLARO: El nuevo jefe del gobierno israelí se reunió con el presidente estadounidense para definir su estrategia común en Oriente Medio. Acordaron que una intervención militar inmediata contra Irán no era la prioridad.",
+            "stakes": [
+              "Evolución de la estrategia común estadounidense-israelí frente a Irán",
+              "Búsqueda de acuerdos de estabilización o alto el fuego en Gaza y el Líbano",
+              "Re alineación de la diplomacia israelí tras el cambio de gobierno"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "saa7920afb4",
+        "topic": "international",
+        "title": "Désignation d'une secrétaire générale par intérim à l'ONU",
+        "context": "L'Organisation des Nations unies (l'ONU), chargée de la paix et de la sécurité internationale, cherchait un successeur au secrétaire général António Guterres. Les négociations entre les principales puissances étaient bloquées au Conseil de sécurité.",
+        "summary": "Faute d'accord entre les membres permanents après onze scrutins infructueux, l'Assemblée générale de l'ONU a nommé Catherine Pollard au poste de secrétaire générale par intérim. La diplomate originaire du Guyana exercera cette fonction provisoire du 1er janvier au 28 février. Il s'agit de la première femme à diriger l'organisation mondiale, même si son mandat est strictement limité dans le temps. Cette nomination temporaire doit permettre aux États membres d'obtenir un consensus sur un mandat complet.",
+        "plain": "EN CLAIR : Bloqués par des désaccords politiques pour choisir le nouveau chef des Nations unies, les pays membres ont nommé une diplomate pour assurer l'intérim pendant deux mois. C'est la première fois qu'une femme prend la tête de l'ONU.",
+        "chart": null,
+        "stakes": [
+          "Continuité du fonctionnement des instances dirigeantes des Nations unies",
+          "Capacité des grandes puissances à s'entendre sur un successeur permanent",
+          "Représentativité des femmes au sein des plus hautes institutions internationales"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Catherine Pollard, Guyanienne quasi-inconnue, assurera la direction par intérim de l’ONU",
+            "link": "https://www.liberation.fr/international/qui-est-catherine-pollard-pressentie-pour-etre-la-premiere-femme-a-la-tete-de-lonu-pour-un-cdd-de-courte-duree-20261221_NSZW2766FVF6LHCP26XFQWV4PU/",
+            "publishedAt": "2026-12-23T20:39:50.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Une administratrice « astucieuse » : qui est Catherine Pollard, la Guyanienne qui devient secrétaire générale par intérim de l’Onu ?",
+            "link": "https://www.ouest-france.fr/monde/organismes-internationaux/onu/une-administratrice-astucieuse-qui-est-catherine-pollard-la-guyanienne-qui-devient-secretaire-generale-par-interim-de-lonu-f7054538-fd44-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-23T20:50:44.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "ONU : le Royaume-Uni refuse toujours que Lana Nusseibeh devienne secrétaire générale",
+            "link": "https://www.la-croix.com/international/onu-le-royaume-uni-refuse-toujours-que-lana-nusseibeh-devienne-secretaire-generale-20261223",
+            "publishedAt": "2026-12-23T17:34:10.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "UN appoints senior insider for temporary caretaker after deadlock",
+            "link": "https://www.straitstimes.com/world/middle-east/un-appoints-senior-insider-for-temporary-caretaker-after-deadlock",
+            "publishedAt": "2026-12-23T20:36:35.000Z",
+            "lang": "en",
+            "country": "SG"
+          },
+          {
+            "name": "El País",
+            "title": "La Asamblea General de la ONU aprueba el nombramiento de Catherine Pollard como secretaria general interina",
+            "link": "https://elpais.com/us/2026-12-23/la-asamblea-general-de-la-onu-aprueba-el-nombramiento-de-catherine-pollard-como-secretaria-general-interina.html",
+            "publishedAt": "2026-12-23T20:16:02.000Z",
+            "lang": "es",
+            "country": "ES"
+          },
+          {
+            "name": "RFI",
+            "title": "La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
+            "link": "https://www.rfi.fr/fr/monde/20261223-onu-la-diplomate-guyanienne-catherine-pollard-nomm%C3%A9e-secr%C3%A9taire-g%C3%A9n%C3%A9rale-par-int%C3%A9rim",
+            "publishedAt": "2026-12-23T20:38:25.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYzgxNzg1Yjg5MjNkMzEwNTk4MzM5ZTY5MTRjOGI2ZmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=702a85b58aaaf9e0f376fcde71cbc7ce92bab23138eb84a86c54b11ef9d6724d",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/monde/organismes-internationaux/onu/une-administratrice-astucieuse-qui-est-catherine-pollard-la-guyanienne-qui-devient-secretaire-generale-par-interim-de-lonu-f7054538-fd44-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        "i18n": {
+          "en": {
+            "title": "Appointment of an interim Secretary-General at the UN",
+            "context": "The United Nations (UN), responsible for international peace and security, was seeking a successor to Secretary-General António Guterres. Negotiations among the major powers were deadlocked in the Security Council.",
+            "summary": "In the absence of an agreement among the permanent members after eleven inconclusive ballots, the UN General Assembly appointed Catherine Pollard as interim Secretary-General. The diplomat from Guyana will hold this provisional position from January 1 to February 28. She is the first woman to head the global organization, even though her mandate is strictly limited in time. This temporary appointment is intended to allow member states to reach a consensus on a full term.",
+            "plain": "IN SHORT: Blocked by political disagreements in choosing the new head of the United Nations, member countries appointed a diplomat to serve on an interim basis for two months. This is the first time a woman has taken charge of the UN.",
+            "stakes": [
+              "Continuity in the functioning of the governing bodies of the United Nations",
+              "Ability of major powers to agree on a permanent successor",
+              "Representation of women within the highest international institutions"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Designación de una secretaria general interina en la ONU",
+            "context": "La Organización de las Naciones Unidas (la ONU), encargada de la paz y la seguridad internacional, buscaba un sucesor para el secretario general António Guterres. Las negociaciones entre las principales potencias estaban bloqueadas en el Consejo de Seguridad.",
+            "summary": "A falta de un acuerdo entre los miembros permanentes tras once votaciones infructuosas, la Asamblea General de la ONU nombró a Catherine Pollard para el puesto de secretaria general interina. La diplomática originaria de Guyana ejercerá esta función provisional del 1 de enero al 28 de febrero. Se trata de la primera mujer en dirigir la organización mundial, aunque su mandato esté estrictamente limitado en el tiempo. Este nombramiento temporal debe permitir a los Estados miembros alcanzar un consenso sobre un mandato completo.",
+            "plain": "EN CLARO: Bloqueados por desacuerdos políticos para elegir al nuevo jefe de las Naciones Unidas, los países miembros nombraron a una diplomática para asegurar el interinato durante dos meses. Es la primera vez que una mujer asume la dirección de la ONU.",
+            "stakes": [
+              "Continuidad en el funcionamiento de los órganos de dirección de las Naciones Unidas",
+              "Capacidad de las grandes potencias para ponerse de acuerdo sobre un sucesor permanente",
+              "Representatividad de las mujeres en el seno de las más altas instituciones internacionales"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s035fafeb05",
+        "topic": "international",
+        "title": "Contestation et blocages de partisans du Hezbollah au Liban",
+        "context": "Au Liban, les autorités tentent de mener à bien le désarmement des milices non étatiques, ce à quoi s'oppose fermement le mouvement chiite armé Hezbollah.",
+        "summary": "De violentes manifestations organisées par des sympathisants du Hezbollah ont paralysé plusieurs secteurs de Beyrouth et bloqué les voies d'accès à l'aéroport international. En marge de ces rassemblements, des dégradations ont été constatées, notamment l'incendie du sapin de Noël situé sur la place des Martyrs. Le gouvernement libanais cherche à appliquer la mesure de désarmement tout en évitant le déclenchement de nouveaux affrontements communautaires. Les forces de sécurité restent déployées pour éviter un basculement de la situation.",
+        "plain": "EN CLAIR : Des partisans du mouvement armé Hezbollah ont bloqué les rues de la capitale libanaise pour rejeter le projet de désarmement de leur groupe. Ces manifestations accroissent les tensions politiques dans le pays.",
+        "chart": null,
+        "stakes": [
+          "Maintien de la stabilité interne et de la paix civile au Liban",
+          "Capacité de l'État libanais à imposer le désarmement des groupes armés",
+          "Protection de la diversité religieuse et prévention des violences intercommunautaires"
+        ],
+        "sources": [
+          {
+            "name": "La Croix",
+            "title": "Guerre au Moyen-Orient : le Hezbollah intensifie ses blocages… Ce qu’il faut retenir du mercredi 23 décembre",
+            "link": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-298-moyen-orient-bilan-resume-aujourdhui-20261223",
+            "publishedAt": "2026-12-23T18:49:43.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "Liban : derrière le sapin incendié de Beyrourh, l’érosion d’une présence chrétienne",
+            "link": "https://www.valeursactuelles.com/monde/liban-derriere-le-sapin-incendie-de-beyrourh-lerosion-dune-presence-chretienne",
+            "publishedAt": "2026-12-23T18:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+            "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-23T16:56:28.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Protests Bring Beirut to Near Standstill as Hezbollah Supporters Escalate Government Standoff",
+            "link": "https://www.nytimes.com/2026/12/23/world/middleeast/lebanon-beirut-protests-hezbollah.html",
+            "publishedAt": "2026-12-23T20:25:24.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Beirut’s Christmas tree goes up in flames during protests",
+            "link": "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
+            "publishedAt": "2026-12-23T16:45:00.000Z",
+            "lang": "en",
+            "country": "US"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/23/2620929-des-enfants-palestiniens-deplaces-parmi-les-decomb.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-298-moyen-orient-bilan-resume-aujourdhui-20261223"
+        },
+        "i18n": {
+          "en": {
+            "title": "Protests and blockades by Hezbollah partisans in Lebanon",
+            "context": "In Lebanon, authorities are attempting to successfully disarm non-state militias, a move strongly opposed by the armed Shia movement Hezbollah.",
+            "summary": "Violent protests organized by Hezbollah sympathizers paralyzed several areas of Beirut and blocked access roads to the international airport. On the fringes of these gatherings, property damage was reported, notably the burning of the Christmas tree located in Martyrs' Square. The Lebanese government is seeking to enforce the disarmament measure while avoiding the outbreak of new community clashes. Security forces remain deployed to prevent the situation from tipping over.",
+            "plain": "IN SHORT: Supporters of the armed movement Hezbollah blocked the streets of the Lebanese capital to reject their group's disarmament project. These demonstrations are increasing political tensions in the country.",
+            "stakes": [
+              "Maintenance of internal stability and civil peace in Lebanon",
+              "Ability of the Lebanese state to impose the disarmament of armed groups",
+              "Protection of religious diversity and prevention of inter-community violence"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Protestas y bloqueos de partidarios de Hezbolá en el Líbano",
+            "context": "En el Líbano, las autoridades intentan llevar a cabo el desarme de las milicias no estatales, a lo que se opone firmemente el movimiento chií armado Hezbolá.",
+            "summary": "Violentas manifestaciones organizadas por simpatizantes de Hezbolá paralizaron varios sectores de Beirut y bloquearon las vías de acceso al aeropuerto internacional. Al margen de estas concentraciones, se constataron daños materiales, en particular la quema del árbol de Navidad situado en la plaza de los Mártires. El gobierno libanés busca aplicar la medida de desarme evitando al mismo tiempo el desencadenamiento de nuevos enfrentamientos comunitarios. Las fuerzas de seguridad permanecen desplegadas para evitar un vuelco de la situación.",
+            "plain": "EN CLARO: Partidarios del movimiento armado Hezbolá bloquearon las calles de la capital libanesa para rechazar el proyecto de desarme de su grupo. Estas manifestaciones aumentan las tensiones políticas en el país.",
+            "stakes": [
+              "Mantenimiento de la estabilidad interna y de la paz civil en el Líbano",
+              "Capacidad del Estado libanés para imponer el desarme de los grupos armados",
+              "Protección de la diversidad religiosa y prevención de la violencia intercomunitaria"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sf25da52846",
+        "topic": "environnement",
+        "title": "Inondations et glissements de terrain dévastateurs liés à El Niño",
+        "context": "Le phénomène météorologique El Niño provoque des perturbations climatiques majeures dans l'hémisphère sud, entraînant des pluies d'une intensité exceptionnelle.",
+        "summary": "Des précipitations torrentielles provoquent des catastrophes naturelles d'ampleur dans plusieurs pays d'Afrique et d'Amérique du Sud. Au Pérou, une nouvelle coulée de boue dans les Andes a provoqué la mort d'au moins 54 personnes et fait une soixante de disparus. En Tanzanie, des pluies diluviennes ont causé le décès d'au moins huit personnes et entraîné des évacuations massives. L'Argentine déplore également près de 10 000 personnes déplacées par les crues de rivières. Dans plusieurs régions touchées, des voix s'élevent pour dénoncer le manque de préparation des autorités locales face aux risques climatiques.",
+        "plain": "EN CLAIR : Les très fortes pluies causées par le phénomène El Niño entraînent des glissements de terrain et des inondations graves au Pérou, en Tanzanie et en Argentine. Ces intempéries ont détruit des quartiers et fait des dizaines de victimes.",
+        "chart": null,
+        "stakes": [
+          "Urgence humanitaire et secours aux victimes des catastrophes naturelles",
+          "Capacité d'adaptation des infrastructures locales aux dérèglements climatiques",
+          "Responsabilité des gouvernements dans la prévention des risques liés à El Niño"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "El Niño au Pérou : 54 morts dans une nouvelle coulée de boue dans les Andes",
+            "link": "https://www.liberation.fr/international/amerique/el-nino-au-perou-54-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-20261223_DDQ3MABEV5D4PBO3CCRQKBNBLM/",
+            "publishedAt": "2026-12-23T20:11:26.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Comment les incendies et inondations liés à El Niño révèlent l’inaction climatique de l’Indonésie",
+            "link": "https://www.humanite.fr/environnement/climat/comment-les-incendies-et-inondations-lies-a-el-nino-revelent-linaction-climatique-de-lindonesie",
+            "publishedAt": "2026-12-23T18:22:30.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
             "name": "Al Jazeera",
-            "title": "Kenya officially Ebola-free after 42 days with no new case: Health Ministry",
-            "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-            "publishedAt": "2026-12-23T15:52:23.000Z",
+            "title": "Dozens dead in second landslide to hit Peru in a week",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+            "publishedAt": "2026-12-23T19:48:32.000Z",
             "lang": "en",
             "country": "QA"
           },
           {
-            "name": "The Hindu",
-            "title": "Kenya officially Ebola-free: health ministry",
-            "link": "https://www.thehindu.com/news/international/kenya-officially-ebola-free-health-ministry/article71850029.ece",
-            "publishedAt": "2026-12-23T16:03:30.000Z",
-            "lang": "en",
-            "country": "IN"
+            "name": "El País",
+            "title": "Cerca de 10.000 personas evacuadas por las inundaciones en seis provincias de Argentina",
+            "link": "https://elpais.com/argentina/2026-12-23/cerca-de-10000-personas-evacuadas-por-las-inundaciones-en-seis-provincias-de-argentina.html",
+            "publishedAt": "2026-12-23T19:39:17.000Z",
+            "lang": "es",
+            "country": "ES"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "En Tanzanie, au moins huit morts et onze disparus dans des crues provoquées par le phénomène El Niño",
+            "link": "https://www.lemonde.fr/international/article/2026/12/23/en-tanzanie-au-moins-huit-morts-et-onze-disparus-dans-des-crues-provoquees-par-le-phenomene-el-nino_6824917_3210.html",
+            "publishedAt": "2026-12-23T18:58:10.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Au Pérou, au moins 54 morts et 60 disparus, selon le dernier bilan de la nouvelle coulée de boue, provoquée par des pluies liées à El Niño",
+            "link": "https://www.lemonde.fr/international/article/2026/12/23/au-perou-au-moins-54-morts-et-60-disparus-selon-le-dernier-bilan-de-la-nouvelle-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino_6824909_3211.html",
+            "publishedAt": "2026-12-23T18:50:57.000Z",
+            "lang": "fr",
+            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
-          "credit": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/sumatra.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/environnement/climat/comment-les-incendies-et-inondations-lies-a-el-nino-revelent-linaction-climatique-de-lindonesie"
+        },
+        "i18n": {
+          "en": {
+            "title": "Devastating floods and landslides linked to El Niño",
+            "context": "The El Niño weather phenomenon is causing major climatic disruptions in the southern hemisphere, leading to exceptionally intense rainfall.",
+            "summary": "Torrential precipitation is causing large-scale natural disasters in several African and South American countries. In Peru, a fresh mudslide in the Andes caused the deaths of at least 54 people and left some sixty missing. In Tanzania, torrential rains caused the deaths of at least eight people and led to massive evacuations. Argentina also reports nearly 10,000 people displaced by overflowing rivers. In several affected regions, voices are rising to denounce the local authorities' lack of preparedness for climate risks.",
+            "plain": "IN SHORT: The very heavy rains caused by the El Niño phenomenon are leading to severe landslides and floods in Peru, Tanzania, and Argentina. These severe weather events have destroyed neighborhoods and caused dozens of casualties.",
+            "stakes": [
+              "Humanitarian emergency and relief for victims of natural disasters",
+              "Adaptability of local infrastructure to climate disruptions",
+              "Responsibility of governments in preventing risks associated with El Niño"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Inundaciones y deslizamientos de tierra devastadores relacionados con El Niño",
+            "context": "El fenómeno meteorológico El Niño provoca perturbaciones climáticas importantes en el hemisferio sur, lo que da lugar a lluvias de una intensidad excepcional.",
+            "summary": "Las precipitaciones torrenciales están provocando catástrofes naturales a gran escala en varios países de África y América del Sur. En Perú, un nuevo alud de barro en los Andes causó la muerte de al menos 54 personas y dejó una sesentena de desaparecidos. En Tanzania, las lluvias diluvianas causaron la muerte de al menos ocho personas y provocaron evacuaciones masivas. Argentina también deplora cerca de 10.000 personas desplazadas por las crecidas de los ríos. En varias regiones afectadas, se alzan voces para denunciar la falta de preparación de las autoridades locales ante los riesgos climáticos.",
+            "plain": "EN CLARO: Las fuertes lluvias causadas por el fenómeno El Niño provocan graves deslizamientos de tierra e inundaciones en Perú, Tanzania y Argentina. Estas inclemencias meteorológicas han destruido barrios y dejado decenas de víctimas.",
+            "stakes": [
+              "Urgencia humanitaria y socorro a las víctimas de catástrofes naturales",
+              "Capacidad de adaptación de las infraestructuras locales a las alteraciones climáticas",
+              "Responsabilidad de los gobiernos en la prevención de los riesgos relacionados con El Niño"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s4020ec715d",
+        "topic": "international",
+        "title": "Annonce du retour au Bangladesh de l'ancienne Première ministre",
+        "context": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, avait quitté le pays pour se réfugier en Inde après des manifestations de masse. Elle a ensuite été condamnée à mort par contumace pour crimes contre l'humanité.",
+        "summary": "Des conseillers de Sheikh Hasina ont annoncé qu'elle prévoyait de franchir la frontière terrestre depuis l'Inde pour revenir au Bangladesh samedi. Cette perspective ravive une forte instabilité dans le pays, où des violences mortelles opposent régulièrement ses partisans au nouveau pouvoir temporaire. L'ancienne dirigeante rejette les poursuites engagées contre elle par la justice bangladaise. Les autorités n'ont pas encore communiqué les mesures sécuritaires ou judiciaires prévues à son arrivée.",
+        "plain": "EN CLAIR : L'ancienne dirigeante du Bangladesh a déclaré qu'elle rentrait dans son pays ce week-end malgré sa condamnation à mort. Son retour risque de provoquer de nouveaux affrontements entre ses soutiens et ses opposants.",
+        "chart": null,
+        "stakes": [
+          "Risque de déstabilisation politique et de recrudescence des violences",
+          "Exécution des condamnations judiciaires prononcées par les tribunaux",
+          "Relations diplomatiques entre le Bangladesh et l'Inde sur le dossier des exilés"
+        ],
+        "sources": [
+          {
+            "name": "The Hindu",
+            "title": "Bangladesh ex-Minister books flight home despite death sentence",
+            "link": "https://www.thehindu.com/news/international/bangladesh-ex-minister-books-flight-home-despite-death-sentence/article71850210.ece",
+            "publishedAt": "2026-12-23T17:39:09.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "Ex-PM Hasina to return to Bangladesh on Saturday, aide says",
+            "link": "https://www.scmp.com/news/asia/south-asia/article/3379177/ex-pm-hasina-return-bangladesh-saturday-aide-says",
+            "publishedAt": "2026-12-23T19:34:49.000Z",
+            "lang": "en",
+            "country": "HK"
+          },
+          {
+            "name": "RFI",
+            "title": "Bangladesh: l'ex-Première ministre Sheikh Hasina annonce prévoir son retour dans le pays samedi",
+            "link": "https://www.rfi.fr/fr/asie-pacifique/20261223-bangladesh-l-ex-premi%C3%A8re-ministre-sheikh-hasina-annonce-pr%C3%A9voir-son-retour-dans-le-pays-samedi",
+            "publishedAt": "2026-12-23T19:02:21.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Au Bangladesh, Sheikh Hasina, ex-première ministre condamnée à mort par contumace, prévoit de faire son retour samedi",
+            "link": "https://www.lemonde.fr/international/article/2026/12/23/bangladesh-sheikh-hasina-ex-premiere-ministre-condamnee-a-mort-par-contumace-prevoit-de-faire-son-retour-samedi-dans-le-pays-en-proie-a-des-violentes-tensions_6824913_3210.html",
+            "publishedAt": "2026-12-23T18:09:43.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://th-i.thgim.com/public/news/national/f70z0t/article71850241.ece/alternates/LANDSCAPE_1200/725649508_1722547215600706_4230711464942524726_n.jpg",
+          "credit": "The Hindu",
+          "link": "https://www.thehindu.com/news/international/bangladesh-ex-minister-books-flight-home-despite-death-sentence/article71850210.ece"
+        },
+        "i18n": {
+          "en": {
+            "title": "Announcement of the return to Bangladesh of the former Prime Minister",
+            "context": "The former Prime Minister of Bangladesh, Sheikh Hasina, had fled the country to seek refuge in India following mass protests. She was subsequently sentenced to death in absentia for crimes against humanity.",
+            "summary": "Advisers to Sheikh Hasina have announced that she plans to cross the land border from India to return to Bangladesh on Saturday. This prospect revives severe instability in the country, where deadly violence regularly opposes her supporters to the new temporary power. The former leader rejects the proceedings brought against her by the Bangladeshi judiciary. The authorities have not yet communicated the security or judicial measures planned upon her arrival.",
+            "plain": "IN SHORT: The former leader of Bangladesh stated that she is returning to her country this weekend despite her death sentence. Her return risks provoking new clashes between her supporters and opponents.",
+            "stakes": [
+              "Risk of political destabilization and resurgence of violence",
+              "Execution of judicial sentences handed down by the courts",
+              "Diplomatic relations between Bangladesh and India regarding the exile issue"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Anuncio del regreso a Bangladés de la ex primera ministra",
+            "context": "La ex primera ministra de Bangladés, Sheikh Hasina, había abandonado el país para refugiarse en la India tras protestas masivas. Posteriormente fue condenada a muerte en rebeldía por crímenes de lesa humanidad.",
+            "summary": "Asesores de Sheikh Hasina anunciaron que planea cruzar la frontera terrestre desde la India para regresar a Bangladés el sábado. Esta perspectiva reaviva una fuerte inestabilidad en el país, donde la violencia mortal enfrenta regularmente a sus partidarios con el nuevo poder temporal. La exdirigente rechaza los procedimientos iniciados en su contra por la justicia bangladesí. Las autoridades aún no han comunicado las medidas de seguridad o judiciales previstas a su llegada.",
+            "plain": "EN CLARO: La exdirigente de Bangladés declaró que regresará a su país este fin de semana a pesar de su condena a muerte. Su regreso corre el riesgo de provocar nuevos enfrentamientos entre sus partidarios y sus opositores.",
+            "stakes": [
+              "Riesgo de desestabilización política y repunte de la violencia",
+              "Ejecución de las sentencias judiciales dictadas por los tribunales",
+              "Relaciones diplomáticas entre Bangladés y la India sobre el expediente de los exiliados"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sb9c60a2441",
+        "topic": "justice",
+        "title": "Hospitalisation de l'opposant Jimmy Lai et tensions autour de Hong Kong",
+        "context": "L'éditeur et militant pro-démocratie Jimmy Lai, âgé de 79 ans, a été condamné à 20 ans de prison sous le couvert de la loi sur la sécurité nationale imposée par Pékin à Hong Kong.",
+        "summary": "Le militant pro-démocratie Jimmy Lai a été transféré de sa cellule de prison vers un établissement hospitalier pour recevoir des soins. Son hospitalisation a suscité une vive inquiétude chez ses proches et a poussé le Royaume-Uni et les États-Unis à exiger sa libération immédiate pour des motifs humanitaires. Le gouvernement chinois a fermement rejeté ces interventions diplomatiques, accusant les puissances étrangères d'ingérence dans ses affaires intérieures et judiciaires.",
+        "plain": "EN CLAIR : L'opposant politique et ancien patron de presse Jimmy Lai a été transféré à l'hôpital pendant sa détention à Hong Kong. Les pays occidentaux réclament sa libération, mais la Chine refuse toute pression extérieure.",
+        "chart": null,
+        "stakes": [
+          "Liberté de la presse et droits de l'opposition politique à Hong Kong",
+          "Tensions diplomatiques bilatérales entre la Chine et les pays occidentaux",
+          "Prise en charge médicale des prisonniers âgés ou en mauvaise santé"
+        ],
+        "sources": [
+          {
+            "name": "Sky News",
+            "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+            "link": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+            "publishedAt": "2026-12-23T07:07:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "U.S., Britain call for Jimmy Lai’s release amid his hospitalization",
+            "link": "https://www.washingtonpost.com/world/2026/12/23/jimmy-lai-hospitalized-us-uk-urge-democracy-advocates-release/",
+            "publishedAt": "2026-12-23T16:00:22.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "China says foreign forces ‘exploiting’ hospitalised Jimmy Lai",
+            "link": "https://www.thehindu.com/news/international/china-says-foreign-forces-exploiting-hospitalised-jimmy-lai/article71850085.ece",
+            "publishedAt": "2026-12-23T16:24:08.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Japan Times",
+            "title": "Hong Kong democracy activist Jimmy Lai hospitalized, FT says",
+            "link": "https://www.japantimes.co.jp/news/2026/12/23/asia-pacific/jimmy-lai-hospital-hong-kong/",
+            "publishedAt": "2026-12-23T11:25:00.000Z",
+            "lang": "en",
+            "country": "JP"
+          },
+          {
+            "name": "ANSA",
+            "title": "Allarme per la salute di Jimmy Lai, il monito di Pechino",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/pechino-jimmy-lai-ricoverato-il-governo-di-hong-kong-tratta-tutti-allo_0031e274-2885-48db-8fa6-42963c4a12ae.html",
+            "publishedAt": "2026-12-23T19:00:58.000Z",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "image": {
+          "url": "https://e3.365dm.com/26/12/1920x1080/skynews-china-hong-kong-jimmy-lai_7440272.jpg?20261223075658",
+          "credit": "Sky News",
+          "link": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962"
+        },
+        "i18n": {
+          "en": {
+            "title": "Hospitalization of opponent Jimmy Lai and tensions surrounding Hong Kong",
+            "context": "Publisher and pro-democracy activist Jimmy Lai, aged 79, was sentenced to 20 years in prison under the national security law imposed by Beijing in Hong Kong.",
+            "summary": "Pro-democracy activist Jimmy Lai has been transferred from his prison cell to a hospital facility to receive medical care. His hospitalization has caused acute concern among his relatives and prompted the United Kingdom and the United States to demand his immediate release on humanitarian grounds. The Chinese government has firmly rejected these diplomatic interventions, accusing foreign powers of interfering in its internal and judicial affairs.",
+            "plain": "IN SHORT: Political opponent and former media boss Jimmy Lai has been transferred to the hospital while detained in Hong Kong. Western countries are demanding his release, but China refuses any external pressure.",
+            "stakes": [
+              "Freedom of the press and rights of the political opposition in Hong Kong",
+              "Bilateral diplomatic tensions between China and Western countries",
+              "Medical care for elderly or in-poor-health prisoners"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Hospitalización del opositor Jimmy Lai y tensiones en torno a Hong Kong",
+            "context": "El editor y activista prodemocracia Jimmy Lai, de 79 años, fue condenado a 20 años de prisión bajo el amparo de la ley de seguridad nacional impuesta por Pekín en Hong Kong.",
+            "summary": "El activista prodemocracia Jimmy Lai fue trasladado desde su celda de prisión a un centro hospitalario para recibir atención médica. Su hospitalización ha suscitado una viva preocupación en su entorno y ha llevado al Reino Unido y a Estados Unidos a exigir su liberación inmediata por motivos humanitarios. El gobierno chino ha rechazado firmemente estas intervenciones diplomáticas, acusando a las potencias extranjeras de injerencia en sus asuntos internos y judiciales.",
+            "plain": "EN CLARO: El opositor político y exempresario de medios Jimmy Lai fue trasladado al hospital durante su detención en Hong Kong. Los países occidentales reclaman su liberación, pero China rechaza cualquier presión exterior.",
+            "stakes": [
+              "Libertad de prensa y derechos de la oposición política en Hong Kong",
+              "Tensiones diplomáticas bilaterales entre China y los países occidentales",
+              "Atención médica de los prisioneros de edad avanzada o con mala salud"
+            ],
+            "chart": null
+          }
         }
       }
     ]
   },
-  "storiesAt": "2026-12-23T17:00:07.811Z",
-  "inputHash": "59e2ed3e3a73514c441b04afdd98202fcd10609a",
-  "synthStatus": "ok",
+  "storiesAt": "2026-12-23T21:03:23.548Z",
+  "inputHash": null,
+  "synthStatus": "partielle",
   "news": {
     "france": [
       {
-        "id": "a40308dd5de",
-        "title": "Des ministres liés à des organisations néonazies, un criminel… Le pedigree du cabinet AfD de Saxe-Anhalt",
-        "link": "https://www.humanite.fr/monde/afd/des-ministres-lies-a-des-organisations-neonazies-un-criminel-le-pedigree-du-cabinet-afd-de-saxe-anhalt",
-        "summary": "Trois ministres et un chef de bureau du nouveau gouvernement de Saxe-Anhalt sont ouvertement liés à des engagements sur la scène politique la plus brune.",
-        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/afd-new.jpg?w=1200",
-        "publishedAt": "2026-12-23T16:44:39.000Z",
-        "source": "L'Humanité",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -2
-      },
-      {
-        "id": "a9155c2c313",
-        "title": "Guerre en Ukraine : Zelensky dénonce la « cruauté insensée » de Moscou ; « objet volant » en Finlande",
-        "link": "https://www.la-croix.com/international/ukraine-russie-jour-1764-point-conflit-ukrainien-poutine-aujourdhui-20261223",
-        "summary": "La Russie a lancé de nombreuses frappes moins de 48 heures avant un cessez-le-feu pour les Noël, privant 330 000 foyers d’électricité. Moscou assure avoir abattu plus de 800 drones ukrainiens. Retrouvez l’actualité de la guerre en Ukraine du mercredi 23 décembre.",
-        "image": "https://i.la-croix.com/x/2026/12/23/2620889-des-secouristes-eteignent-un-incendie-apres-une-at.jpg",
-        "publishedAt": "2026-12-23T16:41:14.000Z",
-        "source": "La Croix",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0.5
-      },
-      {
-        "id": "af175a6f52e",
-        "title": "Dans l'Orne, les villages rivalisent d'imagination pour les illuminations de Noël",
-        "link": "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/dans-l-orne-les-villages-rivalisent-d-imagination-pour-les-illuminations-de-noel_8341643.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Depuis quarante ans, le village de Beauchêne, dans l'Orne, s'illumine pour Noël. Aux alentours, d'autres communes se mobilisent pour attirer les visiteurs.",
-        "image": "https://www.franceinfo.fr/pictures/vINBht357w4uTo2DAHHy13fwM0E/0x0:1365x767/432x243/filters:format(jpg)/2026/12/23/6b2be4c120c08744045231.jpg",
-        "publishedAt": "2026-12-23T16:34:37.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "ab94359ed92",
-        "title": "Mort de Clint Eastwood : de la country au jazz, la musique comme film conducteur",
-        "link": "https://www.liberation.fr/culture/cinema/mort-de-clint-eastwood-de-la-country-au-jazz-la-musique-comme-film-conducteur-20261223_MJXQOC4YZVC6BNQLK4GGZSZYKQ/",
-        "summary": "Mélomane dès l’enfance et crooner empêché, l’acteur ne manquait pas une occasion de chantonner à l’écran quand le cinéaste a composé la BO de nombre de ses longs métrages, publié des albums et enchaîné les projets musicaux en tout genre.",
-        "image": null,
-        "publishedAt": "2026-12-23T16:34:31.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "aeefbeb96d9",
-        "title": "EN DIRECT – Mort de Clint Eastwood : Donald Trump rend hommage au cinéaste et à son «courage d’afficher des idées conservatrices»",
-        "link": "https://www.liberation.fr/culture/cinema/en-direct-mort-de-clint-eastwood-un-geant-dhollywood-sen-est-alle-20261223_K5K53S3XBZEZVEZGH7GX55KPPQ/",
-        "summary": "L’acteur et cinéaste aux plus de cent films est mort mardi 22 décembre. Il avait 96 ans.",
-        "image": null,
-        "publishedAt": "2026-12-23T16:32:20.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "aa6d93a5ee6",
-        "title": "Ben Dhiman, la star mondiale de l’ultra-trail, fait une sortie de 45,5 km en Finistère, les runneurs du coin essaient de le suivre",
-        "link": "https://www.ouest-france.fr/sport/running/ben-dhiman-la-star-mondiale-de-lultra-trail-fait-une-sortie-de-45-5-km-en-finistere-les-runneurs-du-coin-essaient-de-le-suivre-fbb6b538-fee5-11f1-9e12-7bdc94642f4a?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "La star mondiale de l’ultra-trail Ben Dhiman a convié les coureurs du coin à une sortie sur le sentier GR 34, au départ du Conquet, ce 23 décembre 2026. Une matinée inoubliable… et essoufflante.",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjE1NjVkOGUzM2ZkMTUzODg5NTI1MTFmYzZhODZlMmU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=1ac594049aaa7bf5743096b7458c9de1b41f8c02a0e40b59cb6c9cdb28296f3e",
-        "publishedAt": "2026-12-23T16:31:45.000Z",
+        "id": "aab5c06b068",
+        "title": "Une administratrice « astucieuse » : qui est Catherine Pollard, la Guyanienne qui devient secrétaire générale par intérim de l’Onu ?",
+        "link": "https://www.ouest-france.fr/monde/organismes-internationaux/onu/une-administratrice-astucieuse-qui-est-catherine-pollard-la-guyanienne-qui-devient-secretaire-generale-par-interim-de-lonu-f7054538-fd44-11f1-a606-fb5dc38b9a4b?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "La diplomate originaire du Guyana deviendra la première femme à diriger l’Organisation des Nations unies à partir du 1er janvier 2027, à la place du Portugais Antonio Guterres. L’Assemblée générale a validé sa prise de poste ce mercredi 23 décembre. Peu connue du grand public, elle connaît par cœur ",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYzgxNzg1Yjg5MjNkMzEwNTk4MzM5ZTY5MTRjOGI2ZmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=702a85b58aaaf9e0f376fcde71cbc7ce92bab23138eb84a86c54b11ef9d6724d",
+        "publishedAt": "2026-12-23T20:50:44.000Z",
         "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "af90df6dfbb",
-        "title": "Alexandre Devecchio : « Ce que révèle vraiment la guerre de Jean-Luc Mélenchon contre Noël »",
-        "link": "https://www.lefigaro.fr/vox/politique/alexandre-devecchio-ce-que-revele-vraiment-la-guerre-de-jean-luc-melenchon-contre-noel-20261223",
-        "summary": "LA BATAILLE DES IDÉES - Sapin banni, crèche au tribunal, réveillon enrôlé par les insoumis : la guerre faite à Noël n’a rien d’anecdotique. On y reconnaît deux logiques propres à l’esprit totalitaire.",
-        "image": "https://i.f1g.fr/media/cms/2850x1603_crop/2026/12/22/ee6219ac509b018d4513034e982f87b6650a432eb2004df92fad8ead42833c99.jpg",
-        "publishedAt": "2026-12-23T16:30:00.000Z",
+        "id": "aaa7920afb4",
+        "title": "Catherine Pollard, Guyanienne quasi-inconnue, assurera la direction par intérim de l’ONU",
+        "link": "https://www.liberation.fr/international/qui-est-catherine-pollard-pressentie-pour-etre-la-premiere-femme-a-la-tete-de-lonu-pour-un-cdd-de-courte-duree-20261221_NSZW2766FVF6LHCP26XFQWV4PU/",
+        "summary": "Après onze scrutins infructueux, la diplomate du Guyana a été officiellement nommée ce mercredi 23 décembre secrétaire générale de l’institution mondiale, du 1er janvier au 28 février. Première femme à diriger l’ONU, elle succède à António Guterres.",
+        "image": null,
+        "publishedAt": "2026-12-23T20:39:50.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a8928516809",
+        "title": "Clint Eastwood, Marie Colmant et moi : la photo souvenir cannoise de Gérard Lefort",
+        "link": "https://www.liberation.fr/culture/cinema/clint-eastwood-marie-colmant-et-moi-la-photo-souvenir-cannoise-de-gerard-lefort-20261223_ZCDQLH56NJAQ5E5E5PIZHNLSA4/",
+        "summary": "L’ancien critique de «Libération», qui a rencontré en 1990 la star venue défendre «Chasseur blanc, cœur noir» sur la Croisette, revient sur un entretien mémorable avec sa collègue et complice, immortalisé par un tirage de portrait à trois.",
+        "image": null,
+        "publishedAt": "2026-12-23T20:39:00.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a1e80a0333d",
+        "title": "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France",
+        "link": "https://www.franceinfo.fr/faits-divers/police/plus-de-46-000-faux-parfums-saisis-les-douanes-demantelent-une-usine-clandestine-en-ile-de-france_8342024.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Le 1er décembre, les enquêteurs de la douane ont découvert une usine clandestine de parfums contrefaits au Blanc-Mesnil, en Seine-Saint-Denis. Plus de 46 000 flacons remplis et 60 000 autres prêts à être étiquetés ont été saisis. Ces produits présentaient des risques pour la santé.",
+        "image": "https://www.franceinfo.fr/pictures/jUDcUTe_NoV9tm-aS1SOYiwx7t0/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/23/6b2c308b439be634126924.jpg",
+        "publishedAt": "2026-12-23T20:35:45.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a47170b1700",
+        "title": "L'ambiance de Noël dans la Grotte de la Pierre de Volvic",
+        "link": "https://www.franceinfo.fr/decouverte/noel/l-ambiance-de-noel-dans-la-grotte-de-la-pierre-de-volvic_8342036.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Noël approche à grands pas. La magie de cette fête reprend vie dans la Grotte de la Pierre de Volvic, dans le Puy-de-Dôme.",
+        "image": "https://www.franceinfo.fr/pictures/y39WJptQw5gXzg8b1CPoSYG9Mv8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/23/6b2c307a65315008680250.png",
+        "publishedAt": "2026-12-23T20:35:41.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a13f1e7cc0d",
+        "title": "« Ici, j’ai trouvé un cadre et des camarades » : en Ukraine, le 225e régiment tente de remettre les déserteurs dans le droit chemin",
+        "link": "https://www.lefigaro.fr/international/ici-j-ai-trouve-un-cadre-et-des-camarades-en-ukraine-le-225e-regiment-tente-de-remettre-les-deserteurs-dans-le-droit-chemin-20261223",
+        "summary": "REPORTAGE - Éclaboussée par un scandale de maltraitances et d’abus de commandement, cette unité d’assaut, dans son centre d’entraînement, doit composer avec les recrues d’une mobilisation qui s’essouffle.",
+        "image": "https://i.f1g.fr/media/cms/2812x1582_crop/2026/12/23/ff2a2273d22370fe94de748ccd647467acf113ae6a9e28f8d67e10b1deb038b2.jpg",
+        "publishedAt": "2026-12-23T20:30:00.000Z",
         "source": "Le Figaro",
         "lang": "fr",
         "country": "FR",
         "lean": 1.5
       },
       {
-        "id": "a866ed61e12",
-        "title": "Présidentielle 2027 : les dates du scrutin avancées aux 11 et 25 avril",
-        "link": "https://www.valeursactuelles.com/politique/presidentielle-2027-les-dates-du-scrutin-avancees-aux-11-et-25-avril",
-        "summary": "C'était une possibilité, réclamée par certains et contestées par d'autres, régulièrement évoquée ces dernières semaines. C'est désormais une annonce officielle : les deux tours de l'élection présidentielle auront lieu plus tôt qu'initialement prévu. L’article Présidentielle 2027 : les dates du scrut",
+        "id": "ae5320eb471",
+        "title": "Corse : l’incroyable saga de Sisti, l’Immortel",
+        "link": "https://www.valeursactuelles.com/clubvaleurs/regions/corse/nd/na/societe/corse-lincroyable-saga-de-sisti-limmortel",
+        "summary": "Pour la huitième fois, Olivier Sisti, bien que grièvement blessé, échappe à la mort sur une route de l’extrême-sud de l’île. Récit d’une inexplicable résistance à une mort qui semblait inéluctable. L’article Corse : l’incroyable saga de Sisti, l’Immortel est apparu en premier sur Valeurs actuelles .",
         "image": null,
-        "publishedAt": "2026-12-23T16:30:00.000Z",
+        "publishedAt": "2026-12-23T20:00:00.000Z",
         "source": "Valeurs actuelles",
         "lang": "fr",
         "country": "FR",
         "lean": 2
+      },
+      {
+        "id": "a2bd1bcf7a8",
+        "title": "L’envie de soleil et va-t-elle déclencher des départs en dernière minute fin décembre ? Ces destinations sont en pole position",
+        "link": "https://www.lefigaro.fr/voyages/guides/l-envie-de-soleil-et-va-t-elle-declencher-des-departs-en-derniere-minute-fin-decembre-ces-destinations-sont-en-pole-position-20261223",
+        "summary": "Pouvoir d’achat sous pression, tensions géopolitiques… Les professionnels ne désespèrent pas de voir une partie des Français craquer pour une réservation de dernière minute au soleil. Pour cette fin 2027, cinq lieux se distinguent pour le «last minute».",
+        "image": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/22/4fddf26077887643c55ef568afe7c5c8ec209f12cafa230d62766449a99d42ba.jpg",
+        "publishedAt": "2026-12-23T20:00:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a75ec242b05",
+        "title": "EN DIRECT, guerre en Ukraine : le premier cessez-le-feu devrait commencer mercredi à 23 heures",
+        "link": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-cessez-le-feu-devrait-commencer-mercredi-a-23-heures_6823647_3210.html",
+        "summary": "La courte trêve attendue du 24 au 26 décembre sera la première à entrer en vigueur parmi les trois qui ont été convenues entre Moscou, Kiev et Washington pour les fêtes de fin d’année. « L’Ukraine est prête à assurer de son côté tout ce qui est nécessaire pour que le silence règne », a assuré M. Zel",
+        "image": "https://img.lemde.fr/2026/12/23/482/0/5787/2893/644/322/60/0/82ba4a2_ftp-1-fomxjnbeuww8-afp-e3bp96w.jpg",
+        "publishedAt": "2026-12-23T19:50:26.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a6d5e9a1cf1",
+        "title": "Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes",
+        "link": "https://www.lemonde.fr/societe/article/2026/12/23/appels-aux-samu-passages-aux-urgences-les-hopitaux-franciliens-sous-tension-avant-les-fetes_6824921_3224.html",
+        "summary": "Alors que les épidémies de grippe, de Covid et de bronchiolite progressent encore dans l’Hexagone, l’activité se tend dans les établissements d’Ile-de-France, l’une des premières régions passée en phase épidémique pour la grippe. Des « records d’appels » au 15 sont rapportés par des médecins qui y e",
+        "image": "https://img.lemde.fr/2026/12/16/170/0/5624/2812/644/322/60/0/4f28bd7_ftp-1-ehdsjhdhegyw-afp-e2qa4nr.jpg",
+        "publishedAt": "2026-12-23T19:27:11.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a5d3b5b33df",
+        "title": "Père Denis Dupont-Fauville : « J’ai parfois le sentiment que Clint Eastwood aurait tellement aimé croire en Dieu »",
+        "link": "https://www.la-croix.com/religion/pere-denis-dupont-fauville-j-ai-parfois-le-sentiment-que-clint-eastwood-aurait-tellement-aime-croire-en-dieu-20261223",
+        "summary": "L’acteur et réalisateur Clint Eastwood, mort mardi 22 décembre, s’est toujours distancié d’une quelconque appartenance religieuse, tout en traitant à l’écran de thématiques chrétiennes. Le père Denis Dupont-Fauville, spécialiste du cinéma, décrypte pour La Croix la dimension spirituelle de l’œuvre d",
+        "image": "https://i.la-croix.com/x/2026/12/23/2621464-une-image-issue-du-film-gran-torino-sorti-en-2008.jpg",
+        "publishedAt": "2026-12-23T19:15:07.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "aae1a9fae53",
+        "title": "Présidentielle 2027 : le dernier tripatouillage d’Emmanuel Macron",
+        "link": "https://www.humanite.fr/politique/election-presidentielle/presidentielle-2027-le-dernier-tripatouillage-demmanuel-macron",
+        "summary": "Le monde se divise en deux catégories : « les républicains » conséquents et les autres. Assurément, les macronistes ne font pas partie de la première. On avait l’habitude des bidouillages législatifs, des entourloupes ou des tentatives de charcutage électoral. Mais l’hypothèse d’un changement des da",
+        "image": "https://www.humanite.fr/wp-content/uploads/2024/02/Vignette_2024_editorial_cedric.png?w=1200",
+        "publishedAt": "2026-12-23T18:48:03.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "a8cdea5b245",
+        "title": "\"La France est devenue un enfer néolibéral\" : comment répondre à vos petits-enfants mélenchonistes à Noël",
+        "link": "https://www.lexpress.fr/idees-et-debats/la-france-est-devenue-un-enfer-neoliberal-comment-repondre-a-vos-petits-enfants-melenchonistes-a-F6F2QQZ6N5E4RBVL7OZGPKZ4UA/",
+        "summary": "",
+        "image": "https://www.lexpress.fr/resizer/v2/VDGV63SUNVA6NKBNSE3QQS6DKM.jpg?auth=c17b1100b9b1e97289b535de41ff5372414b736c6cf4835f2ae8de092e0d0764&smart=true&width=3877&height=2585",
+        "publishedAt": "2026-12-23T17:00:00.000Z",
+        "source": "L'Express",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1
       },
       {
         "id": "a4fbe055f5e",
@@ -1297,100 +2027,52 @@
         "lang": "fr",
         "country": "FR",
         "lean": 2
-      },
-      {
-        "id": "a528de9125a",
-        "title": "La beauté fragile du monde : un œil dans le rétro, nos plus beaux reportages de l’année",
-        "link": "https://www.lefigaro.fr/voyages/la-beaute-fragile-du-monde-un-oeil-dans-le-retro-nos-plus-beaux-reportages-de-l-annee-20261223",
-        "summary": "Prêt-à-partir, la newsletter hebdomadaire d’inspiration du Figaro Voyage.",
-        "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/23/05dcfe60560f6c917a4d561152101f1433211608f65418e3daf7200c5c0fb33b.jpg",
-        "publishedAt": "2026-12-23T16:24:27.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "a0d498a257a",
-        "title": "Ce maire présente ses vœux sur du 2Be3",
-        "link": "https://www.franceinfo.fr/france/normandie/ce-maire-presente-ses-v-ux-sur-du-2be3_8341781.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "\"Cormelles toujours, par amour\". Vous allez l'avoir en tête pour la journée ! Le maire de Cormelles-le-Royal, Jean-Marie Guillemin, a décidé de présenter ses voeux le 18 décembre à ses habitants de manière plutôt originale. Il a repris le tube des 2Be3 \"Partir un jour\".",
-        "image": "https://www.franceinfo.fr/pictures/Njazp1WFr3PY1S-hCBlobe1W-jQ/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/23/6b2bf4f813f4e866675245.jpg",
-        "publishedAt": "2026-12-23T16:21:28.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "a70d22f19ed",
-        "title": "Piratage de la Commission de la carte de presse : un homme de 19 ans interpellé à Tours",
-        "link": "https://www.lemonde.fr/pixels/article/2026/12/23/piratage-de-la-commission-de-la-carte-de-presse-un-jeune-homme-de-19-ans-interpelle-a-tours_6824898_4408996.html",
-        "summary": "L’individu est soupçonné d’être à l’origine de la fuite de données dont a été victime, lundi, l’instance qui délivre chaque année leur carte aux journalistes professionnels.",
-        "image": "https://img.lemde.fr/2026/12/23/0/302/1992/996/644/322/60/0/89598f2_upload-1-lp1zojttletd-capture-d-e-cran-2026-12-23-a-11-37-26.png",
-        "publishedAt": "2026-12-23T16:21:10.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "ac9b3ffeeb7",
-        "title": "Présidentielle 2027 : les deux tours auront finalement lieu les 11 et 25 avril",
-        "link": "https://www.lexpress.fr/politique/elections/presidentielle-2027-les-deux-tours-auront-finalement-lieu-les-11-et-25-avril-W4QLLCCXG5BUFHWNDB2UKKSIQ4/",
-        "summary": "",
-        "image": "https://www.lexpress.fr/resizer/v2/UID7FA3QJBCBLDV4LFUCI7EY4I.jpg?auth=8d078e413e430bd9e7c5745f68b423488ee6358d4eef754a7e0a3ce0fbd86fa4&smart=true&width=5821&height=3881",
-        "publishedAt": "2026-12-23T16:16:06.000Z",
-        "source": "L'Express",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1
-      },
-      {
-        "id": "a04d54f4f05",
-        "title": "EN DIRECT, guerre en Ukraine : « Le monde entier observera la manière dont la Russie respectera la trêve de Noël », prévient l’UE",
-        "link": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-monde-entier-observera-la-maniere-dont-la-russie-respectera-la-treve-de-noel-previent-l-ue_6823647_3210.html",
-        "summary": "« La brutalité du Kremlin s’affiche au grand jour, même à la veille de Noël », a dénoncé la cheffe de la diplomatie de l’Union européenne, Kaja Kallas, sur X, alors que l’Ukraine a encore été la cible de frappes russes meurtrières ces dernières heures.",
-        "image": "https://img.lemde.fr/2026/12/23/375/0/4500/2250/644/322/60/0/f7e2495_ftp-1-gcdgm1paisr3-2026-12-23t154327z-1703544625-rc2rdpaqzsma-rtrmadp-3-ukraine-crisis-attack-kyiv.JPG",
-        "publishedAt": "2026-12-23T16:15:21.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
       }
     ],
     "monde": [
       {
-        "id": "aec295fc534",
-        "title": "Advent und Weihnachten erleben viele als Zeit großer Einsamkeit",
-        "link": "https://www.tagesschau.de/inland/gesellschaft/einsamkeit-weihnachten-jahresende-100.html",
-        "summary": "Weihnachten ist das Fest der Familie - für viele, aber längst nicht alle. Einsamkeit rund um die Feiertage ist weit verbreitet. Bei älteren, aber immer häufiger auch jungen Menschen. Von Katharina Spreier.",
-        "image": "https://images.tagesschau.de/image/8364afcf-02d4-4b6f-9bf6-e427de171d89/AAABophU2KE/AAABnSSvrFg/16x9-big/passant-100.jpg?width=1920",
-        "publishedAt": "2026-12-23T16:42:35.000Z",
-        "source": "Tagesschau",
-        "lang": "de",
-        "country": "DE",
-        "lean": 0
-      },
-      {
-        "id": "abfedd79155",
-        "title": "Is Burnham ‘wasting political capital’ on Lords reform? Has the Farage bubble burst? Andrew Sparrow answers your questions – UK politics live",
-        "link": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
-        "summary": "Guardian readers have their chance to ask about Westminster Chris Philp , the shadow home secretary, has been tweeting this morning about migrants. He has not said anything about the government’s plans to reorganise police forces in England and Wales (see 9.22am ). But Neil O’Brien , the shadow mini",
-        "image": "https://i.guim.co.uk/img/media/cc392f89a985a53e380c523185da7b8fd446246a/902_151_4499_3599/master/4499.jpg?width=140&quality=85&auto=format&fit=max&s=e908341e613ce90fe67a03c9e69bdb54",
-        "publishedAt": "2026-12-23T16:41:58.000Z",
+        "id": "a36adfd1d86",
+        "title": "Top UAE official offloads 49% stake in Trump family’s World Liberty Financial",
+        "link": "https://www.theguardian.com/world/2026/dec/23/uae-cryptocurrency-trump-world-liberty-financial",
+        "summary": "Weeks before Democrats take Congress, entity backed by UAE national security adviser gifts stake to charitable trust A top United Arab Emirates (UAE) official has offloaded a large stake in the Trump family’s World Liberty Financial cryptocurrency venture, weeks before Democrats take control of the ",
+        "image": "https://i.guim.co.uk/img/media/1bc7356187383a3037dfbe8488afc82fc88e632a/157_0_1720_1376/master/1720.jpg?width=140&quality=85&auto=format&fit=max&s=29035afb0ef92567634566e8c0cb5c0c",
+        "publishedAt": "2026-12-23T20:11:59.000Z",
         "source": "The Guardian",
         "lang": "en",
         "country": "GB",
         "lean": -1.5
       },
       {
-        "id": "a9acd6ed262",
-        "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-        "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-        "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9895/live/db09fee0-fee4-11f1-9964-5fae67907ab3.jpg",
-        "publishedAt": "2026-12-23T16:02:19.000Z",
+        "id": "ad15146c500",
+        "title": "tagesschau",
+        "link": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82768.html",
+        "summary": "tagesschau",
+        "image": "https://images.tagesschau.de/image/6e54224a-a518-43ae-a4db-1f0e6981a2c1/AAABoqRhyeo/AAABnSSvrFg/16x9-big/sendungsbild-1847228.jpg?width=1920",
+        "publishedAt": "2026-12-23T20:04:02.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "aaf5ddbcad4",
+        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+        "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+        "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-23T18:43:15.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "acb930cace1",
+        "title": "Greek PM's nephew briefly detained over refusal to testify in wiretap scandal",
+        "link": "https://www.bbc.co.uk/news/articles/ck622rypgmezo?at_medium=RSS&at_campaign=rss",
+        "summary": "Grigoris Dimitriadis repeatedly refused to testify in a trial involving a scandal surrounding Predator spyware.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab03/live/b431aeb0-fefa-11f1-b2da-2b3f653cd9b4.jpg",
+        "publishedAt": "2026-12-23T18:27:54.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
@@ -1431,18 +2113,6 @@
         "lang": "en",
         "country": "GB",
         "lean": 1.5
-      },
-      {
-        "id": "aaf5ddbcad4",
-        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-        "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-        "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cfd/live/29ff7320-feec-11f1-83aa-1be806eb3ef7.jpg",
-        "publishedAt": "2026-12-23T13:37:26.000Z",
-        "source": "BBC News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0
       },
       {
         "id": "ab9c60a2441",
@@ -1547,7 +2217,7 @@
       "name": "The Guardian (GB)",
       "url": "https://www.theguardian.com/world/france/rss",
       "ok": true,
-      "count": 4
+      "count": 3
     },
     {
       "name": "The Telegraph (GB)",
@@ -1637,7 +2307,7 @@
       "name": "Daily Sabah (TR)",
       "url": "https://www.dailysabah.com/rssFeed/10",
       "ok": true,
-      "count": 8
+      "count": 5
     },
     {
       "name": "The Times of India (IN)",
