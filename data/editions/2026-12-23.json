@@ -1,0 +1,1978 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T11:57:22.243Z",
+  "status": "partielle",
+  "stories": {
+    "france": [
+      {
+        "id": "s8a1e2aa43b",
+        "topic": "politique",
+        "title": "Présidentielle 2027 : recompositions et tensions au sein de la gauche",
+        "context": "À l'approche de l'élection présidentielle de 2027, les alliances politiques se reconfigurent au sein de la gauche française. La décision des Écologistes d'apporter leur soutien à la candidature de Jean-Luc Mélenchon provoque des remous internes et plusieurs départs du parti.",
+        "summary": "Le militant et ex-porte-parole écologiste Amine Kessaci a quitté son parti pour s'associer à la campagne de Raphaël Glucksmann, qu'il a accueilli dans les quartiers Nord de Marseille. De son côté, le candidat de Place publique entend s'affirmer en garant de la sécurité républicaine face aux fractures politiques. Parallèlement, Jean-Luc Mélenchon suscite de vives critiques, notamment de la part de Reporters sans frontières qui dénonce ses attaques répétées envers la presse, ainsi qu'en raison de sa promesse de limoger le dirigeant de la Banque de France en cas de victoire. L'ancien député continue néanmoins de détailler son projet institutionnel et économique dans les médias.",
+        "plain": "EN CLAIR : Les manœuvres pour l'élection présidentielle créent d'importantes divisions à gauche. Des figures écologistes quittent leur parti pour soutenir Raphaël Glucksmann, tandis que les sorties médiatiques de Jean-Luc Mélenchon font polémique.",
+        "chart": null,
+        "stakes": [
+          "Quelle sera la capacité d'union des forces de gauche d'ici 2027 ?",
+          "Quel sera l'impact de ces défections sur la ligne des Écologistes ?",
+          "Comment évoluera la relation entre les candidats de gauche et les institutions bancaires et médiatiques ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "Malaise LFI et surprise chez les Verts : les coulisses du ralliement d’Amine Kessaci à Raphaël Glucksmann",
+            "link": "https://www.lefigaro.fr/marseille/malaise-lfi-et-surprise-chez-les-verts-les-coulisses-du-ralliement-d-amine-kessaci-a-raphael-glucksmann-20261222",
+            "publishedAt": "2026-12-22T20:34:10.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
+            "link": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
+            "publishedAt": "2026-12-22T20:44:43.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "A Marseille, Raphaël Glucksmann salue le ralliement d’Amine Kessaci et s’affirme en «garant de la sécurité républicaine»",
+            "link": "https://www.liberation.fr/politique/tu-es-le-visage-du-courage-francais-a-marseille-raphael-glucksmann-salue-le-ralliement-damine-kessaci-et-saffirme-comme-le-garant-de-la-securite-republicaine-20261222_FJ7LGKB4GFE7NFV7CNXSQEIOBY/",
+            "publishedAt": "2026-12-22T20:08:46.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Constituante, Banque de France, rétropantouflage, autonomie de la Corse… Jean-Luc Mélenchon explique son projet institutionnel au «Grand Continent»",
+            "link": "https://www.liberation.fr/politique/constituante-banque-de-france-retropantouflage-autonomie-de-la-corse-jean-luc-melenchon-explique-son-projet-institutionnel-au-grand-continent-20261222_B7OGQJHN55AVNH4HTB57ADFC3I/",
+            "publishedAt": "2026-12-22T19:05:20.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Présidentielle 2027 : À Marseille, Raphaël Glucksmann et Amine Kessaci affichent leur entente",
+            "link": "https://www.la-croix.com/politique/presidentielle-2027-a-marseille-raphael-glucksmann-et-amine-kessaci-affichent-leur-entente-20261222",
+            "publishedAt": "2026-12-22T20:22:05.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "Présidentielle 2027 : Amine Kessaci claque la porte des Écologistes",
+            "link": "https://www.valeursactuelles.com/politique/presidentielle-2027-amine-kessaci-claque-la-porte-des-ecologistes",
+            "publishedAt": "2026-12-22T14:02:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Présidentielle 2027 : Jean-Luc Mélenchon promet de limoger le patron de la Banque de France s'il est élu",
+            "link": "https://www.lejdd.fr/politique/presidentielle-2027-jean-luc-melenchon-promet-de-limoger-le-patron-de-la-banque-de-france-sil-est-elu-192036",
+            "publishedAt": "2026-12-22T16:50:47.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/1600x1200_crop/2026/12/22/f97ce421466ed890807b2dea79daa44c65d6e858422cdfbe68b2b99e1621aadc.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/marseille/malaise-lfi-et-surprise-chez-les-verts-les-coulisses-du-ralliement-d-amine-kessaci-a-raphael-glucksmann-20261222"
+        },
+        "i18n": {
+          "en": {
+            "title": "2027 Presidential Election: Realignments and Tensions on the Left",
+            "context": "As the 2027 presidential election approaches, political alliances are being reconfigured within the French left. The Ecologists' decision to support Jean-Luc Mélenchon's candidacy has sparked internal turmoil and several departures from the party.",
+            "summary": "Activist and former Green spokesperson Amine Kessaci has left his party to join Raphaël Glucksmann's campaign, whom he welcomed into the northern districts of Marseille. Meanwhile, the Place publique candidate aims to position himself as a guarantor of republican security in the face of political divisions. At the same time, Jean-Luc Mélenchon is facing sharp criticism, notably from Reporters Without Borders, which has denounced his repeated attacks on the press, as well as over his promise to dismiss the head of the Bank of France in the event of victory. Nevertheless, the former lawmaker continues to detail his institutional and economic project in the media.",
+            "plain": "IN SHORT: Maneuvers for the presidential election are creating major divisions on the left. Green figures are leaving their party to support Raphaël Glucksmann, while Jean-Luc Mélenchon's media appearances are sparking controversy.",
+            "stakes": [
+              "What will be the capacity of the left-wing forces to unite by 2027?",
+              "What will be the impact of these defections on the Ecologists' political line?",
+              "How will the relationship between left-wing candidates and banking and media institutions evolve?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Elección presidencial de 2027: recomposiciones y tensiones en el seno de la izquierda",
+            "context": "A medida que se acercan las elecciones presidenciales de 2027, las alianzas políticas se reconfiguran en el seno de la izquierda francesa. La decisión de los Ecologistas de apoyar la candidatura de Jean-Luc Mélenchon provoca tensiones internas y varias salidas del partido.",
+            "summary": "El militante y ex portavoz ecologista Amine Kessaci ha abandonado su partido para asociarse a la campaña de Raphaël Glucksmann, a quien recibió en los barrios del norte de Marsella. Por su parte, el candidato de Place publique pretende afirmarse como garante de la seguridad republicana frente a las fracturas políticas. Paralelamente, Jean-Luc Mélenchon suscita duras críticas, especialmente por parte de Reporteros sin Fronteras, que denuncia sus repetidos ataques contra la prensa, así como debido a su promesa de destituir al dirigente del Banco de Francia en caso de victoria. No obstante, el ex diputado sigue detallando su proyecto institucional y económico en los medios de comunicación.",
+            "plain": "EN CLARO: Las maniobras para las elecciones presidenciales están creando importantes divisiones en la izquierda. Figuras ecologistas abandonan su partido para apoyar a Raphaël Glucksmann, mientras que las declaraciones en los medios de Jean-Luc Mélenchon generan polémica.",
+            "stakes": [
+              "¿Cuál será la capacidad de unión de las fuerzas de izquierda de aquí a 2027?",
+              "¿Cuál será el impacto de estas deserciones en la línea de los Ecologistas?",
+              "¿Cómo evolucionará la relación entre los candidatos de izquierda y las instituciones bancarias y mediáticas?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "se1f42cf52a",
+        "topic": "international",
+        "title": "Visite d'Emmanuel Macron au Liban dans un contexte de tensions",
+        "context": "Le Liban fait face à une crise politique et sécuritaire majeure accentuée par le conflit au Moyen-Orient. La France maintient une présence militaire historique au sein de la force de maintien de la paix des Nations unies dans le sud du pays.",
+        "summary": "Emmanuel Macron a effectué un déplacement de deux jours au Liban pour passer le réveillon de Noël aux côtés des Casques bleus français. À l'aéroport de Beyrouth, le chef de l'État s'est entretenu avec le président libanais et les autorités locales pour réaffirmer le soutien de la France à la souveraineté du pays. Il a déclaré qu'il ne devait y avoir aucun vide sécuritaire dans le Sud-Liban après le retrait de certaines forces. Cette visite intervient alors que des frappes israéliennes continuent de toucher la région et que les tractations diplomatiques internationales se poursuivent.",
+        "plain": "EN CLAIR : Le président français s'est rendu au Liban pour soutenir les soldats français déployés sur place. Il a rappelé l'engagement de la France pour stabiliser la région face aux attaques militaires répétées.",
+        "chart": null,
+        "stakes": [
+          "La diplomatie française parviendra-t-elle à préserver la stabilité du Liban ?",
+          "Quel sera l'avenir de la mission des Casques bleus dans le sud du territoire libanais ?",
+          "Comment évolueront les relations sécuritaires entre Israël et ses voisins ?"
+        ],
+        "sources": [
+          {
+            "name": "La Croix",
+            "title": "Guerre au Moyen-Orient : Macron rencontre les autorités libanaises... Ce qu’il faut retenir du mardi 22 décembre",
+            "link": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-297-moyen-orient-bilan-resume-aujourdhui-20261222",
+            "publishedAt": "2026-12-22T20:44:18.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "« La France demeurera aux côtés du Liban » : pour son dernier Noël, Macron au soutien du pays du Cèdre",
+            "link": "https://www.valeursactuelles.com/monde/la-france-demeurera-aux-cotes-du-liban-pour-son-dernier-noel-macron-au-soutien-du-pays-du-cedre",
+            "publishedAt": "2026-12-22T12:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "France 24",
+            "title": "Macron au micro de France 24 : \"Il ne peut pas y avoir de vide sécuritaire au Sud-Liban",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261222-macron-au-micro-de-france-24-il-ne-peut-pas-y-avoir-de-vide-s%C3%A9curitaire-au-sud-liban",
+            "publishedAt": "2026-12-22T18:16:36.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/22/2620053-une-maison-detruite-dans-le-sud-du-liban-dans-une-.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-297-moyen-orient-bilan-resume-aujourdhui-20261222"
+        },
+        "i18n": {
+          "en": {
+            "title": "Emmanuel Macron's Visit to Lebanon Amid Tensions",
+            "context": "Lebanon is facing a major political and security crisis heightened by the Middle East conflict. France maintains a historic military presence within the United Nations peacekeeping force in the south of the country.",
+            "summary": "Emmanuel Macron made a two-day trip to Lebanon to spend Christmas Eve alongside French peacekeepers. At the Beirut airport, the head of state spoke with the Lebanese president and local authorities to reaffirm France's support for the country's sovereignty. He stated that there must be no security vacuum in southern Lebanon following the withdrawal of certain forces. This visit comes as Israeli airstrikes continue to affect the region and international diplomatic negotiations are ongoing.",
+            "plain": "IN SHORT: The French president traveled to Lebanon to support French soldiers deployed on the ground. He recalled France's commitment to stabilizing the region in the face of repeated military attacks.",
+            "stakes": [
+              "Will French diplomacy succeed in preserving Lebanon's stability?",
+              "What will be the future of the peacekeeping mission in southern Lebanese territory?",
+              "How will security relations between Israel and its neighbors evolve?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Visita de Emmanuel Macron al Líbano en un contexto de tensiones",
+            "context": "El Líbano se enfrenta a una crisis política y de seguridad mayor acentuada por el conflicto en Oriente Medio. Francia mantiene una presencia histórica de carácter militar en el seno de la fuerza de mantenimiento de la paz de las Naciones Unidas en el sur del país.",
+            "summary": "Emmanuel Macron efectuó un viaje de dos días al Líbano para pasar la Nochebuena junto a los cascos azules franceses. En el aeropuerto de Beirut, el jefe del Estado se entrevistó con el presidente libanés y las autoridades locales para reafirmar el apoyo de Francia a la soberanía del país. Declaró que no debe haber ningún vacío de seguridad en el sur del Líbano tras la retirada de ciertas fuerzas. Esta visita se produce en un momento en que los ataques aéreos israelíes siguen afectando a la región y prosiguen las negociaciones diplomáticas internacionales.",
+            "plain": "EN CLARO: El presidente francés viajó al Líbano para apoyar a los soldados franceses desplegados sobre el terreno. Recordó el compromiso de Francia para estabilizar la región frente a los repetidos ataques militares.",
+            "stakes": [
+              "¿Logrará la diplomacia francesa preservar la estabilidad del Líbano?",
+              "¿Cuál será el futuro de la misión de los cascos azules en el sur del territorio libanés?",
+              "¿Cómo evolucionarán las relaciones de seguridad entre Israel y sus vecinos?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sf06b4911d4",
+        "topic": "sciences_tech",
+        "title": "SpaceX réussit la récupération complète de sa fusée Starship",
+        "context": "L'entreprise spatiale SpaceX développe Starship, un lanceur lourd conçu pour réaliser des vols spatiaux économiques et de longue distance. L'objectif principal de l'entreprise est de rendre la totalité de l'appareil réutilisable après chaque mission.",
+        "summary": "Lors de son dernier essai au Texas, SpaceX a réussi pour la première fois à récupérer simultanément les deux éléments constituant son lanceur Starship. Le propulseur principal et le vaisseau orbital sont tous deux revenus se poser avec précision sur la tour de lancement. Le dirigeant de la société, Elon Musk, a salué un succès historique et une avancée majeure pour la conquête spatiale. Cette prouesse technique doit permettre de réduire considérablement les coûts des futurs lancements spatiaux et d'augmenter leur fréquence.",
+        "plain": "EN CLAIR : Pour la première fois, la fusée géante d'Elon Musk a réussi à faire revenir ses deux étages sur la Terre après son vol. Cela permettra de réutiliser l'ensemble du matériel et d'abaisser les coûts d'accès à l'espace.",
+        "chart": null,
+        "stakes": [
+          "SpaceX pourra-t-elle rapidement commercialiser des vols entièrement réutilisables ?",
+          "Comment les concurrents européens et américains s'adapteront-ils à cette rupture technologique ?",
+          "Cette réussite permettra-t-elle de respecter le calendrier des futures missions lunaires et martiennes ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Elon Musk salue une «avancée fondamentale» après la récupération des deux étages de sa mégafusée Starship",
+            "link": "https://www.liberation.fr/sciences/espace/elon-musk-salue-une-avancee-fondamentale-apres-la-recuperation-des-deux-etages-de-sa-megafusee-starship-20261222_LFOFWACWWNDQDE3ZNUX65VPJXY/",
+            "publishedAt": "2026-12-22T20:52:54.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "SpaceX a récupéré le deuxième étage de sa mégafusée Starship : Elon Musk salue « une avancée fondamentale » pour la conquête spatiale",
+            "link": "https://www.ouest-france.fr/sciences/espace/spacex-a-recupere-le-deuxieme-etage-de-sa-megafusee-starship-reussissant-un-double-rattrapage-inedit-3f968018-fe3b-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-22T20:01:09.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "France 24",
+            "title": "SpaceX rattrape le deuxième étage de sa fusée Starship, une double récupération historique",
+            "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique",
+            "publishedAt": "2026-12-22T20:07:22.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "RFI",
+            "title": "Seizième vol d'essai du Starship: nouveau pari réussi pour l'entreprise SpaceX",
+            "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261222-seizi%C3%A8me-vol-d-essai-du-starship-nouveau-pari-r%C3%A9ussi-pour-l-entreprise-spacex",
+            "publishedAt": "2026-12-22T19:47:40.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Euronews",
+            "title": "SpaceX réussit une première mondiale : la récupération totale de Starship",
+            "link": "https://fr.euronews.com/2026/12/22/spacex-reussit-une-premiere-mondiale-la-recuperation-totale-de-starship",
+            "publishedAt": "2026-12-22T20:40:55.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "SpaceX réussit à récupérer les deux étages de sa mégafusée Starship, une étape majeure vers des fusées entièrement réutilisables",
+            "link": "https://www.lemonde.fr/sciences/article/2026/12/22/spacex-reussit-a-recuperer-les-deux-etages-de-sa-megafusee-starship-une-etape-majeure-vers-des-fusees-entierement-reutilisables_6824568_1650684.html",
+            "publishedAt": "2026-12-22T20:55:31.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTM5MTliNmI1MTZlZjgwYzkzNWM2YjM2ZjMxZGE3Yzk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=602ca8edb0703bddae3689470b1d045660245a257e423e821b06f3d8d639980a",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/sciences/espace/spacex-a-recupere-le-deuxieme-etage-de-sa-megafusee-starship-reussissant-un-double-rattrapage-inedit-3f968018-fe3b-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        "i18n": {
+          "en": {
+            "title": "SpaceX Successfully Recovers Starship Rocket in Full",
+            "context": "The space company SpaceX is developing Starship, a heavy-lift launch vehicle designed for economical, long-distance space flight. The company's main goal is to make the entire apparatus reusable after each mission.",
+            "summary": "During its latest test in Texas, SpaceX successfully recovered both elements constituting its Starship launcher simultaneously for the first time. Both the main booster and the orbital spacecraft returned to land with precision on the launch tower. The company's leader, Elon Musk, hailed a historic success and a major breakthrough for space exploration. This technical feat is expected to significantly reduce the costs of future space launches and increase their frequency.",
+            "plain": "IN SHORT: For the first time, Elon Musk's giant rocket successfully brought both of its stages back to Earth after flight. This will allow all the equipment to be reused and lower the costs of access to space.",
+            "stakes": [
+              "Will SpaceX be able to quickly commercialize fully reusable flights?",
+              "How will European and American competitors adapt to this technological breakthrough?",
+              "Will this success make it possible to meet the schedule for future lunar and Martian missions?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "SpaceX logra la recuperación completa de su cohete Starship",
+            "context": "La empresa espacial SpaceX está desarrollando Starship, un lanzador pesado diseñado para realizar vuelos espaciales económicos y de larga distancia. El objetivo principal de la empresa es que la totalidad del aparato sea reutilizable tras cada misión.",
+            "summary": "Durante su última prueba en Texas, SpaceX logró por primera vez recuperar simultáneamente los dos elementos que constituyen su lanzador Starship. Tanto el propulsor principal como la nave orbital regresaron para aterrizar con precisión en la torre de lanzamiento. El dirigente de la empresa, Elon Musk, saludó un éxito histórico y un avance mayor para la conquista espacial. Esta proeza técnica debe permitir reducir considerablemente los costes de los futuros lanzamientos espaciales y aumentar su frecuencia.",
+            "plain": "EN CLARO: Por primera vez, el cohete gigante de Elon Musk logró hacer regresar sus dos etapas a la Tierra tras su vuelo. Esto permitirá reutilizar todo el material y abaratar los costes de acceso al espacio.",
+            "stakes": [
+              "¿Podrá SpaceX comercializar rápidamente vuelos totalmente reutilizables?",
+              "¿Cómo se adaptarán los competidores europeos y estadounidenses a esta ruptura tecnológica?",
+              "¿Permitirá este éxito respetar el calendario de las futuras misiones lunares y marcianas?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sabe8ce3be3",
+        "topic": "justice",
+        "title": "L'Office anti-stupéfiants alerte sur l'expansion du narcotrafic en France",
+        "context": "Le trafic de stupéfiants s'est intensifié ces dernières années en France, s'accompagnant d'une hausse des violences armées et d'une diversification des réseaux de distribution.",
+        "summary": "Dans un rapport confidentiel, l'Office anti-stupéfiants (Ofast) anticipe un possible doublement de l'activité du narcotrafic d'ici 2030. L'organisme s'inquiète de la saturation des services d'enquête et de justice, qui réduit les capacités d'action de l'État. Ces craintes sont illustrées par les violences récurrentes enregistrées dans le Nord, notamment après des fusillades mortelles à Lille et Roubaix, ainsi qu'à Toulouse où le marché de la drogue se réorganise. Parallèlement, une armurerie de Strasbourg est suspectée d'avoir alimenté des trafiquants avec plus d'un millier d'armes.",
+        "plain": "EN CLAIR : Les services spécialisés redoutent une forte augmentation du trafic de drogue dans les prochaines années. La multiplication des fusillades et des trafics d'armes illustre les difficultés des autorités à stopper cette criminalité.",
+        "chart": null,
+        "stakes": [
+          "Quelles mesures législatives ou policières seront prises pour renforcer la riposte de l'État ?",
+          "Comment désengorger la chaîne judiciaire face à l'afflux des dossiers de narcotrafic ?",
+          "Quelles actions cibleront l'approvisionnement illégal en armes à feu sur le territoire ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "\"C'est vraiment du crime organisé\" : un père et ses fils soupçonnés de trafic d'armes international",
+            "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/c-est-vraiment-du-crime-organise-un-pere-et-ses-fils-soupconnes-de-trafic-d-armes-international_8340620.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-22T19:47:23.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde",
+            "title": "L’Office anti-stupéfiants alerte sur un possible « doublement » du marché du narcotrafic en France « d’ici à 2030 »",
+            "link": "https://www.lemonde.fr/societe/article/2026/12/22/l-office-antistupefiants-alerte-sur-un-possible-doublement-du-marche-du-narcotrafic-en-france-d-ici-a-2030_6824546_3224.html",
+            "publishedAt": "2026-12-22T17:05:39.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Figaro",
+            "title": "Meurtres, enlèvements, incendies, menaces… Les villes du Nord gangrenées par la violence du trafic de drogue",
+            "link": "https://www.lefigaro.fr/actualite-france/meurtres-enlevements-incendies-menaces-les-villes-du-nord-gangrenees-par-la-violence-du-trafic-de-drogue-20261222",
+            "publishedAt": "2026-12-22T19:29:51.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "Clandestins, jeunes filles, rave parties… Les nouveaux visages du narcotrafic à Toulouse",
+            "link": "https://www.valeursactuelles.com/clubvaleurs/regions/occitanie/haute-garonne/toulouse/societe/clandestins-jeunes-filles-rave-parties-les-nouveaux-visages-du-narcotrafic-a-toulouse",
+            "publishedAt": "2026-12-22T17:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/9og_TqodCgmBFZC9jyN1jEDHBZo/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/22/6b2ad2abea05c930197459.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/c-est-vraiment-du-crime-organise-un-pere-et-ses-fils-soupconnes-de-trafic-d-armes-international_8340620.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Anti-Drug Office Warns of Narcotics Trafficking Expansion in France",
+            "context": "Drug trafficking has intensified in recent years in France, accompanied by a rise in armed violence and a diversification of distribution networks.",
+            "summary": "In a confidential report, the Anti-Drug Office (Ofast) anticipates a potential doubling of narcotics trafficking activity by 2030. The agency is concerned about the saturation of investigative and judicial services, which reduces the state's capacity to take action. These fears are illustrated by recurrent violence recorded in the North, particularly after fatal shootings in Lille and Roubaix, as well as in Toulouse where the drug market is reorganizing. At the same time, a Strasbourg armory is suspected of having supplied traffickers with over a thousand weapons.",
+            "plain": "IN SHORT: Specialized services fear a sharp increase in drug trafficking in the coming years. The multiplication of shootings and arms trafficking illustrates the authorities' difficulties in stopping this criminality.",
+            "stakes": [
+              "What legislative or police measures will be taken to strengthen the state's response?",
+              "How can the judicial chain be unclogged in the face of the influx of drug trafficking cases?",
+              "What actions will target the illegal supply of firearms in the territory?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "La Oficina Antidroga advierte sobre la expansión del narcotráfico en Francia",
+            "context": "El tráfico de drogas se ha intensificado en los últimos años en Francia, acompañado de un aumento de la violencia armada y de una diversificación de las redes de distribución.",
+            "summary": "En un informe confidencial, la Oficina Antidroga (Ofast) anticipa un posible recrudecimiento o duplicación de la actividad del narcotráfico de aquí a 2030. El organismo se muestra preocupado por la saturación de los servicios de investigación y de justicia, lo que reduce las capacidades de acción del Estado. Estos temores se ilustran con la violencia recurrente registrada en el Norte, en particular tras los tiroteos mortales en Lille y Roubaix, así como en Toulouse, donde el mercado de la droga se está reorganizando. Paralelamente, se sospecha que una armería de Estrasburgo ha suministrado a los traficantes más de un millar de armas.",
+            "plain": "EN CLARO: Los servicios especializados temen un fuerte aumento del tráfico de drogas en los próximos años. La multiplicación de los tiroteos y del tráfico de armas ilustra las dificultades de las autoridades para frenar esta criminalidad.",
+            "stakes": [
+              "¿Qué medidas legislativas o policiales se adoptarán para reforzar la respuesta del Estado?",
+              "¿Cómo descongestionar la cadena judicial ante la afluencia de expedientes de narcotráfico?",
+              "¿Qué acciones se dirigirán contra el suministro ilegal de armas de fuego en el territorio?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s08f5f357fc",
+        "topic": "economie",
+        "title": "Canal+ rehausse ses tarifs et menace le financement du cinéma",
+        "context": "Dans le cadre du budget de l'État pour 2027, les autorités ont entériné une hausse de la taxe sur la valeur ajoutée (TVA) appliquée aux services de télévision payante, la faisant passer à 20 %.",
+        "summary": "Le groupe audiovisuel Canal+ a annoncé qu'il allait répercuter la revalorisation de la TVA sur le montant des abonnements mensuels de ses clients à partir de l'année prochaine. En réaction à cette modification fiscale, le premier financeur privé du septième art en France menace de résilier ses accords interprofessionnels avec le secteur. Un sénateur chargé des questions culturelles a déploré cette situation, estimant que le désengagement potentiel de la chaîne risquerait de déstabiliser l'ensemble du modèle économique du cinéma français.",
+        "plain": "EN CLAIR : Canal+ augmente le prix de ses abonnements en raison d'une hausse des taxes décidée dans le budget national. L'entreprise menace de couper ses financements au cinéma français.",
+        "chart": null,
+        "stakes": [
+          "Quel sera l'impact du réajustement tarifaire sur la fidélité des abonnés de Canal+ ?",
+          "Comment la filière cinématographique compensera-t-elle une éventuelle baisse des investissements de son principal partenaire ?",
+          "Le gouvernement envisagera-t-il des aménagements fiscaux pour préserver la création culturelle ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Danger pour le cinéma : la hausse de la TVA de Canal+ peut \"déstabiliser le système\", déplore un sénateur chargé de la culture",
+            "link": "https://www.franceinfo.fr/culture/cinema/danger-pour-le-cinema-la-hausse-de-la-tva-de-canal-peut-destabiliser-le-systeme-deplore-un-senateur-charge-de-la-culture_8340341.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-22T16:55:54.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Canal+ : augmentation des tarifs en vue pour les abonnés après le passage de la TVA à 20 %",
+            "link": "https://www.liberation.fr/economie/medias/canal-augmentation-des-tarifs-en-vue-pour-les-abonnes-apres-le-passage-de-la-tva-a-20-20261222_BNQ4WOITCZHGTJBF3IYBQXHZEY/",
+            "publishedAt": "2026-12-22T18:37:59.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/HZgVxyLiTcNdI0nlbzfZfpJhonw/0x0:5418x3047/432x243/filters:format(jpg)/2026/12/22/6b2aa76023776704289062.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/culture/cinema/danger-pour-le-cinema-la-hausse-de-la-tva-de-canal-peut-destabiliser-le-systeme-deplore-un-senateur-charge-de-la-culture_8340341.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Canal+ Raises Prices and Threatens Cinema Financing",
+            "context": "As part of the 2027 state budget, authorities have endorsed an increase in the value-added tax (VAT) applied to pay-TV services, bringing it to 20%.",
+            "summary": "The audiovisual group Canal+ has announced that it will pass on the VAT adjustment to the monthly subscription amounts of its customers starting next year. In reaction to this tax modification, the leading private financier of the seventh art in France is threatening to terminate its interprofessional agreements with the sector. A senator in charge of cultural issues has deplored this situation, estimating that the channel's potential withdrawal risks destabilizing the entire economic model of French cinema.",
+            "plain": "IN SHORT: Canal+ is increasing the price of its subscriptions due to a tax hike decided in the national budget. The company is threatening to cut its funding for French cinema.",
+            "stakes": [
+              "What will be the impact of the price readjustment on the loyalty of Canal+ subscribers?",
+              "How will the film industry compensate for a potential drop in investments from its main partner?",
+              "Will the government consider tax adjustments to preserve cultural creation?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Canal+ sube sus tarifas y amenaza la financiación del cine",
+            "context": "En el marco de los presupuestos estatales para 2027, las autoridades han ratificado un aumento del impuesto sobre el valor añadido (IVA) aplicado a los servicios de televisión de pago, elevándolo al 20 %.",
+            "summary": "El grupo audiovisual Canal+ ha anunciado que repercutirá la revalorización del IVA en el importe de las suscripciones mensuales de sus clientes a partir del próximo año. En reacción a esta modificación fiscal, el principal financiador privado del séptimo arte en Francia amenaza con rescindir sus acuerdos interprofesionales con el sector. Un senador encargado de asuntos culturales ha lamentado esta situación, estimando que el posible desvinculamiento del canal correría el riesgo de desestabilizar todo el modelo económico del cine francés.",
+            "plain": "EN CLARO: Canal+ sube el precio de sus abonos debido a un aumento de los impuestos decidido en el presupuesto nacional. La empresa amenaza con cortar su financiación al cine francés.",
+            "stakes": [
+              "¿Cuál será el impacto del reajuste de tarifas en la fidelidad de los abonados de Canal+?",
+              "¿Cómo compensará el sector cinematográfico una eventual bajada de las inversiones de su principal socio?",
+              "¿Se planteará el gobierno ajustes fiscales para preservar la creación cultural?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sb9c3018a91",
+        "topic": "sciences_tech",
+        "title": "Multiplication des cyberattaques et mise en garde sur l'argent liquide",
+        "context": "Les attaques informatiques ciblant les entreprises, les médias et les services publics se multiplient mondialement, favorisées par la sophistication des outils numériques.",
+        "summary": "Face au risque croissant de fuites de données et d'intrusions, plusieurs médias ont été piratés en France et des institutions appliquent des fermetures préventives d'applications. Les spécialistes rappellent les consignes de sécurité élémentaires pour protéger les informations personnelles après un piratage. En parallèle, la Banque centrale européenne a surpris en recommandant aux ménages de conserver des réserves minimales d'argent liquide. Cette mise en garde vise à prémunir les citoyens contre les conséquences d'éventuelles pannes des réseaux bancaires en cas de cyberattaque d'ampleur.",
+        "plain": "EN CLAIR : Les piratages informatiques touchent de plus en plus d'organisations en France et dans le monde. Pour faire face à d'éventuels blocages des cartes bancaires, les institutions conseillent de garder un peu d'argent comptant chez soi.",
+        "chart": null,
+        "stakes": [
+          "Comment les services publics et privés peuvent-ils renforcer leurs défenses face aux piratages ?",
+          "Le développement du paiement sans contact fragilise-t-il la résilience économique en cas de crise informatique ?",
+          "Quelles sanctions ou régulations internationales seront adoptées contre les cybercriminels ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "Cyberattaques : que faire si mes données ont fuité ?",
+            "link": "https://www.humanite.fr/societe/cyberattaque/cyberattaques-que-faire-si-mes-donnees-ont-fuite",
+            "publishedAt": "2026-12-22T17:55:38.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Face aux cyberattaques, faut-il paniquer ?",
+            "link": "https://www.humanite.fr/social-et-economie/banque-centrale-europeenne/face-aux-cyberattaques-faut-il-paniquer",
+            "publishedAt": "2026-12-22T17:44:39.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "Argent liquide : la BCE conseille de faire des réserves",
+            "link": "https://www.valeursactuelles.com/economie/argent-liquide-la-bce-conseille-de-faire-des-reserves",
+            "publishedAt": "2026-12-22T19:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "Cybersécurité : les autorités alertent sur un Noël à risque",
+            "link": "https://www.politico.eu/article/cybersecurite-les-autorites-alertent-sur-un-noel-a-risque/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-22T17:27:04.000Z",
+            "lang": "en",
+            "country": "BE"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Journalists’ data stolen in France cyberattack",
+            "link": "https://www.straitstimes.com/world/europe/journalists-data-stolen-in-france-cyberattack",
+            "publishedAt": "2026-12-22T20:49:49.000Z",
+            "lang": "en",
+            "country": "SG"
+          },
+          {
+            "name": "France 24",
+            "title": "\"Tout-numérique\" : à quel point sommes-nous vulnérables face aux cyberattaques ?",
+            "link": "https://www.france24.com/fr/%C3%A9co-tech/20261222-tout-num%C3%A9rique-%C3%A0-quel-point-sommes-nous-vuln%C3%A9rables-face-aux-cyberattaques",
+            "publishedAt": "2026-12-22T20:14:43.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/iStock-2222587920.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/societe/cyberattaque/cyberattaques-que-faire-si-mes-donnees-ont-fuite"
+        },
+        "i18n": {
+          "en": {
+            "title": "Multiplication of Cyberattacks and Warning on Cash",
+            "context": "Computer attacks targeting businesses, media, and public services are multiplying globally, favored by the sophistication of digital tools.",
+            "summary": "Faced with the growing risk of data leaks and intrusions, several media outlets have been hacked in France, and institutions are implementing preventative closures of applications. Specialists are reminding people of basic security instructions to protect personal information after a hack. At the same time, the European Central Bank surprised by recommending that households keep minimal reserves of cash. This warning aims to protect citizens against the consequences of potential banking network failures in the event of a large-scale cyberattack.",
+            "plain": "IN SHORT: Computer hacks are affecting more and more organizations in France and around the world. To cope with potential blocking of bank cards, institutions advise keeping a little cash at home.",
+            "stakes": [
+              "How can public and private services strengthen their defenses against hacking?",
+              "Does the development of contactless payment undermine economic resilience in the event of an IT crisis?",
+              "What international sanctions or regulations will be adopted against cybercriminals?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Multiplicación de ciberataques y advertencia sobre el dinero en efectivo",
+            "context": "Los ataques informáticos dirigidos contra empresas, medios de comunicación y servicios públicos se multiplican a nivel mundial, favorecidos por la sofisticación de las herramientas digitales.",
+            "summary": "Frente al creciente riesgo de fugas de datos e intrusiones, varios medios de comunicación han sido pirateados en Francia y las instituciones están aplicando cierres preventivos de aplicaciones. Los especialistas recuerdan las consignas de seguridad elementales para proteger la información personal tras un pirateo. Paralelamente, el Banco Central Europeo ha sorprendido al recomendar a los hogares que conserven reservas mínimas de dinero en efectivo. Esta advertencia tiene como objetivo prevenir a los ciudadanos contra las consecuencias de eventuales fallos de las redes bancarias en caso de un ciberataque de gran envergadura.",
+            "plain": "EN CLARO: Los pirateos informáticos afectan a cada vez más organizaciones en Francia y en el mundo. Para hacer frente a posibles bloqueos de las tarjetas bancarias, las instituciones aconsejan guardar un poco de dinero en efectivo en casa.",
+            "stakes": [
+              "¿Cómo pueden los servicios públicos y privados reforzar sus defensas frente a los pirateos?",
+              "¿Debilita el desarrollo del pago sin contacto la resiliencia económica en caso de crisis informática?",
+              "¿Qué sanciones o regulaciones internacionales se adoptarán contra los ciberdelincuentes?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "seafc291374",
+        "topic": "international",
+        "title": "Projets de trêve hivernale en Ukraine malgré la poursuite des frappes",
+        "context": "La guerre entre la Russie et l'Ukraine se poursuit depuis près de cinq ans, marquée par des attaques régulières sur les réseaux énergétiques et les infrastructures urbaines.",
+        "summary": "À la veille des fêtes de fin d'année, un accord supervisé par les États-Unis prévoit l'instauration de trois courtes trêves dans les combats entre les forces russes et ukrainiennes. Cet apaisement temporaire a fait l'objet d'échanges téléphoniques entre Volodymyr Zelensky et Donald Trump. Néanmoins, les affrontements restent d'une extrême violence sur le terrain : la ville de Zaporijia a subi des bombardements russes intensifs durant plusieurs heures, tandis que l'Ukraine affirme avoir testé avec succès son tout premier missile balistique produit localement.",
+        "plain": "EN CLAIR : De courtes pauses dans les combats sont prévues pour les fêtes de fin d'année. Malgré cela, les affrontements et les bombardements se poursuivent sur le terrain.",
+        "chart": null,
+        "stakes": [
+          "Les trêves de fin d'année ouvriront-elles la voie à de négociations de paix plus larges ?",
+          "Comment l'émergence d'armements ukrainiens autonomes modifiera-t-elle le rapport de forces ?",
+          "La population civile ukrainienne pourra-t-elle bénéficier d'un répit durable pendant l'hiver ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia",
+            "link": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html",
+            "publishedAt": "2026-12-22T19:55:38.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Figaro",
+            "title": "Ukraine : sous un déluge de bombes russes, Zaporijjia nouvelle cible de la guerre des ponts",
+            "link": "https://www.lefigaro.fr/international/ukraine-sous-un-deluge-de-bombes-russes-zaporijjia-nouvelle-cible-de-la-guerre-des-ponts-20261222",
+            "publishedAt": "2026-12-22T20:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Guerre en Ukraine : Zelensky discute de la trêve avec Trump ; tensions entre la Russie et l’Arménie",
+            "link": "https://www.la-croix.com/international/ukraine-russie-jour-1763-point-conflit-ukrainien-poutine-aujourdhui-20261222",
+            "publishedAt": "2026-12-22T20:17:02.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Guerre en Ukraine : pour la première fois en cinq ans, Moscou et Kiev doivent débuter un cycle de trois trêves",
+            "link": "https://www.humanite.fr/monde/etats-unis/guerre-en-ukraine-pour-la-premiere-fois-en-cinq-ans-moscou-et-kiev-doivent-debuter-un-cycle-de-trois-treves",
+            "publishedAt": "2026-12-22T18:12:05.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Deutsche Welle",
+            "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+            "link": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-22T20:38:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Zelenskyy claims first successful strike on a Russian target using a Ukrainian ballistic missile",
+            "link": "https://www.thehindu.com/news/international/zelenskyy-claims-first-successful-strike-on-a-russian-target-using-a-ukrainian-ballistic-missile/article71846424.ece",
+            "publishedAt": "2026-12-22T16:49:21.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "RFI",
+            "title": "Volodymyr Zelensky et Donald Trump se sont entretenus avant les trêves de fin d'année en Ukraine",
+            "link": "https://www.rfi.fr/fr/europe/20261222-volodymyr-zelensky-et-donald-trump-se-sont-entretenus-avant-les-tr%C3%AAves-de-fin-d-ann%C3%A9e-en-ukraine",
+            "publishedAt": "2026-12-22T17:31:45.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/20/516/0/6192/3096/644/322/60/0/a62a74b_ftp-1-eeykmmmarz5v-2026-12-20t152448z-551481597-rc2nbpa432jk-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Winter truce projects in Ukraine despite ongoing strikes",
+            "context": "The war between Russia and Ukraine has been ongoing for nearly five years, marked by regular attacks on energy networks and urban infrastructure.",
+            "summary": "On the eve of the year-end holidays, a US-supervised agreement provides for the establishment of three short truces in the fighting between Russian and Ukrainian forces. This temporary easing was the subject of telephone exchanges between Volodymyr Zelensky and Donald Trump. Nevertheless, clashes remain extremely violent on the ground: the city of Zaporizhzhia suffered intensive Russian bombardment for several hours, while Ukraine claims to have successfully tested its very first locally produced ballistic missile.",
+            "plain": "IN CLEAR: Short pauses in fighting are planned for the year-end holidays. Despite this, clashes and bombardments continue on the ground.",
+            "stakes": [
+              "Will the year-end truces pave the way for broader peace negotiations?",
+              "How will the emergence of autonomous Ukrainian weaponry alter the balance of power?",
+              "Will the Ukrainian civilian population be able to benefit from lasting respite during the winter?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Proyectos de tregua invernal en Ucrania a pesar de la continuación de los ataques",
+            "context": "La guerra entre Rusia y Ucrania dura desde hace casi cinco años, marcada por ataques regulares a las redes energéticas y las infraestructuras urbanas.",
+            "summary": "En vísperas de las fiestas de fin de año, un acuerdo supervisado por Estados Unidos prevé el establecimiento de tres breves treguas en los combates entre las fuerzas rusas y ucranianas. Este apaciguamiento temporal fue objeto de conversaciones telefónicas entre Volodymyr Zelensky y Donald Trump. Sin embargo, los enfrentamientos siguen siendo de una extrema violencia sobre el terreno: la ciudad de Zaporiyia sufrió bombardeos rusos intensivos durante varias horas, mientras que Ucrania afirma haber probado con éxito su primer misil balístico producido localmente.",
+            "plain": "EN CLARO: Se prevén breves pausas en los combates para las fiestas de fin de año. A pesar de ello, los enfrentamientos y bombardeos continúan sobre el terreno.",
+            "stakes": [
+              "¿Abrirán las treguas de fin de año el camino hacia negociaciones de paz más amplias?",
+              "¿Cómo modificará el surgimiento de armamento ucraniano autónomo la relación de fuerzas?",
+              "¿Podrá la población civil ucraniana beneficiarse de un respiro duradero durante el invierno?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sff9ab203c0",
+        "topic": "sante",
+        "title": "Saturation précoce du numéro 15 et des services de soins",
+        "context": "Les autorités de santé ont mis en place une réorganisation de l'accès aux soins non programmés pour désengorger les urgences hospitalières et mieux orienter les patients.",
+        "summary": "Avant même le pic des maladies et virus de la période hivernale, le service d'assistance médicale urgente enregistre un volume d'appels en forte augmentation. À peine généralisée, la nouvelle réforme d'orientation médicale se retrouve déjà saturée sous la pression des demandes. Les professionnels du secteur alertent sur le manque de moyens humains et matériels pour traiter l'ensemble des sollicitations téléphoniques et réclament des renforts d'urgence.",
+        "plain": "EN CLAIR : Le service téléphonique d'urgence médicale du 15 est débordé avant même les épidémies de l'hiver. Les professionnels estiment que les réformes récentes ne suffisent pas.",
+        "chart": null,
+        "stakes": [
+          "Le système de soins parviendra-t-il à absorber l'afflux de patients pendant l'hiver ?",
+          "Quelles mesures correctives seront apportées pour soutenir les centres de régulation médicale ?",
+          "Faut-il revoir la prise en charge de la médecine de ville en dehors des heures d'ouverture ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Le 15, à peine réformé, déjà saturé",
+            "link": "https://www.liberation.fr/idees-et-debats/editorial/le-15-a-peine-reforme-deja-sature-20261222_XWOSRLJFRZHP5KWJJ66YK3PKJE/",
+            "publishedAt": "2026-12-22T19:07:06.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": null,
+        "i18n": {
+          "en": {
+            "title": "Early saturation of the 15 hotline and healthcare services",
+            "context": "Health authorities have reorganized access to unscheduled care to decongest hospital emergency departments and better direct patients.",
+            "summary": "Even before the peak of winter illnesses and viruses, the emergency medical assistance service is recording a sharp increase in call volume. Barely generalized, the new medical orientation reform is already becoming saturated under the pressure of requests. Sector professionals are sounding the alarm over the lack of human and material resources to handle all telephone requests and are demanding emergency reinforcements.",
+            "plain": "IN CLEAR: The 15 medical emergency telephone service is overwhelmed even before the winter epidemics. Professionals consider that recent reforms are not enough.",
+            "stakes": [
+              "Will the healthcare system manage to absorb the influx of patients during the winter?",
+              "What corrective measures will be taken to support medical regulation centers?",
+              "Should the management of out-of-hours community medicine be reviewed?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Saturación precoz del número 15 y de los servicios de atención médica",
+            "context": "Las autoridades sanitarias han puesto en marcha una reorganización del acceso a la atención no programada para descongestionar las urgencias hospitalarias y orientar mejor a los pacientes.",
+            "summary": "Incluso antes del pico de enfermedades y virus de la temporada invernal, el servicio de asistencia médica urgente registra un volumen de llamadas en fuerte aumento. Apenas generalizada, la nueva reforma de orientación médica ya se encuentra saturada bajo la presión de las demandas. Los profesionales del sector alertan sobre la falta de medios humanos y materiales para tratar todas las solicitudes telefónicas y reclaman refuerzos de urgencia.",
+            "plain": "EN CLARO: El servicio telefónico de urgencias médicas del 15 está desbordado antes incluso de las epidemias de invierno. Los profesionales estiman que las reformas recientes no bastan.",
+            "stakes": [
+              "¿Logrará el sistema sanitario absorber la afluencia de pacientes durante el invierno?",
+              "¿Qué medidas correctivas se adoptarán para apoyar a los centros de regulación médica?",
+              "¿Es necesario revisar la atención de la medicina ambulatoria fuera de las horas de apertura?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sadf1e4f1d5",
+        "topic": "societe",
+        "title": "La Cour des comptes dresse un bilan critique de l'action publique outre-mer",
+        "context": "Les collectivités d'Outre-mer font face à des précarités structurelles majeures en matière de logement, d'infrastructures et d'accès aux services de base.",
+        "summary": "Dans un rapport de synthèse, la Cour des comptes remet en cause l'efficacité globale de l'action menée par l'État dans les territoires d'Outre-mer. Les magistrats dénoncent la fragmentation des financements et l'absence d'impact concret des fonds engagés sur la vie des habitants. L'association L'Humanité illustre cette situation à Mayotte, soulignant les conséquences des opérations de démolition de bidonvilles menées sans relogement adéquat ni accompagnement social pour les personnes expulsées.",
+        "plain": "EN CLAIR : Les juges financiers estiment que l'argent dépensé par l'État dans les territoires d'Outre-mer est mal géré. Ils dénoncent un manque d'efficacité qui aggrave les difficultés des habitants.",
+        "chart": null,
+        "stakes": [
+          "L'État modifiera-t-il sa stratégie financière et administrative dans les Outre-mer ?",
+          "Comment assurer un relogement digne aux populations touchées par les démolitions à Mayotte ?",
+          "Quels mécanismes seront mis en place pour évaluer l'efficacité des investissements publics ?"
+        ],
+        "sources": [
+          {
+            "name": "La Croix",
+            "title": "Outre-mer : la Cour des comptes fustige l’État pour la « faible efficacité » des moyens engagés",
+            "link": "https://www.la-croix.com/politique/outre-mer-la-cour-des-comptes-fustige-l-etat-pour-la-faible-efficacite-des-moyens-engages-20261222",
+            "publishedAt": "2026-12-22T18:13:55.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Mayotte est au bord de l’épuisement, réveillons-nous de ce cauchemar",
+            "link": "https://www.humanite.fr/culture-et-savoir/acces-a-leau/mayotte-est-au-bord-de-lepuisement-reveillons-nous-de-ce-cauchemar",
+            "publishedAt": "2026-12-22T18:18:51.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/22/2620646-la-cour-des-comptes-pointe-la-faible-efficacite-de.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/politique/outre-mer-la-cour-des-comptes-fustige-l-etat-pour-la-faible-efficacite-des-moyens-engages-20261222"
+        },
+        "i18n": {
+          "en": {
+            "title": "The Court of Auditors issues a critical assessment of public action overseas",
+            "context": "Overseas collectivities face major structural precariousness in terms of housing, infrastructure, and access to basic services.",
+            "summary": "In a synthesis report, the Court of Auditors questions the overall effectiveness of the action taken by the state in overseas territories. The magistrates denounce the fragmentation of funding and the lack of concrete impact of committed funds on the lives of inhabitants. The association L'Humanité illustrates this situation in Mayotte, highlighting the consequences of slum demolition operations carried out without adequate rehousing or social support for evicted persons.",
+            "plain": "IN CLEAR: Financial judges consider that the money spent by the state in overseas territories is poorly managed. They denounce a lack of efficiency that worsens the difficulties of the inhabitants.",
+            "stakes": [
+              "Will the state modify its financial and administrative strategy in the overseas territories?",
+              "How to ensure dignified rehousing for populations affected by demolitions in Mayotte?",
+              "What mechanisms will be put in place to evaluate the effectiveness of public investments?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "El Tribunal de Cuentas presenta un balance crítico de la acción pública en ultramar",
+            "context": "Las colectividades de ultramar se enfrentan a una precariedad estructural importante en materia de vivienda, infraestructuras y acceso a los servicios básicos.",
+            "summary": "En un informe de síntesis, el Tribunal de Cuentas cuestiona la eficacia global de la acción llevada a cabo por el Estado en los territorios de ultramar. Los magistrados denuncian la fragmentación de la financiación y la ausencia de impacto concreto de los fondos comprometidos en la vida de los habitantes. La asociación L'Humanité ilustra esta situación en Mayotte, subrayando las consecuencias de las operaciones de derribo de chabolistas realizadas sin realojamiento adecuado ni acompañamiento social para las personas desahuciadas.",
+            "plain": "EN CLARO: Los jueces financieros estiman que el dinero gastado por el Estado en los territorios de ultramar está mal gestionado. Denuncian una falta de eficacia que agrava las dificultades de los habitantes.",
+            "stakes": [
+              "¿Modificará el Estado su estrategia financiera y administrativa en ultramar?",
+              "¿Cómo garantizar un realojamiento digno a las poblaciones afectadas por los derribos en Mayotte?",
+              "¿Qué mecanismos se pondrán en marcha para evaluar la eficacia de las inversiones públicas?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s30f0762b92",
+        "topic": "culture",
+        "title": "Contestations autour du projet de nouveaux vitraux à Notre-Dame",
+        "context": "À la suite de la réouverture de la cathédrale de Paris restaurée après l'incendie de 2019, la création de vitraux contemporains pour remplacer certaines baies du XIXe siècle suscite des débats.",
+        "summary": "Une descendante de l'architecte Eugène Viollet-le-Duc a adressé une lettre officielle au président de la République pour demander l'abandon du projet de vitraux modernes. Elle réclame la réinstallation des vitraux d'origine dessinés par son ancêtre, estimant que le remplacement prévu dénature l'œuvre historique du monument. Cette prise de parole intervient quelques jours après la présentation publique des nouveaux motifs retenus par le ministère de la Culture.",
+        "plain": "EN CLAIR : Une descendante de l'architecte historique de Notre-Dame demande à Emmanuel Macron de conserver les vitraux d'origine plutôt que de poser des créations modernes.",
+        "chart": null,
+        "stakes": [
+          "Le chef de l'État reviendra-t-il sur la décision d'installer des vitraux contemporains ?",
+          "Comment équilibrer création artistique actuelle et respect des monuments historiques ?",
+          "Quelle sera la suite judiciaire ou administrative donnée à cette demande ?"
+        ],
+        "sources": [
+          {
+            "name": "Valeurs actuelles",
+            "title": "Notre-Dame : dans une lettre adressée à Macron, la descendante de Viollet-le-Duc exige la réinstallation des vitraux d’origine",
+            "link": "https://www.valeursactuelles.com/societe/notre-dame-dans-une-lettre-adressee-a-emmanuel-macron-la-descendante-deugene-viollet-le-duc-exige-la-reinstallation-des-vitraux-dorigine",
+            "publishedAt": "2026-12-22T16:01:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.valeursactuelles.com/assets/uploads/2026/12/SIPA_01323853_000045-1200x630.jpg",
+          "credit": "Valeurs actuelles",
+          "link": "https://www.valeursactuelles.com/societe/notre-dame-dans-une-lettre-adressee-a-emmanuel-macron-la-descendante-deugene-viollet-le-duc-exige-la-reinstallation-des-vitraux-dorigine"
+        },
+        "i18n": {
+          "en": {
+            "title": "Controversy surrounding the project for new stained glass windows at Notre-Dame",
+            "context": "Following the reopening of the restored Paris cathedral after the 2019 fire, the creation of contemporary stained glass windows to replace certain 19th-century bays is sparking debate.",
+            "summary": "A descendant of architect Eugène Viollet-le-Duc has addressed an official letter to the President of the Republic asking for the abandonment of the modern stained glass window project. She demands the reinstatement of the original stained glass windows designed by her ancestor, considering that the planned replacement distorts the historic work of the monument. This statement comes a few days after the public presentation of the new motifs selected by the Ministry of Culture.",
+            "plain": "IN CLEAR: A descendant of Notre-Dame's historical architect asks Emmanuel Macron to keep the original stained glass windows rather than installing modern creations.",
+            "stakes": [
+              "Will the head of state go back on the decision to install contemporary stained glass windows?",
+              "How to balance current artistic creation and respect for historical monuments?",
+              "What legal or administrative follow-up will be given to this request?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Controversias en torno al proyecto de nuevas vidrieras en Notre-Dame",
+            "context": "Tras la reapertura de la catedral de París restaurada después del incendio de 2019, la creación de vidrieras contemporáneas para sustituir ciertos ventanales del siglo XIX suscita debates.",
+            "summary": "Una descendiente del arquitecto Eugène Viollet-le-Duc ha dirigido una carta oficial al presidente de la República para pedir el abandono del proyecto de vidrieras modernas. Reclama la reinstalación de las vidrieras originales diseñadas por su antepasado, estimando que la sustitución prevista desnaturaliza la obra histórica del monumento. Esta intervención se produce pocos días después de la presentación pública de los nuevos motivos seleccionados por el Ministerio de Cultura.",
+            "plain": "EN CLARO: Una descendiente del arquitecto histórico de Notre-Dame pide a Emmanuel Macron que conserve las vidrieras originales en lugar de colocar creaciones modernas.",
+            "stakes": [
+              "¿Se retractará el jefe del Estado de la decisión de instalar vidrieras contemporáneas?",
+              "¿Cómo equilibrar la creación artística actual y el respeto a los monumentos históricos?",
+              "¿Qué curso judicial o administrativo se dará a esta solicitud?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s5a3109aafd",
+        "topic": "economie",
+        "title": "Durcissement des contrôles américains sur les puces électroniques",
+        "context": "La compétition technologique globale autour de l'intelligence artificielle incitent les grands pays producteurs à encadrer la distribution des composants les plus performants.",
+        "summary": "Le Congrès américain a adopté un texte de loi renforçant les restrictions à l'exportation des puces électroniques et des matériels de fabrication avancés. L'objectif affiché par Washington est d'empêcher la Chine d'accéder aux technologies clés de l'intelligence artificielle. Cette initiative suscite des inquiétudes en Europe et chez des alliés asiatiques, qui craignent une rupture des chaînes d'approvisionnement et des atteintes à la souveraineté commerciale de leurs propres entreprises.",
+        "plain": "EN CLAIR : Les États-Unis renforcent les règles pour empêcher la vente de puces électroniques avancées à la Chine. Cette décision inquiète les industriels européens.",
+        "chart": null,
+        "stakes": [
+          "Quelles seront les retombées financières pour l'industrie technologique européenne ?",
+          "Comment la Chine réagira-t-elle à ces restrictions commerciales ciblées ?",
+          "L'Union européenne parviendra-t-elle à préserver son indépendance industrielle ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Les Etats-Unis durcissent le contrôle des exportations des puces électroniques pour freiner la Chine dans la course à l’IA",
+            "link": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html",
+            "publishedAt": "2026-12-22T17:38:50.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Puces électroniques : pourquoi la décision américaine de restreindre les exportations inquiète l’Europe ?",
+            "link": "https://www.la-croix.com/economie/puces-electroniques-pourquoi-la-decision-americaine-de-restreindre-les-exportations-inquiete-l-europe-20261222",
+            "publishedAt": "2026-12-22T18:45:58.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Sky News",
+            "title": "US Congress approves bill to tighten AI export controls amid Nvidia turmoil",
+            "link": "https://news.sky.com/story/us-congress-approves-bill-to-tighten-ai-export-controls-amid-nvidia-turmoil-13626660",
+            "publishedAt": "2026-12-22T01:29:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "NPR",
+            "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+            "link": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+            "publishedAt": "2026-12-22T13:19:50.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "U.S. Friends and Foes Align in Opposing Chip-Export Laws",
+            "link": "https://www.wsj.com/world/europe/u-s-friends-and-foes-align-in-opposing-chip-export-laws-a3720ae6?mod=rss_worldnews",
+            "publishedAt": "2026-12-22T18:24:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Politico Europe",
+            "title": "EU runs short of options to fend off US chip export curbs",
+            "link": "https://www.politico.eu/article/eu-seeks-talks-with-us-over-chip-curbs-holds-fire-on-retaliation/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+            "publishedAt": "2026-12-22T19:09:23.000Z",
+            "lang": "en",
+            "country": "BE"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/03/861/0/6000/3000/644/322/60/0/e6905f3_ftp-1-ctxg6dsjra2n-2026-12-03t152249z-1824973995-rc2f0pazkvp7-rtrmadp-3-nvidia-ceo-congress.JPG",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/22/les-etats-unis-durcissent-le-controle-des-exportations-des-puces-electroniques-pour-freiner-la-chine-dans-la-course-a-l-intelligence-artificielle_6824549_3234.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Tighter US controls on electronic chips",
+            "context": "Global technological competition surrounding artificial intelligence is prompting major producing countries to regulate the distribution of the highest-performing components.",
+            "summary": "The US Congress has passed legislation tightening restrictions on the export of electronic chips and advanced manufacturing equipment. The stated goal by Washington is to prevent China from accessing key artificial intelligence technologies. This initiative is causing concern in Europe and among Asian allies, who fear disruption to supply chains and harm to the commercial sovereignty of their own companies.",
+            "plain": "IN CLEAR: The United States is tightening rules to prevent the sale of advanced electronic chips to China. This decision worries European industrialists.",
+            "stakes": [
+              "What will the financial fallout be for the European tech industry?",
+              "How will China react to these targeted trade restrictions?",
+              "Will the European Union manage to preserve its industrial independence?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Endurecimiento de los controles estadounidenses sobre los chips electrónicos",
+            "context": "La competencia tecnológica global en torno a la inteligencia artificial incita a los grandes países productores a enmarcar la distribución de los componentes más potentes.",
+            "summary": "El Congreso estadounidense ha adoptado un texto de ley que refuerza las restricciones a la exportación de chips electrónicos y equipos de fabricación avanzados. El objetivo declarado por Washington es impedir que China acceda a las tecnologías clave de la inteligencia artificial. Esta iniciativa suscita preocupación en Europa y entre los aliados asiáticos, que temen una ruptura de las cadenas de suministro y atentados contra la soberanía comercial de sus propias empresas.",
+            "plain": "EN CLARO: Estados Unidos refuerza las reglas para impedir la venta de chips electrónicos avanzados a China. Esta decisión preocupa a los industriales europeos.",
+            "stakes": [
+              "¿Cuáles serán las repercusiones financieras para la industria tecnológica europea?",
+              "¿Cómo reaccionará China ante estas restricciones comerciales selectivas?",
+              "¿Logrará la Unión Europea preservar su independencia industrial?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s635c3d45dd",
+        "topic": "justice",
+        "title": "Condamnation de l'équipe médicale après la mort de Diego Maradona",
+        "context": "Le footballeur argentin Diego Maradona est décédé en novembre 2020 à son domicile des suites d'un arrêt cardiaque, alors qu'il se remettait d'une opération chirurgicale.",
+        "summary": "Le tribunal judiciaire de San Isidro a rendu son verdict dans le procès consacré aux conditions du décès de Diego Maradona. Six professionnels de santé ont été reconnus coupables d'homicide pour des manquements graves dans la prise en charge médicale du sportif. Le neurochirurgien et la psychiatre ont été condamnés à des peines de prison ferme allant de huit à dix ans, la justice estimant que les prévenus ont laissé le patient sans soins adéquats.",
+        "plain": "EN CLAIR : Six médecins et soignants ont été condamnés à des peines de prison en Argentine. La justice les a jugés coupables de négligences ayant entraîné la mort de Diego Maradona en 2020.",
+        "chart": null,
+        "stakes": [
+          "Ce jugement mettra-t-il un terme aux procédures judiciaires engagées par la famille ?",
+          "Quelles normes de responsabilité s'appliqueront désormais au suivi médical à domicile en Argentine ?",
+          "Comment le monde du sport réagira-t-il à la conclusion de ce procès médiatique ?"
+        ],
+        "sources": [
+          {
+            "name": "La Croix",
+            "title": "Mort de Maradona : six professionnels de santé reconnus coupables et condamnés",
+            "link": "https://www.la-croix.com/international/mort-de-maradona-trois-professionnels-de-sante-ecopent-de-8-a-10-ans-de-prison-20261222",
+            "publishedAt": "2026-12-22T19:26:42.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Six members of Maradona's medical team guilty of contributing to his death",
+            "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-22T17:58:06.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "Diego Maradona’s Doctor Sentenced to 10 Years in Prison in Soccer Star’s Death",
+            "link": "https://www.wsj.com/world/americas/diego-maradonas-doctor-sentenced-to-10-years-in-prison-in-soccer-stars-death-95089ca8?mod=rss_worldnews",
+            "publishedAt": "2026-12-22T18:55:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Maradona doctors convicted of criminal responsibility for his death",
+            "link": "https://www.thehindu.com/news/international/maradona-doctors-convicted-of-criminal-responsibility-for-his-death/article71846502.ece",
+            "publishedAt": "2026-12-22T17:13:37.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "Maradona doctors given prison terms of up to 10 years over football legend’s death",
+            "link": "https://www.scmp.com/news/world/americas/article/3379041/maradona-doctors-given-prison-terms-10-years-over-football-legends-death",
+            "publishedAt": "2026-12-22T16:30:17.000Z",
+            "lang": "en",
+            "country": "HK"
+          },
+          {
+            "name": "ANSA",
+            "title": "'Hanno ucciso Diego', condannato lo staff medico di Maradona",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/22/hanno-ucciso-diego-condannato-lo-staff-medico-di-maradona-_692e010f-59be-4051-92ae-fccfb610911d.html",
+            "publishedAt": "2026-12-22T19:13:49.000Z",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/22/2620514-un-fan-du-joueur-de-football-diego-maradona-devant.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/mort-de-maradona-trois-professionnels-de-sante-ecopent-de-8-a-10-ans-de-prison-20261222"
+        },
+        "i18n": {
+          "en": {
+            "title": "Medical team convicted after the death of Diego Maradona",
+            "context": "Argentine footballer Diego Maradona died in November 2020 at his home following a cardiac arrest, while he was recovering from surgery.",
+            "summary": "The court of San Isidro has delivered its verdict in the trial concerning the conditions of Diego Maradona's death. Six healthcare professionals were found guilty of manslaughter for serious failures in the sports figure's medical care. The neurosurgeon and the psychiatrist were sentenced to prison terms ranging from eight to ten years, with the court ruling that the defendants left the patient without adequate care.",
+            "plain": "IN CLEAR: Six doctors and caregivers have been sentenced to prison in Argentina. The court found them guilty of negligence that led to the death of Diego Maradona in 2020.",
+            "stakes": [
+              "Will this judgment put an end to the legal proceedings initiated by the family?",
+              "What standards of responsibility will henceforth apply to home medical monitoring in Argentina?",
+              "How will the sports world react to the conclusion of this high-profile trial?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Condena del equipo médico tras la muerte de Diego Maradona",
+            "context": "El futbolista argentino Diego Maradona falleció en noviembre de 2020 en su domicilio a consecuencia de un paro cardíaco, mientras se recuperaba de una intervención quirúrgica.",
+            "summary": "El tribunal judicial de San Isidro ha emitido su veredicto en el juicio dedicado a las condiciones de la muerte de Diego Maradona. Seis profesionales sanitarios fueron declarados culpables de homicidio por faltas graves en la atención médica del deportista. El neurocirujano y la psiquiatra fueron condenados a penas de prisión firme de entre ocho y diez años, estimando la justicia que los acusados dejaron al paciente sin los cuidados adecuados.",
+            "plain": "EN CLARO: Seis médicos y sanitarios han sido condenados a penas de prisión en Argentina. La justicia los ha considerado culpables de negligencias que provocaron la muerte de Diego Maradona en 2020.",
+            "stakes": [
+              "¿Pondrá fin esta sentencia a los procedimientos judiciales iniciados por la familia?",
+              "¿Qué normas de responsabilidad se aplicarán a partir de ahora al seguimiento médico a domicilio en Argentina?",
+              "¿Cómo reaccionará el mundo del deporte a la conclusión de este mediático juicio?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sfcd521be5f",
+        "topic": "environnement",
+        "title": "Progression du nématode du pin dans les forêts du Sud-Ouest",
+        "context": "Décelé pour la première fois en France un an plus tôt, le nématode du pin est un ver microscopique extrêmement dévastateur pour les arbres résineux.",
+        "summary": "Les services du ministère de l'Agriculture et les acteurs forestiers intensifient leurs contrôles dans le Sud-Ouest, notamment dans les Landes et le Béarn. Malgré les mesures de confinement sanitaire mises en œuvre, le parasite continue de gagner du terrain. La propagation de ce ver microscopique fait craindre des dépérissements massifs de pignons et menace l'équilibre environnemental et économique de la filière bois régionale.",
+        "plain": "EN CLAIR : Un parasite microscopique continue de se propager dans les forêts de pins du Sud-Ouest. Les autorités mettent en place des mesures d'urgence pour protéger les arbres et la filière du bois.",
+        "chart": null,
+        "stakes": [
+          "Les mesures de quarantaine réussiront-elles à stopper l'extension du parasite ?",
+          "Quel impact financier subira l'exploitation forestière régionale ?",
+          "Quelles alternatives de reboisement seront envisagées en cas de destructions majeures ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Dans les Landes, la lutte se poursuit contre le nématode du pin, parasite invisible capable de décimer des forêts",
+            "link": "https://www.franceinfo.fr/environnement/dans-les-landes-la-lutte-se-poursuit-contre-le-nematode-du-pin-parasite-invisible-capable-de-decimer-des-forets_8340206.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-22T16:21:08.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/M0lRBtHFJCQEUwIGlAK9FKh_BcQ/92x0:1407x740/432x243/filters:format(jpg)/2026/12/22/6b2a90145cc28219706711.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/environnement/dans-les-landes-la-lutte-se-poursuit-contre-le-nematode-du-pin-parasite-invisible-capable-de-decimer-des-forets_8340206.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Spread of the pine wood nematode in southwestern forests",
+            "context": "Detected for the first time in France a year earlier, the pine wood nematode is a microscopic worm that is extremely devastating to coniferous trees.",
+            "summary": "Ministry of Agriculture services and forestry stakeholders are stepping up their checks in the southwest, particularly in the Landes and Béarn regions. Despite the sanitary containment measures implemented, the parasite continues to gain ground. The spread of this microscopic worm raises fears of massive pine nut diebacks and threatens the environmental and economic balance of the regional timber industry.",
+            "plain": "IN CLEAR: A microscopic parasite continues to spread in the pine forests of the southwest. Authorities are implementing emergency measures to protect trees and the timber industry.",
+            "stakes": [
+              "Will quarantine measures succeed in stopping the spread of the parasite?",
+              "What financial impact will regional forestry operations suffer?",
+              "What reforestation alternatives will be considered in the event of major destruction?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Progresión del nematodo del pino en los bosques del suroeste",
+            "context": "Detectado por primera vez en Francia un año antes, el nematodo del pino es un gusano microscópico extremadamente devastador para los árboles coníferos.",
+            "summary": "Los servicios del Ministerio de Agricultura y los actores forestales intensifican sus controles en el suroeste, especialmente en las Landas y el Bearne. A pesar de las medidas de confinamiento sanitario implementadas, el parásito sigue ganando terreno. La propagación de este gusano microscópico hace temer muertes masivas de piñones y amenaza el equilibrio medioambiental y económico del sector maderero regional.",
+            "plain": "EN CLARO: Un parásito microscópico sigue propagándose en los bosques de pinos del suroeste. Las autoridades implementan medidas de emergencia para proteger los árboles y la industria maderera.",
+            "stakes": [
+              "¿Lograrán las medidas de cuarentena detener la expansión del parásito?",
+              "¿Qué impacto financiero sufrirá la explotación forestal regional?",
+              "¿Qué alternativas de reforestación se contemplarán en caso de destrucciones mayores?"
+            ],
+            "chart": null
+          }
+        }
+      }
+    ],
+    "monde": [
+      {
+        "id": "s8a82d65c93",
+        "topic": "international",
+        "title": "Le Premier ministre israélien Gadi Eisenkot reçu aux États-Unis",
+        "context": "Après des tensions politiques internes et un changement de direction gouvernementale en Israël, la stratégie militaire du pays au Moyen-Orient fait l'objet d'arbitrages de la part de l'administration américaine.",
+        "summary": "Le nouveau Premier ministre israélien, Gadi Eisenkot, s'est rendu en Floride pour rencontrer le président américain Donald Trump à Mar-a-Lago. Cette visite vise à harmoniser les positions des deux pays concernant la stratégie face à l'Iran, la situation à Gaza et le désarmement du Hezbollah au Liban. De son côté, l'ancien Premier ministre Benjamin Netanyahou critique vivement les décisions de son successeur et la gestion des menaces régionales.",
+        "plain": "EN CLAIR : Le nouveau dirigeant d'Israël rencontre Donald Trump aux États-Unis pour coordonner leurs actions au Moyen-Orient. Ce déplacement se produit alors que des frictions politiques persistent en Israël sur les choix militaires à adopter face à l'Iran et à ses alliés.",
+        "chart": null,
+        "stakes": [
+          "La définition d'une stratégie commune américano-israélienne face à l'Iran",
+          "La stabilité politique du nouveau gouvernement israélien face aux critiques de l'opposition",
+          "L'évolution de la situation sécuritaire au Liban et à Gaza"
+        ],
+        "sources": [
+          {
+            "name": "Sky News",
+            "title": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
+            "link": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
+            "publishedAt": "2026-12-22T08:13:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Tagesschau",
+            "title": "Israels Ministerpräsident Eisenkot trifft US-Präsident Trump in Florida",
+            "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705750.html",
+            "publishedAt": "2026-12-22T19:43:37.000Z",
+            "lang": "de",
+            "country": "DE"
+          },
+          {
+            "name": "The New York Times",
+            "title": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+            "link": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
+            "publishedAt": "2026-12-22T20:44:52.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Trump criticizes Netanyahu as he prepares to meet new Israeli prime minister",
+            "link": "https://www.washingtonpost.com/politics/2026/12/22/eisenkot-meet-trump-he-seeks-rebuild-frayed-us-israeli-relationship/",
+            "publishedAt": "2026-12-22T20:06:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Eisenkot in Catch-22 on use of force, beholden to Arab minority to stay in power, pro-Israel leader says",
+            "link": "https://www.foxnews.com/world/eisenkot-catch-22-use-force-beholden-arab-minority-stay-power-pro-israel-leader-says",
+            "publishedAt": "2026-12-22T13:43:13.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Trump set to host Israeli PM Gadi Eisenkot at Mar-a-Lago with Iran strategy topping the agenda",
+            "link": "https://www.foxnews.com/world/trump-set-host-israeli-pm-gadi-eisenkot-mar-a-lago-iran-strategy-topping-agenda",
+            "publishedAt": "2026-12-22T11:00:22.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Eisenkot lands in Florida as Netanyahu takes to Fox News",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss",
+            "publishedAt": "2026-12-22T20:27:52.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Israel raids West Bank refugee camp, dismantles settler outpost",
+            "link": "https://www.thehindu.com/news/international/israel-raids-west-bank-refugee-camp-dismantles-settler-outpost/article71846476.ece",
+            "publishedAt": "2026-12-22T17:07:00.000Z",
+            "lang": "en",
+            "country": "IN"
+          }
+        ],
+        "image": {
+          "url": "https://e3.365dm.com/26/12/1920x1080/skynews-eisenkot-israel_7439460.jpg?20261221170319",
+          "credit": "Sky News",
+          "link": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693"
+        },
+        "i18n": {
+          "en": {
+            "title": "Israeli Prime Minister Gadi Eisenkot received in the United States",
+            "context": "Following internal political tensions and a change in government leadership in Israel, the country's military strategy in the Middle East is subject to arbitration by the US administration.",
+            "summary": "The new Israeli Prime Minister, Gadi Eisenkot, traveled to Florida to meet with US President Donald Trump at Mar-a-Lago. This visit aims to align the positions of both countries regarding the strategy against Iran, the situation in Gaza, and the disarmament of Hezbollah in Lebanon. Meanwhile, former Prime Minister Benjamin Netanyahu strongly criticizes his successor's decisions and the management of regional threats.",
+            "plain": "IN CLEAR: Israel's new leader is meeting with Donald Trump in the United States to coordinate their actions in the Middle East. This trip occurs as political friction persists in Israel over military choices regarding Iran and its allies.",
+            "stakes": [
+              "The definition of a joint US-Israeli strategy against Iran",
+              "The political stability of the new Israeli government in the face of opposition criticism",
+              "The evolution of the security situation in Lebanon and Gaza"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "El primer ministro israelí Gadi Eisenkot recibido en Estados Unidos",
+            "context": "Tras tensiones políticas internas y un cambio de liderazgo gubernamental en Israel, la estrategia militar del país en Oriente Medio es objeto de arbitraje por parte de la administración estadounidense.",
+            "summary": "El nuevo primer ministro israelí, Gadi Eisenkot, viajó a Florida para reunirse con el presidente estadounidense Donald Trump en Mar-a-Lago. Esta visita busca armonizar las posturas de ambos países respecto a la estrategia frente a Irán, la situación en Gaza y el desarme de Hezbolá en el Líbano. Por su parte, el ex primer ministro Benjamín Netanyahu critica duramente las decisiones de su sucesor y la gestión de las amenazas regionales.",
+            "plain": "EN CLARO: El nuevo dirigente de Israel se reúne con Donald Trump en Estados Unidos para coordinar sus acciones en Oriente Medio. Este viaje ocurre mientras persisten fricciones políticas en Israel sobre las opciones militares a adoptar frente a Irán y sus aliados.",
+            "stakes": [
+              "La definición de una estrategia común entre Estados Unidos e Israel frente a Irán",
+              "La estabilidad política del nuevo gobierno israelí frente a las críticas de la oposición",
+              "La evolución de la situación de seguridad en el Líbano y Gaza"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sdd7cdd0182",
+        "topic": "international",
+        "title": "Explosion d'une usine d'explosifs en Serbie : le bilan monte à 20 morts",
+        "context": "Le 12 décembre, une usine fabriquant du matériel militaire et des explosifs à Baric, près de Belgrade en Serbie, a été dévastée par une violente explosion.",
+        "summary": "Le bilan de la catastrophe s'est alourdi pour atteindre au moins 20 morts et plus de 1 700 blessés. Les autorités serbes n'excluent pas la piste d'un acte de sabotage mené par des drones. Des responsables du renseignement occidental évoquent une possible opération liée à la Russie, une accusation que le Kremlin qualifie d'infondée.",
+        "plain": "EN CLAIR : L'explosion meurtrière survenue dans une usine d'armement en Serbie a fait au moins 20 morts. Une enquête est en cours pour savoir s'il s'agit d'un accident ou d'un acte de sabotage délibéré.",
+        "chart": null,
+        "stakes": [
+          "L'établissement de l'origine accidentelle ou criminelle de la déflagration",
+          "Les répercussions diplomatiques en cas de confirmation d'une piste étrangère",
+          "La sécurisation des sites industriels d'armement en Europe"
+        ],
+        "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "Corruption, jeux de pouvoir… L’ombre de la Russie derrière l’explosion meurtrière d’une usine de TNT en Serbie",
+            "link": "https://www.lefigaro.fr/international/corruption-jeux-de-pouvoir-l-ombre-de-la-russie-derriere-l-explosion-meurtriere-d-une-usine-de-tnt-en-serbie-20261222",
+            "publishedAt": "2026-12-22T19:15:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+            "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-22T12:57:35.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders",
+            "link": "https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html",
+            "publishedAt": "2026-12-22T19:28:04.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Death toll from Serbia's explosives factory blasts climbs to 20",
+            "link": "https://www.thehindu.com/news/international/death-toll-from-serbias-explosives-factory-blasts-climbs-to-20/article71846521.ece",
+            "publishedAt": "2026-12-22T17:18:34.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Drones appear to have ignited Serbia arms plant on Russian orders",
+            "link": "https://www.straitstimes.com/world/europe/drones-appear-to-have-ignited-serbia-arms-plant-on-russian-orders",
+            "publishedAt": "2026-12-22T20:18:32.000Z",
+            "lang": "en",
+            "country": "SG"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/22/bb99769e724abf1d4afab128fb294c6103cee05835a7ace207b303b1d5a59c8b.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/international/corruption-jeux-de-pouvoir-l-ombre-de-la-russie-derriere-l-explosion-meurtriere-d-une-usine-de-tnt-en-serbie-20261222"
+        },
+        "i18n": {
+          "en": {
+            "title": "Explosion at an explosives factory in Serbia: death toll rises to 20",
+            "context": "On December 12, a factory manufacturing military equipment and explosives in Baric, near Belgrade, Serbia, was devastated by a violent explosion.",
+            "summary": "The death toll from the disaster has risen to at least 20 dead and over 1,700 injured. Serbian authorities are not ruling out the possibility of a drone-led sabotage act. Western intelligence officials mention a possible operation linked to Russia, an accusation the Kremlin calls unfounded.",
+            "plain": "IN CLEAR: The deadly explosion at an arms factory in Serbia has killed at least 20 people. An investigation is underway to determine whether it was an accident or a deliberate act of sabotage.",
+            "stakes": [
+              "Establishing whether the blast was accidental or criminal in origin",
+              "Diplomatic repercussions if foreign involvement is confirmed",
+              "Securing arms manufacturing industrial sites in Europe"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Explosión de una fábrica de explosivos en Serbia: el balance asciende a 20 muertos",
+            "context": "El 12 de diciembre, una fábrica de material militar y explosivos en Baric, cerca de Belgrado (Serbia), fue devastada por una violenta explosión.",
+            "summary": "El balance de la catástrofe aumentó a al menos 20 muertos y más de 1.700 heridos. Las autoridades serias no descartan la pista de un acto de sabotaje llevado a cabo por drones. Responsables de inteligencia occidental mencionan una posible operación vinculada a Rusia, una acusación que el Kremlin califica de infundada.",
+            "plain": "EN CLARO: La mortífera explosión ocurrida en una fábrica de armamento en Serbia ha dejado al menos 20 muertos. Hay una investigación en curso para saber si se trata de un accidente o de un acto de sabotaje deliberado.",
+            "stakes": [
+              "El establecimiento del origen accidental o criminal de la deflagración",
+              "Las repercusiones diplomáticas en caso de confirmarse una pista extranjera",
+              "La seguridad de los sitios industriales de armamento en Europa"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sd406ff94ab",
+        "topic": "politique",
+        "title": "Projet de rachat du siège de la Croix-Rouge américaine par Donald Trump",
+        "context": "L'administration américaine a conclu un accord portant sur la cession d'un bâtiment historique abritant la Croix-Rouge américaine, situé à proximité immédiate de la Maison Blanche.",
+        "summary": "Le président Donald Trump a confirmé l'acquisition du siège de la Croix-Rouge américaine pour un montant de 25 millions de dollars, destiné à sa fondation et au futur agrandissement du complexe de la Maison Blanche. Cette transaction suscite de vives critiques au sein du Congrès, où des sénateurs démocrates dénoncent un prix sous-évalué et un conflit d'intérêts. L'organisation humanitaire cherche de son côté à obtenir des précisions sur cette opération.",
+        "plain": "EN CLAIR : Donald Trump souhaite acheter le bâtiment voisin du siège de la Croix-Rouge américaine pour 25 millions de dollars afin d'agrandir le domaine de la Maison Blanche. Des opposants politiques s'y opposent, jugeant que le prix est anormalement bas.",
+        "chart": null,
+        "stakes": [
+          "La légalité de la vente d'un patrimoine historique à une fondation privée",
+          "La contestation parlementaire par les élus démocrates",
+          "Le devenir des activités de la Croix-Rouge dans la capitale américaine"
+        ],
+        "sources": [
+          {
+            "name": "La Croix",
+            "title": "Trump veut s’emparer du siège de la Croix-Rouge américaine pour agrandir la Maison-Blanche",
+            "link": "https://www.la-croix.com/international/trump-veut-s-emparer-du-siege-de-la-croix-rouge-americaine-pour-agrandir-la-maison-blanche-20261222",
+            "publishedAt": "2026-12-22T18:52:33.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+            "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-22T19:51:49.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Guardian",
+            "title": "‘Shameless self-dealing’: Democratic senators slam Trump’s move to take over Red Cross headquarters",
+            "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+            "publishedAt": "2026-12-22T20:44:47.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Trump says cut-price deal to sell American Red Cross HQ will expand White House",
+            "link": "https://www.theguardian.com/us-news/2026/dec/22/trump-red-cross-headquarters-sale",
+            "publishedAt": "2026-12-22T20:09:51.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Trump says Red Cross building to become part of White House complex",
+            "link": "https://www.straitstimes.com/world/united-states/trump-says-red-cross-building-to-become-part-of-white-house-complex",
+            "publishedAt": "2026-12-22T19:28:04.000Z",
+            "lang": "en",
+            "country": "SG"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "Trump says Red Cross building to become part of White House complex",
+            "link": "https://www.scmp.com/news/world/united-states-canada/article/3379042/trump-says-red-cross-building-become-part-white-house-complex",
+            "publishedAt": "2026-12-22T17:42:26.000Z",
+            "lang": "en",
+            "country": "HK"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Donald Trump veut intégrer à la Maison Blanche un bâtiment hébergeant le siège de la Croix-Rouge américaine",
+            "link": "https://www.lemonde.fr/international/article/2026/12/22/donald-trump-veut-integrer-a-la-maison-blanche-un-batiment-hebergeant-le-siege-de-la-croix-rouge-americaine_6824559_3210.html",
+            "publishedAt": "2026-12-22T18:59:59.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/22/2620635-donald-trump-a-declare-mardi-22-decembre-2026-que-.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/trump-veut-s-emparer-du-siege-de-la-croix-rouge-americaine-pour-agrandir-la-maison-blanche-20261222"
+        },
+        "i18n": {
+          "en": {
+            "title": "Donald Trump's proposed buyout of the American Red Cross headquarters",
+            "context": "The US administration has reached an agreement concerning the transfer of a historic building housing the American Red Cross, located in the immediate vicinity of the White House.",
+            "summary": "President Donald Trump confirmed the acquisition of the American Red Cross headquarters for $25 million, intended for his foundation and the future expansion of the White House complex. This transaction has sparked sharp criticism within Congress, where Democratic senators denounce an undervalued price and a conflict of interest. Meanwhile, the humanitarian organization is seeking clarification on this operation.",
+            "plain": "IN CLEAR: Donald Trump wants to buy the neighboring building of the American Red Cross headquarters for $25 million to expand the White House grounds. Political opponents object, judging the price to be abnormally low.",
+            "stakes": [
+              "The legality of selling historical heritage to a private foundation",
+              "Parliamentary opposition by Democratic elected officials",
+              "The future of Red Cross activities in the American capital"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Proyecto de compra de la sede de la Cruz Roja Americana por parte de Donald Trump",
+            "context": "La administración estadounidense ha llegado a un acuerdo sobre la cesión de un edificio histórico que alberga la Cruz Roja Americana, situado en las inmediaciones de la Casa Blanca.",
+            "summary": "El presidente Donald Trump confirmó la adquisición de la sede de la Cruz Roja Americana por un monto de 25 millones de dólares, destinado a su fundación y a la futura ampliación del complejo de la Casa Blanca. Esta transacción suscita duras críticas en el Congreso, donde senadores demócratas denuncian un precio infravalorado y un conflicto de intereses. Por su parte, la organización humanitaria busca obtener precisiones sobre esta operación.",
+            "plain": "EN CLARO: Donald Trump quiere comprar el edificio vecino de la sede de la Cruz Roja Americana por 25 millones de dólares para ampliar el terreno de la Casa Blanca. Opositores políticos se oponen, considerando que el precio es anormalmente bajo.",
+            "stakes": [
+              "La legalidad de la venta de un patrimonio histórico a una fundación privada",
+              "La oposición parlamentaria por parte de los cargos electos demócratas",
+              "El futuro de las actividades de la Cruz Roja en la capital estadounidense"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s3ba56e5cad",
+        "topic": "sciences_tech",
+        "title": "L'Australie visée par une vague de cyberattaques d'une ampleur inédite",
+        "context": "Les infrastructures informatiques des entreprises et institutions font l'objet d'une augmentation constante des tentatives de piratage à travers le monde.",
+        "summary": "Depuis le début du mois de décembre, l'Australie recense plus de 90 cyberincidents ayant visé aussi bien des administrations publiques que de grandes entreprises privées. Selon les autorités australiennes, ces attaques seraient orchestrées par des groupes criminels organisés cherchant un gain financier plutôt que par des acteurs étatiques. Cette vague d'incidents met à mal la sécurité des données des citoyens et des services marchands.",
+        "plain": "EN CLAIR : L'Australie fait face à des dizaines de pirates informatiques qui attaquent des entreprises et des services publics depuis le début du mois. Selon le gouvernement, il s'agit de criminels cherchant à extorquer de l'argent.",
+        "chart": null,
+        "stakes": [
+          "La protection des données personnelles de millions de consommateurs",
+          "La résilience des réseaux informatiques des administrations et entreprises",
+          "Le renforcement de la lutte internationale contre le cybercrime financier"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "L’Australie, cible d’une vague de cyberattaques d’une ampleur inédite",
+            "link": "https://www.lemonde.fr/international/article/2026/12/22/l-australie-cible-d-une-vague-de-cyberattaques-d-une-ampleur-inedite_6824543_3210.html",
+            "publishedAt": "2026-12-22T17:00:01.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "NPR",
+            "title": "Australia says criminal groups, not state actors, are behind a wave of cyberattacks",
+            "link": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks",
+            "publishedAt": "2026-12-22T13:10:33.000Z",
+            "lang": "en",
+            "country": "US"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/16/272/0/6000/3000/644/322/60/0/5f2517e_ftp-1-772nuqw2izqs-afp-e2ng437.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/international/article/2026/12/22/l-australie-cible-d-une-vague-de-cyberattaques-d-une-ampleur-inedite_6824543_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Australia targeted by a wave of cyberattacks of unprecedented scale",
+            "context": "The IT infrastructures of businesses and institutions are subject to a steady increase in hacking attempts around the world.",
+            "summary": "Since the beginning of December, Australia has recorded over 90 cyber incidents targeting public administrations and large private enterprises alike. According to Australian authorities, these attacks are reportedly orchestrated by organized criminal groups seeking financial gain rather than state actors. This wave of incidents undermines the data security of citizens and commercial services.",
+            "plain": "IN CLEAR: Australia has been facing dozens of hackers attacking businesses and public services since the beginning of the month. According to the government, these are criminals seeking to extort money.",
+            "stakes": [
+              "The protection of millions of consumers' personal data",
+              "The resilience of IT networks in administrations and businesses",
+              "Strengthening the international fight against financial cybercrime"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Australia blanco de una ola de ciberataques de una magnitud sin precedentes",
+            "context": "Las infraestructuras informáticas de empresas e instituciones son objeto de un aumento constante de intentos de piratería en todo el mundo.",
+            "summary": "Desde principios de diciembre, Australia registra más de 90 ciberincidentes que han afectado tanto a administraciones públicas como a grandes empresas privadas. Según las autoridades australianas, estos ataques estarían orquestados por grupos criminales organizados que buscan beneficios económicos en lugar de actores estatales. Esta ola de incidentes pone en peligro la seguridad de los datos de los ciudadanos y los servicios comerciales.",
+            "plain": "EN CLARO: Australia se enfrenta a docenas de piratas informáticos que atacan a empresas y servicios públicos desde principios de mes. Según el gobierno, se trata de delincuentes que buscan extorsionar dinero.",
+            "stakes": [
+              "La protección de los datos personales de millones de consumidores",
+              "La resiliencia de las redes informáticas de las administraciones y empresas",
+              "El fortalecimiento de la lucha internacional contra el cibercrimen financiero"
+            ],
+            "chart": null
+          }
+        }
+      }
+    ]
+  },
+  "storiesAt": "2026-12-22T21:02:41.177Z",
+  "inputHash": "0e258c00c392d03867be7885da36b66d45dce80f",
+  "synthStatus": "absente",
+  "news": {
+    "france": [
+      {
+        "id": "af6c32a4c26",
+        "title": "L’ex-préfet Moutouh, soupçonné d’être la « taupe » du RN, signe un essai contre la « mainmise » du droit",
+        "link": "https://www.humanite.fr/politique/extreme-droite/lex-prefet-moutouh-soupconne-detre-la-taupe-du-rn-signe-un-essai-contre-la-mainmise-du-droit",
+        "summary": "Démis de ses fonctions fin novembre, l’ancien préfet agrégé de droit public publiera «&nbsp;Démocratie radicale&nbsp;» le 20&nbsp;janvier chez Fayard, maison d’édition dans le giron de Vincent Bolloré.",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/Moutouh.jpg?w=1200",
+        "publishedAt": "2026-12-23T11:37:11.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "a4f6678a7e4",
+        "title": "« Si Versailles m’était filmé » sur France 5 : un écrin magique du cinéma",
+        "link": "https://www.la-croix.com/culture/si-versailles-m-etait-filme-sur-france-5-un-ecrin-magique-du-cinema-20261223",
+        "summary": "De la galerie des glaces aux jardins, le palais construit par Louis XIV a servi de décor à plus de 130 films, d’une grande diversité de styles. Tour d’horizon avec ce documentaire à voir mercredi 23 décembre à 22 h 40 sur France 5 et sur france.tv.",
+        "image": "https://i.la-croix.com/x/2026/12/23/2620257-tournage-de-la-mini-serie-franklin-dans-la-cour-du.jpg",
+        "publishedAt": "2026-12-23T11:31:05.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "a2441c86fca",
+        "title": "SpaceX réussit à récupérer les deux étages de Starship et ouvre la voie à des fusées entièrement réutilisables",
+        "link": "https://www.ouest-france.fr/sciences/espace/spacex/spacex-reussit-a-recuperer-les-deux-etages-de-starship-et-ouvre-la-voie-a-des-fusees-entierement-reutilisables-11db3e4e-feb7-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Space X tentait en début de semaine de faire revenir intactes sur le pas de tir les deux étages de son lanceur Starship. Mardi soir, l’entreprise d’Elon Musk a réussi son pari en récupérant le vaisseau et ouvre la voie à des fusées entièrement réutilisables.",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNGZjZDQ2N2RjNWFlYTU5MTRlZDFhZjM3MjRhYTc5Y2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=89d6448b585780caa40572195398c256ce7d685a1cf5ab875238f3f8afe4e2dc",
+        "publishedAt": "2026-12-23T11:30:23.000Z",
+        "source": "Ouest-France",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a9d2c6f3d29",
+        "title": "En famille, faut-il célébrer Noël en chaussettes ou en chaussures ?",
+        "link": "https://www.lefigaro.fr/vox/societe/en-famille-faut-il-celebrer-noel-en-chaussettes-ou-en-chaussures-20261223",
+        "summary": "HUMEUR - Chaussures ou chaussettes en intérieur ? Et pour Noël, alors ? Voilà une question qui divise les générations comme les familles, et dont le réveillon avec ses invités habituels ne fait pas exception.",
+        "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/15/d2f2cee89ade4e755b1ef90461ea6af488d22fd67154cb27293ca284fb57b803.png",
+        "publishedAt": "2026-12-23T11:30:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "aeefbeb96d9",
+        "title": "EN DIRECT – Mort de Clint Eastwood : il a «envoyé le cinéma américain dans la modernité», selon Thierry Frémaux",
+        "link": "https://www.liberation.fr/culture/cinema/en-direct-mort-de-clint-eastwood-un-geant-dhollywood-sen-est-alle-20261223_K5K53S3XBZEZVEZGH7GX55KPPQ/",
+        "summary": "L’acteur et cinéaste aux plus de cent films est mort mardi 22 décembre. Il avait 96 ans.",
+        "image": null,
+        "publishedAt": "2026-12-23T11:28:09.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "abf17f825cb",
+        "title": "Mort de Clint Eastwood : oui, le cimetière du Bon, la Brute et le Truand existe vraiment",
+        "link": "https://www.lefigaro.fr/voyages/guides/de-l-andalousie-a-carmel-by-the-sea-les-paysages-qui-ont-faconne-l-univers-de-clint-eastwood-20261223",
+        "summary": "Des déserts espagnols au littoral de sa Californie natale, Clint Eastwood a mis en lumière dans ses films plusieurs villes et régions aujourd’hui prisées des touristes et des cinéphiles.",
+        "image": "https://i.f1g.fr/media/cms/3000x1897_crop/2026/12/23/7b53229320bd457b834ffa420ba9264208a3c4913e59fe4908b1ca1a84387180.jpg",
+        "publishedAt": "2026-12-23T11:22:40.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a5c3ba706a7",
+        "title": "EN DIRECT – Présidentielle 2027 : Agnès Pannier-Runacher se méfie de David Lisnard et de ses «ambiguïtés» avec l’extrême droite",
+        "link": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+        "summary": "L’ancienne ministre, soutien de Gabriel Attal, a souligné vendredi sur franceinfo les appels du pied du maire de Cannes à l’endroit de Sarah Knafo, vice-présidente de Reconquête.",
+        "image": null,
+        "publishedAt": "2026-12-23T11:20:31.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a4bffe99cee",
+        "title": "Philippe de Villiers : «Il est minuit», la France tout entière au pied de la crèche",
+        "link": "https://www.lejdd.fr/Societe/philippe-de-villiers-il-est-minuit-la-france-tout-entiere-au-pied-de-la-creche-191997",
+        "summary": "CHRONIQUE. De sainte Geneviève à Victor Hugo, du preux Roland à Jeanne d’Arc, Philippe de Villiers imagine les grandes figures de notre histoire venant déposer leurs présents devant l’Enfant Jésus. Un conte de Noël empreint de poésie, qui célèbre les racines chrétiennes de la civilisation française.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2024/10/08/17/de-villiers.jpg?VersionId=BanEiVRUuPlXcfyqDT_xZPvwT4c8NMxg",
+        "publishedAt": "2026-12-23T11:00:06.000Z",
+        "source": "Le JDD",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a95a222cf6a",
+        "title": "Noël en Provence : à Allauch, quand les traditions font de la résistance",
+        "link": "https://www.valeursactuelles.com/clubvaleurs/regions/provence-alpes-cote-dazur/bouches-du-rhone/marseille/societe/noel-en-provence-quand-les-traditions-font-de-la-resistance-allauch-en-fait-une-veritable-identite",
+        "summary": "REPORTAGE. Dans une France où les fêtes de Noël tendent à s’uniformiser, la Provence cultive une singularité. Crèches, santons, pastorales, treize desserts et chants traditionnels : dans le pays de Pagnol, Noël reste un rendez-vous populaire, familial et profondément enraciné dans l’histoire chrétie",
+        "image": null,
+        "publishedAt": "2026-12-23T11:00:00.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "afa58cde634",
+        "title": "\"Le pire des modèles néerlandais et français\" : le projet de David Lisnard sur la Sécu épinglé par l’économiste Frédéric Bizard",
+        "link": "https://www.lexpress.fr/economie/politique-economique/le-pire-des-modeles-neerlandais-et-francais-le-projet-de-david-lisnard-sur-la-secu-epingle-par-62HGIQTTYZH5FLYO4A3ZBL6MRE/",
+        "summary": "",
+        "image": "https://www.lexpress.fr/resizer/v2/APB72X5FTZHCTFHGBBURIW6ANE.JPG?auth=10b5923120ab65c316705bb58f6e67f269b4e429e5f74781695f9db9b6a02f43&smart=true&width=4091&height=2728",
+        "publishedAt": "2026-12-23T10:59:13.000Z",
+        "source": "L'Express",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1
+      },
+      {
+        "id": "a5e2e77f264",
+        "title": "EN DIRECT, guerre en Ukraine : le premier ministre ukrainien dénonce des attaques russes « cyniques et perfides » contre les infrastructures civiles",
+        "link": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-ministre-ukrainien-denonce-des-attaques-russes-cyniques-et-perfides-contre-les-infrastructures-civiles_6823647_3210.html",
+        "summary": "Des bombardements nocturnes russes ont fait au moins dix morts dans le pays, à quelques heures de la trêve de Noël.",
+        "image": "https://img.lemde.fr/2026/12/23/306/0/6000/3000/644/322/60/0/2baf8ac_ftp-1-yn9w5lpknxv0-e3b2b5bbc7c2483dbfaefb8d30030597-1-13e7b5001ffe4dd7af4e2da8e86dcf1f.jpg",
+        "publishedAt": "2026-12-23T10:24:57.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a7d0d08fc55",
+        "title": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+        "link": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html",
+        "summary": "Les Français ont retiré 590 millions d’euros de plus qu’ils n’en ont déposé sur les Livrets A le mois dernier. Cette situation dite de « décollecte nette » frappe désormais presque chaque mois ce produit d’épargne réglementée pourtant très populaire.",
+        "image": "https://img.lemde.fr/2025/09/19/125/0/1500/750/644/322/60/0/15f944d_upload-1-r6csypvgv2me-energie-07.png",
+        "publishedAt": "2026-12-23T10:23:50.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a02a026dfdb",
+        "title": "Les recherches se poursuivent pour retrouver Luka Gaugein, disparu le 12 décembre",
+        "link": "https://www.franceinfo.fr/faits-divers/police/les-recherches-se-poursuivent-pour-retrouver-luka-gaugein-disparu-le-12-decembre_8341163.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Les recherches se poursuivent pour tenter de retrouver Luka Gaugein. Cet étudiant alsacien de 21 ans, a disparu dans la nuit du 11 au 12 décembre, après une sortie en boîte de nuit à la frontière franco-allemande. Une information judiciaire contre X pour enlèvement et séquestration a été ouverte.",
+        "image": "https://www.franceinfo.fr/pictures/pQuHNd4ckts5dtCxvTX2J4YJDGo/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/23/6b2b81a533c85571446146.jpg",
+        "publishedAt": "2026-12-23T08:10:09.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "af59d54b90c",
+        "title": "Après les incendies en Gironde et dans les Landes, que faire des milliers d'hectares de forêts calcinées ?",
+        "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-en-gironde-et-dans-les-landes-que-faire-des-milliers-d-hectares-de-forets-calcinees_8340698.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Presque six mois après les mégafeux de l'été, les conséquences des incendies en Gironde et dans les Landes restent visibles. Plus de 40 000 hectares sont partis en fumée et il y a encore énormément de bois calciné sur place. Il doit être récupéré avant qu'il ne se dégrade.",
+        "image": "https://www.franceinfo.fr/pictures/ERt6uO5GC5JwvEZuv_JMAwX9D-Y/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/22/6b2ae6456adea779874608.jpg",
+        "publishedAt": "2026-12-22T21:57:07.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      }
+    ],
+    "monde": [
+      {
+        "id": "a727815a0b2",
+        "title": "tagesschau",
+        "link": "https://www.tagesschau.de/tagesschau/ts-82758.html",
+        "summary": "tagesschau",
+        "image": "https://images.tagesschau.de/image/5164e1d3-4a2e-4f3c-ba64-60803d773c58/AAABoqKuZiw/AAABnSSvrFg/16x9-big/sendungsbild-1847058.jpg?width=1920",
+        "publishedAt": "2026-12-23T11:36:44.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "abfedd79155",
+        "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+        "link": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+        "summary": "Forces may be reduced from 43 to 20 under compromise option agreed by Downing Street, the Home Office and police leaders For anyone interested in books and political history, Christmas came early this year. In No 10 there is a cabinet library. Ever since the 1920s, there has been a tradition of mini",
+        "image": "https://i.guim.co.uk/img/media/fb3a48200c9bfdc28c8f86d0a99739405bf387af/23_0_4556_3647/master/4556.jpg?width=140&quality=85&auto=format&fit=max&s=8436d7e5fd4b6a339254425dc675d006",
+        "publishedAt": "2026-12-23T11:28:49.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "af832080bea",
+        "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+        "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+        "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
+        "publishedAt": "2026-12-23T11:09:01.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "aaf5ddbcad4",
+        "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+        "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+        "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
+        "publishedAt": "2026-12-23T10:15:38.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a4296c0c491",
+        "title": "Hollywood monument Clint Eastwood has died",
+        "link": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-world-4025-rdf",
+        "summary": "A spaghetti western star whose \"Dirty Harry\" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96.",
+        "image": null,
+        "publishedAt": "2026-12-23T07:57:00.000Z",
+        "source": "Deutsche Welle",
+        "lang": "en",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "ab9c60a2441",
+        "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+        "link": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+        "summary": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-china-hong-kong-jimmy-lai_7440272.jpg?20261223075658",
+        "publishedAt": "2026-12-23T07:07:00.000Z",
+        "source": "Sky News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0.5
+      },
+      {
+        "id": "ae68818173b",
+        "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+        "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+        "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F56%2Fc05767f04c73b76458ab8f3ee78d%2Fap26357006120774.jpg",
+        "publishedAt": "2026-12-23T06:11:14.000Z",
+        "source": "NPR",
+        "lang": "en",
+        "country": "US",
+        "lean": -0.5
+      },
+      {
+        "id": "a166933ea4f",
+        "title": "Packed in cages, cowering and soiled – the ducks and geese force-fed and fattened for foie gras",
+        "link": "https://www.theguardian.com/environment/2026/dec/22/ducks-geese-force-fed-foie-gras-cages-cowering-soiled",
+        "summary": "For many, the delicacy is the star of the table at Christmas and new year but the brutal feeding process used to enlarge the birds’ liver is hard to stomach At first sight, it looks idyllic. Crowds of curious grey geese with skirts of white feathers come to the fence. During the day they roam outsid",
+        "image": "https://i.guim.co.uk/img/media/1deb7115583e8cfc010b57ae53faf4ff2ffd9776/433_0_3713_2971/master/3713.jpg?width=140&quality=85&auto=format&fit=max&s=279cf442b0a4bd19581c17eb2795b6a6",
+        "publishedAt": "2026-12-22T13:00:05.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "franceinfo (FR)",
+      "url": "https://www.francetvinfo.fr/france.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (FR)",
+      "url": "https://www.lemonde.fr/rss/une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Figaro (FR)",
+      "url": "https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Libération (FR)",
+      "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Ouest-France (FR)",
+      "url": "https://www.ouest-france.fr/rss/une",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "La Croix (FR)",
+      "url": "https://www.la-croix.com/RSS",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "L'Express (FR)",
+      "url": "https://www.lexpress.fr/rss/alaune.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Parisien (FR)",
+      "url": "https://feeds.leparisien.fr/leparisien/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "L'Humanité (FR)",
+      "url": "https://www.humanite.fr/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Valeurs actuelles (FR)",
+      "url": "https://www.valeursactuelles.com/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le JDD (FR)",
+      "url": "https://www.lejdd.fr/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/france/rss",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "The Telegraph (GB)",
+      "url": "https://www.telegraph.co.uk/rss.xml",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Sky News (GB)",
+      "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "Deutsche Welle (DE)",
+      "url": "https://rss.dw.com/rdf/rss-en-world",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Tagesschau (DE)",
+      "url": "https://www.tagesschau.de/index~rss2.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Der Spiegel (DE)",
+      "url": "https://www.spiegel.de/international/index.rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "NPR (US)",
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "The New York Times (US)",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Washington Post (US)",
+      "url": "https://feeds.washingtonpost.com/rss/world",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "name": "The Wall Street Journal (US)",
+      "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Fox News (US)",
+      "url": "https://moxie.foxnews.com/google-publisher/world.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Politico Europe (BE)",
+      "url": "https://www.politico.eu/feed/",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "ABC News (Australie) (AU)",
+      "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Al Jazeera (QA)",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Times of Israel (IL)",
+      "url": "https://www.timesofisrael.com/feed/",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Daily Sabah (TR)",
+      "url": "https://www.dailysabah.com/rssFeed/10",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Times of India (IN)",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Hindu (IN)",
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Japan Times (JP)",
+      "url": "https://www.japantimes.co.jp/feed/",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Straits Times (SG)",
+      "url": "https://www.straitstimes.com/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "South China Morning Post (HK)",
+      "url": "https://www.scmp.com/rss/91/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "El País (ES)",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "ANSA (IT)",
+      "url": "https://www.ansa.it/sito/ansait_rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Soir (BE)",
+      "url": "https://www.lesoir.be/rss/81853/cible_principale_gratuit",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "France 24 (FR)",
+      "url": "https://www.france24.com/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "RFI (FR)",
+      "url": "https://www.rfi.fr/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Euronews (FR)",
+      "url": "https://fr.euronews.com/rss?format=mrss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (International) (FR)",
+      "url": "https://www.lemonde.fr/international/rss_full.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Africanews (FR)",
+      "url": "https://www.africanews.com/feed/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Jeune Afrique (FR)",
+      "url": "https://www.jeuneafrique.com/feed/",
+      "ok": true,
+      "count": 8
+    }
+  ],
+  "meteo": {
+    "ok": false,
+    "city": "Montaigu-Vendée",
+    "source": "Open-Meteo",
+    "sourceUrl": "https://open-meteo.com/en/docs",
+    "fetchedAt": null
+  },
+  "carburants": {
+    "ok": false,
+    "prices": [],
+    "best": {},
+    "stationsVerifiees": 0,
+    "source": "prix-carburants.gouv.fr",
+    "sourceUrl": "https://www.prix-carburants.gouv.fr/rubrique/opendata/"
+  },
+  "culture": [
+    {
+      "title": "La figure de l’héroïne",
+      "discipline": "Peinture et histoire de l’art",
+      "artist": "Exposition consacrée aux représentations féminines du XIXe siècle",
+      "city": "La Roche-sur-Yon",
+      "venue": "Musée – Espace Malraux",
+      "start": "2026-11-03",
+      "end": "2027-02-07",
+      "details": "Exposition temporaire. Vérifier les horaires d’ouverture avant la visite.",
+      "source": "Ville de La Roche-sur-Yon",
+      "sourceUrl": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/",
+      "image": {
+        "url": "https://larochesuryon.fr/app/uploads/2026/11/IMG_8828-scaled.jpg",
+        "credit": "Ville de La Roche-sur-Yon",
+        "link": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/"
+      }
+    }
+  ],
+  "history": [],
+  "checks": {
+    "actualites": true,
+    "meteo": false,
+    "carburants": false
+  }
+}

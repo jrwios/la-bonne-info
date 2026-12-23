@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
-  "date": "2026-12-22",
-  "generatedAt": "2026-12-22T21:02:41.178Z",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23T11:57:22.243Z",
   "status": "partielle",
   "stories": {
     "france": [
@@ -1398,238 +1398,262 @@
   },
   "storiesAt": "2026-12-22T21:02:41.177Z",
   "inputHash": "0e258c00c392d03867be7885da36b66d45dce80f",
-  "synthStatus": "ok",
+  "synthStatus": "absente",
   "news": {
     "france": [
       {
-        "id": "af06b4911d4",
-        "title": "Elon Musk salue une «avancée fondamentale» après la récupération des deux étages de sa mégafusée Starship",
-        "link": "https://www.liberation.fr/sciences/espace/elon-musk-salue-une-avancee-fondamentale-apres-la-recuperation-des-deux-etages-de-sa-megafusee-starship-20261222_LFOFWACWWNDQDE3ZNUX65VPJXY/",
-        "summary": "L’entreprise spatiale a réussi ce mardi 22 décembre pour la première fois à récupérer les deux étages de sa fusée. Une étape cruciale pour cet appareil, que la société du milliardaire américain souhaite rendre entièrement réutilisable.",
-        "image": null,
-        "publishedAt": "2026-12-22T20:52:54.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "a320ba335a0",
-        "title": "La politique peut-elle se réduire au bon sens ?",
-        "link": "https://www.lejdd.fr/politique/la-politique-peut-elle-se-reduire-au-bon-sens-192057",
-        "summary": "CHRONIQUE. À force d’être invoqué par tous les candidats, le bon sens menace de devenir le plus commode des slogans politiques. Derrière cette promesse consensuelle de retour au réel se cache un risque : celui de substituer l’évidence aux convictions, et de réduire le débat démocratique à la gestion",
-        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/22/21/abaca_1030664_003-1.jpg?VersionId=82KNJs0Leaz6mfWFamMNRHw_ZlsVSs1C",
-        "publishedAt": "2026-12-22T20:52:29.000Z",
-        "source": "Le JDD",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "a556b9f240f",
-        "title": "Présidentielle 2027 : pour le directeur général de Reporters sans frontières, Jean-Luc Mélenchon a «déclaré la guerre aux médias»",
-        "link": "https://www.liberation.fr/politique/elections/en-direct-presidentielle-2027-ce-qui-compte-ce-nest-pas-les-instituts-de-sondage-cest-les-urnes-rappelle-edouard-philippe-20261222_EAZJ6U5NKRDIBA6WJ3EHGUOACI/",
-        "summary": "Dans une tribune publiée sur le site du «Figaro», Thibaut Bruttin s’inquiète de la multiplication des tweets hostiles aux journalistes de l’insoumis. «Plus de 40 en deux mois», a recensé le dirigeant de l’ONG de défense de la liberté de la presse.",
-        "image": null,
-        "publishedAt": "2026-12-22T20:44:43.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "ae1f42cf52a",
-        "title": "Guerre au Moyen-Orient : Macron rencontre les autorités libanaises... Ce qu’il faut retenir du mardi 22 décembre",
-        "link": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-297-moyen-orient-bilan-resume-aujourdhui-20261222",
-        "summary": "De nouvelles frappes israéliennes ont fait cinq morts dans la bande de Gaza. Emmanuel Macron à Beyrouth pour préparer l’après-Finul et apporter son soutien au président libanais. Suivez l’actualité de la guerre au Moyen-Orient de ce mardi 22 décembre.",
-        "image": "https://i.la-croix.com/x/2026/12/22/2620053-une-maison-detruite-dans-le-sud-du-liban-dans-une-.jpg",
-        "publishedAt": "2026-12-22T20:44:18.000Z",
-        "source": "La Croix",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0.5
-      },
-      {
-        "id": "a8a1e2aa43b",
-        "title": "Malaise LFI et surprise chez les Verts : les coulisses du ralliement d’Amine Kessaci à Raphaël Glucksmann",
-        "link": "https://www.lefigaro.fr/marseille/malaise-lfi-et-surprise-chez-les-verts-les-coulisses-du-ralliement-d-amine-kessaci-a-raphael-glucksmann-20261222",
-        "summary": "RÉCIT - L’ancien porte-parole des Verts a claqué la porte du parti après la décision prise par les écologistes de soutenir Jean-Luc Mélenchon à la présidentielle. En coulisses, le militant se rapprochait depuis plusieurs semaines des équipes de Raphaël Glucksmann qu’il a désormais rallié.",
-        "image": "https://i.f1g.fr/media/cms/1600x1200_crop/2026/12/22/f97ce421466ed890807b2dea79daa44c65d6e858422cdfbe68b2b99e1621aadc.jpg",
-        "publishedAt": "2026-12-22T20:34:10.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "aa31d7e331b",
-        "title": "Mercato. Côme réclame 80 millions d’euros pour Martin Baturina, ciblé par le Bayern Munich, Chelsea ou encore Manchester United",
-        "link": "https://www.ouest-france.fr/sport/football/transferts/mercato-come-reclame-80-millions-deuros-pour-martin-baturina-cible-par-le-bayern-munich-chelsea-ou-encore-manchester-united-f6cb3384-fe34-11f1-83ca-55352d6cd7ec?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "Le jeune footballeur de 23 ans Martin Baturina crève l’écran à Côme (Italie). L’International croate (27 sélections) serait dans le viseur de plusieurs grands clubs européens comme le Bayern Munich ou Chelsea. Mais en Lombardie, on réclame près de 80 millions d’euros pour son transfert.",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNmFiZDBkZTU4M2RiOGZiYzk3ZTE5MDgzYzRhOWFlYmI?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=4fd19b72c2afd040ade0fef06300975fcc3832cd814207a9ae57f0e596d37e50",
-        "publishedAt": "2026-12-22T20:31:55.000Z",
-        "source": "Ouest-France",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "a7974ca6c5d",
-        "title": "Stellantis, les raisons d’un krach boursier",
-        "link": "https://www.lefigaro.fr/economie/stellantis-les-raisons-d-un-krach-boursier-20261222",
-        "summary": "DÉCRYPTAGE - Passée sous la barre des 3 euros, l’action est au plus bas. Les ventes du constructeur sont en berne, des usines sont à l’arrêt. Le modèle économique du groupe suscite désormais des interrogations.",
-        "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/22/d0dbee576d59e59482ff47655992e89cb7ee8a2280cec956b7f26d0b12da65bf.jpg",
-        "publishedAt": "2026-12-22T20:26:15.000Z",
-        "source": "Le Figaro",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1.5
-      },
-      {
-        "id": "a0728fe0d1f",
-        "title": "Deux détenus retrouvés pendus chacun dans leur cellule à Villefranche-sur-Saône dans le Rhône",
-        "link": "https://www.franceinfo.fr/societe/prisons/deux-detenus-retrouves-pendus-chacun-dans-leur-cellule-a-villefranche-sur-saone-dans-le-rhone_8340635.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Le parquet de Villefranche-sur-Saône (Rhône) ne fait aucun lien entre ces deux décès.",
-        "image": "https://www.franceinfo.fr/pictures/Ti1tnNAzzJHjajg1x4Y5Putoh9g/0x0:3504x1971/432x243/filters:format(jpg)/2026/12/22/6b2ad8d2ba8e7050118027.jpg",
-        "publishedAt": "2026-12-22T20:09:42.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "ae9e5f6eb96",
-        "title": "\"On est resté en contact\" : près de 40 ans après avoir trouvé sa bouteille à la mer, Céline va rencontrer son correspondant",
-        "link": "https://www.franceinfo.fr/societe/on-est-reste-en-contact-pres-de-40-ans-apres-avoir-trouve-sa-bouteille-a-la-mer-celine-va-rencontrer-son-correspondant_8340629.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "C'est peut-être l'une des histoires d'amitié les plus incroyables qui soient. Il y a quarante ans, une jeune femme retrouvait sur une plage de la Somme une bouteille jetée à la mer par un Indien résidant en Californie. Après des décennies de correspondance, ils vont enfin se rencontrer.",
-        "image": "https://www.franceinfo.fr/pictures/Eg4y4dxfyHcvXb4GQt2PLCfsZrI/44x0:1420x774/432x243/filters:format(jpg)/2026/12/22/6b2ad6b818294618421399.jpg",
-        "publishedAt": "2026-12-22T20:01:30.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "aeafc291374",
-        "title": "EN DIRECT, guerre en Ukraine : six personnes tuées lors de frappes russes sur Zaporijia",
-        "link": "https://www.lemonde.fr/international/live/2026/12/22/en-direct-guerre-en-ukraine-volodymyr-zelensky-estime-que-la-chine-pourrait-arreter-cette-guerre_6823647_3210.html",
-        "summary": "Selon le Service d’Etat ukrainien pour les situations d’urgence (DSNS), la ville a subi des frappes russes pendant « près de trois heures » mardi dans la soirée.",
-        "image": "https://img.lemde.fr/2026/12/20/516/0/6192/3096/644/322/60/0/a62a74b_ftp-1-eeykmmmarz5v-2026-12-20t152448z-551481597-rc2nbpa432jk-rtrmadp-3-ukraine-crisis-attack-zaporizhzhia.JPG",
-        "publishedAt": "2026-12-22T19:55:38.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "afef543074e",
-        "title": "Marine Le Pen réfléchit au retrait de son pourvoi en cassation, synonyme de condamnation définitive, pour éviter l’inéligibilité",
-        "link": "https://www.lemonde.fr/politique/article/2026/12/22/marine-le-pen-confrontee-au-risque-d-ineligibilite-reflechit-au-retrait-de-son-pourvoi-synonyme-de-condamnation-definitive_6824560_823448.html",
-        "summary": "La candidate du RN à l’élection présidentielle attend un signe de la Cour de cassation, qui la rassurerait sur les conséquences d’une cassation de l’arrêt de la cour d’appel qui l’a condamnée dans l’affaire des assistants parlementaires européens du Front national. Elle construit déjà le récit du re",
-        "image": "https://img.lemde.fr/2026/12/18/0/0/5071/2535/644/322/60/0/ccd3dea_ftp-1-pl9sib57ueru-afp-e2yn9k4.jpg",
-        "publishedAt": "2026-12-22T19:03:27.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "adc6666d26d",
-        "title": "Argent liquide : la BCE conseille de faire des réserves",
-        "link": "https://www.valeursactuelles.com/economie/argent-liquide-la-bce-conseille-de-faire-des-reserves",
-        "summary": "Face aux cyberattaques qui se multiplient, une représentante de la BCE conseille de faire des réserves d'argent liquide. Un discours étonnant après des années de promotion du tout-numérique. L’article Argent liquide : la BCE conseille de faire des réserves est apparu en premier sur Valeurs actuelles",
-        "image": null,
-        "publishedAt": "2026-12-22T19:00:00.000Z",
-        "source": "Valeurs actuelles",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "a0bac9bf0b4",
-        "title": "Usine incendiée, colère des riverains… La start-up d’élevage d’insectes NextProtein s’effondre en Tunisie",
-        "link": "https://www.humanite.fr/monde/agro-industrie/usine-incendiee-colere-des-riverains-la-start-up-delevage-dinsectes-nextprotein-seffondre-en-tunisie",
-        "summary": "Avec une usine fermée et l'autre incendiée, les installations de la start-up NextProtein, spécialisée dans l'élevage d’insectes pour l’alimentation animale, sèment la discorde en Tunisie. Désormais absente du pays, les conditions de l'installation de l'entreprise inquiètent, surtout sur le volet env",
-        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/124A5386.jpg?w=1200",
-        "publishedAt": "2026-12-22T18:36:43.000Z",
+        "id": "af6c32a4c26",
+        "title": "L’ex-préfet Moutouh, soupçonné d’être la « taupe » du RN, signe un essai contre la « mainmise » du droit",
+        "link": "https://www.humanite.fr/politique/extreme-droite/lex-prefet-moutouh-soupconne-detre-la-taupe-du-rn-signe-un-essai-contre-la-mainmise-du-droit",
+        "summary": "Démis de ses fonctions fin novembre, l’ancien préfet agrégé de droit public publiera «&nbsp;Démocratie radicale&nbsp;» le 20&nbsp;janvier chez Fayard, maison d’édition dans le giron de Vincent Bolloré.",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/Moutouh.jpg?w=1200",
+        "publishedAt": "2026-12-23T11:37:11.000Z",
         "source": "L'Humanité",
         "lang": "fr",
         "country": "FR",
         "lean": -2
       },
       {
-        "id": "a913c471398",
-        "title": "\"L’IA bouleverse les fondements de notre sécurité numérique\" : les leçons du général Nakasone, ex-directeur de la NSA",
-        "link": "https://www.lexpress.fr/economie/high-tech/lia-bouleverse-les-fondements-de-notre-securite-numerique-les-lecons-du-general-nakasone-ex-R2JULIKMEZBS5LM7YVOUUAVO34/",
+        "id": "a4f6678a7e4",
+        "title": "« Si Versailles m’était filmé » sur France 5 : un écrin magique du cinéma",
+        "link": "https://www.la-croix.com/culture/si-versailles-m-etait-filme-sur-france-5-un-ecrin-magique-du-cinema-20261223",
+        "summary": "De la galerie des glaces aux jardins, le palais construit par Louis XIV a servi de décor à plus de 130 films, d’une grande diversité de styles. Tour d’horizon avec ce documentaire à voir mercredi 23 décembre à 22 h 40 sur France 5 et sur france.tv.",
+        "image": "https://i.la-croix.com/x/2026/12/23/2620257-tournage-de-la-mini-serie-franklin-dans-la-cour-du.jpg",
+        "publishedAt": "2026-12-23T11:31:05.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "a2441c86fca",
+        "title": "SpaceX réussit à récupérer les deux étages de Starship et ouvre la voie à des fusées entièrement réutilisables",
+        "link": "https://www.ouest-france.fr/sciences/espace/spacex/spacex-reussit-a-recuperer-les-deux-etages-de-starship-et-ouvre-la-voie-a-des-fusees-entierement-reutilisables-11db3e4e-feb7-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Space X tentait en début de semaine de faire revenir intactes sur le pas de tir les deux étages de son lanceur Starship. Mardi soir, l’entreprise d’Elon Musk a réussi son pari en récupérant le vaisseau et ouvre la voie à des fusées entièrement réutilisables.",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNGZjZDQ2N2RjNWFlYTU5MTRlZDFhZjM3MjRhYTc5Y2E?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=89d6448b585780caa40572195398c256ce7d685a1cf5ab875238f3f8afe4e2dc",
+        "publishedAt": "2026-12-23T11:30:23.000Z",
+        "source": "Ouest-France",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a9d2c6f3d29",
+        "title": "En famille, faut-il célébrer Noël en chaussettes ou en chaussures ?",
+        "link": "https://www.lefigaro.fr/vox/societe/en-famille-faut-il-celebrer-noel-en-chaussettes-ou-en-chaussures-20261223",
+        "summary": "HUMEUR - Chaussures ou chaussettes en intérieur ? Et pour Noël, alors ? Voilà une question qui divise les générations comme les familles, et dont le réveillon avec ses invités habituels ne fait pas exception.",
+        "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/15/d2f2cee89ade4e755b1ef90461ea6af488d22fd67154cb27293ca284fb57b803.png",
+        "publishedAt": "2026-12-23T11:30:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "aeefbeb96d9",
+        "title": "EN DIRECT – Mort de Clint Eastwood : il a «envoyé le cinéma américain dans la modernité», selon Thierry Frémaux",
+        "link": "https://www.liberation.fr/culture/cinema/en-direct-mort-de-clint-eastwood-un-geant-dhollywood-sen-est-alle-20261223_K5K53S3XBZEZVEZGH7GX55KPPQ/",
+        "summary": "L’acteur et cinéaste aux plus de cent films est mort mardi 22 décembre. Il avait 96 ans.",
+        "image": null,
+        "publishedAt": "2026-12-23T11:28:09.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "abf17f825cb",
+        "title": "Mort de Clint Eastwood : oui, le cimetière du Bon, la Brute et le Truand existe vraiment",
+        "link": "https://www.lefigaro.fr/voyages/guides/de-l-andalousie-a-carmel-by-the-sea-les-paysages-qui-ont-faconne-l-univers-de-clint-eastwood-20261223",
+        "summary": "Des déserts espagnols au littoral de sa Californie natale, Clint Eastwood a mis en lumière dans ses films plusieurs villes et régions aujourd’hui prisées des touristes et des cinéphiles.",
+        "image": "https://i.f1g.fr/media/cms/3000x1897_crop/2026/12/23/7b53229320bd457b834ffa420ba9264208a3c4913e59fe4908b1ca1a84387180.jpg",
+        "publishedAt": "2026-12-23T11:22:40.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a5c3ba706a7",
+        "title": "EN DIRECT – Présidentielle 2027 : Agnès Pannier-Runacher se méfie de David Lisnard et de ses «ambiguïtés» avec l’extrême droite",
+        "link": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-agnes-pannier-runacher-se-mefie-de-david-lisnard-et-de-ses-ambiguites-avec-lextreme-droite-20261223_UXMURVOTVZGBFHLTT2ALNXH5ZE/",
+        "summary": "L’ancienne ministre, soutien de Gabriel Attal, a souligné vendredi sur franceinfo les appels du pied du maire de Cannes à l’endroit de Sarah Knafo, vice-présidente de Reconquête.",
+        "image": null,
+        "publishedAt": "2026-12-23T11:20:31.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a4bffe99cee",
+        "title": "Philippe de Villiers : «Il est minuit», la France tout entière au pied de la crèche",
+        "link": "https://www.lejdd.fr/Societe/philippe-de-villiers-il-est-minuit-la-france-tout-entiere-au-pied-de-la-creche-191997",
+        "summary": "CHRONIQUE. De sainte Geneviève à Victor Hugo, du preux Roland à Jeanne d’Arc, Philippe de Villiers imagine les grandes figures de notre histoire venant déposer leurs présents devant l’Enfant Jésus. Un conte de Noël empreint de poésie, qui célèbre les racines chrétiennes de la civilisation française.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2024/10/08/17/de-villiers.jpg?VersionId=BanEiVRUuPlXcfyqDT_xZPvwT4c8NMxg",
+        "publishedAt": "2026-12-23T11:00:06.000Z",
+        "source": "Le JDD",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a95a222cf6a",
+        "title": "Noël en Provence : à Allauch, quand les traditions font de la résistance",
+        "link": "https://www.valeursactuelles.com/clubvaleurs/regions/provence-alpes-cote-dazur/bouches-du-rhone/marseille/societe/noel-en-provence-quand-les-traditions-font-de-la-resistance-allauch-en-fait-une-veritable-identite",
+        "summary": "REPORTAGE. Dans une France où les fêtes de Noël tendent à s’uniformiser, la Provence cultive une singularité. Crèches, santons, pastorales, treize desserts et chants traditionnels : dans le pays de Pagnol, Noël reste un rendez-vous populaire, familial et profondément enraciné dans l’histoire chrétie",
+        "image": null,
+        "publishedAt": "2026-12-23T11:00:00.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "afa58cde634",
+        "title": "\"Le pire des modèles néerlandais et français\" : le projet de David Lisnard sur la Sécu épinglé par l’économiste Frédéric Bizard",
+        "link": "https://www.lexpress.fr/economie/politique-economique/le-pire-des-modeles-neerlandais-et-francais-le-projet-de-david-lisnard-sur-la-secu-epingle-par-62HGIQTTYZH5FLYO4A3ZBL6MRE/",
         "summary": "",
-        "image": "https://www.lexpress.fr/resizer/v2/LRUCAU6AYNAYDD2YTDMCLF4MXY.jpg?auth=b53e3bf9da3a0e692e61e87d41e5f0dba507a60a88b40663f2728a93a5c4ba0a&smart=true&width=4000&height=2670",
-        "publishedAt": "2026-12-22T17:00:00.000Z",
+        "image": "https://www.lexpress.fr/resizer/v2/APB72X5FTZHCTFHGBBURIW6ANE.JPG?auth=10b5923120ab65c316705bb58f6e67f269b4e429e5f74781695f9db9b6a02f43&smart=true&width=4091&height=2728",
+        "publishedAt": "2026-12-23T10:59:13.000Z",
         "source": "L'Express",
         "lang": "fr",
         "country": "FR",
         "lean": 1
+      },
+      {
+        "id": "a5e2e77f264",
+        "title": "EN DIRECT, guerre en Ukraine : le premier ministre ukrainien dénonce des attaques russes « cyniques et perfides » contre les infrastructures civiles",
+        "link": "https://www.lemonde.fr/international/live/2026/12/23/en-direct-guerre-en-ukraine-le-premier-ministre-ukrainien-denonce-des-attaques-russes-cyniques-et-perfides-contre-les-infrastructures-civiles_6823647_3210.html",
+        "summary": "Des bombardements nocturnes russes ont fait au moins dix morts dans le pays, à quelques heures de la trêve de Noël.",
+        "image": "https://img.lemde.fr/2026/12/23/306/0/6000/3000/644/322/60/0/2baf8ac_ftp-1-yn9w5lpknxv0-e3b2b5bbc7c2483dbfaefb8d30030597-1-13e7b5001ffe4dd7af4e2da8e86dcf1f.jpg",
+        "publishedAt": "2026-12-23T10:24:57.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a7d0d08fc55",
+        "title": "Livret A : les retraits se poursuivent en novembre, les épargnants se tournent davantage vers des assurances-vie",
+        "link": "https://www.lemonde.fr/economie/article/2026/12/23/livret-a-les-retraits-se-poursuivent-en-novembre-les-epargnants-se-tournent-davantage-vers-des-assurances-vie_6824863_3234.html",
+        "summary": "Les Français ont retiré 590 millions d’euros de plus qu’ils n’en ont déposé sur les Livrets A le mois dernier. Cette situation dite de « décollecte nette » frappe désormais presque chaque mois ce produit d’épargne réglementée pourtant très populaire.",
+        "image": "https://img.lemde.fr/2025/09/19/125/0/1500/750/644/322/60/0/15f944d_upload-1-r6csypvgv2me-energie-07.png",
+        "publishedAt": "2026-12-23T10:23:50.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a02a026dfdb",
+        "title": "Les recherches se poursuivent pour retrouver Luka Gaugein, disparu le 12 décembre",
+        "link": "https://www.franceinfo.fr/faits-divers/police/les-recherches-se-poursuivent-pour-retrouver-luka-gaugein-disparu-le-12-decembre_8341163.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Les recherches se poursuivent pour tenter de retrouver Luka Gaugein. Cet étudiant alsacien de 21 ans, a disparu dans la nuit du 11 au 12 décembre, après une sortie en boîte de nuit à la frontière franco-allemande. Une information judiciaire contre X pour enlèvement et séquestration a été ouverte.",
+        "image": "https://www.franceinfo.fr/pictures/pQuHNd4ckts5dtCxvTX2J4YJDGo/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/23/6b2b81a533c85571446146.jpg",
+        "publishedAt": "2026-12-23T08:10:09.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "af59d54b90c",
+        "title": "Après les incendies en Gironde et dans les Landes, que faire des milliers d'hectares de forêts calcinées ?",
+        "link": "https://www.franceinfo.fr/replay-jt/france-2/20-heures/incendies-en-gironde-et-dans-les-landes-que-faire-des-milliers-d-hectares-de-forets-calcinees_8340698.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Presque six mois après les mégafeux de l'été, les conséquences des incendies en Gironde et dans les Landes restent visibles. Plus de 40 000 hectares sont partis en fumée et il y a encore énormément de bois calciné sur place. Il doit être récupéré avant qu'il ne se dégrade.",
+        "image": "https://www.franceinfo.fr/pictures/ERt6uO5GC5JwvEZuv_JMAwX9D-Y/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/22/6b2ae6456adea779874608.jpg",
+        "publishedAt": "2026-12-22T21:57:07.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
       }
     ],
     "monde": [
       {
-        "id": "ae4eade5b51",
-        "title": "SpaceX gelingt wichtiger Schritt hin zu wiederverwendbaren Raketen",
-        "link": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html",
-        "summary": "Das Raumfahrtunternehmen SpaceX von Tech-Milliardär Musk hat einen Erfolg erzielt. Es gelang, beide Raketenstufen einer schweren Starship-Rakete wieder zur Erde zurückfliegen zu lassen. Eine Premiere in der Raumfahrtindustrie.",
-        "image": "https://images.tagesschau.de/image/e2557c83-55db-4a51-80b5-7f77a8e7a357/AAABop9pUuU/AAABnSSvrFg/16x9-big/spacex-334.jpg?width=1920",
-        "publishedAt": "2026-12-22T20:55:45.000Z",
+        "id": "a727815a0b2",
+        "title": "tagesschau",
+        "link": "https://www.tagesschau.de/tagesschau/ts-82758.html",
+        "summary": "tagesschau",
+        "image": "https://images.tagesschau.de/image/5164e1d3-4a2e-4f3c-ba64-60803d773c58/AAABoqKuZiw/AAABnSSvrFg/16x9-big/sendungsbild-1847058.jpg?width=1920",
+        "publishedAt": "2026-12-23T11:36:44.000Z",
         "source": "Tagesschau",
         "lang": "de",
         "country": "DE",
         "lean": 0
       },
       {
-        "id": "ae61c792cf3",
-        "title": "‘Shameless self-dealing’: Democratic senators slam Trump’s move to take over Red Cross headquarters",
-        "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-        "summary": "Trump said contract ⁠was signed by his library foundation ⁠for purchase of Red ⁠Cross headquarters, near White ‌House Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 sum",
-        "image": "https://i.guim.co.uk/img/media/4e139eb9effa37b0385a5af84e3819c9b8cd0286/533_0_4610_3689/master/4610.jpg?width=140&quality=85&auto=format&fit=max&s=cd6ca1e0e98be4d2f6e6147c5bb9e5d0",
-        "publishedAt": "2026-12-22T20:44:47.000Z",
+        "id": "abfedd79155",
+        "title": "Labour defends police cuts plan, amid reports number of forces will be halved – UK politics live",
+        "link": "https://www.theguardian.com/politics/live/2026/dec/23/labour-police-cuts-burnham-reform-uk-northern-ireland-latest-news-update",
+        "summary": "Forces may be reduced from 43 to 20 under compromise option agreed by Downing Street, the Home Office and police leaders For anyone interested in books and political history, Christmas came early this year. In No 10 there is a cabinet library. Ever since the 1920s, there has been a tradition of mini",
+        "image": "https://i.guim.co.uk/img/media/fb3a48200c9bfdc28c8f86d0a99739405bf387af/23_0_4556_3647/master/4556.jpg?width=140&quality=85&auto=format&fit=max&s=8436d7e5fd4b6a339254425dc675d006",
+        "publishedAt": "2026-12-23T11:28:49.000Z",
         "source": "The Guardian",
         "lang": "en",
         "country": "GB",
         "lean": -1.5
       },
       {
-        "id": "a3208a9570d",
-        "title": "Gaza's Board of Peace ceasefire process stalls amid political deadlock",
-        "link": "https://www.dw.com/en/gaza-s-board-of-peace-ceasefire-process-stalls-amid-political-deadlock/a-80278041?maca=en-rss-en-world-4025-rdf",
-        "summary": "Donald Trump's 20-point ceasefire plan outlines a path forward for Gaza, but its implementation faces major security and governance obstacles.",
+        "id": "af832080bea",
+        "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+        "link": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
+        "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
+        "publishedAt": "2026-12-23T11:09:01.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "aaf5ddbcad4",
+        "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+        "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+        "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b594/live/ced442c0-febc-11f1-b629-6b90790b66f4.jpg",
+        "publishedAt": "2026-12-23T10:15:38.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a4296c0c491",
+        "title": "Hollywood monument Clint Eastwood has died",
+        "link": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-world-4025-rdf",
+        "summary": "A spaghetti western star whose \"Dirty Harry\" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96.",
         "image": null,
-        "publishedAt": "2026-12-22T20:41:00.000Z",
+        "publishedAt": "2026-12-23T07:57:00.000Z",
         "source": "Deutsche Welle",
         "lang": "en",
         "country": "DE",
         "lean": 0
       },
       {
-        "id": "a9cde53a75a",
-        "title": "What we know about Ukraine's new ballistic missile",
-        "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-        "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c52d/live/4c430a20-fe40-11f1-b462-6bbda1ac84cb.jpg",
-        "publishedAt": "2026-12-22T20:04:03.000Z",
-        "source": "BBC News",
+        "id": "ab9c60a2441",
+        "title": "UK calls for release of Jimmy Lai after pro-democracy activist 'taken to hospital in Hong Kong'",
+        "link": "https://news.sky.com/story/uk-calls-for-release-of-jimmy-lai-after-pro-democracy-activist-taken-to-hospital-in-hong-kong-13626962",
+        "summary": "Pro-democracy activist Jimmy Lai, who is serving a 20-year prison sentence in Hong Kong, has been taken to hospital, according to the Financial Times.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-china-hong-kong-jimmy-lai_7440272.jpg?20261223075658",
+        "publishedAt": "2026-12-23T07:07:00.000Z",
+        "source": "Sky News",
         "lang": "en",
         "country": "GB",
-        "lean": 0
+        "lean": 0.5
       },
       {
-        "id": "a31c3cc1947",
-        "title": "Alleged Serbian war criminal to be extradited from UK",
-        "link": "https://www.bbc.co.uk/news/articles/cx300l79q1zdo?at_medium=RSS&at_campaign=rss",
-        "summary": "Boro Marusic is to face trial in Croatia over alleged war crimes committed in 1991.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a604/live/694907a0-fe18-11f1-946f-6352b676968a.jpg",
-        "publishedAt": "2026-12-22T17:48:49.000Z",
-        "source": "BBC News",
+        "id": "ae68818173b",
+        "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+        "link": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+        "summary": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8640x5760+0+0/resize/8640x5760!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F53%2F56%2Fc05767f04c73b76458ab8f3ee78d%2Fap26357006120774.jpg",
+        "publishedAt": "2026-12-23T06:11:14.000Z",
+        "source": "NPR",
         "lang": "en",
-        "country": "GB",
-        "lean": 0
+        "country": "US",
+        "lean": -0.5
       },
       {
         "id": "a166933ea4f",
@@ -1642,30 +1666,6 @@
         "lang": "en",
         "country": "GB",
         "lean": -1.5
-      },
-      {
-        "id": "a8a82d65c93",
-        "title": "Israeli PM to discuss joint action with US during crucial first Trump meeting",
-        "link": "https://news.sky.com/story/israeli-pm-to-discuss-joint-action-with-us-during-crucial-first-trump-meeting-13626693",
-        "summary": "New Israeli Prime Minister Gadi Eisenkot is on his way to the US for an important first face-to-face meeting with President Donald Trump, later today.",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-eisenkot-israel_7439460.jpg?20261221170319",
-        "publishedAt": "2026-12-22T08:13:00.000Z",
-        "source": "Sky News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0.5
-      },
-      {
-        "id": "a9fe2f3cff4",
-        "title": "Ten-man Villa beat Chelsea on night of VAR chaos",
-        "link": "https://www.telegraph.co.uk/football/2026/12/21/chelsea-vs-aston-villa-live-score-updates-premier-league/",
-        "summary": "Ten-man Villa beat Chelsea on night of VAR chaos",
-        "image": "https://www.telegraph.co.uk/content/dam/football/2026/12/21/TELEMMGLPICT000515960714_17978895210690_trans_NvBQzQNjv4BqKamKp8B94p28zghOrrCgPTpJAzReXXxk6qAYU6VtGII.jpeg",
-        "publishedAt": "2026-12-21T22:43:14.000Z",
-        "source": "The Telegraph",
-        "lang": "en",
-        "country": "GB",
-        "lean": 1.5
       }
     ]
   },
@@ -1758,19 +1758,19 @@
       "name": "The Guardian (GB)",
       "url": "https://www.theguardian.com/world/france/rss",
       "ok": true,
-      "count": 5
+      "count": 3
     },
     {
       "name": "The Telegraph (GB)",
       "url": "https://www.telegraph.co.uk/rss.xml",
-      "ok": true,
-      "count": 4
+      "ok": false,
+      "count": 0
     },
     {
       "name": "Sky News (GB)",
       "url": "https://feeds.skynews.com/feeds/rss/world.xml",
       "ok": true,
-      "count": 4
+      "count": 3
     },
     {
       "name": "Deutsche Welle (DE)",
@@ -1794,7 +1794,7 @@
       "name": "NPR (US)",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "name": "The New York Times (US)",
@@ -1806,7 +1806,7 @@
       "name": "The Washington Post (US)",
       "url": "https://feeds.washingtonpost.com/rss/world",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "name": "The Wall Street Journal (US)",
@@ -1823,8 +1823,8 @@
     {
       "name": "Politico Europe (BE)",
       "url": "https://www.politico.eu/feed/",
-      "ok": true,
-      "count": 8
+      "ok": false,
+      "count": 0
     },
     {
       "name": "ABC News (Australie) (AU)",
@@ -1848,7 +1848,7 @@
       "name": "Daily Sabah (TR)",
       "url": "https://www.dailysabah.com/rssFeed/10",
       "ok": true,
-      "count": 5
+      "count": 8
     },
     {
       "name": "The Times of India (IN)",
