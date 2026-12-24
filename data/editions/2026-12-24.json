@@ -1,0 +1,1807 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24T11:50:51.787Z",
+  "status": "partielle",
+  "stories": {
+    "france": [
+      {
+        "id": "s41172e4f14",
+        "topic": "justice",
+        "title": "Drame de Pantin : un homme suspecté d'avoir défenestré deux nourrissons",
+        "context": "Mercredi 23 décembre, un drame s'est produit à Pantin, en Seine-Saint-Denis. Un homme de 48 ans a jeté du troisième étage deux jumelles de trois mois, nées d'une autre union de son ex-compagne.",
+        "summary": "Selon des sources policières et judiciaires rapportées par la presse, l'une des jumelles est décédée tandis que la seconde se trouve dans un état grave. Le suspect, pris à partie et grièvement blessé par des habitants du quartier, a été hospitalisé avant d'être placé en garde à vue. L'enquête se poursuit pour déterminer les circonstances exactes de l'agression, qualifiée par certains médias et associations de féminicide par procuration.",
+        "plain": "EN CLAIR : Un homme a jeté deux bébés de trois mois par la fenêtre d'un immeuble à Pantin. L'un des deux enfants est mort et l'autre est très gravement blessé. L'agresseur présumé a été arrêté et transporté à l'hôpital après avoir été frappé par des témoins.",
+        "chart": null,
+        "stakes": [
+          "Comment mieux repérer et prévenir les violences intrafamiliales et conjugales ?",
+          "Quelles seront les suites judiciaires pour le suspect mis en cause ?",
+          "Quel soutien apporter aux proches et aux témoins de cette scène ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "\"C'est impossible à imaginer\" : ce que l'on sait du drame survenu à Pantin, où des jumelles de 3 mois ont été défenestrées",
+            "link": "https://www.franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-24T10:19:13.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "franceinfo",
+            "title": "Un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin",
+            "link": "https://www.franceinfo.fr/faits-divers/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage_8342003.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-24T08:29:19.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde",
+            "title": "Bébés défenestrés à Pantin : l’une des jumelles est morte, un homme a été placé en garde à vue",
+            "link": "https://www.lemonde.fr/societe/article/2026/12/24/bebes-defenestres-a-pantin-l-une-des-jumelles-est-morte-un-homme-a-ete-place-en-garde-a-vue_6825063_3224.html",
+            "publishedAt": "2026-12-24T09:38:28.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Bébés défenestrés à Pantin : une des jumelles de trois mois est décédée",
+            "link": "https://www.la-croix.com/societe/bebes-defenestres-a-pantin-une-des-jumelles-de-trois-mois-est-decedee-20261224",
+            "publishedAt": "2026-12-24T09:14:16.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Féminicide par procuration : un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin",
+            "link": "https://www.humanite.fr/feminisme/feminicides/feminicide-par-procuration-un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin",
+            "publishedAt": "2026-12-24T09:12:49.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Pantin : deux jumelles de trois mois défenestrées, l’une d’elles n’a pas survécu",
+            "link": "https://www.lejdd.fr/Societe/pantin-deux-jumelles-de-trois-mois-defenestrees-lune-delles-na-pas-survecu-192129",
+            "publishedAt": "2026-12-24T09:16:45.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "ANSA",
+            "title": "Francia, uomo getta dalla finestra le gemelline di 3 mesi della sua ex compagna",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/23/francia-uomo-getta-dalla-finestra-le-gemelline-di-3-mesi-della-sua-ex-compagna_f9cd0adb-45f9-4e82-8ab3-625b9feaa56b.html",
+            "publishedAt": "2026-12-24T08:59:34.000Z",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/RXBLOs_u1D8U6guf8iVLawUegYQ/0x32:6000x3407/432x243/filters:format(jpg)/2026/12/24/6b2ce4678f507809069911.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/faits-divers/c-est-impossible-a-imaginer-ce-que-l-on-sait-du-drame-survenu-a-pantin-ou-des-jumelles-de-3-mois-ont-ete-defenestrees_8342564.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Pantin tragedy: a man suspected of throwing two infants from a window",
+            "context": "On Wednesday, December 23, a tragedy occurred in Pantin, in the Seine-Saint-Denis department. A 48-year-old man threw two three-month-old twin girls, born from a previous relationship of his ex-partner, from the third floor.",
+            "summary": "According to police and judicial sources reported by the press, one of the twins died while the second is in a critical condition. The suspect, attacked and seriously injured by local residents, was hospitalized before being taken into police custody. The investigation continues to determine the exact circumstances of the attack, which has been described by some media outlets and associations as vicarious femicide.",
+            "plain": "IN SHORT: A man threw two three-month-old babies out of a building window in Pantin. One of the children died and the other is very seriously injured. The alleged attacker was arrested and taken to the hospital after being beaten by witnesses.",
+            "stakes": [
+              "How can domestic and partner violence be better identified and prevented?",
+              "What will be the judicial consequences for the suspect involved?",
+              "What support should be provided to the loved ones and witnesses of this scene?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Tragedia de Pantin: un hombre sospechoso de arrojar a dos lactantes por la ventana",
+            "context": "El miércoles 23 de diciembre se produjo un drama en Pantin, en el departamento de Sena-San Denis. Un hombre de 48 años arrojó desde un tercer piso a dos gemelas de tres meses, nacidas de otra relación de su ex pareja.",
+            "summary": "Según fuentes policiales y judiciales citadas por la prensa, una de las gemelas falleció mientras que la segunda se encuentra en estado grave. El sospechoso, agredido y gravemente herido por los vecinos del barrio, fue hospitalizado antes de ser puesto bajo custodia policial. La investigación continúa para determinar las circunstancias exactas de la agresión, calificada por algunos medios y asociaciones como feminicidio por sustitución.",
+            "plain": "EN CLASE: Un hombre arrojó a dos bebés de tres meses por la ventana de un edificio en Pantin. Uno de los niños murió y el otro está muy gravemente herido. El presunto agresor fue detenido y trasladado al hospital tras ser golpeado por los testigos.",
+            "stakes": [
+              "¿Cómo se puede detectar y prevenir mejor la violencia intrafamiliar y de género?",
+              "¿Cuáles serán las consecuencias judiciales para el sospechoso implicado?",
+              "¿Qué apoyo se debe brindar a los allegados y testigos de esta escena?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sc151d11f1c",
+        "topic": "justice",
+        "title": "Cyberattaque contre la carte de presse : un suspect de 19 ans arrêté",
+        "context": "La Commission de la carte d'identité des journalistes professionnels (CCIJP), qui attribue chaque année la carte aux journalistes, a été victime d'un piratage informatique. Les données personnelles d'environ 157 000 personnes ont été divulguées.",
+        "summary": "Un jeune homme de 19 ans a été interpellé à Tours le lendemain du piratage de la CCIJP. Placé sous contrôle judiciaire, il sera jugé en février 2027. La magistrate spécialisée Johanna Brousse alerte sur le niveau inédit de la cybermenace en France. Les investigations se poursuivent afin d'identifier les personnes ayant diffusé ou exploité ces données volées.",
+        "plain": "EN CLAIR : Les données confidentielles de 157 000 journalistes ont été volées et publiées sur internet après une cyberattaque. Un jeune de 19 ans a été arrêté et sera jugé. La justice cherche encore ceux qui ont partagé ces informations.",
+        "chart": null,
+        "stakes": [
+          "Comment renforcer la sécurité informatique des institutions publiques ?",
+          "Quelles mesures prendre pour protéger les victimes de fuites de données ?",
+          "Comment lutter contre la hausse générale des cyberattaques en France ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Piratage de la Commission de la carte de presse : l’homme suspecté du piratage sera jugé, mais l’enquête se poursuit sur les diffuseurs des données volées",
+            "link": "https://www.lemonde.fr/societe/article/2026/12/24/piratage-de-la-commission-de-la-carte-de-presse-l-homme-suspecte-du-piratage-sera-juge-mais-l-enquete-se-poursuit-sur-les-diffuseurs-des-donnees-volees_6825076_3224.html",
+            "publishedAt": "2026-12-24T11:23:47.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Piratage de la Commission de la carte de presse : le suspect de 19 ans placé sous contrôle judiciaire et convoqué devant la justice en février 2027",
+            "link": "https://www.liberation.fr/societe/un-suspect-interpelle-pour-la-cyberattaque-visant-la-commission-de-la-carte-de-presse-20261223_XIQPAQCUYZF7FJRRF64VDT3VJE/",
+            "publishedAt": "2026-12-24T10:30:33.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Express",
+            "title": "\"On n'a jamais vu un tel niveau de cybermenace en France\" : l'alerte de Johanna Brousse, la magistrate qui traque les hackers",
+            "link": "https://www.lexpress.fr/economie/high-tech/on-na-jamais-vu-un-tel-niveau-de-cybermenace-en-france-lalerte-de-johanna-brousse-la-magistrate-qui-6MVCAMUFLBD7RFYCWZ572I6DR4/",
+            "publishedAt": "2026-12-24T10:45:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Piratage de la Commission de la carte de presse : un suspect de 19 ans, Valentin B., interpellé à Tours",
+            "link": "https://www.humanite.fr/medias/cyberattaque/piratage-de-la-commission-de-la-carte-de-presse-un-suspect-de-19-ans-valentin-b-interpelle-a-tours",
+            "publishedAt": "2026-12-24T08:30:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Euronews",
+            "title": "2026, année des cyberattaques : un suspect interpellé après le piratage des données de journalistes français",
+            "link": "https://fr.euronews.com/2026/12/24/2026-annee-des-cyberattaques-un-suspect-interpelle-apres-le-piratage-des-donnees-de-journa",
+            "publishedAt": "2026-12-24T10:05:04.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/10/0/0/6000/3000/644/322/60/0/47251c2_upload-1-raszf5x0vfbo-afp-20261105-d6j78zl-v2-highres-francesocialdemo.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/societe/article/2026/12/24/piratage-de-la-commission-de-la-carte-de-presse-l-homme-suspecte-du-piratage-sera-juge-mais-l-enquete-se-poursuit-sur-les-diffuseurs-des-donnees-volees_6825076_3224.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Cyberattack against the press card: 19-year-old suspect arrested",
+            "context": "The Commission for the Issuance of Press Cards to Professional Journalists (CCIJP), which awards the card to journalists each year, fell victim to a computer hack. The personal data of approximately 157,000 people was leaked.",
+            "summary": "A 19-year-old young man was arrested in Tours the day after the CCIJP hack. Placed under judicial supervision, he will stand trial in February 2027. Specialized magistrate Johanna Brousse warns of the unprecedented level of the cyber threat in France. Investigations are ongoing to identify the individuals who distributed or exploited this stolen data.",
+            "plain": "IN SHORT: The confidential data of 157,000 journalists was stolen and published online following a cyberattack. A 19-year-old was arrested and will stand trial. The justice system is still searching for those who shared this information.",
+            "stakes": [
+              "How can the IT security of public institutions be strengthened?",
+              "What measures should be taken to protect victims of data leaks?",
+              "How can the general rise in cyberattacks in France be combated?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Ciberataque contra el carné de prensa: detenido un sospechoso de 19 años",
+            "context": "La Comisión de la Tarjeta de Identidad de los Periodistas Profesionales (CCIJP), que otorga el carné a los periodistas cada año, fue víctima de un pirateo informático. Se divulgaron los datos personales de unas 157.000 personas.",
+            "summary": "Un joven de 19 años fue detenido en Tours al día siguiente del pirateo de la CCIJP. Bajo control judicial, será juzgado en febrero de 2027. La magistrada especializada Johanna Brousse advierte sobre el nivel inédito de la ciberamenaza en Francia. Las investigaciones continúan para identificar a las personas que difundieron o explotaron estos datos robados.",
+            "plain": "EN CLARO: Los datos confidenciales de 157.000 periodistas fueron robados y publicados en internet tras un ciberataque. Un joven de 19 años fue detenido y será juzgado. La justicia sigue buscando a quienes compartieron esta información.",
+            "stakes": [
+              "¿Cómo se puede reforzar la seguridad informática de las instituciones públicas?",
+              "¿Qué medidas se deben tomar para proteger a las víctimas de fugas de datos?",
+              "¿Cómo luchar contra el aumento general de los ciberataques en Francia?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sab0f4fa691",
+        "topic": "politique",
+        "title": "Élection présidentielle 2027 : l'avancement du calendrier fait débat",
+        "context": "L'Élysée a fixé les dates du premier et du second tour de l'élection présidentielle de 2027 aux 11 et 25 avril 2027. Ce choix modifie le calendrier habituel du scrutin national.",
+        "summary": "Cette décision d'avancer le vote a suscité de vives réactions de la part de mouvements d'opposition, comme La France insoumise et Les Écologistes, qui y voient un choix partisan. Pendant ce temps, la campagne se met progressivement en place pour plusieurs figures politiques. Gabriel Attal poursuit son parcours dans un contexte sondagier difficile, tandis que le judoka Teddy Riner organise son premier meeting en Guadeloupe.",
+        "plain": "EN CLAIR : Le gouvernement a décidé d'avancer l'élection présidentielle de 2027 au mois d'avril. Plusieurs partis d'opposition critiquent ce changement de date. En parallèle, les différents candidats commencent à organiser leurs premiers rassemblements.",
+        "chart": null,
+        "stakes": [
+          "Quel impact l'avancement des dates aura-t-il sur la participation des électeurs ?",
+          "Comment les partis d'opposition adapteront-ils leur stratégie de campagne ?",
+          "Quelle légitimité politique découlera de l'organisation du calendrier électoral ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle",
+            "link": "https://www.franceinfo.fr/elections/teddy-riner-organise-son-premier-meeting-de-campagne-pour-la-presidentielle-en-guadeloupe-samedi_8342714.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-24T11:12:49.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "EN DIRECT – Présidentielle 2027 : Teddy Riner va tenir son premier meeting en Guadeloupe ce week-end",
+            "link": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/",
+            "publishedAt": "2026-12-24T10:40:23.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "Présidentielle 2027 : entre défections et hypercommunication, l’étrange campagne de Gabriel Attal",
+            "link": "https://www.valeursactuelles.com/clubvaleurs/politique/presidentielle-2027-entre-defections-et-hypercommunication-letrange-campagne-de-gabriel-attal",
+            "publishedAt": "2026-12-23T19:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Présidentielle 2027 : Mélenchon et Tondelier vent debout contre les nouvelles dates",
+            "link": "https://www.lejdd.fr/politique/presidentielle-2027-melenchon-et-tondelier-vent-debout-contre-les-nouvelles-dates-192126",
+            "publishedAt": "2026-12-24T08:13:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "RFI",
+            "title": "Présidentielle 2027: après les nouvelles dates du scrutin, les réactions contrastées de la classe politique",
+            "link": "https://www.rfi.fr/fr/france/20261224-pr%C3%A9sidentielle-2027-apr%C3%A8s-les-nouvelles-dates-du-scrutin-les-r%C3%A9actions-contrast%C3%A9es-de-la-classe-politique",
+            "publishedAt": "2026-12-24T08:16:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/7pxKHTuTwfcbGG31ZkFWYvSiMZw/0x0:6376x3586/432x243/filters:format(jpg)/2026/12/24/6b2cfde685e9e272745226.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/elections/teddy-riner-organise-son-premier-meeting-de-campagne-pour-la-presidentielle-en-guadeloupe-samedi_8342714.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "2027 Presidential Election: Moving up the calendar sparks debate",
+            "context": "The Élysée has set the dates for the first and second rounds of the 2027 presidential election for April 11 and 25, 2027. This choice modifies the usual schedule of the national ballot.",
+            "summary": "This decision to bring forward the vote has sparked strong reactions from opposition movements, such as La France insoumise and Les Écologistes, who see it as a partisan choice. Meanwhile, the campaign is gradually getting underway for several political figures. Gabriel Attal continues his journey in a difficult polling context, while judoka Teddy Riner is organizing his first rally in Guadeloupe.",
+            "plain": "IN SHORT: The government has decided to bring forward the 2027 presidential election to April. Several opposition parties are criticizing this date change. At the same time, the various candidates are starting to organize their first rallies.",
+            "stakes": [
+              "What impact will moving up the dates have on voter turnout?",
+              "How will opposition parties adapt their campaign strategy?",
+              "What political legitimacy will stem from the organization of the electoral calendar?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Elección presidencial de 2027: el adelanto del calendario genera debate",
+            "context": "El Elíseo fijó las fechas de la primera y segunda vuelta de las elecciones presidenciales de 2027 para los días 11 y 25 de abril de 2027. Esta decisión modifica el calendario habitual de los comicios nacionales.",
+            "summary": "Esta decisión de adelantar la votación ha suscitado vivas reacciones por parte de movimientos de la oposición, como La Francia Insumisa y Los Ecologistas, que lo ven como una opción partidista. Mientras tanto, la campaña se pone en marcha progresivamente para varias figuras políticas. Gabriel Attal continúa su recorrido en un contexto de sondeos difícil, mientras que el yudoca Teddy Riner organiza su primer mitin en Guadalupe.",
+            "plain": "EN CLARO: El gobierno decidió adelantar la elección presidencial de 2027 al mes de abril. Varios partidos de la oposición critican este cambio de fecha. En paralelo, los diferentes candidatos empiezan a organizar sus primeros mítines.",
+            "stakes": [
+              "¿Qué impacto tendrá el adelanto de las fechas en la participación de los electores?",
+              "¿Cómo adaptarán los partidos de la oposición su estrategia de campaña?",
+              "¿Qué legitimidad política se derivará de la organización del calendario electoral?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s7b193c9ba1",
+        "topic": "international",
+        "title": "Guerre en Ukraine : début d'une trêve de Noël sur fond d'accusations",
+        "context": "Une trêve temporaire de 48 heures pour les fêtes de fin d'année a été conclue entre l'Ukraine et la Russie. Elle est entrée en vigueur après une vague d'attaques de missiles et de drones russes.",
+        "summary": "Le président ukrainien Volodymyr Zelensky ainsi que plusieurs pays européens, dont la France et le Royaume-Uni, ont demandé la prolongation de ce cessez-le-feu sur au moins deux semaines. De son côté, Moscou affirme que les forces ukrainiennes ont commis des violations de la trêve dès le début des célébrations. Cette courte pause permet néanmoins aux populations locales et aux secours d'organiser des évacuations de civils dans les zones touchées.",
+        "plain": "EN CLAIR : La Russie et l'Ukraine ont accepté d'arrêter les combats pendant deux jours pour Noël. L'Ukraine et ses alliés européens veulent prolonger cet arrêt des tirs pendant deux semaines. Mais la Russie accuse déjà son adversaire de ne pas respecter l'accord.",
+        "chart": null,
+        "stakes": [
+          "Une trêve temporaire peut-elle ouvrir la voie à des négociations plus longues ?",
+          "Comment garantir le respect des accords sur le terrain par les deux camps ?",
+          "Quel sera le sort des populations civiles privées de chauffage et d'électricité ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Début d’une trêve de Noël fragile entre l’Ukraine et la Russie",
+            "link": "https://www.liberation.fr/international/europe/debut-de-la-treve-de-noel-entre-la-russie-et-lukraine-apres-une-journee-de-frappes-russes-massives-20261224_MWPUINECAVA27JENYCY3CQD6T4/",
+            "publishedAt": "2026-12-24T10:02:01.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Guerre en Ukraine : la trêve est entrée en vigueur… Le point à la mi-journée",
+            "link": "https://www.la-croix.com/international/ukraine-russie-jour-1765-point-conflit-ukrainien-poutine-aujourdhui-20261224",
+            "publishedAt": "2026-12-24T10:59:18.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+            "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-24T10:53:36.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "BBC News",
+            "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+            "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-24T08:44:03.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Ukraine-Russia Christmas ceasefire takes effect as Kyiv calls for extended truce – Europe live",
+            "link": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+            "publishedAt": "2026-12-24T11:22:13.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia",
+            "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+            "publishedAt": "2026-12-24T10:10:38.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "France 24",
+            "title": "Début de la trêve de 48 heures pour Noël entre la Russie et l'Ukraine",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-d%C3%A9but-de-la-tr%C3%AAve-de-48-heures-pour-no%C3%ABl-entre-la-russie-et-l-ukraine",
+            "publishedAt": "2026-12-24T09:58:16.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "EN DIRECT, guerre en Ukraine : Moscou accuse Kiev d’avoir violé la trêve de Noël avec des attaques de drones et des tirs d’artillerie",
+            "link": "https://www.lemonde.fr/international/live/2026/12/24/en-direct-guerre-en-ukraine-volodymyr-zelensky-appelle-a-prolonger-la-treve-de-noel-et-a-ne-pas-reprendre-les-combats_6823647_3210.html",
+            "publishedAt": "2026-12-24T08:24:37.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/24/2621632-des-personnes-parmi-les-decombres-apres-une-frappe.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/ukraine-russie-jour-1765-point-conflit-ukrainien-poutine-aujourdhui-20261224"
+        },
+        "i18n": {
+          "en": {
+            "title": "War in Ukraine: Start of a Christmas truce amid accusations",
+            "context": "A temporary 48-hour truce for the year-end holidays has been concluded between Ukraine and Russia. It came into effect following a wave of Russian missile and drone attacks.",
+            "summary": "Ukrainian President Volodymyr Zelensky as well as several European countries, including France and the United Kingdom, have called for the extension of this ceasefire for at least two weeks. For its part, Moscow claims that Ukrainian forces committed violations of the truce from the very start of the celebrations. Nevertheless, this brief pause allows local populations and relief workers to organize civilian evacuations in the affected areas.",
+            "plain": "IN SHORT: Russia and Ukraine have agreed to stop fighting for two days for Christmas. Ukraine and its European allies want to extend this cessation of fire for two weeks. But Russia is already accusing its adversary of not respecting the agreement.",
+            "stakes": [
+              "Can a temporary truce pave the way for longer negotiations?",
+              "How can compliance with agreements on the ground by both sides be guaranteed?",
+              "What will be the fate of civilian populations deprived of heating and electricity?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Guerra en Ucrania: inicio de una tregua de Navidad en un contexto de acusaciones",
+            "context": "Ucrania y Rusia concluyeron una tregua temporal de 48 horas para las fiestas de fin de año. Entró en vigor tras una oleada de ataques rusos con misiles y drones.",
+            "summary": "El presidente ucraniano, Volodímir Zelenski, así como varios países europeos, entre ellos Francia y el Reino Unido, han pedido la prórroga de este alto el fuego durante al menos dos semanas. Por su parte, Moscú afirma que las fuerzas ucranianas cometieron violaciones de la tregua desde el inicio de las celebraciones. No obstante, esta breve pausa permite a las poblaciones locales y a los equipos de rescate organizar evacuaciones de civiles en las zonas afectadas.",
+            "plain": "EN CLARO: Rusia y Ucrania acordaron detener los combates durante dos días por Navidad. Ucrania y sus aliados europeos quieren prolongar este alto el fuego durante dos semanas. Pero Rusia ya acusa a su adversario de no respetar el acuerdo.",
+            "stakes": [
+              "¿Puede una tregua temporal abrir el camino a negociaciones más largas?",
+              "¿Cómo garantizar el respeto de los acuerdos sobre el terreno por ambas partes?",
+              "¿Cuál será el destino de las poblaciones civiles privadas de calefacción y electricidad?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sccd4a37c12",
+        "topic": "environnement",
+        "title": "Polynésie française : la dépression tropicale Zita s'affaiblit",
+        "context": "La dépression tropicale Zita a traversé le territoire de la Polynésie française, déclenchant l'alerte rouge et le plan Orsec dans plusieurs atolls du nord-ouest des Tuamotu.",
+        "summary": "Face aux risques d'inondations et de submersions marines sur des atolls s'élevant à seulement 1,50 mètre au-dessus de l'océan, le confinement de la population a été décrété. Selon Météo-France, le phénomène s'est progressivement affaibli, passant d'une dépression forte à une dépression modérée en se dirigeant vers les îles du Vent. Les restrictions sur les activités maritimes et la navigation restent toutefois prolongées le temps que le calme revienne.",
+        "plain": "EN CLAIR : La Polynésie française a été touchée par une tempête tropicale nommée Zita. Les habitants de plusieurs îles ont dû rester confinés pour éviter les fortes vagues. La tempête a commencé à perdre de la force.",
+        "chart": null,
+        "stakes": [
+          "Comment protéger les atolls très bas face aux tempêtes et à la montée des eaux ?",
+          "Quelle est l'efficacité des dispositifs de secours d'urgence en milieu insulaire ?",
+          "Quelles seront les conséquences matérielles pour les populations touchées ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "En Polynésie, les habitants du nord des Tuamotu confinés face à la dépression Zita",
+            "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/en-polynesie-les-habitants-du-nord-des-tuamotu-confines-face-a-la-depression-zita_8342438.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-24T06:47:40.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde",
+            "title": "En Polynésie, la dépression Zita s’affaiblit avant d’atteindre les îles du Vent, les restrictions maritimes prolongées",
+            "link": "https://www.lemonde.fr/planete/article/2026/12/24/en-polynesie-la-depression-zita-attendue-pour-jeudi-soir-les-restrictions-maritimes-prolongees_6825062_3244.html",
+            "publishedAt": "2026-12-24T09:36:33.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Polynésie française : la tempête Zita ralentit mais conserve son intensité",
+            "link": "https://www.liberation.fr/environnement/depression-zita-en-polynesie-francaise-plusieurs-iles-en-vigilance-rouge-des-centaines-devacuations-et-des-sites-touristiques-fermes-20261223_2TVRCAFSTFDWXJCY2GXMTWPPRM/",
+            "publishedAt": "2026-12-24T10:01:27.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Alerte rouge, plan Orsec, évacuations… La Polynésie française se prépare à l’arrivée de la dépression tropicale Zita dans la nuit de Noël",
+            "link": "https://www.humanite.fr/environnement/catastrophes-naturelles/alerte-rouge-plan-orsec-evacuations-la-polynesie-francaise-se-prepare-a-larrivee-de-la-depression-tropicale-zita-dans-la-nuit-de-noel",
+            "publishedAt": "2026-12-24T10:30:49.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/wdxr_P6iPfqaI9wKYr65_VNm1sU/0x495:5100x3364/432x243/filters:format(jpg)/2026/12/24/6b2cbfcd04da3792572737.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/en-polynesie-les-habitants-du-nord-des-tuamotu-confines-face-a-la-depression-zita_8342438.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "French Polynesia: Tropical depression Zita weakens",
+            "context": "Tropical depression Zita has crossed the territory of French Polynesia, triggering a red alert and the Orsec plan in several northwestern Tuamotu atolls.",
+            "summary": "Facing the risks of flooding and marine submersion on atolls rising only 1.50 meters above the ocean, the confinement of the population was decreed. According to Météo-France, the phenomenon gradually weakened, moving from a strong depression to a moderate depression as it headed towards the Windward Islands. Restrictions on maritime activities and navigation, however, remain prolonged while waiting for calm to return.",
+            "plain": "IN SHORT: French Polynesia was hit by a tropical storm named Zita. Residents of several islands had to remain confined to avoid high waves. The storm has begun to lose strength.",
+            "stakes": [
+              "How to protect very low atolls against storms and rising sea levels?",
+              "What is the effectiveness of emergency relief systems in an island environment?",
+              "What will be the material consequences for the affected populations?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Polinesia Francesa: la depresión tropical Zita se debilita",
+            "context": "La depresión tropical Zita atravesó el territorio de la Polinesia Francesa, desencadenando la alerta roja y el plan Orsec en varios atolones del noroeste de Tuamotu.",
+            "summary": "Ante los riesgos de inundaciones y sumersiones marinas en atolones situados a solo 1,50 metros por encima del océano, se decretó el confinamiento de la población. Según Météo-France, el fenómeno se debilitó progresivamente, pasando de depresión fuerte a depresión moderada mientras se dirigía hacia las islas de Barlovento. No obstante, las restricciones a las actividades marítimas y a la navegación se mantienen prolongadas hasta que regrese la calma.",
+            "plain": "EN CLARO: La Polinesia Francesa fue azotada por una tormenta tropical llamada Zita. Los habitantes de varias islas tuvieron que permanecer confinados para evitar las fuertes olas. La tormenta ha comenzado a perder fuerza.",
+            "stakes": [
+              "¿Cómo proteger los atolones muy bajos frente a las tormentas y la subida del nivel del mar?",
+              "¿Cuál es la eficacia de los dispositivos de ayuda de emergencia en un entorno insular?",
+              "¿Cuáles serán las consecuencias materiales para las poblaciones afectadas?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s5e8aa94cbb",
+        "topic": "economie",
+        "title": "Titres-restaurant : la vente de produits alimentaires en supermarché pérennisée",
+        "context": "La réglementation sur l'utilisation des titres-restaurant avait été assouplie de manière temporaire pour faire face à la hausse des prix des produits alimentaires.",
+        "summary": "La loi consacrant définitivement l'utilisation des titres-restaurant pour l'achat de l'ensemble des produits alimentaires en supermarché a été promulguée. Ce texte autorise également leur usage les dimanches et jours fériés pour la nourriture. La mesure vise à soutenir le pouvoir d'achat des salariés tout en offrant un cadre législatif stable et permanent aux usagers.",
+        "plain": "EN CLAIR : Une nouvelle loi permet d'utiliser définitivement les tickets-restaurant pour acheter toute la nourriture dans les supermarchés. Vous pourrez aussi les utiliser le dimanche et les jours fériés.",
+        "chart": null,
+        "stakes": [
+          "Quel soutien cette mesure apporte-t-elle au budget alimentaire des ménages ?",
+          "Quel sera l'impact économique sur le secteur de la restauration traditionnelle ?",
+          "Comment le secteur du commerce s'adaptera-t-il à ce mode de paiement étendu ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Titres-restaurant : la loi pérennisant leur utilisation dans les supermarchés promulguée",
+            "link": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html",
+            "publishedAt": "2026-12-24T10:28:28.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/08/275/0/5483/2741/644/322/60/0/4770f5c_upload-1-d5cwgkivjayn-20261009ofr2504.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/24/titres-restaurant-la-loi-perennisant-leur-utilisation-dans-les-supermarches-promulguee_6825068_3234.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Restaurant vouchers: Sale of food products in supermarkets made permanent",
+            "context": "Regulations on the use of restaurant vouchers had been temporarily relaxed to cope with the rise in food prices.",
+            "summary": "The law definitively enshrining the use of restaurant vouchers for purchasing all food products in supermarkets has been promulgated. This text also authorizes their use on Sundays and public holidays for food. The measure aims to support the purchasing power of employees while offering a stable and permanent legislative framework for users.",
+            "plain": "IN SHORT: A new law permanently allows the use of restaurant tickets to buy all food in supermarkets. You will also be able to use them on Sundays and public holidays.",
+            "stakes": [
+              "What support does this measure bring to household food budgets?",
+              "What will the economic impact be on the traditional restaurant sector?",
+              "How will the retail sector adapt to this expanded payment method?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Vales de comida: se institucionaliza la venta de productos alimentarios en supermercados",
+            "context": "La normativa sobre el uso de los vales de comida se había flexibilizado de forma temporal para hacer frente al encarecimiento de los productos alimentarios.",
+            "summary": "Se ha promulgado la ley que consagra definitivamente el uso de los vales de comida para la compra de todos los productos alimentarios en los supermercados. Este texto también autoriza su uso los domingos y días festivos para la alimentación. La medida pretende apoyar el poder adquisitivo de los empleados al tiempo que ofrece un marco legislativo estable y permanente a los usuarios.",
+            "plain": "EN CLARO: Una nueva ley permite utilizar definitivamente los vales de comida para comprar toda la comida en los supermercados. También podrás utilizarlos los domingos y días festivos.",
+            "stakes": [
+              "¿Qué apoyo aporta esta medida al presupuesto alimentario de los hogares?",
+              "¿Cuál será el impacto económico en el sector de la restauración tradicional?",
+              "¿Cómo se adaptará el sector comercial a este método de pago ampliado?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s8f58ee8695",
+        "topic": "culture",
+        "title": "Cinéma : nette hausse de la fréquentation des salles en 2026",
+        "context": "La fréquentation des salles de cinéma a retrouvé une dynamique positive après des années compliquées pour l'industrie culturelle du grand écran.",
+        "summary": "Les données publiées montrent qu'avec 165,55 millions d'entrées recensées en France depuis le 1er janvier 2026, la fréquentation est en hausse de 22,4 % par rapport à 2025. À l'échelle mondiale, six films ont franchi le cap du milliard de dollars de recettes au box-office au cours de l'année. Cette performance globale n'avait pas été atteinte depuis l'année 2019.",
+        "plain": "EN CLAIR : Les Français sont revenus en nombre dans les salles de cinéma en 2026, avec plus de 165 millions de billets vendus. Dans le monde, six films très populaires ont dépassé le milliard de dollars de recettes.",
+        "chart": null,
+        "stakes": [
+          "Cette reprise de la fréquentation va-t-elle se maintenir à long terme ?",
+          "Comment la production française tire-t-elle profit du succès des salles ?",
+          "Quelle est l'influence des succès internationaux sur l'économie du cinéma local ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "L’Odyssée, Avengers, Spider-Man… Six films milliardaires au box-office cette année, une première depuis le covid",
+            "link": "https://www.lefigaro.fr/cinema/l-odyssee-avengers-spider-man-six-films-milliardaires-au-box-office-cette-annee-une-premiere-depuis-le-covid-20261224",
+            "publishedAt": "2026-12-24T10:05:50.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "France 24",
+            "title": "2026, année faste pour le cinéma: 165 millions d'entrées recensées en France",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261224-2026-ann%C3%A9e-faste-pour-le-cin%C3%A9ma-165-millions-d-entr%C3%A9es-recens%C3%A9es-en-france",
+            "publishedAt": "2026-12-24T09:33:14.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/1916x1078_crop/2026/12/24/c764854760986beb2d348ec1f10c514c61759a4fd4b88b27a5677530f60b8a7d.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/cinema/l-odyssee-avengers-spider-man-six-films-milliardaires-au-box-office-cette-annee-une-premiere-depuis-le-covid-20261224"
+        },
+        "i18n": {
+          "en": {
+            "title": "Cinema: sharp increase in ticket sales in 2026",
+            "context": "Movie theater attendance has returned to a positive momentum after years of difficulty for the big screen cultural industry.",
+            "summary": "Published data show that with 165.55 million admissions recorded in France since January 1, 2026, attendance is up 22.4% compared to 2025. Globally, six films surpassed the one-billion-dollar mark at the box office during the year. This overall performance had not been achieved since 2019.",
+            "plain": "IN SHORT: French people returned in large numbers to movie theaters in 2026, with over 165 million tickets sold. Worldwide, six very popular films exceeded one billion dollars in revenue.",
+            "stakes": [
+              "Will this recovery in attendance be sustained in the long term?",
+              "How is French production benefiting from the success of theaters?",
+              "What is the influence of international blockbusters on the local cinema economy?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Cine: notable aumento de la asistencia a las salas en 2026",
+            "context": "La asistencia a los cines ha recuperado una dinámica positiva tras años complicados para la industria cultural de la gran pantalla.",
+            "summary": "Los datos publicados muestran que con 165,55 millones de entradas registradas en Francia desde el 1 de enero de 2026, la asistencia aumentó un 22,4% en comparación con 2025. A escala mundial, seis películas superaron la marca de los mil millones de dólares en la taquilla durante el año. Este rendimiento global no se había alcanzado desde el año 2019.",
+            "plain": "EN BREVE: Los franceses volvieron en masa a las salas de cine en 2026, con más de 165 millones de entradas vendidas. A nivel mundial, seis películas muy populares superaron los mil millones de dólares en ingresos.",
+            "stakes": [
+              "¿Se mantendrá esta recuperación de la asistencia a largo plazo?",
+              "¿Cómo se beneficia la producción francesa del éxito de las salas?",
+              "¿Cuál es la influencia de los éxitos internacionales en la economía del cine local?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s382ca2a79e",
+        "topic": "sante",
+        "title": "Nièvre : l'eau du robinet interdite à la consommation dans 33 communes",
+        "context": "L'accès à une eau potable de qualité est une obligation sanitaire pour les collectivités territoriales et les services publics.",
+        "summary": "Dans 33 communes du nord-est de la Nièvre, environ 4 500 habitants ont l'interdiction de consommer l'eau du robinet ou de la faire bouillir. Des mesures d'analyse ont révélé des taux de fluor supérieurs aux normes autorisées. Les résidents déplorent l'absence d'aide municipale ou d'organisation de distribution de bouteilles d'eau pour subvenir à leurs besoins quotidiens.",
+        "plain": "EN CLAIR : Dans 33 villages de la Nièvre, l'eau du robinet n'est plus potable à cause d'une trop forte présence de fluor. Les 4 500 habitants concernés regrettent de devoir acheter des bouteilles d'eau sans aide des mairies.",
+        "chart": null,
+        "stakes": [
+          "Comment résoudre rapidement la pollution au fluor du réseau d'eau potable ?",
+          "Quelle prise en charge financière doit être apportée aux habitants privés d'eau ?",
+          "Comment améliorer la communication d'urgence des communes rurales ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "\"Ce n'est pas normal\" : privés d'eau potable, des habitants de la Nièvre se retrouvent sans aide de leurs communes pour acheter des bouteilles",
+            "link": "https://www.franceinfo.fr/environnement/pollution/qualite-de-l-eau/ce-n-est-pas-normal-prives-d-eau-potable-des-habitants-de-la-nievre-se-retrouvent-sans-aide-de-leurs-communes-pour-acheter-des-bouteilles_8342075.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-23T21:40:15.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/4HtP6CalsHn_zpTTDb-Pwwnhvmc/0x27:1151x675/432x243/filters:format(jpg)/2026/12/23/6b2c3faa29ca5932552132.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/environnement/pollution/qualite-de-l-eau/ce-n-est-pas-normal-prives-d-eau-potable-des-habitants-de-la-nievre-se-retrouvent-sans-aide-de-leurs-communes-pour-acheter-des-bouteilles_8342075.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Nièvre: tap water banned for consumption in 33 municipalities",
+            "context": "Access to quality drinking water is a health obligation for local authorities and public services.",
+            "summary": "In 33 municipalities in the northeast of Nièvre, about 4,500 residents are banned from consuming tap water or boiling it. Analytical measurements revealed fluoride levels exceeding authorized standards. Residents complain about the lack of municipal assistance or the organization of bottled water distribution to meet their daily needs.",
+            "plain": "IN SHORT: In 33 villages in the Nièvre department, tap water is no longer drinkable due to excessive fluoride levels. The 4,500 affected residents regret having to buy bottled water without help from town halls.",
+            "stakes": [
+              "How to quickly resolve the fluoride pollution of the drinking water network?",
+              "What financial support should be provided to residents deprived of water?",
+              "How to improve emergency communication in rural municipalities?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Nièvre: prohibida el agua del grifo para el consumo en 33 municipios",
+            "context": "El acceso a agua potable de calidad es una obligación sanitaria para las autoridades locales y los servicios públicos.",
+            "summary": "En 33 municipios del noreste de Nièvre, unos 4.500 habitantes tienen prohibido consumir agua del grifo o hervirla. Las mediciones analíticas revelaron niveles de flúor superiores a las normas autorizadas. Los residentes lamentan la falta de ayuda municipal o de la organización de una distribución de agua embotellada para satisfacer sus necesidades diarias.",
+            "plain": "EN BREVE: En 33 pueblos de Nièvre, el agua del grifo ya no es potable debido a una presencia excesiva de flúor. Los 4.500 habitantes afectados lamentan tener que comprar agua embotellada sin ayuda de los ayuntamientos.",
+            "stakes": [
+              "¿Cómo resolver rápidamente la contaminación por flúor en la red de agua potable?",
+              "¿Qué apoyo financiero se debe proporcionar a los habitantes privados de agua?",
+              "¿Cómo mejorar la comunicación de emergencia de los municipios rurales?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s72b07f91b8",
+        "topic": "sante",
+        "title": "Santé : l'OMS surveille la progression du variant Covid « Perijove »",
+        "context": "La surveillance épidémiologique mondiale des virus respiratoires se poursuit pour anticiper d'éventuelles vagues d'infection durant l'hiver.",
+        "summary": "Un nouveau sous-variant du Covid-19, désigné sous le nom informel de « Perijove », enregistre une hausse de sa circulation en Europe et en Amérique. L'Organisation mondiale de la santé (OMS) a pris la parole pour apporter des précisions sur cette souche. L'institution rappelle que les vaccins actuellement disponibles continuent d'offrir une protection efficace contre les formes graves de la maladie.",
+        "plain": "EN CLAIR : Un nouveau variant du Covid-19 se propage en Europe et sur d'autres continents. L'Organisation mondiale de la santé rappelle que les vaccins actuels restent efficaces pour protéger la population.",
+        "chart": null,
+        "stakes": [
+          "Les vaccins existants garderont-ils leur efficacité si le virus continue d'évoluer ?",
+          "Faut-il ajuster la campagne de vaccination hivernale ?",
+          "Quel est l'impact potentiel sur le système hospitalier pendant les fêtes ?"
+        ],
+        "sources": [
+          {
+            "name": "La Croix",
+            "title": "Covid-19 : faut-il craindre le variant « Perijove » qui se propage en France ?",
+            "link": "https://www.la-croix.com/sante/covid-19-faut-il-craindre-le-variant-perijove-qui-se-propage-en-france-20261224",
+            "publishedAt": "2026-12-24T11:19:40.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/24/2621767-l-organisation-mondiale-de-la-sante-a-rappele-merc.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/sante/covid-19-faut-il-craindre-le-variant-perijove-qui-se-propage-en-france-20261224"
+        },
+        "i18n": {
+          "en": {
+            "title": "Health: WHO monitors the spread of the Covid variant 'Perijove'",
+            "context": "Global epidemiological surveillance of respiratory viruses continues to anticipate potential infection waves during the winter.",
+            "summary": "A new Covid-19 sub-variant, informally named 'Perijove', is recording an increase in circulation in Europe and America. The World Health Organization (WHO) spoke out to provide details on this strain. The institution reminds the public that currently available vaccines continue to offer effective protection against severe forms of the disease.",
+            "plain": "IN SHORT: A new Covid-19 variant is spreading in Europe and other continents. The World Health Organization reminds that current vaccines remain effective in protecting the population.",
+            "stakes": [
+              "Will existing vaccines retain their effectiveness if the virus continues to evolve?",
+              "Should the winter vaccination campaign be adjusted?",
+              "What is the potential impact on the hospital system during the holidays?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Salud: la OMS vigila la propagación de la variante de Covid «Perijove»",
+            "context": "La vigilancia epidemiológica mundial de los virus respiratorios continúa para anticipar posibles oleadas de infección durante el invierno.",
+            "summary": "Una nueva subvariante del Covid-19, denominada informalmente «Perijove», registra un aumento en su circulación en Europa y América. La Organización Mundial de la Salud (OMS) se pronunció para aportar precisiones sobre esta cepa. La institución recuerda que las vacunas actualmente disponibles siguen ofreciendo una protección eficaz contra las formas graves de la enfermedad.",
+            "plain": "EN BREVE: Una nueva variante del Covid-19 se propaga por Europa y otros continentes. La Organización Mundial de la Salud recuerda que las vacunas actuales siguen siendo eficaces para proteger a la población.",
+            "stakes": [
+              "¿Mantendrán las vacunas existentes su eficacia si el virus sigue evolucionando?",
+              "¿Se debe ajustar la campaña de vacunación de invierno?",
+              "¿Cuál es el impacto potencial en el sistema hospitalario durante las fiestas?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s14232cf419",
+        "topic": "environnement",
+        "title": "Énergies renouvelables : un déploiement inégal du solaire et de l'éolien",
+        "context": "La transition énergétique française s'appuie sur la multiplication des équipements solaires et éoliens sur l'ensemble du territoire national.",
+        "summary": "La répartition des infrastructures renouvelables montre de fortes disparités régionales en France. Le pays dénombre 10 000 éoliennes implantées sur 2 500 sites, majoritairement concentrées dans les Hauts-de-France et le Grand-Est. Parallèlement, 1,4 million d'installations photovoltaïques sont raccordées au réseau électrique, traduisant une progression constante mais géographiquement contrastée.",
+        "plain": "EN CLAIR : La France compte 10 000 éoliennes et 1,4 million d'installations solaires. Mais ces équipements ne sont pas répartis de manière égale, la majorité des éoliennes se trouvant dans le nord et l'est du pays.",
+        "chart": null,
+        "stakes": [
+          "Comment équilibrer l'implantation des infrastructures renouvelables entre les régions ?",
+          "Quels sont les défis du raccordement au réseau électrique national ?",
+          "Comment garantir l'acceptabilité locale des projets éoliens et solaires ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Eoliennes et panneaux solaires : un essor inégalement réparti sur le territoire",
+            "link": "https://www.lemonde.fr/economie/article/2026/12/24/eoliennes-et-panneaux-solaires-un-essor-inegalement-reparti-sur-le-territoire_6825060_3234.html",
+            "publishedAt": "2026-12-24T09:00:09.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/22/150/0/1801/900/644/322/60/0/b032106_upload-1-ev72wbgt463u-media-appel-villes-renouvelables-3x.png",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/24/eoliennes-et-panneaux-solaires-un-essor-inegalement-reparti-sur-le-territoire_6825060_3234.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Renewable energies: uneven deployment of solar and wind power",
+            "context": "France's energy transition relies on the proliferation of solar and wind equipment throughout the national territory.",
+            "summary": "The distribution of renewable infrastructure shows strong regional disparities in France. The country has 10,000 wind turbines installed across 2,500 sites, mostly concentrated in the Hauts-de-France and Grand-Est regions. At the same time, 1.4 million photovoltaic installations are connected to the electrical grid, reflecting steady but geographically contrasting growth.",
+            "plain": "IN SHORT: France has 10,000 wind turbines and 1.4 million solar installations. However, this equipment is not evenly distributed, with the majority of wind turbines located in the north and east of the country.",
+            "stakes": [
+              "How to balance the deployment of renewable infrastructure between regions?",
+              "What are the challenges of connecting to the national electricity grid?",
+              "How to guarantee local acceptability for wind and solar projects?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Energías renovables: un despliegue desigual de la energía solar y eólica",
+            "context": "La transición energética francesa se basa en la multiplicación de equipos solares y eólicos en todo el territorio nacional.",
+            "summary": "La distribución de las infraestructuras renovables muestra fuertes disparidades regionales en Francia. El país cuenta con 10.000 aerogeneradores instalados en 2.500 emplazamientos, concentrados mayoritariamente en las regiones de Alta Francia y Gran Este. Paralelamente, 1,4 millones de instalaciones fotovoltaicas están conectadas a la red eléctrica, lo que refleja un progreso constante pero geográficamente dispar.",
+            "plain": "EN BREVE: Francia cuenta con 10.000 aerogeneradores y 1,4 millones de instalaciones solares. Pero estos equipos no se distribuyen de manera equitativa, ya que la mayoría de los molinos de viento se encuentran en el norte y el este del país.",
+            "stakes": [
+              "¿Cómo equilibrar la implantación de infraestructuras renovables entre las regiones?",
+              "¿Cuáles son los retos de la conexión a la red eléctrica nacional?",
+              "¿Cómo garantizar la aceptación local de los proyectos eólicos y solares?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "se9075e8e75",
+        "topic": "sciences_tech",
+        "title": "Starlink : SpaceX confirme avoir limité son réseau satellite en Ukraine",
+        "context": "Le réseau de télécommunications par satellite Starlink fournissait un accès internet essentiel aux infrastructures et aux secours en Ukraine depuis le début du conflit.",
+        "summary": "La société américaine SpaceX a reconnu avoir bridé les performances du réseau Starlink sur le territoire ukrainien. L'entreprise justifie sa décision en affirmant que le système a été utilisé de manière non autorisée pour le pilotage de drones militaires, ce qui violerait ses conditions d'utilisation contractuelles. Cette mesure a suscité des réclamations et des interrogations de la part des autorités ukrainiennes et de leurs alliés.",
+        "plain": "EN CLAIR : L'entreprise SpaceX a reconnu avoir ralenti son service internet par satellite Starlink en Ukraine. L'accès a été restreint car l'entreprise estime que les militaires utilisaient internet pour faire voler des drones sans autorisation.",
+        "chart": null,
+        "stakes": [
+          "Quelle dépendance les armées ont-elles envers des entreprises technologiques privées ?",
+          "Comment réglementer l'usage des télécommunications civiles en temps de guerre ?",
+          "Quelles solutions alternatives existent pour sécuriser l'accès internet ukrainien ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "Alerte sur les conséquences de l’opération Bukele en Haïti, Pollard nommée secrétaire générale de l’ONU par intérim, SpaceX reconnaît avoir bridé Starlink en Ukraine… Notre récap de l’actu internationale",
+            "link": "https://www.humanite.fr/monde/guerre-en-ukraine/alerte-sur-les-consequences-de-loperation-bukele-en-haiti-pollard-nommee-secretaire-generale-de-lonu-par-interim-spacex-reconnait-avoir-bride-starlink-en-ukraine-notre-recap-de-lactu-internati",
+            "publishedAt": "2026-12-24T08:23:37.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+            "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-23T23:54:02.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "SpaceX acknowledges limiting Starlink in Ukraine, cites unauthorized drone use",
+            "link": "https://www.washingtonpost.com/world/2026/12/23/spacex-acknowledges-limiting-starlink-ukraine-cites-unauthorized-drone-use/",
+            "publishedAt": "2026-12-23T19:51:02.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "SpaceX says satellite speed restrictions in Ukraine are tied to drone warfare use",
+            "link": "https://www.thehindu.com/news/international/spacex-says-satellite-speed-restrictions-in-ukraine-are-tied-to-drone-warfare-use/article71852249.ece",
+            "publishedAt": "2026-12-24T09:51:22.000Z",
+            "lang": "en",
+            "country": "IN"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/REA12097780_pr.jpg?w=800",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/monde/guerre-en-ukraine/alerte-sur-les-consequences-de-loperation-bukele-en-haiti-pollard-nommee-secretaire-generale-de-lonu-par-interim-spacex-reconnait-avoir-bride-starlink-en-ukraine-notre-recap-de-lactu-internati"
+        },
+        "i18n": {
+          "en": {
+            "title": "Starlink: SpaceX confirms it limited its satellite network in Ukraine",
+            "context": "The Starlink satellite telecommunications network has provided essential internet access to infrastructure and rescue services in Ukraine since the start of the conflict.",
+            "summary": "The American company SpaceX acknowledged that it throttled the performance of the Starlink network on Ukrainian territory. The company justified its decision by claiming that the system was used in an unauthorized manner to pilot military drones, which would violate its contractual terms of service. This measure has sparked complaints and questions from Ukrainian authorities and their allies.",
+            "plain": "IN SHORT: SpaceX has acknowledged slowing down its Starlink satellite internet service in Ukraine. Access was restricted because the company believes the military used the internet to fly drones without authorization.",
+            "stakes": [
+              "What dependency do armies have on private technology companies?",
+              "How to regulate the use of civilian telecommunications in wartime?",
+              "What alternative solutions exist to secure Ukrainian internet access?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Starlink: SpaceX confirma que limitó su red de satélites en Ucrania",
+            "context": "La red de telecomunicaciones por satélite Starlink ha proporcionado un acceso a internet esencial para las infraestructuras y los servicios de rescate en Ucrania desde el inicio del conflicto.",
+            "summary": "La empresa estadounidense SpaceX reconoció haber limitado el rendimiento de la red Starlink en territorio ucraniano. La empresa justificó su decisión afirmando que el sistema se utilizó de forma no autorizada para el pilotaje de drones militares, lo que violaría sus condiciones de uso contractuales. Esta medida ha suscitado reclamaciones y dudas por parte de las autoridades ucranianas y sus aliados.",
+            "plain": "EN BREVE: La empresa SpaceX ha reconocido haber ralentizado su servicio de internet por satélite Starlink en Ucrania. El acceso fue restringido porque la empresa considera que los militares utilizaron internet para hacer volar drones sin autorización.",
+            "stakes": [
+              "¿Qué dependencia tienen los ejércitos de las empresas tecnológicas privadas?",
+              "¿Cómo regular el uso de las telecomunicaciones civiles en tiempos de guerra?",
+              "¿Qué soluciones alternativas existen para asegurar el acceso a internet en Ucrania?"
+            ],
+            "chart": null
+          }
+        }
+      }
+    ],
+    "monde": [
+      {
+        "id": "s46d73c7ec3",
+        "topic": "economie",
+        "title": "Washington et Pékin prolongent de six mois leur trêve commerciale",
+        "context": "Les deux premières puissances économiques mondiales s'affrontent depuis plusieurs années à coups de droits de douane et de restrictions technologiques. Des négociations régulières visent à stabiliser leurs échanges économiques majeurs.",
+        "summary": "Les États-Unis et la Chine sont parvenus à un accord pour prolonger leur trêve commerciale de six mois supplémentaires. Cet arrangement maintient des tarifs douaniers modérés et suspend certaines restrictions sur les exportations stratégiques, notamment les terres rares. Toutefois, le Congrès américain examine un projet de loi destiné à durcir les restrictions sur l'exportation de puces informatiques avancées vers la Chine. Pékin a vivement critiqué ces projets de sanctions technologiques supplémentaires.",
+        "plain": "EN CLAIR : Les États-Unis et la Chine ont décidé de reporter leurs sanctions commerciales mutuelles de six mois. Malgré cette pause, les désaccords sur les technologies de pointe continuent de créer des tensions.",
+        "chart": null,
+        "stakes": [
+          "Stabilité des approvisionnements mondiaux en composants électroniques",
+          "Avenir des règles d'exportation des puces pour l'intelligence artificielle",
+          "Conséquences sur l'inflation et la croissance économique mondiale"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "US and China agree to extend trade truce by six months",
+            "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-24T04:50:47.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Guardian",
+            "title": "US-China trade ‘truce’ extended amid chip law tension | First Thing",
+            "link": "https://www.theguardian.com/us-news/2026/dec/24/first-thing-us-china-trade-truce-extended-ai-chip-tension-nvidia",
+            "publishedAt": "2026-12-24T10:41:57.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Deutsche Welle",
+            "title": "Can the US and China preserve their brittle truce in 2027?",
+            "link": "https://www.dw.com/en/can-the-us-and-china-preserve-their-brittle-truce-in-2027/a-80284283?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-23T12:09:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "NPR",
+            "title": "U.S. and China agree to extend their trade truce for 6 months",
+            "link": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+            "publishedAt": "2026-12-24T06:33:05.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "U.S. Extends Trade Truce With China to July",
+            "link": "https://www.wsj.com/world/china/u-s-extends-trade-truce-with-china-to-july-5db80309?mod=rss_worldnews",
+            "publishedAt": "2026-12-24T07:08:00.000Z",
+            "lang": "en",
+            "country": "US"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Washington and Beijing extend their trade truce by six months",
+            "context": "The world's two leading economic powers have been clashing for several years through tariffs and technological restrictions. Regular negotiations aim to stabilize their major economic exchanges.",
+            "summary": "The United States and China have reached an agreement to extend their trade truce by an additional six months. This arrangement maintains moderate tariff rates and suspends certain restrictions on strategic exports, notably rare earths. However, the U.S. Congress is reviewing a bill intended to tighten restrictions on the export of advanced computer chips to China. Beijing has strongly criticized these plans for additional technological sanctions.",
+            "plain": "IN SHORT: The United States and China have decided to postpone their mutual trade sanctions for six months. Despite this pause, disagreements over cutting-edge technologies continue to create tensions.",
+            "stakes": [
+              "Stability of global electronic component supplies",
+              "Future of export rules for artificial intelligence chips",
+              "Consequences for inflation and global economic growth"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Washington y Pekín prorrogan seis meses su tregua comercial",
+            "context": "Las dos primeras potencias económicas mundiales se enfrentan desde hace varios años con aranceles y restricciones tecnológicas. Negociaciones regulares buscan estabilizar sus principales intercambios económicos.",
+            "summary": "Estados Unidos y China han llegado a un acuerdo para prolongar su tregua comercial por seis meses más. Este acuerdo mantiene aranceles moderados y suspende ciertas restricciones a las exportaciones estratégicas, en particular las tierras raras. Sin embargo, el Congreso estadounidense examina un proyecto de ley destinado a endurecer las restricciones a la exportación de chips informáticos avanzados a China. Pekín ha criticado duramente estos planes de sanciones tecnológicas adicionales.",
+            "plain": "EN BREVE: Estados Unidos y China han decidido posponer sus sanciones comerciales mutuas durante seis meses. A pesar de esta pausa, los desacuerdos sobre las tecnologías de vanguardia siguen generando tensiones.",
+            "stakes": [
+              "Estabilidad de los suministros mundiales de componentes electrónicos",
+              "Futuro de las reglas de exportación de chips para la inteligencia artificial",
+              "Consecuencias para la inflación y el crecimiento económico mundial"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sa8aae0cb41",
+        "topic": "environnement",
+        "title": "Une coulée de boue meurtrière fait plus de 60 morts au Pérou",
+        "context": "Le sud-est du Pérou est traversé par la chaîne des Andes, une zone montagneuse très vulnérable aux glissements de terrain lors des saisons de fortes précipitations.",
+        "summary": "Des pluies torrentielles ont déclenché une coulée de boue massive qui a dévasté plusieurs habitations et un axe routier important. Le dernier bilan fourni par la défense civile fait état de 61 personnes décédées et 60 autres toujours portées disparues. De nombreux véhicules ont été ensevelis sous des masses de terre et de roches. Les équipes de secours poursuivent les recherches dans des conditions d'accès particulièrement difficiles.",
+        "plain": "EN CLAIR : Des pluies intenses ont provoqué un glissement de terrain dévastateur dans les montagnes du Pérou. Le drame a fait au moins 61 morts et causé de graves destructions matérielles.",
+        "chart": null,
+        "stakes": [
+          "Gestion des secours dans les zones montagneuses isolées",
+          "Renforcement des infrastructures routières face aux aléas climatiques",
+          "Indemnisation et relogement des familles sinistrées"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Peru landslide death toll jumps as rescue efforts continue",
+            "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-24T03:38:18.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "RFI",
+            "title": "Pérou: des pluies torrentielles et une coulée de boue font plus de 60 morts dans les Andes",
+            "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261224-p%C3%A9rou-des-pluies-torrentielles-et-une-coul%C3%A9e-de-boue-font-plus-de-60-morts-dans-les-andes",
+            "publishedAt": "2026-12-24T11:30:37.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Euronews",
+            "title": "Pérou : le bilan de la coulée de boue s'alourdit à 61 morts et 60 disparus",
+            "link": "https://fr.euronews.com/video/2026/12/24/un-glissement-de-terrain-au-perou-fait-56-morts-sur-linteroceanic-highway",
+            "publishedAt": "2026-12-24T10:16:06.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e401/live/e9c19830-ff3e-11f1-80f6-8de9d6d309d6.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "A deadly mudslide leaves more than 60 dead in Peru",
+            "context": "Southeastern Peru is crossed by the Andes mountain range, a region highly vulnerable to landslides during heavy rainfall seasons.",
+            "summary": "Torrential rains triggered a massive mudslide that devastated several homes and a major road. The latest toll provided by civil defense indicates 61 people dead and 60 others still missing. Numerous vehicles were buried under masses of earth and rocks. Rescue teams are continuing their search under particularly difficult access conditions.",
+            "plain": "PLAIN: Intense rains caused a devastating landslide in the mountains of Peru. The tragedy resulted in at least 61 deaths and caused severe material destruction.",
+            "stakes": [
+              "Management of rescue operations in isolated mountainous areas",
+              "Strengthening of road infrastructure against climatic hazards",
+              "Compensation and relocation of affected families"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Un deslave mortal deja más de 60 muertos en Perú",
+            "context": "El sureste de Perú está atravesado por la cordillera de los Andes, una zona montañosa muy vulnerable a los deslizamientos de tierra durante las temporadas de fuertes precipitaciones.",
+            "summary": "Las lluvias torrenciales desencadenaron un alud masivo que devastó varias viviendas y una importante vía de comunicación. El último balance proporcionado por la defensa civil indica 61 personas fallecidas y otras 60 desaparecidas. Numerosos vehículos quedaron sepultados bajo masas de tierra y rocas. Los equipos de rescate continúan las labores de búsqueda en condiciones de acceso particularmente difíciles.",
+            "plain": "EN CLARO: Lluvias intensas provocaron un deslizamiento de tierra devastador en las montañas de Perú. La tragedia dejó al menos 61 muertos y causó graves destrozos materiales.",
+            "stakes": [
+              "Gestión de rescates en zonas montañosas aisladas",
+              "Refuerzo de las infraestructuras viales frente a los riesgos climáticos",
+              "Indemnización y realojo de las familias afectadas"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sfc78e58164",
+        "topic": "justice",
+        "title": "La justice sud-coréenne valide un divorce record à 700 millions de dollars",
+        "context": "La Cour suprême de Séoul examine les litiges majeurs touchant les plus grands groupes industriels du pays, souvent dirigés par de puissantes dynasties familiales.",
+        "summary": "La plus haute juridiction de Corée du Sud a confirmé l'accord de divorce concluant une procédure judiciaire de neuf ans entre le président du groupe SK et son ex-épouse. Le dirigeant devra verser environ 700 millions de dollars à son ancienne conjointe. L'affaire avait débuté après la révélation publique d'une relation hors mariage. Il s'agit du montant le plus élevé jamais ordonné pour un divorce dans le pays.",
+        "plain": "EN CLAIR : La justice sud-coréenne a tranché définitivement dans le divorce d'un grand patron industriel. Il devra verser 700 millions de dollars à son ex-femme après neuf ans de bataille judiciaire.",
+        "chart": null,
+        "stakes": [
+          "Partage des patrimoines des grands dirigeants d'entreprises",
+          "Jurisprudence concernant le droit de la famille en Corée du Sud",
+          "Impact sur le contrôle des grands conglomérats industriels asiatiques"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+            "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-24T03:20:17.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "Ex-Wife of Korean Tycoon Gets $700 Million in Latest Tech Billionaire Divorce",
+            "link": "https://www.wsj.com/world/asia/ex-wife-of-korean-tycoon-gets-700-million-in-latest-tech-billionaire-divorce-dca0d04f?mod=rss_worldnews",
+            "publishedAt": "2026-12-24T03:49:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "ANSA",
+            "title": "Chiuso il 'divorzio del secolo' in Corea Sud, magnate pagherà 700 milioni all'ex moglie",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/24/chiuso-il-divorzio-del-secolo-in-corea-sud-magnate-paghera-700-milioni_7e9d945b-58ba-463f-933e-4f7431734b19.html",
+            "publishedAt": "2026-12-24T08:39:58.000Z",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a38e/live/7bffbb50-ff80-11f1-83aa-1be806eb3ef7.png",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "South Korean courts approve a record $700 million divorce",
+            "context": "The Supreme Court of Seoul handles major disputes involving the country's largest industrial groups, often led by powerful family dynasties.",
+            "summary": "South Korea's highest court confirmed the divorce settlement concluding a nine-year legal proceeding between the chairman of the SK Group and his ex-wife. The executive will have to pay approximately 700 million dollars to his former spouse. The case began after the public disclosure of an extramarital relationship. This is the highest amount ever ordered for a divorce in the country.",
+            "plain": "PLAIN: The South Korean justice system has definitively ruled on the divorce of a major industrial boss. He must pay 700 million dollars to his ex-wife after a nine-year legal battle.",
+            "stakes": [
+              "Division of assets among major business leaders",
+              "Jurisprudence regarding family law in South Korea",
+              "Impact on the control of major Asian industrial conglomerates"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "La justicia surcoreana valida un divorcio récord de 700 millones de dólares",
+            "context": "El Tribunal Supremo de Seúl examina los litigios principales que afectan a los mayores grupos industriales del país, a menudo dirigidos por poderosas dinastías familiares.",
+            "summary": "La máxima jurisdicción de Corea del Sur confirmó el acuerdo de divorcio que concluye un proceso judicial de nueve años entre el presidente del grupo SK y su ex esposa. El dirigente deberá pagar aproximadamente 700 millones de dólares a su antigua cónyuge. El caso comenzó tras la revelación pública de una relación extramatrimonial. Se trata de la cantidad más alta jamás ordenada para un divorcio en el país.",
+            "plain": "EN CLARO: La justicia surcoreana dictaminó definitivamente en el divorcio de un gran empresario industrial. Tendrá que pagar 700 millones de dólares a su exmujer tras nueve años de batalla judicial.",
+            "stakes": [
+              "Reparto de patrimonios de los grandes directivos de empresas",
+              "Jurisprudencia relativa al derecho de familia en Corea del Sur",
+              "Impacto en el control de los grandes conglomerados industriales asiáticos"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s3ebe200428",
+        "topic": "politique",
+        "title": "Le Hezbollah suspend ses manifestations au Liban pour les fêtes",
+        "context": "Depuis plusieurs semaines, le Liban connaît des tensions sociales et politiques marquées par des défilés réclamant des réformes gouvernementales.",
+        "summary": "Le mouvement chiite Hezbollah a annoncé l'arrêt temporaire de ses rassemblements anti-gouvernementaux les 24 et 25 décembre. L'organisation motive ce geste par le respect des célébrations de Noël pour l'ensemble de la population libanaise. Cette décision intervient après plusieurs jours d'incidents, dont l'incendie d'un sapin de Noël sur une place de Beyrouth. Le groupe a précisé que les actions de protestation reprendraient à l'issue de cette trêve festive.",
+        "plain": "EN CLAIR : Le Hezbollah fait une pause dans ses manifestations contre le gouvernement libanais pour les 24 et 25 décembre. Le mouvement veut éviter d'aggraver les tensions pendant le réveillon de Noël.",
+        "chart": null,
+        "stakes": [
+          "Maintien de la cohésion communautaire dans un contexte de crise",
+          "Reprise probable de la contestation politique au Liban",
+          "Stabilité des institutions étatiques libanaises"
+        ],
+        "sources": [
+          {
+            "name": "L'Express",
+            "title": "Manifestations au Liban : le Hezbollah intensifie la pression sur le gouvernement",
+            "link": "https://www.lexpress.fr/monde/proche-moyen-orient/manifestations-au-liban-le-hezbollah-intensifie-la-pression-sur-le-gouvernement-6YVVKYRR5ZB3BJX6VQUK76BN7M/",
+            "publishedAt": "2026-12-24T11:00:49.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "Liban : derrière le sapin incendié de Beyrourh, l’érosion d’une présence chrétienne",
+            "link": "https://www.valeursactuelles.com/monde/liban-derriere-le-sapin-incendie-de-beyrourh-lerosion-dune-presence-chretienne",
+            "publishedAt": "2026-12-23T18:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Beirut’s Christmas tree goes up in flames during protests",
+            "link": "https://www.washingtonpost.com/world/2026/12/23/beirut-christmas-tree-goes-up-flames-during-protests/",
+            "publishedAt": "2026-12-23T16:45:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Hezbollah suspends Lebanon protests for Christmas holiday",
+            "link": "https://www.straitstimes.com/world/middle-east/hezbollah-suspends-lebanon-protests-for-christmas-holiday",
+            "publishedAt": "2026-12-24T08:44:15.000Z",
+            "lang": "en",
+            "country": "SG"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël",
+            "link": "https://www.lemonde.fr/international/article/2026/12/24/liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel_6825065_3210.html",
+            "publishedAt": "2026-12-24T10:03:43.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.lexpress.fr/resizer/v2/QAJTYPXQTZALVIEU2F3W76IYUE.JPG?auth=3d56c67d400cc37e27335212b99b85afcf34466408f3a58a8ae3271be1a10f2d&smart=true&width=5500&height=3667",
+          "credit": "L'Express",
+          "link": "https://www.lexpress.fr/monde/proche-moyen-orient/manifestations-au-liban-le-hezbollah-intensifie-la-pression-sur-le-gouvernement-6YVVKYRR5ZB3BJX6VQUK76BN7M/"
+        },
+        "i18n": {
+          "en": {
+            "title": "Hezbollah suspends its demonstrations in Lebanon for the holidays",
+            "context": "For several weeks, Lebanon has experienced social and political tensions marked by rallies demanding government reforms.",
+            "summary": "The Shia movement Hezbollah announced the temporary halt of its anti-government gatherings on December 24 and 25. The organization attributes this gesture to respecting Christmas celebrations for the entire Lebanese population. This decision comes after several days of incidents, including the burning of a Christmas tree in a Beirut square. The group specified that protest actions would resume at the end of this festive truce.",
+            "plain": "PLAIN: Hezbollah is pausing its demonstrations against the Lebanese government for December 24 and 25. The movement wants to avoid aggravating tensions during Christmas Eve.",
+            "stakes": [
+              "Maintenance of community cohesion in a context of crisis",
+              "Likely resumption of political protest in Lebanon",
+              "Stability of Lebanese state institutions"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Hezbollah suspende sus manifestaciones en el Líbano por las fiestas",
+            "context": "Desde hace varias semanas, el Líbano atraviesa tensiones sociales y políticas marcadas por desfiles que reclaman reformas gubernamentales.",
+            "summary": "El movimiento chií Hezbollah anunció la suspensión temporal de sus concentraciones antigubernamentales los días 24 y 25 de diciembre. La organización motiva este gesto por el respeto a las celebraciones navideñas para toda la población libanesa. Esta decisión llega tras varios días de incidentes, entre ellos la quema de un árbol de Navidad en una plaza de Beirut. El grupo precisó que las acciones de protesta se reanudarán al término de esta tregua festiva.",
+            "plain": "EN CLARO: Hezbollah hace una pausa en sus manifestaciones contra el gobierno libanés para los días 24 y 25 de diciembre. El movimiento quiere evitar agravar las tensiones durante Nochebuena.",
+            "stakes": [
+              "Mantenimiento de la cohesión comunitaria en un contexto de crisis",
+              "Reanudación probable de la protesta política en el Líbano",
+              "Estabilidad de las instituciones estatales libanesas"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s272554f4f4",
+        "topic": "politique",
+        "title": "La Liste étudiante désigne Dejan Šoškić comme Premier ministre en Serbie",
+        "context": "Les élections législatives d'octobre dernier en Serbie ont vu la victoire de la Liste étudiante, marquant un tournant politique majeur après le départ du président Aleksandar Vučić.",
+        "summary": "Après plusieurs semaines de négociations entre les représentants étudiants et les facultés du pays, le mouvement a choisi Dejan Šoškić pour diriger le futur gouvernement. Ancien gouverneur de la Banque nationale de Serbie, il apporte une expérience de gestion institutionnelle à une formation issue de la contestation universitaire. Sa nomination vise à crédibiliser le programme économique et politique de la nouvelle majorité. Le choix doit désormais être formellement entériné par le Parlement.",
+        "plain": "EN CLAIR : En Serbie, le mouvement étudiant ayant remporté les élections a choisi un économiste réputé comme Premier ministre. Son profil expérimenté doit rassurer et structurer le nouveau pouvoir.",
+        "chart": null,
+        "stakes": [
+          "Transition politique après plusieurs années de pouvoir incontesté",
+          "Capacité des mouvements issus de la jeunesse à gouverner",
+          "Orientation économique et partenariats internationaux de la Serbie"
+        ],
+        "sources": [
+          {
+            "name": "L'Express",
+            "title": "Nous sommes tous des étudiants serbes ! Par Catherine Fieschi",
+            "link": "https://www.lexpress.fr/monde/europe/nous-sommes-tous-des-etudiants-serbes-par-catherine-fieschi-OBTSAQLV4RGLBFW77CB24KMABU/",
+            "publishedAt": "2026-12-24T08:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Serbie : qui est Dejan Soskic, l’économiste libéral désigné par la Liste étudiante comme premier ministre",
+            "link": "https://www.humanite.fr/monde/premier-ministre/serbie-qui-est-dejan-soskic-leconomiste-liberal-designe-par-la-liste-etudiante-comme-premier-ministre",
+            "publishedAt": "2026-12-24T08:25:45.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+            "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-23T08:03:46.000Z",
+            "lang": "en",
+            "country": "GB"
+          }
+        ],
+        "image": {
+          "url": "https://www.lexpress.fr/resizer/v2/JQVCMY6G3ZHDNP3AQZG5ETINHY.JPG?auth=30037ff90f1aec032f4a65be17b68d9821245694be2261ba1005b496afab749d&smart=true&width=6960&height=4640",
+          "credit": "L'Express",
+          "link": "https://www.lexpress.fr/monde/europe/nous-sommes-tous-des-etudiants-serbes-par-catherine-fieschi-OBTSAQLV4RGLBFW77CB24KMABU/"
+        },
+        "i18n": {
+          "en": {
+            "title": "The Student List appoints Dejan Šoškić as Prime Minister in Serbia",
+            "context": "Last October's legislative elections in Serbia saw the victory of the Student List, marking a major political turning point after the departure of President Aleksandar Vučić.",
+            "summary": "After several weeks of negotiations between student representatives and the country's faculties, the movement chose Dejan Šoškić to lead the future government. A former governor of the National Bank of Serbia, he brings institutional management experience to a formation born from university protests. His appointment aims to lend credibility to the new majority's economic and political program. The choice must now be formally endorsed by Parliament.",
+            "plain": "PLAIN: In Serbia, the student movement that won the elections has chosen a renowned economist as Prime Minister. His experienced profile is intended to reassure and structure the new power.",
+            "stakes": [
+              "Political transition after several years of unchallenged power",
+              "Capacity of youth-led movements to govern",
+              "Economic orientation and international partnerships of Serbia"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "La Lista Estudiantil designa a Dejan Šoškić como primer ministro en Serbia",
+            "context": "Las elecciones legislativas del pasado mes de octubre en Serbia vieron la victoria de la Lista Estudiantil, marcando un giro político importante tras la salida del presidente Aleksandar Vučić.",
+            "summary": "Tras varias semanas de negociaciones entre los representantes estudiantiles y las facultades del país, el movimiento eligió a Dejan Šoškić para dirigir el futuro gobierno. Exgobernador del Banco Nacional de Serbia, aporta una experiencia de gestión institucional a una formación surgida de la protesta universitaria. Su nombramiento busca dar credibilidad al programa económico y político de la nueva mayoría. La elección debe ser ratificada formalmente por el Parlamento.",
+            "plain": "EN CLARO: En Serbia, el movimiento estudiantil que ganó las elecciones ha elegido a un economista de renombre como primer ministro. Su perfil experimentado debe tranquilizar y estructurar el nuevo poder.",
+            "stakes": [
+              "Transición política tras varios años de poder indiscutido",
+              "Capacidad de los movimientos surgidos de la juventud para gobernar",
+              "Orientación económica y asociaciones internacionales de Serbia"
+            ],
+            "chart": null
+          }
+        }
+      }
+    ]
+  },
+  "storiesAt": "2026-12-24T11:50:51.786Z",
+  "inputHash": "d305e83b345979631c2d09ce3796dbe4b52c89d5",
+  "synthStatus": "ok",
+  "news": {
+    "france": [
+      {
+        "id": "a93b1698dc3",
+        "title": "Un bâtiment d’hivernage de camping-cars détruit dans un incendie en Ille-et-Vilaine : une cinquantaine de pompiers mobilisés",
+        "link": "https://www.ouest-france.fr/faits-divers/incendie/un-batiment-dhivernage-de-camping-cars-detruit-dans-un-incendie-en-ille-et-vilaine-une-cinquantaine-de-pompiers-mobilises-8534b17c-ff7a-11f1-941a-fad2d65d6924?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Un bâtiment agricole qui accueillait des camping-cars pour l’hiver, du matériel agricole ainsi que des boxes de stockage, a été totalement détruit dans un incendie à Iffendic (Ille-et-Vilaine), à l’ouest de Rennes, jeudi 24 décembre 2026. Une cinquantaine de pompiers et 21 véhicules ont été déployés",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTljYzNlZjNjYmE4NjFhNmYzMjYxODA3NWRmMmU1YWU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=a7ba5b6fc9d4f38ce4c2f53cd4589b760d7b9413c4adf2d4b04a32247794e103",
+        "publishedAt": "2026-12-24T11:39:44.000Z",
+        "source": "Ouest-France",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "ae060d54cf5",
+        "title": "« Une variable qu’on n’étudie pas assez » : le poids sous-estimé de la religion dans le vote à la présidentielle",
+        "link": "https://www.lefigaro.fr/elections/presidentielles/une-variable-qu-on-n-etudie-pas-assez-le-poids-sous-estime-de-la-religion-dans-le-vote-a-la-presidentielle-20261224",
+        "summary": "DÉCRYPTAGE - À quelques mois du scrutin, la confession des électeurs pèse lourdement sur leur choix dans l’isoloir, au point de prendre souvent le pas sur les déterminants socio-économiques classiques.",
+        "image": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/23/a2a128dd0ca81172209abad455c58f0725c4bc723fbac8a2d6fc25fd4a5b5b4f.jpg",
+        "publishedAt": "2026-12-24T11:37:30.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a195edb0779",
+        "title": "\"Terrorisme : la France est citée explicitement\"",
+        "link": "https://www.franceinfo.fr/faits-divers/terrorisme/terrorisme-la-france-est-citee-explicitement_8342825.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Le terrorisme peut-il encore toucher la France ? Pour Jean-Didier Berger, ministre délégué à l'Intérieur, la menace est significative en ces fêtes de fin d'année. Les forces de sécurité intérieures sont particulièrement mobilisées, notamment autour des lieux de culte, assure-t-il. #franceinfoRF",
+        "image": "https://www.franceinfo.fr/pictures/MRh9V6YEfs2n2j5DeDxe1wsFhuo/0x0:900x1600/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/24/6b2d032d9d77f812070227.jpg",
+        "publishedAt": "2026-12-24T11:36:15.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a5901038737",
+        "title": "Pour une remise à plat du système d'imposition français : les propositions du spécialiste du droit fiscal Frédéric Douet",
+        "link": "https://www.lexpress.fr/economie/politique-economique/pour-une-remise-a-plat-du-systeme-dimposition-francais-les-propositions-du-specialiste-du-droit-K5NZV4UEDZFPRJMBUCVPEAVB4E/",
+        "summary": "",
+        "image": "https://www.lexpress.fr/resizer/v2/26YND5KFSNHRVD3BTTLFQEVIR4.png?auth=d20ecc91a80d1f1207c1e3a21eea01795bc769284b086e51d023f739b18e4f0e&smart=true&width=1920&height=1080",
+        "publishedAt": "2026-12-24T11:30:00.000Z",
+        "source": "L'Express",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1
+      },
+      {
+        "id": "a815afc5994",
+        "title": "En Corée du Sud, bientôt des droits d’auteur pour des chansons créées avec l’IA",
+        "link": "https://www.lemonde.fr/international/article/2026/12/24/en-coree-du-sud-bientot-des-droits-d-auteur-pour-des-chansons-creees-avec-l-ia_6825077_3210.html",
+        "summary": "Après plusieurs mois de débats, et le succès d’un titre chanté par un personnage créé par l’IA, la Corée du Sud va passer le cap à partir du 4 janvier.",
+        "image": "https://img.lemde.fr/2026/12/12/181/0/4264/2132/644/322/60/0/b1acf8e_ftp-1-qr3bh7ummo3m-5a921ef50acd4be09a16545b538902bb-0-8da0d6458f514fa2b0e78d9c6b6ec517.jpg",
+        "publishedAt": "2026-12-24T11:26:45.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "ac151d11f1c",
+        "title": "Piratage de la Commission de la carte de presse : l’homme suspecté du piratage sera jugé, mais l’enquête se poursuit sur les diffuseurs des données volées",
+        "link": "https://www.lemonde.fr/societe/article/2026/12/24/piratage-de-la-commission-de-la-carte-de-presse-l-homme-suspecte-du-piratage-sera-juge-mais-l-enquete-se-poursuit-sur-les-diffuseurs-des-donnees-volees_6825076_3224.html",
+        "summary": "Au moins deux personnes sont suspectées d’avoir participé à la fuite de données de l’instance qui délivre chaque année leur carte aux journalistes professionnels, rendue publique lundi 21 décembre. Le premier est soupçonné d’être le pirate. Selon nos informations, les données volées ont été diffusée",
+        "image": "https://img.lemde.fr/2026/12/10/0/0/6000/3000/644/322/60/0/47251c2_upload-1-raszf5x0vfbo-afp-20261105-d6j78zl-v2-highres-francesocialdemo.jpg",
+        "publishedAt": "2026-12-24T11:23:47.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a72b07f91b8",
+        "title": "Covid-19 : faut-il craindre le variant « Perijove » qui se propage en France ?",
+        "link": "https://www.la-croix.com/sante/covid-19-faut-il-craindre-le-variant-perijove-qui-se-propage-en-france-20261224",
+        "summary": "Un nouveau variant du Covid-19, surnommé « Perijove », progresse en Europe et en Amérique. L’Organisation mondiale de la santé (OMS) a rappelé, mercredi 23 décembre 2026, que les vaccins restaient efficaces contre les formes graves de la maladie.",
+        "image": "https://i.la-croix.com/x/2026/12/24/2621767-l-organisation-mondiale-de-la-sante-a-rappele-merc.jpg",
+        "publishedAt": "2026-12-24T11:19:40.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "aab0f4fa691",
+        "title": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle",
+        "link": "https://www.franceinfo.fr/elections/teddy-riner-organise-son-premier-meeting-de-campagne-pour-la-presidentielle-en-guadeloupe-samedi_8342714.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "\"Accueillons l'enfant du pays\", peut-on lire sur une affiche partagée par le quintuple champion olympique de judo.",
+        "image": "https://www.franceinfo.fr/pictures/7pxKHTuTwfcbGG31ZkFWYvSiMZw/0x0:6376x3586/432x243/filters:format(jpg)/2026/12/24/6b2cfde685e9e272745226.jpg",
+        "publishedAt": "2026-12-24T11:12:49.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a8b7f62e00b",
+        "title": "Près de Nantes, un maire pris dans une polémique après avoir offert aux bons élèves un abonnement à la bibliothèque",
+        "link": "https://www.lefigaro.fr/nantes/pres-de-nantes-un-maire-pris-dans-une-polemique-apres-avoir-offert-aux-bons-eleves-un-abonnement-a-la-bibliotheque-20261224",
+        "summary": "À Vertou, les élèves ayant obtenu leur bac ou brevet avec une mention Très Bien bénéficient d’un abonnement annuel à la bibliothèque. De quoi faire réagir des élus d’opposition, mais aussi deux collégiennes qui ont lancé une pétition largement relayée.",
+        "image": "https://i.f1g.fr/media/cms/3000x2000_crop/2026/12/23/c85c5068c27a4b0ff811f55361837e5e58b61f4caf078829f01087478d17d6e5.jpg",
+        "publishedAt": "2026-12-24T11:07:45.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "aac76dfc75e",
+        "title": "Noël : pourquoi l’Alsace-Moselle bénéficie-t-elle d’un jour férié supplémentaire ?",
+        "link": "https://www.lejdd.fr/culture/noel-pourquoi-lalsace-moselle-beneficie-t-elle-dun-jour-ferie-supplementaire-191898",
+        "summary": "En Alsace et en Moselle, les célébrations de Noël se prolongent le 26 décembre, jour de la Saint-Étienne. Fériée et chômée depuis plus d’un siècle, cette journée est un héritage de l’annexion allemande entre 1871 et 1918, préservé lors du retour de ces territoires à la France.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/21/15/sipa_01242918_000008.jpg?VersionId=M0SZjUVIhkHyNug4txUucIALu2DnZbsK",
+        "publishedAt": "2026-12-24T11:00:06.000Z",
+        "source": "Le JDD",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a4b36a5cdea",
+        "title": "«Il y en a qui sont capables de croire qu’il est vegan» : des éleveurs d’Auvergne-Rhône-Alpes en croisade contre le loup d’Intermarché",
+        "link": "https://www.liberation.fr/environnement/animaux/il-y-en-a-qui-sont-capables-de-croire-quil-est-vegan-des-eleveurs-dauvergne-rhone-alpes-en-croisade-contre-le-loup-dintermarche-20261224_IKFFLG6TIBCMJCYZHQ2AGCVV4M/",
+        "summary": "Dans une lettre ouverte à l’enseigne de grande distribution, la FNSEA et les Jeunes agriculteurs de la région demandent à ne plus utiliser le personnage dans de prochaines vidéos. En cause : un loup montré comme gentil et attachant alors que cet animal est dangereux.",
+        "image": null,
+        "publishedAt": "2026-12-24T10:54:50.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "aa6da39d4c8",
+        "title": "Transitions de genre qualifiées de « conneries » : trois associations LGBT+ déposent plainte contre Cyril Hanouna pour transphobie",
+        "link": "https://www.humanite.fr/medias/audiovisuel/transitions-de-genre-qualifiees-de-conneries-trois-associations-lgbt-deposent-plainte-contre-cyril-hanouna-pour-transphobie",
+        "summary": "Trois associations LGBT + ont déposé plainte, ce jeudi 24 décembre, pour « injure transphobe » contre Cyril Hanouna suite à une sortie lors de son émission « Tout beau, tout n9uf » sur W9 à l’automne.",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/hanouna.jpg?w=1200",
+        "publishedAt": "2026-12-24T10:54:35.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "aef2a38fa71",
+        "title": "« Améliorer la visibilité des groupes sous-représentés » : quand l’Arcom traque la surreprésentation des hommes blancs à l’antenne",
+        "link": "https://www.valeursactuelles.com/societe/ameliorer-la-visibilite-des-groupes-sous-representes-quand-larcom-traque-la-surrepresentation-des-hommes-blancs-a-lantenne",
+        "summary": "L’Arcom déplore le manque de diversité dans les médias audiovisuels et entend corriger le tir. Dans son baromètre 2026, l’autorité de régulation passe au crible les profils des intervenants à la télévision et à la radio, jusqu’à leur couleur de peau. L’article « Améliorer la visibilité des groupes s",
+        "image": null,
+        "publishedAt": "2026-12-24T10:42:01.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a9acb702824",
+        "title": "EN DIRECT – Présidentielle 2027 : Teddy Riner va tenir son premier meeting en Guadeloupe ce week-end",
+        "link": "https://www.liberation.fr/politique/en-direct-presidentielle-2027-le-gouvernement-pronostique-un-taux-record-de-participation-malgre-les-vacances-20261224_LMQC5HBRDVCI7JRH5PT7KEATPA/",
+        "summary": "Le candidat, à la peine dans les intentions de vote, se rend sur son île natale après plusieurs semaines de campagne marquées par une apparente impréparation.",
+        "image": null,
+        "publishedAt": "2026-12-24T10:40:23.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      }
+    ],
+    "monde": [
+      {
+        "id": "aa381eb7b5f",
+        "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
+        "link": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
+        "summary": "Gestrichene Flüge, geflutete oder verschneite Straßen: Unwetter sorgen in den USA kurz vor Weihnachten für große Probleme im Reiseverkehr. In New Jersey wurde der Notstand ausgerufen. Die Menschen sollen zu Hause bleiben.",
+        "image": "https://images.tagesschau.de/image/8c9d36d8-6a7a-49d9-bc69-689c4e394e11/AAABoqfdMNQ/AAABnSSvrFg/16x9-big/boston-flughafen-100.jpg?width=1920",
+        "publishedAt": "2026-12-24T11:35:39.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a5e54e1bb07",
+        "title": "It should be easier for women to have more babies, says minister – UK politics live",
+        "link": "https://www.theguardian.com/politics/live/2026/dec/24/bridget-phillipson-says-it-should-be-easier-for-women-to-have-more-babies-uk-politics-live",
+        "summary": "Bridget Phillipson calls boosting fertility rate ‘national imperative’ as cost of living prevents people from having larger families Ben Wallace , the Conservative former defence secretary, said he has been told he was scheduled to appear in a court in Moscow, in what he described as a “desperate” t",
+        "image": "https://i.guim.co.uk/img/media/6d9e065c241429f80a05e88b8d273965cc8a4bef/404_0_4301_3443/master/4301.jpg?width=140&quality=85&auto=format&fit=max&s=edd970dcee9a1ca394dc94f9ec708a44",
+        "publishedAt": "2026-12-24T11:30:55.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "a7cde4d9b86",
+        "title": "Australian mainland set for first white Christmas in 20 years",
+        "link": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+        "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aebd/live/38fb0cf0-ff8b-11f1-83aa-1be806eb3ef7.png",
+        "publishedAt": "2026-12-24T11:29:05.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a9173797059",
+        "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+        "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
+        "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+        "publishedAt": "2026-12-24T08:44:03.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "ac1caf8fc09",
+        "title": "Former defence secretary says he was summoned to appear in a Russian court today on terrorism charges",
+        "link": "https://news.sky.com/story/sir-ben-wallace-told-he-is-set-to-appear-in-a-russian-court-today-sky-news-understands-13627177",
+        "summary": "Sir Ben Wallace has told Sky News he was scheduled for a military court hearing in Moscow today on terrorism charges, after Russia launched legal proceedings against him.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ben-wallace-defence_7440878.jpg?20261224083255",
+        "publishedAt": "2026-12-24T07:18:00.000Z",
+        "source": "Sky News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0.5
+      },
+      {
+        "id": "ae9da3df903",
+        "title": "Sound and light: that’s what I’m looking forward to in 2027 | Alexander Hurst",
+        "link": "https://www.theguardian.com/commentisfree/2026/dec/24/sound-light-sensory-experience-looking-forward-2027-art-exhibit-new-year",
+        "summary": "The exhibits and experiences that stuck with me this year were an antidote to content that sucks us into endless scrolling. We need more of the same There is a store just streets away from my apartment in Paris that I go into regularly, and never buy anything from. It’s full of extremely high-end au",
+        "image": "https://i.guim.co.uk/img/media/7541e1d58bdd064ed6933a110a0fa301011241fd/545_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5fc1660b475a95aa2622a042609d67e1",
+        "publishedAt": "2026-12-24T05:00:53.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "ac5563a6ef8",
+        "title": "The fortune tellers studying the stars to pick day of mothers’ caesarean",
+        "link": "https://www.telegraph.co.uk/global-health/women-and-girls/fortune-tellers-studying-the-stars-to-pick-caesarean-date/",
+        "summary": "In Thailand, roughly 35 per cent of deliveries are via caesarean. Beliefs in auspicious birth dates contribute to popularity",
+        "image": "https://www.telegraph.co.uk/content/dam/global-health/2026/12/15/TELEMMGLPICT000512841623_17973519772690_trans_NvBQzQNjv4BqZgEkZX3M936N5BQK4Va8RWtT0gK_6EfZT336f62EI5U.jpeg",
+        "publishedAt": "2026-12-24T05:00:00.000Z",
+        "source": "The Telegraph",
+        "lang": "en",
+        "country": "GB",
+        "lean": 1.5
+      },
+      {
+        "id": "aee67cc0eb8",
+        "title": "Pakistan's mineral ambitions hampered by division, violence",
+        "link": "https://www.dw.com/en/pakistan-s-mineral-ambitions-hampered-by-division-violence/a-80287877?maca=en-rss-en-world-4025-rdf",
+        "summary": "A deadly attack on Pakistan's Reko Diq copper and gold project, amid other violent incidents in Balochistan, have renewed doubts regarding Islamabad's plans to become a major player in the global minerals market.",
+        "image": null,
+        "publishedAt": "2026-12-23T14:15:00.000Z",
+        "source": "Deutsche Welle",
+        "lang": "en",
+        "country": "DE",
+        "lean": 0
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "franceinfo (FR)",
+      "url": "https://www.francetvinfo.fr/france.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (FR)",
+      "url": "https://www.lemonde.fr/rss/une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Figaro (FR)",
+      "url": "https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Libération (FR)",
+      "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Ouest-France (FR)",
+      "url": "https://www.ouest-france.fr/rss/une",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "La Croix (FR)",
+      "url": "https://www.la-croix.com/RSS",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "L'Express (FR)",
+      "url": "https://www.lexpress.fr/rss/alaune.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Parisien (FR)",
+      "url": "https://feeds.leparisien.fr/leparisien/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "L'Humanité (FR)",
+      "url": "https://www.humanite.fr/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Valeurs actuelles (FR)",
+      "url": "https://www.valeursactuelles.com/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le JDD (FR)",
+      "url": "https://www.lejdd.fr/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/france/rss",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "The Telegraph (GB)",
+      "url": "https://www.telegraph.co.uk/rss.xml",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "Sky News (GB)",
+      "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "Deutsche Welle (DE)",
+      "url": "https://rss.dw.com/rdf/rss-en-world",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "Tagesschau (DE)",
+      "url": "https://www.tagesschau.de/index~rss2.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Der Spiegel (DE)",
+      "url": "https://www.spiegel.de/international/index.rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "NPR (US)",
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The New York Times (US)",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Washington Post (US)",
+      "url": "https://feeds.washingtonpost.com/rss/world",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Wall Street Journal (US)",
+      "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Fox News (US)",
+      "url": "https://moxie.foxnews.com/google-publisher/world.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Politico Europe (BE)",
+      "url": "https://www.politico.eu/feed/",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "ABC News (Australie) (AU)",
+      "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Al Jazeera (QA)",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Times of Israel (IL)",
+      "url": "https://www.timesofisrael.com/feed/",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Daily Sabah (TR)",
+      "url": "https://www.dailysabah.com/rssFeed/10",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Times of India (IN)",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Hindu (IN)",
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Japan Times (JP)",
+      "url": "https://www.japantimes.co.jp/feed/",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Straits Times (SG)",
+      "url": "https://www.straitstimes.com/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "South China Morning Post (HK)",
+      "url": "https://www.scmp.com/rss/91/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "El País (ES)",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "ANSA (IT)",
+      "url": "https://www.ansa.it/sito/ansait_rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Soir (BE)",
+      "url": "https://www.lesoir.be/rss/81853/cible_principale_gratuit",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "France 24 (FR)",
+      "url": "https://www.france24.com/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "RFI (FR)",
+      "url": "https://www.rfi.fr/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Euronews (FR)",
+      "url": "https://fr.euronews.com/rss?format=mrss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (International) (FR)",
+      "url": "https://www.lemonde.fr/international/rss_full.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Africanews (FR)",
+      "url": "https://www.africanews.com/feed/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Jeune Afrique (FR)",
+      "url": "https://www.jeuneafrique.com/feed/",
+      "ok": true,
+      "count": 8
+    }
+  ],
+  "meteo": {
+    "ok": false,
+    "city": "Montaigu-Vendée",
+    "source": "Open-Meteo",
+    "sourceUrl": "https://open-meteo.com/en/docs",
+    "fetchedAt": null
+  },
+  "carburants": {
+    "ok": false,
+    "prices": [],
+    "best": {},
+    "stationsVerifiees": 0,
+    "source": "prix-carburants.gouv.fr",
+    "sourceUrl": "https://www.prix-carburants.gouv.fr/rubrique/opendata/"
+  },
+  "culture": [
+    {
+      "title": "La figure de l’héroïne",
+      "discipline": "Peinture et histoire de l’art",
+      "artist": "Exposition consacrée aux représentations féminines du XIXe siècle",
+      "city": "La Roche-sur-Yon",
+      "venue": "Musée – Espace Malraux",
+      "start": "2026-11-03",
+      "end": "2027-02-07",
+      "details": "Exposition temporaire. Vérifier les horaires d’ouverture avant la visite.",
+      "source": "Ville de La Roche-sur-Yon",
+      "sourceUrl": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/",
+      "image": {
+        "url": "https://larochesuryon.fr/app/uploads/2026/11/IMG_8828-scaled.jpg",
+        "credit": "Ville de La Roche-sur-Yon",
+        "link": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/"
+      }
+    }
+  ],
+  "history": [],
+  "checks": {
+    "actualites": true,
+    "meteo": false,
+    "carburants": false
+  }
+}
