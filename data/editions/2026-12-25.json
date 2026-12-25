@@ -1,214 +1,119 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25T16:50:34.927Z",
+  "generatedAt": "2026-12-25T20:54:32.956Z",
   "status": "partielle",
   "stories": {
     "france": [
       {
-        "id": "s6defb39a31",
-        "topic": "justice",
-        "title": "Une fusillade à Villejuif fait un mort et un blessé",
-        "context": "Des coups de feu ont éclaté en pleine rue le jour de Noël dans cette commune située près de Paris, entraînant l'ouverture d'une enquête par les autorités.",
-        "summary": "Un homme est décédé et un autre se trouve dans un état grave à la suite d'une fusillade survenue en pleine rue à Villejuif, dans le Val-de-Marne. D'après une source proche du dossier, la piste d'un règlement de comptes lié au narcotrafic est privilégiée par les enquêteurs. Les forces de l'ordre ont activement recherché trois individus ayant pris la fuite après les faits.",
-        "plain": "Un homme a été tué et un autre blessé par balles le 25 décembre à Villejuif. Les enquêteurs pensent qu'il s'agit d'un règlement de comptes sur fond de trafic de drogue, et trois suspects sont recherchés.",
+        "id": "s41df183370",
+        "topic": "economie",
+        "title": "Finances publiques : Bercy sollicite des économistes en vue de 2027",
+        "context": "La trajectoire des finances publiques et le niveau de la dette restent au centre des débats économiques en France. La réduction du déficit budgétaire constitue une priorité affichée par les autorités gouvernementales.",
+        "summary": "Les ministres en charge de l'économie et des comptes publics ont confié une mission à quatre économistes afin de formuler des propositions de réduction du déficit. Selon le ministère de l'Économie et des Finances (Bercy), l'objectif est d'alimenter les réflexions en vue de l'élection présidentielle de 2027. Les experts mandatés doivent s'inspirer des politiques menées dans les pays voisins pour proposer des solutions adaptées à la situation française. Le gouvernement souhaite ainsi placer la gestion budgétaire au cœur des échanges politiques à venir.",
+        "plain": "EN CLAIR : Le gouvernement a demandé à des économistes de trouver des idées pour faire baisser le déficit financier de la France. Le but est de préparer les débats politiques pour l'élection présidentielle de 2027.",
         "chart": null,
         "stakes": [
-          "Quelles seront les suites des recherches pour retrouver les suspects ?",
-          "Comment les autorités comptent-elles enrayer la recrudescence des règlements de comptes liés au trafic de stupéfiants ?"
+          "Quelle sera l'ampleur des économies proposées par les experts ?",
+          "Le sujet des finances publiques deviendra-t-il central dans la campagne de 2027 ?",
+          "Quelles politiques des pays voisins inspireront les réformes françaises ?"
         ],
         "sources": [
           {
-            "name": "franceinfo",
-            "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
-            "link": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-25T15:03:04.000Z",
+            "name": "Le Monde",
+            "title": "Présidentielle 2027 : Bercy missionne quatre économistes pour faire des propositions concrètes afin de réduire le déficit",
+            "link": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html",
+            "publishedAt": "2026-12-25T18:11:54.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "Libération",
-            "title": "Val-de-Marne : une fusillade à Villejuif fait un mort et un blessé en pleine rue",
-            "link": "https://www.liberation.fr/societe/police-justice/val-de-marne-une-fusillade-a-villejuif-fait-un-mort-et-un-blesse-en-pleine-rue-20261225_KNCKYSC72FBOVC7DOQQDTGSZZA/",
-            "publishedAt": "2026-12-25T14:56:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "La Croix",
-            "title": "Val-de-Marne : un mort et un blessé par balle en pleine rue à Villejuif",
-            "link": "https://www.la-croix.com/societe/val-de-marne-un-mort-et-un-blesse-par-balle-en-pleine-rue-a-villejuif-20261225",
-            "publishedAt": "2026-12-25T14:25:48.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le JDD",
-            "title": "Val-de-Marne : un homme tué par balles en pleine rue le jour de Noël",
-            "link": "https://www.lejdd.fr/Societe/val-de-marne-un-homme-tue-par-balles-en-pleine-rue-le-jour-de-noel-192180",
-            "publishedAt": "2026-12-25T16:06:50.000Z",
+            "name": "Le Figaro",
+            "title": "Dette, déficit : Bercy missionne quatre économistes pour sortir la France du piège budgétaire",
+            "link": "https://www.lefigaro.fr/economie/dette-deficit-bercy-missionne-quatre-economistes-pour-sortir-la-france-du-piege-budgetaire-20261225",
+            "publishedAt": "2026-12-25T17:05:59.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/4yjKtyhjHH9YLRDI49lMGC3-CQE/0x352:6000x3727/432x243/filters:format(jpg)/2026/12/25/6b2e7e4119897557534009.jpg",
-          "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-%5Bfrance%5D"
+          "url": "https://img.lemde.fr/2026/12/17/666/0/8000/4000/644/322/60/0/138fbae_upload-1-jwhsykbz4r6i-jmug261216056.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/politique/article/2026/12/25/jean-luc-tavernier-xavier-jaravel-natacha-valla-xavier-ragot-bercy-missionne-quatre-economistes-pour-faire-des-propositions-concretes-afin-de-reduire-le-deficit_6825301_823448.html"
         },
         "i18n": {
           "en": {
-            "title": "A shooting in Villejuif leaves one dead and one injured",
-            "context": "Gunfire broke out in the middle of the street on Christmas Day in this commune near Paris, prompting an investigation by the authorities.",
-            "summary": "One man died and another is in serious condition following a shooting in the middle of the street in Villejuif, in the Val-de-Marne department. According to a source close to the investigation, the hypothesis of a settling of scores linked to drug trafficking is being favored by investigators. Law enforcement actively searched for three individuals who fled after the incident.",
-            "plain": "A man was killed and another was wounded by gunfire on December 25 in Villejuif. Investigators believe it was a settling of scores tied to drug trafficking, and three suspects are being sought.",
+            "title": "Public Finances: Bercy Calls on Economists Ahead of 2027",
+            "context": "The trajectory of public finances and the level of debt remain at the center of economic debates in France. Reducing the budget deficit is a stated priority for governmental authorities.",
+            "summary": "The ministers in charge of the economy and public accounts have entrusted a mission to four economists to formulate proposals for deficit reduction. According to the Ministry of Economy and Finance (Bercy), the objective is to fuel reflections ahead of the 2027 presidential election. The mandated experts must draw inspiration from policies implemented in neighboring countries to propose solutions adapted to the French situation. The government thus wishes to place budgetary management at the heart of upcoming political exchanges.",
+            "plain": "IN SHORT: The government has asked economists to come up with ideas to lower France's financial deficit. The goal is to prepare political debates for the 2027 presidential election.",
             "stakes": [
-              "What will be the outcome of the searches to find the suspects?",
-              "How do the authorities plan to curb the resurgence of settling of scores linked to drug trafficking?"
+              "What will be the scale of the savings proposed by the experts?",
+              "Will the subject of public finances become central to the 2027 campaign?",
+              "Which policies of neighboring countries will inspire French reforms?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Un tiroteo en Villejuif deja un muerto y un herido",
-            "context": "Se dispararon armas de fuego en plena calle el día de Navidad en este municipio cercano a París, lo que llevó a las autoridades a abrir una investigación.",
-            "summary": "Un hombre murió y otro se encuentra en estado grave tras un tiroteo ocurrido en plena calle en Villejuif, en el departamento de Val-de-Marne. Según una fuente cercana al caso, los investigadores priorizan la pista de un ajuste de cuentas relacionado con el narcotráfico. Las fuerzas del orden buscaron activamente a tres individuos que se dieron a la fuga tras los hechos.",
-            "plain": "Un hombre fue asesinado y otro resultó herido de bala el 25 de diciembre en Villejuif. Los investigadores creen que se trata de un ajuste de cuentas relacionado con el tráfico de drogas, y se busca a tres sospechosos.",
+            "title": "Finanzas públicas: Bercy recurre a economistas de cara a 2027",
+            "context": "La trayectoria de las finanzas públicas y el nivel de deuda siguen en el centro de los debates económicos en Francia. La reducción del déficit presupuestario constituye una prioridad declarada por las autoridades gubernamentales.",
+            "summary": "Los ministros encargados de la economía y las cuentas públicas han encomendado una misión a cuatro economistas para formular propuestas de reducción del déficit. Según el Ministerio de Economía y Finanzas (Bercy), el objetivo es alimentar las reflexiones de cara a las elecciones presidenciales de 2027. Los expertos encargados deben inspirarse en las políticas llevadas a cabo en los países vecinos para proponer soluciones adaptadas a la situación francesa. De este modo, el gobierno desea situar la gestión presupuestaria en el centro de los futuros intercambios políticos.",
+            "plain": "EN CLARO: El gobierno ha pedido a unos economistas que encuentren ideas para reducir el déficit financiero de Francia. El objetivo es preparar los debates políticos para las elecciones presidenciales de 2027.",
             "stakes": [
-              "¿Cuáles serán los resultados de las búsquedas para encontrar a los sospechosos?",
-              "¿Cómo planean las autoridades frenar el recrudecimiento de los ajustes de cuentas relacionados con el tráfico de drogas?"
+              "¿Cuál será la magnitud de los ahorros propuestos por los expertos?",
+              "¿Se convertirá el tema de las finanzas públicas en un asunto central de la campaña de 2027?",
+              "¿Qué políticas de los países vecinos inspirarán las reformas francesas?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "s4a8cbed6df",
-        "topic": "societe",
-        "title": "Noyades mortelles dans le Morbihan lors des grandes marées",
-        "context": "Les épisodes de grandes marées sur le littoral français présentent des risques importants pour les promeneurs en raison de la force des vagues.",
-        "summary": "Une femme qui promenait son chien sur une plage de Ploemeur, dans le Morbihan, a été emportée par une vague lors des grandes marées. Un jeune homme de 26 ans qui tentait de lui porter secours a également perdu la vie par noyade. Les drames se sont produits dans l'après-midi, endeuillant la côte bretonne.",
-        "plain": "Dans le Morbihan, une femme a été emportée par une vague en promenant son chien. Un jeune homme est mort en essayant de la sauver.",
-        "chart": null,
-        "stakes": [
-          "Quelles mesures de prévention peuvent être renforcées lors des épisodes de grandes marées ?",
-          "Comment sensibiliser davantage le public aux dangers du littoral en période de forte houle ?"
-        ],
-        "sources": [
-          {
-            "name": "franceinfo",
-            "title": "Grandes marées : deux personnes mortes noyées dans le Morbihan",
-            "link": "https://www.franceinfo.fr/environnement/meteo/grandes-marees/grandes-marees-deux-personnes-mortes-noyees-dans-le-morbihan_8344337.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-25T15:03:01.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Libération",
-            "title": "Deux personnes meurent noyées à Ploemeur, près de Lorient",
-            "link": "https://www.liberation.fr/societe/deux-personnes-meurent-noyees-a-ploemeur-pres-de-lorient-20261225_GGJ7TFAAXNCQ3E7H4KJIWL6VXE/",
-            "publishedAt": "2026-12-25T16:38:16.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://www.franceinfo.fr/pictures/jYFgGTpDJxNcIpv7laFOF_SYUts/0x52:1346x809/432x243/filters:format(jpg)/2026/12/25/6b2e73169b596197733621.png",
-          "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/environnement/meteo/grandes-marees/grandes-marees-deux-personnes-mortes-noyees-dans-le-morbihan_8344337.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "Fatal drownings in Morbihan during high tides",
-            "context": "Episodes of high tides on the French coastline present significant risks for walkers due to the force of the waves.",
-            "summary": "A woman walking her dog on a beach in Ploemeur, in the Morbihan department, was swept away by a wave during high tides. A 26-year-old man who tried to rescue her also lost his life by drowning. The tragedies occurred in the afternoon, plunging the Breton coast into mourning.",
-            "plain": "In Morbihan, a woman was swept away by a wave while walking her dog. A young man died trying to save her.",
-            "stakes": [
-              "What preventive measures can be reinforced during high tide episodes?",
-              "How can the public be made more aware of coastal dangers during periods of heavy swell?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Ahogamientos mortales en Morbihan durante las mareas vivas",
-            "context": "Los episodios de mareas vivas en el litoral francés presentan importantes riesgos para los paseantes debido a la fuerza de las olas.",
-            "summary": "Una mujer que paseaba a su perro por una playa de Ploemeur, en Morbihan, fue arrastrada por una ola durante las mareas vivas. Un joven de 26 años que intentó rescatarla también perdió la vida ahogado. Las tragedias ocurrieron por la tarde, enlutando la costa bretona.",
-            "plain": "En Morbihan, una mujer fue arrastrada por una ola mientras paseaba a su perro. Un joven murió al intentar salvarla.",
-            "stakes": [
-              "¿Qué medidas de prevención se pueden reforzar durante los episodios de mareas vivas?",
-              "¿Cómo concienciar mejor al público sobre los peligros del litoral en periodos de fuerte oleaje?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s15f2af9f60",
-        "topic": "environnement",
-        "title": "Un Noël anormalement doux avec des températures élevées",
-        "context": "Les services de météorologie surveillent régulièrement les évolutions des températures nationales par rapport aux normales de saison.",
-        "summary": "Le jour de Noël 2026 s'annonce particulièrement doux en France, avec un indicateur thermique national situé environ 4 degrés au-dessus des normales de saison selon Météo-France. Dans certaines régions, comme le Roussillon, les températures ont grimpé jusqu'à 23°C. Cette situation climatique s'inscrit dans une tendance globale de douceur hivernale.",
-        "plain": "Les températures pour Noël sont exceptionnellement douces en France, dépassant les normales de saison et atteignant jusqu'à 23°C dans le Roussillon.",
-        "chart": null,
-        "stakes": [
-          "Quelles sont les conséquences de cette douceur hivernale sur la nature et l'environnement ?",
-          "Comment les services météo analysent-ils ces variations thermiques ?"
-        ],
-        "sources": [
-          {
-            "name": "franceinfo",
-            "title": "Jusqu'à 23°C dans le Roussillon : pour Noël, une météo avec des températures au-dessus de la normale",
-            "link": "https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-25T10:56:03.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://www.franceinfo.fr/pictures/An7IQbB0zHp-NI-4bjf8ZOSRvGw/0x275:4198x2636/432x243/filters:format(jpg)/2026/12/25/6b2e21ee5ac4a955231069.jpg",
-          "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "An unseasonably mild Christmas with high temperatures",
-            "context": "Meteorological services regularly monitor changes in national temperatures compared to seasonal norms.",
-            "summary": "Christmas Day 2026 is shaping up to be particularly mild in France, with a national thermal indicator sitting approximately 4 degrees above seasonal norms, according to Météo-France. In some regions, such as Roussillon, temperatures climbed up to 23°C. This climatic situation is part of a global trend of winter mildness.",
-            "plain": "Temperatures for Christmas are exceptionally mild in France, exceeding seasonal norms and reaching up to 23°C in Roussillon.",
-            "stakes": [
-              "What are the consequences of this winter mildness on nature and the environment?",
-              "How do weather services analyze these thermal variations?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Una Navidad anormalmente templada con altas temperaturas",
-            "context": "Los servicios meteorológicos vigilan regularmente la evolución de las temperaturas nacionales en comparación con las normales estacionales.",
-            "summary": "El día de Navidad de 2026 se anuncia especialmente templado en Francia, con un indicador térmico nacional situado unos 4 grados por encima de las normales estacionales, según Météo-France. En algunas regiones, como el Rosellón, las temperaturas treparon hasta los 23 °C. Esta situación climática se enmarca en una tendencia global de suavidad invernal.",
-            "plain": "Las temperaturas para Navidad son excepcionalmente templadas en Francia, superando las normales estacionales y alcanzando hasta los 23 °C en el Rosellón.",
-            "stakes": [
-              "¿Cuáles son las consecuencias de esta suavidad invernal en la naturaleza y el medio ambiente?",
-              "¿Cómo analizan los servicios meteorológicos estas variaciones térmicas?"
-            ],
-            "chart": null
-          }
-        }
-      }
-    ],
-    "monde": [
-      {
-        "id": "s2bb0e964cd",
+        "id": "s7f687164de",
         "topic": "international",
-        "title": "Interception d'un engin militaire attribué à la Russie au-dessus de la Finlande",
-        "context": "La Finlande, pays frontalier de la Russie, surveille de près la sécurité de son espace aérien depuis le début du conflit en Ukraine. De son côté, l'OTAN continue de renforcer son dispositif de défense sur le flanc oriental de l'Europe.",
-        "summary": "Les autorités finlandaises ont annoncé l'interception d'un engin volant au-dessus de leur territoire, identifié avec une forte probabilité comme un missile de croisière russe armé d'explosifs. Le président Alexander Stubb a indiqué que rien ne permet d'affirmer qu'il s'agissait d'une attaque ciblée contre la Finlande, évoquant un débordement des opérations militaires menées en Ukraine. Helsinki a néanmoins convoqué l'ambassadeur de Russie, tandis que l'OTAN a dénoncé une violation de l'espace aérien et promis de renforcer la surveillance sur son flanc est.",
-        "plain": "EN CLAIR : La Finlande a détruit un projectile qu'elle estime être un missile russe entré par erreur dans son espace aérien. Bien qu'il ne s'agisse pas d'une attaque visée, l'événement accentue les inquiétudes quant à la sécurité aux frontières du conflit ukrainien.",
+        "title": "Un projectile suspecté d'être russe abattu au-dessus de la Finlande",
+        "context": "La Finlande partage une longue frontière avec la Russie et appartient à l'Organisation du traité de l'Atlantique nord (OTAN), l'alliance militaire occidentale. C'est la première fois qu'un engin pénétrant l'espace aérien finlandais y est détruit depuis l'adhésion du pays.",
+        "summary": "L'armée de l'air finlandaise a abattu un engin volant non identifié au-dessus de son territoire national. Selon le président finlandais Alexander Stubb, il s'agirait probablement d'un missile de croisière russe transportant des explosifs. Les autorités finlandaises et l'OTAN ont réagi avec mesure, estimant qu'il s'agit d'une conséquence de la guerre en Ukraine plutôt que d'une attaque ciblée. Le gouvernement finlandais a néanmoins convoqué l'ambassadeur de Russie pour obtenir des explications officielles.",
+        "plain": "EN CLAIR : L'armée finlandaise a détruit un missile qui a traversé son espace aérien et qui provenait probablement de Russie. Les autorités estiment qu'il s'agit d'un incident lié à la guerre en Ukraine et non d'une attaque directe.",
         "chart": null,
         "stakes": [
-          "Risque d'escalade involontaire entre l'OTAN et la Russie lors d'incidents frontaliers",
-          "Nécessité d'accroître la surveillance antiaérienne aux frontières nord de l'Europe",
-          "Dégradation des relations diplomatiques directes entre Helsinki et Moscou"
+          "Comment la diplomatie russe répondra-t-elle à la convocation de son ambassadeur ?",
+          "L'OTAN renforcera-t-elle la surveillance des frontières nord-européennes ?",
+          "De tels incidents risquent-ils de provoquer une escalade militaire ?"
         ],
         "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
+            "link": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
+            "publishedAt": "2026-12-25T19:45:02.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Figaro",
+            "title": "Missile russe intercepté en Finlande : l’Otan et l’Europe dénoncent, mais réagissent avec prudence",
+            "link": "https://www.lefigaro.fr/international/missile-russe-intercepte-en-finlande-l-otan-et-l-europe-denoncent-mais-reagissent-avec-prudence-20261225",
+            "publishedAt": "2026-12-25T18:16:57.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "L’engin volant abattu en Finlande est «probablement» un missile russe chargé d’explosifs, selon Helsinki",
+            "link": "https://www.liberation.fr/international/europe/lengin-volant-abattu-en-finlande-est-probablement-un-missile-de-croisiere-russe-charge-dexplosifs-selon-helsinki-20261225_KDXJ4R5BQZGZ5BGJPQ65TYNKBY/",
+            "publishedAt": "2026-12-25T17:49:37.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "L’engin volant abattu en Finlande était « probablement » un missile russe transportant des explosifs, l’Otan et l’UE apportent leur soutien",
+            "link": "https://www.ouest-france.fr/europe/finlande/lengin-volant-abattu-en-finlande-etait-probablement-un-missile-russe-transportant-des-explosifs-lotan-et-lue-apportent-leur-soutien-7a6fea56-0059-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-25T20:19:43.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
           {
             "name": "L'Express",
             "title": "La Finlande convoque l'ambassadeur de la Russie après la violation de son espace aérien",
@@ -218,113 +123,105 @@
             "country": "FR"
           },
           {
-            "name": "Sky News",
-            "title": "'Highly likely' object shot down was Russian cruise missile, Finland's president says",
-            "link": "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377",
-            "publishedAt": "2026-12-25T11:41:00.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
             "name": "The New York Times",
             "title": "Finland Says Downed Object Was ‘Likely’ a Russian Cruise Missile",
             "link": "https://www.nytimes.com/2026/12/25/world/europe/finland-russia-stubb-missile.html",
-            "publishedAt": "2026-12-25T16:17:26.000Z",
+            "publishedAt": "2026-12-25T17:47:16.000Z",
             "lang": "en",
             "country": "US"
           },
           {
-            "name": "Al Jazeera",
-            "title": "Finland says it likely shot down an armed Russian cruise missile",
-            "link": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
-            "publishedAt": "2026-12-25T15:10:00.000Z",
+            "name": "The Washington Post",
+            "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
+            "link": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
+            "publishedAt": "2026-12-25T15:20:48.000Z",
             "lang": "en",
-            "country": "QA"
+            "country": "US"
           },
           {
-            "name": "The Hindu",
-            "title": "Finnish President says downed object was likely Russian cruise missile",
-            "link": "https://www.thehindu.com/news/international/finnish-president-says-downed-object-was-likely-russian-cruise-missile/article71856784.ece",
-            "publishedAt": "2026-12-25T14:34:08.000Z",
+            "name": "The Wall Street Journal",
+            "title": "Finland Says It Shot Down a Russian Missile Violating NATO Airspace",
+            "link": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+            "publishedAt": "2026-12-25T17:01:00.000Z",
             "lang": "en",
-            "country": "IN"
-          },
-          {
-            "name": "ANSA",
-            "title": "Stubb: 'Era un missile russo l'oggetto abbattuto la notte del 23 dicembre'",
-            "link": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/25/stubb-il-drone-abbattuto-la-notte-del-23-dicembre-era-un-missile-russo_ea1dbc12-445c-4a59-8fcf-7fe7288209f2.html",
-            "publishedAt": "2026-12-25T14:06:43.000Z",
-            "lang": "it",
-            "country": "IT"
-          },
-          {
-            "name": "France 24",
-            "title": "Finlande : l'engin volant abattu \"probablement\" un missile russe chargé d'explosifs",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-finlande-l-engin-volant-abattu-probablement-un-missile-russe-charg%C3%A9-d-explosifs",
-            "publishedAt": "2026-12-25T14:32:24.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Euronews",
-            "title": "L'UE et l'OTAN condamnent la violation de l'espace aérien finlandais par un probable missile russe",
-            "link": "https://fr.euronews.com/2026/12/25/finlande-lengin-volant-abattu-mercredi-serait-un-missile-russe",
-            "publishedAt": "2026-12-25T12:44:04.000Z",
-            "lang": "fr",
-            "country": "FR"
+            "country": "US"
           }
         ],
         "image": {
-          "url": "https://www.lexpress.fr/resizer/v2/6KOZYZ37M5GNZOQIP2P5RAHC4I.JPG?auth=1a133190b0f0828dba1b274444e96673d8e22a48cc27728b4dd75553964bc31b&smart=true&width=5120&height=3416",
-          "credit": "L'Express",
-          "link": "https://www.lexpress.fr/monde/europe/la-finlande-convoque-lambassadeur-de-la-russie-apres-la-violation-de-son-espace-aerien-JR5JVKAPVZF73HSLFRWTTRVWKM/"
+          "url": "https://img.lemde.fr/2026/12/23/218/0/2599/1299/644/322/60/0/b9bb0e3_ftp-1-zrtpxs2nxnfh-6fe1992c874e46c0ab741f0273fb3a49-0-ca9c01b44db74c1ca1b2988fc8977063.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html"
         },
         "i18n": {
           "en": {
-            "title": "Interception of a military device attributed to Russia over Finland",
-            "context": "Finland, a country bordering Russia, has been closely monitoring the security of its airspace since the conflict in Ukraine began. Meanwhile, NATO continues to strengthen its defense posture on Europe's eastern flank.",
-            "summary": "Finnish authorities announced the interception of a flying object over their territory, identified with high probability as a Russian cruise missile armed with explosives. President Alexander Stubb stated that there is no evidence to suggest this was a targeted attack against Finland, referring to a spillover of military operations conducted in Ukraine. Nevertheless, Helsinki summoned the Russian ambassador, while NATO condemned an airspace violation and promised to step up surveillance on its eastern flank.",
-            "plain": "Finland destroyed a projectile it believes to be a Russian missile that mistakenly entered its airspace. Although it was not a targeted attack, the event heightens concerns regarding border security amid the Ukrainian conflict.",
+            "title": "Suspected Russian Projectile Shot Down Over Finland",
+            "context": "Finland shares a long border with Russia and belongs to the North Atlantic Treaty Organization (NATO), the Western military alliance. This is the first time a device penetrating Finnish airspace has been destroyed there since the country's accession.",
+            "summary": "The Finnish Air Force has shot down an unidentified flying object over its national territory. According to Finnish President Alexander Stubb, it was likely a Russian cruise missile carrying explosives. Finnish authorities and NATO reacted with restraint, considering it a consequence of the war in Ukraine rather than a targeted attack. Nevertheless, the Finnish government summoned the Russian ambassador to obtain official explanations.",
+            "plain": "IN SHORT: The Finnish army destroyed a missile that crossed its airspace and likely came from Russia. Authorities believe it is an incident related to the war in Ukraine and not a direct attack.",
             "stakes": [
-              "Risk of involuntary escalation between NATO and Russia during border incidents",
-              "Need to increase anti-aircraft surveillance on Europe's northern borders",
-              "Deterioration of direct diplomatic relations between Helsinki and Moscow"
+              "How will Russian diplomacy respond to the summoning of its ambassador?",
+              "Will NATO strengthen surveillance of northern European borders?",
+              "Do such incidents risk provoking a military escalation?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Intercepción de un aparato militar atribuido a Rusia sobre Finlandia",
-            "context": "Finlandia, país fronterizo con Rusia, vigila de cerca la seguridad de su espacio aéreo desde el inicio del conflicto en Ucrania. Por su parte, la OTAN sigue reforzando su dispositivo de defensa en el flanco oriental de Europa.",
-            "summary": "Las autoridades finlandesas anunciaron la intercepción de un objeto volador sobre su territorio, identificado con gran probabilidad como un misil de cruce ruso armado con explosivos. El presidente Alexander Stubb indicó que no hay indicios de que se tratara de un ataque selectivo contra Finlandia, atribuyéndolo a un desbordamiento de las operaciones militares llevadas a cabo en Ucrania. No obstante, Helsinki convocó al embajador de Rusia, mientras que la OTAN condenó una violación del espacio aéreo y prometió reforzar la vigilancia en su flanco este.",
-            "plain": "Finlandia destruyó un proyectil que considera un misil ruso que entró por error en su espacio aéreo. Aunque no se trató de un ataque deliberado, el suceso aumenta la preocupación por la seguridad en las fronteras debido al conflicto en Ucrania.",
+            "title": "Derriban sobre Finlandia un proyectil sospechoso de ser ruso",
+            "context": "Finlandia comparte una larga frontera con Rusia y pertenece a la Organización del Tratado del Atlántico Norte (OTAN), la alianza militar occidental. Es la primera vez que un aparato que penetra en el espacio aéreo finlandés es destruido en él desde la adhesión del país.",
+            "summary": "La fuerza aérea finlandesa ha derribado un objeto volador no identificado sobre su territorio nacional. Según el presidente finlandés, Alexander Stubb, se trataría probablemente de un misil de crucero ruso cargado de explosivos. Las autoridades finlandesas y la OTAN reaccionaron con mesura, estimando que se trata de una consecuencia de la guerra en Ucrania más que de un ataque dirigido. No obstante, el gobierno finlandés convocó al embajador de Rusia para obtener explicaciones oficiales.",
+            "plain": "EN CLARO: El ejército finlandés destruyó un misil que cruzó su espacio aéreo y que probablemente provenía de Rusia. Las autoridades estiman que se trata de un incidente relacionado con la guerra en Ucrania y no de un ataque directo.",
             "stakes": [
-              "Riesgo de escalada involuntaria entre la OTAN y Rusia en incidentes fronterizos",
-              "Necesidad de aumentar la vigilancia antiaérea en las fronteras del norte de Europa",
-              "Deterioro de las relaciones diplomáticas directas entre Helsinki y Moscú"
+              "¿Cómo responderá la diplomacia rusa a la convocatoria de su embajador?",
+              "¿Reforzará la OTAN la vigilancia de las fronteras del norte de Europa?",
+              "¿Corren el riesgo tales incidentes de provocar una escalada militar?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "se83c159901",
+        "id": "s81fad03431",
         "topic": "international",
-        "title": "Fragile trêve de Noël entre la Russie et l'Ukraine marquée par des accusations mutuelles",
-        "context": "Alors qu'un arrêt temporaire des combats a été proposé pour les célébrations de fin d'année, les populations subissent depuis plusieurs mois des frappes régulières et des coupures d'électricité.",
-        "summary": "La trêve temporaire de 48 heures décidée pour Noël a vu une baisse relative des bombardements stratégiques massifs en Ukraine. Toutefois, Kiev et Moscou se sont mutuellement accusés de milliers de violations du cessez-le-feu, faisant état d'attaques de drones et de tirs d'artillerie le long du front. Bien que les autorités ukrainiennes et plusieurs pays européens aient suggéré de prolonger cette pause jusqu'aux fêtes orthodoxes de janvier, le Kremlin a exclu toute extension.",
-        "plain": "EN CLAIR : L'Ukraine et la Russie ont observé une pause temporaire dans les affrontements à l'occasion de Noël. Si les attaques majeures ont diminué, les deux pays affirment que l'autre n'a pas respecté le calme et la trêve ne sera pas prolongée.",
+        "title": "Guerre en Ukraine : accusations mutuelles durant la trêve de Noël",
+        "context": "Une trêve temporaire de 48 heures à l'occasion de Noël a été convenue entre les forces russes et ukrainiennes. Cet arrêt des combats s'inscrit dans une série de courtes pauses négociées durant la période des fêtes.",
+        "summary": "Bien que l'intensité générale des affrontements et des attaques à long rayon d'action ait diminué, les deux camps se sont mutuellement accusés de violations de la trêve. L'Ukraine affirme que des tirs d'artillerie et des attaques de drones russes se sont poursuivis le long de la ligne de front. De son côté, Moscou mentionne des manœuvres ukrainiennes mineures tout en affirmant que le cessez-le-feu est globalement respecté. Malgré les appels de Kiev et de pays européens pour prolonger le répit, le Kremlin a exclu toute extension.",
+        "plain": "EN CLAIR : Une pause dans les combats a été décidée pour Noël entre la Russie et l'Ukraine. Même si la situation a été plus calme, les deux pays affirment que l'autre n'a pas totalement respecté l'arrêt des tirs.",
         "chart": null,
         "stakes": [
-          "Perspectives de mise en place de futures trêves humanitaires",
-          "Conséquences des frappes d'artillerie et de drones sur les populations civiles",
-          "Maintien des blocages diplomatiques quant à une sortie de conflit négociée"
+          "La trêve pourra-t-elle être reconduite pour les prochaines fêtes ?",
+          "Quel sera l'impact de ce répit sur le moral des populations civiles ?",
+          "Les négociations diplomatiques progresseront-elles à la suite de ce cessez-le-feu ?"
         ],
         "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "À Odessa, pendant la trêve de Noël, les Ukrainiens s’efforcent de profiter « d’une vie normale comme avant la guerre » : le récit de l’envoyée spéciale du Figaro",
+            "link": "https://www.lefigaro.fr/international/a-odessa-pendant-la-treve-de-noel-les-ukrainiens-s-efforcent-de-profiter-d-une-vie-normale-comme-avant-la-guerre-le-recit-de-l-envoyee-speciale-du-figaro-20261225",
+            "publishedAt": "2026-12-25T19:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "Guerre en Ukraine : « probable » missile russe en Finlande… Le bilan du vendredi 25 décembre",
+            "link": "https://www.la-croix.com/international/ukraine-russie-jour-1766-point-conflit-ukrainien-poutine-aujourdhui-20261225",
+            "publishedAt": "2026-12-25T12:55:18.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
           {
             "name": "BBC News",
             "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
             "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
             "publishedAt": "2026-12-25T13:03:48.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "BBC News",
+            "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+            "link": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-24T19:53:56.000Z",
             "lang": "en",
             "country": "GB"
           },
@@ -346,7 +243,7 @@
           },
           {
             "name": "NPR",
-            "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+            "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
             "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
             "publishedAt": "2026-12-24T14:40:34.000Z",
             "lang": "en",
@@ -359,249 +256,264 @@
             "publishedAt": "2026-12-24T15:00:00.000Z",
             "lang": "en",
             "country": "US"
-          },
-          {
-            "name": "Al Jazeera",
-            "title": "Russia says ceasefire holding as both sides report thousands of violations",
-            "link": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
-            "publishedAt": "2026-12-25T13:23:27.000Z",
-            "lang": "en",
-            "country": "QA"
-          },
-          {
-            "name": "The Hindu",
-            "title": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
-            "link": "https://www.thehindu.com/news/international/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/article71856294.ece",
-            "publishedAt": "2026-12-25T12:51:32.000Z",
-            "lang": "en",
-            "country": "IN"
-          },
-          {
-            "name": "France 24",
-            "title": "En Ukraine, les 48 heures de trêve pour Noël touchent à leur fin",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-en-ukraine-les-48-heures-de-tr%C3%AAve-pour-no%C3%ABl-touchent-%C3%A0-leur-fin",
-            "publishedAt": "2026-12-25T14:30:40.000Z",
-            "lang": "fr",
-            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/972d/live/811d0a00-0059-11f2-a018-bd4753dcd909.png",
-          "credit": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+          "url": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/25/6151aadfafa44eeb7544508dc9ca62c349330a47703e01e230e7d4861f16a409.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/international/a-odessa-pendant-la-treve-de-noel-les-ukrainiens-s-efforcent-de-profiter-d-une-vie-normale-comme-avant-la-guerre-le-recit-de-l-envoyee-speciale-du-figaro-20261225"
         },
         "i18n": {
           "en": {
-            "title": "Fragile Christmas truce between Russia and Ukraine marked by mutual accusations",
-            "context": "While a temporary halt to fighting was proposed for the end-of-year celebrations, populations have been enduring regular strikes and power cuts for several months.",
-            "summary": "The temporary 48-hour truce decided for Christmas saw a relative decline in massive strategic bombings in Ukraine. However, Kyiv and Moscow accused each other of thousands of ceasefire violations, reporting drone attacks and artillery fire along the front. Although Ukrainian authorities and several European countries suggested extending this pause until the Orthodox holidays in January, the Kremlin ruled out any extension.",
-            "plain": "Ukraine and Russia observed a temporary pause in fighting for Christmas. While major attacks decreased, both countries claim the other failed to respect the calm, and the truce will not be extended.",
+            "title": "War in Ukraine: Mutual Accusations During the Christmas Truce",
+            "context": "A temporary 48-hour truce for Christmas was agreed upon between Russian and Ukrainian forces. This cessation of hostilities is part of a series of short pauses negotiated during the holiday period.",
+            "summary": "Although the overall intensity of clashes and long-range attacks decreased, both sides accused each other of truce violations. Ukraine claims that Russian artillery fire and drone attacks continued along the front line. For its part, Moscow mentioned minor Ukrainian maneuvers while asserting that the ceasefire is globally respected. Despite calls from Kyiv and European countries to extend the respite, the Kremlin has ruled out any extension.",
+            "plain": "IN SHORT: A pause in fighting was decided for Christmas between Russia and Ukraine. Even though the situation has been calmer, both countries claim that the other has not fully respected the ceasefire.",
             "stakes": [
-              "Prospects for establishing future humanitarian truces",
-              "Consequences of artillery and drone strikes on civilian populations",
-              "Persistence of diplomatic blockages regarding a negotiated end to the conflict"
+              "Could the truce be renewed for the upcoming holidays?",
+              "What will be the impact of this respite on the morale of civilian populations?",
+              "Will diplomatic negotiations progress following this ceasefire?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Frágil tregua navideña entre Rusia y Ucrania marcada por acusaciones mutuas",
-            "context": "Mientras se propuso un alto el fuego temporal para las celebraciones de fin de año, las poblaciones sufren desde hace varios meses bombardeos regulares y cortes de electricidad.",
-            "summary": "La tregua temporal de 48 horas acordada por Navidad experimentó un descenso relativo de los bombardeos estratégicos masivos en Ucrania. Sin embargo, Kiev y Moscú se acusaron mutuamente de miles de violaciones del alto el fuego, informando de ataques con drones y fuego de artillería a lo largo del frente. Aunque las autoridades ucranianas y varios países europeos sugirieron prolongar esta pausa hasta las fiestas ortodoxas de enero, el Kremlin descartó cualquier ampliación.",
-            "plain": "Ucrania y Rusia observaron una pausa temporal en los enfrentamientos con motivo de la Navidad. Aunque los ataques principales disminuyeron, ambos países afirman que el otro no respetó la calma y la tregua no será prorrogada.",
+            "title": "Guerra en Ucrania: acusaciones mutuas durante la tregua de Navidad",
+            "context": "Las fuerzas rusas y ucranianas acordaron una tregua temporal de 48 horas con motivo de la Navidad. Este alto el fuego se enmarca en una serie de breves pausas negociadas durante el periodo festivo.",
+            "summary": "Aunque la intensidad general de los enfrentamientos y de los ataques de largo alcance disminuyó, ambas partes se acusaron mutuamente de violar la tregua. Ucrania afirma que los disparos de artillería y los ataques con drones rusos continuaron a lo largo de la línea del frente. Por su parte, Moscú mencionó maniobras ucranianas menores al tiempo que afirmaba que el alto el fuego se respeta globalmente. A pesar de los llamamientos de Kiev y de los países europeos para prolongar la tregua, el Kremlin ha descartado cualquier ampliación.",
+            "plain": "EN CLARO: Rusia y Ucrania acordaron una pausa en los combates por Navidad. Aunque la situación ha estado más tranquila, ambos países afirman que el otro no ha respetado totalmente el alto el fuego.",
             "stakes": [
-              "Perspectivas de establecimiento de futuras treguas humanitarias",
-              "Consecuencias de los ataques de artillería y drones sobre las poblaciones civiles",
-              "Mantenimiento de los bloqueos diplomáticos respecto a una salida negociada al conflicto"
+              "¿Se podrá prorrogar la tregua para las próximas fiestas?",
+              "¿Cuál será el impacto de este respiro en la moral de la población civil?",
+              "¿Avanzarán las negociaciones diplomáticas tras este alto el fuego?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "s3ebc69d7a6",
-        "topic": "economie",
-        "title": "Nouvelles restrictions américaines sur l'exportation de puces avancées vers la Chine",
-        "context": "Les États-Unis et la Chine se livrent une compétition technologique et commerciale aiguë, notamment autour des semi-conducteurs indispensables au développement de l'intelligence artificielle.",
-        "summary": "Le président américain Donald Trump a confirmé la promulgation prochaine d'une loi renforçant les restrictions sur les exportations de composants informatiques de haute technologie vers la Chine, tout en se réservant une marge d'appréciation présidentielle. En réponse, Pékin a fermement dénoncé un risque de désorganisation des chaînes d'approvisionnement mondiales et a promis d'appliquer des mesures de rétorsion. Cette initiative relance les craintes d'une détérioration des échanges commerciaux entre les deux premières économies mondiales.",
-        "plain": "EN CLAIR : Les États-Unis restreignent davantage la vente de leurs technologies informatiques les plus avancées à la Chine. Le gouvernement chinois avertit que cela perturbera le commerce mondial et menace de répliquer.",
+        "id": "s6defb39a31",
+        "topic": "justice",
+        "title": "Fusillade à Villejuif : un mort et un blessé grave en pleine rue",
+        "context": "Les affrontements violents liés au trafic de stupéfiants font l'objet d'une surveillance renforcée par les services de police en région parisienne.",
+        "summary": "Le vendredi 25 décembre, des coups de feu ont été tirés en pleine rue à Villejuif, dans le Val-de-Marne. L'attaque a causé la mort d'une personne et en a blessé une autre, transportée dans un état critique. Selon les éléments d'enquête, la piste d'un règlement de comptes sur fond de narcotrafic est privilégiée par les forces de l'ordre. Trois personnes ayant pris la fuite après les faits sont activement recherchées par la police judiciaire.",
+        "plain": "EN CLAIR : Un homme a été tué et un autre grièvement blessé lors de tirs en pleine rue à Villejuif le jour de Noël. La police recherche trois personnes et pense qu'il s'agit d'un conflit lié au trafic de drogue.",
         "chart": null,
         "stakes": [
-          "Risques de tensions accrues sur l'approvisionnement mondial en puces informatiques",
-          "Possibilité d'une nouvelle vague de répliques douanières et commerciales",
-          "Impact sur le rythme des innovations technologiques dans l'intelligence artificielle"
+          "L'enquête permettra-t-elle de retrouver rapidement les trois suspects en fuite ?",
+          "Ce drame va-t-il intensifier la présence policière contre le narcotrafic dans la zone ?",
+          "Comment les autorités comptent-elles enrayer la violence liée à la drogue en banlieue ?"
         ],
         "sources": [
           {
-            "name": "Ouest-France",
-            "title": "Restrictions américaines sur les puces : après la décision de Donald Trump, la Chine prédit un « chaos » et promet de riposter",
-            "link": "https://www.ouest-france.fr/monde/chine/restrictions-americaines-sur-les-puces-apres-la-decision-de-donald-trump-la-chine-predit-un-chaos-et-promet-de-riposter-cf9e8454-0074-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-25T16:07:02.000Z",
+            "name": "franceinfo",
+            "title": "Un mort et un blessé par balle après des coups de feu en pleine rue à Villejuif, près de Paris",
+            "link": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-25T15:03:04.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "BBC News",
-            "title": "China warns of global economic chaos over US chip law",
-            "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-25T14:01:20.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "NPR",
-            "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
-            "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
-            "publishedAt": "2026-12-25T10:56:42.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "Al Jazeera",
-            "title": "Supply chain ‘chaos’: China warns US against signing export bill",
-            "link": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
-            "publishedAt": "2026-12-25T15:02:20.000Z",
-            "lang": "en",
-            "country": "QA"
-          },
-          {
-            "name": "The Japan Times",
-            "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
-            "link": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
-            "publishedAt": "2026-12-25T06:26:00.000Z",
-            "lang": "en",
-            "country": "JP"
-          },
-          {
-            "name": "Le Monde (International)",
-            "title": "Etats-Unis : la Chine promet une riposte après les nouvelles restrictions sur les exportations de puces américaines",
-            "link": "https://www.lemonde.fr/international/article/2026/12/25/etats-unis-la-chine-promet-une-riposte-apres-les-nouvelles-restrictions-sur-les-exportations-de-puces-americaines_6825275_3210.html",
-            "publishedAt": "2026-12-25T14:43:55.000Z",
+            "name": "Libération",
+            "title": "Val-de-Marne : une fusillade à Villejuif fait un mort et un blessé en pleine rue",
+            "link": "https://www.liberation.fr/societe/police-justice/val-de-marne-une-fusillade-a-villejuif-fait-un-mort-et-un-blesse-en-pleine-rue-20261225_KNCKYSC72FBOVC7DOQQDTGSZZA/",
+            "publishedAt": "2026-12-25T18:38:33.000Z",
             "lang": "fr",
             "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDUzMGZkMDJiNjgyZTRjYTJkMDYzNmMwMGM3ZGI0NTk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=f40e62aaff87df23495cfd4df6f33f56531d9d3e5581cdd8d7e13c45f57f4b2a",
-          "credit": "Ouest-France",
-          "link": "https://www.ouest-france.fr/monde/chine/restrictions-americaines-sur-les-puces-apres-la-decision-de-donald-trump-la-chine-predit-un-chaos-et-promet-de-riposter-cf9e8454-0074-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-        },
-        "i18n": {
-          "en": {
-            "title": "New US restrictions on the export of advanced chips to China",
-            "context": "The United States and China are engaged in intense technological and commercial competition, particularly surrounding semiconductors essential for the development of artificial intelligence.",
-            "summary": "US President Donald Trump confirmed the upcoming enactment of a law tightening restrictions on exports of high-tech computer components to China, while reserving presidential discretion. In response, Beijing strongly condemned the risk of disrupting global supply chains and vowed to implement retaliatory measures. This initiative revives fears of a deterioration in trade relations between the world's two largest economies.",
-            "plain": "The United States is further restricting the sale of its most advanced computer technologies to China. The Chinese government warns this will disrupt global trade and threatens to retaliate.",
-            "stakes": [
-              "Risks of increased tensions over the global supply of computer chips",
-              "Possibility of a new wave of tariff and trade retaliations",
-              "Impact on the pace of technological innovation in artificial intelligence"
-            ],
-            "chart": null
           },
-          "es": {
-            "title": "Nuevas restricciones estadounidenses a la exportación de chips avanzados a China",
-            "context": "Estados Unidos y China mantienen una intensa competencia tecnológica y comercial, en particular en torno a los semiconductores esenciales para el desarrollo de la inteligencia artificial.",
-            "summary": "El presidente estadounidense, Donald Trump, confirmó la próxima promulgación de una ley que refuerza las restricciones a la exportación de componentes informáticos de alta tecnología hacia China, reservándose al mismo tiempo un margen de apreciación presidencial. En respuesta, Pekín denunció firmemente el riesgo de desorganización en las cadenas de suministro mundiales y prometió aplicar medidas de represalia. Esta iniciativa reaviva los temores de un deterioro de los intercambios comerciales entre las dos primeras economías mundiales.",
-            "plain": "Estados Unidos restringe aún más la venta de sus tecnologías informáticas más avanzadas a China. El gobierno chino advierte que esto perturbará el comercio mundial y amenaza con replicar.",
-            "stakes": [
-              "Riesgos de mayores tensiones en el suministro mundial de chips informáticos",
-              "Posibilidad de una nueva oleada de réplicas arancelarias y comerciales",
-              "Impacto en el ritmo de las innovaciones tecnológicas en inteligencia artificial"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s92e683b968",
-        "topic": "international",
-        "title": "Regain de tensions diplomatiques des États-Unis envers Cuba et l'Iran",
-        "context": "Le gouvernement américain applique des sanctions strictes à l'encontre de Cuba et de l'Iran, deux nations en situation de confrontation politique durable avec Washington.",
-        "summary": "Des déclarations de Donald Trump lors des fêtes de fin d'année ont vives inquiétudes dans la région des Caraïbes et au Moyen-Orient. À Cuba, le gouvernement a organisé des exercices d'alerte et fait retentir des sirènes face à la perspective d'une intervention militaire américaine évoquée par le président des États-Unis. Parallèlement, la présidence américaine a adressé de nouvelles mises en garde à l'Iran, provoquant une réaction du gouvernement chinois qui a appelé Washington à cesser ses menaces d'emploi de la force.",
-        "plain": "EN CLAIR : Les États-Unis accentuent la pression sur Cuba et l'Iran en mentionnant de possibles actions militaires. Ces déclarations inquiètent les populations concernées et provoquent des critiques internationales.",
-        "chart": null,
-        "stakes": [
-          "Incertitudes sur la stabilité politique et la sécurité sur l'île de Cuba",
-          "Risque d'escalade militaire ou d'incident diplomatique dans les Caraïbes",
-          "Durcissement des tensions multilatérales entre Washington, Téhéran et Pékin"
-        ],
-        "sources": [
           {
-            "name": "L'Express",
-            "title": "Sirènes d'alerte et lance-roquettes : comment Cuba se prépare à une intervention militaire américaine",
-            "link": "https://www.lexpress.fr/monde/amerique/sirenes-dalerte-et-lance-roquettes-comment-cuba-se-prepare-a-une-intervention-militaire-americaine-JNA2I2K5BNHM5GZN4YN6OLXNOY/",
-            "publishedAt": "2026-12-25T12:08:24.000Z",
+            "name": "La Croix",
+            "title": "Val-de-Marne : un mort et un blessé par balle en pleine rue à Villejuif",
+            "link": "https://www.la-croix.com/societe/val-de-marne-un-mort-et-un-blesse-par-balle-en-pleine-rue-a-villejuif-20261225",
+            "publishedAt": "2026-12-25T14:25:48.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "Le JDD",
-            "title": "Guerre en Iran : Donald Trump menace à nouveau Téhéran",
-            "link": "https://www.lejdd.fr/International/guerre-en-iran-donald-trump-menace-a-nouveau-teheran-192177",
-            "publishedAt": "2026-12-25T14:56:02.000Z",
+            "title": "Val-de-Marne : un homme tué par balles en pleine rue le jour de Noël",
+            "link": "https://www.lejdd.fr/Societe/val-de-marne-un-homme-tue-par-balles-en-pleine-rue-le-jour-de-noel-192180",
+            "publishedAt": "2026-12-25T16:06:50.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "BBC News",
-            "title": "Why are tensions high between the US and Cuba right now?",
-            "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-25T14:55:53.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "The Wall Street Journal",
-            "title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
-            "link": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews",
-            "publishedAt": "2026-12-25T01:00:00.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "Fox News",
-            "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-            "link": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
-            "publishedAt": "2026-12-24T23:59:05.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "The Hindu",
-            "title": "China says U.S. should ‘cease threats of force’ against Cuba",
-            "link": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece",
-            "publishedAt": "2026-12-25T11:50:02.000Z",
-            "lang": "en",
-            "country": "IN"
+            "name": "Euronews",
+            "title": "Un mort et un blessé dans une fusillade près de Paris",
+            "link": "https://fr.euronews.com/2026/12/25/un-mort-et-un-blesse-dans-une-fusillade-pres-de-paris",
+            "publishedAt": "2026-12-25T17:56:46.000Z",
+            "lang": "fr",
+            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.lexpress.fr/resizer/v2/C3FF4QXVWNGY7NO6U6CXPABGQM.jpg?auth=39e9c406a538f3a7ba37579a0dfd61410fcc2d49bae4f993045aac932cd27bb0&smart=true&width=5625&height=3804",
-          "credit": "L'Express",
-          "link": "https://www.lexpress.fr/monde/amerique/sirenes-dalerte-et-lance-roquettes-comment-cuba-se-prepare-a-une-intervention-militaire-americaine-JNA2I2K5BNHM5GZN4YN6OLXNOY/"
+          "url": "https://www.franceinfo.fr/pictures/4yjKtyhjHH9YLRDI49lMGC3-CQE/0x352:6000x3727/432x243/filters:format(jpg)/2026/12/25/6b2e7e4119897557534009.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/faits-divers/un-mort-et-un-blesse-par-balle-apres-des-coups-de-feu-en-pleine-rue-a-villejuif-pres-de-paris_8344391.html#xtor=RSS-3-%5Bfrance%5D"
         },
         "i18n": {
           "en": {
-            "title": "Renewed US diplomatic tensions toward Cuba and Iran",
-            "context": "The US government is enforcing strict sanctions against Cuba and Iran, two nations locked in long-standing political confrontations with Washington.",
-            "summary": "Statements made by Donald Trump during the year-end holidays have caused deep concern in the Caribbean and the Middle East. In Cuba, the government organized alert exercises and sounded sirens in response to the prospect of a US military intervention mentioned by the US president. Simultaneously, the US presidency issued new warnings to Iran, prompting a reaction from the Chinese government, which called on Washington to halt its threats of using force.",
-            "plain": "IN SHORT: The United States is stepping up pressure on Cuba and Iran by mentioning possible military actions. These statements are worrying the populations concerned and drawing international criticism.",
+            "title": "Shooting in Villejuif: One Dead and One Seriously Injured in Broad Daylight",
+            "context": "Violent clashes related to drug trafficking are subject to enhanced police monitoring in the Paris region.",
+            "summary": "On Friday, December 25, shots were fired in broad daylight on a street in Villejuif, in the Val-de-Marne department. The attack resulted in the death of one person and seriously injured another, who was transported in critical condition. According to investigative elements, law enforcement favors the hypothesis of a settling of scores related to drug trafficking. Three individuals who fled the scene are actively sought by the judicial police.",
+            "plain": "IN SHORT: A man was killed and another seriously injured during street shootings in Villejuif on Christmas Day. The police are searching for three people and believe it is a conflict related to drug trafficking.",
             "stakes": [
-              "Uncertainties regarding political stability and security on the island of Cuba",
-              "Risk of military escalation or diplomatic incident in the Caribbean",
-              "Hardening of multilateral tensions between Washington, Tehran, and Beijing"
+              "Will the investigation successfully track down the three fleeing suspects?",
+              "Will this tragedy intensify the police presence against drug trafficking in the area?",
+              "How do authorities plan to curb drug-related violence in the suburbs?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Renovadas tensiones diplomáticas de Estados Unidos hacia Cuba e Irán",
-            "context": "El gobierno estadounidense aplica estrictas sanciones contra Cuba e Irán, dos naciones en situación de enfrentamiento político duradero con Washington.",
-            "summary": "Las declaraciones de Donald Trump durante las fiestas de fin de año han generado profunda preocupación en la región del Caribe y en Oriente Medio. En Cuba, el gobierno organizó ejercicios de alerta y activó sirenas ante la perspectiva de una intervención militar estadounidense mencionada por el presidente de Estados Unidos. Paralelamente, la presidencia estadounidense dirigió nuevas advertencias a Irán, lo que provocó una reacción del gobierno chino, que instó a Washington a cesar sus amenazas de uso de la fuerza.",
-            "plain": "EN CLARO: Estados Unidos aumenta la presión sobre Cuba e Irán al mencionar posibles acciones militares. Estas declaraciones preocupan a las poblaciones afectadas y generan críticas internacionales.",
+            "title": "Tiroteo en Villejuif: un muerto y un herido grave en plena calle",
+            "context": "Los enfrentamientos violentos vinculados al tráfico de estupefacientes son objeto de una vigilancia reforzada por parte de los servicios policiales en la región de París.",
+            "summary": "El viernes 25 de diciembre se efectuaron disparos en plena calle en Villejuif, en el departamento de Val-de-Marne. El ataque causó la muerte de una persona y dejó a otra gravemente herida, la cual fue trasladada en estado crítico. Según los elementos de la investigación, los cuerpos de seguridad privilegian la hipótesis de un ajuste de cuentas enmarcado en el narcotráfico. La policía judicial busca activamente a tres personas que se dieron a la fuga tras los hechos.",
+            "plain": "EN CLARO: Un hombre murió y otro resultó gravemente herido durante un tiroteo en plena calle en Villejuif el día de Navidad. La policía busca a tres personas y cree que se trata de un conflicto relacionado con el narcotráfico.",
             "stakes": [
-              "Incertidumbres sobre la estabilidad política y la seguridad en la isla de Cuba",
-              "Riesgo de escalada militar o incidente diplomático en el Caribe",
-              "Endurecimiento de las tensiones multilaterales entre Washington, Teherán y Pekín"
+              "¿Permitirá la investigación localizar rápidamente a los tres sospechosos fugados?",
+              "¿Intensificará este drama la presencia policial contra el narcotráfico en la zona?",
+              "¿Cómo planean las autoridades frenar la violencia relacionada con las drogas en los suburbios?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sc541bf930d",
+        "topic": "economie",
+        "title": "Paris : fermeture définitive du magasin BHV après 170 ans d'histoire",
+        "context": "Le BHV (Bazar de l'Hôtel de Ville), situé rue de Rivoli à Paris, est l'un des grands magasins historiques de la capitale française, réputé pour son offre variée.",
+        "summary": "Le grand magasin emblématique de la rue de Rivoli fermera définitivement ses portes ce dimanche 27 décembre, marquant la fin de 170 années d'activité. Riverains et clients réguliers ont exprimé leur tristesse face à la disparition de ce lieu considéré comme un pilier du quartier. L'établissement fait face à des difficultés économiques majeures ayant conduit à l'arrêt de son exploitation commerciale.",
+        "plain": "EN CLAIR : Le grand magasin BHV situé à Paris ferme définitivement après 170 ans d'existence. C'est une page qui se tourne pour les habitants et les clients habitués de ce commerce historique.",
+        "chart": null,
+        "stakes": [
+          "Quel sera l'impact de cette fermeture sur l'activité commerçante de la rue de Rivoli ?",
+          "Que deviendra le bâtiment historique occupé par l'enseigne ?",
+          "Comment seront accompagnés les salariés touchés par cette fin d'activité ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "«C’était l’âme du quartier» : à Paris, les derniers jours du BHV, naufragé de la rue de Rivoli",
+            "link": "https://www.lefigaro.fr/societes/c-etait-l-ame-du-quartier-a-paris-les-derniers-jours-du-bhv-naufrage-de-la-rue-de-rivoli-20261225",
+            "publishedAt": "2026-12-25T18:45:20.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/3000x2250_crop/2026/12/25/abea5a66f19e3df09660e3c0c73ce86a9e7d4122086bbe41640e8f1185406eaf.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/societes/c-etait-l-ame-du-quartier-a-paris-les-derniers-jours-du-bhv-naufrage-de-la-rue-de-rivoli-20261225"
+        },
+        "i18n": {
+          "en": {
+            "title": "Paris: Permanent Closure of the BHV Department Store After 170 Years of History",
+            "context": "The BHV (Bazar de l'Hôtel de Ville), located on rue de Rivoli in Paris, is one of the historic department stores of the French capital, renowned for its diverse offerings.",
+            "summary": "The iconic department store on rue de Rivoli will permanently close its doors this Sunday, December 27, marking the end of 170 years of business. Local residents and regular customers have expressed their sadness over the disappearance of this place considered a pillar of the neighborhood. The establishment has faced major economic difficulties that led to the halt of its commercial operations.",
+            "plain": "IN SHORT: The BHV department store in Paris is permanently closing after 170 years in business. It marks the turning of a page for residents and regular customers of this historic store.",
+            "stakes": [
+              "What will be the impact of this closure on the commercial activity of rue de Rivoli?",
+              "What will happen to the historic building occupied by the brand?",
+              "How will employees affected by this cessation of activity be supported?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "París: cierre definitivo de los grandes almacenes BHV tras 170 años de historia",
+            "context": "El BHV (Bazar de l'Hôtel de Ville), situado en la rue de Rivoli de París, es uno de los grandes almacenes históricos de la capital francesa, reconocido por su variada oferta.",
+            "summary": "Los emblemáticos grandes almacenes de la rue de Rivoli cerrarán definitivamente sus puertas este domingo 27 de diciembre, poniendo fin a 170 años de actividad. Vecinos y clientes habituales han expresado su tristeza ante la desaparición de este lugar considerado un pilar del barrio. El establecimiento se enfrenta a importantes dificultades económicas que han provocado el cese de su explotación comercial.",
+            "plain": "EN CLARO: Los grandes almacenes BHV situados en París cierran definitivamente tras 170 años de existencia. Se pasa página para los habitantes y clientes habituales de este comercio histórico.",
+            "stakes": [
+              "¿Cuál será el impacto de este cierre en la actividad comercial de la rue de Rivoli?",
+              "¿Qué será del edificio histórico ocupado por la marca?",
+              "¿Cómo se apoziará a los empleados afectados por este cese de actividad?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s0f4351e358",
+        "topic": "environnement",
+        "title": "Coulée de boue au Pérou : le bilan s'alourdit à 73 morts",
+        "context": "Le phénomène météorologique El Niño, réchauffant les eaux de l'océan Pacifique, provoque d'intenses pluies torrentielles et des glissements de terrain dans la région andine.",
+        "summary": "De fortes pluies attribuées au phénomène climatique El Niño ont déclenché une coulée de boue meurtrière au Pérou, notamment dans la région des Andes. Le bilan officiel communiqué par les autorités s'est alourdi à au moins 73 morts et une soixantaine de personnes restent portées disparues. Les équipes de secours et l'armée poursuivent les recherches dans des conditions d'accès très difficiles. Cet épisode d'El Niño est décrit par les organismes météorologiques comme particulièrement intense.",
+        "plain": "EN CLAIR : De violentes pluies provoquées par le phénomène El Niño ont causé des glissements de terrain dévastateurs au Pérou. Le dernier bilan fait état d'au moins 73 personnes décédées et de dizaines de disparus.",
+        "chart": null,
+        "stakes": [
+          "Les secours réussiront-ils à retrouver les dizaines de personnes disparues ?",
+          "Quelles mesures de relogement seront prises pour les sinistrés ?",
+          "Comment les pays andins peuvent-ils s'adapter à la violence accrue d'El Niño ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "Pérou : le bilan de la coulée de boue, provoquée par des pluies liées à El Niño, s’alourdit à 73 morts",
+            "link": "https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html",
+            "publishedAt": "2026-12-25T19:10:56.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "El Niño au Pérou : un nouveau bilan de 73 morts dans la coulée de boue à San Gabán",
+            "link": "https://www.liberation.fr/international/amerique/el-nino-au-perou-54-morts-dans-une-nouvelle-coulee-de-boue-dans-les-andes-20261223_DDQ3MABEV5D4PBO3CCRQKBNBLM/",
+            "publishedAt": "2026-12-25T18:47:05.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Au Pérou, le bilan de la coulée de boue s’alourdit de nouveau à 73 morts",
+            "link": "https://www.ouest-france.fr/monde/perou/au-perou-le-bilan-de-la-coulee-de-boue-salourdit-de-nouveau-a-73-morts-b6e550be-0097-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-25T19:43:10.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Death toll in Peru rises to 73 after mudslide triggered by heavy rains, dozens missing",
+            "link": "https://www.straitstimes.com/world/death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains-dozens-missing",
+            "publishedAt": "2026-12-25T20:17:26.000Z",
+            "lang": "en",
+            "country": "SG"
+          },
+          {
+            "name": "France 24",
+            "title": "Au Pérou, le bilan de la coulée de boue s'alourdit et dépasse 70 morts",
+            "link": "https://www.france24.com/fr/am%C3%A9riques/20261225-au-p%C3%A9rou-le-bilan-de-la-coul%C3%A9e-de-boue-s-alourdit-%C3%A0-plus-de-70-morts",
+            "publishedAt": "2026-12-25T20:31:33.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/25/458/0/5500/2750/644/322/60/0/b6f065f_ftp-1-aulvzhfpbohv-2026-12-25t005945z-1546605597-rc2mepat8aop-rtrmadp-3-peru-weather.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Mudslide in Peru: Death Toll Rises to 73",
+            "context": "The El Niño meteorological phenomenon, which warms the waters of the Pacific Ocean, causes intense torrential rains and landslides in the Andean region.",
+            "summary": "Heavy rains attributed to the El Niño climatic phenomenon have triggered a deadly mudslide in Peru, notably in the Andean region. The official death toll communicated by authorities has risen to at least 73 dead, and about sixty people remain missing. Rescue teams and the army continue search operations under very difficult access conditions. This El Niño episode is described by meteorological agencies as particularly intense.",
+            "plain": "IN SHORT: Heavy rains caused by the El Niño phenomenon have caused devastating landslides in Peru. The latest toll indicates at least 73 people dead and dozens missing.",
+            "stakes": [
+              "Will rescue workers succeed in finding the dozens of missing people?",
+              "What relocation measures will be taken for those affected?",
+              "How can Andean countries adapt to the increased severity of El Niño?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Deslizamiento de tierra en Perú: el balance asciende a 73 muertos",
+            "context": "El fenómeno meteorológico El Niño, que calienta las aguas del océano Pacífico, provoca intensas lluvias torrenciales y deslizamientos de tierra en la región andina.",
+            "summary": "Las fuertes lluvias atribuidas al fenómeno climático El Niño han desencadenado un mortífero deslizamiento de tierra en Perú, especialmente en la región de los Andes. El balance oficial comunicado por las autoridades ha aumentado a al menos 73 muertos y una sesentena de personas siguen desaparecidas. Los equipos de rescate y el ejército continúan las labores de búsqueda en condiciones de acceso muy difíciles. Este episodio de El Niño es descrito por los organismos meteorológicos como particularmente intenso.",
+            "plain": "EN CLARO: Las fuertes lluvias provocadas por el fenómeno El Niño causaron deslizamientos de tierra devastadores en Perú. El último balance informa de al menos 73 personas fallecidas y decenas de desaparecidos.",
+            "stakes": [
+              "¿Lograrán los equipos de rescate encontrar a las decenas de personas desaparecidas?",
+              "¿Qué medidas de realojo se tomarán para los afectados?",
+              "¿Cómo pueden adaptarse los países andinos a la mayor violencia de El Niño?"
             ],
             "chart": null
           }
@@ -610,15 +522,15 @@
       {
         "id": "s0a08e6a233",
         "topic": "societe",
-        "title": "Appel du pape Léon XIV face aux souffrances des enfants dans les zones de guerre",
-        "context": "À l'occasion de son deuxième Noël à la tête de l'Église catholique, le souverain pontife s'adresse au monde pour délivrer son traditionnel message depuis le Vatican.",
-        "summary": "Lors de sa bénédiction Urbi et Orbi, le pape Léon XIV a dénoncé le recours à la force et le non-respect du droit international humanitaire. Il a appelé à un réveil des consciences en braquant les projecteurs sur la détresse des enfants touchés par les affrontements armés en Ukraine, à Gaza et au Soudan. Le pape a également alerté contre les dérivées de l'intelligence artificielle et la quête exclusive du profit matériel, appelant à davantage de solidarité envers les personnes démunies.",
-        "plain": "EN CLAIR : Dans son discours traditionnel de Noël, le pape a demandé de penser aux enfants souffrant de la guerre au Soudan, en Ukraine et à Gaza. Il a incité la communauté internationale à rechercher la paix et le respect humain.",
+        "title": "Dans son message de Noël, le pape alerte sur les enfants en guerre",
+        "context": "Chaque année le 25 décembre, le chef de l'Église catholique prononce son traditionnel message et la bénédiction « Urbi et Orbi » (à la ville et au monde) depuis le Vatican.",
+        "summary": "Lors de sa bénédiction de Noël, le pape Léon XIV a lancé un appel à la conscience internationale concernant la situation des enfants touchés par les conflits en Ukraine, à Gaza et au Soudan. Il a dénoncé les souffrances subies par les populations civiles et a exhorté à la paix. Le souverain pontife a également appelé à la solidarité envers les personnes précaires et isolées durant les fêtes. Enfin, il a évoqué les risques potentiels liés au développement rapide de l'intelligence artificielle.",
+        "plain": "EN CLAIR : Lors de son discours de Noël, le pape Léon XIV a demandé au monde de ne pas oublier les enfants qui souffrent dans les pays en guerre. Il a appelé à plus de paix et de solidarité envers les personnes démunies.",
         "chart": null,
         "stakes": [
-          "Portée morale du discours sur la prise de conscience des crises humanitaires",
-          "Intégration de préoccupations éthiques face à la diffusion de l'intelligence artificielle",
-          "Influence des prises de position du Vatican sur les acteurs diplomatiques mondiaux"
+          "Cet appel papal aura-t-il une influence sur les dirigeants impliqués dans les conflits ?",
+          "Comment l'Église entend-elle renforcer son action auprès des réfugiés et des enfants ?",
+          "Quelle sera la portée des alertes morales du Vatican sur l'usage des nouvelles technologies ?"
         ],
         "sources": [
           {
@@ -626,6 +538,14 @@
             "title": "Bénédiction Urbi et Orbi : à Noël, Léon XIV alerte sur le sort des enfants d’Ukraine, de Gaza et du Soudan",
             "link": "https://www.la-croix.com/religion/a-noel-leon-xiv-alerte-sur-le-sort-des-enfants-d-ukraine-de-gaza-et-du-soudan-20261225",
             "publishedAt": "2026-12-25T13:28:42.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Valeurs actuelles",
+            "title": "Le pape Léon XIV rappelle que la fête de Noël est d’abord celle des plus fragiles",
+            "link": "https://www.valeursactuelles.com/societe/le-pape-leon-xiv-rappelle-que-la-fete-de-noel-est-dabord-celle-des-plus-fragiles",
+            "publishedAt": "2026-12-25T19:00:00.000Z",
             "lang": "fr",
             "country": "FR"
           },
@@ -676,14 +596,6 @@
             "publishedAt": "2026-12-25T16:19:51.000Z",
             "lang": "en",
             "country": "US"
-          },
-          {
-            "name": "El País",
-            "title": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
-            "link": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
-            "publishedAt": "2026-12-25T11:52:04.000Z",
-            "lang": "es",
-            "country": "ES"
           }
         ],
         "image": {
@@ -693,279 +605,726 @@
         },
         "i18n": {
           "en": {
-            "title": "Pope Leo XIV's appeal regarding children's suffering in war zones",
-            "context": "On the occasion of his second Christmas at the head of the Catholic Church, the pontiff addresses the world to deliver his traditional message from the Vatican.",
-            "summary": "During his Urbi et Orbi blessing, Pope Leo XIV denounced the use of force and the disregard for international humanitarian law. He called for an awakening of consciences by spotlighting the distress of children affected by armed clashes in Ukraine, Gaza, and Sudan. The pope also warned against the pitfalls of artificial intelligence and the exclusive pursuit of material profit, calling for greater solidarity with the destitute.",
-            "plain": "IN SHORT: In his traditional Christmas speech, the pope asked people to think about the children suffering from war in Sudan, Ukraine, and Gaza. He urged the international community to seek peace and human respect.",
+            "title": "In his Christmas message, the pope warns about children in war",
+            "context": "Every year on December 25, the head of the Catholic Church delivers his traditional message and the \"Urbi et Orbi\" blessing (to the city and to the world) from the Vatican.",
+            "summary": "During his Christmas blessing, Pope Leo XIV appealed to the international conscience regarding the plight of children affected by conflicts in Ukraine, Gaza, and Sudan. He denounced the suffering endured by civilian populations and urged for peace. The pontiff also called for solidarity with vulnerable and isolated people during the holidays. Finally, he mentioned the potential risks linked to the rapid development of artificial intelligence.",
+            "plain": "IN CLEAR: During his Christmas speech, Pope Leo XIV asked the world not to forget suffering children in war-torn countries. He called for more peace and solidarity with the destitute.",
             "stakes": [
-              "Moral impact of the speech on raising awareness of humanitarian crises",
-              "Integration of ethical concerns regarding the spread of artificial intelligence",
-              "Influence of Vatican stances on global diplomatic actors"
+              "Will this papal appeal influence leaders involved in conflicts?",
+              "How does the Church intend to strengthen its action regarding refugees and children?",
+              "What will be the scope of the Vatican's moral warnings on the use of new technologies?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Llamamiento del papa León XIV ante el sufrimiento de los niños en zonas de guerra",
-            "context": "Con motivo de su segunda Navidad al frente de la Iglesia católica, el sumo pontífice se dirige al mundo para pronunciar su tradicional mensaje desde el Vaticano.",
-            "summary": "Durante su bendición Urbi et Orbi, el papa León XIV denunció el uso de la fuerza y el incumplimiento del derecho internacional humanitario. Hizo un llamamiento a un despertar de las conciencias al destacar la angustia de los niños afectados por los enfrentamientos armados en Ucrania, Gaza y Sudán. El papa también alertó contra los derivados de la inteligencia artificial y la búsqueda exclusiva de beneficio material, pidiendo mayor solidaridad hacia las personas desfavorecidas.",
-            "plain": "EN CLARO: En su discurso tradicional de Navidad, el papa pidió pensar en los niños que sufren la guerra en Sudán, Ucrania y Gaza. Incitó a la comunidad internacional a buscar la paz y el respeto humano.",
+            "title": "En su mensaje de Navidad, el papa advierte sobre los niños en guerra",
+            "context": "Cada año, el 25 de diciembre, el jefe de la Iglesia católica pronuncia su tradicional mensaje y la bendición «Urbi et Orbi» (a la ciudad y al mundo) desde el Vaticano.",
+            "summary": "Durante su bendición de Navidad, el papa León XIV lanzó un llamado a la conciencia internacional sobre la situación de los niños afectados por los conflictos en Ucrania, Gaza y Sudán. Denunció los sufrimientos de las poblaciones civiles y exhortó a la paz. El sumo pontífice también pidió solidaridad con las personas vulnerables y aisladas durante las fiestas. Finalmente, mencionó los riesgos potenciales vinculados al rápido desarrollo de la inteligencia artificielle.",
+            "plain": "EN CLARO: Durante su discurso de Navidad, el papa León XIV pidió al mundo que no olvide a los niños que sufren en los países en guerra. Hizo un llamado a una mayor paz y solidaridad con los desamparados.",
             "stakes": [
-              "Alcance moral del discurso sobre la toma de conciencia de las crisis humanitarias",
-              "Integración de preocupaciones éticas frente a la difusión de la inteligencia artificial",
-              "Influencia de las posturas del Vaticano sobre los actores diplomáticos mundiales"
+              "¿Tendrá este llamamiento papal alguna influencia en los dirigentes implicados en los conflictos?",
+              "¿Cómo pretende la Iglesia reforzar su acción con los refugiados y los niños?",
+              "¿Cuál será el alcance de las advertencias morales del Vaticano sobre el uso de las nuevas tecnologías?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "sa4765cee53",
-        "topic": "international",
-        "title": "Célébrations de Noël au Proche-Orient dans un contexte de crises sécuritaires",
-        "context": "La région du Proche-Orient demeure marquée par des conflits armés et des tensions locales qui perturbent l'existence des populations et des communautés religieuses.",
-        "summary": "À Bethléem, des milliers de fidèles se sont rassemblés dans l'église Sainte-Catherine pour la messe de Noël, exprimant leur volonté d'espérance malgré les épreuves subies par la population locale. En Cisjordanie, des résidents dénoncent une hausse des violences commises par des colons israéliens. Au sud du Liban, les forces de maintien de la paix de l'ONU ont participé aux cérémonies aux côtés des habitants, dans un climat d'incertitude quant au renouvellement prochain de leur présence institutionnelle.",
-        "plain": "EN CLAIR : Malgré les conflits persistants dans la région, des milliers de croyants se sont réunis pour célébrer Noël à Bethléem et dans le sud du Liban. Ces rassemblements apportent un moment de répit aux habitants.",
+        "id": "s99a27a879e",
+        "topic": "sciences_tech",
+        "title": "Vol de données personnelles sur le site de télépaiement des amendes",
+        "context": "Le site officiel de télépaiement des contraventions en France permet aux citoyens de régler leurs amendes routières et forfaitaires en ligne.",
+        "summary": "Le portal officiel de règlement des amendes a été victime d'une cyberattaque d'ampleur. Un pirate informatique revendique la soustraction d'environ 2,7 millions de données personnelles et a mis en ligne un échantillon d'informations pour étayer ses affirmations. Les services compétents analysent la nature précise des données dérobées et l'impact de cette intrusion sur la plateforme publique.",
+        "plain": "EN CLAIR : Le site internet qui sert à payer les amendes en France a été piraté. Un hacker affirme avoir volé 2,7 millions d'informations d'utilisateurs et en a publié un extrait.",
         "chart": null,
         "stakes": [
-          "Maintien des communautés chrétiennes et du patrimoine culturel en Terre sainte",
-          "Sécurité des civils face aux violences de colons et aux tensions régionales",
-          "Avenir du déploiement des casques bleus des Nations unies au Liban"
+          "Quelles catégories d'informations personnelles ont été compromises par ce piratage ?",
+          "Comment le site officiel va-t-il renforcer la sécurité de ses systèmes informatiques ?",
+          "Quelles démarches les usagers victimes doivent-ils entreprendre pour se protéger ?"
         ],
         "sources": [
           {
-            "name": "La Croix",
-            "title": "Messe de Noël à Bethléem : « Tout n’est pas résolu, mais tout n’est pas perdu »",
-            "link": "https://www.la-croix.com/religion/messe-de-noel-a-bethleem-tout-n-est-pas-resolu-mais-tout-nest-pas-perdu-20261225",
-            "publishedAt": "2026-12-25T11:20:39.000Z",
+            "name": "Ouest-France",
+            "title": "Vol de données liées aux contraventions : un pirate informatique a revendiqué son vol et publie un échantillon",
+            "link": "https://www.ouest-france.fr/societe/cyberattaque/vol-de-donnees-liees-aux-contraventions-un-pirate-informatique-a-revendique-son-vol-et-publie-un-echantillon-9a7eaf70-0064-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-25T18:02:32.000Z",
             "lang": "fr",
             "country": "FR"
-          },
-          {
-            "name": "Sky News",
-            "title": "Thousands gather to mark Christmas Eve in Bethlehem",
-            "link": "https://news.sky.com/story/thousands-gather-to-mark-christmas-eve-in-bethlehem-as-region-still-reels-from-violence-and-war-13627306",
-            "publishedAt": "2026-12-24T15:13:00.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "The Washington Post",
-            "title": "Celebrating Christmas in the Holy Land, in a church scarred by arson",
-            "link": "https://www.washingtonpost.com/world/2026/12/25/celebrating-christmas-holy-land-church-scarred-by-arson/",
-            "publishedAt": "2026-12-25T08:00:00.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "The Washington Post",
-            "title": "In south Lebanon, Santa rolls in with the peacekeeping forces",
-            "link": "https://www.washingtonpost.com/world/2026/12/24/south-lebanon-santa-arrives-tank/",
-            "publishedAt": "2026-12-24T16:26:43.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "Fox News",
-            "title": "Huckabee delivers Christmas message of faith and hope from the Holy Land",
-            "link": "https://www.foxnews.com/world/huckabee-delivers-christmas-message-faith-hope-from-holy-land",
-            "publishedAt": "2026-12-24T14:53:36.000Z",
-            "lang": "en",
-            "country": "US"
           }
         ],
         "image": {
-          "url": "https://i.la-croix.com/x/2026/12/25/2622138-le-cardinal-pierbattista-pizzaballa-chef-de-l-egli.jpg",
-          "credit": "La Croix",
-          "link": "https://www.la-croix.com/religion/messe-de-noel-a-bethleem-tout-n-est-pas-resolu-mais-tout-nest-pas-perdu-20261225"
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZjFjMjQ4OTNmMWMzOGQwYjc2OWM0NWE3OGQzNDgzOTU?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=bca8ef9fa32ba5d3973349903daf86646135b9ac5d27af052cc513bccff746a6",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/societe/cyberattaque/vol-de-donnees-liees-aux-contraventions-un-pirate-informatique-a-revendique-son-vol-et-publie-un-echantillon-9a7eaf70-0064-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         "i18n": {
           "en": {
-            "title": "Christmas celebrations in the Middle East amid security crises",
-            "context": "The Middle East region remains marked by armed conflicts and local tensions that disrupt the lives of populations and religious communities.",
-            "summary": "In Bethlehem, thousands of the faithful gathered at Saint Catherine's Church for Christmas Mass, expressing their desire for hope despite the hardships endured by the local population. In the West Bank, residents denounces an increase in violence committed by Israeli settlers. In southern Lebanon, UN peacekeeping forces participated in the ceremonies alongside residents, amidst uncertainty regarding the upcoming renewal of their institutional presence.",
-            "plain": "IN SHORT: Despite ongoing conflicts in the region, thousands of believers gathered to celebrate Christmas in Bethlehem and southern Lebanon. These gatherings provide a moment of respite for the residents.",
+            "title": "Personal data theft on the online fine payment website",
+            "context": "The official online fine payment website in France allows citizens to pay their traffic and fixed penalties online.",
+            "summary": "The official fine payment portal has been the victim of a major cyberattack. A hacker claims to have stolen approximately 2.7 million pieces of personal data and has posted a sample of information online to support their claims. Competent services are analyzing the precise nature of the stolen data and the impact of this intrusion on the public platform.",
+            "plain": "IN CLEAR: The website used to pay fines in France has been hacked. A hacker claims to have stolen 2.7 million pieces of user information and published an excerpt.",
             "stakes": [
-              "Preservation of Christian communities and cultural heritage in the Holy Land",
-              "Safety of civilians against settler violence and regional tensions",
-              "Future of the deployment of United Nations blue helmets in Lebanon"
+              "What categories of personal information were compromised by this hack?",
+              "How will the official website strengthen the security of its computer systems?",
+              "What steps should victimized users take to protect themselves?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Celebraciones de Navidad en Oriente Medio en un contexto de crisis de seguridad",
-            "context": "La región de Oriente Medio sigue marcada por conflictos armados y tensiones locales que perturban la existencia de las poblaciones y las comunidades religiosas.",
-            "summary": "En Belén, miles de fieles se congregaron en la iglesia de Santa Catalina para la misa de Navidad, expresando su voluntad de esperanza a pesar de las dificultades sufridas por la población local. En Cisjordania, los residentes denuncian un aumento de la violencia cometida por colonos israelíes. En el sur del Líbano, las fuerzas de mantenimiento de la paz de la ONU participaron en las ceremonias junto a los habitantes, en un clima de incertidumbre sobre la próxima renovación de su presencia institucional.",
-            "plain": "EN CLARO: A pesar de los conflictos persistentes en la región, miles de creyentes se reunieron para celebrar la Navidad en Belén y en el sur del Líbano. Estas reuniones aportan un momento de respiro a los habitantes.",
+            "title": "Robo de datos personales en el sitio web de pago en línea de multas",
+            "context": "El sitio oficial de pago en línea de multas en Francia permite a los ciudadanos pagar sus multas de tráfico y fijas en la red.",
+            "summary": "El portal oficial de pago de multas ha sido víctima de un ciberataque a gran escala. Un pirata informático afirma haber sustraído unos 2,7 millones de datos personales y ha publicado una muestra de información en línea para respaldar sus afirmaciones. Los servicios competentes están analizando la naturaleza precisa de los datos robados y el impacto de esta intrusión en la plataforma pública.",
+            "plain": "EN CLARO: El sitio web que sirve para pagar multas en Francia ha sido pirateado. Un hacker afirma haber robado 2,7 millones de informaciones de usuarios y ha publicado un extracto.",
             "stakes": [
-              "Mantenimiento de las comunidades cristianas y del patrimonio cultural en Tierra Santa",
-              "Seguridad de los civiles frente a la violencia de los colonos y las tensiones regionales",
-              "Futuro del despliegue de los cascos azules de las Naciones Unidas en el Líbano"
+              "¿Qué categorías de información personal se vieron comprometidas por este pirateo?",
+              "¿Cómo reforzará el sitio oficial la seguridad de sus sistemas informáticos?",
+              "¿Qué gestiones deben realizar los usuarios víctimas para protegerse?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "sac9132bf3c",
-        "topic": "environnement",
-        "title": "Violente tempête hivernale provoquant d'importants retards de transport aux États-Unis",
-        "context": "La période de fin d'année génère chaque année un trafic très dense sur les réseaux routiers et aériens nord-américains à l'occasion des départs en vacances.",
-        "summary": "Une perturbation météorologique d'ampleur frappe le nord-est et le centre des États-Unis, mêlant pluies torrentielles, chutes de neige et vents violents. Dans la région de Nouvelle-Angleterre, plus de 200 000 habitations et commerces ont été privés d'électricité. Ces intempéries ont lourdement affecté le secteur aérien, entraînant l'annulation de centaines de vols et le retard de plus de 1 500 liaisons programmées durant la semaine de Noël.",
-        "plain": "EN CLAIR : De violentes intempéries hivernales touchent les États-Unis en pleine période de fêtes. Des centaines de milliers de foyers n'ont plus d'électricité et des milliers de passagers sont bloqués dans les aéroports.",
+        "id": "s2e1285d5fb",
+        "topic": "sante",
+        "title": "Cancer du pancréas : demande d'accès précoce autorisée pour le Rasonque",
+        "context": "L'accès précoce est un dispositif réglementaire permettant à des malades d'utiliser des traitements innovants non encore commercialisés en France lorsqu'il n'existe pas d'alternative théorique satisfaisante.",
+        "summary": "Mobilisée depuis plusieurs mois pour obtenir l'accès au médicament Rasonque destiné à lutter contre le cancer du pancréas, la patiente Valérie Paecht a vu son combat aboutir. Le laboratoire américain fabricant le traitement a accepté de déposer une demande officielle d'accès précoce auprès des autorités françaises, une démarche saluée par le président Emmanuel Macron. Cette initiative devrait permettre d'ouvrir l'accès à cette molécule pour les malades français concernés.",
+        "plain": "EN CLAIR : Grâce au combat d'une patiente touchée par un cancer du pancréas, le fabricant d'un nouveau médicament américain a accepté de demander son autorisation rapide en France. Cela pourrait aider de futurs malades.",
         "chart": null,
         "stakes": [
-          "Vitesse d'intervention des services d'urgence pour rétablir le courant",
-          "Capacité des compagnies aériennes à éponger les retards acumulés",
-          "Gestion des conséquences d'épisodes météorologiques extrêmes sur les réseaux de transport"
+          "Combien de temps prendra l'instruction de la demande d'accès précoce par les autorités de santé ?",
+          "Le traitement Rasonque sera-t-il rapidement disponible pour l'ensemble des patients concernés ?",
+          "Cette avancée encouragera-t-elle d'autres laboratoires à accélérer leurs démarches en France ?"
         ],
         "sources": [
           {
-            "name": "Le Monde",
-            "title": "Aux Etats-Unis, neige, vent et pluies torrentielles perturbent les transports et les fêtes de fin d’année",
-            "link": "https://www.lemonde.fr/international/article/2026/12/25/aux-etats-unis-neige-vent-et-pluies-torrentielles-perturbent-les-transports-et-les-fetes-de-fin-d-annee_6825270_3210.html",
-            "publishedAt": "2026-12-25T13:44:01.000Z",
+            "name": "Libération",
+            "title": "Cancer du pancréas : «Je suis la plus heureuse du monde», le combat victorieux de Valérie Paecht pour l’accès au Rasonque",
+            "link": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/",
+            "publishedAt": "2026-12-25T18:16:09.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": null,
+        "i18n": {
+          "en": {
+            "title": "Pancreatic cancer: early access request authorized for Rasonque",
+            "context": "Early access is a regulatory mechanism allowing patients to use innovative treatments not yet commercialized in France when there is no satisfactory theoretical alternative.",
+            "summary": "Having mobilized for several months to obtain access to the Rasonque medication intended to fight pancreatic cancer, patient Valérie Paecht has seen her fight succeed. The American laboratory manufacturing the treatment has agreed to file an official early access request with French authorities, a move welcomed by President Emmanuel Macron. This initiative should open access to this molecule for the concerned French patients.",
+            "plain": "IN CLEAR: Thanks to the fight of a patient affected by pancreatic cancer, the manufacturer of a new American drug has agreed to request its fast-track authorization in France. This could help future patients.",
+            "stakes": [
+              "How long will it take health authorities to process the early access request?",
+              "Will the Rasonque treatment be quickly available to all concerned patients?",
+              "Will this breakthrough encourage other laboratories to accelerate their procedures in France?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Cáncer de páncreas: autorizada la solicitud de acceso temprano para Rasonque",
+            "context": "El acceso temprano es un mecanismo regulatorio que permite a los pacientes utilizar tratamientos innovadores aún no comercializados en Francia cuando no existe una alternativa teórica satisfactoria.",
+            "summary": "Movilizada durante varios meses para obtener acceso al medicamento Rasonque destinado a combatir el cáncer de páncreas, la paciente Valérie Paecht vio triunfar su lucha. El laboratorio estadounidense fabricante del tratamiento aceptó presentar una solicitud oficial de acceso temprano ante las autoridades francesas, un paso saludado por el presidente Emmanuel Macron. Esta iniciativa debería permitir abrir el acceso a esta molécula para los enfermos franceses afectados.",
+            "plain": "EN CLARO: Gracias a la lucha de una paciente afectada por un cáncer de páncreas, el fabricante de un nuevo medicamento estadounidense aceptó solicitar su autorización rápida en Francia. Esto podría ayudar a futuros enfermos.",
+            "stakes": [
+              "¿Cuánto tiempo tardarán las autoridades sanitarias en tramitar la solicitud de acceso temprano?",
+              "¿Estará disponible rápidamente el tratamiento Rasonque para todos los pacientes afectados?",
+              "¿Fomentará este avance que otros laboratorios aceleren sus trámites en Francia?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s15f2af9f60",
+        "topic": "environnement",
+        "title": "Météo de Noël : températures nettement supérieures aux normales",
+        "context": "Les relevés de Météo-France permettent de mesurer les écarts de température par rapport aux moyennes historiques établies sur le territoire national.",
+        "summary": "Les célébrations de Noël 2026 sont caractérisées par une douceur météo très marquée sur l'ensemble du territoire français. Selon Météo-France, l'indicateur thermique national se situe environ 4 degrés au-dessus des normales de saison. Des températures atteignant jusqu'à 23°C ont notamment été relevées dans la région du Roussillon durant cette période festive.",
+        "plain": "EN CLAIR : Il fait particulièrement doux pour le réveillon de Noël en France, avec des températures dépassant de 4 degrés la moyenne habituelle. Le thermomètre a même grimpé jusqu'à 23°C dans le Roussillon.",
+        "chart": null,
+        "stakes": [
+          "Cette douceur remarquable s'inscrira-t-elle dans la durée pour la fin de l'hiver ?",
+          "Quel est l'impact de ces températures élevées sur la neige en haute montagne ?",
+          "Ces anomalies thermiques confirment-elles la tendance au réchauffement climatique rapide ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Jusqu'à 23°C dans le Roussillon : pour Noël, une météo avec des températures au-dessus de la normale",
+            "link": "https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-25T10:56:03.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/An7IQbB0zHp-NI-4bjf8ZOSRvGw/0x275:4198x2636/432x243/filters:format(jpg)/2026/12/25/6b2e21ee5ac4a955231069.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Christmas weather: temperatures significantly above normal",
+            "context": "Météo-France records make it possible to measure temperature deviations from historical averages established across the national territory.",
+            "summary": "The Christmas 2026 celebrations are characterized by very marked mild weather across the entire French territory. According to Météo-France, the national thermal indicator is about 4 degrees above seasonal normals. Temperatures reaching up to 23°C were notably recorded in the Roussillon region during this festive period.",
+            "plain": "IN CLEAR: It is particularly mild for Christmas Eve in France, with temperatures exceeding the usual average by 4 degrees. The thermometer even climbed up to 23°C in Roussillon.",
+            "stakes": [
+              "Will this remarkable mildness persist for the rest of the winter?",
+              "What is the impact of these high temperatures on snow in high mountains?",
+              "Do these thermal anomalies confirm the trend toward rapid global warming?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Tiempo de Navidad: temperaturas notablemente superiores a lo normal",
+            "context": "Los registros de Météo-France permiten medir las desviaciones de temperatura en comparación con las medias históricas establecidas en el territorio nacional.",
+            "summary": "Las celebraciones de Navidad de 2026 se caracterizan por una suavidad meteorológica muy marcada en todo el territorio francés. Según Météo-France, el indicador térmico nacional se sitúa unos 4 grados por encima de las normales estacionales. Se registraron temperaturas de hasta 23 °C en la región del Rosellón durante este periodo festivo.",
+            "plain": "EN CLARO: Hace un tiempo especialmente templado en Nochebuena en Francia, con temperaturas que superan en 4 grados la media habitual. El termómetro llegó a subir hasta los 23 °C en el Rosellón.",
+            "stakes": [
+              "¿Se prolongará esta notable suavidad durante el resto del invierno?",
+              "¿Cuál es el impacto de estas altas temperaturas en la nieve de la alta montaña?",
+              "¿Confirman estas anomalías térmicas la tendencia al calentamiento global rápido?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s92e683b968",
+        "topic": "international",
+        "title": "Escalade verbale et tensions militaires entre les États-Unis et Cuba",
+        "context": "Les relations entre Washington et La Havane connaissent un net durcissement caractérisé par le renforcement des sanctions économiques et des déclarations hostiles.",
+        "summary": "Le président américain Donald Trump a multiplié les mises en garde envers les dirigeants cubains, évoquant ouvertement la possibilité d'une action militaire dans les prochaines semaines. En réaction à cette rhétorique, les autorités de l'île ont intensifié les préparatifs de défense civile et les exercices d'alerte pour la population. De son côté, la diplomatie chinoise a officiellement demandé aux États-Unis de cesser toute menace d'emploi de la force contre Cuba.",
+        "plain": "EN CLAIR : Le président américain Donald Trump menace Cuba d'une intervention militaire dans les semaines à venir. L'île se prépare à d'éventuelles attaques tandis que d'autres pays comme la Chine demandent aux États-Unis de baisser la tension.",
+        "chart": null,
+        "stakes": [
+          "Les États-Unis concrétiseront-ils leurs menaces d'action militaire contre Cuba ?",
+          "Comment le gouvernement cubain réagira-t-il face au renforcement de la pression américaine ?",
+          "Quelle position adopteront les alliés internationaux de Cuba comme la Chine ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Express",
+            "title": "Sirènes d'alerte et lance-roquettes : comment Cuba se prépare à une intervention militaire américaine",
+            "link": "https://www.lexpress.fr/monde/amerique/sirenes-dalerte-et-lance-roquettes-comment-cuba-se-prepare-a-une-intervention-militaire-americaine-JNA2I2K5BNHM5GZN4YN6OLXNOY/",
+            "publishedAt": "2026-12-25T12:08:24.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "BBC News",
-            "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-            "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-25T16:19:14.000Z",
+            "title": "Why are tensions high between the US and Cuba right now?",
+            "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-25T14:55:53.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
-            "name": "The Guardian",
-            "title": "Potent US Christmas storm knocks out power and disrupts travel",
-            "link": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
-            "publishedAt": "2026-12-25T15:00:48.000Z",
+            "name": "The Wall Street Journal",
+            "title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
+            "link": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews",
+            "publishedAt": "2026-12-25T01:00:00.000Z",
             "lang": "en",
-            "country": "GB"
+            "country": "US"
           },
           {
-            "name": "Deutsche Welle",
-            "title": "Storms spark US holiday travel chaos",
-            "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
-            "publishedAt": "2026-12-24T21:31:00.000Z",
+            "name": "Fox News",
+            "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+            "link": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+            "publishedAt": "2026-12-24T23:59:05.000Z",
             "lang": "en",
-            "country": "DE"
-          },
-          {
-            "name": "El País",
-            "title": "La tormenta que golpea el noreste de EE UU deja a miles sin electricidad y obliga a cancelar más de 300 vuelos en Navidad",
-            "link": "https://elpais.com/us/2026-12-25/la-tormenta-que-golpea-el-noreste-de-ee-uu-deja-a-miles-sin-electricidad-y-obliga-a-cancelar-mas-de-250-vuelos-en-navidad.html",
-            "publishedAt": "2026-12-25T14:03:53.000Z",
-            "lang": "es",
-            "country": "ES"
+            "country": "US"
           },
           {
             "name": "ANSA",
-            "title": "Neve, vento e piogge torrenziali: il maltempo si abbatte sugli Usa a Natale",
-            "link": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/25/neve-vento-e-piogge-torrenziali-il-maltempo-si-abbatte-sugli-usa-a-natale_8a5428f0-c98d-47ec-8d66-a3671da35c19.html",
-            "publishedAt": "2026-12-25T15:16:53.000Z",
+            "title": "Pechino agli Usa: 'Cessino le minacce di ricorso alla forza contro Cuba'",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_d446ca55-bd2a-48a6-87df-1375163d8fa2.html",
+            "publishedAt": "2026-12-25T19:04:18.000Z",
             "lang": "it",
             "country": "IT"
+          },
+          {
+            "name": "RFI",
+            "title": "Cuba: les panneaux solaires chinois au cœur des tensions avec Washington",
+            "link": "https://www.rfi.fr/fr/am%C3%A9riques/20261225-cuba-les-panneaux-solaires-chinois-au-c%C5%93ur-des-tensions-avec-washington",
+            "publishedAt": "2026-12-25T16:48:44.000Z",
+            "lang": "fr",
+            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://img.lemde.fr/2026/12/24/407/0/5620/2810/644/322/60/0/1fa4c7b_ftp-1-07igiak6l2fz-afp-e3db3qy.jpg",
-          "credit": "Le Monde",
-          "link": "https://www.lemonde.fr/international/article/2026/12/25/aux-etats-unis-neige-vent-et-pluies-torrentielles-perturbent-les-transports-et-les-fetes-de-fin-d-annee_6825270_3210.html"
+          "url": "https://www.lexpress.fr/resizer/v2/C3FF4QXVWNGY7NO6U6CXPABGQM.jpg?auth=39e9c406a538f3a7ba37579a0dfd61410fcc2d49bae4f993045aac932cd27bb0&smart=true&width=5625&height=3804",
+          "credit": "L'Express",
+          "link": "https://www.lexpress.fr/monde/amerique/sirenes-dalerte-et-lance-roquettes-comment-cuba-se-prepare-a-une-intervention-militaire-americaine-JNA2I2K5BNHM5GZN4YN6OLXNOY/"
         },
         "i18n": {
           "en": {
-            "title": "Violent winter storm causing major transportation delays in the United States",
-            "context": "The year-end period generates very heavy traffic on North American road and air networks every year due to holiday departures.",
-            "summary": "A major weather disturbance is hitting the northeastern and central United States, combining torrential rains, snowfall, and high winds. In the New England region, more than 200,000 homes and businesses were left without electricity. These bad weather conditions heavily affected the aviation sector, leading to the cancellation of hundreds of flights and delays of more than 1,500 scheduled connections during Christmas week.",
-            "plain": "IN SHORT: Severe winter storms are hitting the United States in the middle of the holiday season. Hundreds of thousands of households are without electricity, and thousands of passengers are stranded at airports.",
+            "title": "Verbal escalation and military tensions between the United States and Cuba",
+            "context": "Relations between Washington and Havana are experiencing a sharp hardening characterized by the reinforcement of economic sanctions and hostile statements.",
+            "summary": "US President Donald Trump has stepped up warnings toward the Cuban leadership, openly mentioning the possibility of military action in the coming weeks. In response to this rhetoric, the island's authorities have intensified civil defense preparations and alert drills for the population. Meanwhile, Chinese diplomacy has officially asked the United States to cease any threat of using force against Cuba.",
+            "plain": "IN CLEAR: US President Donald Trump is threatening Cuba with a military intervention in the coming weeks. The island is preparing for potential attacks while other countries like China ask the United States to lower the tension.",
             "stakes": [
-              "Speed of emergency services intervention to restore power",
-              "Airlines' capacity to absorb accumulated delays",
-              "Management of the consequences of extreme weather episodes on transportation networks"
+              "Will the United States materialize their threats of military action against Cuba?",
+              "How will the Cuban government react to the reinforcement of American pressure?",
+              "What position will Cuba's international allies like China adopt?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Violenta tormenta invernal que provoca importantes retrasos en el transporte en Estados Unidos",
-            "context": "El período de fin de año genera cada año un tráfico muy denso en las redes viales y aéreas norteamericanas con motivo de las salidas de vacaciones.",
-            "summary": "Una perturbación meteorológica de gran envergadura azota el noreste y el centro de Estados Unidos, combinando lluvias torrenciales, nevadas y vientos fuertes. En la región de Nueva Inglaterra, más de 200 000 viviendas y comercios se quedaron sin electricidad. Estas inclemencias afectaron fuertemente al sector aéreo, provocando la cancelación de cientos de vuelos y el retraso de más de 1 500 conexiones programadas durante la semana de Navidad.",
-            "plain": "EN CLARO: Violentas inclemencias invernales afectan a Estados Unidos en pleno período de fiestas. Cientos de miles de hogares se han quedado sin electricidad y miles de pasajeros están bloqueados en los aeropuertos.",
+            "title": "Escalada verbal y tensiones militares entre Estados Unidos y Cuba",
+            "context": "Las relaciones entre Washington y La Habana experimentan un claro endurecimiento caracterizado por el refuerzo de las sanciones económicas y las declaraciones hostiles.",
+            "summary": "El presidente estadounidense, Donald Trump, ha multiplicado las advertencias hacia los dirigentes cubanos, mencionando abiertamente la posibilidad de una acción militar en las próximas semanas. En reacción a esta retórica, las autoridades de la isla han intensificado los preparativos de defensa civil y los ejercicios de alerta para la población. Por su parte, la diplomacia china ha pedido oficialmente a Estados Unidos que cese cualquier amenaza de uso de la fuerza contra Cuba.",
+            "plain": "EN CLARO: El presidente estadounidense Donald Trump amenaza a Cuba con una intervención militar en las próximas semanas. La isla se prepara para posibles ataques mientras otros países como China piden a Estados Unidos que baje la tensión.",
             "stakes": [
-              "Velocidad de intervención de los servicios de emergencia para restablecer el suministro eléctrico",
-              "Capacidad de las aerolíneas para absorber los retrasos acumulados",
-              "Gestión de las consecuencias de los episodios meteorológicos extremos en las redes de transporte"
+              "¿Concretarán Estados Unidos sus amenazas de acción militar contra Cuba?",
+              "¿Cómo reaccionará el gobierno cubano ante el refuerzo de la presión estadounidense?",
+              "¿Qué postura adoptarán los aliados internacionales de Cuba como China?"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "sd6bb0eba68",
-        "topic": "international",
-        "title": "Affrontements armés signalés le long de la frontière entre le Soudan et l'Éthiopie",
-        "context": "Le Soudan subit une guerre civile majeure opposant l'armée régulière du pays aux combattants paramilitaires des Forces de soutien rapide.",
-        "summary": "Des combats survenus à la frontière entre le Soudan et l'Éthiopie ont causé la mort d'au moins trois personnes. Les autorités militaires soudanaises accusent les troupes paramilitaires des FSR d'avoir mené des incursions depuis le territoire éthiopien pour tenter d'ouvrir un nouveau front. Cette dégradation intervient alors que le gouvernement éthiopien avait affirmé avoir demandé aux combattants de se tenir à distance de la zone frontalière pour limiter les risques de propagation du conflit.",
-        "plain": "EN CLAIR : Des tirs et des combats ont eu lieu à la frontière entre le Soudan et l'Éthiopie. L'armée soudanaise affirme que ses adversaires paramilitaires ont utilisé le pays voisin comme base de départ.",
+        "id": "sfe22329a90",
+        "topic": "sciences_tech",
+        "title": "Le roi Charles III met en garde contre les dérives de l'IA",
+        "context": "Chaque année lors du réveillon de Noël, le souverain britannique s'adresse aux citoyens du Royaume-Uni et du Commonwealth dans une allocution télévisée.",
+        "summary": "Dans son discours traditionnel de Noël enregistré à Highgrove House, le roi Charles III a consacré une partie de son propos à l'émergence de l'intelligence artificielle. Tout en concédant les opportunités offertes par le progrès technique, le monarque a affirmé que les avancées technologiques ne devaient pas supplanter l'humanité et l'esprit humain. Il a invité la société à conserver un cadre garantissant la primauté des valeurs humaines face aux machines.",
+        "plain": "EN CLAIR : Lors de ses vœux de Noël, le roi Charles III d'Angleterre s'est inquiété des dangers de l'intelligence artificielle. Il a rappelé que la technologie ne devait jamais remplacer les qualités humaines.",
         "chart": null,
         "stakes": [
-          "Risque d'extension régionale du conflit civil soudanais aux territoires voisins",
-          "Tensions diplomatiques directes entre Khartoum et Addis-Abeba",
-          "Déplacement de populations et insécurité accrue dans les zones de frontière"
+          "Cette prise de parole royale influencera-t-elle le débat britannique sur la régulation de l'IA ?",
+          "Comment concilier innovation technologique et protection des valeurs humaines ?",
+          "Les gouvernements adopteront-ils des cadres éthiques plus stricts pour l'intelligence artificielle ?"
         ],
         "sources": [
           {
-            "name": "The Hindu",
-            "title": "Sudan's military says RSF crossed border from Ethiopia, fighting continues",
-            "link": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece",
-            "publishedAt": "2026-12-25T13:10:08.000Z",
+            "name": "The Guardian",
+            "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
+            "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+            "publishedAt": "2026-12-25T15:10:36.000Z",
             "lang": "en",
-            "country": "IN"
+            "country": "GB"
           },
           {
-            "name": "France 24",
-            "title": "Trois morts dans des affrontements à la frontière entre le Soudan et Addis Abeba",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-trois-morts-dans-des-affrontements-%C3%A0-la-fronti%C3%A8re-entre-le-soudan-et-addis-abeba",
-            "publishedAt": "2026-12-25T15:36:48.000Z",
+            "name": "The New York Times",
+            "title": "King Charles Warns of A.I. Dangers in Christmas Address",
+            "link": "https://www.nytimes.com/2026/12/25/world/europe/king-charles-christmas-message.html",
+            "publishedAt": "2026-12-25T19:26:08.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "King Charles warns technology must not overtake ‘light of humanity within us’",
+            "link": "https://www.washingtonpost.com/world/2026/12/25/king-charles-delivers-monarchy-annual-christmas-message/",
+            "publishedAt": "2026-12-25T17:06:53.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+            "link": "https://www.scmp.com/news/world/europe/article/3379370/king-charles-warns-ai-must-not-eclipse-humanity-christmas-message",
+            "publishedAt": "2026-12-25T16:56:47.000Z",
+            "lang": "en",
+            "country": "HK"
+          }
+        ],
+        "image": {
+          "url": "https://i.guim.co.uk/img/media/ad40eba8098c56bf2ac875480e9d25d1185988a8/508_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=18f9a748d04d3842642e8b34f16c8004",
+          "credit": "The Guardian",
+          "link": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
+        },
+        "i18n": {
+          "en": {
+            "title": "King Charles III warns against the drifts of AI",
+            "context": "Every year on Christmas Eve, the British monarch addresses the citizens of the United Kingdom and the Commonwealth in a televised speech.",
+            "summary": "In his traditional Christmas speech recorded at Highgrove House, King Charles III dedicated part of his remarks to the emergence of artificial intelligence. While conceding the opportunities offered by technical progress, the monarch stated that technological advances must not supplant humanity and the human spirit. He invited society to maintain a framework guaranteeing the primacy of human values in the face of machines.",
+            "plain": "IN CLEAR: During his Christmas message, King Charles III of England expressed concern over the dangers of artificial intelligence. He reminded that technology should never replace human qualities.",
+            "stakes": [
+              "Will this royal speech influence the British debate on the regulation of AI?",
+              "How to reconcile technological innovation and the protection of human values?",
+              "Will governments adopt stricter ethical frameworks for artificial intelligence?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "El rey Carlos III advierte contra los desvíos de la IA",
+            "context": "Cada año durante la Nochebuena, el soberano británico se dirige a los ciudadanos del Reino Unido y de la Commonwealth en un discurso televisado.",
+            "summary": "En su tradicional discurso de Navidad grabado en Highgrove House, el rey Carlos III dedicó parte de sus palabras a la aparición de la inteligencia artificial. A la vez que reconoció las oportunidades que ofrece el progreso técnico, el monarca afirmó que los avances tecnológicos no deben suplantar a la humanidad ni al espíritu humano. Invitó a la sociedad a conservar un marco que garantice la primacía de los valores humanos frente a las máquinas.",
+            "plain": "EN CLARO: Durante su mensaje de Navidad, el rey Carlos III de Inglaterra se mostró preocupado por los peligros de la inteligencia artificial. Recordó que la tecnología nunca debe sustituir a las cualidades humanas.",
+            "stakes": [
+              "¿influirá esta intervención real en el debate británico sobre la regulación de la IA?",
+              "¿Cómo conciliar la innovación tecnológica y la protección de los valores humanos?",
+              "¿Adoptarán los gobiernos marcos éticos más estrictos para la inteligencia artificial?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "seeb9319b75",
+        "topic": "sport",
+        "title": "NBA : Victor Wembanyama et les Spurs s'imposent à New York",
+        "context": "Les Christmas Games de la NBA (la ligue américaine de basket-ball) constituent une journée de matchs traditionnellement très suivie durant les fêtes de fin d'année.",
+        "summary": "Lors des rencontres disputées le 25 décembre au Madison Square Garden de New York, les San Antonio Spurs se sont imposés face aux New York Knicks sur le score de 93 à 91. Bien qu'il se soit tordu la cheville au cours de la partie, le joueur français Victor Wembanyama a contribué à la victoire de sa franchise texane. Cette victoire constitue une revanche sportive pour l'équipe des Spurs lors de ce rendez-vous de Noël.",
+        "plain": "EN CLAIR : Le joueur de basket français Victor Wembanyama a gagné son match de Noël avec son équipe de San Antonio contre New York. Malgré une petite blessure à la cheville, il a pu jouer et l'emporter 93 à 91.",
+        "chart": null,
+        "stakes": [
+          "La blessure à la cheville de Victor Wembanyama aura-t-elle des conséquences pour les prochains matchs ?",
+          "Les San Antonio Spurs parviendront-ils à maintenir ce niveau de performance dans le championnat ?",
+          "Quelle sera la progression du joueur français pour sa deuxième saison en NBA ?"
+        ],
+        "sources": [
+          {
+            "name": "Ouest-France",
+            "title": "NBA. Malgré une cheville tordue inquiétante, Victor Wembanyama et les Spurs s’offrent une revanche face aux New York Knicks pour Noël",
+            "link": "https://www.ouest-france.fr/sport/basket/victor-wembanyama/nba-malgre-une-cheville-tordue-inquietante-victor-wembanyama-et-les-spurs-soffrent-une-revanche-pour-noel-face-aux-new-york-knicks-7ec79eac-0093-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-25T20:13:06.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "Le Monde (International)",
-            "title": "Au Soudan, l’armée accuse les paramilitaires d’avoir lancé une attaque de l’Ethiopie voisine, les affrontements ont fait trois morts",
-            "link": "https://www.lemonde.fr/international/article/2026/12/25/au-soudan-l-armee-accuse-les-paramilitaires-d-avoir-lance-leur-attaque-de-l-ethiopie-les-affrontements-ont-fait-trois-morts_6825284_3210.html",
-            "publishedAt": "2026-12-25T15:54:19.000Z",
+            "name": "France 24",
+            "title": "Victor Wembanyama de retour à New York pour les Christmas Games",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-victor-wembanyama-de-retour-%C3%A0-new-york-pour-les-christmas-games",
+            "publishedAt": "2026-12-25T17:07:26.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://th-i.thgim.com/public/incoming/kyodqr/article71856504.ece/alternates/LANDSCAPE_1200/AFP_E2ZE364.jpg",
-          "credit": "The Hindu",
-          "link": "https://www.thehindu.com/news/international/sudans-military-says-rsf-crossed-border-from-ethiopia-fighting-continues/article71856410.ece"
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMTcxYTRkZjE3ODA4NTljNDcxMmMzZDNkZGE5YzdhMjA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=af53b1844555f4f36eb570ed24a2fc7eb8430a0b35b7d7b8b55dc1f50d81125b",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/sport/basket/victor-wembanyama/nba-malgre-une-cheville-tordue-inquietante-victor-wembanyama-et-les-spurs-soffrent-une-revanche-pour-noel-face-aux-new-york-knicks-7ec79eac-0093-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         "i18n": {
           "en": {
-            "title": "Armed clashes reported along the Sudan-Ethiopia border",
-            "context": "Sudan is undergoing a major civil war pitting the country's regular army against the paramilitary fighters of the Rapid Support Forces.",
-            "summary": "Fighting that occurred at the border between Sudan and Ethiopia caused the deaths of at least three people. Sudanese military authorities accuse the paramilitary RSF troops of having launched incursions from Ethiopian territory in an attempt to open a new front. This deterioration comes even though the Ethiopian government had stated it had asked the fighters to stay away from the border area to limit the risks of the conflict spreading.",
-            "plain": "EN CLARIO: Shootings and fighting took place at the border between Sudan and Ethiopia. The Sudanese army claims that its paramilitary adversaries used the neighboring country as a base of operations.",
+            "title": "NBA: Victor Wembanyama and the Spurs Win in New York",
+            "context": "The NBA (the American basketball league) Christmas Games are traditionally a widely watched day of matchups during the holiday season.",
+            "summary": "In games played on December 25 at Madison Square Garden in New York, the San Antonio Spurs defeated the New York Knicks with a score of 93 to 91. Despite twisting his ankle during the game, French player Victor Wembanyama contributed to the victory of his Texas franchise. This win marks a sporting redemption for the Spurs team during this Christmas fixture.",
+            "plain": "IN BRIEF: French basketball player Victor Wembanyama won his Christmas game with his San Antonio team against New York. Despite a minor ankle injury, he was able to play and secure a 93-91 victory.",
             "stakes": [
-              "Risk of regional extension of the Sudanese civil conflict to neighboring territories",
-              "Direct diplomatic tensions between Khartoum and Addis Ababa",
-              "Population displacement and increased insecurity in border areas"
+              "Will Victor Wembanyama's ankle injury have consequences for upcoming games?",
+              "Will the San Antonio Spurs be able to maintain this level of performance in the league?",
+              "What will the French player's progression look like in his second NBA season?"
             ],
             "chart": null
           },
           "es": {
-            "title": "Enfrentamientos armados reportados a lo largo de la frontera entre Sudán y Etiopía",
-            "context": "Sudán sufre una guerra civil mayor que enfrenta al ejército regular del país con los combatientes paramilitares de las Fuerzas de Apoyo Rápido.",
-            "summary": "Los combates ocurridos en la frontera entre Sudán y Etiopía causaron la muerte de al menos tres personas. Las autoridades militares sudanesas acusan a las tropas paramilitares de las FAR de haber llevado a cabo incursiones desde el territorio etíope en un intento de abrir un nuevo frente. Este deterioro se produce a pesar de que el gobierno etíope había afirmado haber pedido a los combatientes que se mantuvieran alejados de la zona fronteriza para limitar los riesgos de propagación del conflicto.",
-            "plain": "EN CLARO: Se han producido disparos y combates en la frontera entre Sudán y Etiopía. El ejército sudanés afirma que sus adversarios paramilitares utilizaron el país vecino como base de operaciones.",
+            "title": "NBA: Victor Wembanyama y los Spurs se imponen en Nueva York",
+            "context": "Los Christmas Games de la NBA (la liga estadounidense de baloncesto) constituyen una jornada de partidos tradicionalmente muy seguida durante las fiestas de fin de año.",
+            "summary": "En los encuentros disputados el 25 de diciembre en el Madison Square Garden de Nueva York, los San Antonio Spurs se impusieron a los New York Knicks por 93 a 91. A pesar de torcerse el tobillo durante el partido, el jugador francés Victor Wembanyama contribuyó a la victoria de su franquicia texana. Esta victoria supone una revancha deportiva para el equipo de los Spurs en esta cita navideña.",
+            "plain": "EN POCAS PALABRAS: El jugador francés de baloncesto Victor Wembanyama ganó su partido de Navidad con su equipo de San Antonio frente a Nueva York. A pesar de una leve lesión de tobillo, pudo jugar y lograr la victoria por 93 a 91.",
             "stakes": [
-              "Riesgo de extensión regional del conflicto civil sudanés a los territorios vecinos",
-              "Tensiones diplomáticas directas entre Jartum y Adís Abeba",
-              "Desplazamiento de poblaciones y mayor inseguridad en las zonas fronterizas"
+              "¿Tendrá consecuencias la lesión de tobillo de Victor Wembanyama para los próximos partidos?",
+              "¿Lograrán los San Antonio Spurs mantener este nivel de rendimiento en el campeonato?",
+              "¿Cuál será la progresión del jugador francés en su segunda temporada en la NBA?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s6df24465c9",
+        "topic": "sport",
+        "title": "Athlétisme : décès du sprinteur sud-africain Clarence Munyai à 28 ans",
+        "context": "Clarence Munyai figurait parmi les spécialistes mondiaux de la course à pied et détenait le record national d'Afrique du Sud sur la distance du 200 mètres depuis 2018.",
+        "summary": "Le sprinteur sud-africain Clarence Munyai est décédé le vendredi 25 décembre à l'âge de 28 ans à Johannesburg. La Fédération sud-africaine d'athlétisme et ses proches ont confirmé la disparition de l'athlète sans en préciser formellement les causes initiales. Les forces de police locales ont ouvert une enquête à la suite d'une agression à l'arme blanche subie par le sportif.",
+        "plain": "EN CLAIR : Le champion de course sud-africain Clarence Munyai est décédé soudainement à l'âge de 28 ans. Les autorités de son pays enquêtent sur les circonstances de sa mort.",
+        "chart": null,
+        "stakes": [
+          "Que révélera l'enquête policière sur les circonstances exactes du décès ?",
+          "Quel hommage le monde de l'athlétisme rendra-t-il au détenteur du record national ?",
+          "Quel sera l'impact de cette disparition sur l'équipe d'athlétisme sud-africaine ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Athlétisme : mort à 28 ans du sprinteur sud-africain Clarence Munyai",
+            "link": "https://www.liberation.fr/sports/athletisme-mort-a-28-ans-du-sprinteur-sud-africain-clarence-munyai-20261225_AN3J6ASRMBCVJBPIJKMGTJPKUM/",
+            "publishedAt": "2026-12-25T18:49:51.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+            "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-25T19:26:38.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "ABC News (Australie)",
+            "title": "Clarence Munyai, South African champ and Enhanced Games runner, dies aged 28",
+            "link": "https://www.abc.net.au/news/2026-12-26/clarence-munyai-sprinter-dies-aged-28/107537544",
+            "publishedAt": "2026-12-25T19:59:46.000Z",
+            "lang": "en",
+            "country": "AU"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Athletics: South African Sprinter Clarence Munyai Dies at 28",
+            "context": "Clarence Munyai was among the world's leading running specialists and had held South Africa's national record in the 200 meters since 2018.",
+            "summary": "South African sprinter Clarence Munyai died on Friday, December 25, at the age of 28 in Johannesburg. Athletics South Africa and his family confirmed the athlete's death without formally specifying the initial causes. Local police forces have opened an investigation following a knife attack suffered by the athlete.",
+            "plain": "IN BRIEF: South African running champion Clarence Munyai has died suddenly at the age of 28. Authorities in his country are investigating the circumstances of his death.",
+            "stakes": [
+              "What will the police investigation reveal regarding the exact circumstances of the death?",
+              "What tribute will the athletics world pay to the national record holder?",
+              "What will be the impact of this loss on the South African athletics team?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Atletismo: fallece el velocista sudafricano Clarence Munyai a los 28 años",
+            "context": "Clarence Munyai figuraba entre los especialistas mundiales de velocidad y ostentaba el récord nacional de Sudáfrica en los 200 metros desde 2018.",
+            "summary": "El velocista sudafricano Clarence Munyai falleció el viernes 25 de diciembre a los 28 años en Johannesburgo. La Federación Sudafricana de Atletismo y sus allegados confirmaron el fallecimiento del atleta sin precisar formalmente las causas iniciales. La policía local ha abierto una investigación tras una agresión con arma blanca sufrida por el deportista.",
+            "plain": "EN POCAS PALABRAS: El campeón de atletismo sudafricano Clarence Munyai falleció repentinamente a los 28 años. Las autoridades de su país investigan las circunstancias de su muerte.",
+            "stakes": [
+              "¿Qué revelará la investigación policial sobre las circunstancias exactas del fallecimiento?",
+              "¿Qué homenaje rendirá el mundo del atletismo al plusmarquista nacional?",
+              "¿Cuál será el impacto de esta pérdida en el equipo sudafricano de atletismo?"
+            ],
+            "chart": null
+          }
+        }
+      }
+    ],
+    "monde": [
+      {
+        "id": "s90aff02431",
+        "topic": "economie",
+        "title": "Washington renforce le contrôle des exportations de puces vers la Chine",
+        "context": "Les États-Unis et la Chine s'opposent dans une compétition technologique et commerciale stratégique. Le contrôle des composants électroniques de pointe est devenu un enjeu majeur pour le développement de l'intelligence artificielle.",
+        "summary": "Le président américain Donald Trump a confirmé l'imminence de la signature d'une loi restreignant l'accès de la Chine aux puces informatiques avancées de conception américaine. Cette décision s'accompagne d'un pouvoir d'appréciation présidentiel pour autoriser certaines ventes au cas par cas. De son côté, Pékin dénonce ces mesures protectionnistes et met en garde contre le risque d'une guerre commerciale de grande ampleur. Les entreprises américaines de données liées à l'IA commencent également à quitter le marché chinois sous la pression politique.",
+        "plain": "EN CLAIR : Les États-Unis s'apprêtent à durcir les règles d'exportation des puces informatiques vers la Chine. Pékin avertit que cette décision pourrait déclencher une guerre commerciale perturbant l'économie mondiale.",
+        "chart": null,
+        "stakes": [
+          "Sécurité des approvisionnements mondiaux en technologies de pointe",
+          "Impact sur le secteur des semi-conducteurs et de l'intelligence artificielle",
+          "Évolution des tensions commerciales entre Washington et Pékin"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "China warns of global economic chaos over US chip law",
+            "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-25T14:01:20.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "NPR",
+            "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+            "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+            "publishedAt": "2026-12-25T10:56:42.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "Trump Will Reluctantly Sign Chip-Export Bill",
+            "link": "https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews",
+            "publishedAt": "2026-12-24T22:26:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Japan Times",
+            "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+            "link": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+            "publishedAt": "2026-12-25T06:26:00.000Z",
+            "lang": "en",
+            "country": "JP"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "US-China AI rivalry spreads to training data as American suppliers exit market",
+            "link": "https://www.scmp.com/tech/tech-war/article/3379320/us-china-ai-rivalry-spreads-training-data-american-suppliers-exit-market",
+            "publishedAt": "2026-12-25T12:30:08.000Z",
+            "lang": "en",
+            "country": "HK"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Washington Tightens Export Controls on Chips to China",
+            "context": "The United States and China are engaged in a strategic technological and trade rivalry. The control of cutting-edge electronic components has become a major issue for the development of artificial intelligence.",
+            "summary": "US President Donald Trump confirmed the imminent signing of a bill restricting China's access to advanced American-designed computer chips. This decision is accompanied by presidential discretion to grant approval for certain sales on a case-by-case basis. For its part, Beijing condemns these protectionist measures and warns of the risk of a full-scale trade war. US AI-related data companies are also beginning to leave the Chinese market under political pressure.",
+            "plain": "IN BRIEF: The United States is preparing to tighten export regulations for computer chips to China. Beijing warns that this decision could trigger a trade war disrupting the global economy.",
+            "stakes": [
+              "Security of global supplies for advanced technologies",
+              "Impact on the semiconductor and artificial intelligence sectors",
+              "Evolution of trade tensions between Washington and Beijing"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Washington refuerza el control de las exportaciones de chips a China",
+            "context": "Estados Unidos y China compiten en una pugna tecnológica y comercial estratégica. El control de los componentes electrónicos de vanguardia se ha convertido en un asunto crucial para el desarrollo de la inteligencia artificial.",
+            "summary": "El presidente estadounidense Donald Trump confirmó la inminente firma de una ley que restringe el acceso de China a los chips informáticos avanzados de diseño estadounidense. Esta decisión va acompañada de una facultad discrecional presidencial para autorizar ciertas ventas caso por caso. Por su parte, Pekín denuncia estas medidas proteccionistas y advierte del riesgo de una guerra comercial a gran escala. Las empresas estadounidenses de datos vinculadas a la IA también están comenzando a abandonar el mercado chino debido a la presión política.",
+            "plain": "EN POCAS PALABRAS: Estados Unidos se dispone a endurecer las normas de exportación de chips informáticos a China. Pekín advierte que esta decisión podría desencadenar una guerra comercial que perturbe la economía mundial.",
+            "stakes": [
+              "Seguridad de los suministros mundiales de tecnologías de vanguardia",
+              "Impacto en el sector de los semiconductores y la inteligencia artificial",
+              "Evolución de las tensiones comerciales entre Washington y Pekín"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sc57d8c2d0f",
+        "topic": "environnement",
+        "title": "Des inondations majeures provoquent plus de cent morts à Kinshasa",
+        "context": "La capitale de la République démocratique du Congo est régulièrement confrontée à des problèmes d'infrastructures et de gestion du réseau d'évacuation des eaux de pluie lors des saisons humides.",
+        "summary": "De violentes pluies ont entraîné des glissements de terrain et des inondations massives dans la ville de Kinshasa. Selon les chiffres communiqués par les autorités provinciales, au moins 115 personnes ont perdu la vie après le débordement de cours d'eau obstrués et l'effondrement de bâtiments. Les dégâts matériels sont importants, avec des axes routiers emportés et de nombreuses habitations englouties par la boue. Les secours tentent de venir en aide aux résidents des quartiers sinistrés.",
+        "plain": "EN CLAIR : La capitale de la RDC a été frappée par des pluies torrentielles et des glissements de terrain. Le drame a fait au moins 115 victimes et causé de très lourds dégâts matériels.",
+        "chart": null,
+        "stakes": [
+          "Modernisation des réseaux d'assainissement urbain à Kinshasa",
+          "Prise en charge d'urgence des populations sinistrées",
+          "Prévention des risques face à la récurrence des intempéries"
+        ],
+        "sources": [
+          {
+            "name": "Tagesschau",
+            "title": "Verheerende Überschwemmungen und Erdrutsche in der DR Kongo",
+            "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706882.html",
+            "publishedAt": "2026-12-25T19:21:12.000Z",
+            "lang": "de",
+            "country": "DE"
+          },
+          {
+            "name": "The Hindu",
+            "title": "DR Congo’s capital Kinshasa floods leave at least 115 dead",
+            "link": "https://www.thehindu.com/news/international/dr-congos-capital-kinshasa-floods-leave-at-least-115-dead/article71857440.ece",
+            "publishedAt": "2026-12-25T20:23:39.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Kinshasa floods leave at least 115 dead",
+            "link": "https://www.straitstimes.com/world/kinshasa-floods-leave-at-least-115-dead",
+            "publishedAt": "2026-12-25T18:02:51.000Z",
+            "lang": "en",
+            "country": "SG"
+          }
+        ],
+        "image": {
+          "url": "https://images.tagesschau.de/image/b74517f5-f5a6-4f9d-8bbc-d00556e41e54/AAABoq6mX4o/AAABnSSvrFg/16x9-big/sendungsbild-1847872.jpg?width=1920",
+          "credit": "Tagesschau",
+          "link": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706882.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Major Floods Cause Over One Hundred Deaths in Kinshasa",
+            "context": "The capital of the Democratic Republic of the Congo regularly faces infrastructure and stormwater drainage management issues during the rainy seasons.",
+            "summary": "Heavy rains caused massive landslides and flooding in the city of Kinshasa. According to figures released by provincial authorities, at least 115 people lost their lives after blocked rivers overflowed and buildings collapsed. Material damage is extensive, with roads washed away and numerous homes engulfed by mud. Emergency services are attempting to assist residents in the affected neighborhoods.",
+            "plain": "IN BRIEF: The capital of the DRC was struck by torrential rains and landslides. The tragedy claimed at least 115 lives and caused very heavy material damage.",
+            "stakes": [
+              "Modernization of urban sanitation networks in Kinshasa",
+              "Emergency care and support for affected populations",
+              "Disaster prevention in the face of recurring severe weather"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Graves inundaciones causan más de cien muertos en Kinshasa",
+            "context": "La capital de la República Democrática del Congo afronta periódicamente problemas de infraestructura y de gestión de la red de drenaje pluvial durante las temporadas de lluvias.",
+            "summary": "Fuertes lluvias provocaron corrimientos de tierra e inundaciones masivas en la ciudad de Kinshasa. Según los datos facilitados por las autoridades provinciales, al menos 115 personas perdieron la vida tras el desbordamiento de cauces obstruidos y el derrumbe de edificios. Los daños materiales son graves, con carreteras arrasadas y numerosas viviendas sepultadas por el lodo. Los equipos de rescate intentan prestar ayuda a los residentes de los barrios afectados.",
+            "plain": "EN POCAS PALABRAS: La capital de la RDC se vio azotada por lluvias torrenciales y corrimientos de tierra. La tragedia ha dejado al menos 115 víctimas y provocado cuantiosos daños materiales.",
+            "stakes": [
+              "Modernización de las redes de saneamiento urbano en Kinshasa",
+              "Atención de emergencia a las poblaciones damnificadas",
+              "Prevención de riesgos ante la recurrencia de temporales"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sd577fd875f",
+        "topic": "justice",
+        "title": "Les autorités pakistanaises ordonnent la fermeture du bureau d'Al Jazeera",
+        "context": "Le gouvernement du Pakistan a durci ces derniers mois le contrôle exercé sur les médias internationaux et locaux opérant dans le pays.",
+        "summary": "Les autorités pakistanaises ont ordonné l'arrêt des activités du bureau de la chaîne d'information Al Jazeera situé à Islamabad. Cette décision fait suite à des désaccords majeurs sur la couverture médiatique d'une récente attaque armée dans le pays. La direction du média a fermement condamné cette mesure de fermeture forcée. Le ministère pakistanais de l'Information avait préalablement exigé des rectifications et des excuses formelles concernant les reportages diffusés.",
+        "plain": "EN CLAIR : Le Pakistan a fermé les locaux de la chaîne de télévision Al Jazeera à Islamabad en lui reprochant sa façon de traiter une attaque. Le média conteste rigoureusement cette sanction.",
+        "chart": null,
+        "stakes": [
+          "Respect de la liberté de la presse et d'information au Pakistan",
+          "Relations entre les autorités pakistanaises et les médias étrangers",
+          "Accès à des sources d'information indépendantes dans la région"
+        ],
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "title": "Pakistan shuts Al Jazeera bureau in Islamabad",
+            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pakistan-shuts-al-jazeera-bureau-in-islamabad?traffic_source=rss",
+            "publishedAt": "2026-12-25T19:45:43.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+            "link": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+            "publishedAt": "2026-12-25T18:23:08.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Au Pakistan, Al-Jazira n’a plus le droit de travailler après sa couverture d’une attaque",
+            "link": "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html",
+            "publishedAt": "2026-12-25T17:19:26.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/09/286/0/3430/1715/644/322/60/0/a177911_ftp-1-x62hpnbwm2dk-2026-12-09t103306z-496099685-rc264pa11ilf-rtrmadp-3-pakistan-security-mine.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/actualite-medias/article/2026/12/25/al-jazira-n-a-plus-le-droit-de-travailler-au-pakistan-apres-sa-couverture-d-une-attaque_6825293_3236.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Pakistani Authorities Order Closure of Al Jazeera Office",
+            "context": "The Pakistani government has tightened its control over international and local media operating in the country in recent months.",
+            "summary": "Pakistani authorities ordered the shutdown of operations at the Al Jazeera news network's office in Islamabad. The move follows major disagreements regarding the media coverage of a recent armed attack in the country. Media management strongly condemned the forced closure. The Pakistani Ministry of Information had previously demanded corrections and formal apologies concerning the broadcast reports.",
+            "plain": "IN BRIEF: Pakistan has closed the Islamabad offices of television network Al Jazeera, criticizing its coverage of an attack. The news organization strongly disputes the penalty.",
+            "stakes": [
+              "Respect for freedom of the press and information in Pakistan",
+              "Relations between Pakistani authorities and foreign media",
+              "Access to independent news sources in the region"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Las autoridades pakistaníes ordenan el cierre de la oficina de Al Jazeera",
+            "context": "El gobierno de Pakistán ha endurecido en los últimos meses el control ejercido sobre los medios internacionales y locales que operan en el país.",
+            "summary": "Las autoridades pakistaníes ordenaron el cese de las actividades de la oficina del canal de noticias Al Jazeera ubicada en Islamabad. Esta decisión se produce tras importantes discrepancias sobre la cobertura mediática de un reciente ataque armado en el país. La dirección del medio condenó con firmeza este cierre forzoso. Previamente, el Ministerio de Información de Pakistán había exigido rectificaciones y disculpas formales en relación con los reportajes emitidos.",
+            "plain": "EN POCAS PALABRAS: Pakistán ha cerrado las oficinas de la cadena de televisión Al Jazeera en Islamabad, reprochándole su tratamiento de un atentado. El medio rechaza de manera categórica esta sanción.",
+            "stakes": [
+              "Respeto a la libertad de prensa y de información en Pakistán",
+              "Relaciones entre las autoridades pakistaníes y los medios extranjeros",
+              "Acceso a fuentes de información independientes en la región"
             ],
             "chart": null
           }
@@ -973,82 +1332,166 @@
       }
     ]
   },
-  "storiesAt": "2026-12-25T16:50:34.926Z",
-  "inputHash": "7e884ccb3e2fd22d44656cd4554e482b30f8bd45",
+  "storiesAt": "2026-12-25T20:54:32.955Z",
+  "inputHash": "832edb5663d4abccca099c8e4ca27c077cc4cfba",
   "synthStatus": "ok",
   "news": {
     "france": [
       {
-        "id": "ac711fe52ce",
-        "title": "Policiers, pompiers, soignants : ces Français pour qui Noël n’est pas un jour férié",
-        "link": "https://www.lejdd.fr/economie/policiers-pompiers-soignants-ces-francais-pour-qui-noel-nest-pas-un-jour-ferie-192144",
-        "summary": "Selon le service statistique du ministère du Travail, 1,5 à 2 millions d'actifs travaillent le 25 décembre. Le JDD a dressé la liste de tous ces professionnels qui ne chôment pas le jour de Noël.",
-        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/24/15/sipa_01255042_000015.jpg?VersionId=JFd.dpEOFa3YEsLFT3VFK1E7OzefYBpW",
-        "publishedAt": "2026-12-25T16:42:25.000Z",
-        "source": "Le JDD",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "a01d3d283fb",
-        "title": "Deux personnes meurent noyées à Ploemeur, près de Lorient",
-        "link": "https://www.liberation.fr/societe/deux-personnes-meurent-noyees-a-ploemeur-pres-de-lorient-20261225_GGJ7TFAAXNCQ3E7H4KJIWL6VXE/",
-        "summary": "Une femme de 54 ans, happée par une vague sur la plage des Kaolins, ainsi qu’un jeune promeneur de 26 ans qui tentait de lui porter secours, sont morts jeudi 24 décembre dans l’après-midi.",
-        "image": null,
-        "publishedAt": "2026-12-25T16:38:16.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "a1a3ac381c8",
-        "title": "La question du jour. Cadeaux de Noël : approuvez-vous le fait de revendre sur internet les présents offerts par ses proches ?",
-        "link": "https://www.ouest-france.fr/societe/fetes/noel/la-question-du-jour-cadeaux-de-noel-approuvez-vous-le-fait-de-revendre-sur-internet-les-presents-offerts-par-ses-proches-c9a228ec-0067-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "Une boîte de Lego dans son emballage, des parfums de grandes marques sous blister : sur les plateformes de revente en ligne, les annonces de cadeaux de Noël ont commencé à fleurir, une pratique qui se banalise par temps de pouvoir d’achat morose.",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTQyNDQ3NmRlYTY2ZWZiZTE0NDA4ZWYwNGFjNzY4MDM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b50c133e24679d891831c1a98cb240911c2e0601296c316fdd150e3ec26eb7ca",
-        "publishedAt": "2026-12-25T16:32:04.000Z",
+        "id": "ae07c8fbb8f",
+        "title": "Teddy Riner s’interpose entre deux hommes lors dune bagarre dans la rue : « Il y a autre chose à faire que la violence »",
+        "link": "https://www.ouest-france.fr/sport/judo/teddy-riner/teddy-riner-sinterpose-entre-deux-hommes-lors-dune-bagarre-dans-la-rue-il-y-a-autre-chose-a-faire-que-la-violence-22c4d19e-00a0-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Dans une vidéo publiée sur le compte du blogueur Aqababe ce vendredi 25 décembre, Teddy Riner a été aperçu en pleine rue de Saint-Ouen pour séparer deux hommes en train de se battre. Coup de communication ou réelle intervention ? Les réseaux sociaux s’enflamment depuis quelques heures.",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNjIzZGYyNTY2NDFiNzgxYjdjZDc1ZTY1NjQyNTAyOWE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=77b2873bbb6aeb52a04700067899d03c2eb80d2642fb4eb1305a0068afa12065",
+        "publishedAt": "2026-12-25T20:45:17.000Z",
         "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "a7b01e96ff9",
-        "title": "Anne et Bertrand, 70 ans de mariage: leur secret pour durer",
-        "link": "https://www.lefigaro.fr/choix-redaction/anne-et-bertrand-70-ans-de-mariage-leur-secret-pour-durer-20261225",
-        "summary": "Dans un reportage vidéo intime et touchant, les deux amoureux de 89 et 93 ans ouvrent les portes de leur appartement bordelais. Ils ont accepté de partager leur quotidien et les secrets de longévité de leur couple.",
-        "image": "https://i.f1g.fr/media/cms/1731x909_crop/2026/12/18/98f93fdfca1116c71858a2771c1d721bdc0733339a80fb0070bd299e026a900f.PNG",
-        "publishedAt": "2026-12-25T16:30:00.000Z",
-        "source": "Le Figaro",
+        "id": "a96d13f320f",
+        "title": "\"Une grosse vague est arrivée, qui nous a tous surpris\" : des grandes marées à haut risque",
+        "link": "https://www.franceinfo.fr/environnement/meteo/grandes-marees/une-grosse-vague-est-arrivee-qui-nous-a-tous-surpris-des-grandes-marees-a-haut-risque_8344637.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "À Anglet, des vagues très violentes ont balayé les plages et même blessé des promeneurs, jeudi 24 décembre. Comment la mer peut-elle en quelques instants se transformer et devenir très dangereuse ? Éléments de réponse.",
+        "image": "https://www.franceinfo.fr/pictures/ZHFVkGJZHrOUGlniSlGV7vwziM0/0x64:1546x933/432x243/filters:format(jpg)/2026/12/25/6b2ec5e0c2ab3391964808.png",
+        "publishedAt": "2026-12-25T20:10:31.000Z",
+        "source": "franceinfo",
         "lang": "fr",
         "country": "FR",
-        "lean": 1.5
+        "lean": 0
       },
       {
-        "id": "a494c22d82d",
-        "title": "Guillaume Tabard : « À la veille de la présidentielle, les leçons de la visite de Léon XIV »",
-        "link": "https://www.lefigaro.fr/elections/presidentielles/guillaume-tabard-a-la-veille-de-la-presidentielle-les-lecons-de-la-visite-de-leon-xiv-20261225",
-        "summary": "CONTRE-POINT - Ce qu’a rappelé Léon XIV, c’est aussi que la confiance n’est pas le fruit de la recherche d’un « commun » minimal qui ne fâche personne, mais d’une parole qui assume sa double dimension de spécificité et d’universalité.",
-        "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/25/52efae0e85e431cd5fb1a5c176d140018f15ce5f5735029084c775c2e7bfb50c.jpg",
-        "publishedAt": "2026-12-25T16:30:00.000Z",
-        "source": "Le Figaro",
+        "id": "abf71eacfc7",
+        "title": "Grandes marées : deux promeneurs meurent emportés par les vagues la veille de Noël à Ploemeur",
+        "link": "https://www.franceinfo.fr/faits-divers/noyades/grandes-marees-deux-promeneurs-meurent-emportes-par-les-vagues-la-veille-de-noel-a-ploemeur_8344634.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Le week-end de Noël est endeuillé à Ploemeur, dans le Morbihan, où deux personnes sont mortes noyées. Une promeneuse a été emportée par une vague, tout comme le jeune homme qui tentait de la sauver.",
+        "image": "https://www.franceinfo.fr/pictures/t4vaQaKfjR8IWoXwOoKEgXerv_I/0x67:1474x896/432x243/filters:format(jpg)/2026/12/25/6b2ec3407d3a8010984583.png",
+        "publishedAt": "2026-12-25T19:45:11.000Z",
+        "source": "franceinfo",
         "lang": "fr",
         "country": "FR",
-        "lean": 1.5
+        "lean": 0
       },
       {
-        "id": "aabc7f171e2",
-        "title": "Le fleuve Paraguay atteint un niveau record à Asunción du fait des pluies liées à El Niño",
-        "link": "https://www.liberation.fr/international/amerique/le-fleuve-paraguay-atteint-un-niveau-record-a-asuncion-du-fait-des-pluies-liees-a-el-nino-20261225_2A2QZJGKXZAPZA5LTDYJTLZPBM/",
-        "summary": "Au moment où les inondations ont déjà fait 24 morts dans ce pays d’Amérique du Sud, le niveau relevé dans la capitale jeudi 24 décembre a dépassé d’un centimètre les 9,01 mètres enregistrés en mai 1983.",
+        "id": "a7f687164de",
+        "title": "Missile russe abattu en Finlande : nouveau signe de la menace qui plane sur les pays européens",
+        "link": "https://www.lemonde.fr/international/article/2026/12/25/la-finlande-abat-un-missile-russe-signe-de-la-fermete-de-l-otan-face-aux-provocations-du-kremlin_6825304_3210.html",
+        "summary": "La destruction, par l’armée de l’air finlandaise, d’un missile de croisière vraisemblablement russe qui avait violé l’espace aérien du pays, est une première pour un membre de l’OTAN.",
+        "image": "https://img.lemde.fr/2026/12/23/218/0/2599/1299/644/322/60/0/b9bb0e3_ftp-1-zrtpxs2nxnfh-6fe1992c874e46c0ab741f0273fb3a49-0-ca9c01b44db74c1ca1b2988fc8977063.jpg",
+        "publishedAt": "2026-12-25T19:45:02.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a3591cfa161",
+        "title": "Espèces protégées et ventes sous le manteau : dans les coulisses de Terraristika, plus grande foire mondiale de reptiles et amphibien",
+        "link": "https://www.liberation.fr/environnement/animaux/especes-protegees-et-ventes-sous-le-manteau-dans-les-coulisses-de-terraristika-plus-grande-foire-mondiale-de-reptiles-et-amphibien-20261225_IKDVJYXMGJG2JIY3HJKTN2XWYA/",
+        "summary": "Tous les trois mois, la plus grande bourse terrariophile du monde accueille familles, passionnés et éleveurs amateurs à Hamm, en Allemagne. Mais derrière ce rendez-vous prospère un commerce parallèle, propice au trafic d’espèces sauvages.",
         "image": null,
-        "publishedAt": "2026-12-25T16:24:36.000Z",
+        "publishedAt": "2026-12-25T19:31:58.000Z",
         "source": "Libération",
         "lang": "fr",
         "country": "FR",
         "lean": -1.5
+      },
+      {
+        "id": "a53e7a0c39b",
+        "title": "Je sentais un courant d’air glacé au-dessus de mes fenêtres : ce kit isolant posé en 15 minutes a fait gagner 2 °C au salon",
+        "link": "https://www.lefigaro.fr/bons-plans/maison/je-sentais-un-courant-d-air-glace-au-dessus-de-mes-fenetres-ce-kit-isolant-pose-en-15-minutes-a-fait-gagner-2-0c-au-salon-20261225",
+        "summary": "Chaque soir, je sentais un courant glacé me tomber sur la nuque dès que je m’asseyais près de la baie vitrée, et le chauffage tournait sans y changer grand-chose. J’ai fini par trouver un isolant qui s’installe en quelques minutes et qui a fait gagner un peu de douceur à tout le salon.",
+        "image": "https://i.f1g.fr/media/cms/1280x800_crop/2026/12/21/1527702abfcf63218c3a8667b8c3bbe1c716122250601c847f1f2d7e94a0f243.jpg",
+        "publishedAt": "2026-12-25T19:31:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a8e43c0902b",
+        "title": "Trafic d’espèces sauvages : vénal et viral",
+        "link": "https://www.liberation.fr/idees-et-debats/editorial/trafic-despeces-sauvages-venal-et-viral-20261225_GCM4MEU235BN7AN5IKUG46E3LQ/",
+        "summary": "Si le commerce d’animaux sauvages a toujours existé, il est aujourd’hui démultiplié par les réseaux sociaux où des images «cool» racontent un trafic qui génère du mal-être animal, menace certaines espèces et alimente un business criminel.",
+        "image": null,
+        "publishedAt": "2026-12-25T19:22:09.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a0f4351e358",
+        "title": "Pérou : le bilan de la coulée de boue, provoquée par des pluies liées à El Niño, s’alourdit à 73 morts",
+        "link": "https://www.lemonde.fr/international/article/2026/12/25/perou-le-bilan-de-la-coulee-de-boue-provoquee-par-des-pluies-liees-a-el-nino-s-alourdit-a-73-morts_6825303_3210.html",
+        "summary": "L’épisode El Niño 2026-2027 est officiellement le plus intense jamais observé depuis le début des relevés modernes en 1950, comme annoncé par l’Organisation météorologique mondiale (OMM) début décembre.",
+        "image": "https://img.lemde.fr/2026/12/25/458/0/5500/2750/644/322/60/0/b6f065f_ftp-1-aulvzhfpbohv-2026-12-25t005945z-1546605597-rc2mepat8aop-rtrmadp-3-peru-weather.JPG",
+        "publishedAt": "2026-12-25T19:10:56.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "ad86a1618f2",
+        "title": "Le pape Léon XIV rappelle que la fête de Noël est d’abord celle des plus fragiles",
+        "link": "https://www.valeursactuelles.com/societe/le-pape-leon-xiv-rappelle-que-la-fete-de-noel-est-dabord-celle-des-plus-fragiles",
+        "summary": "Dans son message Urbi et Orbi, prononcé ce 25 décembre depuis la place Saint-Pierre, le pape a placé les plus vulnérables au cœur de son appel de Noël. Des enfants victimes de la guerre aux sans-abri, il a exhorté l'humanité à sortir de son « sommeil de la raison et de la responsabilité ». L’article",
+        "image": null,
+        "publishedAt": "2026-12-25T19:00:00.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a81fad03431",
+        "title": "À Odessa, pendant la trêve de Noël, les Ukrainiens s’efforcent de profiter « d’une vie normale comme avant la guerre » : le récit de l’envoyée spéciale du Figaro",
+        "link": "https://www.lefigaro.fr/international/a-odessa-pendant-la-treve-de-noel-les-ukrainiens-s-efforcent-de-profiter-d-une-vie-normale-comme-avant-la-guerre-le-recit-de-l-envoyee-speciale-du-figaro-20261225",
+        "summary": "REPORTAGE - Une procession, une sortie avec les enfants, une nuit sans guetter le ciel… Entré en vigueur mercredi soir après des frappes massives sur le pays, le cessez-le-feu a offert un répit au grand port de la mer Noire.",
+        "image": "https://i.f1g.fr/media/cms/3000x1687_crop/2026/12/25/6151aadfafa44eeb7544508dc9ca62c349330a47703e01e230e7d4861f16a409.jpg",
+        "publishedAt": "2026-12-25T19:00:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "ac4dc30a65b",
+        "title": "Football : le Boxing Day, l’instrumentalisation d’une tradition populaire à des fins sportives et commerciales",
+        "link": "https://www.humanite.fr/sports/clubs-de-football/football-le-boxing-day-linstrumentalisation-dune-tradition-populaire-a-des-fins-sportives-et-commerciales",
+        "summary": "Alors que les autres championnats en Europe observent une trêve, la Premier League occupera comme chaque année le terrain médiatique avec sa vitrine du Boxing Day (26 décembre) étendue en «&nbsp;Festive Fixtures&nbsp;» (4 journées de championnat) jusqu’à début janvier. Retour sur la mutation d’une t",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/premier-league.jpg?w=1200",
+        "publishedAt": "2026-12-25T18:36:00.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "a4774384d12",
+        "title": "Réarmement du Japon : la Corée du Nord menace d'attaquer l'archipel",
+        "link": "https://www.lejdd.fr/International/rearmement-du-japon-la-coree-du-nord-menace-dattaquer-larchipel-192189",
+        "summary": "Pyongyang a vivement dénoncé le renforcement des capacités militaires japonaises et a prévenu que l’ensemble de l’archipel pourrait être visé en cas de poursuite de cette politique.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/25/17/sipa_ap22363488_000004.jpg?VersionId=joact9dBMM7NyRkcKb8v0a9wDY9XkQXG",
+        "publishedAt": "2026-12-25T17:09:41.000Z",
+        "source": "Le JDD",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "a85e036e147",
+        "title": "La famille, au cœur du message universel de Noël",
+        "link": "https://www.la-croix.com/a-vif/la-famille-au-cour-du-message-universel-de-noel-20261225",
+        "summary": "Plébiscitée par les Français, courtisée par les programmes électoraux, la famille est une valeur sûre. Le message de Noël rappelle qu’elle est porteuse d’un idéal qui élargit son horizon bien au-delà du « cercle familial ».",
+        "image": "https://i.la-croix.com/x/2026/11/13/2588748-arnaud-alibert-est-redacteur-en-chef-a-la-croix.jpg",
+        "publishedAt": "2026-12-25T16:59:41.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
       },
       {
         "id": "aec595f5380",
@@ -1061,152 +1504,68 @@
         "lang": "fr",
         "country": "FR",
         "lean": 1
-      },
-      {
-        "id": "ae6a59a8911",
-        "title": "Un ex-médecin condamné à 15 ans de prison pour viols retrouvé à Lille, après deux ans de cavale",
-        "link": "https://www.lemonde.fr/societe/article/2026/12/25/un-ex-medecin-condamne-pour-viols-retrouve-a-lille-apres-deux-ans-de-cavale_6825287_3224.html",
-        "summary": "Antoine Devulder exerçait dans le Finistère jusqu’à sa condamnation pour viols sur son ex-épouse. Il avait disparu peu avant son procès. Un mandat d’arrêt européen avait été émis à son encontre. Il faisait aussi l’objet d’une notice rouge diffusée par Interpol.",
-        "image": "https://img.lemde.fr/2026/07/28/250/0/3000/1500/644/322/60/0/6efc0e7_upload-1-emj9frt9an7o-frame-1176.jpg",
-        "publishedAt": "2026-12-25T16:18:12.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "a9ad8a626f3",
-        "title": "Racisme anti-Blancs à Crépol : l’Agrif dénonce l’acharnement du parquet",
-        "link": "https://www.valeursactuelles.com/societe/crepol-lagrif-denonce-lacharnement-du-parquet",
-        "summary": "Alors que le parquet général de Grenoble s’est pourvu en cassation contre la circonstance aggravante de racisme anti-Blancs, pourtant confirmée à deux reprises par les juges, l’Agrif passe à l’offensive. L’association réclame à Gérald Darmanin la mutation de deux magistrats. L’article Racisme anti-B",
-        "image": null,
-        "publishedAt": "2026-12-25T16:00:00.000Z",
-        "source": "Valeurs actuelles",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "a0ba6e533fb",
-        "title": "Nouvelle-Calédonie : à la découverte des mille nuances de bleu du lagon de Poé",
-        "link": "https://www.franceinfo.fr/france/nouvelle-caledonie-iles-loyaute/nouvelle-caledonie-a-la-decouverte-des-mille-nuances-de-bleu-du-lagon-de-poe_8344448.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Classé au patrimoine mondial de l'Unesco, le lagon de Nouvelle-Calédonie offre des paysages à couper le souffle. À Poé, les visiteurs peuvent en admirer les couleurs à bord d'un paramoteur avant de partir à la rencontre des tortues dans les eaux cristallines.",
-        "image": "https://www.franceinfo.fr/pictures/cFkc-pLN0LbWr8rTFaG9w2PbqFA/0x16:1037x600/432x243/filters:format(jpg)/2026/12/25/6b2e8f9c43996140610038.jpg",
-        "publishedAt": "2026-12-25T15:50:36.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "ae34924e29f",
-        "title": "Sur HBO Max, « Harry Potter » s’offre un retour aux sources",
-        "link": "https://www.lemonde.fr/culture/article/2026/12/25/sur-hbo-max-harry-potter-s-offre-un-retour-aux-sources_6825283_3246.html",
-        "summary": "La chaîne qui a diffusé « Soprano » et « Game of Thrones » s’offre un détour dans un univers plus connu avec une adaptation au long cours et de qualité de la saga créée par l’autrice J. K. Rowling.",
-        "image": "https://img.lemde.fr/2026/12/17/94/0/3000/1500/644/322/60/0/2d2a0e7_upload-1-0wbfwglvvwme-harry-potter-hbo-max-1.jpg",
-        "publishedAt": "2026-12-25T15:50:02.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
-      },
-      {
-        "id": "a7affdcac65",
-        "title": "Dans le Cantal, le village de Murat décroche un prestigieux label touristique de l'ONU",
-        "link": "https://www.franceinfo.fr/france/auvergne-rhone-alpes/cantal/dans-le-cantal-le-village-de-murat-decroche-un-prestigieux-label-touristique-de-l-onu_8344412.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Murat fait partie des trois villages français distingués cette année par ONU Tourisme. La commune du Cantal espère profiter de cette reconnaissance internationale pour attirer davantage de visiteurs étrangers.",
-        "image": "https://www.franceinfo.fr/pictures/0QMsz1PauSYC5-toFOYvlY2RKmc/0x52:962x594/432x243/filters:format(jpg)/2026/12/25/6b2e80b485990891740769.jpg",
-        "publishedAt": "2026-12-25T15:26:41.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "aee0fec72ea",
-        "title": "« La messe offre un horizon d’espérance » : à Trappes, la joie de Noël d’une paroisse qui refuse le repli",
-        "link": "https://www.la-croix.com/religion/la-messe-offre-un-horizon-d-esperance-a-trappes-la-joie-de-noel-dune-paroisse-qui-refuse-le-repli-20261225",
-        "summary": "Deux mois après l’attentat raciste qui a coûté la vie à Pengo Bossio Wangi, la paroisse catholique Saint-Georges a fêté Noël dans une atmosphère de joie. Dans une ville populaire marquée par la précarité, la communauté catholique réaffirme sa discrète mission de fraternité, loin des radars médiatiqu",
-        "image": "https://i.la-croix.com/x/2026/12/25/2622205-durant-la-messe-de-noel-a-l-eglise-saint-georges-d.JPG",
-        "publishedAt": "2026-12-25T15:07:08.000Z",
-        "source": "La Croix",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0.5
-      },
-      {
-        "id": "a20619ed987",
-        "title": "Baptiste Giraud : « Beaucoup de syndicalistes ne croient plus au dialogue social »",
-        "link": "https://www.humanite.fr/social-et-economie/cfdt/baptiste-giraud-beaucoup-de-syndicalistes-ne-croient-plus-au-dialogue-social",
-        "summary": "Chercheur en science politique, Baptiste Giraud a étudié les effets des différentes réformes des relations professionnelles. Dans «&nbsp;Des syndicats dociles&nbsp;? Ce que le dialogue social fait au syndicalisme&nbsp;» (Presses universitaires de Lyon), il montre qu’elles visent à enrôler les organi",
-        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/Baptiste-Giraud_HD2Autr-edited.jpg?w=1200",
-        "publishedAt": "2026-12-25T14:30:00.000Z",
-        "source": "L'Humanité",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -2
       }
     ],
     "monde": [
       {
-        "id": "a95a6ef9380",
-        "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-        "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-        "summary": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e839/live/d5a194e0-0065-11f2-a06d-cf1182b337bc.png",
-        "publishedAt": "2026-12-25T16:19:14.000Z",
-        "source": "BBC News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0
-      },
-      {
-        "id": "a7d2f9f17bb",
-        "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
-        "link": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
-        "summary": "In einem Wohnhaus in Jülich westlich von Köln ist es an Heiligabend zu einer Explosion gekommen, ein Mensch wird vermisst. Das Haus ist einsturzgefährdet und kann derzeit nicht betreten werden. Die Ursache der Explosion ist unklar.",
-        "image": "https://images.tagesschau.de/image/674ab9d7-51c7-492d-b5fa-d6fcb9b49b25/AAABoq4UxX8/AAABnSSvrFg/16x9-big/wdr-neue-erkenntnisse-zur-explosion-in-juelich-an-heiligabend-100.jpg?width=1920",
-        "publishedAt": "2026-12-25T16:11:00.000Z",
+        "id": "a62f3fa9a55",
+        "title": "tagesschau mit Gebärdensprache",
+        "link": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12446.html",
+        "summary": "tagesschau mit Gebärdensprache",
+        "image": "https://images.tagesschau.de/image/73073163-a7a7-4d52-acfd-1583d495f1bf/AAABoq7W7P8/AAABnSSvrFg/16x9-big/sendungsbild-1847904.jpg?width=1920",
+        "publishedAt": "2026-12-25T20:15:19.000Z",
         "source": "Tagesschau",
         "lang": "de",
         "country": "DE",
         "lean": 0
       },
       {
-        "id": "ae355645e3a",
-        "title": "Wham!’s Last Christmas becomes UK Christmas No 1 for third time",
-        "link": "https://www.theguardian.com/music/2026/dec/25/wham-last-christmas-uk-christmas-no-1",
-        "summary": "Group’s hit song tops festive singles chart on 10th anniversary of George Michael’s death Wham! have secured this year’s UK Christmas No 1 with their festive classic Last Christmas, coinciding with the 10th anniversary of George Michael’s death. Michael and his fellow Wham! star, Andrew Ridgeley, ha",
-        "image": "https://i.guim.co.uk/img/media/188b298e7c5b9059cee0867c204e5dc6f5a4c7d9/115_0_2391_1913/master/2391.jpg?width=140&quality=85&auto=format&fit=max&s=f282b21eba5162b27991afc7144ac009",
-        "publishedAt": "2026-12-25T15:30:56.000Z",
+        "id": "aae7151846d",
+        "title": "New York governor extends moratorium on datacenters until end of 2027",
+        "link": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+        "summary": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning cer",
+        "image": "https://i.guim.co.uk/img/media/d075f6ec4ac32fe63ebd63d523fe26de5dda1b7e/294_0_6307_5045/master/6307.jpg?width=140&quality=85&auto=format&fit=max&s=bbcc68dc6f0840435816649a07b9c88b",
+        "publishedAt": "2026-12-25T20:12:36.000Z",
         "source": "The Guardian",
         "lang": "en",
         "country": "GB",
         "lean": -1.5
       },
       {
-        "id": "a8f07337c07",
-        "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-        "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
-        "summary": "The prospect of Hasina returning to Bangladesh has sparked protests and unrest across the country, particularly in her political stronghold of Gopalganj. DW visited the city to talk to her supporters.",
+        "id": "a387062d507",
+        "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+        "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+        "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca2c/live/a98329b0-0091-11f2-ab96-45b32b02d0a2.jpg",
+        "publishedAt": "2026-12-25T19:26:38.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a938e5a6f80",
+        "title": "Saudi pop music is thriving — but for the right reasons?",
+        "link": "https://www.dw.com/en/saudi-pop-music-is-thriving-but-for-the-right-reasons/a-80036013?maca=en-rss-en-world-4025-rdf",
+        "summary": "As part of Vision 2030, Saudi Arabia's music scene has evolved hugely thanks to state funding and support. Local musicians and DJs are optimistic. But are they actually just helping prop up an authoritarian state?",
         "image": null,
-        "publishedAt": "2026-12-25T13:34:00.000Z",
+        "publishedAt": "2026-12-25T18:30:00.000Z",
         "source": "Deutsche Welle",
         "lang": "en",
         "country": "DE",
         "lean": 0
       },
       {
-        "id": "a1fa0ab149a",
-        "title": "'Highly likely' object shot down was Russian cruise missile, Finland's president says",
-        "link": "https://news.sky.com/story/highly-likely-object-shot-down-by-finlands-fighter-jets-was-russian-cruise-missile-president-says-13627377",
-        "summary": "An object shot down by Finnish fighter jets was \"highly likely\" a Russian cruise missile carrying explosives, the country's president has said.",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-drone-finland-havukkamaki_7440630.jpg?20261223153735",
-        "publishedAt": "2026-12-25T11:41:00.000Z",
-        "source": "Sky News",
+        "id": "a928704e82a",
+        "title": "The Guardian view on facing the challenges of AI: time for a new politics of the human | Editorial",
+        "link": "https://www.theguardian.com/commentisfree/2026/dec/25/the-guardian-view-on-facing-the-challenges-of-ai-time-for-a-new-politics-of-the-human",
+        "summary": "Over the holiday period, the Guardian leader column is looking ahead at the themes of 2027. Today we look at the way the tech revolution is sparking a response on the streets and reflection on what values we should live by Reflecting on their choice of “human” as the Cambridge Dictionary’s word of t",
+        "image": "https://i.guim.co.uk/img/media/eaea0f3b0e7d7779e0045f25390f88b348c64d25/688_0_6880_5504/master/6880.jpg?width=140&quality=85&auto=format&fit=max&s=00eb0b1da1968c9283382928f4b49d5d",
+        "publishedAt": "2026-12-25T17:30:01.000Z",
+        "source": "The Guardian",
         "lang": "en",
         "country": "GB",
-        "lean": 0.5
+        "lean": -1.5
       },
       {
         "id": "ad5f9a1bc36",
@@ -1233,16 +1592,16 @@
         "lean": 0
       },
       {
-        "id": "ae9da3df903",
-        "title": "Sound and light: that’s what I’m looking forward to in 2027 | Alexander Hurst",
-        "link": "https://www.theguardian.com/commentisfree/2026/dec/24/sound-light-sensory-experience-looking-forward-2027-art-exhibit-new-year",
-        "summary": "The exhibits and experiences that stuck with me this year were an antidote to content that sucks us into endless scrolling. We need more of the same There is a store just streets away from my apartment in Paris that I go into regularly, and never buy anything from. It’s full of extremely high-end au",
-        "image": "https://i.guim.co.uk/img/media/7541e1d58bdd064ed6933a110a0fa301011241fd/545_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5fc1660b475a95aa2622a042609d67e1",
-        "publishedAt": "2026-12-24T05:00:53.000Z",
-        "source": "The Guardian",
+        "id": "a3a0477e767",
+        "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+        "link": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
+        "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-kyiv_7441342.jpg?20261225142548",
+        "publishedAt": "2026-12-24T18:25:00.000Z",
+        "source": "Sky News",
         "lang": "en",
         "country": "GB",
-        "lean": -1.5
+        "lean": 0.5
       }
     ]
   },
@@ -1341,19 +1700,19 @@
       "name": "The Telegraph (GB)",
       "url": "https://www.telegraph.co.uk/rss.xml",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "name": "Sky News (GB)",
       "url": "https://feeds.skynews.com/feeds/rss/world.xml",
       "ok": true,
-      "count": 5
+      "count": 3
     },
     {
       "name": "Deutsche Welle (DE)",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "Tagesschau (DE)",
@@ -1407,7 +1766,7 @@
       "name": "ABC News (Australie) (AU)",
       "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "Al Jazeera (QA)",
@@ -1425,7 +1784,7 @@
       "name": "Daily Sabah (TR)",
       "url": "https://www.dailysabah.com/rssFeed/10",
       "ok": true,
-      "count": 8
+      "count": 5
     },
     {
       "name": "The Times of India (IN)",
