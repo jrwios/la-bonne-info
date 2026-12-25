@@ -1,0 +1,1841 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25T11:48:03.161Z",
+  "status": "partielle",
+  "stories": {
+    "france": [
+      {
+        "id": "s2e1285d5fb",
+        "topic": "sante",
+        "title": "Cancer du pancréas : vers un accès précoce au médicament Rasonque",
+        "context": "Le cancer du pancréas figure parmi les pathologies oncologiques particulièrement redoutables et complexes à traiter. L'obtention de traitements innovants représente une urgence majeure pour les patients souffrant de formes métastatiques.",
+        "summary": "Le laboratoire américain développant le Rasonque s'est engagé à déposer une demande d'accès précoce pour ce traitement du cancer du pancréas. L'annonce a été rendue publique par Emmanuel Macron à la suite d'échanges avec l'entreprise pharmaceutique. Une patiente de 65 ans a exprimé son soulagement après cette décision qui ouvre la voie à une prise en charge rapide. La molécule pourrait devenir accessible dans les établissements de santé français dès le mois de janvier. Les spécialistes s'interrogent désormais sur la portée de cette avancée pour la prise en charge globale des formes graves de la maladie.",
+        "plain": "EN CLAIR : Un nouveau traitement contre le cancer du pancréas, appelé Rasonque, pourrait être disponible en France dès le mois de janvier. Le fabricant a accepté de faire une demande d'accès précoce auprès des autorités. Cela donne un espoir important aux personnes atteintes par cette forme grave de cancer.",
+        "chart": null,
+        "stakes": [
+          "Quelle sera l'efficacité réelle du Rasonque chez les patients atteints de cancer du pancréas métastatique ?",
+          "Dans quels délais l'accès précoce sera-t-il effectif dans les hôpitaux français ?",
+          "Comment les autorités sanitaires encadreront-elles la généralisation de ce nouveau traitement ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Cancer du pancréas : l’accès au Rasonque, «c’est le plus beau cadeau de Noël que j’ai pu recevoir», se réjouit Valérie Paecht",
+            "link": "https://www.liberation.fr/societe/sante/cancer-du-pancreas-lacces-au-rasonque-cest-le-plus-cadeau-de-noel-que-jai-pu-recevoir-se-rejouit-valerie-paecht-20261225_JN6NAU3BAJBQDB4LYKIXDIJDYQ/",
+            "publishedAt": "2026-12-25T11:06:10.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "France 24",
+            "title": "Qu'est que le rasonque, ce nouveau traitement contre le cancer du pancréas ?",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as",
+            "publishedAt": "2026-12-25T10:33:58.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "RFI",
+            "title": "France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
+            "link": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier",
+            "publishedAt": "2026-12-25T10:15:43.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://s.france24.com/media/display/1d4eab88-004e-11f2-88a6-c96e65c7c051/w:1024/p:16x9/FR-20261225-081412-082737-CS.jpg",
+          "credit": "France 24",
+          "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-qu-est-que-le-rasonque-ce-nouveau-traitement-contre-le-cancer-du-pancr%C3%A9as"
+        },
+        "i18n": {
+          "en": {
+            "title": "Pancreatic cancer: toward early access to the drug Rasonque",
+            "context": "Pancreatic cancer is among the particularly formidable and complex oncological conditions to treat. Obtaining innovative treatments represents a major urgency for patients suffering from metastatic forms.",
+            "summary": "The American laboratory developing Rasonque has committed to filing an early access request for this pancreatic cancer treatment. The announcement was made public by Emmanuel Macron following discussions with the pharmaceutical company. A 65-year-old female patient expressed her relief following this decision, which paves the way for rapid medical care. The molecule could become accessible in French healthcare facilities as early as January. Specialists are now questioning the scope of this breakthrough for the overall management of severe forms of the disease.",
+            "plain": "IN SHORT: A new treatment for pancreatic cancer called Rasonque could be available in France as early as January. The manufacturer has agreed to apply for early access with the authorities, offering significant hope for people suffering from this severe form of cancer.",
+            "stakes": [
+              "What will the actual efficacy of Rasonque be in patients with metastatic pancreatic cancer?",
+              "Within what timeframe will early access become effective in French hospitals?",
+              "How will health authorities oversee the widespread rollout of this new treatment?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Cáncer de páncreas: hacia un acceso temprano al medicamento Rasonque",
+            "context": "El cáncer de páncreas se encuentra entre las patologías oncológicas particularmente temibles y complejas de tratar. La obtención de tratamientos innovadores representa una urgencia mayor para los pacientes que sufren formas metastásicas.",
+            "summary": "El laboratorio estadounidense que desarrolla el Rasonque se ha comprometido a presentar una solicitud de acceso temprano para este tratamiento del cáncer de páncreas. El anuncio fue hecho público por Emmanuel Macron tras conversaciones con la empresa farmacéutica. Una paciente de 65 años expresó su alivio tras esta decisión, que abre el camino a una atención rápida. La molécula podría estar accesible en los centros de salud franceses a partir del mes de enero. Los especialistas se preguntan ahora sobre el alcance de este avance para el manejo global de las formas graves de la enfermedad.",
+            "plain": "EN CLARO: Un nuevo tratamiento contra el cáncer de páncreas llamado Rasonque podría estar disponible en Francia a partir de enero. El fabricante aceptó solicitar un acceso temprano a las autoridades, lo que da una gran esperanza a las personas afectadas por esta forma grave de cáncer.",
+            "stakes": [
+              "¿Cuál será la eficacia real del Rasonque en pacientes con cáncer de páncreas metastásico?",
+              "¿En qué plazos se hará efectivo el acceso temprano en los hospitales franceses?",
+              "¿Cómo supervisarán las autoridades sanitarias la generalización de este nuevo tratamiento?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s681e06424f",
+        "topic": "economie",
+        "title": "Finances publiques : la France prévoit un emprunt record en 2027",
+        "context": "Pour couvrir ses dépenses et faire face à l'échéance de ses engagements financiers, l'État français sollicite régulièrement les marchés des capitaux. L'Agence France Trésor est l'organisme chargé de gérer les émissions de dettes du pays.",
+        "summary": "L'Agence France Trésor a publié son programme prévisionnel de financement pour l'année 2027. Les services de l'État prévoient d'émettre pour 340 milliards d'euros de dette à moyen et long terme sur les marchés financiers. Ce montant constitue un niveau d'emprunt inédit pour la France. Cette stratégie vise à financer les charges budgétaires et à combler le déficit persistant des comptes publics. L'annonce intervient alors que la trajectoire des finances publiques nationales fait l'objet d'une attention soutenue de la part des observateurs économiques.",
+        "plain": "EN CLAIR : La France prévoit d'emprunter 340 milliards d'euros sur les marchés financiers en 2027. C'est une somme jamais atteinte qui servira à payer les dépenses publiques et combler le déficit de l'État. Cela montre la vulnérabilité persistante du budget national.",
+        "chart": null,
+        "stakes": [
+          "La France pourra-t-elle emprunter à des taux d'intérêt soutenables sur les marchés ?",
+          "Quelles coupes ou réformes budgétaires seront nécessaires pour maîtriser le déficit public ?",
+          "Quel sera l'impact de ce niveau de dette sur les futurs choix d'investissement de l'État ?"
+        ],
+        "sources": [
+          {
+            "name": "Le JDD",
+            "title": "Dette : la France s'apprête à emprunter 340 milliards d'euros, un record",
+            "link": "https://www.lejdd.fr/economie/dette-la-france-sapprete-a-emprunter-340-milliards-deuros-un-record-192153",
+            "publishedAt": "2026-12-25T08:35:56.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/25/09/sipa_01302763_000024.jpg?VersionId=jFnNnv1UMnFrgc1Sj2VYp7z81fFkrcc5",
+          "credit": "Le JDD",
+          "link": "https://www.lejdd.fr/economie/dette-la-france-sapprete-a-emprunter-340-milliards-deuros-un-record-192153"
+        },
+        "i18n": {
+          "en": {
+            "title": "Public finances: France projects record borrowing in 2027",
+            "context": "To cover its expenses and meet its financial commitments, the French state regularly calls upon capital markets. The Agence France Trésor is the body responsible for managing the country's debt issues.",
+            "summary": "The Agence France Trésor has published its provisional financing program for the year 2027. State services plan to issue 340 billion euros in medium- and long-term debt on the financial markets. This amount constitutes an unprecedented level of borrowing for France. This strategy aims to finance budgetary expenses and bridge the persistent deficit in public accounts. The announcement comes as the trajectory of national public finances is the subject of close attention from economic observers.",
+            "plain": "IN SHORT: France plans to borrow 340 billion euros on the financial markets in 2027. This is an unprecedented sum that will be used to pay for public spending and plug the state deficit, highlighting the persistent vulnerability of the national budget.",
+            "stakes": [
+              "Will France be able to borrow at sustainable interest rates on the markets?",
+              "What spending cuts or budget reforms will be necessary to control the public deficit?",
+              "What will the impact of this debt level be on the state's future investment choices?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Finanzas públicas: Francia prevé un endeudamiento récord en 2027",
+            "context": "Para cubrir sus gastos y hacer frente al vencimiento de sus compromisos financieros, el Estado francés recurre regularmente a los mercados de capitales. La Agencia France Trésor es el organismo encargado de gestionar las emisiones de deuda del país.",
+            "summary": "La Agencia France Trésor ha publicado su programa provisional de financiación para el año 2027. Los servicios del Estado prevén emitir 340.000 millones de euros en deuda a medio y largo plazo en los mercados financieros. Esta cantidad constituye un nivel de endeudamiento inédito para Francia. Esta estrategia pretende financiar las cargas presupuestarias y cerrar el déficit persistente de las cuentas públicas. El anuncio se produce cuando la trayectoria de las finanzas públicas nacionales es objeto de una atención sostenida por parte de los observadores económicos.",
+            "plain": "EN CLARO: Francia prevé pedir prestados 340.000 millones de euros en los mercados financieros en 2027. Es una suma nunca antes alcanzada que servirá para pagar los gastos públicos y cubrir el déficit del Estado, lo que muestra la persistente vulnerabilidad del presupuesto nacional.",
+            "stakes": [
+              "¿Podrá Francia endeudarse a tipos de interés sostenibles en los mercados?",
+              "¿Qué recortes o reformas presupuestarias serán necesarios para controlar el déficit público?",
+              "¿Cuál será el impacto de este nivel de deuda en las futuras opciones de inversión del Estado?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sea3e7c5d5f",
+        "topic": "politique",
+        "title": "Saint-Denis : vifs échanges et contestations lors du conseil municipal",
+        "context": "Le conseil municipal de Saint-Denis réunit la majorité municipale et l'opposition pour délibérer sur les affaires de la commune. La municipalité est dirigée par une coalition associant La France insoumise et le Parti communiste français.",
+        "summary": "Des altercations orales particulièrement vives se sont produites lors de la séance du conseil municipal de Saint-Denis le 17 décembre. Le maire Bally Bagayoko a demandé à plusieurs reprises de couper le micro d'Elsa Marcel, élue d'opposition issue du mouvement Révolution permanente. L'élue s'est opposée à ces injonctions en refusant d'obtempérer. À la suite de ces échanges, l'édile a fait l'objet d'accusations de paternalisme et de sexisme de la part de plusieurs opposants. Ces frictions témoignent de vives tensions politiques au sein des instances locales.",
+        "plain": "EN CLAIR : Le conseil municipal de Saint-Denis a été marqué par de très vives altercations entre le maire et des élues d'opposition. Plusieurs personnes ont dénoncé l'attitude du maire, l'accusant de sexisme et de comportement autoritaire. Cela révèle d'importantes divisions au sein de la gauche locale.",
+        "chart": null,
+        "stakes": [
+          "Ces altercations auront-elles des répercussions sur la stabilité de la majorité municipale ?",
+          "Comment s'exprimeront les désaccords entre les différents courants de gauche dans la commune ?",
+          "Le fonctionnement habituel des délibérations municipales sera-t-il affecté par ces tensions ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "«Je n’ai pas à vous obéir comme ça» : à Saint-Denis, de vifs échanges entre Bally Bagayoko et des élues lors d’un conseil municipal",
+            "link": "https://www.liberation.fr/politique/je-nai-pas-a-vous-obeir-comme-ca-a-saint-denis-de-vifs-echanges-entre-bally-bagayoko-et-des-elues-lors-dun-conseil-municipal-20261225_IQLIEIOEYNGFNMKESXN4LEH47A/",
+            "publishedAt": "2026-12-25T10:47:18.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Bally Bagayoko accusé de sexisme à Saint-Denis : ce qui s’est passé lors du conseil municipal",
+            "link": "https://www.lejdd.fr/politique/bally-bagayoko-accuse-de-sexisme-a-saint-denis-ce-qui-sest-passe-lors-du-conseil-municipal-192159",
+            "publishedAt": "2026-12-25T10:46:26.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/25/11/sipa_01307522_000059.jpg?VersionId=OnV36DTVd2rozNHDqO2EzF.yKGWS6Mp6",
+          "credit": "Le JDD",
+          "link": "https://www.lejdd.fr/politique/bally-bagayoko-accuse-de-sexisme-a-saint-denis-ce-qui-sest-passe-lors-du-conseil-municipal-192159"
+        },
+        "i18n": {
+          "en": {
+            "title": "Saint-Denis: heated exchanges and disputes during municipal council meeting",
+            "context": "The municipal council of Saint-Denis brings together the municipal majority and the opposition to deliberate on the affairs of the commune. The municipality is led by a coalition associating La France insoumise and the French Communist Party.",
+            "summary": "Particularly heated verbal altercations occurred during the Saint-Denis municipal council session on December 17. Mayor Bally Bagayoko repeatedly asked to cut the microphone of Elsa Marcel, an opposition elected official from the Révolution permanente movement. The official opposed these injunctions by refusing to comply. Following these exchanges, the mayor was the subject of accusations of paternalism and sexism from several opponents. These frictions reflect deep political tensions within local bodies.",
+            "plain": "IN SHORT: The municipal council of Saint-Denis was marked by very heated altercations between the mayor and opposition councilors. Several people denounced the mayor's attitude, accusing him of sexism and authoritarian behavior, revealing major divisions within the local left.",
+            "stakes": [
+              "Will these altercations have repercussions on the stability of the municipal majority?",
+              "How will disagreements between the various leftist currents in the commune be expressed?",
+              "Will the usual functioning of municipal deliberations be affected by these tensions?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Saint-Denis: vivos intercambios y disputas durante el consejo municipal",
+            "context": "El consejo municipal de Saint-Denis reúne a la mayoría municipal y a la oposición para deliberar sobre los asuntos del municipio. El municipio está dirigido por una coalición que asocia a La Francia Insumisa y al Partido Comunista Francés.",
+            "summary": "Se produjeron altercados verbales particularmente intensos durante la sesión del consejo municipal de Saint-Denis el 17 de diciembre. El alcalde Bally Bagayoko pidió en varias ocasiones que se cortara el micrófono a Elsa Marcel, concejala de la oposición del movimiento Revolución Permanente. La electa se opuso a estas órdenes negándose a acatar. Tras estos intercambios, el edil fue objeto de acusaciones de paternalismo y sexismo por parte de varios opositores. Estas fricciones atestiguan vivas tensiones políticas en el seno de las instancias locales.",
+            "plain": "EN CLARO: El consejo municipal de Saint-Denis estuvo marcado por muy vivos enfrentamientos entre el alcalde y las concejalas de la oposición. Varias personas denunciaron la actitud del alcalde, acusándolo de sexismo y de comportamiento autoritario, lo que revela importantes divisiones en la izquierda local.",
+            "stakes": [
+              "¿Tendrán estos altercados repercusiones en la estabilidad de la mayoría municipal?",
+              "¿Cómo se expresarán los desacuerdos entre las diferentes corrientes de izquierda en el municipio?",
+              "¿Se verá afectado el funcionamiento habitual de las deliberaciones municipales por estas tensiones?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s233f23b756",
+        "topic": "sante",
+        "title": "Épidémie de bronchiolite : réanimations en baisse mais hôpitaux sous pression",
+        "context": "La bronchiolite est une infection respiratoire d'origine virale touchant principalement les jeunes enfants durant la période automnale et hivernale. Elle entraîne chaque année un afflux de consultations pédiatriques.",
+        "summary": "Les données de santé publique révèlent une diminution de la sévérité des cas de bronchiolite chez les nourrissons par rapport aux saisons précédentes. Depuis le début de l'automne, 94 nourrissons ont été admis en service de réanimation en France. Ce chiffre est deux fois inférieur à celui enregistré sur la même période l'an dernier. Malgré cette baisse des formes très graves, les urgences pédiatriques restent très sollicitées. La circulation conjointe d'autres virus hivernaux maintient une forte pression sur les capacités d'accueil des établissements de santé.",
+        "plain": "EN CLAIR : Les cas très graves de bronchiolite chez les bébés sont deux fois moins nombreux que l'an dernier. Néanmoins, les urgences pédiatriques continuent d'être débordées à cause de la présence d'autres virus d'hiver.",
+        "chart": null,
+        "stakes": [
+          "Le déploiement des traitements préventifs permettra-t-il d'éviter la saturation des hôpitaux ?",
+          "Comment les services d'urgences pédiatriques vont-ils gérer la co-circulation des virus de saison ?",
+          "Quelle sera la trajectoire épidémique de la bronchiolite durant les prochaines semaines d'hiver ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Epidémie de bronchiolite : cet hiver, des tout-petits mieux immunisés mais des hôpitaux encore éprouvés",
+            "link": "https://www.liberation.fr/societe/sante/epidemie-de-bronchiolite-cet-hiver-des-tout-petits-mieux-immunises-mais-des-hopitaux-encore-eprouves-20261225_O6QOKJMES5ACHLCE5MO3VFMS7M/",
+            "publishedAt": "2026-12-25T10:37:25.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": null,
+        "i18n": {
+          "en": {
+            "title": "Bronchiolitis epidemic: ICU admissions down but hospitals under pressure",
+            "context": "Bronchiolitis is a viral respiratory infection primarily affecting young children during the fall and winter periods. It leads to an influx of pediatric consultations every year.",
+            "summary": "Public health data reveal a decrease in the severity of bronchiolitis cases among infants compared to previous seasons. Since the beginning of autumn, 94 infants have been admitted to intensive care units in France. This figure is twice as low as that recorded over the same period last year. Despite this drop in very severe forms, pediatric emergency departments remain in high demand. The simultaneous circulation of other winter viruses maintains strong pressure on the reception capacities of healthcare establishments.",
+            "plain": "IN SHORT: Very severe cases of bronchiolitis in babies are half as numerous as last year. Nevertheless, pediatric emergency departments continue to be overwhelmed due to the presence of other winter viruses.",
+            "stakes": [
+              "Will the deployment of preventive treatments help avoid hospital saturation?",
+              "How will pediatric emergency services manage the co-circulation of seasonal viruses?",
+              "What will the epidemic trajectory of bronchiolitis be during the coming winter weeks?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Epidemia de bronquiolitis: bajan las ucis pero los hospitales están bajo presión",
+            "context": "La bronquiolitis es una infección respiratoria de origen viral que afecta principalmente a los niños pequeños durante el periodo otoñal e invernal. Cada año provoca una afluencia de consultas pediátricas.",
+            "summary": "Los datos de salud pública revelan una disminución en la gravedad de los casos de bronquiolitis entre los lactantes en comparación con las temporadas anteriores. Desde principios de otoño, 94 lactantes han ingresado en servicios de cuidados intensivos en Francia. Esta cifra es dos veces inferior a la registrada en el mismo periodo del año pasado. A pesar de este descenso de las formas muy graves, las urgencias pediátricas siguen estando muy solicitadas. La circulación conjunta de otros virus invernales mantiene una fuerte presión sobre la capacidad de acogida de los establecimientos sanitarios.",
+            "plain": "EN CLARO: Los casos muy graves de bronquiolitis en bebés son dos veces menos numerosos que el año pasado. Sin embargo, las urgencias pediátricas siguen desbordadas debido a la presencia de otros virus de invierno.",
+            "stakes": [
+              "¿Permitirá el despliegue de tratamientos preventivos evitar la saturación de los hospitales?",
+              "¿Cómo gestionarán los servicios de urgencias pediátricas la cocirculación de virus estacionales?",
+              "¿Cuál será la trayectoria epidémica de la bronquiolitis durante las próximas semanas de invierno?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s8d7a6ae257",
+        "topic": "sciences_tech",
+        "title": "Amendes en ligne : suspension du site officiel après une suspicion d'attaque",
+        "context": "Le site de télépaiement des amendes permet aux citoyens d'effectuer le règlement de leurs contraventions de manière dématérialisée via une plateforme administrée par l'État.",
+        "summary": "L'accès au portail de télépaiement des contraventions a été interrompu préventivement en raison d'une suspicion de cyberattaque. D'après les premières vérifications, aucune donnée personnelle complète n'aurait été dérobée par des tiers. Seuls des numéros partiels de cartes bancaires ainsi que des références de sanctions auraient été ciblés. Les autorités administratives rappellent que la suspension du site n'exonère pas les usagers de l'obligation de régler leurs amendes. Des canaux alternatifs restent disponibles le temps que les vérifications de sécurité soient finalisées.",
+        "plain": "EN CLAIR : Le site internet officiel pour payer les amendes est temporairement fermé à cause d'une suspicion de piratage informatique. Selon les autorités, aucune donnée personnelle importante n'a été volée. Les usagers doivent quand même payer leurs contraventions par d'autres moyens.",
+        "chart": null,
+        "stakes": [
+          "Quand le service de télépaiement des amendes pourra-t-il rouvrir en toute sécurité ?",
+          "Quelles vulnérabilités informatiques ont permis cette tentative d'intrusion ?",
+          "Comment l'État renforcera-t-il la protection de ses plateformes administratives grand public ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Suspicion de cyberattaque contre le site de télépaiement des amendes, l’accès à la plateforme suspendu",
+            "link": "https://www.liberation.fr/economie/economie-numerique/suspicion-de-cyberattaque-contre-le-site-de-telepaiement-des-amendes-lacces-a-la-plateforme-suspendu-20261225_OAML32H5AJAGDP7QOMLC6HROD4/",
+            "publishedAt": "2026-12-25T10:22:57.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": null,
+        "i18n": {
+          "en": {
+            "title": "Online fines: official website suspended following suspected attack",
+            "context": "The online fine payment site allows citizens to pay their traffic tickets digitally via a platform administered by the state.",
+            "summary": "Access to the ticket e-payment portal was preventively interrupted due to a suspected cyberattack. According to initial checks, no complete personal data is believed to have been stolen by third parties. Only partial bank card numbers and sanction references were targeted. Administrative authorities remind users that the suspension of the site does not exempt them from the obligation to pay their fines. Alternative channels remain available while security checks are finalized.",
+            "plain": "IN SHORT: The official website for paying fines is temporarily closed due to suspected hacking. According to the authorities, no important personal data was stolen. Users must still pay their fines through other means.",
+            "stakes": [
+              "When will the online fine payment service be able to reopen safely?",
+              "What IT vulnerabilities allowed this intrusion attempt?",
+              "How will the state strengthen the protection of its public-facing administrative platforms?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Multas en línea: suspensión de la página web oficial tras una sospecha de ataque",
+            "context": "El sitio de pago electrónico de multas permite a los ciudadanos abonar sus infracciones de forma digital a través de una plataforma administrada por el Estado.",
+            "summary": "El acceso al portal de pago electrónico de multas fue interrumpido preventivamente debido a la sospecha de un ciberataque. Según las primeras comprobaciones, ningún dato personal completo habría sido robado por terceros. Solo se habrían visto afectados números parciales de tarjetas bancarias y referencias de sanciones. Las autoridades administrativas recuerdan que la suspensión del sitio no exime a los usuarios de la obligación de pagar sus multas. Se mantienen disponibles canales alternativos mientras se finalizan las comprobaciones de seguridad.",
+            "plain": "EN CLARO: La página web oficial para pagar las multas está cerrada temporalmente debido a una sospecha de pirateo informático. Según las autoridades, no se ha robado ningún dato personal importante. Los usuarios deben pagar sus multas de todos modos por otros medios.",
+            "stakes": [
+              "¿Cuándo podrá reabrir con total seguridad el servicio de pago electrónico de multas?",
+              "¿Qué vulnerabilidades informáticas permitieron este intento de intrusión?",
+              "¿Cómo reforzará el Estado la protección de sus plataformas administrativas destinadas al gran público?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "sfc86a3aed3",
+        "topic": "environnement",
+        "title": "Anglet : une vague submersion blesse cinq personnes durant la tempête Diane",
+        "context": "Lors des dépressions hivernales sur l'Atlantique, le littoral aquitain est soumis à de puissantes houles et à un risque élevé de vagues submersions près de la côte.",
+        "summary": "Le jeudi 24 décembre après-midi, une vague soudaine a balayé l'esplanade des Gascons située sur la commune d'Anglet. Le phénomène s'est produit au cours du passage de la tempête Diane sur la région. Au total, 17 personnes présentes sur le front de mer ont été emportées par le flot d'eau. L'incident a fait cinq blessés parmi les promeneurs, mais aucune victime déplorée n'est à regretter. Le maire de la commune a qualifié cette lame d'une ampleur exceptionnelle.",
+        "plain": "EN CLAIR : À Anglet, une énorme vague causée par la tempête Diane a déferlé sur une promenade le 24 décembre. Dix-sept promeneurs ont été emportés et cinq d'entre eux ont été blessés, mais personne n'est mort.",
+        "chart": null,
+        "stakes": [
+          "Comment améliorer les systèmes d'alerte sur les digues et esplanades lors des tempêtes ?",
+          "Quel impact l'intensification des tempêtes aura-t-elle sur l'aménagement du littoral ?",
+          "Les consignes de sécurité émises par les autorités locales sont-elles adaptées au grand public ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "«On s’est tous retrouvés sous l’eau» : une vague hors norme emporte 17 personnes à Anglet",
+            "link": "https://www.liberation.fr/societe/on-sest-tous-retrouves-sous-leau-une-vague-hors-norme-emporte-17-personnes-a-anglet-20261225_TKIUAZEKJJFMDJUWNBWLGLNTOU/",
+            "publishedAt": "2026-12-25T11:24:34.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": null,
+        "i18n": {
+          "en": {
+            "title": "Anglet: wave overtopping injures five people during Storm Diane",
+            "context": "During winter depressions over the Atlantic, the Aquitaine coastline is subject to powerful swells and a high risk of wave overtopping near the coast.",
+            "summary": "On Thursday afternoon, December 24, a sudden wave swept across the Esplanade des Gascons located in the municipality of Anglet. The phenomenon occurred during the passage of Storm Diane over the region. In total, 17 people present on the seafront were swept away by the flood of water. The incident caused five injuries among walkers, but no casualties were reported. The mayor of the municipality described this wave as being of exceptional magnitude.",
+            "plain": "IN SHORT: In Anglet, a massive wave caused by Storm Diane swept over a promenade on December 24. Seventeen walkers were carried away and five of them were injured, but no one died.",
+            "stakes": [
+              "How can warning systems on dikes and esplanades be improved during storms?",
+              "What impact will the intensification of storms have on coastal development?",
+              "Are the safety guidelines issued by local authorities adapted to the general public?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Anglet: un golpe de mar hiere a cinco personas durante la tormenta Diane",
+            "context": "Durante las depresiones invernales en el Atlántico, el litoral de Aquitania está somete a fuertes marejadas y a un elevado riesgo de inundación por rebase de olas cerca de la costa.",
+            "summary": "El jueves 24 de diciembre por la tarde, una ola repentina barrió la Explanada de los Gascones, situada en el municipio de Anglet. El fenómeno se produjo durante el paso de la tormenta Diane por la región. En total, 17 personas presentes en el paseo marítimo fueron arrastradas por la corriente de agua. El incidente dejó cinco heridos entre los transeúntes, pero no hay que lamentar ninguna víctima mortal. El alcalde del municipio calificó esta ola de una magnitud excepcional.",
+            "plain": "EN CLARO: En Anglet, una ola gigante provocada por la tormenta Diane arrasó un paseo marítimo el 24 de diciembre. Diecisiete paseantes fueron arrastrados y cinco de ellos resultaron heridos, pero nadie murió.",
+            "stakes": [
+              "¿Cómo mejorar los sistemas de alerta en los diques y explanadas durante las tormentas?",
+              "¿Qué impacto tendrá la intensificación de las tormentas en la ordenación del litoral?",
+              "¿Son adecuadas para el gran público las consignas de seguridad emitidas por las autoridades locales?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s15f2af9f60",
+        "topic": "environnement",
+        "title": "Météo de Noël : des températures supérieures aux moyennes en France",
+        "context": "Météo-France évalue les conditions météorologiques nationales en comparant les températures observées quotidiennement aux moyennes calculées sur plusieurs décennies.",
+        "summary": "La période des fêtes de fin d'année se caractérise par des températures particulièrement douces sur la France. D'après Météo-France, l'indicateur thermique national pour la journée de Noël doit se situer environ 4 degrés Celsius au-dessus des normales de saison. Les relevés indiquent des maximales atteignant jusqu'à 23°C dans la région du Roussillon. Cette situation illustre la persistance d'épisodes de douceur marquée durant les mois d'hiver sur le territoire.",
+        "plain": "EN CLAIR : Noël 2026 s'accompagne d'une météo très douce sur l'ensemble de la France. Les températures dépassent d'environ 4 degrés les normales de saison, avec des pointes à 23°C dans le Sud.",
+        "chart": null,
+        "stakes": [
+          "Cette douceur hivernale répété est-elle une conséquence directe du réchauffement climatique ?",
+          "Quel impact ces températures douces ont-elles sur les stations de ski et le tourisme de montagne ?",
+          "Comment les cultures agricoles réagissent-elles à ces anomalies thermiques en plein hiver ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Jusqu'à 23°C dans le Roussillon : pour Noël, une météo avec des températures au-dessus de la normale",
+            "link": "https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-25T10:56:03.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/An7IQbB0zHp-NI-4bjf8ZOSRvGw/0x275:4198x2636/432x243/filters:format(jpg)/2026/12/25/6b2e21ee5ac4a955231069.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Christmas weather: temperatures above average in France",
+            "context": "Météo-France assesses national weather conditions by comparing daily observed temperatures to averages calculated over several decades.",
+            "summary": "The end-of-year holiday period is characterized by particularly mild temperatures across France. According to Météo-France, the national thermal indicator for Christmas Day is expected to be about 4 degrees Celsius above seasonal norms. Readings indicate maximums reaching up to 23°C in the Roussillon region. This situation illustrates the persistence of marked mild spells during the winter months across the territory.",
+            "plain": "IN SHORT: Christmas 2026 brings very mild weather across the whole of France. Temperatures are about 4 degrees above seasonal norms, with peaks of 23°C in the South.",
+            "stakes": [
+              "Is this repeated winter mildness a direct consequence of global warming?",
+              "What impact do these mild temperatures have on ski resorts and mountain tourism?",
+              "How are agricultural crops reacting to these thermal anomalies in the middle of winter?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Tiempo de Navidad: temperaturas superiores a la media en Francia",
+            "context": "Météo-France evalúa las condiciones meteorológicas nacionales comparando las temperaturas observadas diariamente con las medias calculadas a lo largo de varias décadas.",
+            "summary": "El periodo festivo de fin de año se caracteriza por unas temperaturas particularmente suaves en toda Francia. Según Météo-France, se prevé que el indicador térmico nacional para el día de Navidad se sitúe unos 4 grados Celsius por encima de las normas estacionales. Los registros indican máximas de hasta 23 °C en la región de Rosellón. Esta situación ilustra la persistencia de episodios de notable suavidad durante los meses de invierno en el territorio.",
+            "plain": "EN CLARA: La Navidad de 2026 viene acompañada de un tiempo muy suave en toda Francia. Las temperaturas superan en unos 4 grados las normas estacionales, con picos de 23 °C en el sur.",
+            "stakes": [
+              "¿Es esta repetida suavidad invernal una consecuencia directa del calentamiento global?",
+              "¿Qué impacto tienen estas temperaturas suaves en las estaciones de esquí y el turismo de montaña?",
+              "¿Cómo reaccionan los cultivos agrícolas ante estas anomalías térmicas en pleno invierno?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s01d3d283fb",
+        "topic": "societe",
+        "title": "Ploemeur : deux personnes meurent noyées après le coup de mer du 24 décembre",
+        "context": "La plage des Kaolins, située sur la commune de Ploemeur dans le Morbihan, est reconnue pour sa forte exposition aux vagues et pour la dangerosité de ses courants littoraux.",
+        "summary": "Un drame maritime s'est déroulé sur la côte bretonne le jeudi 24 décembre. Une habitante de Ploemeur âgée d'une cinquantaine d'années se promenait avec son chien lorsqu'elle a été happée par une vague. Un jeune homme âgé d'une vingtaine d'années s'est jeté à l'eau afin de lui venir en aide. Les deux personnes ont perdu la vie noyées malgré l'intervention des secours. L'événement survenu à la veille des fêtes suscite une vive émotion au sein de la collectivité locale.",
+        "plain": "EN CLAIR : Une promeneuse a été emportée par la mer à Ploemeur le 24 décembre. Un jeune homme a sauté à l'eau pour essayer de la sauver, mais tous les deux se sont noyés.",
+        "chart": null,
+        "stakes": [
+          "Quels dispositifs de sécurité ou de prévention installer sur les plages exposées aux fortes houles ?",
+          "Comment sensibiliser plus efficacement les riverains aux dangers des vagues du littoral en hiver ?",
+          "Quelles dispositions particulières prendre face à l'affluence de promeneurs durant les périodes de tempête ?"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Deux personnes meurent noyées à Ploemeur, près de Lorient",
+            "link": "https://www.liberation.fr/societe/deux-personnes-meurent-noyees-a-ploemeur-pres-de-lorient-20261225_GGJ7TFAAXNCQ3E7H4KJIWL6VXE/",
+            "publishedAt": "2026-12-25T10:59:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Il s’est jeté à l’eau pour la sauver : deux personnes se noient la veille de Noël sur cette plage du Morbihan réputée dangereuse",
+            "link": "https://www.ouest-france.fr/societe/faits-divers/il-sest-jete-a-leau-pour-la-sauver-deux-personnes-se-noient-la-veille-de-noel-sur-cette-plage-du-morbihan-reputee-dangereuse-5b281760-0048-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-25T11:22:56.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZjJmYTY4OGE0Njc0MjAyODk5NDgwNDM4YTVlNjMyZjg?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=705da9c8f06922953d3e9a16cbf88315faf1e4506fced2495b689435a6a4ea3b",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/societe/faits-divers/il-sest-jete-a-leau-pour-la-sauver-deux-personnes-se-noient-la-veille-de-noel-sur-cette-plage-du-morbihan-reputee-dangereuse-5b281760-0048-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        "i18n": {
+          "en": {
+            "title": "Ploemeur: two people drown after the December 24 storm surge",
+            "context": "The Kaolins beach, located in the municipality of Ploemeur in Morbihan, is known for its high exposure to waves and the danger of its coastal currents.",
+            "summary": "A maritime tragedy occurred on the Breton coast on Thursday, December 24. A resident of Ploemeur in her fifties was walking with her dog when she was swept away by a wave. A young man in his twenties jumped into the water to help her. Both lost their lives by drowning despite the intervention of rescue services. The event, occurring on the eve of the holidays, has sparked deep emotion within the local community.",
+            "plain": "IN SHORT: A female walker was swept away by the sea in Ploemeur on December 24. A young man jumped into the water to try to save her, but both drowned.",
+            "stakes": [
+              "What safety or prevention measures should be installed on beaches exposed to heavy swells?",
+              "How to more effectively raise awareness among local residents about the dangers of coastal waves in winter?",
+              "What special arrangements should be made in the face of the influx of walkers during storm periods?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Ploemeur: dos personas mueren ahogadas tras el temporal marítimo del 24 de diciembre",
+            "context": "La playa de los Kaolins, situada en el municipio de Ploemeur, en Morbihan, es conocida por su gran exposición a las olas y por la peligrosidad de sus corrientes litorales.",
+            "summary": "Un drama marítimo tuvo lugar en la costa bretona el jueves 24 de diciembre. Una vecina de Ploemeur de unos cincuenta años paseaba con su perro cuando fue arrastrada por una ola. Un joven de unos veinte años se lanzó al agua para auxiliarla. Ambas personas perdieron la vida ahogadas a pesar de la intervención de los servicios de emergencia. El suceso, ocurrido en vísperas de las fiestas, suscita una profunda emoción en el seno de la comunidad local.",
+            "plain": "EN CLARA: Una paseante fue arrastrada por el mar en Ploemeur el 24 de diciembre. Un joven se lanzó al agua para intentar salvarla, pero ambos se ahogaron.",
+            "stakes": [
+              "¿Qué dispositivos de seguridad o prevención deben instalarse en las playas expuestas a fuertes marejadas?",
+              "¿Cómo concienciar de forma más eficaz a los vecinos sobre los peligros de las olas del litoral en invierno?",
+              "¿Qué disposiciones particulares deben adoptarse ante la afluencia de paseantes durante los periodos de tempestad?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "se4f6e2682d",
+        "topic": "economie",
+        "title": "Mascotte du loup : des agriculteurs interpellent l'enseigne Intermarché",
+        "context": "Le monde agricole suit avec attention l'image véhiculée sur les grands prédateurs dans les supports de communication et les campagnes publicitaires de la grande distribution.",
+        "summary": "Des agriculteurs ont adressé une lettre ouverte aux dirigeants du groupe de distribution Intermarché. Ils demandent à l'enseigne de cesser d'employer sa mascotte représentant un loup. Les signataires estiment que cette figure commerciale transmet une vision erronée de l'animal et occulte les difficultés vécues par les éleveurs face à la prédation. L'initiative illustre les tensions récurrentes autour de la perception de la faune sauvage et de la protection des troupeaux.",
+        "plain": "EN CLAIR : Des agriculteurs ont écrit à la direction d'Intermarché pour demander le retrait de leur mascotte en forme de loup. Selon eux, ce personnage donne une image fausse de l'animal alors que les élevages subissent des attaques.",
+        "chart": null,
+        "stakes": [
+          "La grande distribution modifiera-t-elle ses campagnes pour répondre aux demandes des éleveurs ?",
+          "Comment concilier les impératifs de la communication de marque et les sensibilités ruraux ?",
+          "Quelles suites cette protestation aura-t-elle sur le débat relatif à la présence du loup en France ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "«C’est sur des idées qui sont complètement fausses»: des agriculteurs s’élèvent contre le loup d’Intermarché",
+            "link": "https://www.lefigaro.fr/conso/c-est-sur-des-idees-qui-sont-completement-fausses-des-agriculteurs-s-elevent-contre-le-loup-d-intermarche-20261225",
+            "publishedAt": "2026-12-25T11:26:24.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/1920x807_crop/2026/12/25/979e75ec6bd2676df3357151762abd59efb6acba70923fe1fb52859670e37a8f.PNG",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/conso/c-est-sur-des-idees-qui-sont-completement-fausses-des-agriculteurs-s-elevent-contre-le-loup-d-intermarche-20261225"
+        },
+        "i18n": {
+          "en": {
+            "title": "Wolf mascot: farmers call out the Intermarché supermarket chain",
+            "context": "The agricultural world closely monitors the image conveyed of large predators in communication materials and advertising campaigns of mass retail.",
+            "summary": "Farmers have sent an open letter to the executives of the Intermarché retail group. They are asking the brand to stop using its mascot representing a wolf. The signatories believe that this commercial figure conveys a mistaken view of the animal and obscures the difficulties experienced by breeders facing predation. The initiative illustrates recurring tensions around the perception of wildlife and the protection of herds.",
+            "plain": "IN SHORT: Farmers have written to Intermarché management to request the removal of their wolf mascot. According to them, this character gives a false image of the animal while livestock farms suffer attacks.",
+            "stakes": [
+              "Will large retail chains modify their campaigns to meet the demands of breeders?",
+              "How to reconcile the imperatives of brand communication and rural sensitivities?",
+              "What consequences will this protest have on the debate regarding the presence of the wolf in France?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Mascota del lobo: agricultores interpelan a la cadena Intermarché",
+            "context": "El mundo agrícola sigue con atención la imagen que se transmite de los grandes depredadores en los soportes de comunicación y las campañas publicitarias de la gran distribución.",
+            "summary": "Unos agricultores han dirigido una carta abierta a los dirigentes del grupo de distribución Intermarché. Piden a la enseña que deje de emplear su mascota que representa a un lobo. Los firmantes estiman que esta figura comercial transmite una visión errónea del animal y oculta las dificultades que viven los ganaderos frente a la depredación. La iniciativa ilustra las tensiones recurrentes en torno a la percepción de la fauna salvaje y la protección de los rebaños.",
+            "plain": "EN CLARA: Unos agricultores han escrito a la dirección de Intermarché para pedir la retirada de su mascota en forma de lobo. Según ellos, este personaje da una imagen falsa del animal mientras las explotaciones ganaderas sufren ataques.",
+            "stakes": [
+              "¿Modificará la gran distribución sus campañas para responder a las demandas de los ganaderos?",
+              "¿Cómo conciliar los imperativos de la comunicación de marca y las sensibilidades rurales?",
+              "¿Qué consecuencias tendrá esta protesta en el debate relativo a la presencia del lobo en Francia?"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s5a0bb96178",
+        "topic": "environnement",
+        "title": "Guadeloupe : des plants in vitro pour adapter la banane au climat",
+        "context": "La filière bananière en Guadeloupe affronte les conséquences directes des perturbations climatiques ainsi que le développement de maladies des cultures.",
+        "summary": "En Guadeloupe, la production agricole cherche à s'adapter aux contraintes sanitaires et météorologiques grandissantes. Pour contrer les épisodes climatiques extrêmes et les parasites, certains éleveurs et producteurs testent l'usage de plants plus résistants créés en laboratoire. L'enjeu repose sur la capacité de ces vitroplants à survivre et à produire dans des conditions environnementales détériorées. Cette démarche d'innovation scientifique vise à garantir la continuité de la culture de la banane française sur le territoire insulaire.",
+        "plain": "EN CLAIR : En Guadeloupe, des bananiers créés en laboratoire sont plantés pour résister au réchauffement climatique et aux maladies. Les producteurs espèrent ainsi sauver la culture de la banane sur l'île.",
+        "chart": null,
+        "stakes": [
+          "Ces plants conçus en laboratoire parviendront-ils à s'acclimater durablement sur le terrain ?",
+          "Cette technologie permettra-t-elle de préserver le modèle économique des producteurs de bananes ?",
+          "Quel sera l'impact de ces méthodes sur la réduction des traitements chimiques en agriculture ?"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "\"L'espoir, c'est que ces vitroplants arrivent à survivre\" : en Guadeloupe, il se bat pour sauver la banane française",
+            "link": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/l-espoir-c-est-que-ces-vitroplants-arrivent-a-survivre-en-guadeloupe-il-se-bat-pour-sauver-la-banane-francaise_8343059.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-24T15:16:59.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/plsDU54sB7NWpJqCtgDcnGFYYko/0x0:1477x830/432x243/filters:format(jpg)/2026/12/24/6b2d36bbced80382595396.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/l-espoir-c-est-que-ces-vitroplants-arrivent-a-survivre-en-guadeloupe-il-se-bat-pour-sauver-la-banane-francaise_8343059.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Guadeloupe: in vitro plants to adapt bananas to the climate",
+            "context": "The banana industry in Guadeloupe is facing the direct consequences of climate disruptions as well as the development of crop diseases.",
+            "summary": "In Guadeloupe, agricultural production is seeking to adapt to growing health and weather constraints. To counter extreme weather episodes and pests, certain growers and producers are testing the use of more resistant plants created in the laboratory. The challenge rests on the ability of these vitroplants to survive and produce under deteriorated environmental conditions. This scientific innovation approach aims to guarantee the continuity of French banana cultivation in the island territory.",
+            "plain": "IN SHORT: In Guadeloupe, laboratory-created banana plants are being grown to resist global warming and diseases. Producers hope to save the island's banana cultivation this way.",
+            "stakes": [
+              "Will these plants designed in the laboratory manage to acclimatize sustainably in the field?",
+              "Will this technology help preserve the economic model of banana producers?",
+              "What will be the impact of these methods on reducing chemical treatments in agriculture?"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Guadalupe: plantas in vitro para adaptar el banano al clima",
+            "context": "El sector bananero en Guadalupe se enfrenta a las consecuencias directas de las perturbaciones climáticas, así como al desarrollo de enfermedades de los cultivos.",
+            "summary": "En Guadalupe, la producción agrícola busca adaptarse a las crecientes limitaciones sanitarias y meteorológicas. Para contrarrestar los episodios climáticos extremos y los parásitos, algunos agricultores y productores están probando el uso de plantas más resistentes creadas en laboratorio. El reto reside en la capacidad de estas vitroplantas para sobrevivir y producir en condiciones ambientales deterioradas. Este enfoque de innovación científica tiene como objetivo garantizar la continuidad del cultivo del plátano francés en el territorio insular.",
+            "plain": "EN CLARA: En Guadalupe se están plantando bananos creados en laboratorio para resistir al calentamiento global y a las enfermedades. Los productores esperan salvar así el cultivo del plátano en la isla.",
+            "stakes": [
+              "¿Lograrán aclimatarse de forma duradera sobre el terreno estas plantas diseñadas en laboratorio?",
+              "¿Permitirá esta tecnología preservar el modelo económico de los productores de plátanos?",
+              "¿Cuál será el impacto de estos métodos en la reducción de tratamientos químicos en la agricultura?"
+            ],
+            "chart": null
+          }
+        }
+      }
+    ],
+    "monde": [
+      {
+        "id": "sab3fa25ebf",
+        "topic": "international",
+        "title": "Ukraine : respect précaire du cessez-le-feu temporaire de Noël",
+        "context": "Depuis février 2022, un conflit armé oppose la Russie à l'Ukraine. Plusieurs pauses dans les combats ont été proposées à l'occasion des fêtes de fin d'année.",
+        "summary": "Une trêve de 48 heures décrétée pour Noël est entrée en vigueur entre les forces russes et ukrainiennes. Bien que l'intensité des combats ait diminué sur plusieurs secteurs du front, Kiev et Moscou s'accusent mutuellement de violations répétées de cet arrêt des combats. Le président ukrainien Volodymyr Zelensky et plusieurs gouvernements européens ont appelé à une prolongation de la pause. Le Kremlin a toutefois rejeté cette option, affirmant que le cessez-le-feu ne serait pas prolongé au-delà du délai initial.",
+        "plain": "EN CLAIR : Une trêve des combats de deux jours a été décidée pour la fête de Noël entre la Russie et l'Ukraine. Même si la situation est plus calme, les deux pays s'accusent déjà de n'avoir pas totalement respecté cet arrêt des tirs.",
+        "chart": null,
+        "stakes": [
+          "Pérennité des futures négociations de paix",
+          "Protection des populations civiles proches du front",
+          "Maintien de l'approvisionnement énergétique ukrainien"
+        ],
+        "sources": [
+          {
+            "name": "L'Express",
+            "title": "Guerre en Ukraine : Kiev et Moscou observent un fragile cessez-le-feu pour Noël",
+            "link": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-et-moscou-observent-un-fragile-cessez-le-feu-pour-noel-LERIEQXR5VDKBIPJIF3VAYA66Q/",
+            "publishedAt": "2026-12-24T16:12:16.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+            "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-25T09:57:25.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "BBC News",
+            "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+            "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-24T17:14:35.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "BBC News",
+            "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+            "link": "https://www.bbc.co.uk/news/videos/c9e88dn0m567o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-24T14:15:54.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "NPR",
+            "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+            "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+            "publishedAt": "2026-12-24T14:40:34.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Hours into holiday ceasefire, Ukraine and Russia allege violations",
+            "link": "https://www.washingtonpost.com/world/2026/12/24/hours-into-holiday-ceasefire-ukraine-russia-allege-violations/",
+            "publishedAt": "2026-12-24T15:00:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect",
+            "link": "https://www.foxnews.com/world/zelenskyy-reports-violations-russian-side-trump-brokered-ukraine-ceasefire-goes-effect",
+            "publishedAt": "2026-12-24T14:12:42.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "ANSA",
+            "title": "Ultime ore di tregua per il Natale tra Russia e Ucraina. Mosca denuncia violazioni",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/trump-ho-sentito-putin-e-zelensky-speriamo-che-laccordo-regga_12ec7d40-7b00-41e9-8cfd-852f03b403bf.html",
+            "publishedAt": "2026-12-25T09:38:33.000Z",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "image": {
+          "url": "https://www.lexpress.fr/resizer/v2/VMBBJPRUCNFERPK4ENPFPGQSEY.JPG?auth=bfdfde7275f918c406ca3e902a38b2e4716500f67d0f9338bb312db4d017dd44&smart=true&width=4856&height=3129",
+          "credit": "L'Express",
+          "link": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-kiev-et-moscou-observent-un-fragile-cessez-le-feu-pour-noel-LERIEQXR5VDKBIPJIF3VAYA66Q/"
+        },
+        "i18n": {
+          "en": {
+            "title": "Ukraine: precarious observance of the temporary Christmas ceasefire",
+            "context": "Since February 2022, an armed conflict has opposed Russia and Ukraine. Several pauses in the fighting have been proposed on the occasion of the end-of-year holidays.",
+            "summary": "A 48-hour truce decreed for Christmas came into force between Russian and Ukrainian forces. Although the intensity of fighting has decreased in several sectors of the front, Kyiv and Moscow accuse each other of repeated violations of this cessation of combat. Ukrainian President Volodymyr Zelensky and several European governments have called for an extension of the pause. However, the Kremlin rejected this option, stating that the ceasefire would not be extended beyond the initial deadline.",
+            "plain": "IN SHORT: A two-day combat truce was decided for Christmas between Russia and Ukraine. Even though the situation is calmer, both countries already accuse each other of not fully respecting this halt in firing.",
+            "stakes": [
+              "Sustainability of future peace negotiations",
+              "Protection of civilian populations near the front",
+              "Maintenance of Ukrainian energy supply"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Ucrania: respeto precario del alto el fuego temporal de Navidad",
+            "context": "Desde febrero de 2022, un conflicto armado enfrenta a Rusia y Ucrania. Se han propuesto varias pausas en los combates con motivo de las fiestas de fin de año.",
+            "summary": "Una tregua de 48 horas decretada por Navidad ha entrado en vigor entre las fuerzas rusas y ucranianas. Aunque la intensidad de los combates ha disminuido en varios sectores del frente, Kiev y Moscú se acusan mutuamente de violaciones reiteradas de este cese de los combates. El presidente ucraniano, Volodímir Zelenski, y varios gobiernos europeos han pedido una prórroga de la pausa. Sin embargo, el Kremlin ha rechazado esta opción, afirmando que el alto el fuego no se prolongará más allá del plazo inicial.",
+            "plain": "EN CLARA: Se ha decidido una tregua en los combates de dos días por Navidad entre Rusia y Ucrania. Aunque la situación está más tranquila, ambos países ya se acusan mutuamente de no haber respetado totalmente este alto el fuego.",
+            "stakes": [
+              "Sostenibilidad de las futuras negociaciones de paz",
+              "Protección de las poblaciones civiles cercanas al frente",
+              "Mantenimiento del suministro energético ucraniano"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s8cf3f4d43d",
+        "topic": "international",
+        "title": "Tensions entre Washington et La Havane sur une option militaire",
+        "context": "Les relations diplomatiques entre les États-Unis et Cuba connaissent un vif regain de tension. L'administration américaine multiplie les prises de position fermes à l'égard de l'île caribéenne.",
+        "summary": "Le président américain Donald Trump a déclaré qu'il prendrait une décision dans les prochaines semaines concernant une éventuelle opération militaire contre Cuba. Face à ces déclarations, le gouvernement chinois a exhorté Washington à renoncer à toute menace ou recours à la force. À Cuba, la population se prépare à d'éventuelles frappes par des exercices scolaires et le déclenchement de sirènes. Des discussions officielles se poursuivraient néanmoins entre les responsables américains et cubains.",
+        "plain": "EN CLAIR : Les États-Unis évoquent la possibilité d'une action militaire contre Cuba d'ici quelques semaines. La Chine a demandé au gouvernement américain d'arrêter ces menaces, tandis que la population cubaine s'organise face au risque d'attaques.",
+        "chart": null,
+        "stakes": [
+          "Risque de déstabilisation régionale dans les Caraïbes",
+          "Évolution des relations bilatérales sino-américaines",
+          "Sécurité des populations civiles à Cuba"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "La Chine appelle les Etats-Unis à « cesser leurs menaces de recours à la force » contre Cuba",
+            "link": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html",
+            "publishedAt": "2026-12-25T08:25:58.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "Menaces sur Cuba : Pékin met en garde Washington contre toute intervention militaire",
+            "link": "https://www.lejdd.fr/International/menaces-sur-cuba-pekin-met-en-garde-washington-contre-toute-intervention-militaire-192162",
+            "publishedAt": "2026-12-25T11:28:05.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills",
+            "link": "https://www.wsj.com/world/americas/cuba-is-bracing-for-possible-u-s-strike-with-air-raid-sirens-and-school-drills-9e4cc346?mod=rss_worldnews",
+            "publishedAt": "2026-12-25T01:00:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Fox News",
+            "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
+            "link": "https://www.foxnews.com/world/trump-weighs-iran-cuba-christmas-eve-remarks-following-norad-calls-warns-tehran-better-behave",
+            "publishedAt": "2026-12-24T23:59:05.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "China says U.S. should ‘cease threats of force’ against Cuba",
+            "link": "https://www.thehindu.com/news/international/china-says-us-should-cease-threats-of-force-against-cuba/article71855885.ece",
+            "publishedAt": "2026-12-25T09:23:30.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "China says US should ‘cease threats of force’ against Cuba",
+            "link": "https://www.straitstimes.com/world/united-states/china-says-us-should-cease-threats-of-force-against-cuba",
+            "publishedAt": "2026-12-25T08:24:00.000Z",
+            "lang": "en",
+            "country": "SG"
+          },
+          {
+            "name": "El País",
+            "title": "Trump asegura que decidirá en las próximas semanas si es necesaria una acción militar de Estados Unidos en Cuba",
+            "link": "https://elpais.com/us/2026-12-25/trump-asegura-que-decidira-en-las-proximas-semanas-si-es-necesaria-una-accion-militar-de-estados-unidos-en-cuba.html",
+            "publishedAt": "2026-12-25T09:32:20.000Z",
+            "lang": "es",
+            "country": "ES"
+          },
+          {
+            "name": "ANSA",
+            "title": "Pechino agli Usa: \"Cessino le minacce di ricorso alla forza contro Cuba\"",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/pechino-agli-usa-cessi-le-minacce-di-ricorso-alla-forza-contro-cuba_d446ca55-bd2a-48a6-87df-1375163d8fa2.html",
+            "publishedAt": "2026-12-25T08:28:30.000Z",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/17/157/0/3723/1861/644/322/60/0/64c0c62_ftp-1-lwm9rbyckj3m-2026-12-17t222447z-933186975-rc291palby3x-rtrmadp-3-cuba-assembly.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/la-chine-appelle-les-etats-unis-a-cesser-leurs-menaces-de-recours-a-la-force-contre-cuba_6825242_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Tensions between Washington and Havana over a military option",
+            "context": "Diplomatic relations between the United States and Cuba are experiencing a sharp resurgence of tension. The US administration is stepping up firm stances regarding the Caribbean island.",
+            "summary": "US President Donald Trump stated that he would make a decision in the coming weeks regarding a potential military operation against Cuba. Faced with these statements, the Chinese government urged Washington to renounce any threat or use of force. In Cuba, the population is preparing for potential strikes through school drills and the sounding of sirens. Official discussions nevertheless continue between US and Cuban officials.",
+            "plain": "IN SHORT: The United States is raising the possibility of military action against Cuba within a few weeks. China has asked the US government to stop these threats, while the Cuban population is organizing against the risk of attacks.",
+            "stakes": [
+              "Risk of regional destabilization in the Caribbean",
+              "Evolution of US-China bilateral relations",
+              "Security of civilian populations in Cuba"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Tensiones entre Washington y La Habana por una opción militar",
+            "context": "Las relaciones diplomáticas entre Estados Unidos y Cuba experimentan un vivo repunte de tensión. La administración estadounidense multiplica las posturas firmes respecto a la isla caribeña.",
+            "summary": "El presidente estadounidense, Donald Trump, declaró que tomaría una decisión en las próximas semanas sobre una posible operación militar contra Cuba. Ante estas declaraciones, el gobierno chino instó a Washington a renunciar a cualquier amenaza o uso de la fuerza. En Cuba, la población se prepara ante posibles ataques mediante simulacros escolares y el encendido de sirenas. No obstante, las conversaciones oficiales continúan entre los responsables estadounidenses y cubanos.",
+            "plain": "EN CLARA: Estados Unidos plantea la posibilidad de una acción militar contra Cuba en las próximas semanas. China ha pedido al gobierno estadounidense que detenga estas amenazas, mientras la población cubana se organiza ante el riesgo de ataques.",
+            "stakes": [
+              "Riesgo de desestabilización regional en el Caribe",
+              "Evolución de las relaciones bilaterales entre China y Estados Unidos",
+              "Seguridad de las poblaciones civiles en Cuba"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s089bf85c0a",
+        "topic": "environnement",
+        "title": "RD Congo : plus de cent morts dans des inondations à Kinshasa",
+        "context": "Kinshasa, la capitale de la République démocratique du Congo, compte environ 17 millions d'habitants. La métropole fait régulièrement face à des infrastructures fragiles lors de pluies diluviennes.",
+        "summary": "Des précipitations violentes survenues en deux vagues nocturnes ont provoqué d'importants dégâts matériels et des effondrements d'habitations à Kinshasa. Le bilan officiel s'élève à au moins 115 morts et 12 personnes portées disparues. Face à la stagnation des eaux et aux destructions, les autorités sanitaires alertent sur le risque d'une épidémie de choléra, une maladie infectieuse grave. Des opérations de secours se poursuivent dans les zones sinistrées.",
+        "plain": "EN CLAIR : De très fortes pluies ont dévasté la capitale de la République démocratique du Congo en deux nuits, tuant plus de 110 personnes. Les autorités craignent désormais le développement de maladies transmises par l'eau souillée.",
+        "chart": {
+          "title": "Bilan humain par nuit de précipitations à Kinshasa",
+          "unit": "morts",
+          "items": [
+            {
+              "label": "Nuit de lundi à mardi",
+              "value": 34
+            },
+            {
+              "label": "Nuit de mercredi à jeudi",
+              "value": 81
+            }
+          ],
+          "source": {
+            "name": "Le Monde (International)",
+            "link": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html"
+          }
+        },
+        "stakes": [
+          "Prévention des épidémies infectieuses après la catastrophe",
+          "Relogement d'urgence des familles sinistrées",
+          "Capacité des infrastructures urbaines à résister aux intempéries"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "RDC : au moins 115 morts et 12 disparus à Kinshasa à la suite des pluies diluviennes",
+            "link": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html",
+            "publishedAt": "2026-12-25T09:35:17.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "La Croix",
+            "title": "RD-Congo : au moins 115 morts après des pluies diluviennes à Kinshasa",
+            "link": "https://www.la-croix.com/international/rd-congo-au-moins-115-morts-apres-des-pluies-diluviennes-a-kinshasa-20261225",
+            "publishedAt": "2026-12-25T09:55:11.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Tagesschau",
+            "title": "Nach schweren Überschwemmungen im Kongo warnen Behörden vor Cholera-Ausbruch",
+            "link": "https://www.tagesschau.de/video/video-1706746.html",
+            "publishedAt": "2026-12-25T11:20:10.000Z",
+            "lang": "de",
+            "country": "DE"
+          },
+          {
+            "name": "ANSA",
+            "title": "Almeno 115 morti e 12 dispersi dopo le inondazioni a Kinshasa",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/25/almeno-115-morti-e-12-dispersi-dopo-le-inondazioni-a-kinshasa_00222f40-5a5c-402f-aee5-379570429fc6.html",
+            "publishedAt": "2026-12-25T09:24:30.000Z",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/24/194/0/3000/1500/644/322/60/0/832ee32_ftp-1-j4gw8x0onvrd-777af3970579405598a5f222cdf76ca8-1-f9119cfa117643d2a0947889cb929d35.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/afrique/article/2026/12/25/rdc-au-moins-115-morts-et-12-disparus-a-kinshasa-a-la-suite-des-pluies-diluviennes_6825246_3212.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "DR Congo: Over a hundred dead in Kinshasa floods",
+            "context": "Kinshasa, the capital of the Democratic Republic of the Congo, has a population of about 17 million. The metropolis regularly faces fragile infrastructure during torrential rains.",
+            "summary": "Violent precipitation occurring in two nocturnal waves caused significant material damage and house collapses in Kinshasa. The official death toll stands at least 115 dead, with 12 people missing. Faced with stagnant water and destruction, health authorities are warning of the risk of a cholera epidemic, a serious infectious disease. Rescue operations are continuing in the disaster-affected areas.",
+            "plain": "IN SHORT: Very heavy rains devastated the capital of the Democratic Republic of the Congo over two nights, killing more than 110 people. Authorities now fear the spread of waterborne diseases.",
+            "stakes": [
+              "Prevention of infectious epidemics after the disaster",
+              "Emergency relocation of affected families",
+              "Capacity of urban infrastructure to withstand bad weather"
+            ],
+            "chart": {
+              "title": "Human toll per night of precipitation in Kinshasa",
+              "unit": "deaths",
+              "labels": [
+                "Night from Monday to Tuesday",
+                "Night from Wednesday to Thursday"
+              ]
+            }
+          },
+          "es": {
+            "title": "República Democrática del Congo: más de cien muertos por inundaciones en Kinsasa",
+            "context": "Kinsasa, la capital de la República Democrática del Congo, cuenta con unos 17 millones de habitantes. La metrópoli se enfrenta regularmente a infraestructuras frágiles durante las lluvias torrenciales.",
+            "summary": "Las precipitaciones violentas ocurridas en dos oleadas nocturnas provocaron importantes daños materiales y derrumbes de viviendas en Kinsasa. El balance oficial asciende a al menos 115 muertos y 12 desaparecidos. Ante el estancamiento de las aguas y las destrucciónes, las autoridades sanitarias alertan sobre el riesgo de una epidemia de cólera, una enfermedad infecciosa grave. Las operaciones de rescate continúan en las zonas afectadas.",
+            "plain": "EN CLAVE: Unas lluvias muy fuertes devastaron la capital de la República Democrática del Congo durante dos noches, matando a más de 110 personas. Las autoridades temen ahora el desarrollo de enfermedades transmitidas por el agua contaminada.",
+            "stakes": [
+              "Prevención de epidemias infecciosas tras la catástrofe",
+              "Realojamiento de emergencia de las familias afectadas",
+              "Capacidad de las infraestructuras urbanas para resistir las inclemencias del tiempo"
+            ],
+            "chart": {
+              "title": "Balance humano por noche de precipitaciones en Kinsasa",
+              "unit": "muertos",
+              "labels": [
+                "Noche de lunes a martes",
+                "Noche de miércoles a jueves"
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": "sc21be6b074",
+        "topic": "societe",
+        "title": "Appel du pape Léon XIV pour la paix et la dignité humaine",
+        "context": "Chaque année lors des célébrations de Noël au Vatican, le chef de l'Église catholique adresse un message traditionnel portant sur les grands enjeux mondiaux contemporains.",
+        "summary": "Lors de sa bénédiction et de ses homélies de Noël, le pape Léon XIV a dénoncé les souffrances subies par les enfants dans les zones de guerre, mentionnant notamment l'Ukraine, Gaza et le Soudan. Le souverain pontife a également mis en garde contre le développement de l'intelligence artificielle lorsque la technologie est subordonnée aux profits financiers ou à la quête de pouvoir au détriment de la personne humaine. Il a appelé les responsables mondiaux à un réveil des consciences et au respect du droit international.",
+        "plain": "EN CLAIR : Le pape a profité des fêtes de Noël pour demander la fin des violences frappant les enfants dans les pays en guerre. Il a aussi mis en garde contre les dangers de l'intelligence artificielle si elle ne respecte pas la dignité humaine.",
+        "chart": null,
+        "stakes": [
+          "Prise en compte des règles humanitaires dans les conflits",
+          "Encadrement éthique des technologies émergentes",
+          "Impact de la parole spirituelle sur la diplomatie mondiale"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "Le pape dénonce « l’obscurité et le froid » dont souffrent les enfants en Ukraine, où « les victimes civiles sont de plus en plus nombreuses »",
+            "link": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+            "publishedAt": "2026-12-25T11:20:55.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Pope Leo, at Christmas, Tells Humanity to ‘Rediscover the Meaning of Life’",
+            "link": "https://www.nytimes.com/2026/12/25/world/europe/pope-leo-christmas-speech.html",
+            "publishedAt": "2026-12-25T11:16:30.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Times of India",
+            "title": "Christmas Sermon: Pope Leo warns AI and economic power threaten dignity; humanity must guide technology",
+            "link": "https://timesofindia.indiatimes.com/world/europe/pope-leo-warns-against-ai-risks-in-christmas-sermon/articleshow/137037391.cms",
+            "publishedAt": "2026-12-25T10:08:17.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Pope Leo XIV highlights challenges of AI in Christmas appeal for human dignity",
+            "link": "https://www.thehindu.com/news/international/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity/article71856190.ece",
+            "publishedAt": "2026-12-25T10:53:31.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Pope Leo, on Christmas Eve, appeals for unity in 'complicated' world",
+            "link": "https://www.thehindu.com/news/international/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/article71854607.ece",
+            "publishedAt": "2026-12-25T07:04:07.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Pope Leo issues Christmas ‘wake-up’ call over AI and global wars",
+            "link": "https://www.straitstimes.com/world/europe/pope-leo-sounds-alarm-about-ai-in-christmas-sermon",
+            "publishedAt": "2026-12-25T09:42:53.000Z",
+            "lang": "en",
+            "country": "SG"
+          },
+          {
+            "name": "El País",
+            "title": "León XIV denuncia las violaciones del derecho humanitario y el sufrimiento de los niños en Ucrania, Gaza y Sudán",
+            "link": "https://elpais.com/internacional/2026-12-25/leon-xiv-denuncia-las-violaciones-del-derecho-humanitario-y-el-sufrimiento-de-los-ninos-en-ucrania-gaza-y-sudan.html",
+            "publishedAt": "2026-12-25T11:22:04.000Z",
+            "lang": "es",
+            "country": "ES"
+          },
+          {
+            "name": "ANSA",
+            "title": "Il Papa: 'Guerre, ingiustizie e tecnologie, disprezzano il volto umano'",
+            "link": "https://www.ansa.it/vaticano/notizie/2026/12/25/il-papa-guerre-ingiustizie-e-tecnologie-disprezzano-il-volto-umano-_58e2e95f-65c4-4d2a-962b-619938cca9a3.html",
+            "publishedAt": "2026-12-25T09:53:10.000Z",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/25/87/0/2108/1054/644/322/60/0/0005f57_ftp-1-3fot9y6uc4hg-2026-12-25t110547z-1223960850-rc2zepa90ezr-rtrmadp-3-christmas-season-pope.JPG",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html"
+        },
+        "i18n": {
+          "en": {
+            "title": "Pope Leo XIV's appeal for peace and human dignity",
+            "context": "Each year during Christmas celebrations at the Vatican, the head of the Catholic Church delivers a traditional message focusing on major contemporary global issues.",
+            "summary": "During his Christmas blessing and homilies, Pope Leo XIV denounced the suffering endured by children in war zones, specifically mentioning Ukraine, Gaza, and Sudan. The Supreme Pontiff also warned against the development of artificial intelligence when the technology is subordinated to financial profits or the pursuit of power to the detriment of the human person. He called on world leaders to awaken their consciences and respect international law.",
+            "plain": "IN SHORT: The Pope used the Christmas festivities to call for an end to the violence hitting children in countries at war. He also warned against the dangers of artificial intelligence if it fails to respect human dignity.",
+            "stakes": [
+              "Observance of humanitarian rules in conflicts",
+              "Ethical regulation of emerging technologies",
+              "Impact of spiritual speech on global diplomacy"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Llamamiento del papa León XIV por la paz y la dignidad humana",
+            "context": "Cada año durante las celebraciones navideñas en el Vaticano, el jefe de la Iglesia católica dirige un mensaje tradicional sobre los grandes retos mundiales contemporáneos.",
+            "summary": "Durante su bendición y sus homilías de Navidad, el papa León XIV denuncio los sufrimientos padecidos por los niños en las zonas de guerra, mencionando en particular a Ucrania, Gaza y Sudán. El sumo pontífice también advirtió contra el desarrollo de la inteligencia artificial cuando la tecnología se subordina a los beneficios financieros o a la búsqueda de poder en detrimento de la persona humana. Hizo un llamamiento a los líderes mundiales para un despertar de las conciencias y el respeto del derecho internacional.",
+            "plain": "EN CLAVE: El papa aprovechó las fiestas navideñas para pedir el fin de la violencia que golpea a los niños en los países en guerra. También advirtió sobre los peligros de la inteligencia artificial si no respeta la dignidad humana.",
+            "stakes": [
+              "Respeto de las normas humanitarias en los conflictos",
+              "Regulación ética de las tecnologías emergentes",
+              "Impacto de la palabra espiritual en la diplomacia mundial"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s550945b02c",
+        "topic": "sciences_tech",
+        "title": "Les États-Unis durcissent les restrictions d'exportation de puces vers la Chine",
+        "context": "Les semi-conducteurs et puces électroniques de pointe constituent un enjeu stratégique majeur dans la compétition technologique et industrielle entre Washington et Pékin.",
+        "summary": "Le président américain a confirmé son intention de promulguer une loi restreignant la vente de puces informatiques avancées destinées à l'intelligence artificielle vers la Chine. Le texte accorde au pouvoir exécutif la possibilité d'accorder des dérogations au cas par cas. La Chine a fermement condamné cette initiative, promettant des mesures d'aide et de rétorsion. Cette décision suscite des inquiétudes sur les marchés internationaux quant à la stabilité du commerce mondial.",
+        "plain": "EN CLAIR : Washington s'apprête à signer un texte limitant les ventes de puces informatiques très performantes à la Chine. Pékin menace de réagir, ce qui relance les tensions commerciales entre les deux superpuissances.",
+        "chart": null,
+        "stakes": [
+          "Rivalité industrielle et technologique globale",
+          "Conséquences sur la chaîne mondiale d'approvisionnement en composants",
+          "Risques d'escalade commerciale entre Washington et Pékin"
+        ],
+        "sources": [
+          {
+            "name": "NPR",
+            "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+            "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+            "publishedAt": "2026-12-25T10:56:42.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "NPR",
+            "title": "Legislation aimed at curbing chip sales to adversaries draws concerns",
+            "link": "https://www.npr.org/2026/12/24/nx-s1-6088926/legislation-aimed-at-curbing-chip-sales-to-adversaries-draws-concerns",
+            "publishedAt": "2026-12-24T09:46:32.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "Trump Will Reluctantly Sign Chip-Export Bill",
+            "link": "https://www.wsj.com/us-news/trump-will-reluctantly-sign-chip-export-bill-b3742582?mod=rss_worldnews",
+            "publishedAt": "2026-12-24T22:26:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months",
+            "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-u-s-and-china-renew-trade-pause-for-six-months-8874101a?mod=rss_worldnews",
+            "publishedAt": "2026-12-24T12:43:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Japan Times",
+            "title": "Trump to sign bill restricting China’s access to AI chips as Beijing threatens retaliation",
+            "link": "https://www.japantimes.co.jp/business/2026/12/25/trump-china-ai-chips-bill/",
+            "publishedAt": "2026-12-25T06:26:00.000Z",
+            "lang": "en",
+            "country": "JP"
+          }
+        ],
+        "image": {
+          "url": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3532x2355+0+0/resize/3532x2355!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fde%2F88%2Fdc4ab83644fc8f3b155ef19e2803%2Fap26358833896783.jpg",
+          "credit": "NPR",
+          "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+        },
+        "i18n": {
+          "en": {
+            "title": "United States tightens chip export restrictions to China",
+            "context": "Semiconductors and advanced electronic chips constitute a major strategic issue in the technological and industrial competition between Washington and Beijing.",
+            "summary": "The US President confirmed his intention to enact a law restricting the sale of advanced computer chips intended for artificial intelligence to China. The text grants the executive branch the possibility of granting case-by-case exemptions. China firmly condemned this initiative, promising aid and retaliatory measures. This decision raises concerns on international markets regarding the stability of global trade.",
+            "plain": "IN SHORT: Washington is preparing to sign a text limiting sales of high-performance computer chips to China. Beijing threatens to react, which revives trade tensions between the two superpowers.",
+            "stakes": [
+              "Global industrial and technological rivalry",
+              "Consequences for the global component supply chain",
+              "Risks of trade escalation between Washington and Beijing"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Estados Unidos endurece las restricciones a la exportación de chips a China",
+            "context": "Los semiconductores y los chips electrónicos avanzados constituyen un asunto estratégico importante en la competencia tecnológica e industrial entre Washington y Pekín.",
+            "summary": "El presidente estadounidense confirmó su intención de promulgar una ley que restrinja la venta de chips informáticos avanzados destinados a la inteligencia artificial hacia China. El texto otorga al poder ejecutivo la posibilidad de conceder exenciones caso por caso. China condenó firmemente esta iniciativa, prometiendo medidas de ayuda y represalias. Esta decisión suscita inquietudes en los mercados internacionales sobre la estabilidad del comercio mundial.",
+            "plain": "EN CLAVE: Washington se dispone a firmar un texto que limita las ventas de chips informáticos de alto rendimiento a China. Pekín amenaza con reaccionar, lo que reaviva las tensiones comerciales entre las dos superpotencias.",
+            "stakes": [
+              "Rivalidad industrial y tecnológica global",
+              "Consecuencias en la cadena mundial de suministro de componentes",
+              "Riesgos de escalada comercial entre Washington y Pekín"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s7051d7c7db",
+        "topic": "sciences_tech",
+        "title": "Intervention spatiale délicate des astronautes de la station ISS",
+        "context": "La Station spatiale internationale nécessite des opérations d'entretien régulières menées en sortie extravéhiculaire par les membres de son équipage en orbite.",
+        "summary": "Les astronautes Anil Menon de la NASA et Joshua Kutryk de l'Agence spatiale canadienne ont effectué une sortie d'urgence le soir de Noël afin de réparer la station. L'objectif était de retirer un module de pompe défaillant pour éviter une surchauffe des équipements. Les membres de l'équipage ont rencontré des difficultés imprévues en raison d'un connecteur résistant sur l'une des conduites d'ammoniac. L'intervention a dû être ajustée en cours de mission.",
+        "plain": "EN CLAIR : Deux astronautes ont dû sortir en urgence dans l'espace pour réparer le système de refroidissement de la Station spatiale. L'opération a été perturbée par un tuyau difficile à débrancher.",
+        "chart": null,
+        "stakes": [
+          "Sécurité des astronautes lors des sorties dans l'espace",
+          "Maintien de la température opérationnelle de la station",
+          "Continuité des recherches scientifiques orbitales"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+            "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-24T20:54:43.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Tagesschau",
+            "title": "Außerplanmäßiger Außeneinsatz für ISS-Astronauten während Heiligabend",
+            "link": "https://www.tagesschau.de/video/video-1706752.html",
+            "publishedAt": "2026-12-25T11:25:44.000Z",
+            "lang": "de",
+            "country": "DE"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+            "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+            "publishedAt": "2026-12-24T19:00:00.000Z",
+            "lang": "en",
+            "country": "US"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c6f8/live/525d6c80-ffd4-11f1-857b-116d6e26972c.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Delicate space intervention by ISS station astronauts",
+            "context": "The International Space Station requires regular maintenance operations carried out during spacewalks by its orbiting crew members.",
+            "summary": "Astronauts Anil Menon of NASA and Joshua Kutryk of the Canadian Space Agency performed an emergency spacewalk on Christmas Eve to repair the station. The objective was to remove a faulty pump module to prevent equipment overheating. Crew members encountered unforeseen difficulties due to a resistant connector on one of the ammonia lines. The intervention had to be adjusted mid-mission.",
+            "plain": "IN SHORT: Two astronauts had to go on an emergency spacewalk to repair the station's cooling system. The operation was disrupted by a pipe that was difficult to disconnect.",
+            "stakes": [
+              "Safety of astronauts during spacewalks",
+              "Maintaining the station's operational temperature",
+              "Continuity of orbital scientific research"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Delicada intervención espacial de los astronautas de la estación ISS",
+            "context": "La Estación Espacial Internacional requiere operaciones de mantenimiento regulares realizadas en paseos espaciales por los miembros de su tripulación en órbita.",
+            "summary": "Los astronautas Anil Menon de la NASA y Joshua Kutryk de la Agencia Espacial Canadiense realizaron una salida de emergencia la noche de Nochebuena para reparar la estación. El objetivo era retirar un módulo de bomba defectuoso para evitar el sobrecalentamiento de los equipos. Los miembros de la tripulación encontraron dificultades imprevistas debido a un conector resistente en una de las tuberías de amoníaco. La intervención tuvo que ajustarse en plena misión.",
+            "plain": "EN CLAVE: Dos astronautas tuvieron que salir de urgencia al espacio para reparar el sistema de refrigeración de la estación espacial. La operación se vio perturbada por una tubería difícil de desconectar.",
+            "stakes": [
+              "Seguridad de los astronautas durante las caminatas espaciales",
+              "Mantenimiento de la temperatura operativa de la estación",
+              "Continuidad de la investigación científica orbital"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s853ba80b35",
+        "topic": "environnement",
+        "title": "Une tempête hivernale perturbe les transports aux États-Unis",
+        "context": "La période des fêtes de fin d'année correspond à un pic annuel de déplacements pour les vacances de Noël en Amérique du Nord.",
+        "summary": "De violentes intempéries associant blizzard et pluies torrentielles ont frappé l'est et le nord-ouest des États-Unis. Des milliers de vols ont été retardés ou annulés dans l'ensemble du réseau aérien américain, bloquant les voyageurs. Les autorités ont également émis des alertes aux inondations sur les zones côtières touchant les États-Unis ainsi que l'est du Canada. Ces perturbations météorologiques ont gâché le réveillon de nombreux usagers.",
+        "plain": "EN CLAIR : Une tempête de neige et de pluie s'est abattue sur les États-Unis juste avant Noël. Des milliers de vols ont été annulés, empêchant de nombreuses personnes d'aller rejoindre leurs familles.",
+        "chart": null,
+        "stakes": [
+          "Sécurité des usagers lors des déplacements de masse",
+          "Impact économique sur le secteur des transports aériens",
+          "Résilience des réseaux routiers et côtiers face aux tempêtes"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
+            "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-25T01:21:15.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Deutsche Welle",
+            "title": "Storms spark US holiday travel chaos",
+            "link": "https://www.dw.com/en/storms-spark-us-holiday-travel-chaos/a-80293334?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-24T21:31:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          },
+          {
+            "name": "Tagesschau",
+            "title": "Wetterchaos in den USA",
+            "link": "https://www.tagesschau.de/video/video-1706748.html",
+            "publishedAt": "2026-12-25T11:22:05.000Z",
+            "lang": "de",
+            "country": "DE"
+          },
+          {
+            "name": "France 24",
+            "title": "Blizzard et fortes pluies : une tempête gâche les fêtes de Noël aux États-Unis",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261225-blizzard-et-fortes-pluies-une-temp%C3%AAte-g%C3%A2che-les-f%C3%AAtes-de-no%C3%ABl-aux-%C3%A9tats-unis",
+            "publishedAt": "2026-12-25T11:01:03.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Winter storm disrupts transport in the United States",
+            "context": "The year-end holiday period corresponds to an annual peak in travel for Christmas vacations in North America.",
+            "summary": "Violent bad weather combining blizzard and torrential rain hit the eastern and northwestern United States. Thousands of flights were delayed or canceled across the American airline network, stranding travelers. The authorities also issued flood alerts in coastal areas affecting the United States as well as eastern Canada. These weather disruptions ruined the Christmas Eve of many users.",
+            "plain": "IN SHORT: A snow and rain storm hit the United States just before Christmas. Thousands of flights were canceled, preventing many people from joining their families.",
+            "stakes": [
+              "User safety during mass travel",
+              "Economic impact on the air transport sector",
+              "Resilience of road and coastal networks against storms"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Una tormenta invernal perturba el transporte en Estados Unidos",
+            "context": "El periodo de las fiestas de fin de año corresponde a un pico anual de desplazamientos por las vacaciones de Navidad en Norteamérica.",
+            "summary": "Unas violentas inclemencias meteorológicas que combinaban ventisca y lluvias torrenciales azotaron el este y el noroeste de Estados Unidos. Miles de vuelos sufrieron retrasos o cancelaciones en toda la red aérea estadounidense, dejando a los viajeros varados. Las autoridades también emitieron alertas por inundaciones en las zonas costeras que afectaban a Estados Unidos y al este de Canadá. Estas perturbaciones meteorológicas arruinaron la Nochebuena de muchos usuarios.",
+            "plain": "EN CLAVE: Una tormenta de nieve y lluvia se abatió sobre Estados Unidos justo antes de Navidad. Se cancelaron miles de vuelos, impidiendo a muchas personas ir a reunirse con sus familias.",
+            "stakes": [
+              "Seguridad de los usuarios en los desplazamientos masivos",
+              "Impacto económico en el sector del transporte aéreo",
+              "Resiliencia de las redes viales y costeras frente a las tormentas"
+            ],
+            "chart": null
+          }
+        }
+      }
+    ]
+  },
+  "storiesAt": "2026-12-25T11:48:03.160Z",
+  "inputHash": "f01a0b15e236fb548f003217a81764082c30356c",
+  "synthStatus": "ok",
+  "news": {
+    "france": [
+      {
+        "id": "af39e3b4587",
+        "title": "REPORTAGE. À Oulx, en Italie, l’accueil précaire des migrants en transit vers la France",
+        "link": "https://www.ouest-france.fr/europe/italie/a-oulx-laccueil-precaire-des-migrants-en-transit-vers-la-france-b3d9bedc-003d-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Depuis le 1er septembre, le refuge Fraternità Massi à Oulx, dans le Piémont, n’accueille plus les migrants en transit vers la France. Près de la gare, des associations ont pris le relais dans des conditions précaires, pour éviter de laisser les exilés sans assistance avant leur traversée des Alpes.",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMjJhODQ2NWI5ZmVhM2JhMGRkYWIxNDcxYzcwZmIxNzk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ed24dd0814bf54bd3772a3143956b6fd6ca01e248a1d3c7c6aa77c74a19d14f8",
+        "publishedAt": "2026-12-25T11:40:41.000Z",
+        "source": "Ouest-France",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a89c711e5f4",
+        "title": "Face aux cyberattaques, le décryptage de l'économiste Nathalie Janson : \"Notre société digitale est plus rapide, mais à la merci de pannes\"",
+        "link": "https://www.lexpress.fr/economie/politique-economique/face-aux-cyberattaques-le-decryptage-de-leconomiste-nathalie-janson-notre-societe-digitale-est-plus-MD265YEAPZHY7FX52TZL7YGXMI/",
+        "summary": "",
+        "image": "https://www.lexpress.fr/resizer/v2/GCNSRHZDG5DCJMR3DKS5XRQFLU.jpg?auth=08161ab0e88a15eab0dfed6fb0c183e96ea8ed701e4c5dbbbfd3c00d7c30d2bb&smart=true&width=8456&height=5637",
+        "publishedAt": "2026-12-25T11:30:00.000Z",
+        "source": "L'Express",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1
+      },
+      {
+        "id": "a1ac0322bc6",
+        "title": "Menaces sur Cuba : Pékin met en garde Washington contre toute intervention militaire",
+        "link": "https://www.lejdd.fr/International/menaces-sur-cuba-pekin-met-en-garde-washington-contre-toute-intervention-militaire-192162",
+        "summary": "Alors que Donald Trump évoque la possibilité d'une intervention militaire contre Cuba, Pékin hausse le ton et met Washington en garde contre tout recours à la force. En ce jour de Noël, la Chine réaffirme son soutien à La Havane.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/25/11/sipa_01294347_000008.jpg?VersionId=Jw5Gz8sMz8W3sYIS1ibbd2JTS0YLmAMd",
+        "publishedAt": "2026-12-25T11:28:05.000Z",
+        "source": "Le JDD",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "ae4f6e2682d",
+        "title": "«C’est sur des idées qui sont complètement fausses»: des agriculteurs s’élèvent contre le loup d’Intermarché",
+        "link": "https://www.lefigaro.fr/conso/c-est-sur-des-idees-qui-sont-completement-fausses-des-agriculteurs-s-elevent-contre-le-loup-d-intermarche-20261225",
+        "summary": "Dans une lettre ouverte adressée à Intermarché, des agriculteurs demandent à l’enseigne de ne pas continuer à utiliser sa mascotte, qui véhiculerait de fausses idées sur les loups.",
+        "image": "https://i.f1g.fr/media/cms/1920x807_crop/2026/12/25/979e75ec6bd2676df3357151762abd59efb6acba70923fe1fb52859670e37a8f.PNG",
+        "publishedAt": "2026-12-25T11:26:24.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "afc86a3aed3",
+        "title": "«On s’est tous retrouvés sous l’eau» : une vague hors norme emporte 17 personnes à Anglet",
+        "link": "https://www.liberation.fr/societe/on-sest-tous-retrouves-sous-leau-une-vague-hors-norme-emporte-17-personnes-a-anglet-20261225_TKIUAZEKJJFMDJUWNBWLGLNTOU/",
+        "summary": "La lame «monstrueuse» selon le maire de la commune, provoquée par la tempête Diane, a blessé cinq personnes le jeudi 24 décembre après-midi sur l’esplanade des Gascons. Aucune victime n’est à déplorer.",
+        "image": null,
+        "publishedAt": "2026-12-25T11:24:34.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "ac21be6b074",
+        "title": "Le pape dénonce « l’obscurité et le froid » dont souffrent les enfants en Ukraine, où « les victimes civiles sont de plus en plus nombreuses »",
+        "link": "https://www.lemonde.fr/international/article/2026/12/25/le-pape-leon-xiv-denonce-l-obscurite-et-le-froid-dont-souffrent-les-enfants-en-ukraine-ou-les-victimes-civiles-sont-de-plus-en-plus-nombreuses_6825253_3210.html",
+        "summary": "Du balcon de la basilique Saint-Pierre, au Vatican, le souverain pontife a appelé vendredi, lors de sa traditionnelle bénédiction de Noël, à un « réveil des consciences » face aux tragédies qui frappent le monde",
+        "image": "https://img.lemde.fr/2026/12/25/87/0/2108/1054/644/322/60/0/0005f57_ftp-1-3fot9y6uc4hg-2026-12-25t110547z-1223960850-rc2zepa90ezr-rtrmadp-3-christmas-season-pope.JPG",
+        "publishedAt": "2026-12-25T11:20:55.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "aa4765cee53",
+        "title": "Messe de Noël à Bethléem : « Tout n’est pas résolu, mais tout n’est pas perdu »",
+        "link": "https://www.la-croix.com/religion/messe-de-noel-a-bethleem-tout-n-est-pas-resolu-mais-tout-nest-pas-perdu-20261225",
+        "summary": "Dans la nuit du 24 au 25 décembre, l’église Sainte-Catherine de Bethléem était comble pour la traditionnelle messe de minuit. Dans une Terre sainte éprouvée par les guerres, les déplacements forcés et les violences des colons israéliens, le patriarche latin de Jérusalem a consacré son homélie à la p",
+        "image": "https://i.la-croix.com/x/2026/12/25/2622138-le-cardinal-pierbattista-pizzaballa-chef-de-l-egli.jpg",
+        "publishedAt": "2026-12-25T11:20:39.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "a58f3af6c99",
+        "title": "Chutes d’Orban et de Nétanyahou, guerre d’Ormuz, remontada de Lula… Ce qui a marqué l’année 2026 dans le monde",
+        "link": "https://www.liberation.fr/plus/numeros-speciaux/chutes-dorban-et-de-netanyahou-guerre-dormuz-remontada-de-lula-ce-qui-a-marque-lannee-2026-dans-le-monde-20261225_CM6ON7N36VGJ5OQNVTPSUHMOGQ/",
+        "summary": "Une planète secouée par des guerres, la montée de l’extrême droite, mais aussi une victoire de la démocratie, le crépuscule de Trump et une perspective de paix.",
+        "image": null,
+        "publishedAt": "2026-12-25T11:19:59.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "adca9fdf497",
+        "title": "Sondage : Jean-Luc Mélenchon, candidat le plus populaire à gauche",
+        "link": "https://www.valeursactuelles.com/politique/sondage-jean-luc-melenchon-candidat-le-plus-populaire-a-gauche",
+        "summary": "Un leadership incontesté qui contraste toutefois avec une défiance nationale persistante : 70 % des Français conservent une mauvaise image de lui. L’article Sondage : Jean-Luc Mélenchon, candidat le plus populaire à gauche est apparu en premier sur Valeurs actuelles .",
+        "image": null,
+        "publishedAt": "2026-12-25T11:00:00.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "ac74ae8a8d4",
+        "title": "À bord de la nouvelle Suzuki Ignis électrique : Le Figaro l’a essayée en avant-première au Japon",
+        "link": "https://www.lefigaro.fr/automobile/a-bord-de-la-nouvelle-suzuki-ignis-electrique-le-figaro-l-a-essayee-en-avant-premiere-au-japon-20261225",
+        "summary": "RÉCIT - Spécialiste des petites voitures, le constructeur japonais nous a fait essayer sa future citadine électrique destinée à rivaliser avec la Renault Twingo et ses dérivés.",
+        "image": "https://i.f1g.fr/media/cms/2331x1311_crop/2026/12/21/a86c144c5eb9674c6de7194327e852093963221b23ce8ace317250a5c773ceda.jpg",
+        "publishedAt": "2026-12-25T11:00:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a15f2af9f60",
+        "title": "Jusqu'à 23°C dans le Roussillon : pour Noël, une météo avec des températures au-dessus de la normale",
+        "link": "https://www.franceinfo.fr/environnement/meteo/jusqu-a-23-c-dans-le-roussillon-pour-noel-une-meteo-avec-des-temperatures-au-dessus-de-la-normale_8344040.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Noël 2026 s'annonce bien doux, avec un indicateur thermique national qui devrait se situer environ 4 degrés au-dessus de la normale à l'échelle nationale, selon Météo-France.",
+        "image": "https://www.franceinfo.fr/pictures/An7IQbB0zHp-NI-4bjf8ZOSRvGw/0x275:4198x2636/432x243/filters:format(jpg)/2026/12/25/6b2e21ee5ac4a955231069.jpg",
+        "publishedAt": "2026-12-25T10:56:03.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "ac3e1ac3e8b",
+        "title": "Guerre en Ukraine : SpaceX reconnaît avoir bridé Starlink, privant Kiev d’une partie de ses capacités offensives et défensives",
+        "link": "https://www.lemonde.fr/international/article/2026/12/25/guerre-en-ukraine-spacex-reconnait-avoir-bride-starlink-privant-kiev-d-une-partie-de-ses-capacites-offensives-et-defensives_6825252_3210.html",
+        "summary": "Elon Musk, le patron de l’entreprise, assume cette décision en accusant l’Ukraine d’avoir violé les conditions d’utilisation de son service. Aux Etats-Unis, des élus du Congrès et de la Chambre des représentants demandent une enquête.",
+        "image": "https://img.lemde.fr/2026/12/25/485/0/5821/2910/644/322/60/0/3095de0_upload-1-exriicyknywd-afp-20261020-d3v477b-v1-highres-ukrainerussiaconflictwar.jpg",
+        "publishedAt": "2026-12-25T10:35:43.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a0432e7f15a",
+        "title": "Un si discret « cinquantenaire Malraux »…",
+        "link": "https://www.humanite.fr/en-debat/andre-malraux/un-si-discret-cinquantenaire-malraux",
+        "summary": "Dans quelques jours, 2026 nous quittant, s’achèvera aussi le relativement discret « cinquantenaire Malraux », notre premier ministre des Affaires culturelles étant décédé en 1976. Il pourrait sembler assez paradoxal que cet anniversaire soit passé, somme toute, assez inaperçu – en dépit de belles in",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/08/chronique_Guillaume-Roubaud-Quashie.png?w=1200",
+        "publishedAt": "2026-12-25T10:09:00.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "a540b76d7d5",
+        "title": "Bébés de trois mois jetés du 3e étage : sous le choc après la mort d'un des nourrissons, des témoins racontent le drame",
+        "link": "https://www.franceinfo.fr/faits-divers/bebes-de-trois-mois-jetes-du-3e-etage-sous-le-choc-apres-la-mort-d-un-des-nourrissons-des-temoins-racontent-le-drame_8343404.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "L'horreur et le choc se font encore ressentir à Pantin, en Seine-Saint-Denis, après qu'un homme a jeté deux bébés du troisième étage, mercredi 23 décembre. L'une des jumelles âgées de trois mois est décédée, l'autre est en soins intensifs. L'auteur des faits est l'ancien compagnon de leur mère. Il a",
+        "image": "https://www.franceinfo.fr/pictures/pcPhe_l-EWNJKb90ODN0sqtKzZ8/13x0:1062x590/432x243/filters:format(jpg)/2026/12/24/6b2d7a0c0800e788364811.jpg",
+        "publishedAt": "2026-12-24T22:06:51.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      }
+    ],
+    "monde": [
+      {
+        "id": "a74ff5a1437",
+        "title": "Steinmeiers Weihnachtsansprache: \"Unsere Demokratie ist stärker, als manche glauben\"",
+        "link": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
+        "summary": "In seiner Weihnachtsansprache hat Bundespräsident Steinmeier an den Wert von Dankbarkeit erinnert und die Stärke der Demokratie betont. Vielfalt sei keine Last, sondern Stärke. Von Dietrich Karl Mäurer.",
+        "image": "https://images.tagesschau.de/image/57330427-d0b3-413c-a35b-6a22b44e3760/AAABoqzdnjQ/AAABnSSvrFg/16x9-big/steinmeier-1544.jpg?width=1920",
+        "publishedAt": "2026-12-25T11:30:37.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "aae4b865932",
+        "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
+        "link": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
+        "summary": "King Charles expected to lead other members ​of the royal family at traditional service in Sandringham The queen will miss this year’s Christmas Day church service with the royal family at Sandringham as she recovers from the flu, Buckingham Palace has said. Camilla was “greatly disappointed” to be ",
+        "image": "https://i.guim.co.uk/img/media/bca6d9604e6ce021f2c63d0636df7e33a7cf7dc7/492_0_4920_3936/master/4920.jpg?width=140&quality=85&auto=format&fit=max&s=3d9b2f7203ea5c1f658ad659efcb6f87",
+        "publishedAt": "2026-12-25T10:51:45.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "abdb40e09f7",
+        "title": "Georgia's surrogacy industry is booming, but at what cost?",
+        "link": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-world-4025-rdf",
+        "summary": "Georgia became a hub for surrogate pregnancies after Russia's full-scale invasion of Ukraine in 2022. DW spoke with parents, and those who wanted to become parents, about the hidden costs of a booming industry.",
+        "image": null,
+        "publishedAt": "2026-12-25T10:51:00.000Z",
+        "source": "Deutsche Welle",
+        "lang": "en",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "ae83c159901",
+        "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+        "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+        "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d983/live/18d37b20-0016-11f2-857b-116d6e26972c.jpg",
+        "publishedAt": "2026-12-25T09:57:25.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "ad5f9a1bc36",
+        "title": "21 readers vacuuming, 25 coffee machines grinding: A year of the Telegraph Recommended Community",
+        "link": "https://www.telegraph.co.uk/recommended/get-involved/telegraph-recommended-community-2026/",
+        "summary": "We’ve tested more than 1,150 products in 2026 with the help of our readers. Here are the highlights, and how to get involved next year",
+        "image": "https://www.telegraph.co.uk/content/dam/recommended/2026/12/23/TELEMMGLPICT000515935321_17980241263430_trans_NvBQzQNjv4BqqVzuuqpFlyLIwiB6NTmJwfSVWeZ_vEN7c6bHu2jJnT8.jpeg",
+        "publishedAt": "2026-12-25T08:00:00.000Z",
+        "source": "The Telegraph",
+        "lang": "en",
+        "country": "GB",
+        "lean": 1.5
+      },
+      {
+        "id": "a6759dfd751",
+        "title": "Why the world's seemingly unshakeable powers may be more fragile than they look",
+        "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss",
+        "summary": "Could sudden change come more quickly than anyone thinks, asks the BBC's world affairs editor.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/136c/live/85d267d0-fe00-11f1-b462-6bbda1ac84cb.jpg",
+        "publishedAt": "2026-12-25T00:02:53.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a3a0477e767",
+        "title": "Ukraine-Russia ceasefire largely holding despite accusations from both sides of frontline violations",
+        "link": "https://news.sky.com/story/putin-says-ceasefire-between-russia-and-ukraine-generally-being-observed-13627326",
+        "summary": "A 48-hour Christmas ceasefire between Russia and Ukraine has so far held, despite accusations from both sides of violations on the frontline.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-ukraine-christmas-ceasefire_7441129.jpg?20261225023249",
+        "publishedAt": "2026-12-24T18:25:00.000Z",
+        "source": "Sky News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0.5
+      },
+      {
+        "id": "ae9da3df903",
+        "title": "Sound and light: that’s what I’m looking forward to in 2027 | Alexander Hurst",
+        "link": "https://www.theguardian.com/commentisfree/2026/dec/24/sound-light-sensory-experience-looking-forward-2027-art-exhibit-new-year",
+        "summary": "The exhibits and experiences that stuck with me this year were an antidote to content that sucks us into endless scrolling. We need more of the same There is a store just streets away from my apartment in Paris that I go into regularly, and never buy anything from. It’s full of extremely high-end au",
+        "image": "https://i.guim.co.uk/img/media/7541e1d58bdd064ed6933a110a0fa301011241fd/545_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=5fc1660b475a95aa2622a042609d67e1",
+        "publishedAt": "2026-12-24T05:00:53.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "franceinfo (FR)",
+      "url": "https://www.francetvinfo.fr/france.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (FR)",
+      "url": "https://www.lemonde.fr/rss/une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Figaro (FR)",
+      "url": "https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Libération (FR)",
+      "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Ouest-France (FR)",
+      "url": "https://www.ouest-france.fr/rss/une",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "La Croix (FR)",
+      "url": "https://www.la-croix.com/RSS",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "L'Express (FR)",
+      "url": "https://www.lexpress.fr/rss/alaune.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Parisien (FR)",
+      "url": "https://feeds.leparisien.fr/leparisien/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "L'Humanité (FR)",
+      "url": "https://www.humanite.fr/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Valeurs actuelles (FR)",
+      "url": "https://www.valeursactuelles.com/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le JDD (FR)",
+      "url": "https://www.lejdd.fr/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/france/rss",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "The Telegraph (GB)",
+      "url": "https://www.telegraph.co.uk/rss.xml",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "Sky News (GB)",
+      "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "Deutsche Welle (DE)",
+      "url": "https://rss.dw.com/rdf/rss-en-world",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "Tagesschau (DE)",
+      "url": "https://www.tagesschau.de/index~rss2.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Der Spiegel (DE)",
+      "url": "https://www.spiegel.de/international/index.rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "NPR (US)",
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The New York Times (US)",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Washington Post (US)",
+      "url": "https://feeds.washingtonpost.com/rss/world",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Wall Street Journal (US)",
+      "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Fox News (US)",
+      "url": "https://moxie.foxnews.com/google-publisher/world.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Politico Europe (BE)",
+      "url": "https://www.politico.eu/feed/",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "ABC News (Australie) (AU)",
+      "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Al Jazeera (QA)",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Times of Israel (IL)",
+      "url": "https://www.timesofisrael.com/feed/",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Daily Sabah (TR)",
+      "url": "https://www.dailysabah.com/rssFeed/10",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "The Times of India (IN)",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Hindu (IN)",
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Japan Times (JP)",
+      "url": "https://www.japantimes.co.jp/feed/",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Straits Times (SG)",
+      "url": "https://www.straitstimes.com/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "South China Morning Post (HK)",
+      "url": "https://www.scmp.com/rss/91/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "El País (ES)",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "ANSA (IT)",
+      "url": "https://www.ansa.it/sito/ansait_rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Soir (BE)",
+      "url": "https://www.lesoir.be/rss/81853/cible_principale_gratuit",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "France 24 (FR)",
+      "url": "https://www.france24.com/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "RFI (FR)",
+      "url": "https://www.rfi.fr/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Euronews (FR)",
+      "url": "https://fr.euronews.com/rss?format=mrss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (International) (FR)",
+      "url": "https://www.lemonde.fr/international/rss_full.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Africanews (FR)",
+      "url": "https://www.africanews.com/feed/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Jeune Afrique (FR)",
+      "url": "https://www.jeuneafrique.com/feed/",
+      "ok": true,
+      "count": 8
+    }
+  ],
+  "meteo": {
+    "ok": false,
+    "city": "Montaigu-Vendée",
+    "source": "Open-Meteo",
+    "sourceUrl": "https://open-meteo.com/en/docs",
+    "fetchedAt": null
+  },
+  "carburants": {
+    "ok": false,
+    "prices": [],
+    "best": {},
+    "stationsVerifiees": 0,
+    "source": "prix-carburants.gouv.fr",
+    "sourceUrl": "https://www.prix-carburants.gouv.fr/rubrique/opendata/"
+  },
+  "culture": [
+    {
+      "title": "La figure de l’héroïne",
+      "discipline": "Peinture et histoire de l’art",
+      "artist": "Exposition consacrée aux représentations féminines du XIXe siècle",
+      "city": "La Roche-sur-Yon",
+      "venue": "Musée – Espace Malraux",
+      "start": "2026-11-03",
+      "end": "2027-02-07",
+      "details": "Exposition temporaire. Vérifier les horaires d’ouverture avant la visite.",
+      "source": "Ville de La Roche-sur-Yon",
+      "sourceUrl": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/",
+      "image": {
+        "url": "https://larochesuryon.fr/app/uploads/2026/11/IMG_8828-scaled.jpg",
+        "credit": "Ville de La Roche-sur-Yon",
+        "link": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/"
+      }
+    }
+  ],
+  "history": [],
+  "checks": {
+    "actualites": true,
+    "meteo": false,
+    "carburants": false
+  }
+}
