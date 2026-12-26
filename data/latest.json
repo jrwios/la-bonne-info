@@ -1,24 +1,101 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T11:13:46.229Z",
+  "generatedAt": "2026-12-26T16:05:10.206Z",
   "status": "partielle",
   "stories": {
     "france": [
       {
-        "id": "sfdac188963",
+        "id": "s3fd2e50acd",
         "topic": "justice",
-        "title": "Disparition d'une adolescente de 15 ans en Meurthe-et-Moselle",
-        "context": "Une jeune fille âgée de 15 ans, prénommée Joy, a disparu dans la nuit du 24 au 25 décembre après avoir quitté le domicile familial situé à Bauzemont, en Meurthe-et-Moselle. Les autorités ont lancé un avis de recherche national et déclenché d'importants moyens de prospection.",
-        "summary": "D'après les déclarations de la sous-préfète Hélène Geronimi et des forces de l'ordre, la trottinette électrique et la cigarette électronique de l'adolescente ont été découvertes au bord d'un canal. La gendarmerie de Lunéville déploie un dispositif comprenant la brigade fluviale et un hélicoptère pour explorer le secteur. En parallèle, une battue citoyenne réunissant des centaines de bénévoles s'est organisée le samedi matin. Selon le parquet, aucune piste n'est écartée à ce stade des investigations.",
-        "plain": "EN CLAIR : Une adolescente de 15 ans a disparu la nuit de Noël dans un village de Meurthe-et-Moselle. Les gendarmes et des centaines de bénévoles la cherchent activement après la découverte de ses affaires près d'un canal.",
+        "title": "Mise en examen après la défenestration de deux bébés à Pantin",
+        "context": "Mercredi soir, à Pantin, deux jumelles âgées de trois mois ont été jetées par la fenêtre d'un appartement situé au troisième étage. L'une des petites filles est décédée et sa sœur a été admise en réanimation avec un pronostic vital engagé.",
+        "summary": "Un homme de 48 ans, identifié comme Aboubacar G. et ex-compagnon de la mère des enfants, a été mis en examen le samedi 26 décembre pour meurtre et tentatives de meurtre, puis placé en détention provisoire. Il est soupçonné d'avoir essayé de projeter la mère par la fenêtre avant de s'en prendre aux deux nourrissons. Le mis en cause nie les faits reprochés, en dépit de témoignages présentés comme convergents par les enquêteurs. Il encourt la réclusion criminelle à perpétuité.",
+        "plain": "EN CLAIR : Un homme a été mis en examen et incarcéré après la défenestration de deux bébés de trois mois à Pantin. Le drame a entraîné la mort d'un nourrisson et gravement blessé le second.",
         "chart": null,
         "stakes": [
-          "Quelles sont les circonstances exactes de la disparition de l'adolescente ?",
-          "Comment les enquêteurs vont-ils exploiter les indices retrouvés près du canal ?",
-          "Jusqu'où le périmètre des recherches devra-t-il être étendu si les fouilles n'aboutissent pas ?"
+          "Détermination des responsabilités pénales du suspect",
+          "Prise en charge médicale et évolution de l'état de santé du second nourrisson",
+          "Déroulement des investigations face au déni du mis en cause"
         ],
         "sources": [
+          {
+            "name": "franceinfo",
+            "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen pour meurtre et tentatives de meurtre",
+            "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-26T14:28:04.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "franceinfo",
+            "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
+            "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-26T10:45:49.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde",
+            "title": "Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre",
+            "link": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-ex-conjoint-de-la-mere-des-deux-enfants-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_6825503_3224.html",
+            "publishedAt": "2026-12-26T14:05:56.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Jumelles défenestrées à Pantin : le mis en cause mis en examen pour meurtre et tentatives de meurtre",
+            "link": "https://www.liberation.fr/societe/police-justice/jumelles-defenestrees-a-pantin-le-mis-en-cause-va-etre-mis-en-examen-dans-la-journee-20261226_PQCUGRCFJNFN3HEANL3D4QOFOM/",
+            "publishedAt": "2026-12-26T13:56:43.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentative de meurtre",
+            "link": "https://www.ouest-france.fr/societe/faits-divers/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentative-de-meurtre-fe5eeaf8-0066-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-26T13:58:24.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/aV2Po2xbYNRJsOzZOQqxnfImjBA/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/26/6b2fc9197ac6c870420780.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-%5Bfrance%5D"
+        }
+      },
+      {
+        "id": "s2772cbdf3a",
+        "topic": "societe",
+        "title": "Mobilisation et recherches après la disparition d'une adolescente en Meurthe-et-Moselle",
+        "context": "Une jeune fille de 15 ans, prénommée Joy, a quitté le domicile familial situé à Bauzemont, près de Nancy, au cours de la nuit du 23 au 24 décembre. Son absence a été constatée et signalée par ses parents le jeudi 24 décembre au matin.",
+        "summary": "Une enquête pour disparition inquiétante a été ouverte et d'importants moyens de recherche ont été engagés. La sous-préfète Hélène Geronimi a annoncé la découverte de la trottinette électrique et de la cigarette électronique de l'adolescente dans un canal situé à proximité. Une battue citoyenne réunissant plusieurs centaines de bénévoles s'est organisée samedi matin aux côtés des gendarmes pour passer les environs au peigne fin.",
+        "plain": "EN CLAIR : Une adolescente de 15 ans est portée disparue depuis le soir du réveillon en Meurthe-et-Moselle. Les recherches se poursuivent avec l'aide d'habitants après la découverte d'objets lui appartenant près d'un canal.",
+        "chart": null,
+        "stakes": [
+          "Localisation de l'adolescente disparue",
+          "Élucidation des motifs et des conditions de sa disparition",
+          "Mobilisation des secours et de la population locale"
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Disparition en Meurthe-et-Moselle : Joy, 15 ans, n’a pas donné signe de vie depuis le réveillon",
+            "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/disparition-en-meurthe-et-moselle-joy-15-ans-n-a-pas-donne-signe-de-vie-depuis-le-reveillon_8345189.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-26T15:10:13.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "franceinfo",
+            "title": "Enquête ouverte, battue organisée, trottinette retrouvée... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
+            "link": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-26T12:13:07.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
           {
             "name": "franceinfo",
             "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée samedi matin avec l'aide de centaines de bénévoles",
@@ -28,26 +105,18 @@
             "country": "FR"
           },
           {
-            "name": "Le Monde",
-            "title": "Un avis de recherche national a été déposé pour retrouver Joy Valentin, une adolescente de 15 ans portée disparue en Meurthe-et-Moselle",
-            "link": "https://www.lemonde.fr/societe/article/2026/12/26/un-avis-de-recherche-national-a-ete-depose-pour-retrouver-joy-valentin-une-adolescente-de-15-ans-portee-disparue-en-meurthe-et-moselle_6825486_3224.html",
-            "publishedAt": "2026-12-26T09:32:41.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Libération",
-            "title": "Meurthe-et-Moselle : mobilisation pour retrouver Joy, une adolescente disparue la nuit de Noël",
-            "link": "https://www.liberation.fr/societe/police-justice/meurthe-et-moselle-mobilisation-pour-retrouver-joy-une-adolescente-disparue-la-nuit-de-noel-20261226_HSVFRAXVTVA3ZCD6UEKE5VAIOA/",
-            "publishedAt": "2026-12-26T10:51:33.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
             "name": "La Croix",
             "title": "Meurthe-et-Moselle : mobilisation pour retrouver une adolescente disparue",
             "link": "https://www.la-croix.com/societe/meurthe-et-moselle-mobilisation-pour-retrouver-une-adolescente-disparue-20261226",
             "publishedAt": "2026-12-26T09:59:42.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "En Meurthe-et-Moselle, l’inquiétude après la disparition d’une adolescente",
+            "link": "https://www.humanite.fr/societe/adolescents/en-meurthe-et-moselle-linquietude-apres-la-disparition-dune-adolescente",
+            "publishedAt": "2026-12-26T14:00:00.000Z",
             "lang": "fr",
             "country": "FR"
           },
@@ -61,183 +130,89 @@
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/mgJKEU4asX7hTLpCsRtlMlJ6WzY/0x0:6016x3384/432x243/filters:format(jpg)/2026/12/26/6b2f90fecfffd350455325.jpg",
+          "url": "https://www.franceinfo.fr/pictures/wOQv1jfOQh2O99neqh4m8WHx8hQ/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/26/6b2fb55a5b1ca036350156.jpg",
           "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "Disappearance of a 15-year-old girl in Meurthe-et-Moselle",
-            "context": "A 15-year-old girl named Joy disappeared in the night between December 24 and 25 after leaving her family home in Bauzemont, Meurthe-et-Moselle. The authorities have issued a national missing person alert and deployed significant search resources.",
-            "summary": "According to statements from Deputy Prefect Hélène Geronimi and law enforcement, the teenager's electric scooter and electronic cigarette were discovered on the edge of a canal. The Lunéville gendarmerie has deployed a unit including the river brigade and a helicopter to search the area. At the same time, a citizen search party bringing together hundreds of volunteers was organized on Saturday morning. According to the prosecutor's office, no theory is being ruled out at this stage of the investigations.",
-            "plain": "IN CLEAR: A 15-year-old teenager disappeared on Christmas night in a village in Meurthe-et-Moselle. Gendarmes and hundreds of volunteers are actively searching for her after her belongings were found near a canal.",
-            "stakes": [
-              "What are the exact circumstances of the teenager's disappearance?",
-              "How will investigators use the clues found near the canal?",
-              "How far will the search perimeter have to be extended if the searches are unsuccessful?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Desaparición de una adolescente de 15 años en Meurthe-et-Moselle",
-            "context": "Una joven de 15 años, llamada Joy, desapareció en la noche del 24 al 25 de diciembre tras abandonar el domicilio familiar situado en Bauzemont, en Meurthe-et-Moselle. Las autoridades han lanzado una alerta de búsqueda nacional y desplegado importantes medios de búsqueda.",
-            "summary": "Según las declaraciones de la subprefecta Hélène Geronimi y de las fuerzas del orden, el patinete eléctrico y el cigarrillo electrónico de la adolescente fueron descubiertos a la orilla de un canal. La gendarmería de Lunéville ha desplegado un dispositivo que incluye la brigada fluvial y un helicóptero para explorar la zona. Paralelamente, una batida ciudadana que reunió a cientos de voluntarios se organizó el sábado por la mañana. Según la fiscalía, no se descarta ninguna hipótesis en esta fase de las investigaciones.",
-            "plain": "EN CLARO: Una adolescente de 15 años desapareció la noche de Navidad en un pueblo de Meurthe-et-Moselle. Los gendarmes y cientos de voluntarios la buscan activamente tras el hallazgo de sus pertenencias cerca de un canal.",
-            "stakes": [
-              "¿Cuáles son las circunstancias exactas de la desaparición de la adolescente?",
-              "¿Cómo van a explotar los investigadores los indicios encontrados cerca del canal?",
-              "¿Hasta dónde se tendrá que ampliar el perímetro de búsqueda si las tareas no dan resultado?"
-            ],
-            "chart": null
-          }
+          "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/disparition-en-meurthe-et-moselle-joy-15-ans-n-a-pas-donne-signe-de-vie-depuis-le-reveillon_8345189.html#xtor=RSS-3-%5Bfrance%5D"
         }
       },
       {
-        "id": "s996fa7e4a8",
-        "topic": "justice",
-        "title": "Mise en examen attendue après la défenestration de deux bébés à Pantin",
-        "context": "Mercredi 23 décembre, deux jumelles âgées de trois mois ont été jetées par la fenêtre d'un appartement situé à Pantin, en Seine-Saint-Denis. Les deux nourrissons sont nés d'une relation entre la mère et un autre père.",
-        "summary": "À la suite du drame, l'un des deux bébés est décédé tandis que le second a été admis en réanimation avec un pronostic vital engagé. L'ex-compagnon de la mère, un homme âgé de 48 ans, a été interpellé par la police et doit être présenté à un juge d'instruction du tribunal de Bobigny en vue de sa mise en examen. Selon les éléments communiqués par la justice, le suspect nie les faits malgré la présence de témoignages concordants. L'homme encourt la réclusion criminelle à perpétuité.",
-        "plain": "EN CLAIR : À Pantin, deux nourrissons ont été jetés d'une fenêtre et l'un d'eux est mort. Un suspect de 48 ans nie les faits mais doit être mis en examen.",
+        "id": "s550e18d655",
+        "topic": "societe",
+        "title": "Rassemblement prévu à Lisieux après une agression raciste visant des enfants",
+        "context": "À Lisieux, dans le Calvados, un automobiliste fait l'objet de poursuites pour avoir tenté de percuter trois enfants noirs à la sortie d'un établissement scolaire tout en prononçant des insultes racistes.",
+        "summary": "Une manifestation contre le racisme est annoncée pour le 7 janvier dans la commune afin de protester contre cet acte. Des voix s'élèvent pour critiquer le silence des membres du gouvernement, en dehors d'une prise de parole sur les réseaux sociaux d'Aurore Bergé, deux mois après la mise en cause du suspect présenté comme proche des milieux d'extrême droite.",
+        "plain": "EN CLAIR : Une manifestation aura lieu à Lisieux le 7 janvier en soutien à trois enfants visés par une attaque raciste. Des organisateurs dénoncent le manque de réaction ferme des autorités.",
         "chart": null,
         "stakes": [
-          "Comment l'instruction judiciaire va-t-elle établir la responsabilité exacte du suspect ?",
-          "Quelles seront les évolutions de l'état de santé du nourrisson toujours en réanimation ?",
-          "Quelles qualifications pénales définitives seront retenues à l'issue de l'enquête ?"
+          "Réponse de l'appareil judiciaire face aux agressions racistes",
+          "Positionnement politique et prises de parole du gouvernement",
+          "Mobilisation locale contre les actes discriminatoires"
         ],
         "sources": [
           {
             "name": "franceinfo",
-            "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
-            "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-26T10:45:49.000Z",
+            "title": "Une manifestation contre le racisme organisée à Lisieux le 7 janvier après une agression raciste",
+            "link": "https://www.franceinfo.fr/societe/racisme/lisieux-une-manifestation-contre-le-racisme-organisee-le-7-janvier-apres-la-plainte-d-une-famille-contre-un-automobiliste_8343965.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-26T09:14:39.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "Libération",
-            "title": "Jumelles défenestrées à Pantin : le mis en cause va être mis en examen dans la journée",
-            "link": "https://www.liberation.fr/societe/police-justice/jumelles-defenestrees-a-pantin-le-mis-en-cause-va-etre-mis-en-examen-dans-la-journee-20261226_PQCUGRCFJNFN3HEANL3D4QOFOM/",
-            "publishedAt": "2026-12-26T08:23:30.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le JDD",
-            "title": "Drame à Pantin : l'homme qui a défenestré deux bébés présenté ce samedi devant un juge d'instruction",
-            "link": "https://www.lejdd.fr/Societe/drame-a-pantin-lhomme-qui-a-defenestre-deux-bebes-presente-ce-samedi-devant-un-juge-dinstruction-192195",
-            "publishedAt": "2026-12-26T08:50:31.000Z",
+            "name": "L'Humanité",
+            "title": "Attaque raciste à Lisieux : le silence assourdissant du gouvernement",
+            "link": "https://www.humanite.fr/societe/antiracisme/attaque-raciste-a-lisieux-le-silence-assourdissant-du-gouvernement",
+            "publishedAt": "2026-12-26T12:00:00.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/L_ViAET_U2xNuUK11c8w0D2262s/0x125:1200x800/432x243/filters:format(jpg)/2026/12/25/6b2edb16043ef884324317.jpg",
+          "url": "https://www.franceinfo.fr/pictures/k1Q8uWGH9Cd2zsNd8Dhpbs2Npxc/0x184:3543x2177/432x243/filters:format(jpg)/2026/12/25/6b2e047293cb0079628376.jpg",
           "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "Indictment expected after the defenestration of two babies in Pantin",
-            "context": "On Wednesday, December 23, three-month-old twin girls were thrown from the window of an apartment located in Pantin, Seine-Saint-Denis. The two infants were born from a relationship between the mother and another father.",
-            "summary": "Following the tragedy, one of the two babies died while the second was admitted to intensive care with a life-threatening prognosis. The mother's ex-partner, a 48-year-old man, was arrested by the police and is set to be brought before an examining magistrate at the Bobigny tribunal with a view to his indictment. According to information provided by the judicial system, the suspect denies the acts despite the presence of consistent testimonies. The man faces life imprisonment.",
-            "plain": "IN CLEAR: In Pantin, two infants were thrown from a window and one of them died. A 48-year-old suspect denies the acts but is set to be indicted.",
-            "stakes": [
-              "How will the judicial investigation establish the suspect's exact responsibility?",
-              "How will the health condition of the infant still in intensive care evolve?",
-              "What definitive criminal charges will be retained at the end of the investigation?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Imputación prevista tras la defenestración de dos bebés en Pantin",
-            "context": "El miércoles 23 de diciembre, dos gemelas de tres meses fueron lanzadas por la ventana de un apartamento situado en Pantin, en Seine-Saint-Denis. Los dos lactantes nacieron de una relación entre la madre y otro padre.",
-            "summary": "Tras el drama, uno de los dos bebés falleció, mientras que el segundo fue ingresado en urgencias con pronóstico vital reservado. El excompañero de la madre, un hombre de 48 años, fue detenido por la policía y debe ser presentado ante un juez de instrucción del tribunal de Bobigny con vistas a su imputación. Según los elementos comunicados por la justicia, el sospechoso niega los hechos a pesar de la presencia de testimonios coincidentes. El hombre se enfrenta a la reclusión criminal a perpetuidad.",
-            "plain": "EN CLARO: En Pantin, dos lactantes fueron arrojados por una ventana y uno de ellos murió. Un sospechoso de 48 años niega los hechos pero va a ser imputado.",
-            "stakes": [
-              "¿Cómo establecerá la instrucción judicial la responsabilidad exacta del sospechoso?",
-              "¿Cuáles serán las evoluciones del estado de salud del lactante que sigue en cuidados intensivos?",
-              "¿Qué calificaciones penales definitivas se retendrán al término de la investigación?"
-            ],
-            "chart": null
-          }
+          "link": "https://www.franceinfo.fr/societe/racisme/lisieux-une-manifestation-contre-le-racisme-organisee-le-7-janvier-apres-la-plainte-d-une-famille-contre-un-automobiliste_8343965.html#xtor=RSS-3-%5Bfrance%5D"
         }
       },
       {
-        "id": "s96d13f320f",
-        "topic": "environnement",
-        "title": "Noyades et blessures lors des grandes marées sur le littoral français",
-        "context": "Les côtes françaises de l'Atlantique et de la Manche subissent un épisode de grandes marées durant la période de Noël. Ces coefficients élevés et les fortes houles rendent les promenades en bord de mer particulièrement risquées.",
-        "summary": "À Ploemeur, dans le Morbihan, deux personnes sont mortes noyées la veille de Noël après avoir été emportées par les vagues. Une promeneuse a été surprise par la mer et un jeune homme a également perdu la vie en tentant de lui porter secours. Sur le littoral de la commune d'Anglet, des vagues violentes ont balayé les plages et occasionné des blessures chez plusieurs passants surpris par la soudaineté de la montée des eaux.",
-        "plain": "EN CLAIR : Les grandes marées de Noël ont causé plusieurs drames sur les côtes françaises, avec deux morts dans le Morbihan et des blessés dans le Sud-Ouest. La mer s'est montrée subitement très violente.",
+        "id": "sea048dfcdf",
+        "topic": "economie",
+        "title": "Renault ordonne le rappel de plus de 1 100 voitures Alpine A390",
+        "context": "L'Alpine A390 est un modèle de véhicule automobile électrique à quatre roues motrices produit sous la marque sportive du groupe Renault.",
+        "summary": "Le constructeur français a entrepris de contacter les propriétaires de plus de 1 100 unités de ce modèle pour procéder à leur immobilisation. L'entreprise indique qu'un défaut technique a été détecté sur la série, entraînant un risque potentiel de départ d'incendie au niveau du moteur.",
+        "plain": "EN CLAIR : Renault rappelle plus de mille voitures électriques Alpine A390. Un problème technique susceptible de déclencher un incendie moteur a été repéré sur ces modèles.",
         "chart": null,
         "stakes": [
-          "Comment renforcer la prévention auprès des visiteurs lors des grandes marées ?",
-          "Quelles mesures de sécurité temporaires peuvent être appliquées sur le littoral à risque ?",
-          "Comment améliorer la sensibilisation aux dangers de la houle en période hivernale ?"
+          "Sécurité des usagers et correction du défaut mécanique",
+          "Conséquences financières pour le groupe automobile",
+          "Impact sur la notoriété de la marque Alpine"
         ],
         "sources": [
           {
-            "name": "franceinfo",
-            "title": "\"Une grosse vague est arrivée, qui nous a tous surpris\" : des grandes marées à haut risque",
-            "link": "https://www.franceinfo.fr/environnement/meteo/grandes-marees/une-grosse-vague-est-arrivee-qui-nous-a-tous-surpris-des-grandes-marees-a-haut-risque_8344637.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-25T21:43:41.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "franceinfo",
-            "title": "Grandes marées : deux promeneurs meurent emportés par les vagues la veille de Noël à Ploemeur",
-            "link": "https://www.franceinfo.fr/faits-divers/noyades/grandes-marees-deux-promeneurs-meurent-emportes-par-les-vagues-la-veille-de-noel-a-ploemeur_8344634.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-25T19:45:11.000Z",
+            "name": "Le Monde",
+            "title": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
+            "link": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
+            "publishedAt": "2026-12-26T12:06:23.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/ZHFVkGJZHrOUGlniSlGV7vwziM0/0x64:1546x933/432x243/filters:format(jpg)/2026/12/25/6b2ec5e0c2ab3391964808.png",
-          "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/environnement/meteo/grandes-marees/une-grosse-vague-est-arrivee-qui-nous-a-tous-surpris-des-grandes-marees-a-haut-risque_8344637.html#xtor=RSS-3-%5Bfrance%5D"
-        },
-        "i18n": {
-          "en": {
-            "title": "Drownings and injuries during spring tides on the French coastline",
-            "context": "The French Atlantic and Channel coasts are experiencing a period of spring tides during the Christmas period. These high coefficients and strong swells make seaside walks particularly risky.",
-            "summary": "In Ploemeur, Morbihan, two people drowned on Christmas Eve after being swept away by the waves. A female walker was surprised by the sea and a young man also lost his life trying to rescue her. On the coast of the commune of Anglet, violent waves swept across the beaches and caused injuries among several passersby caught off guard by the sudden rise in water levels.",
-            "plain": "IN CLEAR: The Christmas spring tides caused several tragedies on the French coast, with two deaths in Morbihan and injuries in the South-West. The sea turned suddenly very violent.",
-            "stakes": [
-              "How to strengthen prevention among visitors during spring tides?",
-              "What temporary safety measures can be applied on the at-risk coastline?",
-              "How to improve awareness of the dangers of swells during the winter period?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Ahogamientos y lesiones durante las mareas vivas en el litoral francés",
-            "context": "Las costas francesas del Atlántico y del Canal sufren un episodio de mareas vivas durante el periodo navideño. Estos coeficientes elevados y las fuertes marejadas hacen que los paseos junto al mar sean especialmente arriesgados.",
-            "summary": "En Ploemeur, en Morbihan, dos personas murieron ahogadas la víspera de Navidad tras ser arrastradas por las olas. Una paseante fue sorprendida por el mar y un joven también perdió la vida al intentar socorrerla. En el litoral del municipio de Anglet, olas violentas barrieron las playas y causaron heridas a varios transeúntes sorprendidos por la repentina subida del agua.",
-            "plain": "EN CLARO: Las mareas vivas de Navidad causaron varios dramas en las costas francesas, con dos muertos en Morbihan y heridos en el Suroeste. El mar se mostró repentinamente muy violento.",
-            "stakes": [
-              "¿Cómo reforzar la prevención entre los visitantes durante las mareas vivas?",
-              "¿Qué medidas de seguridad temporales se pueden aplicar en el litoral en riesgo?",
-              "¿Cómo mejorar la concienciación sobre los peligros del oleaje en periodo invernal?"
-            ],
-            "chart": null
-          }
+          "url": "https://img.lemde.fr/2026/10/01/404/0/7850/3925/644/322/60/0/13fa393_upload-1-eoloakedjqwv-000-48bv4qw.jpg",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html"
         }
       },
       {
         "id": "sa75c667e74",
         "topic": "environnement",
-        "title": "Autorisation préfectorale pour le remplissage de la mégabassine de Sainte-Soline",
-        "context": "La construction et l'utilisation de grandes retenues d'eau destinées à l'irrigation agricole, appelées mégabassines, suscite de fortes tensions entre les exploitants et les mouvements écologistes dans le département des Deux-Sèvres.",
-        "summary": "La préfecture des Deux-Sèvres a délivré un arrêté accordant une dérogation aux exploitants agricoles afin de commencer le remplissage de la réserve de Sainte-Soline. Cette décision administrative provoque une vive contestation de la part des opposants au projet, qui dénoncent l'impact écologique de cette mesure et réaffirment leur désaccord.",
-        "plain": "EN CLAIR : La préfecture a donné son feu vert pour remplir la réserve d'eau contestée de Sainte-Soline. Les militants écologistes s'opposent fermement à cette décision.",
+        "title": "Autorisation préfectorale pour le remplissage de la réserve d'eau de Sainte-Soline",
+        "context": "Le projet de réserve d'eau agricole situé sur la commune de Sainte-Soline, dans les Deux-Sèvres, fait l'objet de contestations prolongées entre exploitants et mouvements de protection de l'environnement.",
+        "summary": "La préfecture des Deux-Sèvres a publié un arrêté octroyant une dérogation aux usagers agricoles afin d'engager le remplissage du bassin. Cette décision administrative a immédiatement provoqué de vives réactions et une opposition affirmée de la part des rassemblements de contestation.",
+        "plain": "EN CLAIR : Les autorités ont donné leur accord pour remplir la réserve d'eau agricole de Sainte-Soline. Les groupes opposés au projet dénoncent vivement cet arrêté.",
         "chart": null,
         "stakes": [
-          "Quelles suites juridiques ou mobilisations de terrain les opposants vont-ils lancer ?",
-          "Quel sera l'impact de ce remplissage sur les ressources en eau de la région ?",
-          "Comment l'État conciliere-t-il les impératifs agricoles et les revendications écologistes ?"
+          "Gestion collective des ressources hydriques en période estivale ou sèche",
+          "Gestion du risque de nouvelles tensions ou manifestations sur place",
+          "Poursuite de la mise en service des infrastructures d'irrigation"
         ],
         "sources": [
           {
@@ -253,46 +228,20 @@
           "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/24/15/abaca_brand20250417_010.jpg?VersionId=IiS87Ov8dCEp2dKCh_lTfDNpwDMgZeTT",
           "credit": "Le JDD",
           "link": "https://www.lejdd.fr/Societe/sainte-soline-letat-ouvre-la-voie-au-remplissage-de-la-megabassine-les-opposants-vent-debout-192141"
-        },
-        "i18n": {
-          "en": {
-            "title": "Prefectural authorization for the filling of the Sainte-Soline mega-basin",
-            "context": "The construction and use of large water reservoirs intended for agricultural irrigation, known as mega-basins, is sparking intense tensions between farmers and environmental movements in the Deux-Sèvres department.",
-            "summary": "The prefecture of Deux-Sèvres has issued an order granting a derogation to agricultural operators to begin filling the Sainte-Soline reservoir. This administrative decision has triggered sharp protests from opponents of the project, who denounce the ecological impact of this measure and reaffirm their disagreement.",
-            "plain": "IN CLEAR: The prefecture has given the green light to fill the contested Sainte-Soline water reservoir. Environmental activists are strongly opposed to this decision.",
-            "stakes": [
-              "What legal action or field mobilizations will opponents launch?",
-              "What will be the impact of this filling on the region's water resources?",
-              "How will the state reconcile agricultural imperatives and environmental demands?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Autorización prefectoral para el llenado de la macrobalsa de Sainte-Soline",
-            "context": "La construcción y el uso de grandes reservas de agua destinadas al riego agrícola, llamadas macrobalsas, suscitan fuertes tensiones entre los agricultores y los movimientos ecologistas en el departamento de Deux-Sèvres.",
-            "summary": "La prefectura de Deux-Sèvres ha emitido un decreto que concede una exención a los explotadores agrícolas para comenzar el llenado de la reserva de Sainte-Soline. Esta decisión administrativa provoca una viva contestación por parte de los opositores al proyecto, que denuncian el impacto ecológico de esta medida y reafirma su desacuerdo.",
-            "plain": "EN CLARO: La prefectura ha dado luz verde para llenar la contestada reserva de agua de Sainte-Soline. Los militantes ecologistas se oponen firmemente a esta decisión.",
-            "stakes": [
-              "¿Qué consecuencias jurídicas o movilizaciones sobre el terreno lanzarán los opositores?",
-              "¿Cuál será el impacto de este llenado en los recursos hídricos de la región?",
-              "¿Cómo conciliará el Estado los imperativos agrícolas y las reivindicaciones ecologistas?"
-            ],
-            "chart": null
-          }
         }
       },
       {
         "id": "s6d6f7a0f13",
         "topic": "economie",
-        "title": "L'exécutif mandate quatre économistes sur la situation de la dette publique",
-        "context": "Le niveau de la dette publique de la France suscite des arbitrages budgétaires rigoureux de la part des institutions financières et du gouvernement.",
-        "summary": "Le ministère de l'Économie et des Finances a adressé une lettre de mission à un groupe de quatre économistes de renom. Ces experts ont pour tâche de rédiger un rapport préconisant des solutions budgétaires et financières afin d'aider les futures autorités gouvernementales à rétablir la trajectoire des comptes publics.",
-        "plain": "EN CLAIR : Le ministère de l'Économie a demandé à quatre économistes de rédiger un plan pour rétablir les finances de la France face au niveau élevé de sa dette publique.",
+        "title": "Bercy sollicite quatre économistes pour produire une expertise sur la dette publique",
+        "context": "Le niveau des finances publiques et de l'endettement de la France constitue l'un des chantiers prioritaires pour la conduite de la politique économique nationale.",
+        "summary": "Le ministère de l'Économie a envoyé une lettre de mission à quatre experts reconnus du secteur économique. L'objectif assigné est d'élaborer un rapport contenant des préconisations budgétaires destinées au prochain gouvernement afin de réduire le déficit et de traiter la situation de la dette.",
+        "plain": "EN CLAIR : Le ministère de l'Économie a mandaté quatre économistes pour rédiger des propositions sur la dette de la France. Le rapport servira de base de travail aux futurs décideurs.",
         "chart": null,
         "stakes": [
-          "Quelles propositions de coupes ou de recettes fiscales les experts vont-ils formuler ?",
-          "Comment les recommandations du rapport seront-elles intégrées par les futurs gouvernements ?",
-          "Quelles conséquences ces choix budgétaires auront-ils sur le financement des services publics ?"
+          "Orientations pour le redressement des finances publiques",
+          "Impact des propositions sur les choix budgétaires à venir",
+          "Appréciation de la trajectoire budgétaire par les observateurs économiques"
         ],
         "sources": [
           {
@@ -308,156 +257,136 @@
           "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/26/10/sipa_01302763_000016.jpg?VersionId=_FFLR77oWmNDIvH4zd7HVClvv_27CTc_",
           "credit": "Le JDD",
           "link": "https://www.lejdd.fr/economie/dette-publique-bercy-missionne-quatre-economistes-pour-sortir-la-france-du-piege-budgetaire-192198"
-        },
-        "i18n": {
-          "en": {
-            "title": "Executive branch commissions four economists on the public debt situation",
-            "context": "The level of France's public debt is prompting rigorous budgetary trade-offs from financial institutions and the government.",
-            "summary": "The Ministry of Economy and Finance has sent a letter of commission to a group of four renowned economists. These experts are tasked with drafting a report recommending budgetary and financial solutions to help future government authorities restore the trajectory of public accounts.",
-            "plain": "IN CLEAR: The Ministry of Economy has asked four economists to draft a plan to restore France's finances in the face of its high public debt level.",
-            "stakes": [
-              "What spending cuts or tax revenue proposals will the experts formulate?",
-              "How will the report's recommendations be integrated by future governments?",
-              "What consequences will these budgetary choices have on the financing of public services?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "El Ejecutivo encarga a cuatro economistas un informe sobre la situación de la deuda pública",
-            "context": "El nivel de la deuda pública de Francia suscita arbitrajes presupuestarios rigurosos por parte de las instituciones financieras y del gobierno.",
-            "summary": "El Ministerio de Economía y Finanzas ha enviado una carta de misión a un grupo de cuatro economistas de renombre. Estos expertos tienen la tarea de redactar un informe que recomiende soluciones presupuestarias y financieras para ayudar a las futuras autoridades gubernamentales a restablecer la trayectoria de las cuentas públicas.",
-            "plain": "EN CLARO: El Ministerio de Economía ha pedido a cuatro economistas que redacten un plan para restablecer las finanzas de Francia ante el elevado nivel de su deuda pública.",
-            "stakes": [
-              "¿Qué propuestas de recortes o de ingresos fiscales formularán los expertos?",
-              "¿Cómo integrarán las recomendaciones del informe los futuros gobiernos?",
-              "¿Qué consecuencias tendrán estas opciones presupuestarias en la financiación de los servicios públicos?"
-            ],
-            "chart": null
-          }
         }
       },
       {
-        "id": "s20c59cc695",
+        "id": "sf901a88bd7",
+        "topic": "economie",
+        "title": "Contestation française face à un projet de loi américain sur les appellations fromagères",
+        "context": "Plusieurs fromages d'origine française et européenne disposent d'un statut de protection juridique garantissant leur dénomination géographique et leurs méthodes de fabrication.",
+        "summary": "Un texte législatif déposé aux États-Unis prévoit d'ouvrir à l'usage courant 53 dénominations alimentaires protégées sur le territoire européen, dont le camembert et le brie. Les professionnels et producteurs de la filière en France dénoncent un risque d'affaiblissement de leurs marchés et une atteinte à la protection de leur patrimoine agroalimentaire.",
+        "plain": "EN CLAIR : Un projet de loi américain souhaite retirer la protection réservée à 53 noms de fromages européens comme le brie ou le camembert. Les producteurs français dénoncent une menace pour leur savoir-faire.",
+        "chart": null,
+        "stakes": [
+          "Préservation de la propriété intellectuelle des produits régionaux",
+          "Conséquences économiques pour la filière d'exportation laitière",
+          "Négociations commerciales sur les indications géographiques entre l'Europe et les États-Unis"
+        ],
+        "sources": [
+          {
+            "name": "Valeurs actuelles",
+            "title": "Fromages français : les États-Unis veulent-ils effacer nos appellations ?",
+            "link": "https://www.valeursactuelles.com/economie/fromages-francais-les-etats-unis-veulent-ils-effacer-nos-appellations",
+            "publishedAt": "2026-12-26T12:00:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.valeursactuelles.com/assets/uploads/2026/12/SIPA_01291910_000008-1200x630.jpg",
+          "credit": "Valeurs actuelles",
+          "link": "https://www.valeursactuelles.com/economie/fromages-francais-les-etats-unis-veulent-ils-effacer-nos-appellations"
+        }
+      },
+      {
+        "id": "sb23abd1f61",
         "topic": "sport",
-        "title": "Teddy Riner intervient lors d'une rixe et dément toute mise en scène",
-        "context": "Une vidéo publiée sur l'application X le 25 décembre montre le judoka français Teddy Riner en train de s'interposer au milieu d'une bagarre de rue dans la commune de Saint-Ouen.",
-        "summary": "Le champion olympique de judo et candidat à la présidence a réagi aux commentaires doutant de la véracité de la séquence. Teddy Riner affirme s'être interposé de manière totalement spontanée pour mettre fin à l'altercation entre deux hommes, réfutant formellement l'hypothèse d'une vidéo préparée ou d'une opération de communication.",
-        "plain": "EN CLAIR : Teddy Riner s'est interposé pour séparer deux hommes qui se battaient à Saint-Ouen. Le champion de judo a affirmé que l'action n'était pas préparée pour la vidéo.",
+        "title": "Le judoka Dayyan Boulemtafes et son frère secourent deux skieurs dans les Alpes",
+        "context": "Une avalanche s'est déclenchée dans une zone montagneuse des Alpes, surprenant des pratiquants de ski.",
+        "summary": "Le jeune judoka français Dayyan Boulemtafes et son frère, présents à proximité au moment de la coulée, ont immédiatement porté assistance aux victimes. Grâce à leur intervention rapide, ils sont parvenus à localiser et à dégager deux skieurs, dont l'un se trouvait enfoui sous deux mètres de neige.",
+        "plain": "EN CLAIR : Le judoka Dayyan Boulemtafes et son frère ont sauvé deux skieurs emportés par une avalanche dans les Alpes. Leurs secours rapides ont permis d'extraire une victime bloquée sous la neige.",
         "chart": null,
         "stakes": [
-          "Quelle sera la répercussion de cet épisode sur l'image médiatique du sportif ?",
-          "Comment les figures publiques maîtrisent-elles l'usage spontané des réseaux sociaux ?",
-          "Quelles suites judiciaires ou sécuritaires découlent de cet incident sur la voie publique ?"
+          "Sensibilisation aux risques d'avalanche en haute montagne",
+          "Efficacité des premiers secours apportés par des témoins",
+          "Reconnaissance de l'acte de secours accompli par les deux frères"
         ],
         "sources": [
           {
-            "name": "Le JDD",
-            "title": "«Je ne savais pas que c'était filmé» : Teddy Riner s'interpose lors d'une rixe à Saint-Ouen et récuse toute mise en scène",
-            "link": "https://www.lejdd.fr/politique/je-ne-savais-pas-que-cetait-filme-teddy-riner-sinterpose-lors-dune-rixe-a-saint-ouen-et-recuse-toute-mise-en-scene-192192",
-            "publishedAt": "2026-12-26T08:38:51.000Z",
+            "name": "Euronews",
+            "title": "Alpes : l'espoir du judo français Dayyan Boulemtafes et son frère sauvent deux skieurs",
+            "link": "https://fr.euronews.com/2026/12/26/alpes-lespoir-du-judo-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs",
+            "publishedAt": "2026-12-26T11:08:36.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/26/08/sipa_01320233_000027.jpg?VersionId=I7clPo7Z9VnDl75VchJ7eovkol9nar7P",
-          "credit": "Le JDD",
-          "link": "https://www.lejdd.fr/politique/je-ne-savais-pas-que-cetait-filme-teddy-riner-sinterpose-lors-dune-rixe-a-saint-ouen-et-recuse-toute-mise-en-scene-192192"
-        },
-        "i18n": {
-          "en": {
-            "title": "Teddy Riner intervenes in a brawl and denies any staging",
-            "context": "A video published on the X application on December 25 shows French judoka Teddy Riner stepping in the middle of a street fight in the commune of Saint-Ouen.",
-            "summary": "The Olympic judo champion and presidential candidate reacted to comments doubting the authenticity of the footage. Teddy Riner claims to have intervened in a totally spontaneous manner to end the altercation between two men, formally refuting the hypothesis of a prepared video or a communication operation.",
-            "plain": "IN CLEAR: Teddy Riner stepped in to separate two men fighting in Saint-Ouen. The judo champion stated that the action was not prepared for the video.",
-            "stakes": [
-              "What will be the impact of this episode on the athlete's media image?",
-              "How do public figures manage the spontaneous use of social networks?",
-              "What judicial or security consequences stem from this public highway incident?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Teddy Riner interviene en una pelea y desmiente cualquier montaje",
-            "context": "Un vídeo publicado en la aplicación X el 25 de diciembre muestra al yudoca francés Teddy Riner interrumpiendo una pelea callejera en el municipio de Saint-Ouen.",
-            "summary": "El campeón olímpico de yudo y candidato a la presidencia reaccionó a los comentarios que dudaban de la veracidad de la secuencia. Teddy Riner afirma haberse interpuesto de forma totalmente espontánea para poner fin a la altercación entre dos hombres, refutando formalmente la hipótesis de un vídeo preparado o de una operación de comunicación.",
-            "plain": "EN CLARO: Teddy Riner intervino para separar a dos hombres que se peleaban en Saint-Ouen. El campeón de yudo afirmó que la acción no estaba preparada para el vídeo.",
-            "stakes": [
-              "¿Cuál será la repercusión de este episodio en la imagen mediática del deportista?",
-              "¿Cómo controlan las figuras públicas el uso espontáneo de las redes sociales?",
-              "¿Qué consecuencias judiciales o de seguridad se derivan de este incidente en la vía pública?"
-            ],
-            "chart": null
-          }
+          "url": "https://images.euronews.com/articles/stories/10/04/89/40/696x392_cmsv2_e0e05dc1-3f24-5a84-9b50-742c2de0c3e4-10048940.jpg",
+          "credit": "Euronews",
+          "link": "https://fr.euronews.com/2026/12/26/alpes-lespoir-du-judo-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs"
         }
       },
       {
-        "id": "s3a8da2a3f3",
-        "topic": "environnement",
-        "title": "Temperatures particulièrement douces observées dans le sud de la France pour Noël",
-        "context": "L'hiver 2026 est marqué par des épisodes météorologiques atypiques à travers plusieurs régions françaises, avec des températures dépassant largement les moyennes de saison.",
-        "summary": "Dans le sud de la France, le jour de Noël s'est déroulé sous un fort ensoleillement avec des niveaux de température exceptionnels. De nombreux habitants et touristes ont ainsi célébré le réveillon au bord des plages dans des conditions s'apparentant aux températures estivales.",
-        "plain": "EN CLAIR : Des températures record ont été enregistrées dans le Sud de la France pour Noël. Beaucoup ont profité du soleil et de la plage pendant les fêtes.",
+        "id": "se786ba01d0",
+        "topic": "culture",
+        "title": "Lancement annoncé d'un roman conçu avec l'appui de l'intelligence artificielle",
+        "context": "L'utilisation des technologies génératives d'intelligence artificielle se développe au sein des industries créatives et du secteur de l'édition.",
+        "summary": "La maison d'édition Robert Laffont a communiqué sur la parution prochaine du roman « Un amour fantôme », écrit avec l'assistance de systèmes d'intelligence artificielle. Ce projet éditorial relance les questions relatives à la place des outils technologiques dans la création littéraire traditionnelle.",
+        "plain": "EN CLAIR : Un roman élaboré avec l'aide d'une intelligence artificielle va être publié par une maison d'édition française. Ce projet ravive les débats sur l'impact des technologies dans l'écriture.",
         "chart": null,
         "stakes": [
-          "Quelles sont les causes Météorologiques de cet épisode de douceur hivernale ?",
-          "Quelles sont les répercussions de ce climat doux sur la faune et la flore locales ?",
-          "Comment les infrastructures touristiques s'adaptent-elles à la présence de visiteurs hors saison ?"
+          "Évolution du statut de l'auteur et des droits associés",
+          "Réception de la littérature assistée par ordinateur auprès du public",
+          "Adaptation des maisons d'édition face aux innovations numériques"
         ],
         "sources": [
           {
-            "name": "France 24",
-            "title": "Les fêtes de Noël à la plage et sous le soleil dans le sud de la France",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-no%C3%ABl-%C3%A0-la-plage-sous-le-soleil-dans-le-sud-de-la-france",
-            "publishedAt": "2026-12-26T10:36:46.000Z",
+            "name": "Le Figaro",
+            "title": "Robert Laffont publiera un roman conçu avec de l’IA : entre littérature et intelligence artificielle, les digues sont-elles en train de céder ?",
+            "link": "https://www.lefigaro.fr/livres/robert-laffont-publiera-un-roman-concu-avec-de-l-ia-entre-litterature-et-intelligence-artificielle-les-digues-sont-elles-en-train-de-ceder-20261226",
+            "publishedAt": "2026-12-26T13:00:00.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://s.france24.com/media/display/b1f254b6-0110-11f2-9c57-93f4f5b28d02/w:1024/p:16x9/FR-20261226-091311-091419-CS.jpg",
-          "credit": "France 24",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-no%C3%ABl-%C3%A0-la-plage-sous-le-soleil-dans-le-sud-de-la-france"
-        },
-        "i18n": {
-          "en": {
-            "title": "Particularly mild temperatures observed in southern France for Christmas",
-            "context": "The winter of 2026 is marked by atypical weather episodes across several French regions, with temperatures significantly exceeding seasonal averages.",
-            "summary": "In the south of France, Christmas Day took place under bright sunshine with exceptional temperature levels. Many residents and tourists thus celebrated Christmas Eve by the beaches in conditions resembling summer temperatures.",
-            "plain": "IN SHORT: Record temperatures were recorded in the South of France for Christmas. Many enjoyed the sun and the beach during the holidays.",
-            "stakes": [
-              "What are the meteorological causes of this winter warm spell?",
-              "What are the repercussions of this mild climate on local flora and fauna?",
-              "How are tourist infrastructures adapting to the presence of out-of-season visitors?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Temperaturas particularmente suaves observadas en el sur de Francia por Navidad",
-            "context": "El invierno de 2026 está marcado por episodios meteorológicos atípicos en varias regiones francesas, con temperaturas que superan ampliamente los promedios estacionales.",
-            "summary": "En el sur de Francia, el día de Navidad transcurrió bajo un fuerte sol y con niveles de temperatura excepcionales. Muchos habitantes y turistas celebraron así la Nochebuena junto a las playas en condiciones similares a las de verano.",
-            "plain": "EN CLARO: Se registraron temperaturas récord en el sur de Francia por Navidad. Muchos aprovecharon el sol y la playa durante las fiestas.",
-            "stakes": [
-              "¿Cuáles son las causas meteorológicas de este episodio de clima invernal templado?",
-              "¿Cuáles son las repercusiones de este clima suave en la flora y la fauna locales?",
-              "¿Cómo se adaptan las infraestructuras turísticas a la presencia de visitantes fuera de temporada?"
-            ],
-            "chart": null
+          "url": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/24/386cdbc28bb0a8a6bed35836dcd65c57c9b0db441d3c0390a3dedb09fe0abd2a.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/livres/robert-laffont-publiera-un-roman-concu-avec-de-l-ia-entre-litterature-et-intelligence-artificielle-les-digues-sont-elles-en-train-de-ceder-20261226"
+        }
+      },
+      {
+        "id": "sbd22f023f7",
+        "topic": "sciences_tech",
+        "title": "Intégration d'éléments technologiques français au futur télescope spatial HWO",
+        "context": "La Nasa prépare le développement de l'observatoire HWO (Habitable Worlds Observatory), un télescope spatial dont la mission sera de chercher des indices de vie dans l'atmosphère d'exoplanètes vers 2040.",
+        "summary": "L'équipement sera doté du plus grand miroir jamais envoyé dans l'espace. La technologie et le savoir-faire français sont associés à cette mission scientifique pour la fourniture de composants clés destinés au fonctionnement de l'instrument d'observation.",
+        "plain": "EN CLAIR : Des technologies développées en France équiperont le futur télescope géant de la Nasa. Cet appareil aura pour but de repérer d'éventuelles traces de vie sur des exoplanètes.",
+        "chart": null,
+        "stakes": [
+          "Apport de la recherche et de l'industrie spatiale françaises",
+          "Progression de la recherche scientifique sur les exoplanètes",
+          "Renforcement des coopérations internationales dans le domaine spatial"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "Technologie française, plus grand miroir jamais envoyé dans l’espace… On vous présente le HWO, le futur télescope de la Nasa en quête de mondes habitables",
+            "link": "https://www.humanite.fr/sciences/astronomie/technologie-francaise-plus-grand-miroir-jamais-envoye-dans-lespace-on-vous-presente-le-hwo-le-futur-telescope-de-la-nasa-en-quete-de-mondes-habitables",
+            "publishedAt": "2026-12-26T12:59:00.000Z",
+            "lang": "fr",
+            "country": "FR"
           }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/iStock-185215907_HD2Autr.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/sciences/astronomie/technologie-francaise-plus-grand-miroir-jamais-envoye-dans-lespace-on-vous-presente-le-hwo-le-futur-telescope-de-la-nasa-en-quete-de-mondes-habitables"
         }
       },
       {
         "id": "s668711061b",
-        "topic": "economie",
-        "title": "Une entreprise de l'Yonne conçoit des logements préfabriqués en carton",
-        "context": "À l'heure de la transition écologique, les chercheurs et industriels travaillent sur de nouveaux matériaux décarbonés pour répondre aux besoins de construction de logements.",
-        "summary": "Dans le département de l'Yonne, la société Assembl'IH a inauguré son usine dédiée à la fabrication de logements préfabriqués à base de carton. L'entreprise a reçu une première commande émanant d'un bailleur social régional, dont les premières livraisons sont programmées pour la fin de l'année 2027.",
-        "plain": "EN CLAIR : Dans l'Yonne, une entreprise fabrique des maisons en carton préfabriqué. Un premier bailleur social a passé commande pour fin 2027.",
+        "topic": "sciences_tech",
+        "title": "Mise en place d'une unité de fabrication de logements en carton dans l'Yonne",
+        "context": "Les acteurs du secteur de la construction développent des procédés visant à utiliser des matériaux renouvelables ou alternatifs pour la réalisation de bâtiments.",
+        "summary": "L'entreprise Assembl'IH a implanté une usine de production dans le département de l'Yonne afin d'y fabriquer des éléments de logements préfabriqués en carton. Une première commande a été conclue avec un bailleur social de la région, avec une phase d'aboutissement prévue pour la fin de l'année 2027.",
+        "plain": "EN CLAIR : Une usine a été créée dans l'Yonne pour produire des habitations préfabriquées à base de carton. Un organisme de logement social a déjà passé commande.",
         "chart": null,
         "stakes": [
-          "Ce matériau offrira-t-il la durabilité et l'isolation requises pour un logement à long terme ?",
-          "La construction en carton permettra-t-elle de réduire les coûts du logement social ?",
-          "Comment ce type de bâtiment sera-t-il perçu par les futurs locataires ?"
+          "Mise en œuvre d'innovations dans le domaine du bâtiment durable",
+          "Évaluation technique de la viabilité des logements en carton",
+          "Développement d'offres alternatives pour le logement social"
         ],
         "sources": [
           {
@@ -473,142 +402,6 @@
           "url": "https://i.la-croix.com/x/2026/12/26/2622360-l-entreprise-assemblih-ambitionne-de-fabriquer-un-.jpg",
           "credit": "La Croix",
           "link": "https://www.la-croix.com/planete/loger-dans-du-carton-l-avenir-de-la-construction-20261226"
-        },
-        "i18n": {
-          "en": {
-            "title": "A company in the Yonne department designs prefabricated cardboard housing",
-            "context": "At a time of ecological transition, researchers and industrialists are working on new decarbonized materials to meet housing construction needs.",
-            "summary": "In the Yonne department, the company Assembl'IH inaugurated its factory dedicated to the manufacture of prefabricated cardboard housing. The company has received a first order from a regional social landlord, with initial deliveries scheduled for late 2027.",
-            "plain": "IN SHORT: In Yonne, a company is manufacturing prefabricated cardboard houses. A first social housing provider has placed an order for late 2027.",
-            "stakes": [
-              "Will this material offer the durability and insulation required for long-term housing?",
-              "Will cardboard construction help reduce social housing costs?",
-              "How will this type of building be perceived by future tenants?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Una empresa de Yonne diseña viviendas prefabricadas de cartón",
-            "context": "En plena transición ecológica, investigadores e industriales trabajan en nuevos materiales descarbonizados para satisfacer las necesidades de construcción de viviendas.",
-            "summary": "En el departamento de Yonne, la empresa Assembl'IH inauguró su fábrica dedicada a la fabricación de viviendas prefabricadas a base de cartón. La empresa ha recibido un primer pedido de una entidad regional de vivienda social, cuyas primeras entregas están programadas para finales de 2027.",
-            "plain": "EN CLARO: En Yonne, una empresa fabrica casas de cartón prefabricado. Una primera entidad de vivienda social ha realizado un pedido para finales de 2027.",
-            "stakes": [
-              "¿Ofrecerá este material la durabilidad y el aislamiento necesarios para una vivienda a largo plazo?",
-              "¿Permitirá la construcción de cartón reducir los costos de la vivienda social?",
-              "¿Cómo será percibido este tipo de edificio por los futuros inquilinos?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s191fd05089",
-        "topic": "sport",
-        "title": "Rupture de ligament confirmée pour le skieur français Hugo Desgrippes",
-        "context": "Les épreuves de slalom en Coupe du monde de ski alpin exposent les athlètes à des chutes violentes pouvant causer d'importantes lésions musculaires ou articulaires.",
-        "summary": "Le skieur français Hugo Desgrippes a été victime d'une chute de grande ampleur lors du slalom de Madonna di Campiglio en Italie. Le sportif a confirmé souffrir d'une rupture du ligament croisé antérieur du genou droit, ce qui va l'éloigner des compétitions pendant plusieurs mois.",
-        "plain": "EN CLAIR : Le skieur français Hugo Desgrippes s'est blessé à la suite d'une chute en Italie. Il souffre d'une rupture du ligament du genou droit.",
-        "chart": null,
-        "stakes": [
-          "Combien de temps durera la période de convalescence du sportif français ?",
-          "Quel sera l'impact de cette indisponibilité sur l'équipe de France de ski alpin ?",
-          "Comment l'athlète planifiera-t-il son retour à la compétition pour les prochaines saisons ?"
-        ],
-        "sources": [
-          {
-            "name": "Ouest-France",
-            "title": "Ski. Le Français Hugo Desgrippes souffre d’une rupture du ligament croisé antérieur du genou droit après sa chute à Madonna di Campiglio",
-            "link": "https://www.ouest-france.fr/sport/ski/ski-le-francais-hugo-desgrippes-souffre-dune-rupture-du-ligament-croise-anterieur-du-genou-droit-apres-sa-chute-a-madonna-di-campiglio-d32293d2-0113-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-26T10:29:04.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTA3MmUwYmI3MTJkZjFmZDdmYTFhZjJmNjdmOTE0NjA?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=7f5a627085ee083a448e8263cc03a36b8ee744d0865d458cf7363ccfbbbed75f",
-          "credit": "Ouest-France",
-          "link": "https://www.ouest-france.fr/sport/ski/ski-le-francais-hugo-desgrippes-souffre-dune-rupture-du-ligament-croise-anterieur-du-genou-droit-apres-sa-chute-a-madonna-di-campiglio-d32293d2-0113-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
-        },
-        "i18n": {
-          "en": {
-            "title": "Ligament tear confirmed for French skier Hugo Desgrippes",
-            "context": "Alpine skiing World Cup slalom events expose athletes to violent falls that can cause significant muscle or joint injuries.",
-            "summary": "French skier Hugo Desgrippes suffered a major fall during the slalom in Madonna di Campiglio, Italy. The athlete confirmed he is suffering from an anterior cruciate ligament tear in his right knee, which will keep him away from competitions for several months.",
-            "plain": "IN SHORT: French skier Hugo Desgrippes was injured following a fall in Italy. He is suffering from a tear in his right knee ligament.",
-            "stakes": [
-              "How long will the French athlete's convalescence period last?",
-              "What will be the impact of this unavailability on the French alpine skiing team?",
-              "How will the athlete plan his return to competition for the upcoming seasons?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Rotura de ligamento confirmada para el esquiador francés Hugo Desgrippes",
-            "context": "Las pruebas de eslalon en la Copa del Mundo de esquí alpino exponen a los atletas a caídas violentas que pueden causar importantes lesiones musculares o articulares.",
-            "summary": "El esquiador francés Hugo Desgrippes sufrió una fuerte caída durante el eslalon de Madonna di Campiglio, en Italia. El deportista confirmó que sufre una rotura del ligamento cruzado anterior de la rodilla derecha, lo que lo alejará de las competiciones durante varios meses.",
-            "plain": "EN CLARO: El esquiador francés Hugo Desgrippes se lesionó tras una caída en Italia. Sufre una rotura de ligamento en la rodilla derecha.",
-            "stakes": [
-              "¿Cuánto durará el período de convalecencia del deportista francés?",
-              "¿Cuál será el impacto de esta baja en el equipo francés de esquí alpino?",
-              "¿Cómo planificará el atleta su regreso a la competición para las próximas temporadas?"
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sfc17c92d6a",
-        "topic": "economie",
-        "title": "Forte rivalité entre McDonald's et le groupe Bertrand dans la restauration",
-        "context": "Le secteur de la restauration rapide en France est caractérisé par une compétition intense pour capturer les parts de marché face aux évolutions des modes de consommation.",
-        "summary": "Les acteurs McDonald's et le groupe Bertrand connaissent une accélération de leur expansion sur le territoire français. Ces deux groupes développent leur réseau par l'ouverture régulière de nouveaux restaurants et la multiplication des contrats de franchise.",
-        "plain": "EN CLAIR : Les groupes de restauration rapide McDonald's et Bertrand accélèrent leur développement en France en ouvrant de nombreux restaurants en franchise.",
-        "chart": null,
-        "stakes": [
-          "Jusqu'où le maillage du territoire par la restauration rapide franchisée peut-il s'étendre ?",
-          "Quel est l'impact de ce développement sur les restaurateurs indépendants ?",
-          "Comment les enseignes réagissent-elles aux contraintes économiques et à la fiscalité du secteur ?"
-        ],
-        "sources": [
-          {
-            "name": "Le Figaro",
-            "title": "McDonald’s contre le groupe Bertrand : la course au gigantisme de deux enseignes de la restauration qui tissent leur toile sur le territoire français",
-            "link": "https://www.lefigaro.fr/actualite-france/mcdonald-s-contre-le-groupe-bertrand-la-course-au-gigantisme-de-deux-enseignes-de-la-restauration-qui-tissent-leur-toile-sur-le-territoire-francais-20261226",
-            "publishedAt": "2026-12-26T11:00:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/23/1aea47aae012873b5bc47b28e2b25da34b7fb73e088372b6ebb2990db856f835.jpg",
-          "credit": "Le Figaro",
-          "link": "https://www.lefigaro.fr/actualite-france/mcdonald-s-contre-le-groupe-bertrand-la-course-au-gigantisme-de-deux-enseignes-de-la-restauration-qui-tissent-leur-toile-sur-le-territoire-francais-20261226"
-        },
-        "i18n": {
-          "en": {
-            "title": "Fierce rivalry between McDonald's and Groupe Bertrand in the restaurant sector",
-            "context": "The fast-food sector in France is characterized by intense competition to capture market share amid changing consumption patterns.",
-            "summary": "McDonald's and Groupe Bertrand are accelerating their expansion throughout France. Both groups are developing their network through the regular opening of new restaurants and an increasing number of franchise agreements.",
-            "plain": "IN SHORT: Fast-food groups McDonald's and Bertrand are accelerating their development in France by opening numerous franchised restaurants.",
-            "stakes": [
-              "How far can the territorial coverage of franchised fast food extend?",
-              "What is the impact of this development on independent restaurateurs?",
-              "How are the brands reacting to economic constraints and the sector's taxation?"
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Fuerte rivalidad entre McDonald's y el grupo Bertrand en la restauración",
-            "context": "El sector de la comida rápida en Francia se caracteriza por una intensa competencia para captar cuota de mercado frente a la evolución de los hábitos de consumo.",
-            "summary": "Los actores McDonald's y el grupo Bertrand experimentan una aceleración de su expansión en el territorio francés. Ambos grupos desarrollan su red mediante la apertura regular de nuevos restaurantes y la multiplicación de contratos de franquicia.",
-            "plain": "EN CLARO: Los grupos de comida rápida McDonald's y Bertrand aceleran su desarrollo en Francia abriendo numerosos restaurantes en franquicia.",
-            "stakes": [
-              "¿Hasta qué punto puede extenderse la cobertura territorial de la comida rápida franquiciada?",
-              "¿Cuál es el impacto de este desarrollo en los restauradores independientes?",
-              "¿Cómo reaccionan las marcas ante las limitaciones económicas y la fiscalidad del sector?"
-            ],
-            "chart": null
-          }
         }
       }
     ],
@@ -1344,174 +1137,174 @@
       }
     ]
   },
-  "storiesAt": "2026-12-26T11:13:46.228Z",
-  "inputHash": "6944af89b3a9937a11835da9a5caf7c63885e41c",
-  "synthStatus": "ok",
+  "storiesAt": "2026-12-26T16:05:10.205Z",
+  "inputHash": null,
+  "synthStatus": "partielle",
   "news": {
     "france": [
       {
-        "id": "aa75c667e74",
-        "title": "Sainte-Soline : l’État ouvre la voie au remplissage de la mégabassine, les opposants vent debout",
-        "link": "https://www.lejdd.fr/Societe/sainte-soline-letat-ouvre-la-voie-au-remplissage-de-la-megabassine-les-opposants-vent-debout-192141",
-        "summary": "La préfecture des Deux-Sèvres a pris un arrêté accordant aux exploitants de la mégabassine de Sainte-Soline une dérogation permettant son remplissage. De quoi faire bondir les opposants.",
-        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/24/15/abaca_brand20250417_010.jpg?VersionId=IiS87Ov8dCEp2dKCh_lTfDNpwDMgZeTT",
-        "publishedAt": "2026-12-26T11:09:22.000Z",
-        "source": "Le JDD",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "a7dcb0ee773",
-        "title": "Cyclisme. Les dix moments qui ont fait la saison 2026 : Tadej Pogacar chute et abandonne sur la Vuelta",
-        "link": "https://www.ouest-france.fr/sport/cyclisme/cyclisme-les-dix-moments-qui-ont-fait-la-saison-2026-tadej-pogacar-chute-et-abandonne-sur-la-vuelta-d77e3fa0-fbc1-11f1-ac39-07ca3283b1bc?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "Chaque jour jusqu’au 31 décembre, Ouest-France vous propose de revivre l’année 2026 de la petite reine. Pour cela, la rubrique cyclisme de la rédaction des sports a effectué son classement des dix moments les plus marquants de la saison. Direction l’Espagne pour la sixième place, avec la chute de Ta",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOWMzMTA3MzkzZjc0ZWExNTJmYzYzOTM5ZmEzZWExMmQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=52eaaaa4b7fa5c90d674c4e672c4ac48573200dc0b7b94c300fd5b4eff5b88b1",
-        "publishedAt": "2026-12-26T11:00:08.000Z",
+        "id": "a2f605e4bec",
+        "title": "VIDÉO. Cadeau improbable, but gag… la magie de Noël se prolonge pendant le Boxing day entre Aston Villa et Leeds",
+        "link": "https://www.ouest-france.fr/sport/football/angleterre/video-cadeau-improbable-but-gag-la-magie-de-noel-se-prolonge-pendant-le-boxing-day-entre-aston-villa-et-leeds-2d2474a2-0143-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Le match d’ouverture du « Boxing day » en Angleterre, remporté par Aston Villa à Leeds (2-0), ce samedi 26 décembre, a offert un but gag aux spectateurs : une passe en retrait non maîtrisée du milieu bulgare Ilia Gruev qui a complètement trompé son gardien. Fort de succès, les Vilains, invaincus dep",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTE5MDNlYWM0M2YxYmIyYWY5YWJmMjRlZmEzNzljYWE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e8c3321f2db45bbdb73864d4ed0b971d3cd21bd5ea83e2ff35db3a3835aadb61",
+        "publishedAt": "2026-12-26T15:45:45.000Z",
         "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "afc17c92d6a",
-        "title": "McDonald’s contre le groupe Bertrand : la course au gigantisme de deux enseignes de la restauration qui tissent leur toile sur le territoire français",
-        "link": "https://www.lefigaro.fr/actualite-france/mcdonald-s-contre-le-groupe-bertrand-la-course-au-gigantisme-de-deux-enseignes-de-la-restauration-qui-tissent-leur-toile-sur-le-territoire-francais-20261226",
-        "summary": "DÉCRYPTAGE - Dotés d’un appétit insatiable, les deux groupes multiplient les ouvertures et le développement de leur réseau de franchises.",
-        "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/12/23/1aea47aae012873b5bc47b28e2b25da34b7fb73e088372b6ebb2990db856f835.jpg",
-        "publishedAt": "2026-12-26T11:00:00.000Z",
-        "source": "Le Figaro",
+        "id": "a923bf6b844",
+        "title": "Une mère et son enfant percutés par deux trains dans l'Eure",
+        "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/une-mere-et-son-enfant-percutes-par-deux-trains-dans-l-eure_8345195.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Un enfant de six ans et sa mère ont été percutés par deux trains différents en pleine voie. Le drame s'est déroulé vendredi 25 décembre près de la gare de Bernay, dans l'Eure. Les enquêteurs analysent les boîtes noires des deux trains.",
+        "image": "https://www.franceinfo.fr/pictures/r6CUDizB-ayUm3FPhcOXDFmy4cc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/26/6b2fb9b2a176b773355076.jpg",
+        "publishedAt": "2026-12-26T15:14:43.000Z",
+        "source": "franceinfo",
         "lang": "fr",
         "country": "FR",
-        "lean": 1.5
+        "lean": 0
       },
       {
-        "id": "afa4d25ce36",
-        "title": "\"Je ne me résigne pas à un duel Mélenchon-Le Pen\" : le pari de Pascal Canfin pour unir les progressistes",
-        "link": "https://www.lexpress.fr/politique/je-ne-me-resigne-pas-a-un-duel-melenchon-le-pen-le-pari-de-pascal-canfin-pour-unir-les-progressistes-SWXLSVNU7FBEZDKUPAIL7W4SAA/",
-        "summary": "",
-        "image": "https://www.lexpress.fr/resizer/v2/U2IY2TV2OREITL3FJKBWB7F6AY.jpg?auth=90930a84c78fb92eab8caaff89677e8f9da47f1fa58b373d9f08fe156c9f9314&smart=true&width=5166&height=3444",
-        "publishedAt": "2026-12-26T11:00:00.000Z",
-        "source": "L'Express",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1
-      },
-      {
-        "id": "a84c34c2077",
-        "title": "Olivier Maulin : « La trêve des confiseurs »",
-        "link": "https://www.valeursactuelles.com/clubvaleurs/culture/olivier-maulin-la-treve-des-confiseurs",
-        "summary": "CHRONIQUE. Va-t-on retrouver quelques jours de sérénité pendant les fêtes ? L’article Olivier Maulin : « La trêve des confiseurs » est apparu en premier sur Valeurs actuelles .",
+        "id": "a33fdd33d26",
+        "title": "A Toulouse, l’incendie qui a visé le principal fournisseur de matériel de maintien de l’ordre revendiqué par des militants anti-violences policières",
+        "link": "https://www.liberation.fr/societe/police-justice/a-toulouse-lincendie-qui-a-vise-le-principal-fournisseur-de-materiel-de-maintien-de-lordre-revendique-par-des-militants-anti-violences-policieres-20261226_QCJEOGS6WVBOLNXD35NMZXCJMI/",
+        "summary": "Deux bureaux du groupe Etienne Lacroix ont brûlé mercredi 23 décembre à Muret. Dans un texte publié par le média «Contre attaque», un collectif anonyme revendique un «sabotage» en réponse aux violences des forces de l’ordre.",
         "image": null,
-        "publishedAt": "2026-12-26T11:00:00.000Z",
+        "publishedAt": "2026-12-26T15:13:39.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a2772cbdf3a",
+        "title": "Disparition en Meurthe-et-Moselle : Joy, 15 ans, n’a pas donné signe de vie depuis le réveillon",
+        "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/disparition-en-meurthe-et-moselle-joy-15-ans-n-a-pas-donne-signe-de-vie-depuis-le-reveillon_8345189.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "L’inquiétude monte à Bauzemont, en Meurthe-et-Moselle. Une adolescente de 15 ans est portée disparue depuis jeudi 24 décembre au matin. D’importants moyens de recherche sont déployés. Une battue citoyenne a débuté samedi 26 décembre.",
+        "image": "https://www.franceinfo.fr/pictures/wOQv1jfOQh2O99neqh4m8WHx8hQ/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/26/6b2fb55a5b1ca036350156.jpg",
+        "publishedAt": "2026-12-26T15:10:13.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a0718dedc8b",
+        "title": "« Racisme pur et dur » : un pilote espagnol refuse d’embarquer neuf migrants et provoque l’indignation de la gauche",
+        "link": "https://www.valeursactuelles.com/monde/racisme-pur-et-dur-un-pilote-espagnol-refuse-dembarquer-neuf-migrants-et-provoque-lindignation-de-la-gauche",
+        "summary": "Un commandant de bord espagnol de la compagnie Vueling a refusé d’embarquer neuf migrants aux Canaries. Une décision « non autorisée par la compagnie » qui suscite de vives réactions de la part des responsables politiques en Espagne. L’article « Racisme pur et dur » : un pilote espagnol refuse d’emb",
+        "image": null,
+        "publishedAt": "2026-12-26T15:01:00.000Z",
         "source": "Valeurs actuelles",
         "lang": "fr",
         "country": "FR",
         "lean": 2
       },
       {
-        "id": "a5dbf20c48f",
-        "title": "Meurthe-et-Moselle : mobilisation pour retrouver Joy, une adolescente disparue la nuit de Noël",
-        "link": "https://www.liberation.fr/societe/police-justice/meurthe-et-moselle-mobilisation-pour-retrouver-joy-une-adolescente-disparue-la-nuit-de-noel-20261226_HSVFRAXVTVA3ZCD6UEKE5VAIOA/",
-        "summary": "Joy Valentin, 15 ans, a quitté son domicile dans la nuit du 24 au 25 décembre. Un hélicoptère et la brigade fluviale ont été mobilisés par les autorités, qui n’écartent «aucune piste».",
-        "image": null,
-        "publishedAt": "2026-12-26T10:51:33.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "a996fa7e4a8",
-        "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
-        "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "L'une des jumelles, âgées d'à peine 3 mois, est morte. L'autre se trouve toujours en réanimation avec un pronostic vital engagé. Le suspect nie les faits \"en dépit des témoignages convergents le mettant formellement en cause\", selon le procureur.",
-        "image": "https://www.franceinfo.fr/pictures/L_ViAET_U2xNuUK11c8w0D2262s/0x125:1200x800/432x243/filters:format(jpg)/2026/12/25/6b2edb16043ef884324317.jpg",
-        "publishedAt": "2026-12-26T10:45:49.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "a42ce9bd6a7",
-        "title": "Sans sucre, sans caféine, au citron ou à la cerise… Pourquoi les géants du soda se sont lancés dans une course à l’innovation",
-        "link": "https://www.lefigaro.fr/conso/sans-sucre-sans-cafeine-au-citron-ou-a-la-cerise-pourquoi-les-geants-du-soda-se-sont-lances-dans-une-course-a-l-innovation-20261226",
-        "summary": "DÉCRYPTAGE - Sur un marché mature et sous la pression d’une fiscalité accrue, Coca-Cola, PepsiCo ou encore Suntory multiplient les recettes.",
-        "image": "https://i.f1g.fr/media/cms/1920x1080_crop/2026/11/27/adba8bbf9ff2a7f9adf16376b8f2ff04a7cf788ca7c684027a8fdc3a0e6f5c86.jpg",
-        "publishedAt": "2026-12-26T10:45:00.000Z",
+        "id": "ad817c754c8",
+        "title": "Cinéma : pourquoi les Italiens nous envient tant Louis Garrel",
+        "link": "https://www.lefigaro.fr/cinema/cinema-pourquoi-les-italiens-nous-envient-tant-louis-garrel-20261226",
+        "summary": "PORTRAIT - À l’affiche du drame romantique de Nanni Moretti, Les Cœurs affamés, en salle le mercredi 30 décembre, l’acteur de 43 ans livre une performance remarquable, en italien, langue d’un pays qu’il apprécie et qui le lui rend bien.",
+        "image": "https://i.f1g.fr/media/cms/2152x1211_crop/2026/12/23/9651ae5be08b1140165a12349d58130077e40c90235c384a8660275d9272075e.jpg",
+        "publishedAt": "2026-12-26T15:00:00.000Z",
         "source": "Le Figaro",
         "lang": "fr",
         "country": "FR",
         "lean": 1.5
       },
       {
-        "id": "af2bff2cab2",
-        "title": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram",
-        "link": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/",
-        "summary": "L’armée affirme avoir tué plus de 200 jihadistes dans des combats jeudi 24 décembre dans la région du lac Tchad. Emmanuel Macron a exprimé sur X sa «solidarité» avec le pays frappé par le «terrorisme».",
-        "image": null,
-        "publishedAt": "2026-12-26T10:36:57.000Z",
-        "source": "Libération",
+        "id": "a0d4bc2ad80",
+        "title": "Edouard Philippe, le candidat qui ne veut pas séduire : \"Il ne sait pas porter de masque\"",
+        "link": "https://www.lexpress.fr/politique/edouard-philippe-le-candidat-qui-ne-veut-pas-seduire-il-ne-sait-pas-porter-de-masque-THWCSQ2HPFC7PC7M3UHSGDKGSQ/",
+        "summary": "",
+        "image": "https://www.lexpress.fr/resizer/v2/RFQG3SRVNZHC7HSBEDMSMTA6CU.JPG?auth=7a7eae8816934961026a99b545cd2f5c625c48d6e35b1d8aa802de18db050d69&smart=true&width=5468&height=3646",
+        "publishedAt": "2026-12-26T15:00:00.000Z",
+        "source": "L'Express",
         "lang": "fr",
         "country": "FR",
-        "lean": -1.5
+        "lean": 1
       },
       {
-        "id": "afdac188963",
-        "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée samedi matin avec l'aide de centaines de bénévoles",
-        "link": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Sa trottinette électrique et sa cigarette électronique ont été retrouvées dans un canal situé à proximité, a annoncé la sous-préfète, Hélène Geronimi, samedi matin lors d'un point-presse.",
-        "image": "https://www.franceinfo.fr/pictures/mgJKEU4asX7hTLpCsRtlMlJ6WzY/0x0:6016x3384/432x243/filters:format(jpg)/2026/12/26/6b2f90fecfffd350455325.jpg",
-        "publishedAt": "2026-12-26T10:29:32.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "a7abd506794",
-        "title": "« Ce qui m’a blessé, ce sont les quotas d’étrangers dans les classes » : en Italie, la vie difficile des enfants d’immigrés",
-        "link": "https://www.la-croix.com/international/ce-qui-m-a-blesse-ce-sont-les-quotas-detrangers-dans-les-classes-en-italie-la-vie-difficile-des-enfants-dimmigres-20261226",
-        "summary": "Près d’un million d’élèves scolarisés en Italie, la plupart nés dans la péninsule de parents étrangers, n’ont pas la nationalité italienne. Lors des débordements en marge des manifestations du 17 et 18 octobre, ils ont été désignés comme responsables du chaos et des pillages.",
-        "image": "https://i.la-croix.com/x/2026/12/26/2621079-dans-une-manifestation-contre-le-gouvernement-de-g.jpg",
-        "publishedAt": "2026-12-26T10:03:33.000Z",
-        "source": "La Croix",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0.5
-      },
-      {
-        "id": "ad3c434ab8f",
-        "title": "Réseaux sociaux et politique : enfermement ou outil d’émancipation ?",
-        "link": "https://www.humanite.fr/politique/election-presidentielle/reseaux-sociaux-et-politique-enfermement-ou-outil-demancipation",
-        "summary": "Les réseaux sociaux radicalisent-ils vraiment le débat public, ou sont-ils devenus le principal levier de mobilisation politique et citoyenne ? Emilio Meslet et Christophe Deroubaix décryptent l'impact réel des plateformes sur la démocratie et les campagnes électorales, chiffres et études à l'appui.",
-        "image": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672",
-        "publishedAt": "2026-12-26T10:00:00.000Z",
+        "id": "a08a6a4df31",
+        "title": "La Finlande soupçonne un avion militaire russe d’avoir violé son espace aérien le soir de Noël",
+        "link": "https://www.humanite.fr/monde/guerre-en-ukraine/la-finlande-soupconne-un-avion-militaire-russe-davoir-viole-son-espace-aerien-le-soir-de-noel",
+        "summary": "Deux jours après avoir abattu un engin qui serait « très probablement » un missile de croisière russe, Helsinki a ouvert une enquête pour violation présumée de son espace aérien. Le président finlandais écarte, à ce stade, l’hypothèse d’une attaque délibérée contre son pays.",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/REA10437038_pr.jpg?w=799",
+        "publishedAt": "2026-12-26T15:00:00.000Z",
         "source": "L'Humanité",
         "lang": "fr",
         "country": "FR",
         "lean": -2
       },
       {
-        "id": "aefe5c3247b",
-        "title": "Un avis de recherche national a été déposé pour retrouver Joy Valentin, une adolescente de 15 ans portée disparue en Meurthe-et-Moselle",
-        "link": "https://www.lemonde.fr/societe/article/2026/12/26/un-avis-de-recherche-national-a-ete-depose-pour-retrouver-joy-valentin-une-adolescente-de-15-ans-portee-disparue-en-meurthe-et-moselle_6825486_3224.html",
-        "summary": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette et sa cigarette électronique ont été retrouvées par la gendarmerie de Lunéville, qui continue ses recherches, aidée par des bénévoles.",
-        "image": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/c4fec20_upload-1-cc8hw3cy3wzj-frame-1281.jpg",
-        "publishedAt": "2026-12-26T09:32:41.000Z",
+        "id": "a2395085e2c",
+        "title": "Marine Le Pen s'est secrètement entretenue avec le ministre des Affaires étrangères israélien en septembre dernier",
+        "link": "https://www.lejdd.fr/politique/marine-le-pen-sest-secretement-entretenue-avec-le-ministre-des-affaires-etrangeres-israelien-en-septembre-dernier-192213",
+        "summary": "L'entretien téléphonique entre Marine Le Pen et Gideon Sa'ar, jusque-là tenu discret et révélé ce samedi 26 décembre par le média i24NEWS, illustre la normalisation progressive des relations entre Israël et le Rassemblement national depuis l'attaque du Hamas, le 7 octobre 2023.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/26/14/sipa_01330848_000061.jpg?VersionId=_3c76Hyn2EeP_50MYUmE1QOjQ0dCm4yu",
+        "publishedAt": "2026-12-26T14:52:10.000Z",
+        "source": "Le JDD",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "abe10590784",
+        "title": "Incendies, évacuations, dévastations… Un été 2026 sous le signe du feu",
+        "link": "https://www.liberation.fr/plus/numeros-speciaux/incendies-evacuations-devastations-un-ete-2026-sous-le-signe-du-feu-20261226_XIWPD6XIU5CI3FUWEJKC4SDTDQ/",
+        "summary": "Retour en images sur un été marqué par des incendies hors normes. En tout, ce sont plus de 260 000 personnes qui ont été évacuées à l’été 2026. ­Du jamais-vu en France.",
+        "image": null,
+        "publishedAt": "2026-12-26T14:26:00.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a65f8189ebe",
+        "title": "Après les Playmobil alsaciens, la Bretagne veut aussi être représentée",
+        "link": "https://www.lefigaro.fr/conso/apres-les-playmobil-alsaciens-la-bretagne-veut-aussi-etre-representee-20261226",
+        "summary": "Début décembre, Playmobil a lancé en grande pompe ses premiers Playmobil régionaux. L’Alsace a eu l’honneur d’inaugurer cette série, donnant des idées à d’autres régions.",
+        "image": "https://i.f1g.fr/media/cms/1230x597_crop/2026/12/26/8070d866941005ab8f4ccbd1351f99e7eca0aa1d29afeb9d090b731c75e979d3.png",
+        "publishedAt": "2026-12-26T14:15:55.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a8148b577b8",
+        "title": "Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre",
+        "link": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-ex-conjoint-de-la-mere-des-deux-enfants-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_6825503_3224.html",
+        "summary": "Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson est toujours en soins intensifs.",
+        "image": "https://img.lemde.fr/2026/12/24/631/0/6000/3000/644/322/60/0/36ddb15_ftp-1-z6ya7dgjd3de-afp-e3db3rm.jpg",
+        "publishedAt": "2026-12-26T14:05:56.000Z",
         "source": "Le Monde",
         "lang": "fr",
         "country": "FR",
         "lean": -1
       },
       {
-        "id": "a78654f12af",
-        "title": "« Des aliments conformes aux normes peuvent contribuer à une exposition excessive aux polluants »",
-        "link": "https://www.lemonde.fr/idees/article/2026/12/26/des-aliments-conformes-aux-normes-peuvent-contribuer-a-une-exposition-excessive-aux-polluants_6825484_3232.html",
-        "summary": "Trois responsables associatives alertent, dans une tribune au « Monde », sur le principe qui guide la fixation des teneurs maximales de contaminants dans les aliments, où la protection de la santé n’est pas le seul critère.",
-        "image": "https://img.lemde.fr/2026/02/25/125/0/1500/750/644/322/60/0/3f43640_upload-1-opxb615xowzg-frame-1248.jpg",
-        "publishedAt": "2026-12-26T09:30:04.000Z",
+        "id": "a921416e39e",
+        "title": "« Si c’est rouge, on file au centre de santé » : à Madagascar, des mères dépistent elles-mêmes la malnutrition",
+        "link": "https://www.la-croix.com/international/si-c-est-rouge-on-file-au-centre-de-sante-a-madagascar-des-meres-depistent-elles-memes-la-malnutrition-20261226",
+        "summary": "Dans l’Androy, région du Grand Sud malgache minée par la sécheresse, des mères apprennent à repérer elles-mêmes la malnutrition de leur enfant grâce à un simple ruban. Un dispositif fragile, alors que l’aide au développement recule.",
+        "image": "https://i.la-croix.com/x/2026/12/26/2620270-une-mere-mesure-le-bras-de-sa-fille-a-sihanamaro-m.JPG",
+        "publishedAt": "2026-12-26T14:05:15.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "a6f4fb3781e",
+        "title": "« Tout l’amour que portent nos cœurs », une série Netflix prise en otage des tensions entre l’Inde et le Pakistan",
+        "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/tout-l-amour-que-portent-nos-c-urs-une-serie-netflix-prise-en-otage-des-tensions-entre-l-inde-et-le-pakistan_6825502_4500055.html",
+        "summary": "Très attendue par le public, la première série pakistanaise produite par la plateforme américaine a été interdite de diffusion en Inde dès sa sortie, début décembre. Dernière victime collatérale du conflit entre les deux pays.",
+        "image": "https://img.lemde.fr/2026/12/21/47/0/1500/750/644/322/60/0/c15715f_ftp-1-ljavpjnjocxs-456574-3562466.jpg",
+        "publishedAt": "2026-12-26T14:00:10.000Z",
         "source": "Le Monde",
         "lang": "fr",
         "country": "FR",
@@ -1520,38 +1313,62 @@
     ],
     "monde": [
       {
-        "id": "a3ae279782a",
-        "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
-        "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
-        "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathered to denounce Havana’s communist government, an unusual protest unfolded. Demonstrators dir",
-        "image": "https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&quality=85&auto=format&fit=max&s=8169d89dbedace477b1490b120dd979b",
-        "publishedAt": "2026-12-26T11:00:21.000Z",
+        "id": "a8316d5cff6",
+        "title": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
+        "link": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+        "summary": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
+        "image": "https://images.tagesschau.de/image/92292f80-2db9-48b1-91c9-3d8603e44e54/AAABorKtWpk/AAABnSSvrFg/16x9-big/muenchen-flughafen-104.jpg?width=1920",
+        "publishedAt": "2026-12-26T15:45:43.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a4d4bb7c82c",
+        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+        "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+        "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+        "publishedAt": "2026-12-26T15:19:58.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a39c34cfe90",
+        "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
+        "link": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+        "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found. The Home Builders Federation (HBF) said 90% of its members ",
+        "image": "https://i.guim.co.uk/img/media/1048578551343dfe2f01d20476f2e4169c594b43/0_0_3344_2677/master/3344.jpg?width=140&quality=85&auto=format&fit=max&s=6a26c6f68f8b3ab4974ceab1d4dfed36",
+        "publishedAt": "2026-12-26T15:15:50.000Z",
         "source": "The Guardian",
         "lang": "en",
         "country": "GB",
         "lean": -1.5
       },
       {
-        "id": "ad2b9465975",
-        "title": "Congo: Ebola outbreak death toll tops 7,000",
-        "link": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
-        "summary": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
-        "image": null,
-        "publishedAt": "2026-12-26T10:48:00.000Z",
-        "source": "Deutsche Welle",
+        "id": "a6b872b0a72",
+        "title": "Calamitous 33-yard own goal sinks Leeds as Emery’s Villa extend unbeaten run",
+        "link": "https://www.telegraph.co.uk/football/2026/12/26/aston-villa-vs-leeds-united-live-score-premier-league-watch/",
+        "summary": "Calamitous 33-yard own goal sinks Leeds as Emery’s Villa extend unbeaten run",
+        "image": "https://www.telegraph.co.uk/content/dam/football/2026/12/26/TELEMMGLPICT000516130643_17982903157600_trans_NvBQzQNjv4BqdNAWvJySvyKX-fp6bM8xJcap2rxP9UA2iP51lhvT5Qg.jpeg",
+        "publishedAt": "2026-12-26T14:57:28.000Z",
+        "source": "The Telegraph",
         "lang": "en",
-        "country": "DE",
-        "lean": 0
+        "country": "GB",
+        "lean": 1.5
       },
       {
-        "id": "a5d4f112d1b",
-        "title": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
-        "link": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html",
-        "summary": "In der Therme im brandenburgischen Bad Saarow in Brandenburg ist am Freitagabend ein 25-jähriger Mann aus Berlin durch mehrere Schüsse schwer verletzt worden. Mehrere Männer sollen demnach in Bademänteln vom Tatort geflüchtet sein. Die Fahndung läuft.",
-        "image": "https://images.tagesschau.de/image/783f6cd0-5eb6-4d34-808b-3082b9224a4c/AAABorH2Z_k/AAABnSSvrFg/16x9-big/bad-saarow-100.jpg?width=1920",
-        "publishedAt": "2026-12-26T10:47:25.000Z",
-        "source": "Tagesschau",
-        "lang": "de",
+        "id": "ae7925813cc",
+        "title": "North Korea's Kim opens ski resort in tourism drive",
+        "link": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf",
+        "summary": "Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.",
+        "image": null,
+        "publishedAt": "2026-12-26T13:47:00.000Z",
+        "source": "Deutsche Welle",
+        "lang": "en",
         "country": "DE",
         "lean": 0
       },
@@ -1559,21 +1376,21 @@
         "id": "ac89fbb4aa1",
         "title": "Russia resumes strikes across Ukraine after ceasefire ends",
         "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+        "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
-        "publishedAt": "2026-12-26T09:35:19.000Z",
+        "publishedAt": "2026-12-26T13:05:14.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
         "lean": 0
       },
       {
-        "id": "a0523157315",
-        "title": "Landslides in South America kill dozens",
-        "link": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
-        "summary": "Dozens of people have died following landslides in Peru and Ecuador.",
-        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-paraguay-flood-el-nino_7441484.jpg?20261226074957",
-        "publishedAt": "2026-12-26T07:45:00.000Z",
+        "id": "a414e091aec",
+        "title": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
+        "link": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
+        "summary": "Congo's Ebola outbreak has killed more than 7,000 people, according to government data",
+        "image": "https://e3.365dm.com/26/11/1920x1080/skynews-ebola-congo_7397090.jpg?20261104162933",
+        "publishedAt": "2026-12-26T10:42:00.000Z",
         "source": "Sky News",
         "lang": "en",
         "country": "GB",
@@ -1590,30 +1407,6 @@
         "lang": "en",
         "country": "GB",
         "lean": -1.5
-      },
-      {
-        "id": "acb09c09c50",
-        "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-        "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-        "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
-        "publishedAt": "2026-12-25T16:09:00.000Z",
-        "source": "BBC News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0
-      },
-      {
-        "id": "ad5f9a1bc36",
-        "title": "21 readers vacuuming, 25 coffee machines grinding: A year of the Telegraph Recommended Community",
-        "link": "https://www.telegraph.co.uk/recommended/get-involved/telegraph-recommended-community-2026/",
-        "summary": "We’ve tested more than 1,150 products in 2026 with the help of our readers. Here are the highlights, and how to get involved next year",
-        "image": "https://www.telegraph.co.uk/content/dam/recommended/2026/12/23/TELEMMGLPICT000515935321_17980241263430_trans_NvBQzQNjv4BqqVzuuqpFlyLIwiB6NTmJwfSVWeZ_vEN7c6bHu2jJnT8.jpeg",
-        "publishedAt": "2026-12-25T08:00:00.000Z",
-        "source": "The Telegraph",
-        "lang": "en",
-        "country": "GB",
-        "lean": 1.5
       }
     ]
   },
@@ -1694,7 +1487,7 @@
       "name": "BBC News (GB)",
       "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "name": "The Guardian (GB)",
@@ -1712,19 +1505,19 @@
       "name": "The Telegraph (GB)",
       "url": "https://www.telegraph.co.uk/rss.xml",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "Sky News (GB)",
       "url": "https://feeds.skynews.com/feeds/rss/world.xml",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "Deutsche Welle (DE)",
       "url": "https://rss.dw.com/rdf/rss-en-world",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "Tagesschau (DE)",
@@ -1742,7 +1535,7 @@
       "name": "NPR (US)",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 4
+      "count": 6
     },
     {
       "name": "The New York Times (US)",
@@ -1754,13 +1547,13 @@
       "name": "The Washington Post (US)",
       "url": "https://feeds.washingtonpost.com/rss/world",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "name": "The Wall Street Journal (US)",
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "ok": true,
-      "count": 8
+      "count": 6
     },
     {
       "name": "Fox News (US)",
@@ -1796,7 +1589,7 @@
       "name": "Daily Sabah (TR)",
       "url": "https://www.dailysabah.com/rssFeed/10",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "name": "The Times of India (IN)",
