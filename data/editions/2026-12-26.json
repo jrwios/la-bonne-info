@@ -1,85 +1,32 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-26",
-  "generatedAt": "2026-12-26T16:05:10.206Z",
+  "generatedAt": "2026-12-26T19:40:32.932Z",
   "status": "partielle",
   "stories": {
     "france": [
       {
-        "id": "s3fd2e50acd",
-        "topic": "justice",
-        "title": "Mise en examen après la défenestration de deux bébés à Pantin",
-        "context": "Mercredi soir, à Pantin, deux jumelles âgées de trois mois ont été jetées par la fenêtre d'un appartement situé au troisième étage. L'une des petites filles est décédée et sa sœur a été admise en réanimation avec un pronostic vital engagé.",
-        "summary": "Un homme de 48 ans, identifié comme Aboubacar G. et ex-compagnon de la mère des enfants, a été mis en examen le samedi 26 décembre pour meurtre et tentatives de meurtre, puis placé en détention provisoire. Il est soupçonné d'avoir essayé de projeter la mère par la fenêtre avant de s'en prendre aux deux nourrissons. Le mis en cause nie les faits reprochés, en dépit de témoignages présentés comme convergents par les enquêteurs. Il encourt la réclusion criminelle à perpétuité.",
-        "plain": "EN CLAIR : Un homme a été mis en examen et incarcéré après la défenestration de deux bébés de trois mois à Pantin. Le drame a entraîné la mort d'un nourrisson et gravement blessé le second.",
-        "chart": null,
-        "stakes": [
-          "Détermination des responsabilités pénales du suspect",
-          "Prise en charge médicale et évolution de l'état de santé du second nourrisson",
-          "Déroulement des investigations face au déni du mis en cause"
-        ],
-        "sources": [
-          {
-            "name": "franceinfo",
-            "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen pour meurtre et tentatives de meurtre",
-            "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-26T14:28:04.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "franceinfo",
-            "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
-            "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-26T10:45:49.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le Monde",
-            "title": "Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre",
-            "link": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-ex-conjoint-de-la-mere-des-deux-enfants-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_6825503_3224.html",
-            "publishedAt": "2026-12-26T14:05:56.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Libération",
-            "title": "Jumelles défenestrées à Pantin : le mis en cause mis en examen pour meurtre et tentatives de meurtre",
-            "link": "https://www.liberation.fr/societe/police-justice/jumelles-defenestrees-a-pantin-le-mis-en-cause-va-etre-mis-en-examen-dans-la-journee-20261226_PQCUGRCFJNFN3HEANL3D4QOFOM/",
-            "publishedAt": "2026-12-26T13:56:43.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Ouest-France",
-            "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentative de meurtre",
-            "link": "https://www.ouest-france.fr/societe/faits-divers/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentative-de-meurtre-fe5eeaf8-0066-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-            "publishedAt": "2026-12-26T13:58:24.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://www.franceinfo.fr/pictures/aV2Po2xbYNRJsOzZOQqxnfImjBA/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/26/6b2fc9197ac6c870420780.jpg",
-          "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-%5Bfrance%5D"
-        }
-      },
-      {
-        "id": "s2772cbdf3a",
+        "id": "s977a590b04",
         "topic": "societe",
-        "title": "Mobilisation et recherches après la disparition d'une adolescente en Meurthe-et-Moselle",
-        "context": "Une jeune fille de 15 ans, prénommée Joy, a quitté le domicile familial situé à Bauzemont, près de Nancy, au cours de la nuit du 23 au 24 décembre. Son absence a été constatée et signalée par ses parents le jeudi 24 décembre au matin.",
-        "summary": "Une enquête pour disparition inquiétante a été ouverte et d'importants moyens de recherche ont été engagés. La sous-préfète Hélène Geronimi a annoncé la découverte de la trottinette électrique et de la cigarette électronique de l'adolescente dans un canal situé à proximité. Une battue citoyenne réunissant plusieurs centaines de bénévoles s'est organisée samedi matin aux côtés des gendarmes pour passer les environs au peigne fin.",
-        "plain": "EN CLAIR : Une adolescente de 15 ans est portée disparue depuis le soir du réveillon en Meurthe-et-Moselle. Les recherches se poursuivent avec l'aide d'habitants après la découverte d'objets lui appartenant près d'un canal.",
+        "title": "Disparition d'une adolescente de 15 ans en Meurthe-et-Moselle",
+        "context": "Une jeune fille de 15 ans, Joy Valentin, est portée disparue depuis la nuit du 23 au 24 décembre à Bauzemont, un village de Meurthe-et-Moselle. Ses parents ont signalé son absence aux forces de l'ordre dès le matin du 24 décembre.",
+        "summary": "D'importants moyens de recherche ont été déployés par la gendarmerie et la population locale pour tenter de la retrouver. Sa trottinette électrique, son téléphone portable ainsi que sa cigarette électronique ont été découverts au niveau d'un canal situé à proximité. L'enquête est ouverte pour disparition inquiétante. Des centaines de bénévoles se sont mobilisés lors de battues citoyennes organisées ce week-end afin d'explorer le secteur.",
+        "plain": "EN CLAIR : Une adolescente de 15 ans n'a plus donné signe de vie depuis la nuit du réveillon en Meurthe-et-Moselle. Malgré la découverte de certains de ses effets personnels près d'un canal, d'importantes recherches se poursuivent sur le terrain.",
         "chart": null,
         "stakes": [
-          "Localisation de l'adolescente disparue",
-          "Élucidation des motifs et des conditions de sa disparition",
-          "Mobilisation des secours et de la population locale"
+          "Élucidation des circonstances de la disparition",
+          "Résultats des battues et investigations de la gendarmerie",
+          "Mobilisation des secours et de la communauté locale"
         ],
         "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
+            "link": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-26T18:07:38.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
           {
             "name": "franceinfo",
             "title": "Disparition en Meurthe-et-Moselle : Joy, 15 ans, n’a pas donné signe de vie depuis le réveillon",
@@ -90,17 +37,33 @@
           },
           {
             "name": "franceinfo",
-            "title": "Enquête ouverte, battue organisée, trottinette retrouvée... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
-            "link": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-26T12:13:07.000Z",
+            "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée samedi matin avec l'aide de centaines de bénévoles",
+            "link": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-26T10:29:32.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "franceinfo",
-            "title": "Une adolescente de 15 ans disparue en Meurthe-et-Moselle, une battue organisée samedi matin avec l'aide de centaines de bénévoles",
-            "link": "https://www.franceinfo.fr/faits-divers/une-adolescente-de-15-ans-disparue-en-meurthe-et-moselle-une-battue-organisee-avec-l-aide-de-centaines-de-benevoles_8345015.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-26T10:29:32.000Z",
+            "name": "Le Monde",
+            "title": "Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche",
+            "link": "https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html",
+            "publishedAt": "2026-12-26T19:25:17.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Disparition inquiétante de Joy, une adolescente en Meurthe-et-Moselle : trottinette retrouvée dans un canal, recherches… Ce que l’on sait",
+            "link": "https://www.ouest-france.fr/faits-divers/disparition/disparition-inquietante-de-joy-une-adolescente-en-meurthe-et-moselle-trottinette-retrouvee-dans-un-canal-recherches-ce-que-lon-sait-296031c2-0115-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-26T19:16:59.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Recherches pour retrouver Joy Valentin, 15 ans : chaque année, plus de 1 000 disparitions d’enfants sont jugées inquiétantes en France",
+            "link": "https://www.ouest-france.fr/faits-divers/disparition/recherches-pour-retrouver-joy-valentin-15-ans-chaque-annee-plus-de-1-000-disparitions-denfants-sont-jugees-inquietantes-en-france-8020f6f8-0148-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-26T19:04:20.000Z",
             "lang": "fr",
             "country": "FR"
           },
@@ -119,274 +82,253 @@
             "publishedAt": "2026-12-26T14:00:00.000Z",
             "lang": "fr",
             "country": "FR"
-          },
-          {
-            "name": "Le JDD",
-            "title": "Meurthe-et-Moselle : inquiétudes après la disparition d’une jeune fille de 15 ans",
-            "link": "https://www.lejdd.fr/Societe/meurthe-et-moselle-inquietudes-apres-la-disparition-dune-jeune-fille-de-15-ans-192204",
-            "publishedAt": "2026-12-26T10:55:11.000Z",
-            "lang": "fr",
-            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/wOQv1jfOQh2O99neqh4m8WHx8hQ/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/26/6b2fb55a5b1ca036350156.jpg",
+          "url": "https://www.franceinfo.fr/pictures/DybG25CowuBfjkxp_Lqcbs48OvA/0x0:4591x2582/432x243/filters:format(jpg)/2026/12/26/6b2fa99330928457943991.jpg",
           "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/disparition-en-meurthe-et-moselle-joy-15-ans-n-a-pas-donne-signe-de-vie-depuis-le-reveillon_8345189.html#xtor=RSS-3-%5Bfrance%5D"
+          "link": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Disappearance of a 15-year-old adolescent in Meurthe-et-Moselle",
+            "context": "A 15-year-old girl, Joy Valentin, has been reported missing since the night of December 23 to 24 in Bauzemont, a village in Meurthe-et-Moselle. Her parents reported her absence to law enforcement on the morning of December 24.",
+            "summary": "Significant search efforts have been deployed by the gendarmerie and the local population to try to find her. Her electric scooter, mobile phone, and electronic cigarette were discovered near a canal in the vicinity. An investigation has been opened into a worrying disappearance. Hundreds of volunteers mobilized during citizen searches organized this weekend to explore the area.",
+            "plain": "IN SHORT: A 15-year-old adolescent has not been heard from since Christmas Eve in Meurthe-et-Moselle. Despite the discovery of some of her personal belongings near a canal, extensive search operations are ongoing in the field.",
+            "stakes": [
+              "Clarification of the circumstances of the disappearance",
+              "Results of the search parties and gendarmerie investigations",
+              "Mobilization of rescue services and the local community"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Desaparición de una adolescente de 15 años en Meurthe y Mosela",
+            "context": "Una joven de 15 años, Joy Valentin, se encuentra desaparecida desde la noche del 23 al 24 de diciembre en Bauzemont, un pueblo de Meurthe y Mosela. Sus padres informaron de su ausencia a las fuerzas del orden la misma mañana del 24 de diciembre.",
+            "summary": "La gendarmería y la población local han desplegado importantes medios de búsqueda para intentar encontrarla. Su patinete eléctrico, su teléfono móvil y su cigarrillo electrónico fueron descubiertos junto a un canal situado en las inmediaciones. Se ha abierto una investigación por desaparición preocupante. Cientos de voluntarios se movilizaron en batidas ciudadanas organizadas este fin de semana para explorar la zona.",
+            "plain": "EN CLARIDAD: Una adolescente de 15 años no ha dado señales de vida desde la noche de Nochebuena en Meurthe y Mosela. A pesar de que se han encontrado algunos de sus efectos personales cerca de un canal, continúan las amplias labores de búsqueda sobre el terreno.",
+            "stakes": [
+              "Esclarecimiento de las circunstancias de la desaparición",
+              "Resultados de las batidas y las investigaciones de la gendarmería",
+              "Movilización de los servicios de emergencia y de la comunidad local"
+            ],
+            "chart": null
+          }
         }
       },
       {
-        "id": "s550e18d655",
-        "topic": "societe",
-        "title": "Rassemblement prévu à Lisieux après une agression raciste visant des enfants",
-        "context": "À Lisieux, dans le Calvados, un automobiliste fait l'objet de poursuites pour avoir tenté de percuter trois enfants noirs à la sortie d'un établissement scolaire tout en prononçant des insultes racistes.",
-        "summary": "Une manifestation contre le racisme est annoncée pour le 7 janvier dans la commune afin de protester contre cet acte. Des voix s'élèvent pour critiquer le silence des membres du gouvernement, en dehors d'une prise de parole sur les réseaux sociaux d'Aurore Bergé, deux mois après la mise en cause du suspect présenté comme proche des milieux d'extrême droite.",
-        "plain": "EN CLAIR : Une manifestation aura lieu à Lisieux le 7 janvier en soutien à trois enfants visés par une attaque raciste. Des organisateurs dénoncent le manque de réaction ferme des autorités.",
+        "id": "s3fd2e50acd",
+        "topic": "justice",
+        "title": "Mise en examen du suspect de la défenestration de deux nourrissons",
+        "context": "Le 23 décembre, un drame s'est produit dans un appartement de Pantin, en Seine-Saint-Denis, ciblant deux fillettes de trois mois et leur mère. Le suspect principal est l'ancien compagnon de la mère, qui n'est pas le père des enfants.",
+        "summary": "L'homme de 48 ans, identifié sous le nom d'Aboubacar G., est soupçonné d'avoir tenté de jeter son ex-compagne par la fenêtre avant d'en faire autant avec ses jumelles. L'un des deux nourrissons est décédé des suites de ses blessures, tandis que le second reste hospitalisé en réanimation avec un pronostic vital engagé. Le suspect a été mis en examen pour meurtre et tentatives de meurtre, puis placé en détention provisoire. Malgré des témoignages concordants l'incriminant, il nie l'ensemble des faits reprochés.",
+        "plain": "EN CLAIR : Un homme est accusé d'avoir défenestré les bébés jumelles de son ancienne compagne à Pantin, provoquant la mort de l'une d'elles. Il a été incarcéré et mis en examen mais continue de clamer son innocence.",
         "chart": null,
         "stakes": [
-          "Réponse de l'appareil judiciaire face aux agressions racistes",
-          "Positionnement politique et prises de parole du gouvernement",
-          "Mobilisation locale contre les actes discriminatoires"
+          "Évolution du pronostic vital du second nourrisson",
+          "Déroulement de l'instruction judiciaire pour meurtre et tentatives de meurtre",
+          "Établissement des faits face aux dénégations du mis en cause"
         ],
         "sources": [
           {
             "name": "franceinfo",
-            "title": "Une manifestation contre le racisme organisée à Lisieux le 7 janvier après une agression raciste",
-            "link": "https://www.franceinfo.fr/societe/racisme/lisieux-une-manifestation-contre-le-racisme-organisee-le-7-janvier-apres-la-plainte-d-une-famille-contre-un-automobiliste_8343965.html#xtor=RSS-3-%5Bfrance%5D",
-            "publishedAt": "2026-12-26T09:14:39.000Z",
+            "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin mis en examen et écroué pour meurtre et tentatives de meurtre",
+            "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-26T17:14:10.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "franceinfo",
+            "title": "L'homme suspecté d'avoir défenestré deux bébés à Pantin sera présenté samedi à un juge d'instruction en vue de sa mise en examen",
+            "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-sera-presente-samedi-a-un-juge-d-instruction-en-vue-de-sa-mise-en-examen_8344682.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-26T10:45:49.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde",
+            "title": "Bébés défenestrés à Pantin : le suspect mis en examen pour meurtre et tentatives de meurtre, et placé en détention provisoire",
+            "link": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre-et-place-en-detention-provisoire_6825503_3225.html",
+            "publishedAt": "2026-12-26T17:11:30.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "L'Humanité",
-            "title": "Attaque raciste à Lisieux : le silence assourdissant du gouvernement",
-            "link": "https://www.humanite.fr/societe/antiracisme/attaque-raciste-a-lisieux-le-silence-assourdissant-du-gouvernement",
-            "publishedAt": "2026-12-26T12:00:00.000Z",
+            "title": "Bébés jetés par la fenêtre : le suspect présenté à un juge",
+            "link": "https://www.humanite.fr/societe/bebes/bebes-jetes-par-la-fenetre-le-suspect-presente-a-un-juge",
+            "publishedAt": "2026-12-26T16:30:00.000Z",
             "lang": "fr",
             "country": "FR"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Judge formally charges man accused of throwing twin babies out of window in Paris suburb",
+            "link": "https://www.straitstimes.com/world/europe/judge-formally-charges-man-accused-of-throwing-twin-babies-out-of-window-in-paris-suburb",
+            "publishedAt": "2026-12-26T16:39:32.000Z",
+            "lang": "en",
+            "country": "SG"
+          },
+          {
+            "name": "South China Morning Post",
+            "title": "Judge formally charges man accused of throwing baby twins out of window in a Paris suburb",
+            "link": "https://www.scmp.com/news/world/europe/article/3379417/judge-formally-charges-man-accused-throwing-baby-twins-out-window-paris-suburb",
+            "publishedAt": "2026-12-26T17:46:58.000Z",
+            "lang": "en",
+            "country": "HK"
           }
         ],
         "image": {
-          "url": "https://www.franceinfo.fr/pictures/k1Q8uWGH9Cd2zsNd8Dhpbs2Npxc/0x184:3543x2177/432x243/filters:format(jpg)/2026/12/25/6b2e047293cb0079628376.jpg",
+          "url": "https://www.franceinfo.fr/pictures/aV2Po2xbYNRJsOzZOQqxnfImjBA/0x625:6000x4000/432x243/filters:format(jpg)/2026/12/26/6b2fc9197ac6c870420780.jpg",
           "credit": "franceinfo",
-          "link": "https://www.franceinfo.fr/societe/racisme/lisieux-une-manifestation-contre-le-racisme-organisee-le-7-janvier-apres-la-plainte-d-une-famille-contre-un-automobiliste_8343965.html#xtor=RSS-3-%5Bfrance%5D"
+          "link": "https://www.franceinfo.fr/faits-divers/l-homme-suspecte-d-avoir-defenestre-deux-bebes-a-pantin-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_8345135.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        "i18n": {
+          "en": {
+            "title": "Indictment of the suspect in the defenestration of two infants",
+            "context": "On December 23, a tragedy occurred in an apartment in Pantin, in Seine-Saint-Denis, targeting two three-month-old girls and their mother. The main suspect is the mother's former partner, who is not the children's father.",
+            "summary": "The 48-year-old man, identified as Aboubacar G., is suspected of having tried to throw his ex-partner out the window before doing the same with her twin daughters. One of the two infants died from her injuries, while the second remains hospitalized in intensive care with life-threatening injuries. The suspect has been charged with murder and attempted murder, and then placed in provisional detention. Despite matching testimonies incriminating him, he denies all the alleged facts.",
+            "plain": "IN SHORT: A man is accused of throwing his former partner's twin babies out of a window in Pantin, causing the death of one of them. He has been remanded in custody and indicted, but continues to claim his innocence.",
+            "stakes": [
+              "Evolution of the second infant's life-threatening condition",
+              "Progress of the judicial investigation for murder and attempted murder",
+              "Establishment of the facts in the face of the accused's denials"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Procesamiento del sospechoso de la defenestración de dos lactantes",
+            "context": "El 23 de diciembre se produjo una tragedia en un apartamento de Pantin, en Sena-San Denis, contra dos niñas de tres meses y su madre. El principal sospechoso es la expareja de la madre, que no es el padre de los niños.",
+            "summary": "El hombre de 48 años, identificado como Aboubacar G., es sospechoso de haber intentado arrojar a su expareja por la ventana antes de hacer lo mismo con sus hijas gemelas. Uno de los dos lactantes falleció a consecuencia de las heridas, mientras que el segundo permanece hospitalizado en cuidados intensivos con pronóstico vital reservado. El sospechoso ha sido imputado por asesinato y tentativa de asesinato, y posteriormente ingresado en prisión provisional. A pesar de los testimonios concordantes que lo incriminan, niega todos los hechos que se le imputan.",
+            "plain": "EN CLARIDAD: Un hombre está acusado de arrojar por la ventana a las bebés gemelas de su antigua compañera en Pantin, lo que provocó la muerte de una de ellas. Ha sido encarcelado y procesado, aunque sigue proclamando su inocencia.",
+            "stakes": [
+              "Evolución del pronóstico vital del segundo lactante",
+              "Desarrollo de la instrucción judicial por asesinato y tentativas de asesinato",
+              "Establecimiento de los hechos frente a las negativas del acusado"
+            ],
+            "chart": null
+          }
         }
       },
       {
-        "id": "sea048dfcdf",
-        "topic": "economie",
-        "title": "Renault ordonne le rappel de plus de 1 100 voitures Alpine A390",
-        "context": "L'Alpine A390 est un modèle de véhicule automobile électrique à quatre roues motrices produit sous la marque sportive du groupe Renault.",
-        "summary": "Le constructeur français a entrepris de contacter les propriétaires de plus de 1 100 unités de ce modèle pour procéder à leur immobilisation. L'entreprise indique qu'un défaut technique a été détecté sur la série, entraînant un risque potentiel de départ d'incendie au niveau du moteur.",
-        "plain": "EN CLAIR : Renault rappelle plus de mille voitures électriques Alpine A390. Un problème technique susceptible de déclencher un incendie moteur a été repéré sur ces modèles.",
+        "id": "se2d387c335",
+        "topic": "sciences_tech",
+        "title": "Cyberattaque contre le cabinet d'avocats de Nicolas Sarkozy et Pavel Durov",
+        "context": "Le cabinet parisien Darrois Villey Maillot Brochier est une structure de conseil juridique de premier plan, spécialisée dans les grandes opérations de fusions-acquisitions d'entreprises.",
+        "summary": "La firme d'avocats a été la cible d'une intrusion informatique d'ampleur menée par des cybercriminels. Le cabinet compte parmi ses clients des personnalités publiques de haut niveau, telles que l'ancien président de la République Nicolas Sarkozy ou le fondateur de Telegram Pavel Durov. Les auteurs de l'attaque affirment avoir réussi à s'emparer de données confidentielles et de dossiers sensibles traités par la structure.",
+        "plain": "EN CLAIR : Un cabinet d'avocats parisien réputé a été victime d'un piratage informatique. Les pirates prétendent détenir des documents secrets appartenant à des clients célèbres.",
         "chart": null,
         "stakes": [
-          "Sécurité des usagers et correction du défaut mécanique",
-          "Conséquences financières pour le groupe automobile",
-          "Impact sur la notoriété de la marque Alpine"
+          "Évaluation du volume et de la sensibilité des données dérobées",
+          "Risques d'extorsion ou de fuite d'informations financières et personnelles",
+          "Vulnérabilité des cabinets d'affaires face à la cybercriminalité"
         ],
         "sources": [
           {
-            "name": "Le Monde",
-            "title": "Renault immobilise plus de 1 100 Alpine A390, un défaut faisant courir un risque d’incendie du moteur",
-            "link": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html",
-            "publishedAt": "2026-12-26T12:06:23.000Z",
+            "name": "Libération",
+            "title": "Le cabinet d’avocat de Nicolas Sarkozy et de Pavel Durov victime d’une cyberattaque",
+            "link": "https://www.liberation.fr/economie/economie-numerique/le-cabinet-davocat-de-nicolas-sarkozy-et-de-pavel-durov-victime-dune-cyberattaque-20261226_N5RKD7M2NNGIZOJUB6T3GTXS4Y/",
+            "publishedAt": "2026-12-26T19:28:57.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/10/01/404/0/7850/3925/644/322/60/0/13fa393_upload-1-eoloakedjqwv-000-48bv4qw.jpg",
-          "credit": "Le Monde",
-          "link": "https://www.lemonde.fr/economie/article/2026/12/26/renault-immobilise-plus-de-1-100-alpine-a390-un-defaut-faisant-courir-un-risque-d-incendie-du-moteur_6825497_3234.html"
-        }
-      },
-      {
-        "id": "sa75c667e74",
-        "topic": "environnement",
-        "title": "Autorisation préfectorale pour le remplissage de la réserve d'eau de Sainte-Soline",
-        "context": "Le projet de réserve d'eau agricole situé sur la commune de Sainte-Soline, dans les Deux-Sèvres, fait l'objet de contestations prolongées entre exploitants et mouvements de protection de l'environnement.",
-        "summary": "La préfecture des Deux-Sèvres a publié un arrêté octroyant une dérogation aux usagers agricoles afin d'engager le remplissage du bassin. Cette décision administrative a immédiatement provoqué de vives réactions et une opposition affirmée de la part des rassemblements de contestation.",
-        "plain": "EN CLAIR : Les autorités ont donné leur accord pour remplir la réserve d'eau agricole de Sainte-Soline. Les groupes opposés au projet dénoncent vivement cet arrêté.",
-        "chart": null,
-        "stakes": [
-          "Gestion collective des ressources hydriques en période estivale ou sèche",
-          "Gestion du risque de nouvelles tensions ou manifestations sur place",
-          "Poursuite de la mise en service des infrastructures d'irrigation"
-        ],
-        "sources": [
-          {
-            "name": "Le JDD",
-            "title": "Sainte-Soline : l’État ouvre la voie au remplissage de la mégabassine, les opposants vent debout",
-            "link": "https://www.lejdd.fr/Societe/sainte-soline-letat-ouvre-la-voie-au-remplissage-de-la-megabassine-les-opposants-vent-debout-192141",
-            "publishedAt": "2026-12-26T11:09:22.000Z",
-            "lang": "fr",
-            "country": "FR"
+        "image": null,
+        "i18n": {
+          "en": {
+            "title": "Cyberattack against the law firm of Nicolas Sarkozy and Pavel Durov",
+            "context": "The Parisian firm Darrois Villey Maillot Brochier is a leading legal advisory structure specializing in major corporate mergers and acquisitions.",
+            "summary": "The law firm was the target of a major computer intrusion carried out by cybercriminals. The firm counts high-profile public figures among its clients, such as former French President Nicolas Sarkozy and Telegram founder Pavel Durov. The perpetrators of the attack claim to have successfully stolen confidential data and sensitive files handled by the structure.",
+            "plain": "IN SHORT: A renowned Parisian law firm has fallen victim to a computer hack. The hackers claim to possess secret documents belonging to famous clients.",
+            "stakes": [
+              "Assessment of the volume and sensitivity of the stolen data",
+              "Risks of extortion or leakage of financial and personal information",
+              "Vulnerability of business law firms to cybercrime"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Ciberataque contra el bufete de abogados de Nicolas Sarkozy y Pavel Durov",
+            "context": "El bufete parisino Darrois Villey Maillot Brochier es una estructura de asesoramiento jurídico de primer nivel, especializada en grandes operaciones de fusiones y adquisiciones de empresas.",
+            "summary": "La firma de abogados ha sido blanco de una importante intrusión informática llevada a cabo por ciberdelincuentes. El bufete cuenta entre sus clientes con personalidades públicas de alto nivel, como el expresidente de la República Nicolas Sarkozy o el fundador de Telegram Pavel Durov. Los autores del ataque afirman haber logrado hacerse con datos confidenciales y expedientes sensibles gestionados por la estructura.",
+            "plain": "EN CLARIDAD: Un prestigioso bufete de abogados parisino ha sido víctima de un pirateo informático. Los piratas afirman poseer documentos secretos pertenecientes a clientes famosos.",
+            "stakes": [
+              "Evaluación del volumen y la sensibilidad de los datos robados",
+              "Riesgos de extorsión o filtración de información financiera y personal",
+              "Vulnerabilidad de los bufetes mercantiles ante la ciberdelincuencia"
+            ],
+            "chart": null
           }
-        ],
-        "image": {
-          "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/24/15/abaca_brand20250417_010.jpg?VersionId=IiS87Ov8dCEp2dKCh_lTfDNpwDMgZeTT",
-          "credit": "Le JDD",
-          "link": "https://www.lejdd.fr/Societe/sainte-soline-letat-ouvre-la-voie-au-remplissage-de-la-megabassine-les-opposants-vent-debout-192141"
         }
       },
       {
-        "id": "s6d6f7a0f13",
-        "topic": "economie",
-        "title": "Bercy sollicite quatre économistes pour produire une expertise sur la dette publique",
-        "context": "Le niveau des finances publiques et de l'endettement de la France constitue l'un des chantiers prioritaires pour la conduite de la politique économique nationale.",
-        "summary": "Le ministère de l'Économie a envoyé une lettre de mission à quatre experts reconnus du secteur économique. L'objectif assigné est d'élaborer un rapport contenant des préconisations budgétaires destinées au prochain gouvernement afin de réduire le déficit et de traiter la situation de la dette.",
-        "plain": "EN CLAIR : Le ministère de l'Économie a mandaté quatre économistes pour rédiger des propositions sur la dette de la France. Le rapport servira de base de travail aux futurs décideurs.",
+        "id": "s8c52cebc64",
+        "topic": "sante",
+        "title": "Annonce de la mise à disposition d'un traitement contre le cancer du pancréas",
+        "context": "Le cancer du pancréas figure parmi les pathologies oncologiques les plus complexes à traiter et présente un taux de mortalité particulièrement élevé.",
+        "summary": "La ministre de la Santé, Stéphanie Rist, s'est exprimée dans la foulée d'une prise de parole du président de la République le 24 décembre pour aborder la mise sur le marché d'une nouvelle option thérapeutique nommée Rasonque. Présenté par les autorités politiques comme une avancée majeure, ce médicament pourrait être distribué et remboursé pour les patients en France dès le début du mois de janvier 2027.",
+        "plain": "EN CLAIR : Le gouvernement a annoncé qu'un nouveau traitement prometteur contre le cancer du pancréas, appelé Rasonque, sera disponible et remboursé en France dès janvier 2027.",
         "chart": null,
         "stakes": [
-          "Orientations pour le redressement des finances publiques",
-          "Impact des propositions sur les choix budgétaires à venir",
-          "Appréciation de la trajectoire budgétaire par les observateurs économiques"
+          "Calendrier réel d'accès au traitement pour les malades",
+          "Conditions d'évaluation et de remboursement par l'Assurance maladie",
+          "Efficacité constatée du médicament dans la prise en charge médicale"
         ],
         "sources": [
           {
-            "name": "Le JDD",
-            "title": "Dette publique : Bercy missionne quatre économistes pour sortir la France du piège budgétaire",
-            "link": "https://www.lejdd.fr/economie/dette-publique-bercy-missionne-quatre-economistes-pour-sortir-la-france-du-piege-budgetaire-192198",
-            "publishedAt": "2026-12-26T09:40:01.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/26/10/sipa_01302763_000016.jpg?VersionId=_FFLR77oWmNDIvH4zd7HVClvv_27CTc_",
-          "credit": "Le JDD",
-          "link": "https://www.lejdd.fr/economie/dette-publique-bercy-missionne-quatre-economistes-pour-sortir-la-france-du-piege-budgetaire-192198"
-        }
-      },
-      {
-        "id": "sf901a88bd7",
-        "topic": "economie",
-        "title": "Contestation française face à un projet de loi américain sur les appellations fromagères",
-        "context": "Plusieurs fromages d'origine française et européenne disposent d'un statut de protection juridique garantissant leur dénomination géographique et leurs méthodes de fabrication.",
-        "summary": "Un texte législatif déposé aux États-Unis prévoit d'ouvrir à l'usage courant 53 dénominations alimentaires protégées sur le territoire européen, dont le camembert et le brie. Les professionnels et producteurs de la filière en France dénoncent un risque d'affaiblissement de leurs marchés et une atteinte à la protection de leur patrimoine agroalimentaire.",
-        "plain": "EN CLAIR : Un projet de loi américain souhaite retirer la protection réservée à 53 noms de fromages européens comme le brie ou le camembert. Les producteurs français dénoncent une menace pour leur savoir-faire.",
-        "chart": null,
-        "stakes": [
-          "Préservation de la propriété intellectuelle des produits régionaux",
-          "Conséquences économiques pour la filière d'exportation laitière",
-          "Négociations commerciales sur les indications géographiques entre l'Europe et les États-Unis"
-        ],
-        "sources": [
-          {
-            "name": "Valeurs actuelles",
-            "title": "Fromages français : les États-Unis veulent-ils effacer nos appellations ?",
-            "link": "https://www.valeursactuelles.com/economie/fromages-francais-les-etats-unis-veulent-ils-effacer-nos-appellations",
-            "publishedAt": "2026-12-26T12:00:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://www.valeursactuelles.com/assets/uploads/2026/12/SIPA_01291910_000008-1200x630.jpg",
-          "credit": "Valeurs actuelles",
-          "link": "https://www.valeursactuelles.com/economie/fromages-francais-les-etats-unis-veulent-ils-effacer-nos-appellations"
-        }
-      },
-      {
-        "id": "sb23abd1f61",
-        "topic": "sport",
-        "title": "Le judoka Dayyan Boulemtafes et son frère secourent deux skieurs dans les Alpes",
-        "context": "Une avalanche s'est déclenchée dans une zone montagneuse des Alpes, surprenant des pratiquants de ski.",
-        "summary": "Le jeune judoka français Dayyan Boulemtafes et son frère, présents à proximité au moment de la coulée, ont immédiatement porté assistance aux victimes. Grâce à leur intervention rapide, ils sont parvenus à localiser et à dégager deux skieurs, dont l'un se trouvait enfoui sous deux mètres de neige.",
-        "plain": "EN CLAIR : Le judoka Dayyan Boulemtafes et son frère ont sauvé deux skieurs emportés par une avalanche dans les Alpes. Leurs secours rapides ont permis d'extraire une victime bloquée sous la neige.",
-        "chart": null,
-        "stakes": [
-          "Sensibilisation aux risques d'avalanche en haute montagne",
-          "Efficacité des premiers secours apportés par des témoins",
-          "Reconnaissance de l'acte de secours accompli par les deux frères"
-        ],
-        "sources": [
-          {
-            "name": "Euronews",
-            "title": "Alpes : l'espoir du judo français Dayyan Boulemtafes et son frère sauvent deux skieurs",
-            "link": "https://fr.euronews.com/2026/12/26/alpes-lespoir-du-judo-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs",
-            "publishedAt": "2026-12-26T11:08:36.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://images.euronews.com/articles/stories/10/04/89/40/696x392_cmsv2_e0e05dc1-3f24-5a84-9b50-742c2de0c3e4-10048940.jpg",
-          "credit": "Euronews",
-          "link": "https://fr.euronews.com/2026/12/26/alpes-lespoir-du-judo-francais-dayyan-boulemtafes-et-son-frere-sauvent-deux-skieurs"
-        }
-      },
-      {
-        "id": "se786ba01d0",
-        "topic": "culture",
-        "title": "Lancement annoncé d'un roman conçu avec l'appui de l'intelligence artificielle",
-        "context": "L'utilisation des technologies génératives d'intelligence artificielle se développe au sein des industries créatives et du secteur de l'édition.",
-        "summary": "La maison d'édition Robert Laffont a communiqué sur la parution prochaine du roman « Un amour fantôme », écrit avec l'assistance de systèmes d'intelligence artificielle. Ce projet éditorial relance les questions relatives à la place des outils technologiques dans la création littéraire traditionnelle.",
-        "plain": "EN CLAIR : Un roman élaboré avec l'aide d'une intelligence artificielle va être publié par une maison d'édition française. Ce projet ravive les débats sur l'impact des technologies dans l'écriture.",
-        "chart": null,
-        "stakes": [
-          "Évolution du statut de l'auteur et des droits associés",
-          "Réception de la littérature assistée par ordinateur auprès du public",
-          "Adaptation des maisons d'édition face aux innovations numériques"
-        ],
-        "sources": [
-          {
-            "name": "Le Figaro",
-            "title": "Robert Laffont publiera un roman conçu avec de l’IA : entre littérature et intelligence artificielle, les digues sont-elles en train de céder ?",
-            "link": "https://www.lefigaro.fr/livres/robert-laffont-publiera-un-roman-concu-avec-de-l-ia-entre-litterature-et-intelligence-artificielle-les-digues-sont-elles-en-train-de-ceder-20261226",
+            "name": "L'Humanité",
+            "title": "Cancer du pancréas : le médicament miracle pourrait arriver en France début janvier",
+            "link": "https://www.humanite.fr/societe/cancer/cancer-du-pancreas-le-medicament-miracle-pourrait-arriver-en-france-debut-janvier",
             "publishedAt": "2026-12-26T13:00:00.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://i.f1g.fr/media/cms/3000x2001_crop/2026/12/24/386cdbc28bb0a8a6bed35836dcd65c57c9b0db441d3c0390a3dedb09fe0abd2a.jpg",
-          "credit": "Le Figaro",
-          "link": "https://www.lefigaro.fr/livres/robert-laffont-publiera-un-roman-concu-avec-de-l-ia-entre-litterature-et-intelligence-artificielle-les-digues-sont-elles-en-train-de-ceder-20261226"
-        }
-      },
-      {
-        "id": "sbd22f023f7",
-        "topic": "sciences_tech",
-        "title": "Intégration d'éléments technologiques français au futur télescope spatial HWO",
-        "context": "La Nasa prépare le développement de l'observatoire HWO (Habitable Worlds Observatory), un télescope spatial dont la mission sera de chercher des indices de vie dans l'atmosphère d'exoplanètes vers 2040.",
-        "summary": "L'équipement sera doté du plus grand miroir jamais envoyé dans l'espace. La technologie et le savoir-faire français sont associés à cette mission scientifique pour la fourniture de composants clés destinés au fonctionnement de l'instrument d'observation.",
-        "plain": "EN CLAIR : Des technologies développées en France équiperont le futur télescope géant de la Nasa. Cet appareil aura pour but de repérer d'éventuelles traces de vie sur des exoplanètes.",
-        "chart": null,
-        "stakes": [
-          "Apport de la recherche et de l'industrie spatiale françaises",
-          "Progression de la recherche scientifique sur les exoplanètes",
-          "Renforcement des coopérations internationales dans le domaine spatial"
-        ],
-        "sources": [
-          {
-            "name": "L'Humanité",
-            "title": "Technologie française, plus grand miroir jamais envoyé dans l’espace… On vous présente le HWO, le futur télescope de la Nasa en quête de mondes habitables",
-            "link": "https://www.humanite.fr/sciences/astronomie/technologie-francaise-plus-grand-miroir-jamais-envoye-dans-lespace-on-vous-presente-le-hwo-le-futur-telescope-de-la-nasa-en-quete-de-mondes-habitables",
-            "publishedAt": "2026-12-26T12:59:00.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/iStock-185215907_HD2Autr.jpg?w=1200",
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/REA4131621_pr.jpg?w=800",
           "credit": "L'Humanité",
-          "link": "https://www.humanite.fr/sciences/astronomie/technologie-francaise-plus-grand-miroir-jamais-envoye-dans-lespace-on-vous-presente-le-hwo-le-futur-telescope-de-la-nasa-en-quete-de-mondes-habitables"
+          "link": "https://www.humanite.fr/societe/cancer/cancer-du-pancreas-le-medicament-miracle-pourrait-arriver-en-france-debut-janvier"
+        },
+        "i18n": {
+          "en": {
+            "title": "Announcement of the availability of a treatment for pancreatic cancer",
+            "context": "Pancreatic cancer is among the most complex oncological pathologies to treat and presents a particularly high mortality rate.",
+            "summary": "Health Minister Stéphanie Rist spoke following a speech by the President of the Republic on December 24 to discuss the market launch of a new therapeutic option named Rasonque. Presented by political authorities as a major breakthrough, this medication could be distributed and reimbursed for patients in France as early as the beginning of January 2027.",
+            "plain": "IN SHORT: The government has announced that a promising new treatment for pancreatic cancer, called Rasonque, will be available and reimbursed in France starting in January 2027.",
+            "stakes": [
+              "Actual timeline of patient access to the treatment",
+              "Conditions of evaluation and reimbursement by Health Insurance",
+              "Observed effectiveness of the drug in medical management"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Anuncio de la puesta a disposición de un tratamiento contra el cáncer de páncreas",
+            "context": "El cáncer de páncreas figura entre las patologías oncológicas más complejas de tratar y presenta una tasa de mortalidad especialmente elevada.",
+            "summary": "La ministra de Sanidad, Stéphanie Rist, intervino tras una intervención del presidente de la República el 24 de diciembre para abordar la comercialización de una nueva opción terapéutica llamada Rasonque. Presentado por las autoridades políticas como un avance importante, este medicamento podría distribuirse y reembolsarse para los pacientes en Francia a partir de principios de enero de 2027.",
+            "plain": "EN CLARIDAD: El gobierno ha anunciado que un nuevo y prometedor tratamiento contra el cáncer de páncreas, llamado Rasonque, estará disponible y se reembolsará en Francia a partir de enero de 2027.",
+            "stakes": [
+              "Calendario real de acceso de los enfermos al tratamiento",
+              "Condiciones de evaluación y reembolso por parte del Seguro Médico",
+              "Eficacia constatada del medicamento en la atención médica"
+            ],
+            "chart": null
+          }
         }
       },
       {
         "id": "s668711061b",
         "topic": "sciences_tech",
-        "title": "Mise en place d'une unité de fabrication de logements en carton dans l'Yonne",
-        "context": "Les acteurs du secteur de la construction développent des procédés visant à utiliser des matériaux renouvelables ou alternatifs pour la réalisation de bâtiments.",
-        "summary": "L'entreprise Assembl'IH a implanté une usine de production dans le département de l'Yonne afin d'y fabriquer des éléments de logements préfabriqués en carton. Une première commande a été conclue avec un bailleur social de la région, avec une phase d'aboutissement prévue pour la fin de l'année 2027.",
-        "plain": "EN CLAIR : Une usine a été créée dans l'Yonne pour produire des habitations préfabriquées à base de carton. Un organisme de logement social a déjà passé commande.",
+        "title": "Lancement d'une production de logements en carton dans l'Yonne",
+        "context": "Les acteurs du secteur du bâtiment recherchent des solutions écoresponsables pour réduire les coûts et l'empreinte carbone des constructions.",
+        "summary": "L'entreprise Assembl'IH a installé dans le département de l'Yonne une unité de fabrication spécialisée dans les logements préfabriqués en carton. L'industriel prépare la livraison de son premier contrat d'ampleur destiné à un bailleur social de la région. Le passage effectif à cette phase de construction concrète est prévu pour la fin de l'année 2027.",
+        "plain": "EN CLAIR : Une entreprise française fabrique des maisons à partir de cartons préfabriqués. Un premier projet de logements sociaux verra le jour à la fin 2027.",
         "chart": null,
         "stakes": [
-          "Mise en œuvre d'innovations dans le domaine du bâtiment durable",
-          "Évaluation technique de la viabilité des logements en carton",
-          "Développement d'offres alternatives pour le logement social"
+          "Faisabilité technique et viabilité du carton comme matériau de construction",
+          "Réduction des coûts et de l'empreinte environnementale du logement social",
+          "Adhésion des bailleurs et des usagers à ces habitats innovants"
         ],
         "sources": [
           {
@@ -402,227 +344,142 @@
           "url": "https://i.la-croix.com/x/2026/12/26/2622360-l-entreprise-assemblih-ambitionne-de-fabriquer-un-.jpg",
           "credit": "La Croix",
           "link": "https://www.la-croix.com/planete/loger-dans-du-carton-l-avenir-de-la-construction-20261226"
+        },
+        "i18n": {
+          "en": {
+            "title": "Launch of a cardboard housing production in the Yonne department",
+            "context": "Actors in the construction sector are looking for eco-responsible solutions to reduce costs and the carbon footprint of buildings.",
+            "summary": "The company Assembl'IH has set up a manufacturing unit in the Yonne department specializing in prefabricated cardboard housing. The industrialist is preparing the delivery of its first major contract intended for a regional social housing landlord. The actual transition to this concrete construction phase is scheduled for the end of 2027.",
+            "plain": "IN SHORT: A French company is manufacturing houses from prefabricated cardboard. A first social housing project is set to see the light of day at the end of 2027.",
+            "stakes": [
+              "Technical feasibility and viability of cardboard as a building material",
+              "Reduction of costs and environmental footprint in social housing",
+              "Adhesion of landlords and users to these innovative habitats"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Lanzamiento de una producción de viviendas de cartón en el departamento de Yonne",
+            "context": "Los actores del sector de la construcción buscan soluciones eco-responsables para reducir los costes y la huella de carbono de las edificaciones.",
+            "summary": "La empresa Assembl'IH ha instalado en el departamento de Yonne una unidad de fabricación especializada en viviendas prefabricadas de cartón. El industrial prepara la entrega de su primer contrato de gran envergadura destinado a una entidad de vivienda social de la región. El paso efectivo a esta fase de construcción concreta está previsto para finales de 2027.",
+            "plain": "EN CLARIDAD: Una empresa francesa fabrica casas a partir de cartones prefabricados. Un primer proyecto de viviendas sociales verá la luz a finales de 2027.",
+            "stakes": [
+              "Viabilidad técnica y viabilidad del cartón como material de construcción",
+              "Reducción de costes y de la huella medioambiental de la vivienda social",
+              "Adhesión de los propietarios y de los usuarios a estos hábitats innovadores"
+            ],
+            "chart": null
+          }
         }
       }
     ],
     "monde": [
       {
-        "id": "s9959587161",
+        "id": "s22adf1e440",
         "topic": "international",
-        "title": "Reprise des frappes russes sur l'Ukraine après l'expiration du cessez-le-feu",
-        "context": "Une trêve temporaire de 48 heures décrétée pour les fêtes de Noël a pris fin entre la Russie et l'Ukraine. Les deux belligérants s'accusaient mutuellement d'avoir violé le cessez-le-feu le long de la ligne de front pendant les festivités.",
-        "summary": "Quelques heures après l'expiration de la trêve, l'armée russe a relancé des frappes de missiles balistiques et de drones sur la capitale ukrainienne, Kiev, causant au moins un mort et plusieurs blessés. Ces bombardements ont privé d'eau une grande partie de la population et endommagé des infrastructures clés. De son côté, la Finlande a dénoncé la violation de son espace aérien et l'interception d'un missile de croisière russe à sa frontière. En parallèle, Moscou prépare une nouvelle vague de conscription militaire d'ampleur pour l'année 2027.",
-        "plain": "EN CLAIR : La courte trêve de Noël est terminée et les combats ont repris de plus belle en Ukraine. Des missiles russes ont de nouveau frappé Kiev, faisant des victimes et coupant l'eau dans la capitale. Les tensions s'étendent aussi aux pays voisins comme la Finlande, qui dénonce des violations de son espace aérien.",
+        "title": "Reprise des frappes en Ukraine après la fin d'une trêve temporaire",
+        "context": "Une trêve temporaire de 48 heures conclue à l'occasion des fêtes de fin d'année a pris fin. Les combats entre les forces russes et ukrainiennes ont immédiatement repris dans plusieurs régions.",
+        "summary": "Les bombardements russes ont de nouveau visé la capitale ukrainienne ainsi que des infrastructures énergétiques. Selon les autorités de Kyiv, des tirs de missiles et de drones ont fait au moins un mort et plusieurs blessés, coupant l'eau et l'électricité dans certains quartiers. De son côté, le président Volodymyr Zelensky prévient que de nouvelles attaques massives pourraient survenir d'ici la fin de l'année. En parallèle, la Finlande a ouvert une enquête après avoir repéré des violations suspectées de son espace aérien par des appareils russes. Enfin, le gouvernement russe prévoit d'incorporer 286 000 conscrits supplémentaires au cours de l'année à venir.",
+        "plain": "EN CLAIR : La courte trêve conclue pour Noël en Ukraine est terminée, et les frappes ont rapidement repris sur Kyiv. Ces bombardements perturbent l'accès à l'eau et à l'électricité, tandis que les pays voisins restent en alerte face au risque d'escalade.",
         "chart": null,
         "stakes": [
-          "Risque d'extension du conflit aux pays nordiques membres de l'OTAN.",
-          "Dégradation accrue des infrastructures énergétiques et civiles ukrainiennes en hiver.",
-          "Complexité croissante des négociations pour l'établissement de futurs cessez-le-feu."
+          "Conséquences sur l'approvisionnement en eau et électricité des populations",
+          "Risque d'extension des tensions aériennes vers les pays voisins",
+          "Impact de la remobilisation de conscrits sur le conflit"
         ],
         "sources": [
           {
-            "name": "Le Monde (International)",
-            "title": "EN DIRECT, guerre en Ukraine : la Russie poursuit ses attaques sur l’Ukraine après l’expiration de la première des trois trêves négociées",
-            "link": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html",
-            "publishedAt": "2026-12-26T05:25:57.000Z",
+            "name": "La Croix",
+            "title": "Guerre en Ukraine : reprise des hostilités, tension avec la Finlande. Le point sur la situation du samedi 26 décembre",
+            "link": "https://www.la-croix.com/international/guerre-en-ukraine-reprise-des-hostilites-le-point-sur-la-situation-du-samedi-26-decembre-20261226",
+            "publishedAt": "2026-12-26T09:19:42.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "Libération",
-            "title": "Guerre en Ukraine : Kyiv frappée par des missiles russes dès la fin de la trêve de Noël",
-            "link": "https://www.liberation.fr/international/europe/guerre-en-ukraine-kyiv-frappee-par-des-missiles-russes-des-la-fin-de-la-treve-de-noel-20261226_DGOZ7T66SZFJHI77U4QTVSCRI4/",
-            "publishedAt": "2026-12-26T07:45:17.000Z",
+            "name": "L'Express",
+            "title": "Guerre en Ukraine : la trêve de Noël vole en éclats, Kiev et Moscou s'accusent réciproquement d'avoir violé le cessez-le-feu",
+            "link": "https://www.lexpress.fr/monde/europe/guerre-en-ukraine-la-treve-de-noel-vole-en-eclats-kiev-et-moscou-saccusent-reciproquement-davoir-GG2A2DLXQZDRLN6UDVDNRQ3MCM/",
+            "publishedAt": "2026-12-26T10:14:06.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "BBC News",
-            "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-            "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-26T09:35:19.000Z",
+            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+            "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-26T16:48:08.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
-            "name": "Tagesschau",
-            "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-            "link": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
-            "publishedAt": "2026-12-26T09:18:59.000Z",
-            "lang": "de",
-            "country": "DE"
+            "name": "The Guardian",
+            "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says",
+            "link": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia",
+            "publishedAt": "2026-12-26T14:39:23.000Z",
+            "lang": "en",
+            "country": "GB"
           },
           {
-            "name": "The Washington Post",
-            "title": "Finland says it downed a suspected Russian cruise missile carrying explosives",
-            "link": "https://www.washingtonpost.com/world/2026/12/25/finland-says-it-downed-suspected-russian-cruise-missile-carrying-explosives/",
-            "publishedAt": "2026-12-26T09:02:06.000Z",
+            "name": "The New York Times",
+            "title": "Russia Hammers Kyiv After Christmas Cease-Fire Ends",
+            "link": "https://www.nytimes.com/2026/12/25/world/europe/russia-ukraine-cease-fire.html",
+            "publishedAt": "2026-12-26T17:51:00.000Z",
             "lang": "en",
             "country": "US"
           },
           {
-            "name": "The Hindu",
-            "title": "Finland reports new suspected Russian plane violation after protest over downed missile",
-            "link": "https://www.thehindu.com/news/international/finland-reports-new-suspected-russian-plane-violation-after-protest-over-downed-missile/article71858326.ece",
-            "publishedAt": "2026-12-26T02:33:22.000Z",
-            "lang": "en",
-            "country": "IN"
-          },
-          {
-            "name": "ANSA",
-            "title": "Mosca, l'operazione speciale militare continua dopo la tregua. Bombardata Kiev",
-            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/-mosca-loperazione-speciale-militare-continua-dopo-la-tregua.-bombardata-kiev-_d9c22943-32d4-4e66-8aa3-a6e06fd9b38d.html",
-            "publishedAt": "2026-12-26T10:36:58.000Z",
-            "lang": "it",
-            "country": "IT"
-          },
-          {
-            "name": "Euronews",
-            "title": "La Russie frappe Kyiv avec des missiles balistiques à l'expiration de la trêve de Noël",
-            "link": "https://fr.euronews.com/2026/12/26/la-russie-frappe-kyiv-avec-des-missiles-balistiques-a-lexpiration-de-la-treve-de-noel",
-            "publishedAt": "2026-12-26T07:48:09.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://img.lemde.fr/2026/12/26/106/0/1280/640/644/322/60/0/d4e2613_ftp-1-xlfrgy2x076t-afp-e3er9t4.jpg",
-          "credit": "Le Monde (International)",
-          "link": "https://www.lemonde.fr/international/live/2026/12/26/en-direct-guerre-en-ukraine-la-russie-a-repris-ses-frappes-sur-l-ukraine-apres-l-expiration-de-la-premiere-des-trois-treves-negociees_6823647_3210.html"
-        },
-        "i18n": {
-          "en": {
-            "title": "Resumption of Russian strikes on Ukraine after the expiration of the ceasefire",
-            "context": "A temporary 48-hour truce decreed for the Christmas holidays has ended between Russia and Ukraine. Both belligerents accused each other of violating the ceasefire along the frontline during the festivities.",
-            "summary": "A few hours after the expiration of the truce, the Russian army resumed ballistic missile and drone strikes on the Ukrainian capital, Kyiv, causing at least one death and several injuries. These bombardments deprived a large part of the population of water and damaged key infrastructure. Meanwhile, Finland denounced the violation of its airspace and the interception of a Russian cruise missile at its border. In parallel, Moscow is preparing a new large-scale military conscription wave for 2027.",
-            "plain": "IN SHORT: The short Christmas truce is over and fighting has resumed fiercely in Ukraine. Russian missiles have struck Kyiv again, causing casualties and cutting off water in the capital. Tensions are also spreading to neighboring countries like Finland, which denounces violations of its airspace.",
-            "stakes": [
-              "Risk of the conflict extending to NATO member Nordic countries.",
-              "Increased degradation of Ukrainian energy and civil infrastructure in winter.",
-              "Growing complexity of negotiations for the establishment of future ceasefires."
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Reanudación de los ataques rusos contra Ucrania tras la expiración del alto el fuego",
-            "context": "Una tregua temporal de 48 horas decretada por las fiestas navideñas ha llegado a su fin entre Rusia y Ucrania. Ambos beligerantes se acusaron mutuamente de haber violado el alto el fuego a lo largo de la línea del frente durante las festividades.",
-            "summary": "Pocas horas después de la expiración de la tregua, el ejército ruso reanudó los ataques con misiles balísticos y drones contra la capital ucraniana, Kiev, causando al menos un muerto y varios heridos. Estos bombardeos privaron de agua a gran parte de la población y dañaron infraestructuras clave. Por su parte, Finlandia denunció la violación de su espacio aéreo y la interceptación de un misil de crucero ruso en su frontera. En paralelo, Moscú prepara una nueva ola de reclutamiento militar a gran escala para el año 2027.",
-            "plain": "EN CLARO: La breve tregua navideña ha terminado y los combates se han reanudado con fuerza en Ucrania. Los misiles rusos han vuelto a golpear Kiev, causando víctimas y cortando el agua en la capital. Las tensiones también se extienden a países vecinos como Finlandia, que denuncia violaciones de su espacio aéreo.",
-            "stakes": [
-              "Riesgo de extensión del conflicto a los países nórdicos miembros de la OTAN.",
-              "Mayor deterioro de las infraestructuras energéticas y civiles ucranianas en invierno.",
-              "Creciente complejidad de las negociaciones para el establecimiento de futuros altos el fuego."
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "s1fd8978aac",
-        "topic": "international",
-        "title": "Vives tensions militaires et diplomatiques entre les États-Unis et Cuba",
-        "context": "Les relations entre Washington et La Havane connaissent un net durcissement, marqué par un renforcement des sanctions économiques américaines. Le gouvernement cubain fait également face à une sévère crise énergétique et économique interne.",
-        "summary": "La présence du navire de guerre américain USS Hershel 'Woody' Williams au large des côtes cubaines a ravivé les craintes d'une intervention militaire. Face à cette situation, le gouvernement cubain a ordonné des exercices de défense passive, incluant des simulations d'alerte aérienne et le déploiement de troupes. Le président Miguel Díaz-Canel a averti que toute tentative d'agression ferait face à une ferme résistance. De son côté, la Chine a publiquement condamné les menaces américaines et appelé au respect de la souveraineté cubaine.",
-        "plain": "EN CLAIR : Les tensions montent brutalement entre les États-Unis et Cuba après le déploiement d'un bâtiment militaire américain près de l'île. La Havane prépare ses forces armées et sa population à une éventuelle attaque, tandis que la diplomatie internationale s'inquiète d'une escalade.",
-        "chart": null,
-        "stakes": [
-          "Risque de confrontation armée directe ou de blocus dans les Caraïbes.",
-          "Aggravation de la crise humanitaire et de l'approvisionnement pour la population cubaine.",
-          "Positionnement stratégique des puissances alliées comme la Chine face à Washington."
-        ],
-        "sources": [
-          {
-            "name": "Fox News",
-            "title": "Cuba braces for possible US military strike with air-raid drills, school exercises",
-            "link": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises",
-            "publishedAt": "2026-12-26T01:09:36.000Z",
+            "name": "The Wall Street Journal",
+            "title": "Finland Says Russia Has Violated Its Airspace a Second Time This Week",
+            "link": "https://www.wsj.com/world/finland-says-it-shot-down-russian-missile-that-was-in-violation-of-nato-airspace-546fa428?mod=rss_worldnews",
+            "publishedAt": "2026-12-25T22:58:00.000Z",
             "lang": "en",
             "country": "US"
-          },
-          {
-            "name": "Al Jazeera",
-            "title": "China says US must ‘stop threatening Cuba’",
-            "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
-            "publishedAt": "2026-12-26T10:24:52.000Z",
-            "lang": "en",
-            "country": "QA"
-          },
-          {
-            "name": "Al Jazeera",
-            "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-            "link": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
-            "publishedAt": "2026-12-26T09:35:41.000Z",
-            "lang": "en",
-            "country": "QA"
-          },
-          {
-            "name": "The Hindu",
-            "title": "U.S. warship spotted off Cuba as fears of military strike mount",
-            "link": "https://www.thehindu.com/news/international/us-warship-spotted-off-cuba-as-fears-of-military-strike-mount/article71858402.ece",
-            "publishedAt": "2026-12-26T05:15:53.000Z",
-            "lang": "en",
-            "country": "IN"
           },
           {
             "name": "El País",
-            "title": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
-            "link": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
-            "publishedAt": "2026-12-26T09:30:00.000Z",
+            "title": "Rusia reanuda los bombardeos sobre Ucrania tras concluir la primera fase de tregua navideña",
+            "link": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
+            "publishedAt": "2026-12-26T15:07:36.000Z",
             "lang": "es",
             "country": "ES"
           },
           {
-            "name": "ANSA",
-            "title": "Díaz-Canel: \"Se qualcuno fa un passo falso con Cuba troverà l'inferno\"",
-            "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
-            "publishedAt": "2026-12-26T10:33:23.000Z",
-            "lang": "it",
-            "country": "IT"
-          },
-          {
             "name": "France 24",
-            "title": "Le navire de guerre américain USS Hershel \"Woody\" Williams repéré au large de Cuba",
-            "link": "https://www.france24.com/fr/am%C3%A9riques/20261226-navire-guerre-am%C3%A9ricain-uss-hershel-woody-williams-rep%C3%A9r%C3%A9-large-cuba",
-            "publishedAt": "2026-12-26T11:07:21.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Euronews",
-            "title": "Au large de Cuba, un navire de guerre américain surprend des croisiéristes",
-            "link": "https://fr.euronews.com/2026/12/26/au-large-de-cuba-un-navire-de-guerre-americain-surprend-des-croisieristes",
-            "publishedAt": "2026-12-26T08:56:53.000Z",
+            "title": "Kiev frappée par des missiles russes dès la fin de la trêve de Noël",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-kiev-frapp%C3%A9e-par-des-missiles-russes-d%C3%A8s-la-fin-de-la-tr%C3%AAve-de-no%C3%ABl",
+            "publishedAt": "2026-12-26T14:33:44.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/931/523/cuba-power.png?ve=1&tl=1",
-          "credit": "Fox News",
-          "link": "https://www.foxnews.com/world/cuba-braces-possible-us-military-strike-air-raid-drills-school-exercises"
+          "url": "https://i.la-croix.com/x/2026/12/26/2622494-des-secouristes-passent-devant-des-debris-eparpill.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/guerre-en-ukraine-reprise-des-hostilites-le-point-sur-la-situation-du-samedi-26-decembre-20261226"
         },
         "i18n": {
           "en": {
-            "title": "Sharp military and diplomatic tensions between the United States and Cuba",
-            "context": "Relations between Washington and Havana are experiencing a clear hardening, marked by a tightening of American economic sanctions. The Cuban government is also facing a severe internal energy and economic crisis.",
-            "summary": "The presence of the American warship USS Hershel 'Woody' Williams off the Cuban coast has revived fears of a military intervention. Faced with this situation, the Cuban government ordered civil defense exercises, including air raid simulations and troop deployments. President Miguel Díaz-Canel warned that any attempted aggression would face firm resistance. Meanwhile, China publicly condemned American threats and called for respect for Cuban sovereignty.",
-            "plain": "IN SHORT: Tensions are rising sharply between the United States and Cuba following the deployment of an American military vessel near the island. Havana is preparing its armed forces and population for a potential attack, while international diplomacy worries about an escalation.",
+            "title": "Resumption of strikes in Ukraine after the end of a temporary truce",
+            "context": "A temporary 48-hour truce concluded for the end-of-year holidays has ended. Fighting between Russian and Ukrainian forces immediately resumed in several regions.",
+            "summary": "Russian bombardments once again targeted the Ukrainian capital as well as energy infrastructure. According to Kyiv authorities, missile and drone strikes have left at least one dead and several injured, cutting off water and electricity in certain neighborhoods. Meanwhile, President Volodymyr Zelensky warns that new massive attacks could occur by the end of the year. In parallel, Finland has opened an investigation after spotting suspected violations of its airspace by Russian aircraft. Finally, the Russian government plans to conscript an additional 286,000 conscripts over the coming year.",
+            "plain": "IN SHORT: The short Christmas truce in Ukraine is over, and strikes have quickly resumed on Kyiv. These bombardments disrupt access to water and electricity, while neighboring countries remain on alert against the risk of escalation.",
             "stakes": [
-              "Risk of direct armed confrontation or blockade in the Caribbean.",
-              "Worsening of the humanitarian and supply crisis for the Cuban population.",
-              "Strategic positioning of allied powers like China vis-à-vis Washington."
+              "Consequences for the water and electricity supply of populations",
+              "Risk of expansion of aerial tensions toward neighboring countries",
+              "Impact of the remobilization of conscripts on the conflict"
             ],
             "chart": null
           },
           "es": {
-            "title": "Fuertes tensiones militares y diplomáticas entre Estados Unidos y Cuba",
-            "context": "Las relaciones entre Washington y La Habana experimentan un claro endurecimiento, marcado por un refuerzo de las sanciones económicas estadounidenses. El gobierno cubano también se enfrenta a una grave crisis energética y económica interna.",
-            "summary": "La presencia del buque de guerra estadounidense USS Hershel 'Woody' Williams frente a las costas cubanas ha reavivado los temores de una intervención militar. Ante esta situación, el gobierno cubano ordenó ejercicios de defensa pasiva, que incluyeron simulacros de alerta aérea y el despliegue de tropas. El presidente Miguel Díaz-Canel advirtió que cualquier intento de agresión se enfrentaría a una firme resistencia. Por su parte, China condenó públicamente las amenazas estadounidenses y pidió respeto a la soberanía cubana.",
-            "plain": "EN CLARO: Las tensiones aumentan bruscamente entre Estados Unidos y Cuba tras el despliegue de un buque militar estadounidense cerca de la isla. La Habana prepara a sus fuerzas armadas y a su población para un posible ataque, mientras la diplomacia internacional se preocupa por una escalada.",
+            "title": "Reanudación de los ataques en Ucrania tras el fin de una tregua temporal",
+            "context": "Una tregua temporal de 48 horas acordada con motivo de las fiestas de fin de año ha concluido. Los combates entre las fuerzas rusas y ucranianas se reanudaron inmediatamente en varias regiones.",
+            "summary": "Los bombardeos rusos volvieron a tener como blanco la capital ucraniana, así como infraestructuras energéticas. Según las autoridades de Kyiv, los ataques con misiles y drones han causado al menos un muerto y varios heridos, cortando el suministro de agua y electricidad en algunos barrios. Por su parte, el presidente Volodímir Zelenski advierte de que podrían producirse nuevos ataques masivos antes de que termine el año. Paralelamente, Finlandia ha abierto una investigación tras detectar presuntas violaciones de su espacio aéreo por parte de aparatos rusos. Por último, el gobierno ruso prevé incorporar a 286.000 reclutas adicionales durante el próximo año.",
+            "plain": "EN CLARIDAD: La breve tregua acordada por Navidad en Ucrania ha terminado y los ataques se han reanudado rápidamente sobre Kyiv. Estos bombardeos perturban el acceso al agua y a la electricidad, mientras los países vecinos se mantienen en alerta ante el riesgo de escalada.",
             "stakes": [
-              "Riesgo de confrontación armada directa o de bloqueo en el Caribe.",
-              "Agravamiento de la crisis humanitaria y de abastecimiento para la población cubana.",
-              "Posicionamiento estratégico de potencias aliadas como China frente a Washington."
+              "Consecuencias sobre el suministro de agua y electricidad de las poblaciones",
+              "Riesgo de extensión de las tensiones aéreas hacia los países vecinos",
+              "Impacto de la movilización de reclutas en el conflicto"
             ],
             "chart": null
           }
@@ -631,39 +488,22 @@
       {
         "id": "sf2bff2cab2",
         "topic": "international",
-        "title": "Cinquante-six soldats tchadiens tués lors d'une attaque de Boko Haram",
-        "context": "Le bassin du lac Tchad subit régulièrement des incursions violentes menées par le groupe djihadiste Boko Haram. Cette zone frontalière demeure particulièrement instable malgré les opérations militaires régulières.",
-        "summary": "Une patrouille de l'armée tchadienne a essuyé une attaque meurtrière attribuée aux insurgés de Boko Haram dans la région du lac Tchad. Selon un bilan communiqué par l'armée, 56 soldats ont été tués et 145 autres ont été blessés lors des affrontements. Les forces gouvernementales affirment avoir riposté et tué plus de 200 combattants islamistes. Cet événement représente l'une des pertes les plus lourdes pour les forces armées du Tchad ces derniers mois.",
-        "plain": "EN CLAIR : Une patrouille militaire du Tchad a été violemment attaquée par le groupe terroriste Boko Haram près du lac Tchad. Au moins 56 soldats ont perdu la vie, mais l'armée affirme avoir tué environ 200 assaillants en contre-offensive.",
-        "chart": {
-          "title": "Bilan humain des affrontements au lac Tchad",
-          "unit": "personnes tuées",
-          "items": [
-            {
-              "label": "Soldats tchadiens tués",
-              "value": 56
-            },
-            {
-              "label": "Combattants de Boko Haram tués",
-              "value": 200
-            }
-          ],
-          "source": {
-            "name": "Libération",
-            "link": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/"
-          }
-        },
+        "title": "Attaque meurtrière du groupe Boko Haram contre l'armée tchadienne",
+        "context": "La région du lac Tchad subit depuis plusieurs années les incursions de groupes armés opérant aux frontières entre le Tchad, le Nigeria et le Niger. L'armée tchadienne y mène régulièrement des patrouilles de sécurisation.",
+        "summary": "Une attaque attribuée au groupe jihadiste Boko Haram a visé une patrouille militaire tchadienne dans la zone du lac Tchad. L'armée tchadienne déplore la mort de 56 soldats et fait état de 145 blessés lors des affrontements. Les autorités tchadiennes affirment que les assaillants sont venus du Niger voisin et déclarent avoir éliminé plus de 200 insurgés pendant les combats. Le président du Tchad a promis d'accélérer les opérations militaires dans le secteur pour répliquer à cette offensive.",
+        "plain": "EN CLAIR : Des affrontements particulièrement violents se sont déroulés dans la région du lac Tchad après l'attaque d'une patrouille militaire par des combattants de Boko Haram. Ce drame souligne l'insécurité persistante aux frontières entre plusieurs pays de la région.",
+        "chart": null,
         "stakes": [
-          "Recrudescence de la menace terroriste dans le bassin du lac Tchad.",
-          "Capacité des forces armées régionales à sécuriser les zones frontalières.",
-          "Impact sécuritaire sur les populations civiles locales."
+          "Stabilité sécuritaire dans le bassin du lac Tchad",
+          "Capacité de coopération transfrontalière entre États voisins",
+          "Pression accrue sur les forces armées tchadiennes"
         ],
         "sources": [
           {
             "name": "Libération",
-            "title": "Au Tchad, 56 militaires tués dans des combats avec Boko Haram",
+            "title": "Au Tchad, 56 militaires tués dans des combats contre Boko Haram",
             "link": "https://www.liberation.fr/international/afrique/au-tchad-56-militaires-tues-dans-des-combats-avec-boko-haram-20261226_UEKKJCZ6PFHVJIHEYHUBS3VYUY/",
-            "publishedAt": "2026-12-26T10:36:57.000Z",
+            "publishedAt": "2026-12-26T14:25:47.000Z",
             "lang": "fr",
             "country": "FR"
           },
@@ -671,41 +511,33 @@
             "name": "BBC News",
             "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
             "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-26T08:34:20.000Z",
+            "publishedAt": "2026-12-26T15:19:58.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
-            "name": "Tagesschau",
-            "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
-            "link": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
-            "publishedAt": "2026-12-26T08:38:19.000Z",
-            "lang": "de",
-            "country": "DE"
+            "name": "NPR",
+            "title": "Boko Haram attack kills dozens of Chadian soldiers",
+            "link": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+            "publishedAt": "2026-12-26T11:32:03.000Z",
+            "lang": "en",
+            "country": "US"
           },
           {
-            "name": "Al Jazeera",
-            "title": "Chad says 56 soldiers killed in Boko Haram attack",
-            "link": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
-            "publishedAt": "2026-12-26T09:08:28.000Z",
-            "lang": "en",
-            "country": "QA"
+            "name": "France 24",
+            "title": "Tchad : 56 militaires tués et 145 blessés dans des combats avec Boko Haram",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-tchad-56-militaires-tu%C3%A9s-et-145-bless%C3%A9s-dans-des-combats-avec-boko-haram",
+            "publishedAt": "2026-12-26T15:54:50.000Z",
+            "lang": "fr",
+            "country": "FR"
           },
           {
-            "name": "The Hindu",
-            "title": "Attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members dead",
-            "link": "https://www.thehindu.com/news/international/attack-by-boko-haram-killed-many-chadian-soldiers-and-some-militia-members-also-died/article71858776.ece",
-            "publishedAt": "2026-12-26T11:02:34.000Z",
-            "lang": "en",
-            "country": "IN"
-          },
-          {
-            "name": "The Straits Times",
-            "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
-            "link": "https://www.straitstimes.com/world/boko-haram-attack-kills-56-chadian-soldiers-army-statement-says",
-            "publishedAt": "2026-12-26T06:26:52.000Z",
-            "lang": "en",
-            "country": "SG"
+            "name": "RFI",
+            "title": "Tchad: des hommages aux soldats tchadiens après les affrontements meurtriers contre Boko Haram",
+            "link": "https://www.rfi.fr/fr/afrique/20261226-tchad-des-hommages-aux-soldats-tchadiens-apr%C3%A8s-les-affrontements-meurtriers-contre-boko-haram",
+            "publishedAt": "2026-12-26T18:53:04.000Z",
+            "lang": "fr",
+            "country": "FR"
           },
           {
             "name": "Jeune Afrique",
@@ -723,413 +555,548 @@
         },
         "i18n": {
           "en": {
-            "title": "Fifty-six Chadian soldiers killed in a Boko Haram attack",
-            "context": "The Lake Chad basin regularly experiences violent incursions led by the Boko Haram jihadist group. This border area remains particularly unstable despite regular military operations.",
-            "summary": "A Chadian army patrol was hit by a deadly attack attributed to Boko Haram insurgents in the Lake Chad region. According to a toll provided by the army, 56 soldiers were killed and 145 others were wounded during the clashes. Government forces claim to have retaliated and killed more than 200 Islamist fighters. This event represents one of the heaviest losses for the Chadian armed forces in recent months.",
-            "plain": "IN CLEAR: A Chadian military patrol was violently attacked by the terrorist group Boko Haram near Lake Chad. At least 56 soldiers lost their lives, but the army claims to have killed about 200 attackers in a counter-offensive.",
+            "title": "Deadly Boko Haram attack against the Chadian army",
+            "context": "The Lake Chad region has been facing incursions for several years by armed groups operating along the borders between Chad, Nigeria, and Niger. The Chadian army regularly conducts security patrols there.",
+            "summary": "An attack attributed to the jihadist group Boko Haram targeted a Chadian military patrol in the Lake Chad area. The Chadian army reports the deaths of 56 soldiers and 145 injuries during the clashes. Chadian authorities claim that the attackers came from neighboring Niger and state they eliminated over 200 insurgents during the fighting. The President of Chad has promised to accelerate military operations in the sector to retaliate against this offensive.",
+            "plain": "IN SHORT: Particularly violent clashes took place in the Lake Chad region following the attack on a military patrol by Boko Haram fighters. This tragedy highlights the persistent insecurity along the borders between several countries in the region.",
             "stakes": [
-              "Resurgence of the terrorist threat in the Lake Chad basin.",
-              "Capacity of regional armed forces to secure border areas.",
-              "Security impact on local civilian populations."
-            ],
-            "chart": {
-              "title": "Human toll of clashes at Lake Chad",
-              "unit": "people killed",
-              "labels": [
-                "Chadian soldiers killed",
-                "Boko Haram fighters killed"
-              ]
-            }
-          },
-          "es": {
-            "title": "Cincuenta y seis soldados chadianos muertos en un ataque de Boko Haram",
-            "context": "La cuenca del lago Chad sufre regularmente incursiones violentas perpetradas por el grupo yihadista Boko Haram. Esta zona fronteriza sigue siendo especialmente inestable a pesar de las operaciones militares regulares.",
-            "summary": "Una patrulla del ejército chadiano sufrió un ataque mortal atribuido a los insurgentes de Boko Haram en la región del lago Chad. Según un balance comunicado por el ejército, 56 soldados murieron y otros 145 resultaron heridos durante los enfrentamientos. Las fuerzas gubernamentales afirman haber respondido y matado a más de 200 combatientes islamistas. Este acontecimiento representa una de las pérdidas más graves para las fuerzas armadas de Chad en los últimos meses.",
-            "plain": "EN CLARO: Una patrulla militar de Chad fue atacada violentamente por el grupo terrorista Boko Haram cerca del lago Chad. Al menos 56 soldados perdieron la vida, pero el ejército afirma haber matado a unos 200 atacantes en una contraofensiva.",
-            "stakes": [
-              "Resurgimiento de la amenaza terrorista en la cuenca del lago Chad.",
-              "Capacidad de las fuerzas armadas regionales para asegurar las zonas fronterizas.",
-              "Impacto de la seguridad en las poblaciones civiles locales."
-            ],
-            "chart": {
-              "title": "Balance humano de los enfrentamientos en el lago Chad",
-              "unit": "personas muertas",
-              "labels": [
-                "Soldados chadianos muertos",
-                "Combatientes de Boko Haram muertos"
-              ]
-            }
-          }
-        }
-      },
-      {
-        "id": "s8f07337c07",
-        "topic": "international",
-        "title": "Vives manifestations au Bangladesh avant le retour annoncé de Sheikh Hasina",
-        "context": "L'ancienne Première ministre du Bangladesh, Sheikh Hasina, a été chassée du pouvoir à la suite d'un vaste mouvement de protestation populaire. Elle s'était depuis réfugiée en Inde voisine.",
-        "summary": "Des milliers de partisans de la Ligue Awami sont descendus dans les rues pour soutenir Sheikh Hasina avant son retour d'exil. Les rassemblements ont donné lieu à d'importants affrontements avec les forces de l'ordre, notamment dans son bastion de Gopalganj. Des manifestants ont bloqué plusieurs axes routiers majeurs et jeté des cocktails Molotov. Les autorités redoutent un regain de violence politique généralisé sur l'ensemble du territoire national.",
-        "plain": "EN CLAIR : Au Bangladesh, la tension monte d'un cran alors que l'ex-Première ministre renversée prépare son retour au pays. Des milliers de ses partisans affrontent la police et bloquent des routes.",
-        "chart": null,
-        "stakes": [
-          "Risque d'instabilité politique majeure et de violences civiles.",
-          "Maintien de l'ordre public face à la mobilisation des opposants.",
-          "Impact diplomatique sur les relations avec l'Inde accueillant l'ex-dirigeante."
-        ],
-        "sources": [
-          {
-            "name": "Deutsche Welle",
-            "title": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
-            "link": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-world-4025-rdf",
-            "publishedAt": "2026-12-25T13:34:00.000Z",
-            "lang": "en",
-            "country": "DE"
-          },
-          {
-            "name": "Al Jazeera",
-            "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
-            "link": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
-            "publishedAt": "2026-12-26T10:25:09.000Z",
-            "lang": "en",
-            "country": "QA"
-          },
-          {
-            "name": "France 24",
-            "title": "Violences au Bangladesh avant l'hypothétique retour de Hasina",
-            "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina",
-            "publishedAt": "2026-12-26T10:53:35.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "Le Monde (International)",
-            "title": "Au Bangladesh, des milliers de partisans de l’ex-première ministre renversée manifestent avant son possible retour d’exil",
-            "link": "https://www.lemonde.fr/international/article/2026/12/26/au-bangladesh-des-milliers-de-partisans-de-l-ex-premiere-ministre-renversee-manifestent-avant-son-possible-retour-d-exil_6825490_3210.html",
-            "publishedAt": "2026-12-26T10:36:23.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://s.france24.com/media/display/296d44ae-0118-11f2-b37a-216aed18483f/w:1024/p:16x9/FR-20261226-110338-110515-CS.jpg",
-          "credit": "France 24",
-          "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-violences-au-bangladesh-avant-l-hypoth%C3%A9tique-retour-de-hasina"
-        },
-        "i18n": {
-          "en": {
-            "title": "Vibrant protests in Bangladesh ahead of Sheikh Hasina's announced return",
-            "context": "Former Bangladeshi Prime Minister Sheikh Hasina was ousted from power following a massive popular protest movement. She had since taken refuge in neighboring India.",
-            "summary": "Thousands of Awami League supporters took to the streets to support Sheikh Hasina prior to her return from exile. The rallies led to major clashes with law enforcement, particularly in her stronghold of Gopalganj. Demonstrators blocked several major roadways and threw Molotov cocktails. Authorities fear a resurgence of generalized political violence across the national territory.",
-            "plain": "IN CLEAR: In Bangladesh, tension is rising as the ousted former prime minister prepares her return to the country. Thousands of her supporters are clashing with police and blocking roads.",
-            "stakes": [
-              "Risk of major political instability and civil violence.",
-              "Maintenance of public order in the face of the opponents' mobilization.",
-              "Diplomatic impact on relations with India, which is hosting the former leader."
+              "Security stability in the Lake Chad basin",
+              "Cross-border cooperation capacity between neighboring states",
+              "Increased pressure on the Chadian armed forces"
             ],
             "chart": null
           },
           "es": {
-            "title": "Intensas protestas en Bangladesh antes del anunciado regreso de Sheikh Hasina",
-            "context": "La ex primera ministra de Bangladesh, Sheikh Hasina, fue despojada del poder tras un vasto movimiento de protesta popular. Desde entonces, se había refugiado en la vecina India.",
-            "summary": "Miles de partidarios de la Liga Awami salieron a las calles para apoyar a Sheikh Hasina antes de su regreso del exilio. Las concentraciones dieron lugar a importantes enfrentamientos con las fuerzas del orden, especialmente en su bastión de Gopalganj. Los manifestantes bloquearon varios ejes viales principales y lanzaron cócteles Molotov. Las autoridades temen un rebrote de violencia política generalizada en todo el territorio nacional.",
-            "plain": "EN CLARO: En Bangladesh, la tensión aumenta a medida que la ex primera ministra derrocada prepara su regreso al país. Miles de sus partidarios se enfrentan a la policía y bloquean carreteras.",
+            "title": "Ataque mortal del grupo Boko Haram contra el ejército chadiano",
+            "context": "La región del lago Chad sufre desde hace varios años incursiones de grupos armados que operan en las fronteras entre Chad, Nigeria y Níger. El ejército chadiano lleva a cabo regularmente patrullas de seguridad en la zona.",
+            "summary": "Un ataque atribuido al grupo yihadista Boko Haram tuvo como objetivo una patrulla militar chadiana en la zona del lago Chad. El ejército chadiano lamenta la muerte de 56 soldados y registra 145 heridos durante los enfrentamientos. Las autoridades chadianas afirman que los asaltantes procedían del vecino Níger y declaran haber abatido a más de 200 insurgentes durante los combates. El presidente de Chad ha prometido acelerar las operaciones militares en el sector para responder a esta ofensiva.",
+            "plain": "EN CLARO: Se produjeron enfrentamientos especialmente violentos en la región del lago Chad tras el ataque a una patrulla militar por parte de combatientes de Boko Haram. Esta tragedia subraya la inseguridad persistente en las fronteras entre varios países de la región.",
             "stakes": [
-              "Riesgo de inestabilidad política mayor y de violencia civil.",
-              "Mantenimiento del orden público ante la movilización de los opositores.",
-              "Impacto diplomático en las relaciones con la India que acoge a la exdirigente."
+              "Estabilidad de la seguridad en la cuenca del lago Chad",
+              "Capacidad de cooperación transfronteriza entre Estados vecinos",
+              "Mayor presión sobre las fuerzas armadas chadianas"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "sf8ff97e180",
-        "topic": "international",
-        "title": "Au moins quatorze morts dans l'incendie d'une maison de retraite au Brésil",
-        "context": "Les établissements d'hébergement pour personnes âgées sont soumis à des réglementations strictes en matière de sécurité incendie. La sécurité des pensionnaires vulnérables reste un enjeu majeur dans la région.",
-        "summary": "Un incendie violent s'est déclaré durant la nuit de Noël au sein d'une maison de retraite située à Porto Belo, dans l'État brésilien de Santa Catarina. Le feu a rapidement envahi le premier étage de l'établissement avant l'intervention des pompiers. Au moins 14 personnes ont péri dans les flammes, tandis que plusieurs autres ont été secourues et transportées vers les hôpitaux voisins. Une enquête a été ouverte par les autorités locales pour déterminer l'origine exacte du sinistre.",
-        "plain": "EN CLAIR : Un drame s'est déroulé le soir de Noël au Brésil : quatorze personnes sont mortes dans l'incendie d'une maison de retraite. Une enquête est en cours pour comprendre les causes du feu.",
+        "id": "s49999e27d6",
+        "topic": "sante",
+        "title": "L'épidémie d'Ebola dépasse sept mille décès en République démocratique du Congo",
+        "context": "La République démocratique du Congo fait face depuis le mois de mai à une résurgence majeure de la fièvre hémorragique Ebola. Le virus touche particulièrement l'est du pays, où les structures de santé sont sous pression.",
+        "summary": "Selon les données rapportées par les autorités sanitaires, l'épidémie a désormais provoqué la mort de plus de 7 000 personnes en République démocratique du Congo. Sur près de 14 000 cas confirmés enregistrés depuis la mi-mai, le taux de mortalité s'élève à plus de 50 %. Les spécialistes expriment leur vive inquiétude quant au manque d'accès aux soins et aux difficultés de suivi épidémiologique dans la province du Nord-Kivu. La situation est rendue particulièrement complexe par l'insécurité qui entrave le travail des équipes médicales.",
+        "plain": "EN CLAIR : L'épidémie d'Ebola en République démocratique du Congo atteint des proportions tragiques avec plus de 7 000 morts recensés. Les médecins manquent d'accès à certaines zones pour traiter les malades et stopper la propagation.",
         "chart": null,
         "stakes": [
-          "Évaluation des normes et contrôles de sécurité incendie dans les établissements spécialisés.",
-          "Prise en charge des rescapés et accompagnement des familles endeuillées."
+          "Capacité de réponse du système de santé congolais",
+          "Accès de la population aux soins d'urgence",
+          "Risque de propagation du virus dans les régions voisines"
         ],
         "sources": [
           {
-            "name": "BBC News",
-            "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-            "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-26T05:23:39.000Z",
+            "name": "Ouest-France",
+            "title": "L’épidémie d’Ebola a fait plus de 7 000 morts en République démocratique du Congo",
+            "link": "https://www.ouest-france.fr/sante/virus-ebola/lepidemie-debola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo-713ef44a-0158-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-26T18:59:48.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Sky News",
+            "title": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
+            "link": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
+            "publishedAt": "2026-12-26T10:42:00.000Z",
             "lang": "en",
             "country": "GB"
           },
           {
-            "name": "The Hindu",
-            "title": "Retirement home fire kills 14, injures eight in Brazil",
-            "link": "https://www.thehindu.com/news/international/brazil-retirement-home-fire-deaths-injury-december-26-2026/article71858440.ece",
-            "publishedAt": "2026-12-26T06:27:19.000Z",
-            "lang": "en",
-            "country": "IN"
-          },
-          {
-            "name": "The Straits Times",
-            "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
-            "link": "https://www.straitstimes.com/world/brazil-retirement-home-fire-kills-at-least-14-on-christmas-day",
-            "publishedAt": "2026-12-26T10:58:59.000Z",
-            "lang": "en",
-            "country": "SG"
-          },
-          {
-            "name": "ANSA",
-            "title": "In Brasile almeno 14 morti nell'incendio di una casa di riposo",
-            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/26/in-brasile-almeno-14-morti-nellincendio-di-una-casa-di-riposo_4d040369-292c-4902-bd2b-3cc6cb47bf10.html",
-            "publishedAt": "2026-12-26T10:54:03.000Z",
-            "lang": "it",
-            "country": "IT"
-          },
-          {
-            "name": "Le Monde (International)",
-            "title": "Au Brésil, au moins 14 morts dans l’incendie d’une maison de retraite",
-            "link": "https://www.lemonde.fr/international/article/2026/12/26/au-bresil-au-moins-14-morts-dans-l-incendie-d-une-maison-de-retraite_6825478_3210.html",
-            "publishedAt": "2026-12-26T07:45:02.000Z",
-            "lang": "fr",
-            "country": "FR"
-          }
-        ],
-        "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e610/live/1228ab80-00e6-11f2-9620-f7e23a01e4fb.png",
-          "credit": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-        },
-        "i18n": {
-          "en": {
-            "title": "At least fourteen dead in a retirement home fire in Brazil",
-            "context": "Elderly care facilities are subject to strict fire safety regulations. The safety of vulnerable residents remains a major issue in the region.",
-            "summary": "A fierce fire broke out on Christmas night inside a retirement home located in Porto Belo, in the Brazilian state of Santa Catarina. The fire quickly engulfed the first floor of the facility before firefighters intervened. At least 14 people perished in the flames, while several others were rescued and transported to neighboring hospitals. An investigation has been opened by local authorities to determine the exact origin of the disaster.",
-            "plain": "IN CLEAR: A tragedy unfolded on Christmas Eve in Brazil: fourteen people died in a retirement home fire. An investigation is underway to understand the causes of the fire.",
-            "stakes": [
-              "Evaluation of fire safety standards and controls in specialized facilities.",
-              "Care for survivors and support for grieving families."
-            ],
-            "chart": null
-          },
-          "es": {
-            "title": "Al menos catorce muertos en el incendio de una residencia de ancianos en Brasil",
-            "context": "Los establecimientos de alojamiento para personas mayores están sujetos a estrictas normas de seguridad contra incendios. La seguridad de los residentes vulnerables sigue siendo un desafío importante en la región.",
-            "summary": "Un violento incendio se declaró durante la noche de Navidad en una residencia de ancianos situada en Porto Belo, en el estado brasileño de Santa Catarina. El fuego invadió rápidamente el primer piso del establecimiento antes de la intervención de los bomberos. Al menos 14 personas perecieron en las llamas, mientras que varias otras fueron rescatadas y trasladadas a los hospitales vecinos. Las autoridades locales han abierto una investigación para determinar el origen exacto del siniestro.",
-            "plain": "EN CLARO: Un drama ocurrió la noche de Navidad en Brasil: catorce personas murieron en el incendio de una residencia de ancianos. Hay una investigación en curso para comprender las causas del fuego.",
-            "stakes": [
-              "Evaluación de las normas y controles de seguridad contra incendios en establecimientos especializados.",
-              "Atención a los supervivientes y acompañamiento a las familias en duelo."
-            ],
-            "chart": null
-          }
-        }
-      },
-      {
-        "id": "sd2b9465975",
-        "topic": "sante",
-        "title": "L'épidémie d'Ebola en République démocratique du Congo franchit les 7 000 morts",
-        "context": "La République démocratique du Congo lutte depuis plusieurs mois contre une poussée virulente de la maladie à virus Ebola. L'est du pays est le plus touché par la résurgence du virus.",
-        "summary": "Le nombre total de décès liés à l'épidémie d'Ebola en République démocratique du Congo a dépassé le seuil des 7 000 morts, avec un foyer majeur dans la province du Nord-Kivu. Les spécialistes du secteur médical s'inquiètent d'une baisse de la surveillance sanitaire et d'un accès restreint aux soins. Plus de la moitié des patients enregistrés ont succombé à l'infection, souvent hors des structures médicales. L'instabilité sécuritaire locale entrave le travail des brigades sanitaires.",
-        "plain": "EN CLAIR : La tragédie sanitaire se poursuit en République démocratique du Congo, où Ebola a causé la mort de plus de 7 000 personnes. L'insécurité dans l'est du pays complique l'accès aux centres de traitement.",
-        "chart": null,
-        "stakes": [
-          "Risque de propagation du virus vers d'autres provinces ou pays voisins.",
-          "Nécessité de renforcer l'aide médicale internationale et le déploiement vaccinal.",
-          "Sécurisation du personnel soignant évoluant dans des zones de conflit."
-        ],
-        "sources": [
-          {
             "name": "Deutsche Welle",
-            "title": "Congo: Ebola outbreak death toll tops 7,000",
-            "link": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
+            "title": "DR Congo: Ebola outbreak death toll tops 7,000",
+            "link": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf",
             "publishedAt": "2026-12-26T10:48:00.000Z",
             "lang": "en",
             "country": "DE"
           },
           {
-            "name": "The Straits Times",
-            "title": "DRC’s Ebola death toll tops 7,000 as outbreak outpaces containment efforts",
-            "link": "https://www.straitstimes.com/world/congo-says-ebola-outbreak-death-toll-tops-7000",
-            "publishedAt": "2026-12-26T09:37:41.000Z",
-            "lang": "en",
-            "country": "SG"
+            "name": "Tagesschau",
+            "title": "Mehr als 7.000 Ebola-Tote in der DR Kongo",
+            "link": "https://www.tagesschau.de/video/video-1707068.html",
+            "publishedAt": "2026-12-26T18:08:28.000Z",
+            "lang": "de",
+            "country": "DE"
           }
         ],
         "image": {
-          "url": "https://static.dw.com/image/80159145_6.jpg",
-          "credit": "Deutsche Welle",
-          "link": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf"
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZTFlOTllNmY2NzViYTJlNjAxODJjMjkxNWQwMGY1NDY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=f1ab347a257ea5b3a56f6e4ab55f0f13c5aa69d8bcfe8b91249537cd99b8fc4c",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/sante/virus-ebola/lepidemie-debola-a-fait-plus-de-7-000-morts-en-republique-democratique-du-congo-713ef44a-0158-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         "i18n": {
           "en": {
-            "title": "Ebola epidemic in the Democratic Republic of Congo surpasses 7,000 deaths",
-            "context": "The Democratic Republic of Congo has been fighting a virulent outbreak of the Ebola virus disease for several months. The east of the country is the hardest hit by the resurgence of the virus.",
-            "summary": "The total number of deaths linked to the Ebola epidemic in the Democratic Republic of Congo has exceeded the threshold of 7,000 dead, with a major epicenter in North Kivu province. Medical sector specialists are concerned about a decline in health surveillance and restricted access to care. More than half of the registered patients have succumbed to the infection, often outside medical structures. Local security instability hinders the work of health brigades.",
-            "plain": "IN CLEAR: The health tragedy continues in the Democratic Republic of Congo, where Ebola has caused the deaths of over 7,000 people. Insecurity in the east of the country complicates access to treatment centers.",
+            "title": "Ebola epidemic exceeds seven thousand deaths in the Democratic Republic of the Congo",
+            "context": "The Democratic Republic of the Congo has been facing a major resurgence of the Ebola hemorrhagic fever since May. The virus particularly affects the east of the country, where health structures are under pressure.",
+            "summary": "According to data reported by health authorities, the epidemic has now caused the deaths of more than 7,000 people in the Democratic Republic of the Congo. Out of nearly 14,000 confirmed cases recorded since mid-May, the mortality rate stands at over 50%. Specialists express deep concern regarding the lack of access to care and the difficulties of epidemiological monitoring in the North Kivu province. The situation is made particularly complex by insecurity, which hinders the work of medical teams.",
+            "plain": "IN SHORT: The Ebola epidemic in the Democratic Republic of the Congo has reached tragic proportions with over 7,000 recorded deaths. Doctors lack access to certain areas to treat the sick and stop the spread.",
             "stakes": [
-              "Risk of the virus spreading to other provinces or neighboring countries.",
-              "Need to strengthen international medical aid and vaccine deployment.",
-              "Securing healthcare personnel operating in conflict zones."
+              "Response capacity of the Congolese health system",
+              "Access of the population to emergency care",
+              "Risk of virus spread to neighboring regions"
             ],
             "chart": null
           },
           "es": {
-            "title": "La epidemia de ébola en la República Democrática del Congo supera los 7.000 muertos",
-            "context": "La República Democrática del Congo lleva varios meses luchando contra un brote virulento de la enfermedad por el virus del ébola. El este del país es el más afectado por el resurgimiento del virus.",
-            "summary": "El número total de muertes relacionadas con la epidemia de ébola en la República Democrática del Congo ha superado el umbral de los 7.000 muertos, con un foco principal en la provincia de Kivu del Norte. Los especialistas del sector médico están preocupados por la disminución de la vigilancia sanitaria y el acceso restringido a la atención médica. Más de la mitad de los pacientes registrados han sucumbido a la infección, a menudo fuera de las estructuras médicas. La inestabilidad de la seguridad local obstaculiza la labor de las brigadas sanitarias.",
-            "plain": "EN CLARO: La tragedia sanitaria continúa en la República Democrática del Congo, donde el ébola ha causado la muerte de más de 7.000 personas. La inseguridad en el este del país dificulta el acceso a los centros de tratamiento.",
+            "title": "La epidemia de ébola supera las siete mil muertes en la República Democrática del Congo",
+            "context": "La República Democrática del Congo se enfrenta desde el mes de mayo a un importante recrudecimiento de la fiebre hemorrágica del ébola. El virus afecta especialmente al este del país, donde las estructuras sanitarias se encuentran bajo presión.",
+            "summary": "Según los datos proporcionados por las autoridades sanitarias, la epidemia ha causado ya la muerte de más de 7.000 personas en la República Democrática del Congo. De cerca de 14.000 casos confirmados registrados desde mediados de mayo, la tasa de mortalidad supera el 50%. Los especialistas expresan su profunda preocupación por la falta de acceso a la atención médica y las dificultades de seguimiento epidemiológico en la provincia de Kivu Norte. La situación se ve especialmente complicada por la inseguridad, que obstaculiza la labor de los equipos médicos.",
+            "plain": "EN CLARO: La epidemia de ébola en la República Democrática del Congo alcanza proporciones trágicas con más de 7.000 muertes registradas. Los médicos carecen de acceso a ciertas zonas para tratar a los enfermos y detener la propagación.",
             "stakes": [
-              "Riesgo de propagación del virus a otras provincias o países vecinos.",
-              "Necesidad de reforzar la ayuda médica internacional y el despliegue de vacunas.",
-              "Garantizar la seguridad del personal sanitario que opera en zonas de conflicto."
+              "Capacidad de respuesta del sistema sanitario congoleño",
+              "Acceso de la población a la atención de urgencia",
+              "Riesgo de propagación del virus en las regiones vecinas"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "s4774384d12",
+        "id": "s6a5b9725ee",
         "topic": "international",
-        "title": "Le Japon adopte un budget de défense record face aux menaces nord-coréennes",
-        "context": "Le Japon fait évoluer sa doctrine de sécurité face à l'intensification des activités militaires régionales. Les essais de missiles et les discours fermes de ses voisins poussent l'archipel à renforcer sa préparation.",
-        "summary": "Le gouvernement japonais a approuvé un budget de défense d'un montant inédit de 77,3 milliards d'euros pour moderniser ses capacités militaires. En réaction, la Corée du Nord a vivement critiqué ce réarmement et menacé de viser l'ensemble de l'archipel japonais si cette trajectoire se maintenait. Par ailleurs, des incidents internes ont poussé le ministère japonais de la Défense à reconnaître publiquement des défaillances dans l'encadrement des troupes. La région reste sous haute tension stratégique.",
-        "plain": "EN CLAIR : Le Japon a voté un budget de défense record pour renforcer son armée face aux tensions régionales. En réponse, la Corée du Nord a proféré des menaces directes contre le territoire japonais.",
+        "title": "Attaques croisées et victimes civiles entre le Yémen et l'Arabie saoudite",
+        "context": "Les tensions entre le mouvement des Houthis au Yémen et l'Arabie saoudite s'inscrivent dans un contexte d'intensification des affrontements régionaux. La capitale saoudienne, Riyad, est ponctuellement visée par des tirs de missiles.",
+        "summary": "L'interception d'un missile au-dessus de Riyad a provoqué la chute de débris, causant la mort de deux femmes et faisant 24 blessés. Il s'agit des premiers décès recensés dans la capitale saoudienne des suites d'une attaque revendiquée par le mouvement Houthi depuis l'automne. Parallèlement, au Yémen, une frappe de drone attribuée aux Houthis s'est abattue sur une école accueillant des déplacés à Taïz, tuant sept personnes et en blessant 60 autres. Les combattants houthis cherchent à prendre le contrôle de positions stratégiques surplombant la ville.",
+        "plain": "EN CLAIR : Des tirs de missiles et de drones ont fait des victimes civiles en Arabie saoudite et au Yémen. L'interception d'un missile au-dessus de la capitale saoudienne marque une nette escalade des affrontements.",
         "chart": null,
         "stakes": [
-          "Accélération de la course aux armements en Asie de l'Est.",
-          "Évolution historique de la politique de défense japonaise.",
-          "Augmentation des risques d'incidents militaires dans le Pacifique."
+          "Sécurité des populations civiles au Yémen et en Arabie saoudite",
+          "Escalade militaire et fragilisation de la sécurité régionale",
+          "Conséquences humanitaires sur les personnes déplacées"
         ],
         "sources": [
           {
-            "name": "Le JDD",
-            "title": "Réarmement du Japon : la Corée du Nord menace d'attaquer l'archipel",
-            "link": "https://www.lejdd.fr/International/rearmement-du-japon-la-coree-du-nord-menace-dattaquer-larchipel-192189",
-            "publishedAt": "2026-12-25T17:09:41.000Z",
+            "name": "Ouest-France",
+            "title": "L’Arabie saoudite ciblée par de nouvelles attaques houthies, deux morts et plusieurs blessés après l’interception d’un missile à Riyad",
+            "link": "https://www.ouest-france.fr/monde/arabie-saoudite/larabie-saoudite-ciblee-par-de-nouvelles-attaques-houthies-deux-morts-et-plusieurs-blesses-apres-linterception-dun-missile-a-riyad-fd144bb8-014a-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-26T17:27:35.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Houthi drone strike reportedly kills seven at school in Yemeni city of Taiz",
+            "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
+            "publishedAt": "2026-12-26T16:23:08.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "Houthi Attack Kills 2 in Saudi Capital",
+            "link": "https://www.wsj.com/world/middle-east/houthi-attack-kills-2-in-saudi-capital-ef4e2c6a?mod=rss_worldnews",
+            "publishedAt": "2026-12-26T16:49:00.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Missile debris kills two women in Riyadh as Yemen fighting intensifies",
+            "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+            "publishedAt": "2026-12-26T17:54:47.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "The Hindu",
+            "title": "2 women killed in Saudi capital by debris from intercepted missile",
+            "link": "https://www.thehindu.com/news/international/2-women-killed-in-saudi-capital-by-debris-from-intercepted-missile/article71860002.ece",
+            "publishedAt": "2026-12-26T16:26:51.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "RFI",
+            "title": "Arabie saoudite: Riyad cible d'une nouvelle attaque houthie, deux morts et 24 blessés",
+            "link": "https://www.rfi.fr/fr/moyen-orient/20261226-arabie-saoudite-riyad-cible-d-une-nouvelle-attaque-houthie-deux-morts-et-24-bless%C3%A9s",
+            "publishedAt": "2026-12-26T16:33:21.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "En Arabie saoudite, deux morts et 24 blessés à Riyad après l’interception d’un missile houthiste",
+            "link": "https://www.lemonde.fr/international/article/2026/12/26/en-arabie-saoudite-deux-morts-et-24-blesses-a-riyad-apres-l-interception-d-un-missile-houthiste_6825508_3210.html",
+            "publishedAt": "2026-12-26T15:45:28.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyZjc5ZDE3ZGI4MDg3MDBlNGQ5NDIwZGI0MWJiYmM2M2I?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b4a0bf7dc96c31c379c16028ce85eb6f01f047494d2b3d25b8b153460ab33b89",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/monde/arabie-saoudite/larabie-saoudite-ciblee-par-de-nouvelles-attaques-houthies-deux-morts-et-plusieurs-blesses-apres-linterception-dun-missile-a-riyad-fd144bb8-014a-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+        },
+        "i18n": {
+          "en": {
+            "title": "Cross-attacks and civilian casualties between Yemen and Saudi Arabia",
+            "context": "Tensions between the Houthi movement in Yemen and Saudi Arabia are part of a context of intensifying regional clashes. The Saudi capital, Riyadh, is occasionally targeted by missile fire.",
+            "summary": "The interception of a missile over Riyadh caused debris to fall, killing two women and injuring 24 people. These are the first deaths recorded in the Saudi capital as a result of an attack claimed by the Houthi movement since autumn. Meanwhile, in Yemen, a drone strike attributed to the Houthis hit a school housing displaced persons in Taiz, killing seven people and injuring 60 others. Houthi fighters are seeking to take control of strategic positions overlooking the city.",
+            "plain": "IN SHORT: Missile and drone strikes have caused civilian casualties in Saudi Arabia and Yemen. The interception of a missile over the Saudi capital marks a sharp escalation in clashes.",
+            "stakes": [
+              "Security of civilian populations in Yemen and Saudi Arabia",
+              "Military escalation and weakening of regional security",
+              "Humanitarian consequences for displaced persons"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Ataques cruzados y víctimas civiles entre Yemen y Arabia Saudí",
+            "context": "Las tensiones entre el movimiento de los hutíes en Yemen y Arabia Saudí se enmarcan en un contexto de intensificación de los enfrentamientos regionales. La capital saudí, Riad, es blanco ocasional de disparos de misiles.",
+            "summary": "La interceptación de un misil sobre Riad provocó la caída de escombros, causando la muerte de dos mujeres y dejando 24 heridos. Se trata de las primeras muertes registradas en la capital saudí a consecuencia de un ataque reivindicado por el movimiento hutí desde el otoño. Paralelamente, en Yemen, un ataque con dron atribuido a los hutíes impactó contra una escuela que acogía a desplazados en Taiz, matando a siete personas e hiriendo a otras 60. Los combatientes hutíes buscan tomar el control de posiciones estratégicas que dominan la ciudad.",
+            "plain": "EN CLARO: Los ataques con misiles y drones han causado víctimas civiles en Arabia Saudí y Yemen. La interceptación de un misil sobre la capital saudí marca una clara escalada de los enfrentamientos.",
+            "stakes": [
+              "Seguridad de las poblaciones civiles en Yemen y Arabia Saudí",
+              "Escalada militar y debilitamiento de la seguridad regional",
+              "Consecuencias humanitarias para las personas desplazadas"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s2439e9495e",
+        "topic": "societe",
+        "title": "Mouvements de foule meurtriers lors de distributions caritatives au Nigeria",
+        "context": "Le Nigeria traverse une période de difficultés économiques où plus de 60 % des habitants vivent sous le seuil de pauvreté. À l'occasion des fêtes de fin d'année, plusieurs distributions de nourriture et de cadeaux sont organisées.",
+        "summary": "Des bousculades mortelles se sont produites à deux jours d'intervalle dans le sud et le nord du Nigeria. La première a fait au moins 19 victimes, tandis qu'une deuxième bousculade survenue dans l'État de Bauchi lors d'une cérémonie chrétienne a coûté la vie à au moins 21 personnes. De très nombreuses familles s'étaient rassemblées dans l'espoir d'obtenir de la nourriture et des paquets de fête. Les autorités locales et la police ont ouvert des enquêtes pour déterminer les circonstances exactes de ces rassemblements massifs.",
+        "plain": "EN CLAIR : Des distributions de vivres et de cadeaux de Noël ont tourné au drame au Nigeria, provoquant des mouvements de foule mortels. Ces tragédies illustrent l'extrême précarité dans laquelle vivent de nombreuses familles.",
+        "chart": null,
+        "stakes": [
+          "Encadrement et sécurité des rassemblements caritatifs",
+          "Impact de la pauvreté sur l'accès aux ressources de base",
+          "Responsabilités organisationnelles lors d'événements de grande ampleur"
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "Au Nigeria, 21 morts dans une bousculade",
+            "link": "https://www.liberation.fr/international/afrique/au-nigeria-21-morts-dans-une-bousculade-20261226_QUFQCZUNJVD5HIAG3ZNSAPFTOM/",
+            "publishedAt": "2026-12-26T17:47:32.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
             "name": "BBC News",
-            "title": "Japan's defence minister admits failures over soldier's death",
-            "link": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-26T05:10:00.000Z",
+            "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+            "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-26T18:18:43.000Z",
             "lang": "en",
             "country": "GB"
+          },
+          {
+            "name": "Sky News",
+            "title": "Almost 40 people killed in crushes in Nigeria",
+            "link": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+            "publishedAt": "2026-12-26T16:32:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The New York Times",
+            "title": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
+            "link": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
+            "publishedAt": "2026-12-26T15:45:54.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Au Nigeria, un nouveau mouvement de foule lors d’une distribution de cadeaux fait au moins 21 morts",
+            "link": "https://www.lemonde.fr/afrique/article/2026/12/26/au-nigeria-un-nouveau-mouvement-de-foule-lors-d-une-distribution-de-cadeaux-fait-au-moins-21-morts_6825513_3212.html",
+            "publishedAt": "2026-12-26T16:47:36.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+        },
+        "i18n": {
+          "en": {
+            "title": "Deadly crowd surges during charitable distributions in Nigeria",
+            "context": "Nigeria is going through a period of economic hardship where more than 60% of inhabitants live below the poverty line. On the occasion of the year-end holidays, several food and gift distributions are organized.",
+            "summary": "Deadly stampedes occurred two days apart in southern and northern Nigeria. The first resulted in at least 19 casualties, while a second stampede in Bauchi State during a Christian ceremony claimed the lives of at least 21 people. A very large number of families had gathered in the hope of obtaining food and holiday packages. Local authorities and the police have opened investigations to determine the exact circumstances of these mass gatherings.",
+            "plain": "IN SHORT: Food and Christmas gift distributions turned tragic in Nigeria, causing deadly crowd surges. These tragedies illustrate the extreme precarity in which many families live.",
+            "stakes": [
+              "Supervision and safety of charitable gatherings",
+              "Impact of poverty on access to basic resources",
+              "Organizational responsibilities during large-scale events"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Avalanchas humanas mortales durante distribuciones caritativas en Nigeria",
+            "context": "Nigeria atraviesa un periodo de dificultades económicas en el que más del 60 % de los habitantes vive por debajo del umbral de pobreza. Con motivo de las fiestas de fin de año, se organizan varias distribuciones de alimentos y regalos.",
+            "summary": "Se produjeron avalanchas mortales con dos días de diferencia en el sur y el norte de Nigeria. La primera dejó al menos 19 víctimas, mientras que una segunda avalancha ocurrida en el estado de Bauchi durante una ceremonia cristiana costó la vida a al menos 21 personas. Numerosas familias se habían congregado con la esperanza de obtener alimentos y lotes navideños. Las autoridades locales y la policía han abierto investigaciones para determinar las circunstancias exactas de estas concentraciones masivas.",
+            "plain": "EN CLARO: Las distribuciones de víveres y regalos de Navidad terminaron en tragedia en Nigeria, provocando avalanchas humanas mortales. Estas tragedias ilustran la extrema precariedad en la que viven numerosas familias.",
+            "stakes": [
+              "Supervisión y seguridad de las concentraciones caritativas",
+              "Impacto de la pobreza en el acceso a los recursos básicos",
+              "Responsabilidades organizativas en eventos de gran magnitud"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s3df969c5f3",
+        "topic": "international",
+        "title": "Tensions militaires croissantes entre les États-Unis et Cuba",
+        "context": "Les relations diplomatiques entre Washington et La Havane connaissent un net durcissement, alimenté par des sanctions économiques renforcées et des déclarations politiques fermes du gouvernement américain.",
+        "summary": "La présence d'un navire de guerre américain doté d'hélicoptères à environ 12 kilomètres des côtes cubaines a alimenté les craintes d'une intervention militaire. Face à cette situation, les autorités cubaines ont mis en place des exercices d'alerte aérienne et mobilisé des effectifs militaires. Aux États-Unis, des parlementaires mettent en garde la présidence contre les risques d'une opération armée sur l'île. De son côté, le commandement militaire américain évoque des manœuvres navales sans donner de détails précis.",
+        "plain": "EN CLAIR : La présence d'un bâtiment militaire américain au large de Cuba ravive la crainte d'un conflit armé. Le gouvernement cubain multiplie les exercices d'alerte tandis qu'aux États-Unis, des voix politiques appellent à la retenue.",
+        "chart": null,
+        "stakes": [
+          "Risque d'escalade militaire dans les Caraïbes",
+          "Conséquences diplomatiques régionales",
+          "Débats au sein du Parlement américain sur la politique étrangère"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "Un navire de guerre américain à 12 km de Cuba : le silence gênant de la France",
+            "link": "https://www.humanite.fr/monde/blocus-de-cuba/un-navire-de-guerre-americain-a-12-km-de-cuba-le-silence-genant-de-la-france",
+            "publishedAt": "2026-12-26T17:05:30.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Why are tensions high between the US and Cuba right now?",
+            "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-26T17:10:46.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Fox News",
+            "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+            "link": "https://www.foxnews.com/world/us-navy-warship-spotted-cuba-christmas-eve-invasion-fears-mount",
+            "publishedAt": "2026-12-26T13:32:25.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+            "link": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss",
+            "publishedAt": "2026-12-26T16:39:26.000Z",
+            "lang": "en",
+            "country": "QA"
+          },
+          {
+            "name": "The Japan Times",
+            "title": "U.S. warship spotted off Cuba as fears of military strike mount",
+            "link": "https://www.japantimes.co.jp/news/2026/12/26/world/us-warship-cuba-military-strike/",
+            "publishedAt": "2026-12-26T01:43:00.000Z",
+            "lang": "en",
+            "country": "JP"
+          },
+          {
+            "name": "ANSA",
+            "title": "Lo spettro del blitz su Cuba, nave Usa avvistata al largo dell'isola",
+            "link": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/26/diaz-canel-se-qualcuno-fa-un-passo-falso-con-cuba-trovera-linferno_86946c23-2558-4265-93bf-5d09b39f887d.html",
+            "publishedAt": "2026-12-26T18:46:35.000Z",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/imago0238598585h.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/monde/blocus-de-cuba/un-navire-de-guerre-americain-a-12-km-de-cuba-le-silence-genant-de-la-france"
+        },
+        "i18n": {
+          "en": {
+            "title": "Growing military tensions between the United States and Cuba",
+            "context": "Diplomatic relations between Washington and Havana are experiencing a sharp hardening, fueled by reinforced economic sanctions and firm political statements from the US government.",
+            "summary": "The presence of a US warship equipped with helicopters about 12 kilometers off the Cuban coast has fueled fears of a military intervention. Faced with this situation, Cuban authorities have set up air alert exercises and mobilized military personnel. In the United States, lawmakers are warning the presidency against the risks of an armed operation on the island. Meanwhile, the US military command mentions naval maneuvers without giving precise details.",
+            "plain": "IN SHORT: The presence of a US military vessel off the coast of Cuba revives the fear of an armed conflict. The Cuban government is multiplying alert exercises while in Germany, political voices are calling for restraint.",
+            "stakes": [
+              "Risk of military escalation in the Caribbean",
+              "Regional diplomatic consequences",
+              "Debates within the US Parliament on foreign policy"
+            ],
+            "chart": null
+          },
+          "es": {
+            "title": "Crecientes tensiones militares entre Estados Unidos y Cuba",
+            "context": "Las relaciones diplomáticas entre Washington y La Habana experimentan un claro endurecimiento, alimentado por sanciones económicas reforzadas y firmes declaraciones políticas del gobierno estadounidense.",
+            "summary": "La presencia de un buque de guerra estadounidense equipado con helicópteros a unos 12 kilómetros de la costa cubana ha avivado los temores de una intervención militar. Ante esta situación, las autoridades cubanas han puesto en marcha ejercicios de alerta aérea y han movilizado a efectivos militares. En Estados Unidos, parlamentarios advierten a la presidencia contra los riesgos de una operación armada en la isla. Por su parte, el mando militar estadounidense menciona maniobras navales sin dar detalles precisos.",
+            "plain": "EN CLARO: La presencia de un buque militar estadounidense frente a las costas de Cuba reaviva el temor a un conflicto armado. El gobierno cubano multiplica los ejercicios de alerta mientras que en Estados Unidos voces políticas llaman a la moderación.",
+            "stakes": [
+              "Riesgo de escalada militar en el Caribe",
+              "Consecuencias diplomáticas regionales",
+              "Debates en el seno del Parlamento estadounidense sobre la política exterior"
+            ],
+            "chart": null
+          }
+        }
+      },
+      {
+        "id": "s0b3931368b",
+        "topic": "environnement",
+        "title": "Dégâts et glissements de terrain provoqués par El Niño en Amérique du Sud",
+        "context": "Le phénomène météorologique naturel El Niño réchauffe périodiquement les eaux du Pacifique. Cette année, son intensité s'avère particulièrement élevée durant la période des fêtes.",
+        "summary": "Une vague d'intempéries extrêmes frappe plusieurs pays d'Amérique du Sud, notamment le Pérou, l'Équateur et le Paraguay. De fortes pluies diluviennes ont entraîné des glissements de terrain et des inondations majeures, causant la mort de dizaines de personnes, dont au moins 17 en Équateur. Dans ce dernier pays, les dégâts sur les infrastructures ont contraint les autorités à suspendre les opérations de la plus grande raffinerie nationale. Les autorités locales soulignent la sévérité du dérèglement climatique amplifié par ce cycle d'El Niño.",
+        "plain": "EN CLAIR : De violentes pluies et des glissements de terrain dévastent plusieurs pays sud-américains en raison d'un phénomène El Niño particulièrement puissant. Ces intempéries font de nombreuses victimes et paralysent des infrastructures clés.",
+        "chart": null,
+        "stakes": [
+          "Gestion des urgences humanitaires face aux catastrophes naturelles",
+          "Vulnérabilité des infrastructures industrielles face au climat",
+          "Coût économique et social des dérèglements environnementaux"
+        ],
+        "sources": [
+          {
+            "name": "Ouest-France",
+            "title": "Les intempéries liées au phénomène météorologique El Niño submergent l’Amérique du Sud",
+            "link": "https://www.ouest-france.fr/environnement/climat/les-intemperies-liees-au-phenomene-meteorologique-el-nino-submergent-lamerique-du-sud-6642fd5a-013c-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-26T17:52:54.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Sky News",
+            "title": "Landslides in South America kill dozens",
+            "link": "https://news.sky.com/story/dozens-killed-as-peru-and-ecuador-hit-by-landslides-13627444",
+            "publishedAt": "2026-12-26T07:45:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "France 24",
+            "title": "Équateur : au moins 17 morts dans des glissements de terrain",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-%C3%A9quateur-au-moins-17-morts-dans-des-glissements-de-terrain",
+            "publishedAt": "2026-12-26T14:46:32.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "RFI",
+            "title": "Le phénomène climatique El Niño accable de nombreux pays d'Amérique latine",
+            "link": "https://www.rfi.fr/fr/environnement/20261226-le-ph%C3%A9nom%C3%A8ne-climatique-el-ni%C3%B1o-accable-de-nombreux-pays-d-am%C3%A9rique-latine",
+            "publishedAt": "2026-12-26T16:42:09.000Z",
+            "lang": "fr",
+            "country": "FR"
           },
           {
             "name": "Euronews",
-            "title": "Le Japon adopte un budget de défense record de 77,3 milliards d'euros",
-            "link": "https://fr.euronews.com/2026/12/26/le-japon-adopte-un-budget-de-defense-record-de-773-milliards-deuros",
-            "publishedAt": "2026-12-26T08:38:46.000Z",
+            "title": "Équateur : au moins 17 morts dans des inondations et des glissements de terrain",
+            "link": "https://fr.euronews.com/2026/12/26/equateur-au-moins-17-morts-dans-des-inondations-et-des-glissements-de-terrain",
+            "publishedAt": "2026-12-26T18:06:06.000Z",
             "lang": "fr",
             "country": "FR"
           }
         ],
         "image": {
-          "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/25/17/sipa_ap22363488_000004.jpg?VersionId=joact9dBMM7NyRkcKb8v0a9wDY9XkQXG",
-          "credit": "Le JDD",
-          "link": "https://www.lejdd.fr/International/rearmement-du-japon-la-coree-du-nord-menace-dattaquer-larchipel-192189"
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMWNjYjlkNmViYzljNDc4ZmZlMmIzODkzYzJmYjhmYWQ?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=b88987cb3c1460aa91da2e3e6df274b19578b18c1466c86cff28a48dc869d173",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/environnement/climat/les-intemperies-liees-au-phenomene-meteorologique-el-nino-submergent-lamerique-du-sud-6642fd5a-013c-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
         },
         "i18n": {
           "en": {
-            "title": "Japan adopts a record defense budget in response to North Korean threats",
-            "context": "Japan is evolving its security doctrine in response to the intensification of regional military activities. Missile tests and firm rhetoric from its neighbors are pushing the archipelago to strengthen its readiness.",
-            "summary": "The Japanese government has approved an unprecedented defense budget of 77.3 billion euros to modernize its military capabilities. In response, North Korea sharply criticized this rearmament and threatened to target the entire Japanese archipelago if this trajectory continued. Furthermore, internal incidents prompted the Japanese Ministry of Defense to publicly acknowledge shortcomings in troop management. The region remains under high strategic tension.",
-            "plain": "IN CLEAR: Japan has passed a record defense budget to strengthen its military against regional tensions. In response, North Korea has issued direct threats against Japanese territory.",
+            "title": "Damage and landslides caused by El Niño in South America",
+            "context": "The natural weather phenomenon El Niño periodically warms the waters of the Pacific. This year, its intensity is proving particularly high during the holiday period.",
+            "summary": "A wave of extreme weather is hitting several South American countries, notably Peru, Ecuador, and Paraguay. Heavy torrential rains have led to major landslides and flooding, causing the deaths of dozens of people, including at least 17 in Ecuador. In the latter country, infrastructure damage forced authorities to suspend operations at the country's largest national refinery. Local authorities emphasize the severity of climate disruption amplified by this El Niño cycle.",
+            "plain": "IN SHORT: Violent rains and devastating landslides are hitting several South American countries due to a particularly powerful El Niño phenomenon. This severe weather is causing numerous casualties and paralyzing key infrastructure.",
             "stakes": [
-              "Acceleration of the arms race in East Asia.",
-              "Historical evolution of Japanese defense policy.",
-              "Increase in the risks of military incidents in the Pacific."
+              "Humanitarian emergency management in the face of natural disasters",
+              "Vulnerability of industrial infrastructure to the climate",
+              "Economic and social cost of environmental disruptions"
             ],
             "chart": null
           },
           "es": {
-            "title": "Japón aprueba un presupuesto de defensa récord ante las amenazas norcoreanas",
-            "context": "Japón está evolucionando su doctrina de seguridad ante la intensificación de las actividades militares regionales. Las pruebas de misiles y los discursos firmes de sus vecinos empujan al archipiélago a reforzar su preparación.",
-            "summary": "El gobierno japonés ha aprobado un presupuesto de defensa sin precedentes de 77.300 millones de euros para modernizar sus capacidades militares. En respuesta, Corea del Norte criticó duramente este rearme y amenazó con atacar a todo el archipiélago japonés si se mantenía esta trayectoria. Además, incidentes internos llevaron al Ministerio de Defensa japonés a reconocer públicamente fallas en la gestión de las tropas. La región sigue bajo alta tensión estratégica.",
-            "plain": "EN CLARO: Japón ha votado un presupuesto de defensa récord para fortalecer su ejército frente a las tensiones regionales. En respuesta, Corea del Norte ha lanzado amenazas directas contra el territorio japonés.",
+            "title": "Daños y deslizamientos de tierra provocados por El Niño en Sudamérica",
+            "context": "El fenómeno meteorológico natural El Niño calienta periódicamente las aguas del Pacífico. Este año, su intensidad resulta especialmente elevada durante el periodo festivo.",
+            "summary": "Una ola de condiciones meteorológicas extremas azota a varios países de Sudamérica, especialmente a Perú, Ecuador y Paraguay. Las fuertes lluvias torrenciales han provocado deslizamientos de tierra e inundaciones importantes, causando la muerte de decenas de personas, entre ellas al menos 17 en Ecuador. En este último país, los daños en las infraestructuras obligaron a las autoridades a suspender las operaciones de la mayor refinería nacional. Las autoridades locales destacan la gravedad de la alteración climática amplificada por este ciclo de El Niño.",
+            "plain": "EN CLARO: Lluvias violentas y deslizamientos de tierra devastadores azotan a varios países sudamericanos debido a un fenómeno de El Niño especialmente potente. Estas inclemencias meteorológicas causan numerosas víctimas y paralizan infraestructuras clave.",
             "stakes": [
-              "Aceleración de la carrera armamentística en el este de Asia.",
-              "Evolución histórica de la política de defensa japonesa.",
-              "Aumento de los riesgos de incidentes militares en el Pacífico."
+              "Gestión de emergencias humanitarias ante catástrofes naturales",
+              "Vulnerabilidad de las infraestructuras industriales frente al clima",
+              "Coste económico y social de las alteraciones medioambientales"
             ],
             "chart": null
           }
         }
       },
       {
-        "id": "sd86a1618f2",
-        "topic": "societe",
-        "title": "Le pape François dénonce la souffrance des enfants dans les zones de conflit",
-        "context": "Lors du message traditionnel Urbi et Orbi prononcé depuis la place Saint-Pierre à Rome, le chef de l'Église catholique livre sa vision des grandes crises humanitaires et mondiales du moment.",
-        "summary": "Dans sa bénédiction solennelle de Noël, le pape s'est adressé aux croyants et aux dirigeants mondiaux en appelant à un sursaut des consciences. Le souverain pontife a porté une attention particulière au sort des enfants touchés par la guerre en Ukraine, à Gaza et au Soudan. Il a également évoqué la solitude et la détresse des personnes sans-abri ou marginalisées. Le message pontifical a insisté sur la nécessité de restaurer la paix et la compassion à l'échelle internationale.",
-        "plain": "EN CLAIR : À l'occasion de Noël, le pape a lancé un appel mondial pour dénoncer la détresse des enfants victimes de la guerre en Ukraine, au Moyen-Orient et au Soudan, exigeant un réveil des consciences.",
+        "id": "s77229d06cd",
+        "topic": "politique",
+        "title": "Élection présidentielle en Serbie dans un climat politique tendu",
+        "context": "Deux mois après la victoire de la Liste étudiante aux élections législatives, la Serbie organise un scrutin présidentiel. Le contexte national reste secoué par l'explosion d'une usine survenue le 12 décembre dernier.",
+        "summary": "Les électeurs serbes sont appelés aux urnes pour élire leur nouveau président sans la participation directe du parti de l'ex-président Aleksandar Vučić, qui n'a pas présenté de candidat. Le mouvement étudiant aborde l'élection en position de favori avec la candidature du professeur Radomir Saicic. Les débats se déroulent dans un climat de vive inquiétude liée aux récentes explosions industrielles dont les causes exactes restent à éclaircir. Ce scrutin représente une épreuve de confirmation importante pour les nouvelles forces politiques du pays.",
+        "plain": "EN CLAIR : Les citoyens serbes votent pour choisir leur président dans une élection marquée par la poussée du mouvement étudiant. Le scrutin se tient dans un climat d'incertitude après de récentes explosions industrielles meurtrières.",
         "chart": null,
         "stakes": [
-          "Sensibilisation des gouvernements à la protection des populations civiles en guerre.",
-          "Mobilisation de l'aide humanitaire vers les zones d'urgence."
+          "Reconfiguration de l'échiquier politique serbe",
+          "Légitimité et ancrage du mouvement étudiant aux responsabilités",
+          "Gestion des crises industrielles et de la confiance publique"
         ],
         "sources": [
           {
-            "name": "Valeurs actuelles",
-            "title": "Le pape Léon XIV rappelle que la fête de Noël est d’abord celle des plus fragiles",
-            "link": "https://www.valeursactuelles.com/societe/le-pape-leon-xiv-rappelle-que-la-fete-de-noel-est-dabord-celle-des-plus-fragiles",
-            "publishedAt": "2026-12-25T19:00:00.000Z",
+            "name": "Le Monde (International)",
+            "title": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+            "link": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
+            "publishedAt": "2026-12-26T19:31:12.000Z",
             "lang": "fr",
             "country": "FR"
           },
           {
-            "name": "BBC News",
-            "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-            "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-25T16:09:00.000Z",
-            "lang": "en",
-            "country": "GB"
+            "name": "France 24",
+            "title": "Serbie : une présidentielle sous le choc des explosions meurtrières",
+            "link": "https://www.france24.com/fr/vid%C3%A9o/20261226-serbie-une-pr%C3%A9sidentielle-sous-le-choc-des-explosions-meurtri%C3%A8res",
+            "publishedAt": "2026-12-26T15:42:40.000Z",
+            "lang": "fr",
+            "country": "FR"
           },
           {
-            "name": "NPR",
-            "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
-            "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
-            "publishedAt": "2026-12-25T12:21:37.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "The Washington Post",
-            "title": "Pope Leo shares plea to remember suffering children in Christmas speech",
-            "link": "https://www.washingtonpost.com/world/2026/12/25/pope-leo-xiv-asks-believers-remember-children-suffering-wars/",
-            "publishedAt": "2026-12-25T16:19:51.000Z",
-            "lang": "en",
-            "country": "US"
+            "name": "Euronews",
+            "title": "Serbie : une présidentielle dans un climat de bouleversement politique",
+            "link": "https://fr.euronews.com/2026/12/26/serbie-une-presidentielle-dans-un-climat-de-bouleversement-politique",
+            "publishedAt": "2026-12-26T17:55:54.000Z",
+            "lang": "fr",
+            "country": "FR"
           }
         ],
         "image": {
-          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d563/live/787cf3c0-005d-11f2-b462-6bbda1ac84cb.jpg",
-          "credit": "BBC News",
-          "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+          "url": "https://img.lemde.fr/2026/12/25/544/0/6525/3262/644/322/60/0/b0ec26b_ftp-1-oepbdhfmfvke-00be1913fbeb4489a86af24f7a7f8480-0-d7cbfe9903304249b06f06a11ae035af.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html"
         },
         "i18n": {
           "en": {
-            "title": "Pope Francis denounces the suffering of children in conflict zones",
-            "context": "During the traditional Urbi et Orbi message delivered from St. Peter's Square in Rome, the head of the Catholic Church shares his vision of the major current humanitarian and global crises.",
-            "summary": "In his solemn Christmas blessing, the Pope addressed believers and world leaders, calling for an awakening of consciences. The pontiff paid particular attention to the plight of children affected by war in Ukraine, Gaza, and Sudan. He also evoked the loneliness and distress of homeless or marginalized people. The pontifical message insisted on the need to restore peace and compassion on an international scale.",
-            "plain": "IN CLEAR: On the occasion of Christmas, the Pope launched a global appeal to denounce the distress of children who are victims of war in Ukraine, the Middle East, and Sudan, demanding an awakening of consciences.",
+            "title": "Presidential election in Serbia amid a tense political climate",
+            "context": "Two months after the victory of the Student List in the legislative elections, Serbia is holding a presidential vote. The national context remains shaken by the explosion at a factory that occurred on December 12th.",
+            "summary": "Serbian voters are called to the polls to elect their new president without the direct participation of former president Aleksandar Vučić's party, which did not field a candidate. The student movement approaches the election as the favorite with the candidacy of Professor Radomir Saicic. The debates take place in an atmosphere of deep concern linked to recent industrial explosions whose exact causes remain to be clarified. This ballot represents an important test of confirmation for the country's new political forces.",
+            "plain": "IN SHORT: Serbian citizens are voting to choose their president in an election marked by the surge of the student movement. The vote takes place in a climate of uncertainty following recent deadly industrial explosions.",
             "stakes": [
-              "Raising governments' awareness of the protection of civilian populations in wartime.",
-              "Mobilization of humanitarian aid to emergency zones."
+              "Reshaping of the Serbian political landscape",
+              "Legitimacy and grounding of the student movement in responsibilities",
+              "Management of industrial crises and public trust"
             ],
             "chart": null
           },
           "es": {
-            "title": "El Papa Francisco denuncia el sufrimiento de los niños en las zonas de conflicto",
-            "context": "Durante el mensaje tradicional Urbi et Orbi pronunciado desde la plaza de San Pedro en Roma, el jefe de la Iglesia católica expone su visión de las grandes crisis humanitarias y mundiales del momento.",
-            "summary": "En su solemne bendición de Navidad, el Papa se dirigió a los creyentes y a los líderes mundiales haciendo un llamado a un despertar de las conciencias. El Sumo Pontífice prestó especial atención a la suerte de los niños afectados por la guerra en Ucrania, Gaza y Sudán. También evocó la soledad y la angustia de las personas sin hogar o marginadas. El mensaje papal insistió en la necesidad de restaurar la paz y la compasión a escala internacional.",
-            "plain": "EN CLARO: Con motivo de la Navidad, el Papa lanzó un llamamiento mundial para denunciar la angustia de los niños víctimas de la guerra en Ucrania, Oriente Medio y Sudán, exigiendo un despertar de las conciencias.",
+            "title": "Elección presidencial en Serbia en un clima político tenso",
+            "context": "Dos meses después de la victoria de la Lista Estudiantil en las elecciones legislativas, Serbia celebra unos comicios presidenciales. El contexto nacional sigue sacudido por la explosión de una fábrica ocurrida el pasado 12 de diciembre.",
+            "summary": "Los electores serbios están llamados a las urnas para elegir a su nuevo presidente sin la participación directa del partido del expresidente Aleksandar Vučić, que no presentó candidato. El movimiento estudiantil afronta las elecciones en posición de favorito con la candidatura del profesor Radomir Saicic. Los debates se desarrollan en un clima de profunda inquietud vinculada a las recientes explosiones industriales cuyas causas exactas aún deben esclarecerse. Esta votación representa una importante prueba de confirmación para las nuevas fuerzas políticas del país.",
+            "plain": "EN CLARO: Los ciudadanos serbios votan para elegir a su presidente en unas elecciones marcadas por el auge del movimiento estudiantil. Los comicios se celebran en un clima de incertidumbre tras las recientes y mortíferas explosiones industriales.",
             "stakes": [
-              "Sensibilización de los gobiernos sobre la protección de las poblaciones civiles en tiempos de guerra.",
-              "Movilización de la ayuda humanitaria hacia las zonas de emergencia."
+              "Reconfiguración del tablero político serbio",
+              "Legitimidad y arraigo del movimiento estudiantil en las responsabilidades",
+              "Gestión de las crisis industriales y de la confianza pública"
             ],
             "chart": null
           }
@@ -1137,154 +1104,166 @@
       }
     ]
   },
-  "storiesAt": "2026-12-26T16:05:10.205Z",
-  "inputHash": null,
-  "synthStatus": "partielle",
+  "storiesAt": "2026-12-26T19:40:32.931Z",
+  "inputHash": "5f22a7afb1b08194a58298dad5c5628e08cfe0f2",
+  "synthStatus": "ok",
   "news": {
     "france": [
       {
-        "id": "a2f605e4bec",
-        "title": "VIDÉO. Cadeau improbable, but gag… la magie de Noël se prolonge pendant le Boxing day entre Aston Villa et Leeds",
-        "link": "https://www.ouest-france.fr/sport/football/angleterre/video-cadeau-improbable-but-gag-la-magie-de-noel-se-prolonge-pendant-le-boxing-day-entre-aston-villa-et-leeds-2d2474a2-0143-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-        "summary": "Le match d’ouverture du « Boxing day » en Angleterre, remporté par Aston Villa à Leeds (2-0), ce samedi 26 décembre, a offert un but gag aux spectateurs : une passe en retrait non maîtrisée du milieu bulgare Ilia Gruev qui a complètement trompé son gardien. Fort de succès, les Vilains, invaincus dep",
-        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyNTE5MDNlYWM0M2YxYmIyYWY5YWJmMjRlZmEzNzljYWE?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=e8c3321f2db45bbdb73864d4ed0b971d3cd21bd5ea83e2ff35db3a3835aadb61",
-        "publishedAt": "2026-12-26T15:45:45.000Z",
+        "id": "a3e3fd03b22",
+        "title": "Pas de retour à la normale sur le RER B au sud de Paris en début de semaine prochaine",
+        "link": "https://www.liberation.fr/economie/transports/pas-de-retour-a-la-normale-sur-le-rer-b-au-sud-de-paris-en-debut-de-semaine-prochaine-20261226_IRZME3IFRJHMNGAVEITFMKKF3M/",
+        "summary": "La reprise du trafic sur la portion de la ligne entre Antony et Le Guichet interviendra à une date encore incertaine. La faute aux dégâts causés par un incendie en gare de Massy Palaiseau, le 19 décembre.",
+        "image": null,
+        "publishedAt": "2026-12-26T19:34:46.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a77229d06cd",
+        "title": "Serbie : une présidentielle sans suspense, mais un premier test pour le mouvement étudiant",
+        "link": "https://www.lemonde.fr/international/article/2026/12/26/serbie-une-presidentielle-sans-suspense-mais-un-premier-test-pour-le-mouvement-etudiant_6825523_3210.html",
+        "summary": "Deux mois après sa victoire historique aux législatives, le mouvement étudiant aborde le scrutin du dimanche 27 décembre en grand favori avec la candidature professeur Radomir Saicic. L’enjeu principal de cette élection à la fonction essentiellement représentative réside dans la participation.",
+        "image": "https://img.lemde.fr/2026/12/25/544/0/6525/3262/644/322/60/0/b0ec26b_ftp-1-oepbdhfmfvke-00be1913fbeb4489a86af24f7a7f8480-0-d7cbfe9903304249b06f06a11ae035af.jpg",
+        "publishedAt": "2026-12-26T19:31:12.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "ae2d387c335",
+        "title": "Le cabinet d’avocat de Nicolas Sarkozy et de Pavel Durov victime d’une cyberattaque",
+        "link": "https://www.liberation.fr/economie/economie-numerique/le-cabinet-davocat-de-nicolas-sarkozy-et-de-pavel-durov-victime-dune-cyberattaque-20261226_N5RKD7M2NNGIZOJUB6T3GTXS4Y/",
+        "summary": "Spécialisé dans les fusions acquisitions, le cabinet parisien Darrois Villey Maillot Brochier a été attaqué par des cybercriminels. Ces derniers affirment avoir notamment récupéré des données confidentielles.",
+        "image": null,
+        "publishedAt": "2026-12-26T19:28:57.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a3c49a44ed7",
+        "title": "Une mère et son fils de 6 ans percutés par deux trains le jour de Noël dans l’Eure",
+        "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/une-mere-et-son-fils-de-6-ans-percutes-par-deux-trains-le-jour-de-noel-dans-l-eure_8345456.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Un enfant de 6 ans a été fauché par un train vendredi 25 décembre. Sa mère a été percutée à son tour alors qu'elle tentait de lui porter secours. Le déroulé de l'accident survenu à Bernay, dans l'Eure, commence à se dessiner.",
+        "image": "https://www.franceinfo.fr/pictures/vLvvlAmwKzeeYsSpIuzJBBOidsI/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/26/6b3013a5df5b3485318324.jpg",
+        "publishedAt": "2026-12-26T19:26:08.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a9cd27159c9",
+        "title": "Meurthe-et-Moselle : Joy Valentin, une adolescente de 15 ans portée disparue toujours introuvable, les recherches se poursuivront dimanche",
+        "link": "https://www.lemonde.fr/societe/article/2026/12/26/meurthe-et-moselle-joy-valentin-une-adolescente-de-15-ans-portee-disparue-toujours-introuvable-les-recherches-poursuivront-dimanche_6825486_3225.html",
+        "summary": "La famille de la jeune fille a signalé sa disparition jeudi matin. Sa trottinette, sa cigarette électronique et son téléphone ont été retrouvés.",
+        "image": "https://img.lemde.fr/2026/09/07/250/0/3000/1500/644/322/60/0/c4fec20_upload-1-cc8hw3cy3wzj-frame-1281.jpg",
+        "publishedAt": "2026-12-26T19:25:17.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a0f897550e1",
+        "title": "Mon linge blanc virait au gris : 2 cuillères de ce produit ont tout changé en un seul lavage",
+        "link": "https://www.lefigaro.fr/bons-plans/maison/mon-linge-blanc-virait-au-gris-2-cuilleres-de-ce-produit-ont-tout-change-en-un-seul-lavage-20261226",
+        "summary": "Je sortais mon linge blanc de la machine et je le trouvais un peu terne, comme passé, surtout côté draps et t-shirts. Peu à peu, il virait au gris, malgré un lavage correct. Un simple produit, dosé à la cuillère, a fini par y remédier.",
+        "image": "https://i.f1g.fr/media/cms/1280x800_crop/2026/12/21/f8099f39e94e5e460c07c7e5615e993fb43cea3f3fc72f24a1dfa0d5c5735075.jpg",
+        "publishedAt": "2026-12-26T19:24:00.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "ad0347a9573",
+        "title": "Disparition inquiétante de Joy, une adolescente en Meurthe-et-Moselle : trottinette retrouvée dans un canal, recherches… Ce que l’on sait",
+        "link": "https://www.ouest-france.fr/faits-divers/disparition/disparition-inquietante-de-joy-une-adolescente-en-meurthe-et-moselle-trottinette-retrouvee-dans-un-canal-recherches-ce-que-lon-sait-296031c2-0115-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "D’importants moyens ont été engagés ce samedi 26 décembre en Meurthe-et-Moselle par la gendarmerie pour tenter de retrouver Joy Valentin, 15 ans. La famille de cette adolescente dit être sans nouvelle depuis jeudi matin. Une enquête pour disparition inquiétante a été ouverte par le parquet de Nancy ",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYzkwODQ5NDUyMjY5ODE0ZjgyMzM5MTllMGIwNmNkYzM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=29a722887461f5c2bbed3573adfc241d6e019e96f738510ced10d2dccbc8dfa9",
+        "publishedAt": "2026-12-26T19:16:59.000Z",
         "source": "Ouest-France",
         "lang": "fr",
         "country": "FR",
         "lean": 0
       },
       {
-        "id": "a923bf6b844",
-        "title": "Une mère et son enfant percutés par deux trains dans l'Eure",
-        "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/une-mere-et-son-enfant-percutes-par-deux-trains-dans-l-eure_8345195.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "Un enfant de six ans et sa mère ont été percutés par deux trains différents en pleine voie. Le drame s'est déroulé vendredi 25 décembre près de la gare de Bernay, dans l'Eure. Les enquêteurs analysent les boîtes noires des deux trains.",
-        "image": "https://www.franceinfo.fr/pictures/r6CUDizB-ayUm3FPhcOXDFmy4cc/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/26/6b2fb9b2a176b773355076.jpg",
-        "publishedAt": "2026-12-26T15:14:43.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "a33fdd33d26",
-        "title": "A Toulouse, l’incendie qui a visé le principal fournisseur de matériel de maintien de l’ordre revendiqué par des militants anti-violences policières",
-        "link": "https://www.liberation.fr/societe/police-justice/a-toulouse-lincendie-qui-a-vise-le-principal-fournisseur-de-materiel-de-maintien-de-lordre-revendique-par-des-militants-anti-violences-policieres-20261226_QCJEOGS6WVBOLNXD35NMZXCJMI/",
-        "summary": "Deux bureaux du groupe Etienne Lacroix ont brûlé mercredi 23 décembre à Muret. Dans un texte publié par le média «Contre attaque», un collectif anonyme revendique un «sabotage» en réponse aux violences des forces de l’ordre.",
-        "image": null,
-        "publishedAt": "2026-12-26T15:13:39.000Z",
-        "source": "Libération",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1.5
-      },
-      {
-        "id": "a2772cbdf3a",
-        "title": "Disparition en Meurthe-et-Moselle : Joy, 15 ans, n’a pas donné signe de vie depuis le réveillon",
-        "link": "https://www.franceinfo.fr/replay-jt/france-2/13-heures/disparition-en-meurthe-et-moselle-joy-15-ans-n-a-pas-donne-signe-de-vie-depuis-le-reveillon_8345189.html#xtor=RSS-3-%5Bfrance%5D",
-        "summary": "L’inquiétude monte à Bauzemont, en Meurthe-et-Moselle. Une adolescente de 15 ans est portée disparue depuis jeudi 24 décembre au matin. D’importants moyens de recherche sont déployés. Une battue citoyenne a débuté samedi 26 décembre.",
-        "image": "https://www.franceinfo.fr/pictures/wOQv1jfOQh2O99neqh4m8WHx8hQ/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/26/6b2fb55a5b1ca036350156.jpg",
-        "publishedAt": "2026-12-26T15:10:13.000Z",
-        "source": "franceinfo",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 0
-      },
-      {
-        "id": "a0718dedc8b",
-        "title": "« Racisme pur et dur » : un pilote espagnol refuse d’embarquer neuf migrants et provoque l’indignation de la gauche",
-        "link": "https://www.valeursactuelles.com/monde/racisme-pur-et-dur-un-pilote-espagnol-refuse-dembarquer-neuf-migrants-et-provoque-lindignation-de-la-gauche",
-        "summary": "Un commandant de bord espagnol de la compagnie Vueling a refusé d’embarquer neuf migrants aux Canaries. Une décision « non autorisée par la compagnie » qui suscite de vives réactions de la part des responsables politiques en Espagne. L’article « Racisme pur et dur » : un pilote espagnol refuse d’emb",
-        "image": null,
-        "publishedAt": "2026-12-26T15:01:00.000Z",
-        "source": "Valeurs actuelles",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 2
-      },
-      {
-        "id": "ad817c754c8",
-        "title": "Cinéma : pourquoi les Italiens nous envient tant Louis Garrel",
-        "link": "https://www.lefigaro.fr/cinema/cinema-pourquoi-les-italiens-nous-envient-tant-louis-garrel-20261226",
-        "summary": "PORTRAIT - À l’affiche du drame romantique de Nanni Moretti, Les Cœurs affamés, en salle le mercredi 30 décembre, l’acteur de 43 ans livre une performance remarquable, en italien, langue d’un pays qu’il apprécie et qui le lui rend bien.",
-        "image": "https://i.f1g.fr/media/cms/2152x1211_crop/2026/12/23/9651ae5be08b1140165a12349d58130077e40c90235c384a8660275d9272075e.jpg",
-        "publishedAt": "2026-12-26T15:00:00.000Z",
+        "id": "af1ff58fad5",
+        "title": "Procès, burn-out, recette épuisée, chute des ventes... La descente aux enfers de Gims, le faiseur de tubes de 2025",
+        "link": "https://www.lefigaro.fr/musique/proces-burn-out-recette-epuisee-chute-des-ventes-la-descente-aux-enfers-de-gims-le-faiseur-de-tubes-de-2025-20261226",
+        "summary": "ENQUÊTE - Le rappeur congolais, artiste le plus écouté en France l’an passé, traverse une période de creux dans sa carrière. Pour des « raisons médicales », il a reporté tous ses concerts de cet automne, dont deux dates à la Plenitude Arena.",
+        "image": "https://i.f1g.fr/media/cms/2842x1599_crop/2026/12/26/6057a29c33e3aaf68ee048097cbb935ae0f6ec90f12d7abf10e7a32bff8051d4.jpg",
+        "publishedAt": "2026-12-26T19:04:32.000Z",
         "source": "Le Figaro",
         "lang": "fr",
         "country": "FR",
         "lean": 1.5
       },
       {
-        "id": "a0d4bc2ad80",
-        "title": "Edouard Philippe, le candidat qui ne veut pas séduire : \"Il ne sait pas porter de masque\"",
-        "link": "https://www.lexpress.fr/politique/edouard-philippe-le-candidat-qui-ne-veut-pas-seduire-il-ne-sait-pas-porter-de-masque-THWCSQ2HPFC7PC7M3UHSGDKGSQ/",
-        "summary": "",
-        "image": "https://www.lexpress.fr/resizer/v2/RFQG3SRVNZHC7HSBEDMSMTA6CU.JPG?auth=7a7eae8816934961026a99b545cd2f5c625c48d6e35b1d8aa802de18db050d69&smart=true&width=5468&height=3646",
-        "publishedAt": "2026-12-26T15:00:00.000Z",
-        "source": "L'Express",
-        "lang": "fr",
-        "country": "FR",
-        "lean": 1
-      },
-      {
-        "id": "a08a6a4df31",
-        "title": "La Finlande soupçonne un avion militaire russe d’avoir violé son espace aérien le soir de Noël",
-        "link": "https://www.humanite.fr/monde/guerre-en-ukraine/la-finlande-soupconne-un-avion-militaire-russe-davoir-viole-son-espace-aerien-le-soir-de-noel",
-        "summary": "Deux jours après avoir abattu un engin qui serait « très probablement » un missile de croisière russe, Helsinki a ouvert une enquête pour violation présumée de son espace aérien. Le président finlandais écarte, à ce stade, l’hypothèse d’une attaque délibérée contre son pays.",
-        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/REA10437038_pr.jpg?w=799",
-        "publishedAt": "2026-12-26T15:00:00.000Z",
-        "source": "L'Humanité",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -2
-      },
-      {
-        "id": "a2395085e2c",
-        "title": "Marine Le Pen s'est secrètement entretenue avec le ministre des Affaires étrangères israélien en septembre dernier",
-        "link": "https://www.lejdd.fr/politique/marine-le-pen-sest-secretement-entretenue-avec-le-ministre-des-affaires-etrangeres-israelien-en-septembre-dernier-192213",
-        "summary": "L'entretien téléphonique entre Marine Le Pen et Gideon Sa'ar, jusque-là tenu discret et révélé ce samedi 26 décembre par le média i24NEWS, illustre la normalisation progressive des relations entre Israël et le Rassemblement national depuis l'attaque du Hamas, le 7 octobre 2023.",
-        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/26/14/sipa_01330848_000061.jpg?VersionId=_3c76Hyn2EeP_50MYUmE1QOjQ0dCm4yu",
-        "publishedAt": "2026-12-26T14:52:10.000Z",
+        "id": "ab0e97b0c27",
+        "title": "Top 50 du JDD : Zinédine Zidane, l’idole française que rien ne semble ébranler",
+        "link": "https://www.lejdd.fr/sport/top-50-du-jdd-zinedine-zidane-lidole-francaise-que-rien-ne-semble-ebranler-192231",
+        "summary": "EXCLUSIF. Vingt ans après ses adieux aux terrains, Zinédine Zidane conserve la deuxième place du classement des personnalités préférées des Français. Désormais sélectionneur des Bleus, l’ancien champion du monde suscite un engouement intact, qui dépasse largement les frontières du football.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/26/16/zidane-2-cteresa-suarez_epa_maxppp_master.jpg?VersionId=SYoYYtgbxaGwP_R.KYeL8Desxhbf5TAj",
+        "publishedAt": "2026-12-26T19:00:05.000Z",
         "source": "Le JDD",
         "lang": "fr",
         "country": "FR",
         "lean": 2
       },
       {
-        "id": "abe10590784",
-        "title": "Incendies, évacuations, dévastations… Un été 2026 sous le signe du feu",
-        "link": "https://www.liberation.fr/plus/numeros-speciaux/incendies-evacuations-devastations-un-ete-2026-sous-le-signe-du-feu-20261226_XIWPD6XIU5CI3FUWEJKC4SDTDQ/",
-        "summary": "Retour en images sur un été marqué par des incendies hors normes. En tout, ce sont plus de 260 000 personnes qui ont été évacuées à l’été 2026. ­Du jamais-vu en France.",
+        "id": "a977a590b04",
+        "title": "Enquête ouverte, battue organisée, téléphone et trottinette retrouvés... Ce que l'on sait de la disparition de Joy, une adolescente de 15 ans, en Meurthe-et-Moselle",
+        "link": "https://www.franceinfo.fr/faits-divers/enquete-ouverte-battue-organisee-trottinette-retrouvee-ce-que-l-on-sait-de-la-disparition-de-joy-une-adolescente-de-15-ans-en-meurthe-et-moselle_8345102.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "L'adolescente a quitté son domicile situé à Bauzemont, près de Nancy, dans la nuit de mercredi à jeudi. Ses parents ont signalé son absence jeudi matin et une enquête pour disparition inquiétante a été ouverte.",
+        "image": "https://www.franceinfo.fr/pictures/DybG25CowuBfjkxp_Lqcbs48OvA/0x0:4591x2582/432x243/filters:format(jpg)/2026/12/26/6b2fa99330928457943991.jpg",
+        "publishedAt": "2026-12-26T18:07:38.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a36db1fa0cd",
+        "title": "Près de Lyon : un maire débourse plus d’un million d’euros pour empêcher l’installation d’une école coranique",
+        "link": "https://www.valeursactuelles.com/regions/auvergne-rhone-alpes/rhone/na/societe/pres-de-lyon-un-maire-debourse-plus-dun-million-deuros-pour-empecher-linstallation-dune-ecole-coranique",
+        "summary": "La municipalité de Genas a exercé son droit de préemption sur une propriété de la commune. Une opération à 1,66 million d’euros que le maire, Daniel Valéro, assume pleinement. L’article Près de Lyon : un maire débourse plus d’un million d’euros pour empêcher l’installation d’une école coranique est ",
         "image": null,
-        "publishedAt": "2026-12-26T14:26:00.000Z",
-        "source": "Libération",
+        "publishedAt": "2026-12-26T18:00:00.000Z",
+        "source": "Valeurs actuelles",
         "lang": "fr",
         "country": "FR",
-        "lean": -1.5
+        "lean": 2
       },
       {
-        "id": "a65f8189ebe",
-        "title": "Après les Playmobil alsaciens, la Bretagne veut aussi être représentée",
-        "link": "https://www.lefigaro.fr/conso/apres-les-playmobil-alsaciens-la-bretagne-veut-aussi-etre-representee-20261226",
-        "summary": "Début décembre, Playmobil a lancé en grande pompe ses premiers Playmobil régionaux. L’Alsace a eu l’honneur d’inaugurer cette série, donnant des idées à d’autres régions.",
-        "image": "https://i.f1g.fr/media/cms/1230x597_crop/2026/12/26/8070d866941005ab8f4ccbd1351f99e7eca0aa1d29afeb9d090b731c75e979d3.png",
-        "publishedAt": "2026-12-26T14:15:55.000Z",
-        "source": "Le Figaro",
+        "id": "a3df969c5f3",
+        "title": "Un navire de guerre américain à 12 km de Cuba : le silence gênant de la France",
+        "link": "https://www.humanite.fr/monde/blocus-de-cuba/un-navire-de-guerre-americain-a-12-km-de-cuba-le-silence-genant-de-la-france",
+        "summary": "Un navire de guerre états-unien a été filmé à 12 kilomètres des côtes cubaines, jeudi 24 décembre. Alors que Donald Trump se donne quelques semaines pour décider d’une éventuelle intervention militaire, les communistes français exhortent Emmanuel Macron à sortir de son silence.",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/imago0238598585h.jpg?w=1200",
+        "publishedAt": "2026-12-26T17:05:30.000Z",
+        "source": "L'Humanité",
         "lang": "fr",
         "country": "FR",
-        "lean": 1.5
+        "lean": -2
       },
       {
-        "id": "a8148b577b8",
-        "title": "Bébés défenestrés à Pantin : le suspect, ex-conjoint de la mère des deux enfants, mis en examen pour meurtre et tentatives de meurtre",
-        "link": "https://www.lemonde.fr/societe/article/2026/12/26/bebes-defenestres-a-pantin-le-suspect-ex-conjoint-de-la-mere-des-deux-enfants-mis-en-examen-pour-meurtre-et-tentatives-de-meurtre_6825503_3224.html",
-        "summary": "Le mis en cause, Aboubacar G., risque la réclusion criminelle à perpétuité. L’une des jumelles, âgées d’à peine 3 mois, est morte, mercredi soir. Le deuxième nourrisson est toujours en soins intensifs.",
-        "image": "https://img.lemde.fr/2026/12/24/631/0/6000/3000/644/322/60/0/36ddb15_ftp-1-z6ya7dgjd3de-afp-e3db3rm.jpg",
-        "publishedAt": "2026-12-26T14:05:56.000Z",
-        "source": "Le Monde",
+        "id": "aeab566c832",
+        "title": "Puces électroniques : Donald Trump fait volte-face et accepte de durcir les restrictions contre la Chine, au risque de relancer la guerre commerciale",
+        "link": "https://www.lexpress.fr/monde/asie/puces-electroniques-donald-trump-fait-volte-face-et-accepte-de-durcir-les-restrictions-contre-la-SS447BNL3BD4VNUWQCOJ2ZOZ4I/",
+        "summary": "",
+        "image": "https://www.lexpress.fr/resizer/v2/IOCA6XZWJFEBVFO23HW35TGN7Q.JPG?auth=72480ae67b9667f4015bc2ea692ada25ae13bfdae936e4aa2871d4f04e66d6f0&smart=true&width=6000&height=4000",
+        "publishedAt": "2026-12-26T16:32:22.000Z",
+        "source": "L'Express",
         "lang": "fr",
         "country": "FR",
-        "lean": -1
+        "lean": 1
       },
       {
         "id": "a921416e39e",
@@ -1297,104 +1276,92 @@
         "lang": "fr",
         "country": "FR",
         "lean": 0.5
-      },
-      {
-        "id": "a6f4fb3781e",
-        "title": "« Tout l’amour que portent nos cœurs », une série Netflix prise en otage des tensions entre l’Inde et le Pakistan",
-        "link": "https://www.lemonde.fr/m-le-mag/article/2026/12/26/tout-l-amour-que-portent-nos-c-urs-une-serie-netflix-prise-en-otage-des-tensions-entre-l-inde-et-le-pakistan_6825502_4500055.html",
-        "summary": "Très attendue par le public, la première série pakistanaise produite par la plateforme américaine a été interdite de diffusion en Inde dès sa sortie, début décembre. Dernière victime collatérale du conflit entre les deux pays.",
-        "image": "https://img.lemde.fr/2026/12/21/47/0/1500/750/644/322/60/0/c15715f_ftp-1-ljavpjnjocxs-456574-3562466.jpg",
-        "publishedAt": "2026-12-26T14:00:10.000Z",
-        "source": "Le Monde",
-        "lang": "fr",
-        "country": "FR",
-        "lean": -1
       }
     ],
     "monde": [
       {
-        "id": "a8316d5cff6",
-        "title": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
-        "link": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
-        "summary": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
-        "image": "https://images.tagesschau.de/image/92292f80-2db9-48b1-91c9-3d8603e44e54/AAABorKtWpk/AAABnSSvrFg/16x9-big/muenchen-flughafen-104.jpg?width=1920",
-        "publishedAt": "2026-12-26T15:45:43.000Z",
+        "id": "aa43c7a70f2",
+        "title": "tagesschau mit Gebärdensprache",
+        "link": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12450.html",
+        "summary": "tagesschau mit Gebärdensprache",
+        "image": "https://images.tagesschau.de/image/687adda4-32cb-4f69-9d78-094925ce195d/AAABorPYlv0/AAABnSSvrFg/16x9-big/sendungsbild-1848234.jpg?width=1920",
+        "publishedAt": "2026-12-26T19:34:35.000Z",
         "source": "Tagesschau",
         "lang": "de",
         "country": "DE",
         "lean": 0
       },
       {
-        "id": "a4d4bb7c82c",
-        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-        "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-        "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
-        "publishedAt": "2026-12-26T15:19:58.000Z",
+        "id": "a48bf71ab20",
+        "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+        "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+        "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
+        "publishedAt": "2026-12-26T19:03:59.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
         "lean": 0
       },
       {
-        "id": "a39c34cfe90",
-        "title": "Water upgrade delays holding up 67,000 new homes in England and Wales, survey finds",
-        "link": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
-        "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes in England and Wales, a survey of homebuilders has found. The Home Builders Federation (HBF) said 90% of its members ",
-        "image": "https://i.guim.co.uk/img/media/1048578551343dfe2f01d20476f2e4169c594b43/0_0_3344_2677/master/3344.jpg?width=140&quality=85&auto=format&fit=max&s=6a26c6f68f8b3ab4974ceab1d4dfed36",
-        "publishedAt": "2026-12-26T15:15:50.000Z",
-        "source": "The Guardian",
-        "lang": "en",
-        "country": "GB",
-        "lean": -1.5
-      },
-      {
-        "id": "a6b872b0a72",
-        "title": "Calamitous 33-yard own goal sinks Leeds as Emery’s Villa extend unbeaten run",
-        "link": "https://www.telegraph.co.uk/football/2026/12/26/aston-villa-vs-leeds-united-live-score-premier-league-watch/",
-        "summary": "Calamitous 33-yard own goal sinks Leeds as Emery’s Villa extend unbeaten run",
-        "image": "https://www.telegraph.co.uk/content/dam/football/2026/12/26/TELEMMGLPICT000516130643_17982903157600_trans_NvBQzQNjv4BqdNAWvJySvyKX-fp6bM8xJcap2rxP9UA2iP51lhvT5Qg.jpeg",
-        "publishedAt": "2026-12-26T14:57:28.000Z",
-        "source": "The Telegraph",
-        "lang": "en",
-        "country": "GB",
-        "lean": 1.5
-      },
-      {
-        "id": "ae7925813cc",
-        "title": "North Korea's Kim opens ski resort in tourism drive",
-        "link": "https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf",
-        "summary": "Under heavy international sanctions, Pyongyang is courting Chinese and Russian tourists for much-needed foreign currency as it strengthens ties with Beijing and Moscow.",
+        "id": "ab16b01569e",
+        "title": "Mada Masr case puts press freedom on trial in Egypt",
+        "link": "https://www.dw.com/en/mada-masr-case-puts-press-freedom-on-trial-in-egypt/a-80285705?maca=en-rss-en-world-4025-rdf",
+        "summary": "A prison sentence for Lina Attalah, a court order to shut down the news portal Mada Masr and terrorism charges against an entire newsroom: Egyptian authorities are stepping up their clampdown on independent media.",
         "image": null,
-        "publishedAt": "2026-12-26T13:47:00.000Z",
+        "publishedAt": "2026-12-26T18:59:00.000Z",
         "source": "Deutsche Welle",
         "lang": "en",
         "country": "DE",
         "lean": 0
       },
       {
+        "id": "ae7f40e01b7",
+        "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
+        "link": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+        "summary": "Robert Garcia accuses Trump administration of ‘clear intent to double down on its illegal White House cover-up’ Prominent Democratic lawmakers are ramping up pressure on the justice department to release additional documents related to sex offender Jeffrey Epstein , with California congressman Rober",
+        "image": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=140&quality=85&auto=format&fit=max&s=590f1025e2d4bef4640bd8f6ac7f79ce",
+        "publishedAt": "2026-12-26T17:24:42.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "a2042fa54dd",
+        "title": "Robinson is undoubted leader of the pack as England take control against South Africa",
+        "link": "https://www.telegraph.co.uk/cricket/2026/12/26/south-africa-vs-england-second-test-live-score-latest-day-1/",
+        "summary": "Robinson is undoubted leader of the pack as England take control against South Africa",
+        "image": "https://www.telegraph.co.uk/content/dam/cricket/2026/12/26/TELEMMGLPICT000516121177_17982992936820_trans_NvBQzQNjv4Bq1AT3Q7Sc9uaffdHBes0nLvEeTFgPXoiyxxl0vFVRUd4.jpeg",
+        "publishedAt": "2026-12-26T16:34:51.000Z",
+        "source": "The Telegraph",
+        "lang": "en",
+        "country": "GB",
+        "lean": 1.5
+      },
+      {
+        "id": "a71e0430e2f",
+        "title": "Almost 40 people killed in crushes in Nigeria",
+        "link": "https://news.sky.com/story/almost-40-people-killed-in-crushes-in-nigeria-13627546",
+        "summary": "Almost 40 people have been killed in two crushes in Nigeria over the Christmas period.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-nigeria-bauchi-crush_7441854.jpg?20261226163727",
+        "publishedAt": "2026-12-26T16:32:00.000Z",
+        "source": "Sky News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0.5
+      },
+      {
         "id": "ac89fbb4aa1",
-        "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
         "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-        "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+        "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
         "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg",
         "publishedAt": "2026-12-26T13:05:14.000Z",
         "source": "BBC News",
         "lang": "en",
         "country": "GB",
         "lean": 0
-      },
-      {
-        "id": "a414e091aec",
-        "title": "More than 7,000 dead in DR Congo Ebola outbreak, government data shows",
-        "link": "https://news.sky.com/story/more-than-7000-dead-in-dr-congo-ebola-outbreak-government-data-shows-13627472",
-        "summary": "Congo's Ebola outbreak has killed more than 7,000 people, according to government data",
-        "image": "https://e3.365dm.com/26/11/1920x1080/skynews-ebola-congo_7397090.jpg?20261104162933",
-        "publishedAt": "2026-12-26T10:42:00.000Z",
-        "source": "Sky News",
-        "lang": "en",
-        "country": "GB",
-        "lean": 0.5
       },
       {
         "id": "a928704e82a",
@@ -1505,13 +1472,13 @@
       "name": "The Telegraph (GB)",
       "url": "https://www.telegraph.co.uk/rss.xml",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "Sky News (GB)",
       "url": "https://feeds.skynews.com/feeds/rss/world.xml",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "Deutsche Welle (DE)",
@@ -1535,7 +1502,7 @@
       "name": "NPR (US)",
       "url": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "name": "The New York Times (US)",
@@ -1547,13 +1514,13 @@
       "name": "The Washington Post (US)",
       "url": "https://feeds.washingtonpost.com/rss/world",
       "ok": true,
-      "count": 6
+      "count": 8
     },
     {
       "name": "The Wall Street Journal (US)",
       "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
       "ok": true,
-      "count": 6
+      "count": 8
     },
     {
       "name": "Fox News (US)",
@@ -1673,7 +1640,7 @@
       "name": "Jeune Afrique (FR)",
       "url": "https://www.jeuneafrique.com/feed/",
       "ok": true,
-      "count": 6
+      "count": 7
     }
   ],
   "meteo": {
