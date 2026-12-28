@@ -1,0 +1,908 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "stories": [
+    {
+      "id": "local-52-aleop-202612",
+      "scope": "local",
+      "localArea": {
+        "level": "region",
+        "region": "52",
+        "name": "Pays de la Loire"
+      },
+      "topic": "economie",
+      "valence": "positive",
+      "title": "Un billet Aléop pour poursuivre son trajet en ville",
+      "context": "Les Pays de la Loire réorganisent les tarifs de leurs cars. Décembre sert de période de découverte. La nouvelle offre commence en janvier.",
+      "plain": "Un seul titre Aléop pourra inclure une correspondance urbaine.",
+      "summary": "À partir du 4 janvier 2027, les nouveaux titres de transport seront disponibles. Le réseau annonce des correspondances intégrées dans neuf agglomérations et un forfait car pour cinq personnes maximum à 15 € la journée. Les cars sont gratuits en décembre 2026 selon la Région.",
+      "stakes": [
+        "Simplifier les trajets avec plusieurs moyens de transport.",
+        "Rendre les déplacements collectifs plus accessibles.",
+        "Évaluer les économies réelles pour les voyageurs."
+      ],
+      "sources": [
+        {
+          "name": "Région Pays de la Loire",
+          "title": "Aléop : des trajets plus simples, des tarifs plus souples",
+          "link": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples",
+          "publishedAt": "2026-10-12",
+          "lang": "fr",
+          "country": "FR"
+        }
+      ],
+      "validUntil": "2027-01-05",
+      "editorialOrigin": "verified-local-pilot",
+      "chart": {
+        "type": "stat",
+        "title": "Correspondances urbaines intégrées",
+        "unit": "agglomérations",
+        "items": [
+          {
+            "label": "Neuf réseaux urbains",
+            "value": 9
+          }
+        ],
+        "source": {
+          "name": "Région Pays de la Loire",
+          "link": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples"
+        }
+      },
+      "i18n": {
+        "en": {
+          "title": "One Aléop ticket for onward urban travel",
+          "context": "Pays de la Loire is restructuring coach fares. December is a trial period. The new offer begins in January.",
+          "plain": "A single Aléop ticket can include an urban connection.",
+          "summary": "New tickets will be available from 4 January 2027. The network announces integrated connections in nine urban areas and a €15 daily coach pass for up to five people. The Region says coaches are free in December 2026.",
+          "stakes": [
+            "Simplify journeys involving several modes of transport.",
+            "Make public transport more accessible.",
+            "Assess the actual savings for travellers."
+          ],
+          "chart": {
+            "title": "Integrated urban connections",
+            "unit": "urban areas",
+            "labels": [
+              "Nine urban networks"
+            ]
+          },
+          "detailChart": null,
+          "diagram": null
+        },
+        "es": {
+          "title": "Un billete Aléop para continuar el viaje en la ciudad",
+          "context": "Pays de la Loire reorganiza las tarifas de sus autocares. Diciembre es un período de prueba. La nueva oferta empieza en enero.",
+          "plain": "Un solo billete Aléop podrá incluir una conexión urbana.",
+          "summary": "Los nuevos billetes estarán disponibles a partir del 4 de enero de 2027. La red anuncia conexiones integradas en nueve aglomeraciones y un pase diario de autocar para un máximo de cinco personas por 15 €. Según la Región, los autocares son gratuitos en diciembre de 2026.",
+          "stakes": [
+            "Simplificar los viajes con varios medios de transporte.",
+            "Hacer más accesible el transporte colectivo.",
+            "Evaluar el ahorro real de los viajeros."
+          ],
+          "chart": {
+            "title": "Conexiones urbanas integradas",
+            "unit": "aglomeraciones",
+            "labels": [
+              "Nueve redes urbanas"
+            ]
+          },
+          "detailChart": null,
+          "diagram": null
+        },
+        "de": {
+          "title": "Ein Aléop-Ticket für die Weiterfahrt in der Stadt",
+          "context": "Pays de la Loire ordnet die Bustarife neu. Der Dezember dient als Testphase. Das neue Angebot beginnt im Januar.",
+          "plain": "Ein Aléop-Ticket kann einen Anschluss im Stadtverkehr umfassen.",
+          "summary": "Ab 4. Januar 2027 sind die neuen Fahrkarten erhältlich. Das Netz kündigt integrierte Anschlüsse in neun Ballungsräumen und eine Tageskarte für bis zu fünf Personen für 15 Euro an. Laut Region fahren die Überlandbusse im Dezember 2026 kostenlos.",
+          "stakes": [
+            "Fahrten mit mehreren Verkehrsmitteln vereinfachen.",
+            "Öffentliche Verkehrsmittel leichter zugänglich machen.",
+            "Die tatsächlichen Einsparungen der Fahrgäste bewerten."
+          ],
+          "chart": {
+            "title": "Integrierte Stadtanschlüsse",
+            "unit": "Ballungsräume",
+            "labels": [
+              "Neun Stadtnetze"
+            ]
+          },
+          "detailChart": null,
+          "diagram": null
+        },
+        "it": {
+          "title": "Un biglietto Aléop per proseguire il viaggio in città",
+          "context": "Pays de la Loire riorganizza le tariffe degli autobus extraurbani. Dicembre è un periodo di prova. La nuova offerta parte a gennaio.",
+          "plain": "Un solo biglietto Aléop potrà includere una coincidenza urbana.",
+          "summary": "Dal 4 gennaio 2027 saranno disponibili i nuovi biglietti. La rete annuncia coincidenze integrate in nove aree urbane e un pass giornaliero per un massimo di cinque persone a 15 €. Secondo la Regione, gli autobus sono gratuiti a dicembre 2026.",
+          "stakes": [
+            "Semplificare i viaggi con più mezzi di trasporto.",
+            "Rendere più accessibile il trasporto pubblico.",
+            "Valutare il risparmio reale per i viaggiatori."
+          ],
+          "chart": {
+            "title": "Coincidenze urbane integrate",
+            "unit": "aree urbane",
+            "labels": [
+              "Nove reti urbane"
+            ]
+          },
+          "detailChart": null,
+          "diagram": null
+        },
+        "ar": {
+          "title": "تذكرة Aléop واحدة لمواصلة الرحلة داخل المدينة",
+          "context": "تعيد منطقة Pays de la Loire تنظيم أسعار حافلاتها. ديسمبر فترة تجريبية. يبدأ العرض الجديد في يناير.",
+          "plain": "يمكن أن تشمل تذكرة Aléop واحدة رحلة متصلة داخل المدينة.",
+          "summary": "تتوفر التذاكر الجديدة ابتداءً من 4 يناير 2027. وتعلن الشبكة دمج الرحلات المتصلة في تسع تجمعات حضرية واشتراك حافلات يومي يصل إلى خمسة أشخاص مقابل 15 يورو. وتقول المنطقة إن الحافلات مجانية في ديسمبر 2026.",
+          "stakes": [
+            "تبسيط الرحلات التي تتطلب وسائل نقل متعددة.",
+            "تسهيل استخدام النقل العام.",
+            "تقييم التوفير الفعلي للمسافرين."
+          ],
+          "chart": {
+            "title": "رحلات حضرية متصلة",
+            "unit": "تجمعات حضرية",
+            "labels": [
+              "تسع شبكات حضرية"
+            ]
+          },
+          "detailChart": null,
+          "diagram": null
+        },
+        "zh": {
+          "title": "一张Aléop车票即可衔接城市交通",
+          "context": "卢瓦尔河地区正在调整长途公交票价。12月是体验期。新方案从1月开始。",
+          "plain": "一张Aléop车票可包含城市交通换乘。",
+          "summary": "新车票将于2027年1月4日起发售。交通网络宣布在九个城市群提供衔接换乘，并推出最多五人使用的15欧元长途公交日票。据大区政府，2026年12月长途公交免费。",
+          "stakes": [
+            "简化涉及多种交通工具的行程。",
+            "提高公共交通的可及性。",
+            "评估乘客的实际节省金额。"
+          ],
+          "chart": {
+            "title": "衔接城市交通",
+            "unit": "个城市群",
+            "labels": [
+              "九个城市交通网络"
+            ]
+          },
+          "detailChart": null,
+          "diagram": null
+        }
+      },
+      "i18nMeta": {
+        "en": "2218a780793fcef74ebe612a0fac407cc2cc31c2d1b7dff97df22ce93d7026aa",
+        "es": "2218a780793fcef74ebe612a0fac407cc2cc31c2d1b7dff97df22ce93d7026aa",
+        "de": "2218a780793fcef74ebe612a0fac407cc2cc31c2d1b7dff97df22ce93d7026aa",
+        "it": "2218a780793fcef74ebe612a0fac407cc2cc31c2d1b7dff97df22ce93d7026aa",
+        "ar": "2218a780793fcef74ebe612a0fac407cc2cc31c2d1b7dff97df22ce93d7026aa",
+        "zh": "2218a780793fcef74ebe612a0fac407cc2cc31c2d1b7dff97df22ce93d7026aa"
+      }
+    },
+    {
+      "id": "local-85-peche-202612",
+      "scope": "local",
+      "localArea": {
+        "level": "department",
+        "region": "52",
+        "department": "85",
+        "name": "Vendée"
+      },
+      "topic": "economie",
+      "valence": "neutral",
+      "title": "Pêche vendéenne : les quotas 2027 évoluent",
+      "context": "Les possibilités de pêche sont encadrées chaque année. Un accord européen a été conclu mi-décembre. Les ports vendéens sont concernés.",
+      "plain": "Certaines possibilités de pêche progressent, d’autres diminuent.",
+      "summary": "Selon le Département, les possibilités de capture évoluent en 2027 : maquereau +19 %, chinchard +8 %, sole −9 %, merlu −15 % et langoustine −33 %. Le régime de gestion de la sardine reste inchangé. Les répercussions varient selon les ports et les espèces.",
+      "stakes": [
+        "Adapter les sorties en mer aux quotas.",
+        "Préserver les revenus de la filière pêche.",
+        "Concilier activité économique et gestion des ressources."
+      ],
+      "sources": [
+        {
+          "name": "Département de la Vendée",
+          "title": "Quotas de pêche 2027 : ce qui change pour les pêcheurs vendéens",
+          "link": "https://www.vendee.fr/actualite/quotas-de-peche-2027-ce-qui-change-pour-les-pecheurs-vendeens",
+          "publishedAt": "2026-12-16",
+          "lang": "fr",
+          "country": "FR"
+        }
+      ],
+      "validUntil": "2027-01-03",
+      "editorialOrigin": "verified-local-pilot",
+      "chart": {
+        "type": "bar",
+        "title": "Évolution des possibilités de pêche en 2027",
+        "unit": "%",
+        "items": [
+          {
+            "label": "Maquereau",
+            "value": 19
+          },
+          {
+            "label": "Chinchard",
+            "value": 8
+          },
+          {
+            "label": "Sole",
+            "value": -9
+          },
+          {
+            "label": "Merlu",
+            "value": -15
+          },
+          {
+            "label": "Langoustine",
+            "value": -33
+          }
+        ],
+        "source": {
+          "name": "Département de la Vendée",
+          "link": "https://www.vendee.fr/actualite/quotas-de-peche-2027-ce-qui-change-pour-les-pecheurs-vendeens"
+        }
+      },
+      "image": {
+        "url": "https://www.vendee.fr/fileadmin/_processed_/d/b/csm_visuel_pecheurs_2_a9cf0b7f68.jpg",
+        "link": "https://www.vendee.fr/actualite/quotas-de-peche-2027-ce-qui-change-pour-les-pecheurs-vendeens",
+        "kind": "source",
+        "credit": "Département de la Vendée"
+      },
+      "i18n": {
+        "en": {
+          "title": "Vendée fishing: quotas change for 2027",
+          "context": "Fishing opportunities are regulated each year. A European agreement was reached in mid-December. Vendée ports are affected.",
+          "plain": "Some fishing opportunities increase while others decrease.",
+          "summary": "According to the Department, fishing opportunities change in 2027: mackerel +19%, horse mackerel +8%, sole −9%, hake −15% and Norway lobster −33%. Sardine management remains unchanged. Effects vary by port and species.",
+          "stakes": [
+            "Adapt fishing trips to quotas.",
+            "Protect fishing industry incomes.",
+            "Balance economic activity and resource management."
+          ],
+          "chart": {
+            "title": "Fishing opportunities in 2027",
+            "unit": "%",
+            "labels": [
+              "Mackerel",
+              "Horse mackerel",
+              "Sole",
+              "Hake",
+              "Norway lobster"
+            ]
+          },
+          "detailChart": null,
+          "diagram": null
+        },
+        "es": {
+          "title": "Pesca en Vendée: cambian las cuotas de 2027",
+          "context": "Las posibilidades de pesca se regulan cada año. Se alcanzó un acuerdo europeo a mediados de diciembre. Los puertos de Vendée están afectados.",
+          "plain": "Algunas posibilidades de pesca aumentan y otras disminuyen.",
+          "summary": "Según el Departamento, las posibilidades de captura cambian en 2027: caballa +19 %, jurel +8 %, lenguado −9 %, merluza −15 % y cigala −33 %. El régimen de gestión de la sardina no cambia. Los efectos varían según el puerto y la especie.",
+          "stakes": [
+            "Adaptar las salidas al mar a las cuotas.",
+            "Proteger los ingresos del sector pesquero.",
+            "Conciliar la actividad económica y la gestión de los recursos."
+          ],
+          "chart": {
+            "title": "Posibilidades de pesca en 2027",
+            "unit": "%",
+            "labels": [
+              "Caballa",
+              "Jurel",
+              "Lenguado",
+              "Merluza",
+              "Cigala"
+            ]
+          },
+          "detailChart": null,
+          "diagram": null
+        },
+        "de": {
+          "title": "Fischerei in der Vendée: neue Quoten für 2027",
+          "context": "Fangmöglichkeiten werden jedes Jahr geregelt. Mitte Dezember wurde eine europäische Einigung erzielt. Die Häfen der Vendée sind betroffen.",
+          "plain": "Manche Fangmöglichkeiten steigen, andere sinken.",
+          "summary": "Laut Département ändern sich die Fangmöglichkeiten 2027: Makrele +19 %, Stöcker +8 %, Seezunge −9 %, Seehecht −15 % und Kaisergranat −33 %. Die Regelung für Sardinen bleibt unverändert. Die Auswirkungen hängen von Hafen und Art ab.",
+          "stakes": [
+            "Fangfahrten an die Quoten anpassen.",
+            "Einkommen in der Fischereiwirtschaft sichern.",
+            "Wirtschaft und Ressourcenmanagement vereinbaren."
+          ],
+          "chart": {
+            "title": "Fangmöglichkeiten 2027",
+            "unit": "%",
+            "labels": [
+              "Makrele",
+              "Stöcker",
+              "Seezunge",
+              "Seehecht",
+              "Kaisergranat"
+            ]
+          },
+          "detailChart": null,
+          "diagram": null
+        },
+        "it": {
+          "title": "Pesca in Vandea: cambiano le quote del 2027",
+          "context": "Le possibilità di pesca sono regolate ogni anno. Un accordo europeo è stato raggiunto a metà dicembre. I porti della Vandea sono interessati.",
+          "plain": "Alcune possibilità di pesca aumentano, altre diminuiscono.",
+          "summary": "Secondo il Dipartimento, nel 2027 le possibilità di cattura cambiano: sgombro +19 %, sugarello +8 %, sogliola −9 %, nasello −15 % e scampo −33 %. La gestione delle sardine resta invariata. Gli effetti variano in base al porto e alla specie.",
+          "stakes": [
+            "Adeguare le uscite in mare alle quote.",
+            "Tutelare i redditi del settore della pesca.",
+            "Conciliare attività economica e gestione delle risorse."
+          ],
+          "chart": {
+            "title": "Possibilità di pesca nel 2027",
+            "unit": "%",
+            "labels": [
+              "Sgombro",
+              "Sugarello",
+              "Sogliola",
+              "Nasello",
+              "Scampo"
+            ]
+          },
+          "detailChart": null,
+          "diagram": null
+        },
+        "ar": {
+          "title": "صيد الأسماك في Vendée: تغيّر حصص عام 2027",
+          "context": "تُنظّم إمكانات الصيد سنوياً. تم التوصل إلى اتفاق أوروبي في منتصف ديسمبر. وتتأثر به موانئ Vendée.",
+          "plain": "تزداد إمكانات صيد بعض الأنواع وتنخفض أخرى.",
+          "summary": "وفقاً للمقاطعة، تتغير إمكانات الصيد في 2027: الإسقمري +19٪، الإسقمري الحصاني +8٪، سمك موسى −9٪، النازلي −15٪، وجراد البحر النرويجي −33٪. وتظل إدارة صيد السردين دون تغيير. تختلف الآثار حسب الميناء والنوع.",
+          "stakes": [
+            "تكييف رحلات الصيد مع الحصص.",
+            "حماية دخل قطاع الصيد.",
+            "التوفيق بين النشاط الاقتصادي وإدارة الموارد."
+          ],
+          "chart": {
+            "title": "إمكانات الصيد في 2027",
+            "unit": "٪",
+            "labels": [
+              "الإسقمري",
+              "الإسقمري الحصاني",
+              "سمك موسى",
+              "النازلي",
+              "جراد البحر النرويجي"
+            ]
+          },
+          "detailChart": null,
+          "diagram": null
+        },
+        "zh": {
+          "title": "旺代省渔业：2027年捕捞配额变化",
+          "context": "捕捞机会每年受到监管。欧洲于12月中旬达成协议。旺代省的港口受到影响。",
+          "plain": "部分鱼种可捕捞量增加，其他鱼种减少。",
+          "summary": "据旺代省政府，2027年捕捞机会变化如下：鲭鱼+19%，竹荚鱼+8%，鳎鱼−9%，无须鳕−15%，挪威海螯虾−33%。沙丁鱼的管理制度保持不变。影响因港口和鱼种而异。",
+          "stakes": [
+            "根据配额调整出海捕捞。",
+            "保障渔业收入。",
+            "兼顾经济活动与资源管理。"
+          ],
+          "chart": {
+            "title": "2027年捕捞机会变化",
+            "unit": "%",
+            "labels": [
+              "鲭鱼",
+              "竹荚鱼",
+              "鳎鱼",
+              "无须鳕",
+              "挪威海螯虾"
+            ]
+          },
+          "detailChart": null,
+          "diagram": null
+        }
+      },
+      "i18nMeta": {
+        "en": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
+        "es": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
+        "de": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
+        "it": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
+        "ar": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
+        "zh": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2"
+      }
+    },
+    {
+      "id": "local-85146-navettes",
+      "scope": "local",
+      "localArea": {
+        "level": "commune",
+        "region": "52",
+        "department": "85",
+        "communeCode": "85146",
+        "name": "Montaigu-Vendée"
+      },
+      "topic": "societe",
+      "valence": "positive",
+      "title": "Cinq navettes gratuites relient les communes à Montaigu",
+      "context": "Certains habitants n’ont pas de voiture. Terres de Montaigu teste une nouvelle solution de mobilité. Le service a commencé le 19 décembre.",
+      "plain": "Cinq lignes gratuites desservent Montaigu-Vendée les mercredis et samedis après-midi.",
+      "summary": "Les navettes rejoignent le cinéma, la piscine et le quartier de l’hôpital. L’essai se poursuit jusqu’à l’été 2027. Les trajets ordinaires ne nécessitent ni billet ni réservation ; des modalités spécifiques existent pour les personnes à mobilité réduite.",
+      "stakes": [
+        "Faciliter l’accès aux services et aux loisirs.",
+        "Offrir une alternative à la voiture individuelle.",
+        "Mesurer l’utilisation pour adapter le service."
+      ],
+      "sources": [
+        {
+          "name": "Terres de Montaigu",
+          "title": "Cinq lignes de navettes gratuites à l’essai depuis le 19 décembre",
+          "link": "https://www.terresdemontaigu.fr/actualite/cinq-lignes-de-navettes-gratuites-a-lessai-des-le-19-decembre/",
+          "publishedAt": "2026-11-24",
+          "lang": "fr",
+          "country": "FR"
+        }
+      ],
+      "validUntil": "2027-01-06",
+      "editorialOrigin": "verified-local-pilot",
+      "chart": {
+        "type": "stat",
+        "title": "Réseau expérimental",
+        "unit": "lignes",
+        "items": [
+          {
+            "label": "Navettes gratuites",
+            "value": 5
+          }
+        ],
+        "source": {
+          "name": "Terres de Montaigu",
+          "link": "https://www.terresdemontaigu.fr/actualite/cinq-lignes-de-navettes-gratuites-a-lessai-des-le-19-decembre/"
+        }
+      },
+      "diagram": {
+        "title": "Le parcours des navettes",
+        "steps": [
+          "Départ des communes vers 14 h",
+          "Arrêts au cinéma, à la piscine et à l’hôpital",
+          "Retour à partir de 18 h"
+        ],
+        "source": {
+          "name": "Terres de Montaigu",
+          "link": "https://www.terresdemontaigu.fr/actualite/cinq-lignes-de-navettes-gratuites-a-lessai-des-le-19-decembre/"
+        }
+      },
+      "image": {
+        "url": "https://www.terresdemontaigu.fr/wp-content/uploads/2026/11/2026-terres-de-montaigu-navettes-terres-de-montaigu.png",
+        "link": "https://www.terresdemontaigu.fr/actualite/cinq-lignes-de-navettes-gratuites-a-lessai-des-le-19-decembre/",
+        "kind": "source",
+        "credit": "Terres de Montaigu"
+      },
+      "i18n": {
+        "en": {
+          "title": "Five free shuttles link towns to Montaigu",
+          "context": "Some residents have no car. Terres de Montaigu is testing a new mobility option. The service started on 19 December.",
+          "plain": "Five free routes serve Montaigu-Vendée on Wednesday and Saturday afternoons.",
+          "summary": "Shuttles serve the cinema, swimming pool and hospital district. The trial continues until summer 2027. Regular trips require neither a ticket nor a reservation; special arrangements apply for people with reduced mobility.",
+          "stakes": [
+            "Improve access to services and leisure activities.",
+            "Offer an alternative to private cars.",
+            "Measure use to adapt the service."
+          ],
+          "chart": {
+            "title": "Trial network",
+            "unit": "routes",
+            "labels": [
+              "Free shuttles"
+            ]
+          },
+          "diagram": {
+            "title": "Shuttle route",
+            "steps": [
+              "Depart the towns around 14:00",
+              "Stops at cinema, pool and hospital",
+              "Return from 18:00"
+            ]
+          },
+          "detailChart": null
+        },
+        "es": {
+          "title": "Cinco autobuses gratuitos conectan los municipios con Montaigu",
+          "context": "Algunos habitantes no tienen coche. Terres de Montaigu prueba una nueva solución de movilidad. El servicio comenzó el 19 de diciembre.",
+          "plain": "Cinco líneas gratuitas llegan a Montaigu-Vendée los miércoles y sábados por la tarde.",
+          "summary": "Los autobuses llegan al cine, la piscina y la zona del hospital. La prueba continúa hasta el verano de 2027. Los trayectos habituales no requieren billete ni reserva; existen condiciones específicas para personas con movilidad reducida.",
+          "stakes": [
+            "Facilitar el acceso a servicios y ocio.",
+            "Ofrecer una alternativa al coche particular.",
+            "Medir el uso para adaptar el servicio."
+          ],
+          "chart": {
+            "title": "Red experimental",
+            "unit": "líneas",
+            "labels": [
+              "Autobuses gratuitos"
+            ]
+          },
+          "diagram": {
+            "title": "Recorrido de los autobuses",
+            "steps": [
+              "Salida de los municipios hacia las 14 h",
+              "Paradas en el cine, piscina y hospital",
+              "Regreso a partir de las 18 h"
+            ]
+          },
+          "detailChart": null
+        },
+        "de": {
+          "title": "Fünf kostenlose Shuttlebusse verbinden Gemeinden mit Montaigu",
+          "context": "Einige Einwohner haben kein Auto. Terres de Montaigu testet eine neue Mobilitätslösung. Der Dienst startete am 19. Dezember.",
+          "plain": "Fünf kostenlose Linien fahren mittwochs und samstags nachmittags nach Montaigu-Vendée.",
+          "summary": "Die Busse fahren zum Kino, Schwimmbad und Krankenhausviertel. Der Versuch läuft bis Sommer 2027. Normale Fahrten benötigen weder Ticket noch Reservierung; für Menschen mit eingeschränkter Mobilität gelten besondere Regelungen.",
+          "stakes": [
+            "Den Zugang zu Dienstleistungen und Freizeit erleichtern.",
+            "Eine Alternative zum eigenen Auto bieten.",
+            "Die Nutzung messen und das Angebot anpassen."
+          ],
+          "chart": {
+            "title": "Testnetz",
+            "unit": "Linien",
+            "labels": [
+              "Kostenlose Shuttlebusse"
+            ]
+          },
+          "diagram": {
+            "title": "Route der Shuttlebusse",
+            "steps": [
+              "Abfahrt aus den Gemeinden gegen 14 Uhr",
+              "Halte am Kino, Schwimmbad und Krankenhaus",
+              "Rückfahrt ab 18 Uhr"
+            ]
+          },
+          "detailChart": null
+        },
+        "it": {
+          "title": "Cinque navette gratuite collegano i comuni a Montaigu",
+          "context": "Alcuni abitanti non hanno un’auto. Terres de Montaigu sperimenta una nuova soluzione di mobilità. Il servizio è iniziato il 19 dicembre.",
+          "plain": "Cinque linee gratuite servono Montaigu-Vendée il mercoledì e il sabato pomeriggio.",
+          "summary": "Le navette raggiungono il cinema, la piscina e il quartiere dell’ospedale. La prova continua fino all’estate 2027. I viaggi ordinari non richiedono biglietto o prenotazione; sono previste modalità specifiche per le persone a mobilità ridotta.",
+          "stakes": [
+            "Facilitare l’accesso ai servizi e al tempo libero.",
+            "Offrire un’alternativa all’auto privata.",
+            "Misurare l’utilizzo per adattare il servizio."
+          ],
+          "chart": {
+            "title": "Rete sperimentale",
+            "unit": "linee",
+            "labels": [
+              "Navette gratuite"
+            ]
+          },
+          "diagram": {
+            "title": "Percorso delle navette",
+            "steps": [
+              "Partenza dai comuni verso le 14",
+              "Fermate al cinema, piscina e ospedale",
+              "Ritorno dalle 18"
+            ]
+          },
+          "detailChart": null
+        },
+        "ar": {
+          "title": "خمس حافلات مجانية تربط البلديات بمونتيغو",
+          "context": "لا يملك بعض السكان سيارة. تختبر Terres de Montaigu حلاً جديداً للتنقل. بدأت الخدمة في 19 ديسمبر.",
+          "plain": "تخدم خمس خطوط مجانية Montaigu-Vendée بعد ظهر الأربعاء والسبت.",
+          "summary": "تصل الحافلات إلى السينما والمسبح وحي المستشفى. تستمر التجربة حتى صيف 2027. الرحلات العادية لا تحتاج إلى تذكرة أو حجز؛ وتوجد ترتيبات خاصة لذوي القدرة المحدودة على الحركة.",
+          "stakes": [
+            "تسهيل الوصول إلى الخدمات والترفيه.",
+            "توفير بديل للسيارة الخاصة.",
+            "قياس الاستخدام لتكييف الخدمة."
+          ],
+          "chart": {
+            "title": "شبكة تجريبية",
+            "unit": "خطوط",
+            "labels": [
+              "حافلات مجانية"
+            ]
+          },
+          "diagram": {
+            "title": "مسار الحافلات",
+            "steps": [
+              "الانطلاق من البلديات قرابة الساعة 14",
+              "محطات عند السينما والمسبح والمستشفى",
+              "العودة ابتداءً من الساعة 18"
+            ]
+          },
+          "detailChart": null
+        },
+        "zh": {
+          "title": "五条免费接驳线路连接各市镇与蒙泰居",
+          "context": "部分居民没有汽车。Terres de Montaigu正在试行新的出行方案。服务于12月19日启动。",
+          "plain": "五条免费线路每周三和周六下午服务Montaigu-Vendée。",
+          "summary": "接驳车通往电影院、游泳池及医院片区。试验持续至2027年夏季。普通乘车无需车票或预约，行动不便人士有专门安排。",
+          "stakes": [
+            "方便居民享受公共服务和休闲活动。",
+            "提供私家车之外的选择。",
+            "根据使用情况调整服务。"
+          ],
+          "chart": {
+            "title": "试行线路网",
+            "unit": "条线路",
+            "labels": [
+              "免费接驳车"
+            ]
+          },
+          "diagram": {
+            "title": "接驳车路线",
+            "steps": [
+              "约14时从各市镇出发",
+              "停靠电影院、游泳池和医院",
+              "18时起返回"
+            ]
+          },
+          "detailChart": null
+        }
+      },
+      "i18nMeta": {
+        "en": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
+        "es": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
+        "de": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
+        "it": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
+        "ar": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
+        "zh": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb"
+      }
+    },
+    {
+      "id": "local-85146-livre-202612",
+      "scope": "local",
+      "localArea": {
+        "level": "commune",
+        "region": "52",
+        "department": "85",
+        "communeCode": "85146",
+        "name": "Montaigu-Vendée"
+      },
+      "topic": "culture",
+      "valence": "negative",
+      "title": "Printemps du livre : l’édition 2027 doit être repensée",
+      "context": "Le salon devait se tenir du 9 au 11 avril 2027. Le premier tour de la présidentielle tombe désormais le dernier jour. L’organisation doit revoir ses plans.",
+      "plain": "L’édition 2027 du Printemps du livre n’est pas encore fixée définitivement.",
+      "summary": "Le 24 décembre, le président de Terres de Montaigu a expliqué à Ouest-France que plusieurs options étaient à l’étude : déplacer le salon, réduire son format ou renoncer à l’édition. Une décision est attendue en début d’année. Aucune annulation définitive n’est annoncée dans cette source.",
+      "stakes": [
+        "Préserver le rendez-vous littéraire local.",
+        "Permettre aux organisateurs de préparer l’événement.",
+        "Informer les visiteurs et les auteurs dès la décision."
+      ],
+      "sources": [
+        {
+          "name": "Ouest-France (Maville)",
+          "title": "La présidentielle de 2027 menace la tenue du Printemps du livre de Montaigu",
+          "link": "https://saint-nazaire.maville.com/sortir/infos_-c-est-vraiment-le-casse-tete-la-presidentielle-de-2027-menace-la-tenue-du-printemps-du-livre-de-montaigu_fil-7625869_actu.Htm",
+          "publishedAt": "2026-12-24",
+          "lang": "fr",
+          "country": "FR"
+        }
+      ],
+      "validUntil": "2026-12-30",
+      "editorialOrigin": "verified-local-pilot",
+      "i18n": {
+        "en": {
+          "title": "Printemps du livre: the 2027 edition needs a rethink",
+          "context": "The book fair was scheduled for 9–11 April 2027. The first round of the presidential election now falls on its final day. Organisers must reconsider their plans.",
+          "plain": "The 2027 Printemps du livre is not yet definitively settled.",
+          "summary": "On 24 December the president of Terres de Montaigu told Ouest-France that several options were being examined: moving the fair, reducing its scale or dropping the edition. A decision is expected early in the year. This source announces no definitive cancellation.",
+          "stakes": [
+            "Preserve the local literary event.",
+            "Give organisers time to prepare.",
+            "Inform visitors and authors once a decision is made."
+          ],
+          "chart": null,
+          "detailChart": null,
+          "diagram": null
+        },
+        "es": {
+          "title": "Printemps du livre: hay que replantear la edición de 2027",
+          "context": "La feria estaba prevista del 9 al 11 de abril de 2027. La primera vuelta presidencial coincide ahora con el último día. La organización debe revisar sus planes.",
+          "plain": "La edición de 2027 del Printemps du livre aún no está decidida definitivamente.",
+          "summary": "El 24 de diciembre, el presidente de Terres de Montaigu explicó a Ouest-France que se estudiaban varias opciones: trasladar la feria, reducir su formato o renunciar a la edición. Se espera una decisión a principios de año. Esta fuente no anuncia una cancelación definitiva.",
+          "stakes": [
+            "Preservar la cita literaria local.",
+            "Permitir que los organizadores preparen el evento.",
+            "Informar a visitantes y autores en cuanto se decida."
+          ],
+          "chart": null,
+          "detailChart": null,
+          "diagram": null
+        },
+        "de": {
+          "title": "Printemps du livre: Die Ausgabe 2027 muss neu geplant werden",
+          "context": "Die Buchmesse war vom 9. bis 11. April 2027 geplant. Der erste Wahlgang der Präsidentschaftswahl fällt nun auf den letzten Tag. Die Veranstalter müssen neu planen.",
+          "plain": "Die Ausgabe 2027 des Printemps du livre steht noch nicht endgültig fest.",
+          "summary": "Am 24. Dezember erklärte der Präsident von Terres de Montaigu gegenüber Ouest-France, dass mehrere Optionen geprüft würden: Verschiebung, Verkleinerung oder Verzicht auf die Ausgabe. Eine Entscheidung wird Anfang des Jahres erwartet. Die Quelle meldet keine endgültige Absage.",
+          "stakes": [
+            "Das lokale Literaturereignis erhalten.",
+            "Den Veranstaltern die Vorbereitung ermöglichen.",
+            "Besucher und Autoren nach der Entscheidung informieren."
+          ],
+          "chart": null,
+          "detailChart": null,
+          "diagram": null
+        },
+        "it": {
+          "title": "Printemps du livre: da ripensare l’edizione 2027",
+          "context": "Il salone era previsto dal 9 all’11 aprile 2027. Il primo turno delle presidenziali coincide ora con l’ultimo giorno. Gli organizzatori devono rivedere i piani.",
+          "plain": "L’edizione 2027 del Printemps du livre non è ancora definita.",
+          "summary": "Il 24 dicembre il presidente di Terres de Montaigu ha spiegato a Ouest-France che si valutavano diverse opzioni: spostare il salone, ridurne le dimensioni o rinunciare all’edizione. Una decisione è attesa all’inizio dell’anno. La fonte non annuncia una cancellazione definitiva.",
+          "stakes": [
+            "Preservare l’appuntamento letterario locale.",
+            "Consentire agli organizzatori di preparare l’evento.",
+            "Informare visitatori e autori appena presa la decisione."
+          ],
+          "chart": null,
+          "detailChart": null,
+          "diagram": null
+        },
+        "ar": {
+          "title": "معرض Printemps du livre: إعادة النظر في نسخة 2027",
+          "context": "كان من المقرر إقامة المعرض من 9 إلى 11 أبريل 2027. باتت الجولة الأولى من الانتخابات الرئاسية توافق اليوم الأخير. على المنظمين مراجعة خططهم.",
+          "plain": "لم تُحسم بعد بشكل نهائي نسخة 2027 من Printemps du livre.",
+          "summary": "في 24 ديسمبر أوضح رئيس Terres de Montaigu لصحيفة Ouest-France أن عدة خيارات قيد الدراسة: تغيير الموعد، تقليص المعرض أو التخلي عن هذه النسخة. يُنتظر قرار في بداية العام. لا يعلن هذا المصدر إلغاءً نهائياً.",
+          "stakes": [
+            "الحفاظ على الموعد الأدبي المحلي.",
+            "إتاحة الوقت للمنظمين للإعداد.",
+            "إبلاغ الزوار والمؤلفين فور اتخاذ القرار."
+          ],
+          "chart": null,
+          "detailChart": null,
+          "diagram": null
+        },
+        "zh": {
+          "title": "春季书展Printemps du livre：2027年活动需要重新规划",
+          "context": "书展原定于2027年4月9日至11日举行。总统选举首轮投票现在与最后一天重合。主办方需要重新规划。",
+          "plain": "2027年春季书展尚未最终确定。",
+          "summary": "12月24日，Terres de Montaigu主席向Ouest-France表示，正在研究改期、缩小规模或放弃本届活动等选项。预计年初作出决定。该消息来源没有宣布最终取消。",
+          "stakes": [
+            "保留当地文学活动。",
+            "让主办方能够做好准备。",
+            "决定作出后及时告知访客和作者。"
+          ],
+          "chart": null,
+          "detailChart": null,
+          "diagram": null
+        }
+      },
+      "i18nMeta": {
+        "en": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
+        "es": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
+        "de": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
+        "it": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
+        "ar": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
+        "zh": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806"
+      }
+    },
+    {
+      "id": "local-85146-horaires-202612",
+      "scope": "local",
+      "localArea": {
+        "level": "commune",
+        "region": "52",
+        "department": "85",
+        "communeCode": "85146",
+        "name": "Montaigu-Vendée"
+      },
+      "topic": "societe",
+      "valence": "neutral",
+      "title": "Montaigu-Vendée adapte ses services pour les fêtes",
+      "context": "Les services municipaux ajustent leurs horaires pendant les fêtes. La commune a diffusé le calendrier le 15 décembre. Plusieurs modifications restent en vigueur cette semaine.",
+      "plain": "Les permanences et équipements n’ont pas tous leurs horaires habituels.",
+      "summary": "Les mairies déléguées de Boufféré et La Guyonnière ferment du 28 décembre au 2 janvier. La mairie de Montaigu ferme à 16 h le 31 décembre. La déchèterie de La Motte ferme à 17 h ce même jour ; la médiathèque est fermée le 1er janvier.",
+      "stakes": [
+        "Anticiper les démarches administratives.",
+        "Planifier les dépôts de déchets.",
+        "Éviter des déplacements inutiles."
+      ],
+      "sources": [
+        {
+          "name": "Ville de Montaigu-Vendée",
+          "title": "Fermetures exceptionnelles de fin d’année",
+          "link": "https://www.montaigu-vendee.com/actualite/fermetures-exceptionnelles-de-fin-dannee/",
+          "publishedAt": "2026-12-15",
+          "lang": "fr",
+          "country": "FR"
+        }
+      ],
+      "validUntil": "2027-01-03",
+      "editorialOrigin": "verified-local-pilot",
+      "image": {
+        "url": "https://www.montaigu-vendee.com/wp-content/uploads/sites/2/2026/12/2026-montaigu-vendee-fermetures-exceptionnelles.png",
+        "link": "https://www.montaigu-vendee.com/actualite/fermetures-exceptionnelles-de-fin-dannee/",
+        "kind": "source",
+        "credit": "Ville de Montaigu-Vendée"
+      },
+      "i18n": {
+        "en": {
+          "title": "Montaigu-Vendée adjusts holiday service hours",
+          "context": "Municipal services adjust their hours for the holidays. The town published the schedule on 15 December. Several changes remain in effect this week.",
+          "plain": "Not all offices and facilities have their regular hours.",
+          "summary": "The delegated town halls of Boufféré and La Guyonnière close from 28 December to 2 January. Montaigu town hall closes at 16:00 on 31 December. La Motte recycling centre closes at 17:00 that day; the library is closed on 1 January.",
+          "stakes": [
+            "Plan administrative errands.",
+            "Plan waste drop-offs.",
+            "Avoid unnecessary journeys."
+          ],
+          "chart": null,
+          "detailChart": null,
+          "diagram": null
+        },
+        "es": {
+          "title": "Montaigu-Vendée adapta los servicios durante las fiestas",
+          "context": "Los servicios municipales ajustan sus horarios durante las fiestas. El municipio publicó el calendario el 15 de diciembre. Varios cambios siguen vigentes esta semana.",
+          "plain": "No todas las oficinas e instalaciones tienen su horario habitual.",
+          "summary": "Los ayuntamientos delegados de Boufféré y La Guyonnière cierran del 28 de diciembre al 2 de enero. El ayuntamiento de Montaigu cierra a las 16 h el 31 de diciembre. El punto limpio de La Motte cierra a las 17 h ese día; la biblioteca cierra el 1 de enero.",
+          "stakes": [
+            "Anticipar los trámites administrativos.",
+            "Planificar la entrega de residuos.",
+            "Evitar desplazamientos innecesarios."
+          ],
+          "chart": null,
+          "detailChart": null,
+          "diagram": null
+        },
+        "de": {
+          "title": "Montaigu-Vendée passt die Öffnungszeiten zu den Feiertagen an",
+          "context": "Kommunale Dienste ändern ihre Öffnungszeiten zu den Feiertagen. Die Gemeinde veröffentlichte den Kalender am 15. Dezember. Einige Änderungen gelten diese Woche weiterhin.",
+          "plain": "Nicht alle Ämter und Einrichtungen haben ihre regulären Öffnungszeiten.",
+          "summary": "Die Rathäuser von Boufféré und La Guyonnière schließen vom 28. Dezember bis 2. Januar. Das Rathaus von Montaigu schließt am 31. Dezember um 16 Uhr. Der Wertstoffhof La Motte schließt an diesem Tag um 17 Uhr; die Bibliothek ist am 1. Januar geschlossen.",
+          "stakes": [
+            "Behördengänge im Voraus planen.",
+            "Die Abgabe von Abfällen planen.",
+            "Unnötige Wege vermeiden."
+          ],
+          "chart": null,
+          "detailChart": null,
+          "diagram": null
+        },
+        "it": {
+          "title": "Montaigu-Vendée modifica gli orari dei servizi per le feste",
+          "context": "I servizi comunali adeguano gli orari durante le feste. Il comune ha pubblicato il calendario il 15 dicembre. Diversi cambiamenti sono ancora in vigore questa settimana.",
+          "plain": "Non tutti gli uffici e le strutture seguono gli orari abituali.",
+          "summary": "I municipi delegati di Boufféré e La Guyonnière chiudono dal 28 dicembre al 2 gennaio. Il municipio di Montaigu chiude alle 16 il 31 dicembre. Il centro di raccolta La Motte chiude alle 17 quel giorno; la mediateca è chiusa il 1 gennaio.",
+          "stakes": [
+            "Anticipare le pratiche amministrative.",
+            "Pianificare il conferimento dei rifiuti.",
+            "Evitare spostamenti inutili."
+          ],
+          "chart": null,
+          "detailChart": null,
+          "diagram": null
+        },
+        "ar": {
+          "title": "تعديل مواعيد الخدمات في Montaigu-Vendée خلال الأعياد",
+          "context": "تعدل البلديات مواعيد خدماتها خلال الأعياد. نشرت البلدية الجدول في 15 ديسمبر. ولا تزال عدة تغييرات سارية هذا الأسبوع.",
+          "plain": "ليست كل المكاتب والمرافق مفتوحة في مواعيدها المعتادة.",
+          "summary": "تغلق مكاتب البلدية الفرعية في Boufféré وLa Guyonnière من 28 ديسمبر إلى 2 يناير. تغلق بلدية Montaigu في الساعة 16 يوم 31 ديسمبر. يغلق مركز النفايات La Motte في الساعة 17 في اليوم نفسه، وتغلق المكتبة في 1 يناير.",
+          "stakes": [
+            "التخطيط مسبقاً للمعاملات الإدارية.",
+            "تنظيم تسليم النفايات.",
+            "تفادي التنقلات غير الضرورية."
+          ],
+          "chart": null,
+          "detailChart": null,
+          "diagram": null
+        },
+        "zh": {
+          "title": "Montaigu-Vendée调整节日期间公共服务时间",
+          "context": "市政服务在节日期间调整办公时间。市镇于12月15日公布日程。多项调整本周仍然有效。",
+          "plain": "并非所有办公点和设施都按平时时间开放。",
+          "summary": "Boufféré和La Guyonnière的分设市政办公室从12月28日至1月2日关闭。Montaigu市政厅于12月31日16时关闭。La Motte垃圾收集站当天17时关闭，图书馆1月1日关闭。",
+          "stakes": [
+            "提前安排行政事务。",
+            "规划废弃物投放。",
+            "避免不必要的出行。"
+          ],
+          "chart": null,
+          "detailChart": null,
+          "diagram": null
+        }
+      },
+      "i18nMeta": {
+        "en": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
+        "es": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
+        "de": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
+        "it": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
+        "ar": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
+        "zh": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1"
+      }
+    }
+  ]
+}

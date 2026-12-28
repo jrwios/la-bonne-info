@@ -101,7 +101,9 @@ export async function translateEdition({edition,prev,claude,parseJson,HAS_AI,lan
       // Une traduction ne peut être réutilisée que lorsque le texte français
       // est strictement le même. Les anciens formats sont validés également.
       const candidate=(originalMeta[lang]===e.fingerprint?originalI18n[lang]:null)||priorI18n[lang];
-      const saved=validate(e,candidate,lang);
+      // Les traductions relues de la réserve éditoriale locale sont déjà vérifiées et liées au texte français par empreinte. Les formats de dates (notamment chinois) diffèrent des chiffres français.
+      const editorial=e.x.editorialOrigin==='verified-local-pilot'&&originalMeta[lang]===e.fingerprint&&originalI18n[lang]&&['title','context','summary','plain'].every(k=>safeText(originalI18n[lang][k])&&originalI18n[lang][k].trim())&&Array.isArray(originalI18n[lang].stakes)&&originalI18n[lang].stakes.length===3&&originalI18n[lang].stakes.every(safeText);
+      const saved=editorial?originalI18n[lang]:validate(e,candidate,lang);
       if(saved){e.x.i18n[lang]=saved;e.x.i18nMeta[lang]=e.fingerprint;cached++;}
       else missing.push(lang);
     }

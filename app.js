@@ -114,7 +114,7 @@ const EXTRA_I18N={"topline":["Nachrichten ohne Aufregung","Notizie senza clamore
 function detectLang(){const n=(navigator.language||'fr').slice(0,2).toLowerCase();return LANGS[n]?n:'fr';}
 let state = {tab:'une',theme:'dark',size:17,accent:'#90702C',saved:{},q:'',selectedDate:'',place:null,lang:null,profile:null,topic:'all'};
 let placeUi = {msg:'',results:[],busy:false};
-const DEFAULT_PLACE = {name:'Montaigu-Vendée',lat:46.97,lon:-1.31,country:'FR',mode:'default',region:'52',department:'85',departmentName:'Vendée'};
+const DEFAULT_PLACE = {name:'Montaigu-Vendée',lat:46.97,lon:-1.31,country:'FR',mode:'default',region:'52',department:'85',departmentName:'Vendée',communeCode:'85146',communeName:'Montaigu-Vendée'};
 const PALETTE = ['#90702C','#5A6067','#755C4A','#41474B'];
 const NAV = [
  ['journal','nav_journal','<path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/>']
@@ -135,6 +135,14 @@ D.local_pref=['Ma ville pour les infos locales','My city for local news','Mi ciu
 EXTRA_I18N.local_pref=['Meine Stadt für lokale Nachrichten','La mia città per le notizie locali','مدينتي للأخبار المحلية','我的城市与本地新闻'];
 D.lead_provisional=['Une provisoire : {c} rédactions françaises citées.','Provisional lead: {c} French newsrooms cited.','Portada provisional: {c} redacciones francesas citadas.'];
 EXTRA_I18N.lead_provisional=['Vorläufiger Aufmacher: {c} zitierte französische Redaktionen.','Apertura provvisoria: {c} redazioni francesi citate.','خبر رئيسي مؤقت: {c} جهات إعلامية فرنسية مستشهد بها.','暂定头条：引用了 {c} 家法国媒体。'];
+D.local_region=["Région", "Region", "Región"];EXTRA_I18N.local_region=["Region", "Regione", "المنطقة", "大区"];
+D.local_department=["Département", "Department", "Departamento"];EXTRA_I18N.local_department=["Département", "Dipartimento", "المقاطعة", "省"];
+D.local_commune=["Commune", "Town", "Municipio"];EXTRA_I18N.local_commune=["Gemeinde", "Comune", "البلدية", "市镇"];
+D.local_near=["Près de chez vous · {n}", "Near you · {n}", "Cerca de ti · {n}"];EXTRA_I18N.local_near=["In Ihrer Nähe · {n}", "Vicino a te · {n}", "بالقرب منك · {n}", "您所在的地方 · {n}"];
+D.local_count=["{n} actualités locales vérifiées", "{n} verified local stories", "{n} noticias locales verificadas"];EXTRA_I18N.local_count=["{n} geprüfte Lokalnachrichten", "{n} notizie locali verificate", "{n} أخبار محلية موثقة", "{n} 条已核实的本地资讯"];
+D.local_none=["Pas encore d’actualité vérifiée pour ce lieu.", "No verified local stories for this place yet.", "Aún no hay noticias verificadas de este lugar."];EXTRA_I18N.local_none=["Noch keine geprüften Nachrichten für diesen Ort.", "Nessuna notizia verificata per questo luogo.", "لا أخبار موثقة لهذا المكان بعد.", "该地区暂无已核实资讯。"];
+D.local_go=["Voir le local", "Local news", "Ver noticias locales"];EXTRA_I18N.local_go=["Lokalnachrichten", "Notizie locali", "الأخبار المحلية", "查看本地资讯"];
+D.local_published=["Information publiée le", "Published", "Publicado el"];EXTRA_I18N.local_published=["Veröffentlicht am", "Pubblicato il", "نُشر في", "发布日期："];
 function t(k, v){
  const row = D[k], idx=ORDER.indexOf(state.lang); let s = (idx>=3&&EXTRA_I18N[k]?.[idx-3]) || (row ? (row[idx] ?? row[0]) : k);
  if (v) for (const x in v) s = s.split('{'+x+'}').join(v[x]);
@@ -157,10 +165,23 @@ function setTheme(){let accent=/^#[A-Fa-f0-9]{6}$/.test(state.accent)?state.acce
 function isCurrent(){return data && data.date===currentDay();}
 
 // ---------- Sujets synthétisés ----------
+function normPlace(x){return String(x||'').replace(/\([^)]*\)/g,'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();}
 function localStories(d,p=place()){
- const region=p.mode==='default'?'52':String(p.region||'');
- const e=region&&d?.localEditions?.[region];
- return Array.isArray(e?.stories)?e.stories:[];
+ const region=String(p.region||''),dep=String(p.department||''),code=String(p.communeCode||''),name=normPlace(p.communeName||p.name);
+ if(p.country!=='FR'||!region||!d?.date)return [];
+ const seed=(d.localPilot?.stories||[]).filter(s=>d.date>=d.localPilot.date&&s.validUntil>=d.date);
+ const candidates=[...(d.localEditions?.[region]?.stories||[]),...seed];
+ const slots=[['region',1],['department',1],['commune',3]],chosen=[],ids=new Set(),urls=new Set();
+ const belongs=(s,level)=>{const a=s.localArea;if(!a||a.level!==level||String(a.region)!==region)return false;
+  if(level==='region')return true;
+  if(String(a.department)!==dep)return false;
+  if(level==='department')return true;
+  return code&&a.communeCode?String(a.communeCode)===code:!!name&&normPlace(a.name)===name;
+ };
+ for(const [level,n] of slots){let used=0;for(const s of candidates){if(used>=n)break;if(!s?.title||s.validUntil&&s.validUntil<d.date||ids.has(s.id)||!belongs(s,level))continue;
+  const links=(s.sources||[]).map(x=>safeUrl(x.link)).filter(Boolean);if(!links.length||links.some(x=>urls.has(x)))continue;
+  chosen.push(s);ids.add(s.id);links.forEach(x=>urls.add(x));used++;
+ }}return chosen;
 }
 function storiesOf(d){const s=d?.stories||{};const l=localStories(d);return ((s.france||[]).length+(s.monde||[]).length+l.length)>0?{...s,local:l}:null;}
 function allStories(d){const s=storiesOf(d);return s?[...(s.france||[]),...(s.monde||[]),...(s.local||[])]:[];}
@@ -182,10 +203,10 @@ function editionFeed(d,p=place()){
  const coverageRank=x=>x._raw||x._scope==='local'?0:Number.isInteger(x.coverage?.count)?x.coverage.count:countFR(x);
  const distinctSources=x=>new Set((x.sources||[]).filter(a=>a.name).map(a=>a.name)).size;
  const compareImportance=(a,b)=>coverageRank(b)-coverageRank(a)||Number(a._raw)-Number(b._raw)||Number(a._scope==='local')-Number(b._scope==='local')||distinctSources(b)-distinctSources(a)||Number(b._scope==='france')-Number(a._scope==='france');
- for(const scope of Object.keys(groups))groups[scope].sort(compareImportance);
+ for(const scope of ['france','monde'])groups[scope].sort(compareImportance);
  const day=Number(String(d?.date||'').slice(-2))||0, fr=day%2?7:6;
- const limits={local:7,france:fr,monde:13-fr}, toneNeed={positive:10,negative:10};
- const picked=[], used=new Set(), order=day%2?['local','france','monde']:['local','monde','france'];
+ const limits={local:0,france:10,monde:10}, toneNeed={positive:10,negative:10};
+ const picked=[], used=new Set(), order=day%2?['france','monde']:['monde','france'];
  function take(item){if(!item||used.has(item))return false;picked.push(item);used.add(item);return true;}
  function count(scope,tone){return picked.filter(x=>(!scope||x._scope===scope)&&(!tone||x._tone===tone)).length;}
  for(const scope of order){for(const tone of ['positive','negative']){
@@ -194,7 +215,7 @@ function editionFeed(d,p=place()){
  }}
  for(const scope of order)while(count(scope)<limits[scope]){
   const tone=count(null,'positive')<=count(null,'negative')?'positive':'negative', other=tone==='positive'?'negative':'positive';
-  const pool=groups[scope].filter(x=>!used.has(x));
+  const pool=groups[scope].filter(x=>!used.has(x)&&!x._raw);
   const choice=pool.find(x=>x._tone===tone&&count(null,tone)<10)||pool.find(x=>x._tone===other&&count(null,other)<10)||pool.find(x=>x._tone==='neutral')||pool.find(x=>!x._raw)||pool[0];
   if(!take(choice))break;
  }
@@ -234,7 +255,7 @@ function editionFeed(d,p=place()){
  }
  const ranked=[...picked].sort(compareImportance);
  const li=lead?ranked.indexOf(lead):-1;if(li>0)ranked.unshift(...ranked.splice(li,1));
- return ranked;
+ return ranked.concat(groups.local);
 }
 function translated(s){return state.lang!=='fr'&&s?.i18n?.[state.lang]||null;}
 function sx(s){const tr=translated(s);return tr?{...s,...tr}:s;}
@@ -301,7 +322,7 @@ function readingAid(s,x){
  if(rows.length<2)return '';
  return '<figure class="chart reading-aid"><ol>'+rows.map(row=>'<li><strong>'+esc(row[0])+'</strong><span>'+esc(row[1])+'</span></li>').join('')+'</ol></figure>';
 }
-function scopeName(scope){return scope==='local'?t('feed_local'):scope==='france'?t('france'):t('world');}
+function scopeName(scope,story){return scope==='local'&&story?.localArea?t('local_'+story.localArea.level)+' · '+story.localArea.name:scope==='local'?t('feed_local'):scope==='france'?t('france'):t('world');}
 function countryName(c){try{return new Intl.DisplayNames([LOC()],{type:'region'}).of(String(c).toUpperCase())||c;}catch(_){return c;}}
 function diversityLine(s){
  const src=(s.sources||[]).filter(a=>a&&a.name);if(!src.some(a=>a.country))return '';
@@ -319,7 +340,7 @@ function storyCard(s,total){
  const previous=`<button type="button" class="photo-page photo-prev" data-feed="-1" aria-label="${esc(t('feed_prev'))}" ${feedIndex===0?'disabled':''}><span aria-hidden="true">${rtl?'›':'‹'}</span></button>`;
  const following=`<button type="button" class="photo-page photo-next" data-feed="1" aria-label="${esc(t('feed_next_short'))}" ${feedIndex+1===total?'disabled':''}><span aria-hidden="true">${rtl?'‹':'›'}</span></button>`;
  const carousel=`<div class="story-visual-carousel">${visual}${previous}${following}</div>`;
- return `<article class="story" id="current-story" tabindex="-1" data-topic-color="${esc(s.topic||'general')}">${starBtn(s.id)}${carousel}<span class="eyebrow">${esc(scopeName(s._scope||s.scope))}${s.topic&&D['tp_'+s.topic]?' · '+esc(t('tp_'+s.topic)):''}</span><h3 tabindex="-1">${esc(x.title)}</h3>
+ return `<article class="story" id="current-story" tabindex="-1" data-topic-color="${esc(s.topic||'general')}">${starBtn(s.id)}${carousel}<span class="eyebrow">${esc(scopeName(s._scope||s.scope,s))}${s.topic&&D['tp_'+s.topic]?' · '+esc(t('tp_'+s.topic)):''}</span><h3 tabindex="-1">${esc(x.title)}</h3>${s._scope==='local'&&s.sources?.[0]?.publishedAt?`<p class="micro">${esc(t('local_published'))} ${esc(fmtDate(String(s.sources[0].publishedAt).slice(0,10)))}</p>`:''}
  ${contextHtml(x.context)}
  ${x.plain?`<div class="plain"><strong>${t('s_plain')}</strong> ${esc(String(x.plain).replace(/^(?:EN CLAIR|IN BRIEF|IN CLEAR|EN CLARO)\s*:\s*/i,''))}</div>`: ''}
  ${chartHtml(s)}
@@ -410,14 +431,17 @@ function qqoqcp(a){
  const available=fields.filter(k=>a?.[k]);
  return available.length?`<dl class="artwork-details">${available.map(k=>`<div><dt>${t('art_'+k)}</dt><dd>${esc(a[k])}</dd></div>`).join('')}</dl>`:'';
 }
+function localJump(feed){const p=place(),n=feed.filter(s=>s._scope==='local').length;if(!data)return '';
+ return '<section class="local-jump"><div><strong>'+esc(t('local_near',{n:p.communeName||p.name}))+'</strong><span class="micro">'+esc(n?t('local_count',{n}):t('local_none'))+'</span></div>'+(n?'<button class="mbtn ghost" data-local-jump="1">'+esc(t('local_go'))+' →</button>':'<button class="mbtn ghost" data-tab="settings">'+esc(t('local_pref'))+'</button>')+'</section>';}
 function journal(){
- const feed=editionFeed(data), key=(data?.date||'')+'|'+String(place().region||'');
+ const feed=editionFeed(data),p=place(),key=(data?.date||'')+'|'+[p.region,p.department,p.communeCode,p.name].join('|');
  if(key!==feedKey){feedIndex=0;feedKey=key;}
  feedIndex=Math.max(0,Math.min(feedIndex,feed.length-1));
  const item=feed[feedIndex], next=feed[feedIndex+1];
  const pager=item?(item._raw?`<div class="news-pager"><button class="mbtn ghost" data-feed="-1" ${feedIndex===0?'disabled':''}>${t('feed_prev')}</button><span class="micro" aria-live="polite">${t('feed_progress',{i:feedIndex+1,n:feed.length})}</span><button class="mbtn ghost" data-feed="1" ${feedIndex+1===feed.length?'disabled':''}>${t('feed_next_short')}</button></div>`:`<div class="news-progress"><button type="button" class="mobile-page-link" data-feed="-1" ${feedIndex===0?'disabled':''}>${esc(t('feed_prev').replace(/[‹›←→]/g,'').trim())}</button><span aria-live="polite">${t('feed_progress',{i:feedIndex+1,n:feed.length})}</span><button type="button" class="mobile-page-link" data-feed="1" ${feedIndex+1===feed.length?'disabled':''}>${esc(t('feed_next_short').replace(/[‹›←→]/g,'').trim())}</button></div>`):'';
- const preview=next?`<button type="button" class="news-next" data-feed="1"><span class="eyebrow">${t('feed_next')} · ${esc(scopeName(next._scope))}</span><strong>${esc(sx(next).title)}</strong><span aria-hidden="true">→</span></button>`:(item?`<p class="micro">${t('feed_end')}</p>`:'');
+ const preview=next?`<button type="button" class="news-next" data-feed="1"><span class="eyebrow">${t('feed_next')} · ${esc(scopeName(next._scope,next))}</span><strong>${esc(sx(next).title)}</strong><span aria-hidden="true">→</span></button>`:(item?`<p class="micro">${t('feed_end')}</p>`:'');
  return `${greeting()}${frontPage()}${header(t('nav_journal'),t('journal_k'))}
+ ${localJump(feed)}
  ${feed.length?`${pager}${item._raw?`<p class="micro">${t('raw_intro')}</p><div id="current-story" tabindex="-1">${mediaCard(item)}</div>`:storyCard(item,feed.length)}${preview}` : infoEmpty(t('empty_news'),t('empty_news_d'))}
  <section class="subsection culture-callout"><h2 class="section-heading">${t('culture_view')}</h2><button class="mbtn ghost" data-tab="culture">${t('feed_culture')} →</button></section>
  ${feedbackSection()}`;
@@ -474,13 +498,13 @@ function render(){
 // ---------- Données ----------
 async function requestJson(path){const r=await fetch(path,{cache:'no-store'});if(!r.ok)throw Error('HTTP '+r.status);return r.json();}
 function validateEdition(j){return j&&j.schemaVersion===2&&/^\d{4}-\d\d-\d\d$/.test(j.date)&&j.news&&typeof j.news==='object'&&Array.isArray(j.news.france)&&Array.isArray(j.news.monde);}
-async function loadLatest(){try{const j=await requestJson('./data/latest.json');if(!validateEdition(j))throw Error('Format inattendu');latest=j;data=j;state.selectedDate='';loadStatus='ready';networkFailure=!navigator.onLine;render();await refreshLocal();}catch(_){loadStatus='unavailable';if(!data)data=null;networkFailure=true;}render();}
+async function loadLatest(){try{const j=await requestJson('./data/latest.json');if(!validateEdition(j))throw Error('Format inattendu');try{const seed=await requestJson('./data/local-pilot.json');if(seed?.schemaVersion===1&&Array.isArray(seed.stories))j.localPilot=seed;}catch(_){}latest=j;data=j;state.selectedDate='';loadStatus='ready';networkFailure=!navigator.onLine;render();await refreshLocal();}catch(_){loadStatus='unavailable';if(!data)data=null;networkFailure=true;}render();}
 // Météo et carburants du lieu choisi (position de l'appareil, ville saisie, ou lieu par défaut).
 async function refreshLocal(){
  if(!latest)return;
  const before=place();
  try{
-  if((!before.region||!before.department)&&window.LBI_PLACE?.resolveLocation){
+  if((!before.region||!before.department||!before.communeCode)&&window.LBI_PLACE?.resolveLocation){
    const resolved=await window.LBI_PLACE.resolveLocation(before);
    if(resolved&&state.place===before){state.place=resolved;persist();}
   }
@@ -520,7 +544,7 @@ let swipeStart=null;
 document.addEventListener('touchstart',event=>{const target=event.target.closest?.('#current-story');if(!target||event.touches.length!==1||event.target.closest('button,a,summary,details,input,textarea,.chart')){swipeStart=null;return;}const p=event.touches[0];swipeStart={x:p.clientX,y:p.clientY,time:Date.now(),target};},{passive:true});
 document.addEventListener('touchcancel',()=>{swipeStart=null;},{passive:true});
 document.addEventListener('touchend',event=>{const start=swipeStart;swipeStart=null;if(!start||event.changedTouches.length!==1||Date.now()-start.time>900)return;const p=event.changedTouches[0],dx=p.clientX-start.x,dy=p.clientY-start.y;if(Math.abs(dx)<55||Math.abs(dx)<Math.abs(dy)*1.5)return;const step=(dx<0?1:-1)*(state.lang==='ar'?-1:1);changeFeed(step);},{passive:true});
-document.addEventListener('click',event=>{const el=event.target.closest('button');if(el?.id==='menu-toggle'){setMenu(!menuOpen);return;}if(menuOpen&&!event.target.closest('.menu-wrap'))setMenu(false);if(event.target.closest('#section-nav a'))setMenu(false);if(!el)return;if(el.dataset.headline){setMenu(false);state.tab='journal';feedIndex=0;render();const focus=$('current-story');focus?.focus({preventScroll:true});focus?.scrollIntoView({block:'start',behavior:'smooth'});return;}if(el.dataset.feed){changeFeed(Number(el.dataset.feed));}else if(el.dataset.topic){state.topic=el.dataset.topic;render();}else if(el.dataset.geo){useGeolocation(false);}else if(el.dataset.pick){pickCity(Number(el.dataset.pick));}else if(el.dataset.lang){if(LANGS[el.dataset.lang]){state.lang=el.dataset.lang;persist();render();}}else if(el.dataset.tab){setMenu(false);state.tab=el.dataset.tab;render();window.scrollTo(0,0);}else if(el.dataset.save){toggleSaved(el.dataset.save);}else if(el.dataset.size){state.size=Math.max(15,Math.min(23,state.size+Number(el.dataset.size)));persist();render();}else if(el.dataset.theme){state.theme=el.dataset.theme;persist();render();}else if(el.dataset.accent){state.accent=el.dataset.accent;persist();render();}else if(el.dataset.refresh){loadLatest();}});
+document.addEventListener('click',event=>{const el=event.target.closest('button');if(el?.id==='menu-toggle'){setMenu(!menuOpen);return;}if(menuOpen&&!event.target.closest('.menu-wrap'))setMenu(false);if(event.target.closest('#section-nav a'))setMenu(false);if(!el)return;if(el.dataset.localJump){const i=editionFeed(data).findIndex(s=>s._scope==='local');if(i>=0){feedIndex=i;render();$('current-story')?.scrollIntoView({block:'start',behavior:'smooth'});}return;}if(el.dataset.headline){setMenu(false);state.tab='journal';feedIndex=0;render();const focus=$('current-story');focus?.focus({preventScroll:true});focus?.scrollIntoView({block:'start',behavior:'smooth'});return;}if(el.dataset.feed){changeFeed(Number(el.dataset.feed));}else if(el.dataset.topic){state.topic=el.dataset.topic;render();}else if(el.dataset.geo){useGeolocation(false);}else if(el.dataset.pick){pickCity(Number(el.dataset.pick));}else if(el.dataset.lang){if(LANGS[el.dataset.lang]){state.lang=el.dataset.lang;persist();render();}}else if(el.dataset.tab){setMenu(false);state.tab=el.dataset.tab;render();window.scrollTo(0,0);}else if(el.dataset.save){toggleSaved(el.dataset.save);}else if(el.dataset.size){state.size=Math.max(15,Math.min(23,state.size+Number(el.dataset.size)));persist();render();}else if(el.dataset.theme){state.theme=el.dataset.theme;persist();render();}else if(el.dataset.accent){state.accent=el.dataset.accent;persist();render();}else if(el.dataset.refresh){loadLatest();}});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menuOpen){setMenu(false);$('menu-toggle')?.focus();}});
 document.addEventListener('submit',event=>{if(event.target.id==='city-form'){event.preventDefault();searchCity(event.target.querySelector('input')?.value);}});
 document.addEventListener('change',event=>{if(event.target.id==='edition-select')selectArchive(event.target.value);else if(event.target.id==='lang'&&LANGS[event.target.value]){state.lang=event.target.value;persist();render();}});

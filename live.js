@@ -6,7 +6,7 @@
 // sont envoyées à ces services publics pour obtenir les données locales.
 (function(){
  const RADIUS_KM=30;
- const DEFAULT_PLACE={name:'Montaigu-Vendée',lat:46.97,lon:-1.31,country:'FR',mode:'default',region:'52',department:'85',departmentName:'Vendée'};
+ const DEFAULT_PLACE={name:'Montaigu-Vendée',lat:46.97,lon:-1.31,country:'FR',mode:'default',region:'52',department:'85',departmentName:'Vendée',communeCode:'85146',communeName:'Montaigu-Vendée'};
  const r2=x=>Math.round(Number(x)*100)/100;
  async function getJson(url){const c=new AbortController(),timer=setTimeout(()=>c.abort(),12000);try{const r=await fetch(url,{signal:c.signal});if(!r.ok)throw Error('HTTP '+r.status);return await r.json();}finally{clearTimeout(timer);}}
  const deptCode=x=>/^(?:[0-9]{2,3}|2[AB])$/.test(String(x||''));
@@ -18,14 +18,14 @@
   if(q.mode==='default'&&q.name===DEFAULT_PLACE.name&&q.lat===DEFAULT_PLACE.lat&&q.lon===DEFAULT_PLACE.lon)return {...q,...DEFAULT_PLACE};
   if(q.country!=='FR'&&q.country!=='XX')return {...q,region:'',department:'',departmentName:''};
   try{
-   if(q.country==='FR'&&deptCode(q.department)&&regionCode(q.region)){
+   if(q.country==='FR'&&deptCode(q.department)&&regionCode(q.region)&&q.communeCode){
     if(q.departmentName)return q;
    }else{
-    q.department='';q.departmentName='';q.region='';
-    const j=await getJson(`https://geo.api.gouv.fr/communes?lat=${q.lat}&lon=${q.lon}&fields=nom,codeDepartement,codeRegion&format=json`);
+    q.department='';q.departmentName='';q.region='';q.communeCode='';q.communeName='';
+    const j=await getJson(`https://geo.api.gouv.fr/communes?lat=${q.lat}&lon=${q.lon}&fields=nom,code,codeDepartement,codeRegion&format=json`);
     const cs=Array.isArray(j)?j.filter(x=>deptCode(x.codeDepartement)&&regionCode(x.codeRegion)):[];
     if(!cs.length||new Set(cs.map(x=>x.codeDepartement+'-'+x.codeRegion)).size>1)return q;
-    const c=cs[0];q.country='FR';q.department=String(c.codeDepartement);q.region=String(c.codeRegion);
+    const c=cs[0];q.country='FR';q.department=String(c.codeDepartement);q.region=String(c.codeRegion);if(cs.length===1){q.communeCode=String(c.code||'');q.communeName=c.nom||'';}
     if(q.mode==='gps')q.name=c.nom||q.name;
    }
    const d=await getJson(`https://geo.api.gouv.fr/departements/${encodeURIComponent(q.department)}`);

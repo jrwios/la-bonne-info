@@ -18,7 +18,7 @@ const PER_FEED = 8;
 // suivant son lieu et son actualité. Les 10 nouvelles positives et 10 négatives sont
 // sélectionnées à l'affichage, sans inventer ni reclasser les faits pour remplir un quota.
 const TARGET = { france: 14, monde: 14, local: 12 };
-const EDITORIAL_VERSION = 'contexte-3-enjeux-3-ton-adulte-une-v5';
+const EDITORIAL_VERSION = 'contexte-3-enjeux-3-ton-adulte-une-local-v6';
 const TOPICS = new Set(['politique', 'economie', 'societe', 'justice', 'sport', 'culture', 'sciences_tech', 'sante', 'environnement', 'international']);
 // Fournisseurs d'IA, essayés dans cet ordre. Il suffit d'en avoir un ; avec plusieurs, le suivant prend le relais
 // quand le précédent est surchargé ou en panne.
@@ -98,6 +98,10 @@ const FEEDS = {
 const LOCAL_FEEDS = {
   '52': { name: 'Pays de la Loire', feeds: [
     ['France 3 Pays de la Loire', 'https://france3-regions.franceinfo.fr/pays-de-la-loire/rss', 'fr', 'FR', 0],
+    ['France 3 Vendée', 'https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/rss', 'fr', 'FR', 0],
+    ['France 3 Loire-Atlantique', 'https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/rss', 'fr', 'FR', 0],
+    ['Ville de Montaigu-Vendée', 'https://www.montaigu-vendee.com/actualite/feed/', 'fr', 'FR', 0, 24*21],
+    ['Terres de Montaigu', 'https://www.terresdemontaigu.fr/actualite/feed/', 'fr', 'FR', 0, 24*21],
     ['ici Loire Océan', 'https://www.ici.fr/rss/loire-ocean/rubrique/infos.xml', 'fr', 'FR', 0],
     ['ici Mayenne', 'https://www.ici.fr/rss/mayenne/rubrique/infos.xml', 'fr', 'FR', 0],
     ['ici Maine', 'https://www.ici.fr/rss/maine/rubrique/infos.xml', 'fr', 'FR', 0],
@@ -164,10 +168,10 @@ function parseFeed(xml) {
   });
 }
 
-async function readFeed([name, url, lang, country, lean]) {
+async function readFeed([name, url, lang, country, lean, maxAge=MAX_AGE_H]) {
   try {
     const xml = await (await get(url, 'application/rss+xml, application/xml, text/xml')).text();
-    const min = Date.now() - MAX_AGE_H * 3600e3;
+    const min = Date.now() - maxAge * 3600e3;
     const items = parseFeed(xml)
       .filter(a => a.title && /^https:\/\//.test(a.link) && a.publishedAt && new Date(a.publishedAt).getTime() >= min && new Date(a.publishedAt).getTime() <= Date.now() + 3600e3)
       .map(a => ({ id: 'a' + sha(a.link).slice(0, 10), ...a, source: name, lang, country, lean }))
@@ -413,7 +417,7 @@ function cleanDiagram(d, items, allowed) {
 // au moins une commune principale ou un département de la région.
 const LOCAL_MENTIONS = /pays de la loire|vendée|vend[ée]en|loire[- ]atlantique|maine[- ]et[- ]loire|mayenne|mayennais|sarthe|sarthois|nantes|nantais|saint[- ]nazaire|cholet|clisson|montaigu|la roche[- ]sur[- ]yon|le mans|manceau|laval|angers|angevin|chantonnay|challans|les sables[- ]d.olonne|fontenay[- ]le[- ]comte|saumur|ancenis|pornic/i;
 function isLocalEvidence(src) {
-  return LOCAL_MENTIONS.test(sourceText(src)) || LOCAL_MENTIONS.test(src.link.replace(/-/g,' '));
+  return LOCAL_MENTIONS.test(sourceText(src)) || LOCAL_MENTIONS.test(src.link.replace(/-/g,' ')) || /^France 3 (?:Vendée|Loire-Atlantique)$/.test(src.source) || /^(Ville de Montaigu-Vendée|Terres de Montaigu)$/.test(src.source);
 }
 // Mesure dans l'échantillon réellement lu, non dans toute la presse française.
 // Seuls les médias généralistes français de la liste nationale (et les deux
@@ -482,11 +486,33 @@ function balancedCandidates(stories, n) {
   // Préserver le classement d'importance d'origine dans chaque réserve.
   return stories.filter(s => used.has(s.id));
 }
+
+const normalizePlace=v=>String(v||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const mentions=(txt,name)=>(' '+normalizePlace(txt)+' ').includes(' '+normalizePlace(name)+' ');
+const LOCAL_DEPTS={'44':'Loire-Atlantique','49':'Maine-et-Loire','53':'Mayenne','72':'Sarthe','85':'Vendée'};
+async function regionCommunes(){
+ try{const j=await (await get('https://geo.api.gouv.fr/regions/52/communes?fields=nom,code,codeDepartement&format=json','application/json')).json();return j.filter(c=>c.nom&&c.code&&LOCAL_DEPTS[c.codeDepartement]&&normalizePlace(c.nom).length>=5);}
+ catch(e){console.warn('Communes indisponibles :',e.message);return [{nom:'Montaigu-Vendée',code:'85146',codeDepartement:'85'}];}
+}
+function classifyLocal(story,communes){
+ const inputs=(story._items||[]), text=[story.title,...inputs.map(x=>x.title)].join(' '), titles=inputs.map(x=>x.title).join(' ');
+ const byName=communes.filter(c=>mentions(titles,c.nom));
+ const dedup=[...new Map(byName.map(c=>[c.code,c])).values()];
+ const depts=new Set(Object.entries(LOCAL_DEPTS).filter(([code,label])=>mentions(titles,label)||inputs.some(x=>x.source==='France 3 '+label)).map(([code])=>code));
+ // Named official communes are a precise match only if the other evidence is consistent.
+ if(dedup.length===1){const c=dedup[0];if(!depts.size||depts.size===1&&depts.has(c.codeDepartement))return {level:'commune',region:'52',department:c.codeDepartement,communeCode:c.code,name:c.nom};}
+ dedup.forEach(c=>depts.add(c.codeDepartement));
+ if(depts.size===1){const [department]=depts;return {level:'department',region:'52',department,name:LOCAL_DEPTS[department]};}
+ if(depts.size>1||mentions(titles,'Pays de la Loire'))return {level:'region',region:'52',name:'Pays de la Loire'};
+ return null;
+}
+function validEditorial(story,date){return story?.localArea&&story.validUntil>=date&&story.sources?.length;}
+
 async function synthesize(scope, items, n, monitored, measuredAt) {
   if (!items.length) return [];
   const lines = items.map((a, i) => `#${i + 1} [${a.source} · ${a.country} · ${a.lang}] ${a.title}${a.summary ? ' — ' + a.summary.slice(0, 300) : ''}`).join('\n');
   const label = scope === 'france' ? "l'actualité nationale française (faits d'ampleur nationale ; pas les faits exclusivement locaux)" :
-    scope === 'local' ? "l'actualité réellement locale ou régionale des Pays de la Loire (Vendée, Loire-Atlantique, Maine-et-Loire, Mayenne, Sarthe). Les informations nationales et internationales sont à exclure." :
+    scope === 'local' ? "l'actualité réellement locale ou régionale des Pays de la Loire (Vendée, Loire-Atlantique, Maine-et-Loire, Mayenne, Sarthe). Les informations nationales et internationales sont à exclure. Donner la priorité aux informations de Montaigu-Vendée, à la Vendée et aux décisions concernant toute la région. Préférer des informations récentes ou des dispositions encore applicables ; ne pas présenter un ancien événement terminé comme nouveau. Pour les sources institutionnelles, attribuer explicitement les annonces." :
     "l'actualité internationale (hors sujets concernant surtout la France)";
   const user = `Choisis jusqu'à ${n + 6} sujets importants de ${label} parmi les articles ci-dessous. Constitue une réserve avec autant de faits positifs que négatifs si possible, de plusieurs rubriques ; ne force aucun quota. Mets moins de sujets si la matière manque. Priorité : inclure l'événement le plus repris dans les médias français, quelle que soit sa tonalité, et renseigner coverageSources.\n\n${lines}`;
   const out = await claude({ role: 'synth', system: SYNTH_SYSTEM, user, maxTokens: 16000, parse: parseJson });
@@ -585,10 +611,11 @@ async function previous() { try { return JSON.parse(await readFile(new URL('data
 
 // ---------- Programme principal ----------
 const prev = await previous();
-const [fr, mo, localResults] = await Promise.all([
+const [fr, mo, localResults, communes] = await Promise.all([
   Promise.all(FEEDS.france.map(readFeed)),
   Promise.all(FEEDS.monde.map(readFeed)),
   Promise.all(LOCAL_FEEDS['52'].feeds.map(readFeed)),
+  regionCommunes(),
 ]);
 const allFr = fr.flatMap(r => r.items), allMo = mo.flatMap(r => r.items), allLocal = localResults.flatMap(r=>r.items);
 const pool = [...new Map([...allFr, ...allMo].map(a => [a.link, a])).values()];
@@ -624,7 +651,7 @@ if (!HAS_AI) {
     } catch (e) { console.warn('Synthèse Monde KO :', e.message); }
     try { sl = await synthesize('local', localPool, TARGET.local);
       const seen = new Set([...sf,...sm].flatMap(s => s.sources.map(x => x.link)));
-      sl = sl.filter(s => !s.sources.some(x => seen.has(x.link)));
+      sl = sl.filter(s => !s.sources.some(x => seen.has(x.link))).map(s=>({...s,localArea:classifyLocal(s,communes)})).filter(s=>s.localArea);
     } catch (e) { console.warn('Synthèse locale KO :', e.message); }
     lead=chooseLead(sf,sm);
     await Promise.all([addImages(sf), addImages(sm), addImages(sl)]);
@@ -644,6 +671,15 @@ if (!HAS_AI) {
   }
 }
 
+// Réserve locale éditoriale limitée dans le temps, vérifiée et sourcée. Le générateur n'invente pas de nouvelles locales.
+try {
+ const pilot=JSON.parse(await readFile(new URL('data/local-pilot.json',ROOT),'utf8'));
+ if(pilot.date<=today){const auto=(localEditions['52']?.stories||[]).filter(s=>s.localArea&&(!s.validUntil||s.validUntil>=today));
+  const ids=new Set(auto.map(x=>x.id)),urls=new Set(auto.flatMap(x=>(x.sources||[]).map(a=>a.link)));
+  for(const s of pilot.stories||[]){if(!validEditorial(s,today)||ids.has(s.id)||s.sources.some(a=>urls.has(a.link)))continue;auto.push(s);ids.add(s.id);s.sources.forEach(a=>urls.add(a.link));}
+  localEditions={...localEditions,'52':{name:LOCAL_FEEDS['52'].name,stories:auto}};
+ }
+} catch(e){console.warn('Réserve locale éditoriale indisponible :',e.message);}
 const culture = await addCultureImages((prev?.culture || []).filter(e => e.end >= today), prev?.culture);
 await updateFuelHistory();
 const keepPrev = prev && prev.date === today;
@@ -663,13 +699,9 @@ const edition = {
   status: (() => {
     const a=stories.france||[], b=stories.monde||[], c=localEditions['52']?.stories||[];
     const count=(arr,v)=>arr.filter(s=>s.valence===v).length;
-    // Une édition est complète uniquement si 20 sujets équilibrés existent
-    // réellement, avec 7 locaux et 6/7 nationaux/internationaux.
-    const canChoose=(arr,k,pos)=>count(arr,'positive')>=pos && count(arr,'negative')>=k-pos;
-    for (const [fr,mo] of [[6,7],[7,6]]) for(let fp=0;fp<=fr;fp++) for(let mp=0;mp<=mo;mp++) {
-      const lp=10-fp-mp;
-      if(lp>=0&&lp<=7&&canChoose(a,fr,fp)&&canChoose(b,mo,mp)&&canChoose(c,7,lp)) return 'complète';
-    }
+    // Vingt actualités générales équilibrées ; cinq locales distinctes lorsque disponibles.
+    const general=[...a,...b];const localLevels=l=>c.filter(s=>s.localArea?.level===l);
+    if(count(general,'positive')>=10&&count(general,'negative')>=10&&localLevels('region').length>=1&&localLevels('department').length>=1&&localLevels('commune').length>=3)return 'complète';
     return 'partielle';
   })(),
   stories, localEditions, storiesAt, inputHash, synthStatus, lead,
