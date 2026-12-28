@@ -586,6 +586,12 @@
             ],
             "chart": null
           }
+        },
+        "summaryImage": {
+          "kind": "ai",
+          "url": "./assets/culture/cinema-illustration.webp",
+          "link": "./assets/culture/cinema-illustration.webp",
+          "credit": "Illustration originale générée par IA (non documentaire)."
         }
       },
       {
@@ -2091,7 +2097,13 @@
     "stake": "Le cinéma devient un puissant moyen de diffusion de la musique et de la culture.",
     "relation": "L'anniversaire du cinéma invite à découvrir la rencontre de l'image, du mouvement et de la chanson.",
     "source": "Library of Congress — U.S. Copyright Office",
-    "sourceUrl": "https://blogs.loc.gov/copyright/2025/01/lifecycle-of-copyright-1929-works-in-the-public-domain/"
+    "sourceUrl": "https://blogs.loc.gov/copyright/2025/01/lifecycle-of-copyright-1929-works-in-the-public-domain/",
+    "image": {
+      "kind": "ai",
+      "url": "./assets/culture/singin-rain-illustration.webp",
+      "link": "./assets/culture/singin-rain-illustration.webp",
+      "credit": "Illustration originale générée par IA (non documentaire)."
+    }
   },
   "film": {
     "title": "Sortie d’usine",
@@ -2106,7 +2118,15 @@
     "stake": "Un simple moment de la vie quotidienne peut devenir un témoignage historique.",
     "relation": "Le film illustre les premiers pas du cinéma, célébrés ce 28 décembre.",
     "source": "Institut Lumière — Les nouvelles Sorties d’usine",
-    "sourceUrl": "https://www.institut-lumiere.org/nouvelles-sorties-d-usines-2026"
+    "sourceUrl": "https://www.institut-lumiere.org/nouvelles-sorties-d-usines-2026",
+    "image": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Sortie-usine-Lumiere-versions.jpg",
+      "link": "https://upload.wikimedia.org/wikipedia/commons/1/18/Sortie-usine-Lumiere-versions.jpg",
+      "credit": "Trois photogrammes authentiques — Louis Lumière (1895–1896), Collection Institut Lumière ; montage Manuel Schmalstieg, Wikimedia Commons",
+      "license": "Domaine public",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sortie-usine-Lumiere-versions.jpg"
+    }
   },
-  "cultureUpdatedAt": "2026-12-28T15:15:57.763Z"
+  "cultureUpdatedAt": "2026-12-28T15:56:09.312Z"
 }

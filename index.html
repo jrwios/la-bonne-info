@@ -20,12 +20,13 @@
 <body>
  <div class="topline" id="topline">Tous droits réservés à LUDOVIC BROCHARD-PIEL</div>
  <header class="container">
-  <div class="masthead"><div class="masthead-brand"><div class="masthead-title"><div class="kicker" id="kicker">Une info non partisane</div><h1 class="brand">LA BONNE <b>INFO</b></h1><p class="tagline" id="tagline">c’est celle que les autres n’ont pas</p></div></div><figure class="daily-city" id="daily-city" hidden><div class="city-banner"><img id="daily-city-photo" alt="" width="1280" height="720" decoding="async" fetchpriority="high"></div><figcaption id="daily-city-caption" class="city-credit"></figcaption></figure></div>
+  <div class="masthead"><div class="masthead-brand"><div class="menu-wrap"><button id="menu-toggle" class="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="section-nav"><span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span></button><nav class="section-nav" id="section-nav" hidden aria-label="Rubriques"><button type="button" data-tab="settings" aria-current="false">Préférences de lecture</button><button type="button" data-tab="journal" aria-current="page">Actu</button><button type="button" data-tab="culture" aria-current="false">Culture</button><button type="button" data-tab="weather" aria-current="false">Météo</button><a class="photo-link" href="https://ludo-photo.com/" target="_blank" rel="noopener noreferrer">ludo-photo</a></nav></div><div class="masthead-title"><div class="kicker" id="kicker">Une info non partisane</div><h1 class="brand">LA BONNE <b>INFO</b></h1><p class="tagline" id="tagline">c’est celle que les autres n’ont pas</p></div></div><figure class="daily-city" id="daily-city" hidden><div class="city-banner"><img id="daily-city-photo" alt="" width="1280" height="720" decoding="async" fetchpriority="high"></div><figcaption id="daily-city-caption" class="city-credit"></figcaption></figure></div>
+  <section id="headline-strip" class="headline-strip" hidden></section>
   <div class="datebar"><span id="today">—</span><span class="datebar-right"><select id="lang" aria-label="Langue / Language"></select><span class="date-chip" id="edition-chip">…</span></span></div>
-  <nav class="section-nav" id="section-nav" aria-label="Rubriques"><button type="button" data-tab="settings" aria-current="false">Préférences de lecture</button><button type="button" data-tab="journal" aria-current="page">Actu</button><button type="button" data-tab="culture" aria-current="false">Culture</button><button type="button" data-tab="weather" aria-current="false">Météo</button><a class="photo-link" href="https://ludo-photo.com/" target="_blank" rel="noopener noreferrer">ludo-photo</a></nav>
+
   <div class="alert" id="info-banner" role="status">…</div>
  </header>
  <main class="container" id="app" tabindex="-1"><div class="page"><p>…</p></div></main>
- <nav class="bottom-nav" aria-label="Menu" id="nav"></nav>
+ <nav class="bottom-nav" aria-label="Menu" id="nav" hidden></nav>
 </body>
 </html>

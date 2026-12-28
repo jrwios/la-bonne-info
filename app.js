@@ -128,6 +128,9 @@ if(state.designVersion!=='city-20261228-v2'){state.theme='dark';state.accent='#9
 if(!PALETTE.includes(state.accent))state.accent='#90702C';
 let data = null, latest = null, archiveIndex = [], loadStatus = 'loading', networkFailure = false;
 
+D.feed_next_short=['Suivante ›','Next ›','Siguiente ›'];EXTRA_I18N.feed_next_short=['Weiter ›','Successiva ›','التالي ‹','下一条 ›'];
+D.headline_label=['À LA UNE','TOP STORY','PORTADA'];EXTRA_I18N.headline_label=['SCHLAGZEILE','IN PRIMO PIANO','الخبر الرئيسي','头条'];
+D.ai_image_note=['Illustration originale générée par IA (non documentaire).','Original AI-generated illustration (not documentary).','Ilustración original generada por IA (no documental).'];EXTRA_I18N.ai_image_note=['Originelle KI-generierte Illustration (kein Dokumentarfoto).','Illustrazione originale generata con IA (non documentaria).','رسم توضيحي أصلي مولّد بالذكاء الاصطناعي (ليس صورة وثائقية).','原创人工智能生成插图（非纪实照片）。'];
 D.local_pref=['Ma ville pour les infos locales','My city for local news','Mi ciudad para noticias locales'];
 EXTRA_I18N.local_pref=['Meine Stadt für lokale Nachrichten','La mia città per le notizie locali','مدينتي للأخبار المحلية','我的城市与本地新闻'];
 D.lead_provisional=['Une provisoire : {c} rédactions françaises citées.','Provisional lead: {c} French newsrooms cited.','Portada provisional: {c} redacciones francesas citadas.'];
@@ -143,6 +146,7 @@ function place(){const p=state.place;return p&&Number.isFinite(p.lat)&&Number.is
 function persist(){try {localStorage.setItem('lbi-v5', JSON.stringify({designVersion:state.designVersion,theme:state.theme,size:state.size,accent:state.accent,saved:state.saved,place:state.place,lang:state.lang,profile:state.profile}));}catch(_){}}
 function esc(x){return String(x ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function safeUrl(u){try{const p=new URL(String(u));return p.protocol==='https:'?p.href:null}catch(_){return null}}
+function imageLocation(im,value){if(im?.kind==='ai'&&/^\.\/assets\/culture\/[a-z0-9-]+\.webp$/.test(String(value||'')))return value;return safeUrl(value);}
 function link(u,label,cl='link'){const valid=safeUrl(u);return valid?`<a href="${esc(valid)}" target="_blank" rel="noopener noreferrer" class="${cl}">${esc(label)}</a>`:'';}
 function parseISO(value){const x=new Date(value);return Number.isFinite(x.getTime())?x:null;}
 function fmtDatetime(v){const d=parseISO(v);return d?fmt({day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}).format(d):t('date_na');}
@@ -236,8 +240,8 @@ function translated(s){return state.lang!=='fr'&&s?.i18n?.[state.lang]||null;}
 function sx(s){const tr=translated(s);return tr?{...s,...tr}:s;}
 function sourceNames(s){return [...new Set((s.sources||[]).map(a=>a.name))].join(', ');}
 function cover(s){
- const im=s.image;if(!im||!safeUrl(im.url))return '';
- return `<figure class="cover"><img data-cover="1" src="${esc(safeUrl(im.url))}" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption><details class="image-sources"><summary>${esc(t('s_sources'))}</summary>${(link(im.link,t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''}),'micro')||esc(t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''})))}</details></figcaption></figure>`;
+ const im=s.image;if(!im||!imageLocation(im,im.url))return '';
+ return `<figure class="cover"><img data-cover="1" src="${esc(imageLocation(im,im.url))}" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption><details class="image-sources"><summary>${esc(t('s_sources'))}</summary>${im.kind==='ai'?esc(t('ai_image_note')):(link(im.link,t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''}),'micro')||esc(t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''})))}</details></figcaption></figure>`;
 }
 function starBtn(id){const fav=state.saved?.[id];return `<button class="star" data-save="${esc(id)}" aria-pressed="${!!fav}" title="${esc(fav?t('unsave'):t('save'))}" aria-label="${esc(fav?t('unsave'):t('save'))}">${fav?'★':'☆'}</button>`;}
 function topicArt(k){return window.LBI_ART&&k?window.LBI_ART.banner(k,t('tp_'+k)):'';}
@@ -407,7 +411,7 @@ function journal(){
  if(key!==feedKey){feedIndex=0;feedKey=key;}
  feedIndex=Math.max(0,Math.min(feedIndex,feed.length-1));
  const item=feed[feedIndex], next=feed[feedIndex+1];
- const pager=item?`<div class="news-pager"><button class="mbtn ghost" data-feed="-1" ${feedIndex===0?'disabled':''}>${t('feed_prev')}</button><span class="micro" aria-live="polite">${t('feed_progress',{i:feedIndex+1,n:feed.length})}</span></div>`:'';
+ const pager=item?`<div class="news-pager"><button class="mbtn ghost" data-feed="-1" ${feedIndex===0?'disabled':''}>${t('feed_prev')}</button><span class="micro" aria-live="polite">${t('feed_progress',{i:feedIndex+1,n:feed.length})}</span><button class="mbtn ghost" data-feed="1" ${feedIndex+1===feed.length?'disabled':''}>${t('feed_next_short')}</button></div>`:'';
  const preview=next?`<button type="button" class="news-next" data-feed="1"><span class="eyebrow">${t('feed_next')} · ${esc(scopeName(next._scope))}</span><strong>${esc(sx(next).title)}</strong><span aria-hidden="true">→</span></button>`:(item?`<p class="micro">${t('feed_end')}</p>`:'');
  return `${greeting()}${frontPage()}${header(t('nav_journal'),t('journal_k'))}
  ${feed.length?`${pager}${item._raw?`<p class="micro">${t('raw_intro')}</p><div id="current-story" tabindex="-1">${mediaCard(item)}</div>`:storyCard(item)}${preview}` : infoEmpty(t('empty_news'),t('empty_news_d'))}
@@ -416,15 +420,15 @@ function journal(){
 }
 function cultureTranslationNote(a){return state.lang!=='fr'&&a&&!translated(a)?'<p class="micro">'+t('s_notrans')+'</p>':'';}
 function cultureImage(im,title){
- if(!im||!safeUrl(im.url))return '';
- const u=safeUrl(im.url), full=safeUrl(im.link)||u, credit=im.credit||'', license=im.license||'';
- return `<figure class="culture-image"><a href="${esc(full)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t('image_enlarge',{n:title}))}"><img src="${esc(u)}" loading="lazy" alt="${esc(title)}" referrerpolicy="no-referrer"><span class="micro">${t('image_enlarge',{n:''})} ↗</span></a><figcaption class="micro"><details class="image-sources"><summary>${esc(t('s_sources'))}</summary>${link(im.link,credit)||esc(credit)}${license?' · '+(link(im.licenseUrl,license)||esc(license)):''}</details></figcaption></figure>`;
+ if(!im||!imageLocation(im,im.url))return '';
+ const u=imageLocation(im,im.url), full=imageLocation(im,im.link)||u, credit=im.credit||'', license=im.license||'';
+ return `<figure class="culture-image"><a href="${esc(full)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t('image_enlarge',{n:title}))}"><img src="${esc(u)}" loading="lazy" alt="${esc(title)}" referrerpolicy="no-referrer"><span class="micro">${t('image_enlarge',{n:''})} ↗</span></a><figcaption class="micro"><details class="image-sources"><summary>${esc(t('s_sources'))}</summary>${im.kind==='ai'?esc(t('ai_image_note')):(link(im.link,credit)||esc(credit))}${license?' · '+(link(im.licenseUrl,license)||esc(license)):''}</details></figcaption></figure>`;
 }
 function culture(){
  const hist=sx((data?.history||[])[0]), arts=(data?.artworks||[]).map(sx);
  const h=hist?`<article class="story" data-topic-color="history"><span class="year">${esc(hist.year)}</span><h3>${esc(hist.title)}</h3>${cultureTranslationNote(hist)}${cultureImage(hist.image,hist.title)}${contextHtml(hist.context)}<h4>${t('s_summary')}</h4><p>${esc(hist.description)}</p>${qqoqcp(hist)}${stakeHtml(hist.stake)}<p class="micro">${link(hist.sourceUrl,hist.source)}</p></article>`:infoEmpty(t('hist_none'),t('hist_none_d'));
  const art=(kind)=>{const a=arts.find(x=>x.kind===kind);if(!a)return `<article class="story artwork"><span class="eyebrow">${t(kind==='photo'?'art_photo':'art_classic')}</span>${infoEmpty(t('art_none'))}</article>`;return `<article class="story artwork" data-topic-color="culture"><span class="eyebrow">${t(kind==='photo'?'art_photo':'art_classic')}</span><h3>${esc(a.title)}</h3>${cultureTranslationNote(a)}${cultureImage(a.image,a.title)}${qqoqcp(a)}${a.relation?`<aside class="stake-box"><h4>${t('art_relation')}</h4><p>${esc(a.relation)}</p></aside>`:''}<p class="micro">${link(a.sourceUrl,a.source)}</p></article>`;};
- const recit=(kind)=>{const a=sx(data?.[kind]), label=t('art_'+kind);return `<article class="story artwork" data-topic-color="culture"><span class="eyebrow">${esc(label)}</span>${a?`<h3>${esc(a.title)}</h3>${cultureTranslationNote(a)}${contextHtml(a.context)}${a.description?`<h4>${t('s_summary')}</h4><p>${esc(a.description)}</p>`:''}${qqoqcp(a)}${stakeHtml(a.stake)}${a.relation?`<aside class="stake-box"><h4>${t('art_relation')}</h4><p>${esc(a.relation)}</p></aside>`:''}<p class="micro">${link(a.sourceUrl,a.source)}</p>`:infoEmpty(t('art_none'))}</article>`;};
+ const recit=(kind)=>{const a=sx(data?.[kind]), label=t('art_'+kind);return `<article class="story artwork" data-topic-color="culture"><span class="eyebrow">${esc(label)}</span>${a?`<h3>${esc(a.title)}</h3>${cultureTranslationNote(a)}${cultureImage(a.image,a.title)}${contextHtml(a.context)}${a.description?`<h4>${t('s_summary')}</h4><p>${esc(a.description)}</p>`:''}${qqoqcp(a)}${stakeHtml(a.stake)}${a.relation?`<aside class="stake-box"><h4>${t('art_relation')}</h4><p>${esc(a.relation)}</p></aside>`:''}<p class="micro">${link(a.sourceUrl,a.source)}</p>`:infoEmpty(t('art_none'))}</article>`;};
  return `<button class="mbtn ghost" data-tab="journal">← ${t('nav_journal')}</button>${header(t('culture_h'),t('culture_k'))}<section class="subsection"><h2 class="section-heading">${t('history_section')}</h2>${h}</section><section class="subsection"><h2 class="section-heading">${t('art_h')}</h2>${recit('song')}${recit('film')}${art('classic')}${art('photo')}</section>`;
 }
 function mapSlot(k){return window.LBI_MAPS?window.LBI_MAPS.slot(k):'';}
@@ -442,6 +446,10 @@ function settings(){
 }
 function nationalWeather(){return window.LBI_FRANCE_WEATHER?.render()||infoEmpty(t('w_na'));}
 const PAGES={une:home,journal,culture,settings,weather:nationalWeather};
+let menuOpen=false;
+function setMenu(open){menuOpen=!!open;const nav=$('section-nav'),button=$('menu-toggle');if(nav)nav.hidden=!menuOpen;if(button){button.setAttribute('aria-expanded',String(menuOpen));button.setAttribute('aria-label',t('menu'));}}
+function renderHeadline(){const area=$('headline-strip');if(!area)return;const first=['journal','une'].includes(state.tab)&&data?editionFeed(data)[0]:null;area.hidden=!first;area.innerHTML=first?`<button class="headline-button" type="button" data-headline="1"><span class="headline-label">${esc(t('headline_label'))}</span><strong>${esc(sx(first).title)}</strong><span class="headline-arrow" aria-hidden="true">→</span></button>`:'';}
+
 function render(){
  setTheme();
  document.documentElement.lang=state.lang==='zh'?'zh-Hans':state.lang;
@@ -449,7 +457,7 @@ function render(){
  $('topline').textContent='Tous droits réservés à LUDOVIC BROCHARD-PIEL';$('kicker').textContent=t('kicker');$('tagline').textContent=t('tagline');
  $('today').textContent=fmt({weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());
  const sel=$('lang');sel.setAttribute('aria-label',t('lang_h'));sel.innerHTML=ORDER.map(l=>`<option value="${l}"${l===state.lang?' selected':''}>${LANGS[l][0]}</option>`).join('');
- const topNav=$('section-nav');if(topNav){topNav.setAttribute('aria-label',t('menu'));topNav.innerHTML=[['settings','prefs'],['journal','nav_journal'],['culture','nav_culture'],['weather','weather'],['ludo-photo','']].map(([id,key])=>id==='ludo-photo'?'<a class="photo-link" href="https://ludo-photo.com/" target="_blank" rel="noopener noreferrer">ludo-photo</a>':`<button type="button" data-tab="${id}" aria-current="${state.tab===id?'page':'false'}">${esc(t(key))}</button>`).join('');}
+ const topNav=$('section-nav');if(topNav){topNav.setAttribute('aria-label',t('menu'));topNav.innerHTML=[['settings','prefs'],['journal','nav_journal'],['culture','nav_culture'],['weather','weather'],['ludo-photo','']].map(([id,key])=>id==='ludo-photo'?'<a class="photo-link" href="https://ludo-photo.com/" target="_blank" rel="noopener noreferrer">ludo-photo</a>':`<button type="button" data-tab="${id}" aria-current="${state.tab===id?'page':'false'}">${esc(t(key))}</button>`).join('');}setMenu(menuOpen);renderHeadline();
  banner();
  const content=PAGES[state.tab]||home;
  $('app').innerHTML=`<div class="page">${content()}${(state.tab==='une'||state.tab==='journal')?staleNote():''}${footer()}</div>`;
@@ -503,7 +511,8 @@ function toggleSaved(id){
  else{const item=[...(data.news?.france||[]),...(data.news?.monde||[])].find(a=>a.id===id);if(!item)return;state.saved[id]={id:item.id,title:item.title,link:item.link,source:item.source,publishedAt:item.publishedAt};}
  persist();render();
 }
-document.addEventListener('click',event=>{const el=event.target.closest('button');if(!el)return;if(el.dataset.feed){feedIndex+=Number(el.dataset.feed);render();const focus=document.getElementById('current-story');focus?.focus({preventScroll:true});focus?.scrollIntoView({block:'start',behavior:'auto'});}else if(el.dataset.topic){state.topic=el.dataset.topic;render();}else if(el.dataset.geo){useGeolocation(false);}else if(el.dataset.pick){pickCity(Number(el.dataset.pick));}else if(el.dataset.lang){if(LANGS[el.dataset.lang]){state.lang=el.dataset.lang;persist();render();}}else if(el.dataset.tab){state.tab=el.dataset.tab;render();window.scrollTo(0,0);}else if(el.dataset.save){toggleSaved(el.dataset.save);}else if(el.dataset.size){state.size=Math.max(15,Math.min(23,state.size+Number(el.dataset.size)));persist();render();}else if(el.dataset.theme){state.theme=el.dataset.theme;persist();render();}else if(el.dataset.accent){state.accent=el.dataset.accent;persist();render();}else if(el.dataset.refresh){loadLatest();}});
+document.addEventListener('click',event=>{const el=event.target.closest('button');if(el?.id==='menu-toggle'){setMenu(!menuOpen);return;}if(menuOpen&&!event.target.closest('.menu-wrap'))setMenu(false);if(event.target.closest('#section-nav a'))setMenu(false);if(!el)return;if(el.dataset.headline){setMenu(false);state.tab='journal';feedIndex=0;render();const focus=$('current-story');focus?.focus({preventScroll:true});focus?.scrollIntoView({block:'start',behavior:'smooth'});return;}if(el.dataset.feed){feedIndex+=Number(el.dataset.feed);render();const focus=document.getElementById('current-story');focus?.focus({preventScroll:true});focus?.scrollIntoView({block:'start',behavior:'auto'});}else if(el.dataset.topic){state.topic=el.dataset.topic;render();}else if(el.dataset.geo){useGeolocation(false);}else if(el.dataset.pick){pickCity(Number(el.dataset.pick));}else if(el.dataset.lang){if(LANGS[el.dataset.lang]){state.lang=el.dataset.lang;persist();render();}}else if(el.dataset.tab){setMenu(false);state.tab=el.dataset.tab;render();window.scrollTo(0,0);}else if(el.dataset.save){toggleSaved(el.dataset.save);}else if(el.dataset.size){state.size=Math.max(15,Math.min(23,state.size+Number(el.dataset.size)));persist();render();}else if(el.dataset.theme){state.theme=el.dataset.theme;persist();render();}else if(el.dataset.accent){state.accent=el.dataset.accent;persist();render();}else if(el.dataset.refresh){loadLatest();}});
+document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menuOpen){setMenu(false);$('menu-toggle')?.focus();}});
 document.addEventListener('submit',event=>{if(event.target.id==='city-form'){event.preventDefault();searchCity(event.target.querySelector('input')?.value);}});
 document.addEventListener('change',event=>{if(event.target.id==='edition-select')selectArchive(event.target.value);else if(event.target.id==='lang'&&LANGS[event.target.value]){state.lang=event.target.value;persist();render();}});
 document.addEventListener('input',event=>{if(event.target.id==='search'){state.q=event.target.value;const area=$('favorite-list');if(area)area.innerHTML=favoriteCards();}});

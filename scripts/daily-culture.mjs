@@ -99,7 +99,7 @@ function commonsRecord(page, kind) {
   return { title, who:artist || 'Auteur non renseigné', when:date || 'Date non renseignée',
     where:location || 'Lieu non renseigné', medium:kind==='photo'?'Photographie': 'Image',
     description,evidence,source:'Wikimedia Commons',sourceUrl,
-    image:{url,link:original,credit:[artist,credit,'Wikimedia Commons'].filter(Boolean).join(' · '),...lic} };
+    image:{url,link:original,sourceUrl,credit:[artist,credit,'Wikimedia Commons'].filter(Boolean).join(' · '),...lic} };
 }
 
 async function commonsSearch(get, query) {
@@ -113,7 +113,7 @@ async function commonsSearch(get, query) {
 function commonsFilename(url) {
   try {
     const u = new URL(url);
-    if(u.hostname!=='upload.wikimedia.org' || !u.pathname.startsWith('/wikipedia/commons/')) return null;
+    if(!['upload.wikimedia.org','thumb.wikimedia.org'].includes(u.hostname) || !u.pathname.startsWith('/wikipedia/commons/')) return null;
     const a=u.pathname.split('/').filter(Boolean);
     const filename=a.includes('thumb') ? a[a.length-2] : a[a.length-1];
     return 'File:' + decodeURIComponent(filename);
@@ -240,7 +240,7 @@ async function mediaSearch(get, queries, kind) {
   const values=(Array.isArray(queries)?queries:[]).map(shortQuery).filter(Boolean).slice(0,3);
   const responses=await Promise.all(values.flatMap(q=>['fr','en'].map(lang=>{
     const params={action:'query',generator:'search',gsrnamespace:'0',gsrsearch:q,gsrlimit:'4',
-      prop:'extracts|info|pageprops',exintro:'1',explaintext:'1',exchars:'1800',inprop:'url',ppprop:'disambiguation',
+      prop:'extracts|info|pageprops|pageimages',piprop:'name|thumbnail',pithumbsize:'1200',pilicense:'free',exintro:'1',explaintext:'1',exchars:'1800',inprop:'url',ppprop:'disambiguation',
       format:'json',formatversion:'2'};
     return tryJson(get,api('https://'+lang+'.wikipedia.org/w/api.php',params));
   })));
@@ -252,9 +252,31 @@ async function mediaSearch(get, queries, kind) {
     if(/^(?:liste|list of|discographie|filmographie|discography|filmography)\b/i.test(title)) return null;
     if(kind==='song'&&!/(?:\best\b[^.!?]{0,80}\bchanson\b|\b(?:is|was)\b[^.!?]{0,110}\bsong\b|\(chanson\)|\(song\))/i.test(opening+' '+title)) return null;
     if(kind==='film'&&!/(?:\best\b[^.!?]{0,80}\bfilm\b|\b(?:is|was)\b[^.!?]{0,130}\bfilm\b|\(film[^)]*\))/i.test(opening+' '+title)) return null;
-    return {title,source:'Wikipédia — références de l’article',sourceUrl,evidence};
+    return {title,source:'Wikipédia — références de l’article',sourceUrl,evidence,thumbnail:page.thumbnail?.source||null};
   }).filter(Boolean);
   return [...new Map(found.map(x=>[x.title.toLocaleLowerCase('fr'),x])).values()].slice(0,12);
+}
+// Seule une image illustrative déjà associée à l’article d’origine est
+// candidate. On exige une copie Commons et des métadonnées de licence positives.
+// Les fichiers de musique, vidéos, partitions et paroles sont exclus.
+async function mediaIllustration(get,candidate,kind) {
+  const name=commonsFilename(candidate?.thumbnail);
+  if(!name||!/\.(?:jpg|jpeg|png|webp|tiff)$/i.test(name)) return null;
+  const url=api(COMMONS,{action:'query',titles:name,prop:'imageinfo',iiprop:'url|mime|extmetadata',
+    iiurlwidth:'1200',iiextmetadatalanguage:'en',format:'json',formatversion:'2'});
+  const data=await tryJson(get,url);
+  const c=commonsRecord(data?.query?.pages?.[0],'illustration');
+  if(!c) return null;
+  const meta=[name,c.title,c.description].filter(Boolean).join(' ');
+  // Ne jamais afficher une partition, un texte de paroles ou une transcription
+  // musicale, même sous la forme d’une photographie ou d’une pochette.
+  if(/sheet music|musical notation|lyrics|song text|lyric sheet|music score|manuscript score|partition|partitura|paroles|notenschrift|notenblatt|tablature|record label|disc label|label of .* record/i.test(meta)) return null;
+  // Pour une chanson, privilégier la photographie de son interprète ou
+  // d’une performance. Pour un film, accepter photographie/affiche/photogramme.
+  const allowed=kind==='song'?/photograph|photo\b|portrait|perform(?:ing|ance)|concert|on stage|en scène/i
+    :/photograph|photo\b|portrait|still\b|screencap|screenshot|film frame|poster|affiche|photogramme|film set|tournage|actor|actress/i;
+  if(!allowed.test(meta)) return null;
+  return c.image;
 }
 function validMedia(x) {
   return x&&x.title&&x.who&&x.what&&x.where&&x.when&&x.how&&x.why&&x.relation&&
@@ -343,8 +365,16 @@ export async function buildDailyCulture({today,prev,stories,get,claude,parseJson
         how:candidate.medium,why,relation,source:candidate.source,sourceUrl:candidate.sourceUrl,image:candidate.image});
     }
     const relationEvidence=[theme,...news.map(s=>s.title+' '+s.summary),history[0]?.description,history[0]?.year].filter(Boolean).join(' — ');
-    if(!song&&Number.isInteger(choice?.song?.index)) song=mediaRecord(songs[choice.song.index],choice.song,relationEvidence);
-    if(!film&&Number.isInteger(choice?.film?.index)) film=mediaRecord(films[choice.film.index],choice.film,relationEvidence);
+    if(!song&&Number.isInteger(choice?.song?.index)){
+      const candidate=songs[choice.song.index];
+      song=mediaRecord(candidate,choice.song,relationEvidence);
+      if(song) song.image=await mediaIllustration(get,candidate,'song');
+    }
+    if(!film&&Number.isInteger(choice?.film?.index)){
+      const candidate=films[choice.film.index];
+      film=mediaRecord(candidate,choice.film,relationEvidence);
+      if(film) film.image=await mediaIllustration(get,candidate,'film');
+    }
   } catch {
     // Une source indisponible ne doit jamais provoquer la publication de faits inventés.
   }
