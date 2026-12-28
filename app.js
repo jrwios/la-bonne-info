@@ -432,7 +432,7 @@ function render(){
  setTheme();
  document.documentElement.lang=state.lang==='zh'?'zh-Hans':state.lang;
  document.documentElement.dir=state.lang==='ar'?'rtl':'ltr';
- $('topline').textContent=t('topline');$('kicker').textContent=t('kicker');$('tagline').textContent=t('tagline');
+ $('topline').textContent='Tous droits réservés à LUDOVIC BROCHARD-PIEL';$('kicker').textContent=t('kicker');$('tagline').textContent=t('tagline');
  $('today').textContent=fmt({weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());
  const sel=$('lang');sel.setAttribute('aria-label',t('lang_h'));sel.innerHTML=ORDER.map(l=>`<option value="${l}"${l===state.lang?' selected':''}>${LANGS[l][0]}</option>`).join('');
  banner();

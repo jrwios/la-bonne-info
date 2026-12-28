@@ -309,3 +309,6 @@ footer{border-top:2px double var(--ink);margin:25px 0 18px;padding-top:17px;font
 .topline{background:#101112;color:#D2B77E;border-bottom:1px solid #8E784F}
 @media(max-width:560px){.masthead{padding:0}.masthead-brand{gap:9px;padding:14px 5px 16px}.brand-icon{width:44px;height:44px}.masthead .brand{font-size:clamp(1.6rem,6.8vw,2.25rem);letter-spacing:-.04em}.masthead .kicker{font-size:.58rem;letter-spacing:.11em}.masthead .tagline{font-size:.75rem}.city-banner{height:142px}.city-banner img{object-position:center 57%}}
 @media(min-width:761px){.edition-cover{grid-template-columns:1fr 1.7fr;align-items:center}.edition-cover>.eyebrow{grid-column:1/-1}.cover-history{border-top:0;border-inline-start:1px solid var(--line);padding-top:0;padding-inline-start:20px}}
+
+/* Mention de droits : conserver sa casse et son nom dans toutes les langues. */
+.topline{text-transform:none;letter-spacing:.04em}
