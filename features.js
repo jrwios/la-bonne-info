@@ -49,33 +49,11 @@
   const p=ensureProfile();
   return `<section class="subsection" id="profile"><h2 class="section-heading">${t('prof_h')}</h2><div class="controls"><label for="prof-name">${t('prof_name')}</label><input type="text" id="prof-name" maxlength="40" value="${esc(p.name||'')}" placeholder="${esc(t('ob_name_ph'))}" autocomplete="off"></div>
   <p class="micro">${t('prof_interests')}</p>${topicChips(p.interests,'data-pi')}${p.interests.length?'':`<p class="micro">${t('prof_none')}</p>`}
-  <p class="micro">${t('prof_note')}</p><div class="controls"><button type="button" class="mbtn ghost" data-prof="export">${t('prof_export')}</button><button type="button" class="mbtn ghost" data-prof="reset">${t('prof_reset')}</button></div>
-  <textarea id="prof-code" class="codebox" rows="2" readonly placeholder="LBI1.…" aria-label="${esc(t('prof_export'))}"></textarea>
-  <p class="micro">${t('prof_import')}</p><div class="controls"><input type="text" id="prof-in" placeholder="${esc(t('prof_code_ph'))}" autocomplete="off"><button type="button" class="mbtn ghost" data-prof="import">${t('prof_import_btn')}</button></div><p class="micro" id="prof-msg" role="status"></p></section>`;
+  <p class="micro">${t('ob_note')}</p><div class="controls"><button type="button" class="mbtn ghost" data-prof="reset">${t('prof_reset')}</button></div></section>`;
  }
  window.LBI_PROFILE={section:profileSection};
 
  const KNOWN=new Set(TOPIC_KEYS);
- function exportCode(){
-  const o={v:1,profile:ensureProfile(),lang:state.lang,place:state.place,theme:state.theme,size:state.size,accent:state.accent,quiz:(load().hist||[]).slice(-100)};
-  return 'LBI1.'+btoa(unescape(encodeURIComponent(JSON.stringify(o))));
- }
- function importCode(code){
-  const m=String(code||'').trim().match(/^LBI1\.([A-Za-z0-9+/=]+)$/);if(!m)throw Error('format');
-  const o=JSON.parse(decodeURIComponent(escape(atob(m[1]))));
-  if(!o||o.v!==1||!o.profile)throw Error('format');
-  const name=String(o.profile.name||'').slice(0,40);
-  const interests=(Array.isArray(o.profile.interests)?o.profile.interests:[]).filter(k=>KNOWN.has(k));
-  state.profile={onboarded:true,name,interests};
-  if(LANGS[o.lang])state.lang=o.lang;
-  if(o.place&&Number.isFinite(o.place.lat)&&Number.isFinite(o.place.lon)&&typeof o.place.name==='string')state.place={name:o.place.name.slice(0,80),lat:Math.round(o.place.lat*100)/100,lon:Math.round(o.place.lon*100)/100,country:String(o.place.country||'XX').slice(0,2),mode:o.place.mode==='gps'?'gps':'manual'};
-  if(['auto','light','dark'].includes(o.theme))state.theme=o.theme;
-  if(Number.isFinite(o.size))state.size=Math.max(15,Math.min(23,o.size));
-  if(/^#[0-9A-Fa-f]{6}$/.test(String(o.accent||'')))state.accent=o.accent;
-  if(Array.isArray(o.quiz)){const hist=o.quiz.filter(x=>x&&typeof x.t==='string'&&Number.isInteger(x.s)&&Number.isInteger(x.n)&&x.n>=1&&x.n<=20&&x.s>=0&&x.s<=x.n&&!isNaN(Date.parse(x.t))).slice(-100).map(x=>({t:x.t,s:x.s,n:x.n}));const s=load();s.hist=hist;s.best=hist.reduce((m,x)=>Math.max(m,x.s),0);if(!hist.length)delete s.best;save(s);}
-  persist();
- }
-
  // ---------- Première connexion ----------
  let onb=null;
  function onbHtml(){
@@ -102,8 +80,6 @@
  document.addEventListener('click',e=>{
   const el=e.target.closest('button');if(!el)return;const d=el.dataset;
   if(d.pi){const p=ensureProfile();const i=p.interests.indexOf(d.pi);if(i>=0)p.interests.splice(i,1);else p.interests.push(d.pi);persist();render();return;}
-  if(d.prof==='export'){const code=exportCode();const box=document.getElementById('prof-code');if(box){box.value=code;box.select();}const msg=document.getElementById('prof-msg');const done=ok=>{if(msg)msg.textContent=t(ok?'prof_copied':'prof_copy_ko');};if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(code).then(()=>done(true),()=>done(false));else done(false);return;}
-  if(d.prof==='import'){const msg=document.getElementById('prof-msg');try{importCode(document.getElementById('prof-in').value);render();const m2=document.getElementById('prof-msg');if(m2)m2.textContent=t('prof_import_ok');}catch(_){if(msg)msg.textContent=t('prof_import_ko');}return;}
   if(d.prof==='reset'){state.profile=null;persist();showOnboarding();return;}
   if(onb){
    if(d.ol&&LANGS[d.ol]){state.lang=d.ol;persist();render();const nm=document.getElementById('onb-name');if(nm)onb.name=nm.value;document.getElementById('onb').innerHTML=onbHtml();return;}
