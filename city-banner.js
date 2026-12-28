@@ -38,11 +38,13 @@
    photo.src=city.file;
   }
   caption.replaceChildren();
+  const details=document.createElement('details');details.className='image-sources';
+  const summary=document.createElement('summary');summary.textContent=['Sources','Sources','Fuentes','Quellen','Fonti','المصادر','来源'][idx];details.append(summary);
   const bold=document.createElement('strong');bold.textContent=label[0]+name;
-  caption.append(bold,document.createTextNode(' · '+label[1]));
+  details.append(bold,document.createTextNode(' · '+label[1]));
   const source=document.createElement('a');safeLink(source,city.source,city.author+' / '+label[3]);
   const license=document.createElement('a');safeLink(license,city.licenseUrl,city.license);
-  caption.append(source,document.createTextNode(' · '),license,document.createTextNode(' · '+label[2]));
+  details.append(source,document.createTextNode(' · '),license,document.createTextNode(' · '+label[2]));caption.append(details);
  }
  // Fail closed: no photo or city attribution if the local image cannot load.
  const photo=document.getElementById('daily-city-photo');

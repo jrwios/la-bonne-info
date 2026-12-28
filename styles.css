@@ -402,3 +402,8 @@ footer{border-top:2px double var(--ink);margin:25px 0 18px;padding-top:17px;font
 
 .section-nav .photo-link{color:var(--ink);border-color:var(--line);font-size:.95rem;text-transform:none}
 @media(max-width:560px){.section-nav .photo-link{font-size:.73rem}}
+
+.image-sources{font:500 .72rem/1.5 system-ui,sans-serif;color:var(--muted);max-width:100%;padding:1px 0}
+.image-sources summary{cursor:pointer;width:max-content;max-width:100%;color:var(--olive);text-decoration:underline;text-underline-offset:2px;list-style:none;padding:3px 4px;min-height:28px;display:flex;align-items:center}
+.image-sources summary::-webkit-details-marker{display:none}.image-sources summary:focus-visible{outline:2px solid var(--olive);outline-offset:2px}.image-sources[open]{padding-bottom:6px}
+.city-credit .image-sources{color:#C9CBCD}.city-credit .image-sources summary{color:#D2B77E}

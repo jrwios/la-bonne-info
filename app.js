@@ -237,7 +237,7 @@ function sx(s){const tr=translated(s);return tr?{...s,...tr}:s;}
 function sourceNames(s){return [...new Set((s.sources||[]).map(a=>a.name))].join(', ');}
 function cover(s){
  const im=s.image;if(!im||!safeUrl(im.url))return '';
- return `<figure class="cover"><img data-cover="1" src="${esc(safeUrl(im.url))}" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>${(link(im.link,t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''}),'micro')||esc(t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''})))}</figcaption></figure>`;
+ return `<figure class="cover"><img data-cover="1" src="${esc(safeUrl(im.url))}" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption><details class="image-sources"><summary>${esc(t('s_sources'))}</summary>${(link(im.link,t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''}),'micro')||esc(t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''})))}</details></figcaption></figure>`;
 }
 function starBtn(id){const fav=state.saved?.[id];return `<button class="star" data-save="${esc(id)}" aria-pressed="${!!fav}" title="${esc(fav?t('unsave'):t('save'))}" aria-label="${esc(fav?t('unsave'):t('save'))}">${fav?'★':'☆'}</button>`;}
 function topicArt(k){return window.LBI_ART&&k?window.LBI_ART.banner(k,t('tp_'+k)):'';}
@@ -418,7 +418,7 @@ function cultureTranslationNote(a){return state.lang!=='fr'&&a&&!translated(a)?'
 function cultureImage(im,title){
  if(!im||!safeUrl(im.url))return '';
  const u=safeUrl(im.url), full=safeUrl(im.link)||u, credit=im.credit||'', license=im.license||'';
- return `<figure class="culture-image"><a href="${esc(full)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t('image_enlarge',{n:title}))}"><img src="${esc(u)}" loading="lazy" alt="${esc(title)}" referrerpolicy="no-referrer"><span class="micro">${t('image_enlarge',{n:''})} ↗</span></a><figcaption class="micro">${link(im.link,credit)||esc(credit)}${license?' · '+(link(im.licenseUrl,license)||esc(license)):''}</figcaption></figure>`;
+ return `<figure class="culture-image"><a href="${esc(full)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t('image_enlarge',{n:title}))}"><img src="${esc(u)}" loading="lazy" alt="${esc(title)}" referrerpolicy="no-referrer"><span class="micro">${t('image_enlarge',{n:''})} ↗</span></a><figcaption class="micro"><details class="image-sources"><summary>${esc(t('s_sources'))}</summary>${link(im.link,credit)||esc(credit)}${license?' · '+(link(im.licenseUrl,license)||esc(license)):''}</details></figcaption></figure>`;
 }
 function culture(){
  const hist=sx((data?.history||[])[0]), arts=(data?.artworks||[]).map(sx);
