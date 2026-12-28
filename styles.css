@@ -364,3 +364,6 @@ footer{border-top:2px double var(--ink);margin:25px 0 18px;padding-top:17px;font
 }
 .news-next:hover>span:last-child,.news-next:focus-visible>span:last-child{background:#E4C78C}
 @media(max-width:560px){.news-next{padding:14px 12px;gap:6px 10px}}
+
+.section-nav button{min-width:0;overflow-wrap:anywhere;line-height:1.2}
+@media(max-width:560px){.section-nav{gap:5px}.section-nav button{font-size:.77rem;padding:8px 5px}}
