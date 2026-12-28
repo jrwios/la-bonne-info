@@ -309,7 +309,7 @@ function leadHtml(s){
 }
 function storyCard(s){
  const x=sx(s), miss=state.lang!=='fr'&&!translated(s);
- return `<article class="story" id="current-story" data-topic-color="${esc(s.topic||'general')}">${starBtn(s.id)}${leadHtml(s)}${cover(s)||topicArt(s.topic)}<span class="eyebrow">${esc(scopeName(s._scope||s.scope))}${s.topic&&D['tp_'+s.topic]?' · '+esc(t('tp_'+s.topic)):''}</span><h3 tabindex="-1">${esc(x.title)}</h3>
+ return `<article class="story" id="current-story" data-topic-color="${esc(s.topic||'general')}">${starBtn(s.id)}${cover(s)||topicArt(s.topic)}<span class="eyebrow">${esc(scopeName(s._scope||s.scope))}${s.topic&&D['tp_'+s.topic]?' · '+esc(t('tp_'+s.topic)):''}</span><h3 tabindex="-1">${esc(x.title)}</h3>
  ${contextHtml(x.context)}
  ${x.plain?`<div class="plain"><strong>${t('s_plain')}</strong> ${esc(String(x.plain).replace(/^(?:EN CLAIR|IN BRIEF|IN CLEAR|EN CLARO)\s*:\s*/i,''))}</div>`: ''}
  ${chartHtml(s)}
@@ -407,8 +407,8 @@ function journal(){
  const item=feed[feedIndex], next=feed[feedIndex+1];
  const pager=item?`<div class="news-pager"><button class="mbtn ghost" data-feed="-1" ${feedIndex===0?'disabled':''}>${t('feed_prev')}</button><span class="micro" aria-live="polite">${t('feed_progress',{i:feedIndex+1,n:feed.length})}</span></div>`:'';
  const preview=next?`<button type="button" class="news-next" data-feed="1"><span class="eyebrow">${t('feed_next')} · ${esc(scopeName(next._scope))}</span><strong>${esc(sx(next).title)}</strong><span aria-hidden="true">→</span></button>`:(item?`<p class="micro">${t('feed_end')}</p>`:'');
- return `${greeting()}${frontPage()}${header(t('nav_journal'),t('journal_k'))}<p class="intro">${t('feed_intro')}</p>
- ${feed.length?`<p class="micro news-summary">${esc(feedSummary(feed))}</p>${pager}${item._raw?`<p class="micro">${t('raw_intro')}</p><div id="current-story" tabindex="-1">${mediaCard(item)}</div>`:storyCard(item)}${preview}` : infoEmpty(t('empty_news'),t('empty_news_d'))}
+ return `${greeting()}${frontPage()}${header(t('nav_journal'),t('journal_k'))}
+ ${feed.length?`${pager}${item._raw?`<p class="micro">${t('raw_intro')}</p><div id="current-story" tabindex="-1">${mediaCard(item)}</div>`:storyCard(item)}${preview}` : infoEmpty(t('empty_news'),t('empty_news_d'))}
  <section class="subsection culture-callout"><h2 class="section-heading">${t('culture_view')}</h2><button class="mbtn ghost" data-tab="culture">${t('feed_culture')} →</button></section>
  <section class="subsection"><h2 class="section-heading">${t('weather')}</h2>${placeBar()}${mapSlot('weather')}</section>
  <section class="subsection"><button class="mbtn ghost" data-tab="settings">${t('prefs')}</button></section>${feedbackSection()}`;

@@ -2002,10 +2002,111 @@
       }
     }
   ],
-  "history": [],
+  "history": [
+    {
+      "year": 1895,
+      "title": "Le cinéma des frères Lumière devient un spectacle public",
+      "context": "À la fin du XIXe siècle, les inventions photographiques se multiplient. Les frères Lumière mettent au point leur Cinématographe. Ils cherchent à montrer des images animées à plusieurs personnes en même temps.",
+      "description": "Le 28 décembre 1895, 33 spectateurs payants découvrent dix films Lumière au Grand Café à Paris.",
+      "stake": "Les images animées deviennent un spectacle collectif, ouvrant la voie au cinéma moderne.",
+      "who": "Auguste et Louis Lumière",
+      "what": "La première séance publique payante du Cinématographe Lumière.",
+      "where": "Grand Café, boulevard des Capucines, Paris.",
+      "when": "28 décembre 1895",
+      "how": "Un appareil projette sur un écran une suite d'images photographiques.",
+      "why": "Partager les images animées avec une salle entière, plutôt qu'avec un seul spectateur.",
+      "source": "Institut Lumière — Musée Lumière",
+      "sourceUrl": "https://www.institut-lumiere.org/musee-lumiere-fr",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Cinematograph_Lumiere_advertisement_1895.jpg/960px-Cinematograph_Lumiere_advertisement_1895.jpg",
+        "link": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Cinematograph_Lumiere_advertisement_1895.jpg",
+        "credit": "Henri Brispot — affiche du Cinématographe Lumière, 1895 · Wikimedia Commons",
+        "license": "Domaine public",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    }
+  ],
   "checks": {
     "actualites": true,
     "meteo": false,
     "carburants": false
-  }
+  },
+  "feast": {
+    "name": "Innocent",
+    "source": "Nominis — fiche prénom",
+    "sourceUrl": "https://nominis.cef.fr/contenus/prenom/259/Innocent.html"
+  },
+  "artworks": [
+    {
+      "kind": "photo",
+      "title": "The Horse in Motion — Sallie Gardner",
+      "who": "Eadweard Muybridge, photographe.",
+      "what": "Une succession de douze photographies décompose les mouvements d'une jument au galop.",
+      "where": "Palo Alto, Californie, États-Unis.",
+      "when": "19 juin 1878",
+      "how": "Plusieurs appareils se déclenchent successivement au passage du cheval.",
+      "why": "L'expérience permet d'étudier les positions du cheval à différentes étapes de sa course.",
+      "relation": "En décomposant un mouvement en images fixes, Muybridge préfigure le principe des images animées, dix-sept ans avant la séance Lumière.",
+      "source": "Library of Congress — Prints and Photographs Division",
+      "sourceUrl": "https://www.loc.gov/item/97502309/",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/The_Horse_in_Motion.jpg",
+        "link": "https://upload.wikimedia.org/wikipedia/commons/7/73/The_Horse_in_Motion.jpg",
+        "credit": "Eadweard Muybridge · Library of Congress · Wikimedia Commons",
+        "license": "Domaine public",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "classic",
+      "title": "La Gare Saint-Lazare",
+      "who": "Claude Monet, peintre impressionniste.",
+      "what": "Une gare parisienne où la vapeur des trains traverse la lumière de la verrière.",
+      "where": "Paris ; tableau conservé au musée d'Orsay.",
+      "when": "1877",
+      "how": "Huile sur toile ; la lumière, la vapeur et les trains donnent une impression de mouvement.",
+      "why": "Monet cherche à représenter les transformations et l'énergie de la vie moderne.",
+      "relation": "Avant le cinéma, Monet cherche déjà à donner la sensation du mouvement. Le train deviendra aussi un sujet célèbre des films Lumière.",
+      "source": "Musée d'Orsay — La Gare Saint-Lazare",
+      "sourceUrl": "https://www.musee-orsay.fr/fr/oeuvres/la-gare-saint-lazare-10897",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/La_Gare_Saint-Lazare_-_Claude_Monet.jpg/1280px-La_Gare_Saint-Lazare_-_Claude_Monet.jpg",
+        "link": "https://upload.wikimedia.org/wikipedia/commons/9/96/La_Gare_Saint-Lazare_-_Claude_Monet.jpg",
+        "credit": "Claude Monet — Musée d'Orsay · Reproduction : 0x010C, Wikimedia Commons",
+        "license": "Domaine public",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    }
+  ],
+  "song": {
+    "title": "Singin’ in the Rain",
+    "who": "Arthur Freed et Nacio Herb Brown.",
+    "what": "Une chanson devenue célèbre grâce au cinéma musical.",
+    "where": "États-Unis ; revue scénique The Hollywood Music Box Revue.",
+    "when": "1929 ; film homonyme en 1952.",
+    "how": "Créée pour la scène, puis reprise dans plusieurs productions musicales et cinématographiques.",
+    "why": "Son parcours montre comment le cinéma peut inscrire une chanson durablement dans la culture populaire.",
+    "context": "À la fin des années 1920, les spectacles musicaux se développent. Cette chanson paraît en 1929 et connaît rapidement plusieurs interprétations. Elle retrouve une nouvelle notoriété dans une comédie musicale de 1952.",
+    "description": "La chanson connaît une carrière de près de vingt-cinq ans avant de donner son nom au film de 1952.",
+    "stake": "Le cinéma devient un puissant moyen de diffusion de la musique et de la culture.",
+    "relation": "L'anniversaire du cinéma invite à découvrir la rencontre de l'image, du mouvement et de la chanson.",
+    "source": "Library of Congress — U.S. Copyright Office",
+    "sourceUrl": "https://blogs.loc.gov/copyright/2025/01/lifecycle-of-copyright-1929-works-in-the-public-domain/"
+  },
+  "film": {
+    "title": "Sortie d’usine",
+    "who": "Louis et Auguste Lumière.",
+    "what": "Les employés quittent l'usine familiale, filmés devant sa porte.",
+    "where": "Quartier de Monplaisir, Lyon, France.",
+    "when": "19 mars 1895",
+    "how": "Une caméra fixe enregistre une courte scène du quotidien.",
+    "why": "Le film démontre que le Cinématographe peut restituer le mouvement de personnes réelles.",
+    "context": "Les Lumière travaillent dans une entreprise de photographie à Lyon. Ils expérimentent un appareil capable d'enregistrer des images animées. Ils choisissent une scène familière devant leur usine pour le mettre à l'épreuve.",
+    "description": "Tourné en mars 1895, ce film est l'une des œuvres fondatrices du Cinématographe Lumière.",
+    "stake": "Un simple moment de la vie quotidienne peut devenir un témoignage historique.",
+    "relation": "Le film illustre les premiers pas du cinéma, célébrés ce 28 décembre.",
+    "source": "Institut Lumière — Les nouvelles Sorties d’usine",
+    "sourceUrl": "https://www.institut-lumiere.org/nouvelles-sorties-d-usines-2026"
+  },
+  "cultureUpdatedAt": "2026-12-28T15:15:57.763Z"
 }
