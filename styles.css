@@ -429,3 +429,14 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 
 .news-pager{display:grid;grid-template-columns:1fr minmax(0,auto) 1fr;gap:8px;align-items:center}.news-pager button:first-child{justify-self:start}.news-pager button:last-child{justify-self:end}.news-pager>span{text-align:center}.news-pager button{min-height:44px;white-space:nowrap}
 @media(max-width:560px){.news-pager{gap:4px}.news-pager button{font-size:.77rem;padding:8px 7px}.news-pager>span{font-size:.72rem}}
+
+/* Lecture gestuelle : précédent/suivant sur la photographie, geste horizontal. */
+.news-progress{text-align:center;color:var(--muted);font:600 .82rem system-ui,sans-serif;margin:10px 0}
+.story-visual-carousel{position:relative;touch-action:pan-y;min-height:48px}.story-visual-carousel>.cover{max-width:none;margin:0 0 18px}.story-visual-carousel>.cover img{display:block;width:100%;aspect-ratio:16/9;max-height:540px;object-fit:contain;background:#090A0B;border-radius:4px}
+.story-visual-carousel>.cover.art svg{max-height:320px;background:var(--paper)}
+.photo-page{position:absolute;top:calc(50% - 13px);transform:translateY(-50%);z-index:2;display:grid;place-items:center;width:58px;height:58px;border:2px solid #D2B77E;border-radius:50%;background:#101112e8;color:#D2B77E;font:800 2.8rem/1 system-ui,sans-serif;cursor:pointer;box-shadow:0 2px 6px #0007}
+.photo-page:hover,.photo-page:focus-visible{background:#D2B77E;color:#101112}.photo-page:disabled{opacity:.42;cursor:default}.photo-prev{inset-inline-start:10px}.photo-next{inset-inline-end:10px}
+@media(max-width:560px){.photo-page{width:46px;height:46px;font-size:2.25rem}.photo-prev{inset-inline-start:5px}.photo-next{inset-inline-end:5px}.story-visual-carousel{touch-action:pan-y}}
+
+.mobile-page-link{display:none}.news-progress>span{display:inline-block}
+@media(max-width:760px){.story-visual-carousel .photo-page{display:none}.story#current-story{touch-action:pan-y}.news-progress{display:flex;align-items:center;justify-content:space-between;gap:6px}.mobile-page-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:transparent;border:0;color:var(--olive);padding:4px 8px;font:650 .78rem system-ui,sans-serif;cursor:pointer}.mobile-page-link:disabled{opacity:.4}.mobile-page-link:focus-visible{outline:2px solid var(--olive)}.news-next>span:last-child{display:none}.news-next{grid-template-columns:minmax(0,1fr)}}
