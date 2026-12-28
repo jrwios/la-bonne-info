@@ -182,17 +182,17 @@ footer{border-top:2px double var(--ink);margin:25px 0 18px;padding-top:17px;font
 
 /* Edition: original typography, calm category colours and text-first layouts. */
 .story{--topic-accent:#58634A;--topic-tint:#E7EBDD}
-.story[data-topic-color="politique"],.story[data-topic-color="justice"]{--topic-accent:#5F5277;--topic-tint:#EDE8F3}
+.story[data-topic-color="politique"],.story[data-topic-color="justice"]{--topic-accent:#765A32;--topic-tint:#E9E6E0}
 .story[data-topic-color="economie"]{--topic-accent:#765A32;--topic-tint:#F1E9D8}
-.story[data-topic-color="societe"],.story[data-topic-color="sante"]{--topic-accent:#815767;--topic-tint:#F3E7EA}
+.story[data-topic-color="societe"],.story[data-topic-color="sante"]{--topic-accent:#805C43;--topic-tint:#EFE7DB}
 .story[data-topic-color="sport"]{--topic-accent:#325E73;--topic-tint:#E3EDF2}
 .story[data-topic-color="sciences_tech"],.story[data-topic-color="international"]{--topic-accent:#3E6570;--topic-tint:#E1ECEF}
 .story[data-topic-color="culture"],.story[data-topic-color="history"]{--topic-accent:#79563B;--topic-tint:#F0E6D8}
 .story[data-topic-color="environnement"]{--topic-accent:#4A6555;--topic-tint:#E2EDE4}
 :root[data-theme="dark"] .story{--topic-accent:#B7C7A7;--topic-tint:#354236}
-:root[data-theme="dark"] .story[data-topic-color="politique"],:root[data-theme="dark"] .story[data-topic-color="justice"]{--topic-accent:#DBC6ED;--topic-tint:#40374B}
+:root[data-theme="dark"] .story[data-topic-color="politique"],:root[data-theme="dark"] .story[data-topic-color="justice"]{--topic-accent:#D4C19A;--topic-tint:#453C2D}
 :root[data-theme="dark"] .story[data-topic-color="economie"],:root[data-theme="dark"] .story[data-topic-color="culture"],:root[data-theme="dark"] .story[data-topic-color="history"]{--topic-accent:#E3C79D;--topic-tint:#453D32}
-:root[data-theme="dark"] .story[data-topic-color="societe"],:root[data-theme="dark"] .story[data-topic-color="sante"]{--topic-accent:#EBC1D1;--topic-tint:#47363C}
+:root[data-theme="dark"] .story[data-topic-color="societe"],:root[data-theme="dark"] .story[data-topic-color="sante"]{--topic-accent:#EACBA5;--topic-tint:#473B30}
 :root[data-theme="dark"] .story[data-topic-color="sport"],:root[data-theme="dark"] .story[data-topic-color="sciences_tech"],:root[data-theme="dark"] .story[data-topic-color="international"]{--topic-accent:#B4D9E5;--topic-tint:#32444A}
 .story>.eyebrow{color:var(--topic-accent)}
 .context-box,.stake-box{border-left:4px solid var(--topic-accent,var(--olive));background:var(--topic-tint,var(--olive-light));padding:14px 16px;margin:16px 0;border-radius:4px;max-width:760px}
@@ -272,8 +272,8 @@ footer{border-top:2px double var(--ink);margin:25px 0 18px;padding-top:17px;font
 /* Lecture nocturne : anthracite sur l’extérieur, argent clair dans les encarts. */
 :root[data-theme="dark"]{--bg:#18191B;--paper:#252629;--ink:#F2F1EE;--muted:#C9CBCD;--line:#52555A;--tag:#303236}
 :root[data-theme="dark"] .story .context-box{background:#E1E3E4;color:#25282B;border-color:#96733E;--topic-accent:#68502D}
-:root[data-theme="dark"] .story[data-topic-color="politique"] .context-box,:root[data-theme="dark"] .story[data-topic-color="justice"] .context-box{border-color:#8C7A9C;--topic-accent:#59476C}
-:root[data-theme="dark"] .story[data-topic-color="societe"] .context-box,:root[data-theme="dark"] .story[data-topic-color="sante"] .context-box{border-color:#A57683;--topic-accent:#754550}
+:root[data-theme="dark"] .story[data-topic-color="politique"] .context-box,:root[data-theme="dark"] .story[data-topic-color="justice"] .context-box{border-color:#9B845C;--topic-accent:#6A512B}
+:root[data-theme="dark"] .story[data-topic-color="societe"] .context-box,:root[data-theme="dark"] .story[data-topic-color="sante"] .context-box{border-color:#A98A68;--topic-accent:#77573D}
 :root[data-theme="dark"] .story[data-topic-color="sport"] .context-box,:root[data-theme="dark"] .story[data-topic-color="sciences_tech"] .context-box,:root[data-theme="dark"] .story[data-topic-color="international"] .context-box{border-color:#688D9C;--topic-accent:#355C6B}
 :root[data-theme="dark"] .story[data-topic-color="environnement"] .context-box{border-color:#7D967C;--topic-accent:#3E6047}
 :root[data-theme="dark"] .story .plain{background:#E5E5E3;color:#202225;border-color:#B99B62}
@@ -312,3 +312,11 @@ footer{border-top:2px double var(--ink);margin:25px 0 18px;padding-top:17px;font
 
 /* Mention de droits : conserver sa casse et son nom dans toutes les langues. */
 .topline{text-transform:none;letter-spacing:.04em}
+
+/* Rubriques accessibles immédiatement, même avant le nouveau contenu quotidien. */
+.section-nav{display:flex;align-items:center;gap:8px;justify-content:center;padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:5px}
+.section-nav button{flex:1;max-width:210px;min-height:44px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:3px;padding:8px 14px;font:700 .95rem system-ui,sans-serif}
+.section-nav button[aria-current="page"]{background:var(--olive);color:var(--bg);border-color:var(--olive)}
+:root[data-theme="dark"] .story[data-topic-color="justice"] .context-box{border-color:#96999B;--topic-accent:#4A5359}
+.story[data-topic-color="justice"]{--topic-accent:#566069;--topic-tint:#E3E5E5}
+:root[data-theme="dark"] .story[data-topic-color="justice"]{--topic-accent:#C1C9CC;--topic-tint:#34393C}
