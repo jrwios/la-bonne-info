@@ -320,3 +320,47 @@ footer{border-top:2px double var(--ink);margin:25px 0 18px;padding-top:17px;font
 :root[data-theme="dark"] .story[data-topic-color="justice"] .context-box{border-color:#96999B;--topic-accent:#4A5359}
 .story[data-topic-color="justice"]{--topic-accent:#566069;--topic-tint:#E3E5E5}
 :root[data-theme="dark"] .story[data-topic-color="justice"]{--topic-accent:#C1C9CC;--topic-tint:#34393C}
+
+/* Bannière quotidienne : photo réelle, regard cinéma, crédits libres distincts. */
+.daily-city{margin:0;background:#101112;color:#E2E3E4}
+.daily-city[hidden]{display:none}
+.daily-city .city-banner{height:clamp(142px,25vw,290px)}
+.daily-city .city-banner img{object-fit:cover}
+.city-credit{padding:7px 12px 9px;background:#101112;color:#CBD0D1;text-align:center;font:500 .69rem/1.5 system-ui,sans-serif;overflow-wrap:anywhere}
+.city-credit strong{color:#E2C58A;font-weight:650}
+.city-credit a{color:#E2C58A;text-underline-offset:2px}
+.city-credit a:focus-visible{outline:2px solid #E2C58A;outline-offset:3px}
+@media(max-width:560px){.daily-city .city-banner{height:162px}.city-credit{font-size:.64rem;padding:6px 8px 8px}}
+
+/* Les enjeux : un seul encart bleu-gris, trois points soulignés sans violet. */
+.story .stake-box,:root[data-theme="dark"] .story .stake-box{
+  --topic-accent:#365C70;
+  --topic-tint:#E7EFF3;
+  color:#1C2A31;
+  background:#D6E4EA;
+  border:1px solid #52758A;
+  border-inline-start-width:4px;
+}
+.story .stake-box h4,:root[data-theme="dark"] .story .stake-box h4{color:#365C70}
+.story .stake-list li,:root[data-theme="dark"] .story .stake-list li{color:#1C2A31;background:#E7EFF3}
+.story .stake-list li::marker{font-weight:750;color:#365C70}
+:root[dir="rtl"] .story .stake-box{border-left:1px solid #52758A;border-right:4px solid #52758A}
+
+/* Invitation à la prochaine information : flèche or, lisible au premier regard. */
+.news-next{grid-template-columns:minmax(0,1fr) clamp(54px,9vw,76px);gap:8px 15px}
+.news-next strong{overflow-wrap:anywhere}
+.news-next>span:last-child{
+  display:grid;
+  place-items:center;
+  justify-self:center;
+  width:clamp(54px,9vw,76px);
+  aspect-ratio:1;
+  background:#D2B77E;
+  border:2px solid #886A36;
+  border-radius:50%;
+  color:#17191B;
+  font:750 clamp(2.25rem,5vw,3.2rem)/1 system-ui,sans-serif;
+  box-shadow:0 2px 6px rgba(0,0,0,.18);
+}
+.news-next:hover>span:last-child,.news-next:focus-visible>span:last-child{background:#E4C78C}
+@media(max-width:560px){.news-next{padding:14px 12px;gap:6px 10px}}

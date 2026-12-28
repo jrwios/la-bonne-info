@@ -171,6 +171,12 @@ function editionFeed(d,p=place()){
   seen.add(id);links.add(url);sourceLinks.forEach(x=>links.add(x));
   groups[scope].push({...s,_scope:scope,_raw:!src,_tone:src&&['positive','negative','neutral'].includes(s.valence)?s.valence:'unknown'});
  }}
+ // Garder les quotas de sélection, puis classer les sujets selon les reprises françaises mesurées.
+  const countFR=x=>new Set((x.sources||[]).filter(s=>s.country==='FR'&&s.name).map(s=>{const n=String(s.name).toLowerCase().trim();return n.startsWith('le monde')?'le monde':/^(france\s*24|rfi)(?:\b|\s|$)/.test(n)?'france médias monde':n;})).size;
+ const coverageRank=x=>x._raw||x._scope==='local'?0:Number.isInteger(x.coverage?.count)?x.coverage.count:countFR(x);
+ const distinctSources=x=>new Set((x.sources||[]).filter(a=>a.name).map(a=>a.name)).size;
+ const compareImportance=(a,b)=>coverageRank(b)-coverageRank(a)||Number(a._raw)-Number(b._raw)||Number(a._scope==='local')-Number(b._scope==='local')||distinctSources(b)-distinctSources(a)||Number(b._scope==='france')-Number(a._scope==='france');
+ for(const scope of Object.keys(groups))groups[scope].sort(compareImportance);
  const day=Number(String(d?.date||'').slice(-2))||0, fr=day%2?7:6;
  const limits={local:7,france:fr,monde:13-fr}, toneNeed={positive:10,negative:10};
  const picked=[], used=new Set(), order=day%2?['local','france','monde']:['local','monde','france'];
@@ -209,7 +215,7 @@ function editionFeed(d,p=place()){
  if(!lead){
   // Éditions anciennes : comparer seulement les rédactions françaises réellement citées.
   // Il ne s'agit pas d'une mesure de majorité de la presse, et l'interface le signale.
-  const countFR=x=>new Set((x.sources||[]).filter(s=>s.country==='FR'&&s.name).map(s=>{const n=String(s.name).toLowerCase().trim();return n.startsWith('le monde')?'le monde':/^(france\s*24|rfi)(?:\b|\s|$)/.test(n)?'france médias monde':n;})).size;
+
   const candidates=[...groups.france,...groups.monde].filter(x=>!x._raw).map((x,i)=>({x,i,n:countFR(x)})).sort((a,b)=>b.n-a.n||a.i-b.i);
   if(candidates[0]?.n>0){lead=candidates[0].x;lead._fallbackLeadCount=candidates[0].n;}
  }
@@ -220,15 +226,9 @@ function editionFeed(d,p=place()){
   const idx=[same,scope,tone,picked.length-1].find(i=>i>=0);
   if(picked.length<20)take(lead);else if(idx!==undefined){used.delete(picked[idx]);picked[idx]=lead;used.add(lead);}
  }
- const queues=Object.fromEntries(['positive','negative','neutral','unknown'].map(t=>[t,picked.filter(x=>x._tone===t)]));
- const mixed=[];let lastScope='';
- while(mixed.length<picked.length){
-  for(const t of ['positive','negative','neutral','unknown']){const q=queues[t];if(!q.length)continue;
-   const i=q.findIndex(x=>x._scope!==lastScope);const item=q.splice(i<0?0:i,1)[0];mixed.push(item);lastScope=item._scope;
-  }
- }
- const li=lead?mixed.indexOf(lead):-1;if(li>0)mixed.unshift(...mixed.splice(li,1));
- return mixed;
+ const ranked=[...picked].sort(compareImportance);
+ const li=lead?ranked.indexOf(lead):-1;if(li>0)ranked.unshift(...ranked.splice(li,1));
+ return ranked;
 }
 function translated(s){return state.lang!=='fr'&&s?.i18n?.[state.lang]||null;}
 function sx(s){const tr=translated(s);return tr?{...s,...tr}:s;}
@@ -309,12 +309,12 @@ function leadHtml(s){
 }
 function storyCard(s){
  const x=sx(s), miss=state.lang!=='fr'&&!translated(s);
- return `<article class="story" id="current-story" data-topic-color="${esc(s.topic||'general')}">${starBtn(s.id)}${cover(s)||topicArt(s.topic)}<span class="eyebrow">${esc(scopeName(s._scope||s.scope))}${s.topic&&D['tp_'+s.topic]?' · '+esc(t('tp_'+s.topic)):''}</span><h3 tabindex="-1">${esc(x.title)}</h3>
+ return `<article class="story" id="current-story" tabindex="-1" data-topic-color="${esc(s.topic||'general')}">${starBtn(s.id)}${cover(s)||topicArt(s.topic)}<span class="eyebrow">${esc(scopeName(s._scope||s.scope))}${s.topic&&D['tp_'+s.topic]?' · '+esc(t('tp_'+s.topic)):''}</span><h3 tabindex="-1">${esc(x.title)}</h3>
  ${contextHtml(x.context)}
  ${x.plain?`<div class="plain"><strong>${t('s_plain')}</strong> ${esc(String(x.plain).replace(/^(?:EN CLAIR|IN BRIEF|IN CLEAR|EN CLARO)\s*:\s*/i,''))}</div>`: ''}
  ${chartHtml(s)}
  <h4>${t('s_summary')}</h4><p>${esc(x.summary||x.plain)}</p>
- ${chartHtml(s,'detailChart')||diagramHtml(s)||(s.summaryImage&&cover({image:s.summaryImage}))||readingAid(s,x)}
+ ${chartHtml(s,'detailChart')||diagramHtml(s)||(s.summaryImage&&cover({image:s.summaryImage}))||''}
  ${stakeHtml(x.stakes||s.stakes||x.stake||s.stake)}
  <details class="source-disclosure"><summary>${t('sources_show')}</summary><ul class="srclist">${(s.sources||[]).map(a=>`<li>${link(a.link,a.name+' — '+a.title,'srclink')}<span class="micro"> · ${esc(fmtDatetime(a.publishedAt))}${a.country?' · '+esc(countryName(a.country)):''}${a.lang&&a.lang!==state.lang?' · '+esc(String(a.lang).toUpperCase()):''}</span></li>`).join('')}</ul>${diversityLine(s)}
   ${(s.sources||[]).length<2?`<p class="micro">${t('s_single')}</p>`:''}</details>${miss?`<p class="micro">${t('s_notrans')}</p>`:''}</article>`;
@@ -501,7 +501,7 @@ function toggleSaved(id){
  else{const item=[...(data.news?.france||[]),...(data.news?.monde||[])].find(a=>a.id===id);if(!item)return;state.saved[id]={id:item.id,title:item.title,link:item.link,source:item.source,publishedAt:item.publishedAt};}
  persist();render();
 }
-document.addEventListener('click',event=>{const el=event.target.closest('button');if(!el)return;if(el.dataset.feed){feedIndex+=Number(el.dataset.feed);render();const focus=document.querySelector('#current-story h3')||document.getElementById('current-story');focus?.focus();focus?.scrollIntoView({block:'start'});}else if(el.dataset.topic){state.topic=el.dataset.topic;render();}else if(el.dataset.geo){useGeolocation(false);}else if(el.dataset.pick){pickCity(Number(el.dataset.pick));}else if(el.dataset.lang){if(LANGS[el.dataset.lang]){state.lang=el.dataset.lang;persist();render();}}else if(el.dataset.tab){state.tab=el.dataset.tab;render();window.scrollTo(0,0);}else if(el.dataset.save){toggleSaved(el.dataset.save);}else if(el.dataset.size){state.size=Math.max(15,Math.min(23,state.size+Number(el.dataset.size)));persist();render();}else if(el.dataset.theme){state.theme=el.dataset.theme;persist();render();}else if(el.dataset.accent){state.accent=el.dataset.accent;persist();render();}else if(el.dataset.refresh){loadLatest();}});
+document.addEventListener('click',event=>{const el=event.target.closest('button');if(!el)return;if(el.dataset.feed){feedIndex+=Number(el.dataset.feed);render();const focus=document.getElementById('current-story');focus?.focus({preventScroll:true});focus?.scrollIntoView({block:'start',behavior:'auto'});}else if(el.dataset.topic){state.topic=el.dataset.topic;render();}else if(el.dataset.geo){useGeolocation(false);}else if(el.dataset.pick){pickCity(Number(el.dataset.pick));}else if(el.dataset.lang){if(LANGS[el.dataset.lang]){state.lang=el.dataset.lang;persist();render();}}else if(el.dataset.tab){state.tab=el.dataset.tab;render();window.scrollTo(0,0);}else if(el.dataset.save){toggleSaved(el.dataset.save);}else if(el.dataset.size){state.size=Math.max(15,Math.min(23,state.size+Number(el.dataset.size)));persist();render();}else if(el.dataset.theme){state.theme=el.dataset.theme;persist();render();}else if(el.dataset.accent){state.accent=el.dataset.accent;persist();render();}else if(el.dataset.refresh){loadLatest();}});
 document.addEventListener('submit',event=>{if(event.target.id==='city-form'){event.preventDefault();searchCity(event.target.querySelector('input')?.value);}});
 document.addEventListener('change',event=>{if(event.target.id==='edition-select')selectArchive(event.target.value);else if(event.target.id==='lang'&&LANGS[event.target.value]){state.lang=event.target.value;persist();render();}});
 document.addEventListener('input',event=>{if(event.target.id==='search'){state.q=event.target.value;const area=$('favorite-list');if(area)area.innerHTML=favoriteCards();}});
