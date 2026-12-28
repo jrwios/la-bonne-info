@@ -18,7 +18,7 @@ const PER_FEED = 8;
 // suivant son lieu et son actualité. Les 10 nouvelles positives et 10 négatives sont
 // sélectionnées à l'affichage, sans inventer ni reclasser les faits pour remplir un quota.
 const TARGET = { france: 14, monde: 14, local: 12 };
-const EDITORIAL_VERSION = 'contexte-3-enjeux-3-ton-adulte-une-local-v6';
+const EDITORIAL_VERSION = 'contexte-3-enjeux-3-ton-adulte-une-local-graphiques-v7';
 const TOPICS = new Set(['politique', 'economie', 'societe', 'justice', 'sport', 'culture', 'sciences_tech', 'sante', 'environnement', 'international']);
 // Fournisseurs d'IA, essayés dans cet ordre. Il suffit d'en avoir un ; avec plusieurs, le suivant prend le relais
 // quand le précédent est surchargé ou en panne.
@@ -301,7 +301,7 @@ Règles impératives :
 - Donne le même poids à chaque lecture d'un événement : ne retiens jamais le cadrage ni le vocabulaire d'un seul bord, et mentionne explicitement les désaccords entre médias ("selon X… alors que Y souligne…").
 - Varie les rubriques : quand l'actualité le permet, couvre plusieurs catégories (politique, économie, société, justice, sport, culture, sciences et technologie, santé, environnement) plutôt que de multiplier les sujets d'une même catégorie, sans sacrifier les sujets majeurs.
 - Ton juste : écris pour un public adulte de tous niveaux de lecture, comme un magazine d’actualité exigeant et accessible. Utilise des phrases courtes et des mots simples sans infantiliser, sans caricaturer et sans parler comme à des adolescents. Garde la précision, les nuances, le contexte et les enjeux ; évite les exclamations, les slogans, les familiarités et le jargon gratuit. Explique brièvement tout terme technique, sigle ou nom d'institution la première fois (exemple : « la COP, la conférence annuelle de l'ONU sur le climat »).
-- Visuel chiffré : ajoute "chart" UNIQUEMENT si un article cité fournit explicitement des chiffres et leur unité. Type "stat" pour 1 chiffre, "bar" pour 2 à 8 chiffres réellement comparables dans la même unité, "pie" pour 2 à 6 parts non négatives du MÊME total explicitement identifié, TOTALISANT 100 %. Pour un camembert, chaque pourcentage doit déjà être écrit dans l'article. Reprends les chiffres EXACTEMENT comme ils sont écrits, sans calcul, arrondi, estimation, complément à 100 ni conversion ; mêmes périodes et dénominateurs. "source" est le numéro de l'article qui cite tous ces chiffres. Sinon "chart": null.
+- Visuel chiffré : ajoute "chart" UNIQUEMENT si un article cité fournit explicitement des chiffres et leur unité. Type "stat" pour 1 chiffre, "bar" pour 2 à 8 chiffres réellement comparables dans la même unité, "pie" pour 2 à 6 parts non négatives du MÊME total explicitement identifié, TOTALISANT 100 %. Pour un camembert, chaque pourcentage doit déjà être écrit dans l'article. Fais un graphique dès que les chiffres comparables et leurs unités sont explicitement sourcés ; pour une hausse ou baisse signée, conserve exactement le signe dans un type bar (jamais un camembert). Un chiffre isolé devient un chiffre-clé, et une comparaison avant/après un histogramme à base zéro. Reprends les chiffres EXACTEMENT comme ils sont écrits, sans calcul, arrondi, estimation, complément à 100 ni conversion ; mêmes périodes et dénominateurs. "source" est le numéro de l'article qui cite tous ces chiffres. Sinon "chart": null.
 - Place le chiffre-clé et sa période dans EN CLAIR quand les sources le donnent. Si des quantités comparables sont disponibles, privilégie un graphique à colonnes pour rendre une hausse ou une baisse immédiatement visible. Donne les valeurs et unités exactes, et compare strictement les mêmes périodes. Évite les formulations vagues (« augmente » sans chiffre disponible). Le champ "detailChart" obéit exactement aux mêmes règles que "chart" ; propose-le lorsqu’un second ensemble de données vérifiées éclaire LE FAIT, sans reprendre les mêmes chiffres. Sinon null.
 - Schéma : ajoute "diagram" UNIQUEMENT si un article cité décrit explicitement une suite d'étapes ou une chronologie vérifiable. Deux à quatre étapes, au plus 12 mots chacune, fidèles à leur ordre, sans causalité supposée. "source" est le numéro de l'article qui décrit la séquence. Sinon "diagram": null.
 - Recherche pour la synthèse un visuel pédagogique utile : chiffre clé, histogramme, camembert ou schéma d'étapes, mais uniquement si tu disposes des éléments vérifiables exigés ci-dessus. À défaut, laisse les champs visuels à null.
@@ -346,7 +346,7 @@ function sourceText(src) { return (src.title + ' ' + (src.summary || '')).replac
 // Un chiffre doit être présent tel quel dans l'article cité. En cas de notation
 // ambiguë (p. ex. « 1,000 »), le contexte de langue détermine le séparateur.
 function numberTokens(text, lang) {
-  const raw = text.match(/[+-]?\d+(?:(?:[.,]\d+)|(?: \d{3}(?!\d)))*/g) || [];
+  const raw = text.replace(/−/g,'-').match(/[+-]?\d+(?:(?:[.,]\d+)|(?: \d{3}(?!\d)))*/g) || [];
   return raw.map(token => {
     let v = token.replace(/ /g, '');
     if (lang === 'en') v = v.replace(/,/g, '');
@@ -355,7 +355,7 @@ function numberTokens(text, lang) {
   }).filter(Number.isFinite);
 }
 function percentageTokens(text, lang) {
-  return [...text.matchAll(/([+-]?\d+(?:[.,]\d+)?)\s*(?:%|pour cent\b|percent\b)/gi)]
+  return [...text.replace(/−/g,'-').matchAll(/([+-]?\d+(?:[.,]\d+)?)\s*(?:%|pour cent\b|percent\b)/gi)]
     .map(m => numberTokens(m[1], lang)[0]).filter(Number.isFinite);
 }
 function matchesValues(values, evidence) {

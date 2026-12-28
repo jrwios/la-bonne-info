@@ -277,23 +277,31 @@ function chartHtml(s,key='chart'){
  const items=c.items.filter(it=>it&&typeof it.value==='number'&&Number.isFinite(it.value)&&it.label);
  if(!items.length||items.length!==c.items.length)return '';
  const labels=items.map((it,i)=>tr?.labels?.[i]??it.label);
- const title=tr?.title||c.title||'',unit=tr?.unit??c.unit??'';
+ const title=tr?.title||c.title||'',unit=tr?.unit??c.unit??'',isPercent=c.unit==='%';
  const val=it=>num(it.value,Number.isInteger(it.value)?0:2)+(unit?' '+unit:'');
  const legend=items.map((it,i)=>'<li><span>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></li>').join('');
  let visual='';
  if(items.length===1&&c.type==='stat')visual='<div class="chart-stat"><strong>'+esc(val(items[0]))+'</strong><span>'+esc(labels[0])+'</span></div>';
  else if(items.length>=2){
   const sum=items.reduce((a,x)=>a+x.value,0), max=Math.max(...items.map(x=>x.value))||1;
-  if(c.type==='pie'&&unit==='%'&&items.every(x=>x.value>=0)&&Math.abs(sum-100)<1){
+  if(c.type==='pie'&&isPercent&&items.every(x=>x.value>=0)&&Math.abs(sum-100)<1e-8){
    const palette=['#C9AE75','#D1D3D5','#6E7073','#887044','#9D9EA0','#E4D6B6','#404245','#AEA17F'];let from=0;
    const segments=items.map((it,i)=>{const end=from+it.value/sum*100;const part=palette[i%palette.length]+' '+from+'% '+end+'%';from=end;return part;});
    visual='<div class="chart-pie-layout"><div class="chart-pie" aria-hidden="true" style="background:conic-gradient('+segments.join(',')+')"></div><ul class="chart-legend">'+items.map((it,i)=>'<li><span><i style="background:'+palette[i%palette.length]+'"></i>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></li>').join('')+'</ul></div>';
   }else if(items.every(it=>it.value>=0)){
-   if(unit==='%'&&max<=100)visual='<ul class="chart-bars">'+items.map((it,i)=>'<li><div><span>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></div><div class="chart-track" aria-hidden="true"><div style="width:'+(it.value).toFixed(2)+'%"></div></div></li>').join('')+'</ul>';
+   if(isPercent&&max<=100)visual='<ul class="chart-bars">'+items.map((it,i)=>'<li><div><span>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></div><div class="chart-track" aria-hidden="true"><div style="width:'+(it.value).toFixed(2)+'%"></div></div></li>').join('')+'</ul>';
    else if(items.length<=4)visual='<ul class="chart-columns" style="--count:'+items.length+'">'+items.map((it,i)=>'<li><div class="chart-column-plot"><div class="chart-column-fill" style="--h:'+(it.value/max*100).toFixed(2)+'%"><strong>'+esc(num(it.value,Number.isInteger(it.value)?0:2))+'</strong></div></div><span>'+esc(labels[i])+'</span></li>').join('')+'</ul>'+(unit?'<p class="micro chart-unit">'+esc(unit)+'</p>':'');
    else visual='<ul class="chart-bars">'+items.map((it,i)=>'<li><div><span>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></div><div class="chart-track" aria-hidden="true"><div style="width:'+(it.value/max*100).toFixed(2)+'%"></div></div></li>').join('')+'</ul>';
   }
-  else visual='<ul class="chart-legend">'+legend+'</ul>';
+  else {
+   // Variations signées : échelle commune et zéro au centre, signes visibles sans dépendre de la couleur.
+   const maxAbs=Math.max(...items.map(x=>Math.abs(x.value)))||1;
+   const signed=it=>(it.value>0?'＋':'')+val(it);
+   visual='<ul class="chart-bars chart-diverging">'+items.map((it,i)=>{
+    const width=Math.abs(it.value)/maxAbs*50,left=it.value<0?50-width:50;
+    return '<li><div><span>'+esc(labels[i])+'</span><strong>'+esc(signed(it))+'</strong></div><div class="chart-signed-track" aria-hidden="true"><div class="'+(it.value<0?'negative':'positive')+'" style="left:'+left.toFixed(5)+'%;width:'+width.toFixed(5)+'%"></div></div></li>';
+   }).join('')+'</ul><div class="chart-signed-scale" aria-hidden="true"><span>'+esc(num(-maxAbs,Number.isInteger(maxAbs)?0:2))+'</span><span>0</span><span>＋'+esc(num(maxAbs,Number.isInteger(maxAbs)?0:2))+'</span></div>';
+  }
  }
  return visual?'<figure class="chart"><figcaption><strong>'+esc(title)+'</strong></figcaption>'+visual+'<div class="micro">'+link(c.source.link,t('chart_src',{s:c.source.name}))+'</div></figure>':'';
 }

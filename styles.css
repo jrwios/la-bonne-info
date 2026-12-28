@@ -442,3 +442,12 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 @media(max-width:760px){.story-visual-carousel .photo-page{display:none}.story#current-story{touch-action:pan-y}.news-progress{display:flex;align-items:center;justify-content:space-between;gap:6px}.mobile-page-link{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:transparent;border:0;color:var(--olive);padding:4px 8px;font:650 .78rem system-ui,sans-serif;cursor:pointer}.mobile-page-link:disabled{opacity:.4}.mobile-page-link:focus-visible{outline:2px solid var(--olive)}.news-next>span:last-child{display:none}.news-next{grid-template-columns:minmax(0,1fr)}}
 
 .local-jump{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;margin:12px 0 16px;border:1px solid var(--olive);border-radius:8px}.local-jump strong,.local-jump .micro{display:block}.local-jump strong{font-family:Georgia,serif}.local-jump .mbtn{flex-shrink:0}@media(max-width:440px){.local-jump{align-items:flex-start;flex-direction:column}.local-jump .mbtn{align-self:flex-end}}
+
+/* Une baisse et une hausse partagent exactement la même échelle, zéro au centre. */
+.chart-signed-track{height:16px;position:relative;background:var(--tag);border-radius:4px;overflow:hidden;direction:ltr}
+.chart-signed-track::after{position:absolute;content:"";left:50%;top:0;bottom:0;width:1px;background:var(--ink);z-index:1;opacity:.85}
+.chart-signed-track>div{position:absolute;top:2px;bottom:2px;border-radius:3px;min-width:0}
+.chart-signed-track>.positive{background:var(--chart-gold)}
+.chart-signed-track>.negative{background:var(--chart-silver)}
+.chart-signed-scale{display:flex;justify-content:space-between;font-size:.78rem;color:var(--muted);direction:ltr;margin-top:3px}
+.chart-diverging strong{font-variant-numeric:tabular-nums;white-space:nowrap;unicode-bidi:isolate}
