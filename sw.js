@@ -1,5 +1,5 @@
-const CACHE = 'la-bonne-info-v23';
-const SHELL = ['./', './index.html', './styles.css', './app.js', './live.js', './features.js', './art.js', './maps.js', './vendor/leaflet/leaflet.js', './vendor/leaflet/leaflet.css', './manifest.webmanifest', './logo.svg', './icon-192.png', './icon-512.png', './city-banner.js', './assets/cities/toronto.webp', './assets/cities/shanghai.webp', './assets/cities/dubai.webp', './assets/cities/rome.webp', './assets/cities/tokyo.webp', './assets/cities/rio.webp', './assets/cities/new-york.webp', './assets/cities/cape-town.webp', './assets/cities/singapore.webp', './assets/cities/london.webp', './assets/cities/sydney.webp'];
+const CACHE = 'la-bonne-info-v24';
+const SHELL = ['./', './index.html', './styles.css', './app.js', './live.js', './features.js', './art.js', './maps.js', './vendor/leaflet/leaflet.js', './vendor/leaflet/leaflet.css', './manifest.webmanifest', './logo.svg', './icon-192.png', './icon-512.png', './city-banner.js', './france-weather.js', './assets/france-regions.svg', './assets/cities/toronto.webp', './assets/cities/shanghai.webp', './assets/cities/dubai.webp', './assets/cities/rome.webp', './assets/cities/tokyo.webp', './assets/cities/rio.webp', './assets/cities/new-york.webp', './assets/cities/cape-town.webp', './assets/cities/singapore.webp', './assets/cities/london.webp', './assets/cities/sydney.webp'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL.map(u => new Request(u, {cache: 'reload'})))).then(() => self.skipWaiting()));
 });

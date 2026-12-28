@@ -330,7 +330,7 @@ footer{border-top:2px double var(--ink);margin:25px 0 18px;padding-top:17px;font
 .city-credit strong{color:#E2C58A;font-weight:650}
 .city-credit a{color:#E2C58A;text-underline-offset:2px}
 .city-credit a:focus-visible{outline:2px solid #E2C58A;outline-offset:3px}
-@media(max-width:560px){.daily-city .city-banner{height:162px}.city-credit{font-size:.64rem;padding:6px 8px 8px}}
+@media(max-width:560px){.daily-city .city-banner{height:324px}.city-credit{font-size:.64rem;padding:6px 8px 8px}}
 
 /* Les enjeux : un seul encart bleu-gris, trois points soulignés sans violet. */
 .story .stake-box,:root[data-theme="dark"] .story .stake-box{
@@ -367,3 +367,35 @@ footer{border-top:2px double var(--ink);margin:25px 0 18px;padding-top:17px;font
 
 .section-nav button{min-width:0;overflow-wrap:anywhere;line-height:1.2}
 @media(max-width:560px){.section-nav{gap:5px}.section-nav button{font-size:.77rem;padding:8px 5px}}
+
+/* Météo nationale LBI : noir, or et argent; aucune dépendance cartographique externe. */
+.fw-page{background:#121313;color:#eee8da;border:1px solid #55462d;border-radius:20px;padding:clamp(16px,3vw,30px);margin:18px auto 28px;max-width:980px;box-shadow:0 12px 35px #0002}
+.fw-title-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.fw-page h1{font:inherit;font-weight:800;font-size:clamp(26px,4.2vw,40px);line-height:1.1;margin:.2rem 0;color:#e9c36d}
+.fw-kicker{font-size:.77rem;letter-spacing:.1em;text-transform:uppercase;font-weight:800;color:#d4b366;margin:0}
+.fw-intro{font-size:1rem;color:#ddd9d0;margin:12px 0}
+.fw-status{font-size:.9rem;font-weight:600;color:#ddd9d0;min-height:1.5em;margin:12px 0}
+.fw-refresh{background:#26241c;border:1px solid #b69448;color:#f2d18a;border-radius:10px;padding:.65rem .85rem;font:inherit;font-size:.88rem;font-weight:700;cursor:pointer;min-height:44px}
+.fw-refresh:hover,.fw-refresh:focus-visible{background:#41351c;outline:2px solid #edc56b;outline-offset:2px}
+.fw-map-frame{background:#0b0c0c;border:1px solid #665232;border-radius:14px;overflow:hidden}
+.fw-map{display:block;width:100%;height:auto;max-height:740px}
+.fw-label-bg{fill:#151614;stroke:#9c803f;stroke-width:.7;opacity:.97}
+.fw-city-label{fill:#e9c36d;font:700 14px/1 system-ui,sans-serif}
+.fw-temp-label{fill:#f4f2ee;font:800 16px/1 system-ui,sans-serif}
+.fw-legend{color:#d5c9b0;font-size:.82rem;margin:10px 0;text-align:center}
+.fw-details{border:1px solid #574a32;border-radius:10px;color:#e5e1d7;margin:15px 0;overflow:hidden}
+.fw-details summary{cursor:pointer;padding:12px 14px;font-weight:700;color:#e6c77e;min-height:44px}
+.fw-details summary:focus-visible{outline:2px solid #e6c77e;outline-offset:-3px}
+.fw-table-scroll{overflow:auto}
+.fw-table{width:100%;border-collapse:collapse;font-size:.85rem;line-height:1.4;text-align:left}
+.fw-table th,.fw-table td{padding:10px 8px;border-top:1px solid #55462d}
+.fw-table th{color:#f0d48d;font-weight:700}
+.fw-source{font-size:.78rem;color:#c5bca9;line-height:1.55;margin-bottom:0}
+.fw-source a{color:#e0c47e;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:2px}
+@media(max-width:600px){.fw-page{padding:12px;border-radius:14px;margin:12px 0 18px}.fw-title-row{gap:8px}.fw-refresh{font-size:.78rem;padding:.5rem}.fw-kicker{letter-spacing:.06em;font-size:.7rem}.fw-map-frame{border-radius:8px}.fw-table th,.fw-table td{padding:8px 5px;font-size:.78rem}.fw-map{min-width:0}}
+
+@media(max-width:560px){.section-nav button{min-height:44px;font-size:.73rem;padding:8px 3px}}
+
+.section-nav .photo-link{display:flex;align-items:center;justify-content:center;gap:4px;text-align:center;flex:1;max-width:210px;min-width:0;min-height:44px;background:var(--paper);color:var(--olive);border:1px solid var(--olive);border-radius:3px;padding:8px 14px;font:700 .93rem/1.2 system-ui,sans-serif;text-decoration:none;overflow-wrap:anywhere}
+.section-nav .photo-link:hover,.section-nav .photo-link:focus-visible{background:var(--olive-light)}
+@media(max-width:560px){.section-nav .photo-link{font-size:.73rem;padding:8px 3px;flex-wrap:wrap;gap:0 3px}}
