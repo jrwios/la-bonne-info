@@ -3,7 +3,7 @@
 <head>
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
- <meta name="theme-color" content="#58634A">
+ <meta name="theme-color" content="#101112">
  <meta name="description" content="LA BONNE INFO — revue de presse croisée, neutre et sourcée.">
  <title>LA BONNE INFO — Votre quotidien</title>
  <link rel="manifest" href="./manifest.webmanifest">
@@ -12,14 +12,13 @@
  <script src="./live.js" defer></script>
  <script src="./art.js" defer></script>
  <script src="./app.js" defer></script>
- <script src="./scenes.js" defer></script>
  <script src="./features.js" defer></script>
  <script src="./maps.js" defer></script>
 </head>
 <body>
  <div class="topline" id="topline">L'information, sans l'agitation</div>
  <header class="container">
-  <div class="masthead"><div class="kicker" id="kicker">Le quotidien qui prend le temps</div><h1 class="brand">LA BONNE <b>INFO</b></h1><p class="tagline" id="tagline">Comprendre le monde. Cultiver sa curiosité.</p></div>
+  <div class="masthead"><div class="masthead-brand"><div class="masthead-title"><div class="kicker" id="kicker">Le quotidien qui prend le temps</div><h1 class="brand">LA BONNE <b>INFO</b></h1><p class="tagline" id="tagline">c’est celle que les autres n’ont pas</p></div></div><picture class="city-banner" aria-hidden="true"><source media="(max-width:560px)" srcset="./assets/city-rue.webp"><img src="./assets/city-horizon.webp" alt="" width="1600" height="800" decoding="async" fetchpriority="high"></picture></div>
   <div class="datebar"><span id="today">—</span><span class="datebar-right"><select id="lang" aria-label="Langue / Language"></select><span class="date-chip" id="edition-chip">…</span></span></div>
   <div class="alert" id="info-banner" role="status">…</div>
  </header>

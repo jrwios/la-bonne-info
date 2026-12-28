@@ -4,10 +4,16 @@
 (function(){
  Object.assign(D,{
   map_show:['Afficher la carte','Show the map','Mostrar el mapa'], map_hide:['Masquer la carte','Hide the map','Ocultar el mapa'],
-  map_priv_w:['Affiche une carte OpenStreetMap et le radar de pluie RainViewer : ces services voient votre adresse IP et la zone regardée. Rien n’est chargé avant votre clic.','Shows an OpenStreetMap map and the RainViewer rain radar: these services can see your IP address and the area you look at. Nothing is loaded before you click.','Muestra un mapa de OpenStreetMap y el radar de lluvia de RainViewer: estos servicios ven su dirección IP y la zona que mira. No se carga nada antes de hacer clic.'],
+  map_priv_w:['Carte OpenStreetMap, contours de l’État, prévisions Open-Meteo et radar RainViewer. Ces services reçoivent votre adresse IP et la zone affichée, uniquement après votre clic.','OpenStreetMap, official boundaries, Open-Meteo forecasts and RainViewer radar. These services receive your IP address and the displayed area only after you click.','OpenStreetMap, límites oficiales, previsiones de Open-Meteo y radar RainViewer. Estos servicios reciben su dirección IP y la zona mostrada solo después de hacer clic.'],
   map_priv_f:['Affiche une carte OpenStreetMap : ce service voit votre adresse IP et la zone regardée. Rien n’est chargé avant votre clic.','Shows an OpenStreetMap map: this service can see your IP address and the area you look at. Nothing is loaded before you click.','Muestra un mapa de OpenStreetMap: este servicio ve su dirección IP y la zona que mira. No se carga nada antes de hacer clic.'],
   map_fail:['La carte n’a pas pu se charger.','The map could not be loaded.','No se pudo cargar el mapa.'],
-  map_w_h:['Carte météo : radar de pluie','Weather map: rain radar','Mapa del tiempo: radar de lluvia'], map_f_h:['Carte des stations','Station map','Mapa de estaciones'],
+  map_w_h:['Carte météo · {p}','Weather map · {p}','Mapa del tiempo · {p}'],
+  map_w_dept:['Carte météo du département · {p}','Department weather map · {p}','Mapa del tiempo del departamento · {p}'],
+  map_dept_ko:['Contour du département indisponible : carte centrée sur la commune.','Department boundary unavailable: map centered on the town.','Límite departamental no disponible: mapa centrado en la localidad.'],
+  map_dept_unknown:['Département non déterminé : carte centrée sur le lieu choisi.','Department not identified: map centered on the chosen location.','Departamento no identificado: mapa centrado en el lugar elegido.'],
+  map_forecast:['Prévisions du {d} · Open-Meteo · min. / max. et risque de pluie.','Forecast: {d} · Open-Meteo · min/max and rain probability.','Previsión del {d} · Open-Meteo · mín./máx. y probabilidad de lluvia.'],
+  map_forecast_ko:['Prévisions indisponibles pour le moment.','Forecasts unavailable at the moment.','Previsiones no disponibles por ahora.'],
+  map_w_local:['Prévisions de la commune uniquement.','Town forecast only.','Solo previsión de la localidad.'], map_f_h:['Carte des stations','Station map','Mapa de estaciones'],
   map_fuel_lbl:['Carburant affiché','Fuel shown','Combustible mostrado'],
   map_cheapest:['Le moins cher : {p} € à {v} ({a})','Cheapest: €{p} in {v} ({a})','El más barato: {p} € en {v} ({a})'],
   map_legend_f:['Repère vert : la station la moins chère. Points gris : les autres stations du rayon (touchez un point pour le prix).','Green pin: the cheapest station. Grey dots: other stations in range (tap a dot for its price).','Marcador verde: la estación más barata. Puntos grises: las demás estaciones (toque un punto para ver el precio).'],
@@ -43,7 +49,8 @@
  function slot(k){
   if(k==='history')return historyBlock();
   const isW=k==='weather';
-  const title=t(isW?'map_w_h':'map_f_h');
+  const p=place();
+  const title=isW?t(p.department?'map_w_dept':'map_w_h',{p:p.departmentName||p.department||p.name}):t('map_f_h');
   if(!open[k])return `<div class="mapslot"><h3 class="section-heading small">${esc(title)}</h3><p class="micro">${t(isW?'map_priv_w':'map_priv_f')}</p><button type="button" class="mbtn" data-mapopen="${k}">${t('map_show')}</button></div>`;
   let extra='';
   if(!isW){
@@ -62,21 +69,91 @@
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:18,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
   return map;
  }
+ const round2=x=>Math.round(Number(x)*100)/100;
+ async function weatherJson(url){
+  const c=new AbortController(),timer=setTimeout(()=>c.abort(),12000);
+  try{const r=await fetch(url,{signal:c.signal});if(!r.ok)throw Error('HTTP '+r.status);return await r.json();}
+  finally{clearTimeout(timer);}
+ }
+ function deptPoints(cs,p){
+  // Quatre villes, suffisamment éloignées pour lire les températures sur téléphone.
+  const possible=(Array.isArray(cs)?cs:[]).filter(c=>c.centre&&Array.isArray(c.centre.coordinates)&&c.centre.coordinates.length>=2&&c.centre.coordinates.every(Number.isFinite)&&c.nom)
+   .sort((a,b)=>(b.population||0)-(a.population||0));
+  const points=[{name:p.name,lat:round2(p.lat),lon:round2(p.lon)}];
+  const distance=(a,b)=>Math.hypot((a.lat-b.lat)*111,(a.lon-b.lon)*111*Math.cos((a.lat+b.lat)*Math.PI/360));
+  for (const c of possible){
+   const q={name:c.nom,lat:round2(c.centre.coordinates[1]),lon:round2(c.centre.coordinates[0])};
+   if(points.every(pt=>distance(pt,q)>24))points.push(q);
+   if(points.length>=4)break;
+  }
+  return points;
+ }
+ function wxIcon(code){
+  if(code===0)return '☀️';if(code<=2)return '🌤️';if(code<=3)return '☁️';if(code<=48)return '🌫️';if(code>=95)return '⛈️';if((code>=71&&code<=77)||code>=85)return '❄️';return '🌧️';
+ }
  async function mountWeather(){
   const el=document.getElementById('map-weather');if(!el)return;
   destroy('weather');el.innerHTML='';
-  const p=place(),map=setupMap(el,p.lat,p.lon,7);maps.weather=map;
-  const m=data&&data.meteo;
-  const label=m&&m.ok?`${num(m.tmin,0)}° / ${num(m.tmax,0)}°C`:'';
-  L.marker([p.lat,p.lon],{icon:L.divIcon({className:'wxpin',html:`<span>${esc(label||p.name)}</span>`,iconSize:[90,26],iconAnchor:[45,13]})}).addTo(map).bindTooltip(esc(p.name));
+  const p=place(),lat=round2(p.lat),lon=round2(p.lon),map=setupMap(el,lat,lon,8);maps.weather=map;
+  const alive=()=>maps.weather===map&&el.isConnected;
   const note=document.getElementById('map-note-weather');
-  try{
-   const j=await (await fetch('https://api.rainviewer.com/public/weather-maps.json')).json();
-   const last=j&&j.radar&&j.radar.past&&j.radar.past[j.radar.past.length-1];
-   if(!last)throw Error('no radar');
-   L.tileLayer(`${j.host}${last.path}/256/{z}/{x}/{y}/2/1_1.png`,{opacity:.65,maxNativeZoom:7,maxZoom:18,attribution:'Radar © <a href="https://www.rainviewer.com">RainViewer</a>'}).addTo(map);
-   if(note)note.textContent=t('map_radar',{t:fmtDatetime(new Date(last.time*1000).toISOString())});
-  }catch(_){if(note)note.textContent=t('map_radar_ko');}
+  const notes={boundary:'',forecast:'',radar:''};
+  const updateNote=()=>{if(alive()&&note)note.textContent=Object.values(notes).filter(Boolean).join(' · ');};
+  const dept=/^(?:[0-9]{2,3}|2[AB])$/.test(p.department||'')?p.department:'';
+  const base='https://geo.api.gouv.fr/departements/';
+  // Toutes les requêtes de carte sont déclenchées seulement après ouverture explicite.
+  const boundary=async()=>{
+   if(!dept){notes.boundary=t('map_dept_unknown');updateNote();return;}
+   try{
+    const j=await weatherJson(base+dept+'?format=geojson&geometry=contour');
+    if(!alive())return;
+    if(!j||!['Feature','FeatureCollection'].includes(j.type))throw Error('no boundary');
+    const outline=L.geoJSON(j,{style:{color:'#26456e',weight:2.5,fill:false,interactive:false}}).addTo(map);
+    const bounds=outline.getBounds();if(!bounds.isValid())throw Error('invalid bounds');
+    map.fitBounds(bounds,{padding:[22,22],maxZoom:12});
+   }catch(_){notes.boundary=t('map_dept_ko');updateNote();}
+  };
+  const forecast=async()=>{
+   let points=deptPoints([],p);
+   if(dept)try{const cs=await weatherJson(base+dept+'/communes?fields=nom,centre,population&format=json');if(!alive())return;points=deptPoints(cs,p);}catch(_){}
+   if(!alive())return;
+   const la=points.map(q=>q.lat).join(','),lo=points.map(q=>q.lon).join(',');
+   try{
+    const j=await weatherJson(`https://api.open-meteo.com/v1/forecast?latitude=${la}&longitude=${lo}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=1`);
+    if(!alive())return;
+    const rows=Array.isArray(j)?j:[j];
+    let date='',count=0;
+    for(let i=0;i<points.length;i++){
+     const q=points[i],d=rows[i]&&rows[i].daily;
+     if(!d||!d.time||!d.time[0])continue;
+     const min=d.temperature_2m_min?.[0],max=d.temperature_2m_max?.[0],code=d.weather_code?.[0],rain=d.precipitation_probability_max?.[0];
+     if(!Number.isFinite(min)||!Number.isFinite(max))continue;
+     const temp=`${num(min,0)}° / ${num(max,0)}°C`,symbol=Number.isFinite(code)?wxIcon(code)+' ':'';
+     const extra=Number.isFinite(rain)?' · '+t('w_rain',{p:num(rain,0)}):'';
+     L.marker([q.lat,q.lon],{icon:L.divIcon({className:'wxpin',html:`<span>${esc(symbol+temp)}</span>`,iconSize:[116,26],iconAnchor:[58,13]})}).addTo(map)
+      .bindTooltip(esc(q.name)).bindPopup(`<strong>${esc(q.name)}</strong><br>${esc(symbol+temp+extra)}`);
+     count++;date=d.time[0];
+    }
+    if(!count)throw Error('empty forecast');
+    notes.forecast=t('map_forecast',{d:fmtDate(date)})+(dept&&count===1?' · '+t('map_w_local'):'');
+   }catch(_){
+    if(alive())L.marker([lat,lon]).addTo(map).bindTooltip(esc(p.name));
+    notes.forecast=t('map_forecast_ko');
+   }
+   updateNote();
+  };
+  const radar=async()=>{
+   try{
+    const j=await weatherJson('https://api.rainviewer.com/public/weather-maps.json');
+    if(!alive())return;
+    const last=j&&j.radar&&j.radar.past&&j.radar.past[j.radar.past.length-1];
+    if(!last||!/^https:\/\//.test(j.host)||!last.path)throw Error('no radar');
+    L.tileLayer(`${j.host}${last.path}/256/{z}/{x}/{y}/2/1_1.png`,{opacity:.55,maxNativeZoom:7,maxZoom:18,attribution:'Radar © <a href="https://www.rainviewer.com">RainViewer</a>'}).addTo(map);
+    notes.radar=t('map_radar',{t:fmtDatetime(new Date(last.time*1000).toISOString())});
+   }catch(_){notes.radar=t('map_radar_ko');}
+   updateNote();
+  };
+  await Promise.allSettled([boundary(),forecast(),radar()]);
  }
  function mountFuelBox(){
   const el=document.getElementById('map-fuel');if(!el)return;
@@ -99,11 +176,14 @@
   const best=all.find(s=>s.p[fuelSel].v===min);
   if(note&&best)note.innerHTML=`<strong>${esc(t('map_cheapest',{p:eur(min),v:best.ville||'',a:best.adresse||''}))}</strong>`;
  }
+ let mountGeneration=0;
  async function mountAll(){
+  const generation=++mountGeneration;
   const need=['weather','fuel'].filter(k=>open[k]&&document.getElementById('map-'+k));
   if(!need.length){for(const k of Object.keys(maps))destroy(k);return;}
-  try{await loadLeaflet();}catch(_){need.forEach(k=>{const el=document.getElementById('map-'+k);if(el)el.innerHTML=`<p class="micro">${esc(t('map_fail'))}</p>`;});return;}
-  if(need.includes('weather'))await mountWeather();
+  try{await loadLeaflet();}catch(_){if(generation!==mountGeneration)return;need.forEach(k=>{const el=document.getElementById('map-'+k);if(el)el.innerHTML=`<p class="micro">${esc(t('map_fail'))}</p>`;});return;}
+  if(generation!==mountGeneration)return;
+  if(need.includes('weather'))mountWeather();
   if(need.includes('fuel'))mountFuelBox();
   for(const k of ['weather','fuel'])if(!need.includes(k))destroy(k);
  }

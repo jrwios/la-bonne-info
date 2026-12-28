@@ -1,15 +1,38 @@
 'use strict';
 // Données locales en direct, depuis le navigateur, selon le lieu choisi par la personne :
-// météo (Open-Meteo), carburants (data.economie.gouv.fr, France), recherche de ville (Open-Meteo),
-// nom de la commune (geo.api.gouv.fr). La presse est collectée par scripts/build-edition.mjs.
+// météo (Open-Meteo), recherche de ville (Open-Meteo),
+// commune, département et région (geo.api.gouv.fr). La presse est collectée par scripts/build-edition.mjs.
 // Le lieu reste dans le navigateur de la personne ; seules des coordonnées arrondies (~1 km)
-// sont envoyées à ces services publics pour obtenir la météo et les prix.
+// sont envoyées à ces services publics pour obtenir les données locales.
 (function(){
  const RADIUS_KM=30;
- const DEFAULT_PLACE={name:'Montaigu-Vendée',lat:46.9747,lon:-1.3135,country:'FR',mode:'default'};
+ const DEFAULT_PLACE={name:'Montaigu-Vendée',lat:46.97,lon:-1.31,country:'FR',mode:'default',region:'52',department:'85',departmentName:'Vendée'};
  const r2=x=>Math.round(Number(x)*100)/100;
- function timeout(ms){const c=new AbortController();setTimeout(()=>c.abort(),ms);return c.signal;}
- async function getJson(url){const r=await fetch(url,{signal:timeout(12000)});if(!r.ok)throw Error('HTTP '+r.status);return r.json();}
+ async function getJson(url){const c=new AbortController(),timer=setTimeout(()=>c.abort(),12000);try{const r=await fetch(url,{signal:c.signal});if(!r.ok)throw Error('HTTP '+r.status);return await r.json();}finally{clearTimeout(timer);}}
+ const deptCode=x=>/^(?:[0-9]{2,3}|2[AB])$/.test(String(x||''));
+ const regionCode=x=>/^[0-9]{2}$/.test(String(x||''));
+ // Les codes INSEE, et non le nom approximatif renvoyé par le géocodeur, déterminent les actualités locales et la carte.
+ async function resolveLocation(p){
+  if(!p||!Number.isFinite(p.lat)||!Number.isFinite(p.lon))return {...DEFAULT_PLACE};
+  const q={...p,lat:r2(p.lat),lon:r2(p.lon)};
+  if(q.mode==='default'&&q.name===DEFAULT_PLACE.name&&q.lat===DEFAULT_PLACE.lat&&q.lon===DEFAULT_PLACE.lon)return {...q,...DEFAULT_PLACE};
+  if(q.country!=='FR'&&q.country!=='XX')return {...q,region:'',department:'',departmentName:''};
+  try{
+   if(q.country==='FR'&&deptCode(q.department)&&regionCode(q.region)){
+    if(q.departmentName)return q;
+   }else{
+    q.department='';q.departmentName='';q.region='';
+    const j=await getJson(`https://geo.api.gouv.fr/communes?lat=${q.lat}&lon=${q.lon}&fields=nom,codeDepartement,codeRegion&format=json`);
+    const cs=Array.isArray(j)?j.filter(x=>deptCode(x.codeDepartement)&&regionCode(x.codeRegion)):[];
+    if(!cs.length||new Set(cs.map(x=>x.codeDepartement+'-'+x.codeRegion)).size>1)return q;
+    const c=cs[0];q.country='FR';q.department=String(c.codeDepartement);q.region=String(c.codeRegion);
+    if(q.mode==='gps')q.name=c.nom||q.name;
+   }
+   const d=await getJson(`https://geo.api.gouv.fr/departements/${encodeURIComponent(q.department)}`);
+   if(d&&d.code===q.department){q.departmentName=d.nom||'';if(regionCode(d.codeRegion))q.region=d.codeRegion;}
+  }catch(_){}
+  return q;
+ }
 
  async function meteo(p){
   const j=await getJson(`https://api.open-meteo.com/v1/forecast?latitude=${p.lat}&longitude=${p.lon}&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max,wind_speed_10m_max,wind_gusts_10m_max,sunrise,sunset&timezone=auto&forecast_days=1`);
@@ -42,26 +65,24 @@
   return {ok:true,prices,best,stations,center:{lat:p.lat,lon:p.lon},stationsVerifiees:fresh.size,radiusKm:RADIUS_KM,source:'prix-carburants.gouv.fr',sourceUrl:'https://www.prix-carburants.gouv.fr/rubrique/opendata/',fetchedAt:new Date().toISOString()};
  }
 
- // Remplace la météo et les carburants de l'édition par ceux du lieu choisi.
+ // Remplace la météo de l'édition par celle du lieu choisi. Ne collecte plus les carburants.
  window.enrichEdition=async function(ed,place){
-  const p=place||DEFAULT_PLACE;
-  const [m,f]=await Promise.allSettled([meteo(p),carburants(p)]);
+  const original=place||DEFAULT_PLACE;
+  const p={...original,lat:r2(original.lat),lon:r2(original.lon)};
+  const [m]=await Promise.allSettled([meteo(p)]);
   ed.checks=Object.assign({},ed.checks);
   ed.meteo=m.status==='fulfilled'?m.value:{ok:false,city:p.name,source:'Open-Meteo',sourceUrl:'https://open-meteo.com/en/docs'};
-  ed.carburants=f.status==='fulfilled'?f.value:{ok:false,reason:f.reason&&f.reason.message==='Aucun prix récent'?'aucun-prix':'indisponible',source:'prix-carburants.gouv.fr',sourceUrl:'https://www.prix-carburants.gouv.fr/rubrique/opendata/'};
-  ed.checks.meteo=ed.meteo.ok;ed.checks.carburants=ed.carburants.ok;
+  ed.checks.meteo=ed.meteo.ok;
   return true;
  };
 
  window.LBI_PLACE={
-  RADIUS_KM,DEFAULT_PLACE,
+  RADIUS_KM,DEFAULT_PLACE,resolveLocation,
   // Position de l'appareil (demande l'autorisation à la personne), puis nom de la commune.
   async locate(){
    const pos=await new Promise((ok,ko)=>{if(!navigator.geolocation)return ko(Error('unsupported'));navigator.geolocation.getCurrentPosition(ok,ko,{enableHighAccuracy:false,timeout:15000,maximumAge:600000});});
    const lat=r2(pos.coords.latitude),lon=r2(pos.coords.longitude);
-   let name='Ma position',country='XX';
-   try{const j=await getJson(`https://geo.api.gouv.fr/communes?lat=${lat}&lon=${lon}&fields=nom&format=json`);if(j&&j[0]){name=j[0].nom;country='FR';}}catch(_){}
-   return {name,lat,lon,country,mode:'gps'};
+   return resolveLocation({name:'Ma position',lat,lon,country:'XX',mode:'gps'});
   },
   async search(q){
    const j=await getJson(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=6&language=fr&format=json`);

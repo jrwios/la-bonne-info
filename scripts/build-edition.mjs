@@ -4,17 +4,22 @@
 //  1. lecture des flux RSS de médias variés (France et étranger) ;
 //  2. l'IA (Gemini, Mistral ou Claude, avec bascule automatique) regroupe les articles par sujet et rédige : contexte, synthèse neutre, enjeux ;
 //  3. les sources, liens et images viennent UNIQUEMENT des flux (jamais de l'IA) ;
-//  4. traduction des synthèses en anglais et espagnol.
+//  4. traduction des synthèses et de la culture dans les langues de l’édition.
 // Sans aucune clé d'IA, seuls les titres bruts sont publiés. Aucune donnée n'est inventée.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
+import { buildDailyCulture } from './daily-culture.mjs';
+import { translateEdition } from './translate-edition.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const MAX_AGE_H = 36;
 const PER_FEED = 8;
-const TARGET = { france: 14, monde: 8 }; // assez de sujets pour couvrir plusieurs centres d'intérêt
+// On prépare des réserves équilibrées pour que le lecteur puisse composer 20 articles
+// suivant son lieu et son actualité. Les 10 nouvelles positives et 10 négatives sont
+// sélectionnées à l'affichage, sans inventer ni reclasser les faits pour remplir un quota.
+const TARGET = { france: 14, monde: 14, local: 12 };
+const EDITORIAL_VERSION = 'contexte-3-enjeux-3-ton-adulte-une-v5';
 const TOPICS = new Set(['politique', 'economie', 'societe', 'justice', 'sport', 'culture', 'sciences_tech', 'sante', 'environnement', 'international']);
-const LANGS = ['en', 'es'];
 // Fournisseurs d'IA, essayés dans cet ordre. Il suffit d'en avoir un ; avec plusieurs, le suivant prend le relais
 // quand le précédent est surchargé ou en panne.
 //   GEMINI_API_KEY    : Google Gemini (clé gratuite possible)
@@ -86,6 +91,20 @@ const FEEDS = {
     ['Africanews', 'https://www.africanews.com/feed/rss', 'en', 'FR', 0],
     ['Jeune Afrique', 'https://www.jeuneafrique.com/feed/', 'fr', 'FR', 0],
   ],
+};
+// Couverture régionale pilote : Pays de la Loire (code région INSEE 52).
+// Ces flux publics sont des candidats : readFeed ne retient que du RSS récent,
+// exploitable et réellement accessible. Aucun flux local n'est garanti.
+const LOCAL_FEEDS = {
+  '52': { name: 'Pays de la Loire', feeds: [
+    ['France 3 Pays de la Loire', 'https://france3-regions.franceinfo.fr/pays-de-la-loire/rss', 'fr', 'FR', 0],
+    ['ici Loire Océan', 'https://www.ici.fr/rss/loire-ocean/rubrique/infos.xml', 'fr', 'FR', 0],
+    ['ici Mayenne', 'https://www.ici.fr/rss/mayenne/rubrique/infos.xml', 'fr', 'FR', 0],
+    ['ici Maine', 'https://www.ici.fr/rss/maine/rubrique/infos.xml', 'fr', 'FR', 0],
+    ['actu.fr Pays de la Loire', 'https://actu.fr/pays-de-la-loire/rss.xml', 'fr', 'FR', 0],
+    ['L’Hebdo de Sèvre et Maine', 'https://actu.fr/l-hebdo-de-sevre-et-maine/rss.xml', 'fr', 'FR', 0],
+    ['Le Journal du Pays Yonnais', 'https://actu.fr/le-journal-du-pays-yonnais/rss.xml', 'fr', 'FR', 0],
+  ] },
 };
 const bucket = l => (l <= -1 ? 'gauche' : l >= 1 ? 'droite' : 'centre');
 // Sujets sensibles : ils exigent des médias de sensibilités différentes, sinon ils ne sont pas publiés.
@@ -268,93 +287,255 @@ Règles impératives :
 - Vocabulaire sobre et descriptif : aucun adjectif partisan, aucune formule émotionnelle, aucun cadrage idéologique. Ne reprends pas le ton ou les mots choisis par un seul média.
 - Quand les médias présentent le sujet différemment, dis-le explicitement et décris chaque lecture sans en privilégier une.
 - Reformule avec tes propres mots : ne recopie aucune phrase des articles.
-- Les enjeux sont une analyse : formule-les comme des questions ou des conséquences possibles, sans prendre parti ni prédire.
+- Contexte : exactement TROIS phrases complètes, courtes (18 mots au plus par phrase), avec une seule idée par phrase. Explique d'où vient le sujet, pourquoi il arrive et ce qui permet de le comprendre. N'invente jamais une cause absente des sources.
+- Exactement TROIS enjeux distincts, le principal en premier, présentés comme une question ou une conséquence possible, sans prendre parti ni prédire. Chaque enjeu doit être relié à un fait établi ou une difficulté explicitement évoquée dans les articles cités. Trois phrases courtes (18 mots au plus chacune) ; ne répète pas la même idée avec d'autres mots. Si les sources ne permettent pas de dégager trois enjeux distincts, écarte ce sujet plutôt que d'inventer.
+- Classe la tonalité de chaque fait : positive (progrès, solution, amélioration ou initiative bénéfique avérée), negative (dommage, problème, risque ou difficulté avérés), neutral (fait descriptif ou bilan contrasté). Ne juge pas une personne, un parti ou un pays. Recherche autant de faits positifs que négatifs, mais ne force pas la tonalité pour atteindre un quota.
+- Le titre doit donner envie de comprendre : précis, concret, factuel, au maximum 12 mots. Ne promets pas une information absente du texte, ne provoque pas de peur, n'utilise pas de piège à clics trompeur.
 - Préfère les sujets traités par plusieurs médias de pays, de langues et de sensibilités politiques différents (presse de gauche, de droite, de centre, française et étrangère). Un sujet traité par un seul média n'est retenu que s'il est clairement important et non politique.
 - Pour chaque sujet, cite TOUS les articles du lot qui traitent le même événement (jusqu'à 8), en veillant à inclure des médias de pays et de bords différents quand ils existent. Ne cite jamais un article qui parle d'autre chose.
+- Pour la une, recherche impérativement l'événement le plus repris par les rédactions françaises de la veille. Le sujet peut être national ou international. Indique, dans coverageSources, TOUS les indices des articles des médias français suivis qui décrivent précisément le MÊME événement, même s'ils ne figurent pas dans les 8 sources de synthèse. Ne mélange pas plusieurs événements ayant simplement le même thème. Les flux du Monde et du Monde International comptent comme une seule rédaction. N'invente aucune correspondance. Assure-toi que les sujets les plus couverts figurent dans les candidats, indépendamment de leur tonalité.
 - Donne le même poids à chaque lecture d'un événement : ne retiens jamais le cadrage ni le vocabulaire d'un seul bord, et mentionne explicitement les désaccords entre médias ("selon X… alors que Y souligne…").
 - Varie les rubriques : quand l'actualité le permet, couvre plusieurs catégories (politique, économie, société, justice, sport, culture, sciences et technologie, santé, environnement) plutôt que de multiplier les sujets d'une même catégorie, sans sacrifier les sujets majeurs.
-- Vulgarise : écris pour un lecteur non spécialiste (niveau lycée), avec des phrases courtes et des mots simples. Explique brièvement tout terme technique, sigle ou nom d'institution la première fois (exemple : « la COP, la conférence annuelle de l'ONU sur le climat »).
-- Graphique : ajoute le champ "chart" UNIQUEMENT si les textes fournis citent au moins 2 chiffres comparables (même unité). Reprends les chiffres EXACTEMENT comme ils sont écrits dans l'article, sans calcul, sans arrondi, sans estimation, et n'en invente jamais. "source" est le numéro de l'article qui cite ces chiffres. 8 éléments maximum. Sinon "chart": null.
+- Ton juste : écris pour un public adulte de tous niveaux de lecture, comme un magazine d’actualité exigeant et accessible. Utilise des phrases courtes et des mots simples sans infantiliser, sans caricaturer et sans parler comme à des adolescents. Garde la précision, les nuances, le contexte et les enjeux ; évite les exclamations, les slogans, les familiarités et le jargon gratuit. Explique brièvement tout terme technique, sigle ou nom d'institution la première fois (exemple : « la COP, la conférence annuelle de l'ONU sur le climat »).
+- Visuel chiffré : ajoute "chart" UNIQUEMENT si un article cité fournit explicitement des chiffres et leur unité. Type "stat" pour 1 chiffre, "bar" pour 2 à 8 chiffres réellement comparables dans la même unité, "pie" pour 2 à 6 parts non négatives du MÊME total explicitement identifié, TOTALISANT 100 %. Pour un camembert, chaque pourcentage doit déjà être écrit dans l'article. Reprends les chiffres EXACTEMENT comme ils sont écrits, sans calcul, arrondi, estimation, complément à 100 ni conversion ; mêmes périodes et dénominateurs. "source" est le numéro de l'article qui cite tous ces chiffres. Sinon "chart": null.
+- Place le chiffre-clé et sa période dans EN CLAIR quand les sources le donnent. Si des quantités comparables sont disponibles, privilégie un graphique à colonnes pour rendre une hausse ou une baisse immédiatement visible. Donne les valeurs et unités exactes, et compare strictement les mêmes périodes. Évite les formulations vagues (« augmente » sans chiffre disponible). Le champ "detailChart" obéit exactement aux mêmes règles que "chart" ; propose-le lorsqu’un second ensemble de données vérifiées éclaire LE FAIT, sans reprendre les mêmes chiffres. Sinon null.
+- Schéma : ajoute "diagram" UNIQUEMENT si un article cité décrit explicitement une suite d'étapes ou une chronologie vérifiable. Deux à quatre étapes, au plus 12 mots chacune, fidèles à leur ordre, sans causalité supposée. "source" est le numéro de l'article qui décrit la séquence. Sinon "diagram": null.
+- Recherche pour la synthèse un visuel pédagogique utile : chiffre clé, histogramme, camembert ou schéma d'étapes, mais uniquement si tu disposes des éléments vérifiables exigés ci-dessus. À défaut, laisse les champs visuels à null.
 - Écris en français.
 
 Réponds UNIQUEMENT par un objet JSON, sans texte autour :
-{"stories":[{"topic":"politique | economie | societe | justice | sport | culture | sciences_tech | sante | environnement | international (une seule valeur)","title":"titre neutre et factuel, 12 mots maximum","context":"2 à 3 phrases : ce qu'il faut savoir en amont pour comprendre","summary":"4 à 6 phrases : synthèse croisée des articles","plain":"EN CLAIR : 2 à 3 phrases très simples, comme si tu expliquais à un ami ce qui se passe et pourquoi cela compte","stakes":["enjeu 1","enjeu 2","enjeu 3"],"chart":null,"sources":[numéros des articles qui traitent ce sujet, 1 à 8, de médias variés]}]}
-Exemple de chart : {"title":"Titre du graphique","unit":"unité","items":[{"label":"Libellé","value":12.5}],"source":3}
+{"stories":[{"topic":"politique | economie | societe | justice | sport | culture | sciences_tech | sante | environnement | international (une seule valeur)","title":"titre attrayant, neutre et factuel, 12 mots maximum","valence":"positive | negative | neutral","context":"exactement 3 phrases courtes : pourquoi et ce qu'il faut savoir en amont","summary":"4 à 6 phrases : synthèse croisée des articles","plain":"EN CLAIR : 2 à 3 phrases simples, précises et adultes qui expliquent ce qui se passe et pourquoi cela compte","stakes":["enjeu principal, une phrase","deuxième enjeu distinct, une phrase","troisième enjeu distinct, une phrase"],"chart":null,"detailChart":null,"diagram":null,"coverageSources":[numéros des articles français du même événement, sans limite de 8],"sources":[numéros des articles qui traitent ce sujet, 1 à 8, de médias variés]}]}
+Exemple de chart : {"type":"stat","title":"Titre du graphique","unit":"unité","items":[{"label":"Libellé","value":12.5}],"source":3}
+Exemple de diagram : {"title":"Un processus décrit dans les sources","steps":["Première étape","Deuxième étape"],"source":3}
 Classe les sujets par importance décroissante.`;
 
-// Un graphique n'est gardé que si CHAQUE valeur apparaît dans le titre ou le résumé de l'article cité.
-function cleanChart(c, items) {
-  if (!c || typeof c !== 'object' || !Array.isArray(c.items)) return null;
-  const src = items[Number(c.source) - 1];
-  if (!src) return null;
-  const text = (src.title + ' ' + (src.summary || '')).replace(/\u00a0|\u202f/g, ' ');
-  const found = new Set();
-  for (const m of text.match(/\d+(?:[.,\s]\d+)*/g) || []) {
-    for (const part of [m, ...m.split(/\s+/)]) { const v = Number(part.replace(/\s/g, '').replace(',', '.')); if (Number.isFinite(v)) found.add(v); }
-  }
-  const clean = [];
-  for (const it of c.items.slice(0, 8)) {
-    const v = Number(it && it.value), label = String((it && it.label) || '').trim().slice(0, 40);
-    if (!label || !Number.isFinite(v) || !found.has(v)) continue;
-    clean.push({ label, value: v });
-  }
-  if (clean.length < 2) return null;
-  return { title: String(c.title || '').trim().slice(0, 90), unit: String(c.unit || '').trim().slice(0, 24), items: clean, source: { name: src.source, link: src.link } };
+// Contrôles de forme : trois phrases, sans tronquer une information pour la faire entrer dans le cadre.
+function sentences(text, lang = 'fr') {
+  return [...new Intl.Segmenter(lang, { granularity: 'sentence' }).segment(text)]
+    .map(x => x.segment.trim()).filter(Boolean);
 }
+function wordCount(text, lang = 'fr') {
+  return [...new Intl.Segmenter(lang, { granularity: 'word' }).segment(text)].filter(x => x.isWordLike).length;
+}
+function cleanContext(text, lang = 'fr') {
+  if (typeof text !== 'string') return '';
+  const parts = sentences(text.trim(), lang);
+  return parts.length === 3 && parts.every(p => /[.!?…]$/.test(p) && wordCount(p, lang) <= 18)
+    ? parts.join(' ') : '';
+}
+const VALENCES = new Set(['positive', 'negative', 'neutral']);
+function cleanStakes(a, lang = 'fr') {
+  if (!Array.isArray(a) || a.length !== 3 || a.some(v => typeof v !== 'string')) return [];
+  const stakes = a.map(v => v.trim());
+  if (stakes.some(v => !v || wordCount(v, lang) > 18 || sentences(v, lang).length !== 1)) return [];
+  const normalize = v => v.normalize('NFD').replace(/\p{M}/gu,'').toLocaleLowerCase(lang).replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  if (new Set(stakes.map(normalize)).size !== 3 || stakes.some(v=>!normalize(v))) return [];
+  return stakes;
+}
+function citedSource(ix, items, allowed) {
+  const n = Number(ix);
+  return Number.isInteger(n) && allowed.includes(n) ? items[n-1] : null;
+}
+function storySource(src) { return { name: src.source, link: src.link }; }
+function sourceText(src) { return (src.title + ' ' + (src.summary || '')).replace(/\u00a0|\u202f/g, ' '); }
 
-async function synthesize(scope, items, n) {
-  const lines = items.map((a, i) => `#${i + 1} [${a.source} · ${a.country} · ${a.lang}] ${a.title}${a.summary ? ' — ' + a.summary.slice(0, 200) : ''}`).join('\n');
-  const label = scope === 'france' ? 'l\'actualité française (événements en France ou concernant surtout la France, y compris leur couverture par la presse étrangère)' : 'l\'actualité internationale (hors sujets qui concernent surtout la France)';
-  const user = `Choisis les ${n + 5} sujets les plus importants de ${label} parmi les articles ci-dessous (moins si la matière manque).\n\n${lines}`;
-  const out = await claude({ role: 'synth', system: SYNTH_SYSTEM, user, maxTokens: 16000, parse: parseJson });
-  const stories = [];
-  for (const s of out.stories || []) {
-    const idx = [...new Set((s.sources || []).map(Number).filter(i => Number.isInteger(i) && i >= 1 && i <= items.length))].slice(0, 8);
-    if (!idx.length || typeof s.title !== 'string' || typeof s.summary !== 'string' || !s.title.trim() || !s.summary.trim()) continue;
-    const srcItems = [...new Map(idx.map(i => items[i - 1]).map(a => [a.link, a])).values()];
-    // Contrôle d'équilibre (fait par le code, pas par l'IA) : un sujet sensible doit s'appuyer sur au moins 2 médias de bords différents.
-    const topic = TOPICS.has(s.topic) ? s.topic : (scope === 'monde' ? 'international' : 'societe');
-    const outlets = new Set(srcItems.map(a => a.source)), buckets = new Set(srcItems.map(a => bucket(a.lean)));
-    if (SENSITIVE.has(topic) && (outlets.size < 2 || buckets.size < 2)) { console.warn('Sujet écarté (sources insuffisamment variées) :', String(s.title).slice(0, 70)); continue; }
-    stories.push({
-      id: 's' + sha(srcItems[0].link).slice(0, 10),
-      topic,
-      title: s.title.trim(), context: String(s.context || '').trim(), summary: s.summary.trim(), plain: String(s.plain || '').trim(),
-      chart: cleanChart(s.chart, items),
-      stakes: (Array.isArray(s.stakes) ? s.stakes : []).map(x => String(x).trim()).filter(Boolean).slice(0, 4),
-      sources: srcItems.map(a => ({ name: a.source, title: a.title, link: a.link, publishedAt: a.publishedAt, lang: a.lang, country: a.country })),
-      _items: srcItems,
-    });
-    if (stories.length >= n) break;
-  }
-  return stories;
+// Un chiffre doit être présent tel quel dans l'article cité. En cas de notation
+// ambiguë (p. ex. « 1,000 »), le contexte de langue détermine le séparateur.
+function numberTokens(text, lang) {
+  const raw = text.match(/[+-]?\d+(?:(?:[.,]\d+)|(?: \d{3}(?!\d)))*/g) || [];
+  return raw.map(token => {
+    let v = token.replace(/ /g, '');
+    if (lang === 'en') v = v.replace(/,/g, '');
+    else if (v.includes(',')) v = v.replace(/\./g, '').replace(',', '.');
+    return Number(v);
+  }).filter(Number.isFinite);
 }
-
-// Traduction par lots (réponses plus courtes, donc plus fiables).
-async function translate(stories) {
-  for (let i = 0; i < stories.length; i += 6) await translateChunk(stories.slice(i, i + 6));
+function percentageTokens(text, lang) {
+  return [...text.matchAll(/([+-]?\d+(?:[.,]\d+)?)\s*(?:%|pour cent\b|percent\b)/gi)]
+    .map(m => numberTokens(m[1], lang)[0]).filter(Number.isFinite);
 }
-async function translateChunk(stories) {
-  if (!stories.length) return;
-  const payload = stories.map(s => ({ title: s.title, context: s.context, summary: s.summary, plain: s.plain, stakes: s.stakes, chart: s.chart ? { title: s.chart.title, unit: s.chart.unit, labels: s.chart.items.map(i => i.label) } : null }));
-  const system = `Tu es traducteur professionnel. Traduis fidèlement du français vers: ${LANGS.join(', ')} (codes ISO). Conserve le sens, le ton neutre et les nuances d'attribution ("selon..."). N'ajoute rien. Réponds UNIQUEMENT par un JSON : {"stories":[{${LANGS.map(l => `"${l}":{"title":"","context":"","summary":"","plain":"","stakes":[],"chart":null}`).join(',')}}]} avec exactement le même nombre d'éléments et le même ordre que l'entrée.`;
-  const out = await claude({ role: 'trans', system, user: JSON.stringify({ stories: payload }), maxTokens: 16000, parse: parseJson });
-  if (!Array.isArray(out.stories) || out.stories.length !== stories.length) throw new Error('Traduction : nombre d\'éléments inattendu');
-  stories.forEach((s, i) => {
-    s.i18n = {};
-    for (const l of LANGS) {
-      const t = out.stories[i]?.[l];
-      if (t && typeof t.title === 'string' && typeof t.summary === 'string') s.i18n[l] = { title: t.title, context: String(t.context || ''), summary: t.summary, plain: String(t.plain || ''), stakes: (Array.isArray(t.stakes) ? t.stakes : []).map(String), chart: s.chart && t.chart && Array.isArray(t.chart.labels) && t.chart.labels.length === s.chart.items.length ? { title: String(t.chart.title || ''), unit: String(t.chart.unit || ''), labels: t.chart.labels.map(String) } : null };
-    }
+function matchesValues(values, evidence) {
+  const left = evidence.slice();
+  return values.every(v => {
+    const at = left.indexOf(v);
+    if (at < 0) return false;
+    left.splice(at, 1);
+    return true;
   });
+}
+function cleanChart(c, items, allowed) {
+  if (!c || typeof c !== 'object' || !Array.isArray(c.items)) return null;
+  const src = citedSource(c.source, items, allowed);
+  if (!src) return null;
+  const type = c.type || 'bar';
+  const ranges = { stat: [1,1], bar: [2,8], pie: [2,6] };
+  const range = ranges[type];
+  if (!range || c.items.length < range[0] || c.items.length > range[1]) return null;
+  const text = sourceText(src), unit = typeof c.unit === 'string' ? c.unit.trim().slice(0, 24) : '';
+  const clean = [];
+  for (const it of c.items) {
+    if (!it || typeof it.value !== 'number' || typeof it.label !== 'string' || !Number.isFinite(it.value)) return null;
+    const label = it.label.trim().slice(0, 40);
+    if (!label || clean.some(x => x.label.toLowerCase() === label.toLowerCase())) return null;
+    clean.push({ label, value: it.value });
+  }
+  const numbers = clean.map(i => i.value);
+  const isPct = /^(%|pour cent|percent)$/i.test(unit);
+  if (!unit || (!isPct && !text.toLowerCase().includes(unit.toLowerCase()))) return null;
+  if (!matchesValues(numbers, isPct ? percentageTokens(text, src.lang) : numberTokens(text, src.lang))) return null;
+  if (type === 'pie') {
+    // Une répartition est autorisée seulement si le texte annonce un ensemble
+    // ou un dénominateur, contient toutes les parts, et si elles totalisent 100.
+    if (!isPct || numbers.some(x => x < 0) || Math.abs(numbers.reduce((a,b)=>a+b,0)-100) > 1e-8 ||
+        !text.split(/[.!?](?:\s+|$)/).some(part => /(?:répartition|total|ensemble|distribution|breakdown|reparto)/i.test(part) && matchesValues(numbers, percentageTokens(part, src.lang)))) return null;
+  }
+  const title = typeof c.title === 'string' ? c.title.trim().slice(0,90) : '';
+  if (!title) return null;
+  return { type, title, unit: isPct ? '%' : unit, items: clean, source: storySource(src) };
+}
+function cleanDiagram(d, items, allowed) {
+  if (!d || typeof d !== 'object' || typeof d.title !== 'string' || !Array.isArray(d.steps) || d.steps.length < 2 || d.steps.length > 4) return null;
+  const src = citedSource(d.source, items, allowed);
+  if (!src || !/(avant|après|puis|ensuite|premi[èe]r|étapes?|chronolog|depuis|d'abord|before|after|then|first|steps?|followed|started|ended|después|primero|luego)/i.test(sourceText(src))) return null;
+  // À défaut de pouvoir contrôler la traduction d’étapes non françaises,
+  // on conserve l’illustration ou le lien source plutôt qu’un schéma incertain.
+  if (src.lang !== 'fr') return null;
+  const title = d.title.trim().slice(0,90);
+  const steps = d.steps.map(x => typeof x === 'string' ? x.trim() : '');
+  if (!title || steps.some(x => !x || wordCount(x)>12) || new Set(steps).size !== steps.length) return null;
+  const text = sourceText(src).toLocaleLowerCase('fr');
+  // Chaque étape doit au moins reprendre un terme substantiel du texte source.
+  const words = step => [...new Intl.Segmenter('fr', {granularity:'word'}).segment(step.toLocaleLowerCase('fr'))].filter(x=>x.isWordLike && x.segment.length>=4 && !/^(avant|après|puis|ensuite|alors|avec|pour|dans|cette|d'abord)$/.test(x.segment)).map(x=>x.segment);
+  if (steps.some(step => !words(step).some(w=>text.includes(w)))) return null;
+  return { title, steps, source: storySource(src) };
+}
+// La réserve locale ne prend que des faits dont les textes mentionnent réellement
+// au moins une commune principale ou un département de la région.
+const LOCAL_MENTIONS = /pays de la loire|vendée|vend[ée]en|loire[- ]atlantique|maine[- ]et[- ]loire|mayenne|mayennais|sarthe|sarthois|nantes|nantais|saint[- ]nazaire|cholet|clisson|montaigu|la roche[- ]sur[- ]yon|le mans|manceau|laval|angers|angevin|chantonnay|challans|les sables[- ]d.olonne|fontenay[- ]le[- ]comte|saumur|ancenis|pornic/i;
+function isLocalEvidence(src) {
+  return LOCAL_MENTIONS.test(sourceText(src)) || LOCAL_MENTIONS.test(src.link.replace(/-/g,' '));
+}
+// Mesure dans l'échantillon réellement lu, non dans toute la presse française.
+// Seuls les médias généralistes français de la liste nationale (et les deux
+// rédactions généralistes internationales françaises) sont comptés. Un média
+// et ses rubriques ne forment qu'une rédaction; France 24 et RFI sont comptées
+// ensemble (France Médias Monde) pour ne pas gonfler le nombre par un même groupe.
+const FRENCH_MONITOR = new Set([...FEEDS.france.map(x=>x[0]), 'Le Monde (International)', 'France 24', 'RFI']);
+function frenchOutlet(name) {
+  if (!FRENCH_MONITOR.has(name)) return null;
+  if (name==='Le Monde (International)') return 'Le Monde';
+  if (name==='France 24'||name==='RFI') return 'France Médias Monde';
+  return name;
+}
+function coverageTerms(txt) {
+  const ignore = new Set(['avec','dans','pour','cette','plus','sans','apres','avant','contre','alors','depuis','ainsi','entre','selon','sont','cette','leur','leurs','tout','tous','faire','france','francais','francaise','francaises','monde','nouveau','nouvelle','jours','journee','annee','mois','heure','heures','these','about','first','where','which','would','could','today','after','before','other']);
+  const terms = (txt||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().match(/[a-z][a-z0-9]{3,}/g)||[];
+  return new Set(terms.filter(w=>!ignore.has(w)).map(w=>w.replace(/s$/,'')));
+}
+function measureCoverage(story, items, idx, monitored, measuredAt) {
+  if (!monitored || monitored.size<2) return null;
+  const byOutlet = new Map();
+  const primary = idx.map(i=>items[i-1]);
+  const references = [coverageTerms([story.title,story.context,story.summary].join(' ')), ...primary.map(a=>coverageTerms(sourceText(a)))];
+  const shared = (a,b) => [...a].filter(w=>b.has(w)).length;
+  const candidateIds = [...idx,...(Array.isArray(story.coverageSources)?story.coverageSources.map(Number):[])];
+  for (const i of new Set(candidateIds)) {
+    if (!Number.isInteger(i)||i<1||i>items.length) continue;
+    const a=items[i-1], outlet=frenchOutlet(a.source);
+    if (!outlet||!monitored.has(outlet)||byOutlet.has(outlet)) continue;
+    // Les citations de la synthèse sont déjà regroupées par le modèle. Toute
+    // couverture supplémentaire doit également présenter au moins deux termes
+    // distinctifs associés au même fait dans une source ou la synthèse.
+    if (!idx.includes(i) && !references.some(r=>shared(r,coverageTerms(sourceText(a)))>=2)) continue;
+    byOutlet.set(outlet,{name:a.source,link:a.link});
+  }
+  const media=[...byOutlet.values()];
+  return {count:media.length,total:monitored.size,majority:media.length>monitored.size/2,media,method:'rss-france',measuredAt};
+}
+function chooseLead(france,monde) {
+  // Il faut pouvoir comparer les événements français ET internationaux.
+  if (!france.length||!monde.length) return null;
+  const eligible=[...france,...monde].filter(s=>s.coverage?.count>0);
+  eligible.sort((a,b)=>b.coverage.count-a.coverage.count);
+  if (!eligible.length) return null;
+  const first=eligible[0];
+  const tied=eligible.filter(s=>s.coverage.count===first.coverage.count).length>1;
+  return {storyId:first.id,scope:first.scope,coverage:first.coverage,tied};
+}
+function balancedCandidates(stories, n) {
+  const chosen = [];
+  const used = new Set();
+  const take = (a, count) => {
+    for (const s of a) {
+      if (count <= 0 || chosen.length >= n) break;
+      if (used.has(s.id)) continue;
+      chosen.push(s); used.add(s.id); count--;
+    }
+  };
+  // Garder le sujet le plus repris de chaque réserve pour permettre une
+  // comparaison globale, même si sa tonalité est neutre ou surreprésentée.
+  const head = [...stories].filter(s=>s.coverage?.count>0).sort((a,b)=>b.coverage.count-a.coverage.count)[0];
+  if (head) take([head],1);
+  take(stories.filter(s => s.valence === 'positive'), Math.ceil(n / 2) - (head?.valence === 'positive' ? 1 : 0));
+  take(stories.filter(s => s.valence === 'negative'), Math.floor(n / 2) - (head?.valence === 'negative' ? 1 : 0));
+  take(stories, n - chosen.length);
+  // Préserver le classement d'importance d'origine dans chaque réserve.
+  return stories.filter(s => used.has(s.id));
+}
+async function synthesize(scope, items, n, monitored, measuredAt) {
+  if (!items.length) return [];
+  const lines = items.map((a, i) => `#${i + 1} [${a.source} · ${a.country} · ${a.lang}] ${a.title}${a.summary ? ' — ' + a.summary.slice(0, 300) : ''}`).join('\n');
+  const label = scope === 'france' ? "l'actualité nationale française (faits d'ampleur nationale ; pas les faits exclusivement locaux)" :
+    scope === 'local' ? "l'actualité réellement locale ou régionale des Pays de la Loire (Vendée, Loire-Atlantique, Maine-et-Loire, Mayenne, Sarthe). Les informations nationales et internationales sont à exclure." :
+    "l'actualité internationale (hors sujets concernant surtout la France)";
+  const user = `Choisis jusqu'à ${n + 6} sujets importants de ${label} parmi les articles ci-dessous. Constitue une réserve avec autant de faits positifs que négatifs si possible, de plusieurs rubriques ; ne force aucun quota. Mets moins de sujets si la matière manque. Priorité : inclure l'événement le plus repris dans les médias français, quelle que soit sa tonalité, et renseigner coverageSources.\n\n${lines}`;
+  const out = await claude({ role: 'synth', system: SYNTH_SYSTEM, user, maxTokens: 16000, parse: parseJson });
+  const stories = [], usedLinks = new Set();
+  for (const s of Array.isArray(out?.stories) ? out.stories : []) {
+    if (!s || !Array.isArray(s.sources)) continue;
+    const idx = [...new Set(s.sources.map(Number).filter(i => Number.isInteger(i) && i >= 1 && i <= items.length))].slice(0, 8);
+    if (!idx.length || typeof s.title !== 'string' || typeof s.summary !== 'string' || !s.title.trim() || !s.summary.trim()) continue;
+    const context = cleanContext(s.context), stakes = cleanStakes(s.stakes);
+    if (!context || !stakes.length) { console.warn('Contexte (3 phrases) ou enjeux (3 distincts) incomplets :', s.title.slice(0,70)); continue; }
+    const srcItems = [...new Map(idx.map(i => items[i - 1]).map(a => [a.link, a])).values()];
+    if (srcItems.some(a=>usedLinks.has(a.link))) continue;
+    if (scope === 'local' && !srcItems.some(isLocalEvidence)) continue;
+    // Un sujet sensible exige plusieurs rédactions indépendantes. Pour les médias
+    // régionaux dont la sensibilité n'est pas renseignée, on n'invente pas de couleur politique.
+    const topic = TOPICS.has(s.topic) ? s.topic : (scope === 'monde' ? 'international' : 'societe');
+    const localOutlet = a => /actu\.fr|L’Hebdo|Journal du Pays Yonnais/i.test(a.source) ? 'actu.fr' : /^ici /i.test(a.source) ? 'ici' : a.source;
+    const outlets = new Set(srcItems.map(a => scope === 'local' ? localOutlet(a) : a.source)), buckets = new Set(srcItems.map(a => bucket(a.lean)));
+    if (SENSITIVE.has(topic) && (outlets.size < 2 || (scope !== 'local' && buckets.size < 2))) {
+      console.warn('Sujet écarté (sources insuffisamment variées) :', s.title.slice(0, 70)); continue;
+    }
+    const story = {
+      id: 's' + sha(srcItems[0].link).slice(0, 10), topic, scope,
+      valence: VALENCES.has(s.valence) ? s.valence : 'neutral',
+      coverage: scope === 'local' ? null : measureCoverage(s,items,idx,monitored,measuredAt),
+      title: s.title.trim(), context, summary: s.summary.trim(), plain: String(s.plain || '').trim(),
+      chart: cleanChart(s.chart, items, idx),
+      detailChart: cleanChart(s.detailChart, items, idx),
+      diagram: cleanDiagram(s.diagram, items, idx),
+      stakes, sources: srcItems.map(a => ({ name: a.source, title: a.title, link: a.link, publishedAt: a.publishedAt, lang: a.lang, country: a.country })),
+      _items: srcItems,
+    };
+    if (story.chart && story.detailChart && JSON.stringify(story.chart.items)===JSON.stringify(story.detailChart.items)) story.detailChart=null;
+    stories.push(story); srcItems.forEach(a => usedLinks.add(a.link));
+  }
+  return balancedCandidates(stories, n);
 }
 
 async function addImages(stories) {
   for (const s of stories) {
     let src = s._items.find(a => a.image);
-    let url = src?.image;
-    if (!url) for (const a of s._items.slice(0, 3)) { url = await ogImage(a.link); if (url) { src = a; break; } }
-    s.image = url && src ? { url, credit: src.source, link: src.link } : null;
+    let url = src?.image, origin = url ? 'rss' : null;
+    if (!url) for (const a of s._items.slice(0, 3)) { url = await ogImage(a.link); if (url) { src = a; origin = 'article-page'; break; } }
+    // L’image est celle publiée par le média, non une reconstitution. Aucune
+    // affirmation qu'elle représente la scène exacte ; conserver sa provenance.
+    s.image = url && src ? { url, credit: src.source, link: src.link, origin, kind: 'source' } : null;
+    // Deuxième image réellement distincte, issue d’une autre source du même sujet.
+    const other=s._items.find(a=>a.link!==src?.link&&a.image&&a.image!==url);
+    s.summaryImage = other ? {url:other.image,credit:other.source,link:other.link,origin:'rss',kind:'source'} : null;
     delete s._items;
   }
 }
@@ -404,68 +585,104 @@ async function previous() { try { return JSON.parse(await readFile(new URL('data
 
 // ---------- Programme principal ----------
 const prev = await previous();
-const [fr, mo] = await Promise.all([
+const [fr, mo, localResults] = await Promise.all([
   Promise.all(FEEDS.france.map(readFeed)),
   Promise.all(FEEDS.monde.map(readFeed)),
+  Promise.all(LOCAL_FEEDS['52'].feeds.map(readFeed)),
 ]);
-const allFr = fr.flatMap(r => r.items), allMo = mo.flatMap(r => r.items);
-const pool = [...new Map([...allFr, ...allMo].map(a => [a.link, a])).values()]; // médias français et étrangers lus ensemble (sans doublons)
+const allFr = fr.flatMap(r => r.items), allMo = mo.flatMap(r => r.items), allLocal = localResults.flatMap(r=>r.items);
+const pool = [...new Map([...allFr, ...allMo].map(a => [a.link, a])).values()];
+const localPool = [...new Map(allLocal.filter(isLocalEvidence).map(a => [a.link, a])).values()];
+const monitored = new Set([...fr,...mo].filter(r=>r.ok).map(r=>frenchOutlet(r.name)).filter(Boolean));
+const measuredAt = new Date().toISOString();
 const news = { france: interleave(fr, TARGET.france), monde: interleave(mo, TARGET.monde) };
-const sources = [...fr.map(r => ({ name: r.name + ' (' + r.country + ')', url: r.url, ok: r.ok, count: r.items.length })), ...mo.map(r => ({ name: r.name + ' (' + r.country + ')', url: r.url, ok: r.ok, count: r.items.length }))];
+const sources = [...fr,...mo,...localResults].map(r => ({ name: r.name + ' (' + r.country + ')', url: r.url, ok: r.ok, count: r.items.length }));
 
 let stories = prev?.stories || { france: [], monde: [] };
+let localEditions = prev?.date === today ? (prev?.localEditions || {}) : {};
 let storiesAt = prev?.storiesAt || null;
 let inputHash = prev?.inputHash || null;
 let synthStatus = 'absente';
-const newHash = sha(allFr.map(a => a.link).join('|') + '##' + allMo.map(a => a.link).join('|'));
+let lead = null;
+const newHash = sha(EDITORIAL_VERSION + '##' + today + '##' + [...monitored].sort().join('|') + '##' + pool.map(a => a.link).join('|') + '##' + localPool.map(a => a.link).join('|'));
 
 if (!HAS_AI) {
-  console.warn('Aucune clé d\'IA (GEMINI_API_KEY, MISTRAL_API_KEY ou ANTHROPIC_API_KEY) : pas de synthèse, titres bruts uniquement.');
+  console.warn("Aucune clé d'IA : pas de nouvelle synthèse ; titres bruts si aucune synthèse précédente.");
 } else if (newHash === inputHash && stories.france?.length) {
   console.log('Aucun nouvel article depuis la dernière analyse : synthèses conservées.');
   synthStatus = 'conservée';
-} else if (allFr.length + allMo.length === 0) {
+  if (prev?.date===today) lead=prev?.lead||null;
+} else if (pool.length + localPool.length === 0) {
   console.warn('Aucun article récupéré : synthèses précédentes conservées.');
 } else {
   try {
-    let sf = [], sm = [];
-    try { sf = await synthesize('france', pool, TARGET.france); } catch (e) { console.warn('Synthèse France KO :', e.message); }
-    try { sm = await synthesize('monde', pool, TARGET.monde);
-    // Un événement ne doit pas figurer deux fois (France et International).
-    const seen = new Set(sf.flatMap(s => s.sources.map(x => x.link)));
-    sm = sm.filter(s => !s.sources.some(x => seen.has(x.link))); } catch (e) { console.warn('Synthèse Monde KO :', e.message); }
-    await Promise.all([addImages(sf), addImages(sm)]);
-    try { await translate([...sf, ...sm]); } catch (e) { console.warn('Traduction KO :', e.message); }
-    if (sf.length + sm.length > 0) {
-      // Si un seul des deux côtés a abouti, l'autre garde ses synthèses précédentes.
+    let sf = [], sm = [], sl = [];
+    try { sf = await synthesize('france', pool, TARGET.france, monitored, measuredAt); } catch (e) { console.warn('Synthèse France KO :', e.message); }
+    try { sm = await synthesize('monde', pool, TARGET.monde, monitored, measuredAt);
+      const seen = new Set(sf.flatMap(s => s.sources.map(x => x.link)));
+      sm = sm.filter(s => !s.sources.some(x => seen.has(x.link)));
+    } catch (e) { console.warn('Synthèse Monde KO :', e.message); }
+    try { sl = await synthesize('local', localPool, TARGET.local);
+      const seen = new Set([...sf,...sm].flatMap(s => s.sources.map(x => x.link)));
+      sl = sl.filter(s => !s.sources.some(x => seen.has(x.link)));
+    } catch (e) { console.warn('Synthèse locale KO :', e.message); }
+    lead=chooseLead(sf,sm);
+    await Promise.all([addImages(sf), addImages(sm), addImages(sl)]);
+    if (sf.length + sm.length + sl.length > 0) {
+      // Si un seul des deux côtés nationaux/international a abouti, l'autre
+      // conserve son secours existant. Ne pas afficher d'actualité locale de la veille.
       stories = { france: sf.length ? sf : (prev?.stories?.france || []), monde: sm.length ? sm : (prev?.stories?.monde || []) };
+      if (sl.length) localEditions = {...localEditions, '52': { name: LOCAL_FEEDS['52'].name, stories: sl }};
       storiesAt = new Date().toISOString();
-      inputHash = sf.length && sm.length ? newHash : null; // un résultat partiel sera retenté au prochain passage
-      synthStatus = sf.length && sm.length ? 'ok' : 'partielle';
+      inputHash = sf.length && sm.length && sl.length ? newHash : null;
+      synthStatus = sf.length && sm.length && sl.length ? 'ok' : 'partielle';
     }
   } catch (e) {
     console.warn('Synthèse KO :', e.message, '→ synthèses précédentes conservées.');
     synthStatus = 'échec';
+    lead=null;
   }
 }
 
 const culture = await addCultureImages((prev?.culture || []).filter(e => e.end >= today), prev?.culture);
 await updateFuelHistory();
 const keepPrev = prev && prev.date === today;
+let history = keepPrev ? prev?.history || [] : [], artworks = keepPrev ? prev?.artworks || [] : [], feast = keepPrev ? prev?.feast || null : null, song = keepPrev ? prev?.song || null : null, film = keepPrev ? prev?.film || null : null;
+try {
+  const daily = await buildDailyCulture({today,prev,stories,get,claude,parseJson,HAS_AI});
+  if (Array.isArray(daily?.history) && daily.history.length) history = daily.history;
+  if (Array.isArray(daily?.artworks) && daily.artworks.length) artworks = daily.artworks;
+  if (daily?.feast?.name) feast = daily.feast;
+  if (daily?.song && typeof daily.song === 'object') song = daily.song;
+  if (daily?.film && typeof daily.film === 'object') film = daily.film;
+} catch (e) { console.warn('Culture du jour indisponible :', e.message); }
 const edition = {
   schemaVersion: 2,
   date: today,
   generatedAt: new Date().toISOString(),
-  status: stories.france?.length >= TARGET.france && stories.monde?.length >= TARGET.monde ? 'complète' : 'partielle',
-  stories, storiesAt, inputHash, synthStatus,
+  status: (() => {
+    const a=stories.france||[], b=stories.monde||[], c=localEditions['52']?.stories||[];
+    const count=(arr,v)=>arr.filter(s=>s.valence===v).length;
+    // Une édition est complète uniquement si 20 sujets équilibrés existent
+    // réellement, avec 7 locaux et 6/7 nationaux/internationaux.
+    const canChoose=(arr,k,pos)=>count(arr,'positive')>=pos && count(arr,'negative')>=k-pos;
+    for (const [fr,mo] of [[6,7],[7,6]]) for(let fp=0;fp<=fr;fp++) for(let mp=0;mp<=mo;mp++) {
+      const lp=10-fp-mp;
+      if(lp>=0&&lp<=7&&canChoose(a,fr,fp)&&canChoose(b,mo,mp)&&canChoose(c,7,lp)) return 'complète';
+    }
+    return 'partielle';
+  })(),
+  stories, localEditions, storiesAt, inputHash, synthStatus, lead,
   news, // titres bruts : affichés seulement si aucune synthèse n'est disponible
   sources,
   meteo: { ok: false, city: 'Montaigu-Vendée', source: 'Open-Meteo', sourceUrl: 'https://open-meteo.com/en/docs', fetchedAt: null },
   carburants: { ok: false, prices: [], best: {}, stationsVerifiees: 0, source: 'prix-carburants.gouv.fr', sourceUrl: 'https://www.prix-carburants.gouv.fr/rubrique/opendata/' },
   culture,
-  history: keepPrev ? prev.history || [] : [],
+  history, artworks, feast, song, film,
   checks: { actualites: news.france.length + news.monde.length > 0, meteo: false, carburants: false },
 };
+
+try { await translateEdition({edition,prev,claude,parseJson,HAS_AI}); } catch (e) { console.warn('Traduction KO :', e.message); }
 
 const dataDir = new URL('data/', ROOT);
 await mkdir(new URL('editions/', dataDir), { recursive: true });
@@ -478,4 +695,4 @@ try { index = JSON.parse(await readFile(new URL('index.json', dataDir), 'utf8'))
 index = [{ date: today, path: `data/editions/${today}.json` }, ...index.filter(x => x.date !== today)].slice(0, 60);
 await writeFile(new URL('index.json', dataDir), JSON.stringify(index, null, 2));
 
-console.log(`OK ${today} : synthèses ${synthStatus} (France ${stories.france?.length || 0}, Monde ${stories.monde?.length || 0}), flux ${sources.filter(s => s.ok).length}/${sources.length}`);
+console.log(`OK ${today} : synthèses ${synthStatus} (France ${stories.france?.length || 0}, Monde ${stories.monde?.length || 0}, Local ${localEditions['52']?.stories?.length || 0}), flux ${sources.filter(s => s.ok).length}/${sources.length}`);

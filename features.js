@@ -38,98 +38,10 @@
   prof_import:['Importer un code de profil','Import a profile code','Importar un código de perfil'], prof_code_ph:['Collez un code LBI1.…','Paste an LBI1.… code','Pegue un código LBI1.…'], prof_import_btn:['Importer','Import','Importar'], prof_import_ok:['Profil importé.','Profile imported.','Perfil importado.'], prof_import_ko:['Code invalide.','Invalid code.','Código no válido.'],
   prof_reset:['Réinitialiser mon profil','Reset my profile','Restablecer mi perfil'], prof_none:['Aucun centre d’intérêt choisi : tous les sujets sont affichés.','No interest chosen: all topics are shown.','Ningún interés elegido: se muestran todos los temas.']
  });
- NAV.splice(3,0,['route','nav_route','<path d="M7 21 10 3M17 21 14 3M12 5v3M12 11v3M12 17v3"/>']);
-
  // ---------- Stockage local ----------
  const KEY='lbi-route';
  function load(){try{return JSON.parse(localStorage.getItem(KEY)||'{}');}catch(_){return {};}}
  function save(o){try{localStorage.setItem(KEY,JSON.stringify(o));}catch(_){}}
- const L=()=>state.lang;
- const tx=o=>(o&&(o[L()]||o.fr))||'';
-
- // ---------- Rubrique Code de la route ----------
- let ROUTE=null, routeState='idle', offset=0;
- const answered={}, perms={};
- let Q=null; // quiz en cours
- function loadRoute(){
-  if(routeState!=='idle')return;routeState='loading';
-  fetch('./data/code-route.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error('HTTP '+r.status);return r.json();})
-   .then(j=>{if(!j||!Array.isArray(j.rules)||!j.rules.length)throw Error('format');ROUTE=j;routeState='ready';})
-   .catch(()=>{routeState='error';}).then(()=>{if(state.tab==='route')render();});
- }
- function dayNumber(){const d=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris'}).format(new Date());return Math.floor(Date.parse(d+'T00:00:00Z')/86400000);}
- function ruleIndex(){const n=ROUTE.rules.length;return (((dayNumber()+offset)%n)+n)%n;}
- function shuffle(a){const r=[...a];for(let i=r.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[r[i],r[j]]=[r[j],r[i]];}return r;}
-
- // Les illustrations sont dessinées dans scenes.js
- function sceneSvg(rule){
-  const label=`${tx(rule.title)} : ${rule.fine}, ${t('rt_pts',{n:rule.points})}`;
-  return window.LBI_SCENES?window.LBI_SCENES.render(rule,label,t,esc):'';
- }
- function dailyQuestion(rule){
-  const q=rule.q;if(!perms[rule.id])perms[rule.id]=shuffle(q.options.map((_,i)=>i));
-  return {id:rule.id,text:tx(q.text),explain:tx(q.explain),opts:perms[rule.id].map(i=>({label:tx(q.options[i]),correct:i===q.answer}))};
- }
- function pointsQuestion(rule,ri){
-  const pool=[1,2,3,4,6].filter(x=>x!==rule.points);const wrong=[pool[ri%pool.length],pool[(ri+2)%pool.length]];
-  if(wrong[0]===wrong[1])wrong[1]=pool[(ri+1)%pool.length];
-  const opts=shuffle([rule.points,...wrong].map(n=>({label:t('rt_n_pts',{n}),correct:n===rule.points})));
-  return {id:rule.id+'-pts',text:t('rt_points_q',{x:tx(rule.title)}),explain:t('rt_points_e',{n:rule.points}),opts};
- }
- function newQuiz(){
-  const all=[];ROUTE.rules.forEach((r,i)=>{all.push({rule:r,kind:'q',i});all.push({rule:r,kind:'p',i});});
-  const pick=shuffle(all).slice(0,5);
-  Q={i:0,score:0,answered:null,done:false,items:pick.map(p=>p.kind==='q'?(()=>{const q=p.rule.q;const order=shuffle(q.options.map((_,i)=>i));return {rid:p.rule.id,kind:'q',order,rule:p.rule};})():{rid:p.rule.id,kind:'p',rule:p.rule,i:p.i,perm:shuffle([0,1,2])})};
- }
- function quizQuestion(item){
-  if(item.kind==='q'){const q=item.rule.q;return {text:tx(q.text),explain:tx(q.explain),opts:item.order.map(i=>({label:tx(q.options[i]),correct:i===q.answer}))};}
-  if(!item.built)item.built=pointsQuestion(item.rule,item.i);
-  return item.built;
- }
- function optionsHtml(q,attr,chosen){
-  return `<div class="qopts">${q.opts.map((o,i)=>{const cls=chosen==null?'':(o.correct?' good':(i===chosen?' bad':''));return `<button type="button" class="qopt${cls}" ${attr}="${i}"${chosen!=null?' disabled':''}>${esc(o.label)}</button>`;}).join('')}</div>`;
- }
- function feedback(q,chosen){
-  if(chosen==null)return '';
-  const ok=q.opts[chosen]?.correct;
-  return `<p class="qfeed ${ok?'good':'bad'}" role="status"><strong>${t(ok?'rt_ok':'rt_ko')}</strong> ${esc(q.explain)}</p>`;
- }
- function quizHistory(){
-  const h=(load().hist||[]).filter(x=>x&&Number.isFinite(x.s)&&Number.isFinite(x.n)&&x.n>0);
-  if(!h.length)return `<p class="micro">${t('rt_hist_none')}</p>`;
-  const pct=x=>Math.round(100*x.s/x.n),avg=a=>a.length?a.reduce((s,x)=>s+pct(x),0)/a.length:0;
-  const best=h.reduce((m,x)=>pct(x)>pct(m)?x:m,h[0]);
-  let trend='';
-  if(h.length>=2){const recent=h.slice(-5),before=h.slice(-10,-5);if(before.length){const d=Math.round(avg(recent)-avg(before));trend=`<p class="micro"><strong>${esc(t('rt_hist_trend',{d:(d>0?'+':'')+d}))}</strong></p>`;}}
-  const last=h.slice(-12),W=640,H=170,bw=Math.min(40,(W-40)/last.length-8),gap=((W-40)-bw*last.length)/Math.max(1,last.length-1);
-  const bars=last.map((x,i)=>{const bh=Math.max(4,(x.s/x.n)*100),xx=20+i*(bw+gap),y=120-bh,d=fmt({day:'2-digit',month:'2-digit'}).format(new Date(x.t));return `<rect x="${xx.toFixed(1)}" y="${y.toFixed(1)}" width="${bw.toFixed(1)}" height="${bh.toFixed(1)}" rx="4" fill="var(--olive)"><title>${esc(t('rt_hist_bar',{s:x.s,n:x.n,d}))}</title></rect><text x="${(xx+bw/2).toFixed(1)}" y="${(y-5).toFixed(1)}" text-anchor="middle" font-size="12" font-weight="700" fill="currentColor">${x.s}</text><text x="${(xx+bw/2).toFixed(1)}" y="140" text-anchor="middle" font-size="11" fill="currentColor" opacity=".7">${d}</text>`;}).join('');
-  const aria=last.map(x=>x.s+'/'+x.n).join(', ');
-  return `<p>${esc(t('rt_hist_stats',{n:h.length,a:Math.round(avg(h)),b:best.s,m:best.n}))}</p>${trend}<svg class="histsvg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t('rt_hist_h')+' : '+aria)}" font-family="system-ui,sans-serif"><line x1="20" y1="120" x2="${W-20}" y2="120" stroke="currentColor" opacity=".25"/>${bars}</svg><p class="micro">${t('rt_hist_note')}</p><button type="button" class="link" data-qclear="1">${t('rt_hist_clear')}</button>`;
- }
- function routePage(){
-  loadRoute();
-  const head=header(t('rt_title'),t('rt_kicker'));
-  if(routeState==='error')return `${head}${infoEmpty(t('rt_error'))}`;
-  if(!ROUTE)return `${head}<p>${t('rt_loading')}</p>`;
-  const rule=ROUTE.rules[ruleIndex()];
-  const dq=dailyQuestion(rule);const ans=answered[rule.id];
-  const best=load().best;
-  let quiz='';
-  if(!Q)quiz=`<p>${t('rt_quiz_intro')}</p>${best!=null?`<p class="micro">${esc(t('rt_quiz_best',{b:best,n:5}))}</p>`:''}<button type="button" class="mbtn" data-qs="1">${t('rt_quiz_start')}</button>`;
-  else if(Q.done)quiz=`<p class="qscore">${esc(t('rt_quiz_end',{s:Q.score,n:Q.items.length}))}</p><p class="micro">${esc(t('rt_quiz_best',{b:Math.max(best||0,Q.score),n:Q.items.length}))}</p><button type="button" class="mbtn" data-qs="1">${t('rt_quiz_again')}</button>`;
-  else{const it=Q.items[Q.i],qq=quizQuestion(it);quiz=`<p class="micro">${esc(t('rt_quiz_q',{i:Q.i+1,n:Q.items.length}))}</p><p class="qtext">${esc(qq.text)}</p>${optionsHtml(qq,'data-qa',Q.answered)}${feedback(qq,Q.answered)}${Q.answered!=null?`<p><button type="button" class="mbtn" data-qn="1">${t(Q.i+1>=Q.items.length?'rt_quiz_see':'rt_quiz_next')}</button></p>`:''}`;}
-  return `${head}<p class="micro">${t('rt_disc')} ${link(ROUTE.officialUrl,t('rt_official'))}</p>
-  <section class="subsection"><div class="kicker-row"><span class="eyebrow">${t(offset===0?'rt_today':'rt_rule')}</span></div>
-  <article class="rulecard"><figure class="scenefig">${sceneSvg(rule)}</figure><h3>${esc(tx(rule.title))}</h3><p class="ruletext">${esc(tx(rule.rule))}</p>
-  <h4>${t('rt_risk')}</h4><p class="penalty"><span class="pchip">${esc(rule.fine)}</span><span class="pchip">${esc(t('rt_pts',{n:rule.points}))}</span></p>${rule.note?`<p class="micro">${esc(tx(rule.note))}</p>`:''}
-  <div class="rulenav"><button type="button" class="link" data-rn="-1">${t('rt_prev')}</button>${offset!==0?`<button type="button" class="link" data-rn="0">${t('rt_back_today')}</button>`:''}<button type="button" class="link" data-rn="1">${t('rt_next')}</button></div></article></section>
-  <section class="subsection"><h2 class="section-heading">${t('rt_question')}</h2><p class="qtext">${esc(dq.text)}</p>${optionsHtml(dq,'data-ra',ans)}${feedback(dq,ans)}</section>
-  <section class="subsection"><h2 class="section-heading">${t('rt_quiz_h')}</h2>${quiz}</section>
-  <section class="subsection"><h2 class="section-heading">${t('rt_hist_h')}</h2>${quizHistory()}</section>
-  <p class="micro">${esc(t('rt_ref',{r:ROUTE.reference||''}))}</p>`;
- }
- PAGES.route=routePage;
-
  // ---------- Profil ----------
  function ensureProfile(){if(!state.profile||typeof state.profile!=='object')state.profile={onboarded:true,name:'',interests:[]};if(!Array.isArray(state.profile.interests))state.profile.interests=[];return state.profile;}
  const topicChips=(sel,attr)=>`<div class="chips">${TOPIC_KEYS.map(k=>`<button type="button" class="chip" ${attr}="${k}" aria-pressed="${sel.includes(k)}">${esc(t('tp_'+k))}</button>`).join('')}</div>`;
@@ -141,8 +53,7 @@
   <textarea id="prof-code" class="codebox" rows="2" readonly placeholder="LBI1.…" aria-label="${esc(t('prof_export'))}"></textarea>
   <p class="micro">${t('prof_import')}</p><div class="controls"><input type="text" id="prof-in" placeholder="${esc(t('prof_code_ph'))}" autocomplete="off"><button type="button" class="mbtn ghost" data-prof="import">${t('prof_import_btn')}</button></div><p class="micro" id="prof-msg" role="status"></p></section>`;
  }
- const archivesBase=PAGES.archives;
- PAGES.archives=()=>{const html=archivesBase();const i=html.indexOf('<section class="subsection"><h2 class="section-heading">'+t('old_h'));return i>0?html.slice(0,i)+profileSection()+html.slice(i):profileSection()+html;};
+ window.LBI_PROFILE={section:profileSection};
 
  const KNOWN=new Set(TOPIC_KEYS);
  function exportCode(){
@@ -190,13 +101,6 @@
  // ---------- Événements ----------
  document.addEventListener('click',e=>{
   const el=e.target.closest('button');if(!el)return;const d=el.dataset;
-  if(d.lang)Q=null;
-  if(d.qclear!==undefined){const s=load();s.hist=[];delete s.best;save(s);render();return;}
-  if(d.rn!==undefined){offset=d.rn==='0'?0:offset+Number(d.rn);render();return;}
-  if(d.ra!==undefined&&ROUTE){const rule=ROUTE.rules[ruleIndex()];if(answered[rule.id]==null){answered[rule.id]=Number(d.ra);render();}return;}
-  if(d.qs!==undefined&&ROUTE){newQuiz();render();return;}
-  if(d.qa!==undefined&&Q&&Q.answered==null){const qq=quizQuestion(Q.items[Q.i]),c=Number(d.qa);Q.answered=c;if(qq.opts[c]&&qq.opts[c].correct)Q.score++;render();return;}
-  if(d.qn!==undefined&&Q){if(Q.i+1>=Q.items.length){Q.done=true;const s=load();s.hist=Array.isArray(s.hist)?s.hist:[];s.hist.push({t:new Date().toISOString(),s:Q.score,n:Q.items.length});s.hist=s.hist.slice(-100);if(s.best==null||Q.score>s.best)s.best=Q.score;save(s);}else{Q.i++;Q.answered=null;}render();return;}
   if(d.pi){const p=ensureProfile();const i=p.interests.indexOf(d.pi);if(i>=0)p.interests.splice(i,1);else p.interests.push(d.pi);persist();render();return;}
   if(d.prof==='export'){const code=exportCode();const box=document.getElementById('prof-code');if(box){box.value=code;box.select();}const msg=document.getElementById('prof-msg');const done=ok=>{if(msg)msg.textContent=t(ok?'prof_copied':'prof_copy_ko');};if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(code).then(()=>done(true),()=>done(false));else done(false);return;}
   if(d.prof==='import'){const msg=document.getElementById('prof-msg');try{importCode(document.getElementById('prof-in').value);render();const m2=document.getElementById('prof-msg');if(m2)m2.textContent=t('prof_import_ok');}catch(_){if(msg)msg.textContent=t('prof_import_ko');}return;}
@@ -213,9 +117,6 @@
   else if(e.target.id==='onb-name'&&onb)onb.name=e.target.value;
  });
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&onb)closeOnboarding(false);});
- // Une nouvelle langue ou un nouveau lieu ne doit pas laisser une question de quiz dans une autre langue.
- document.addEventListener('change',e=>{if(e.target.id==='lang'){Q=null;}});
-
  render();
  if(!(state.profile&&state.profile.onboarded))showOnboarding();
 })();

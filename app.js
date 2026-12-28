@@ -5,19 +5,19 @@ const $ = id => document.getElementById(id);
 
 // ---------- Langues ----------
 // Pour ajouter une langue : l'ajouter ici, dans chaque entrée de D (même ordre), et dans LANGS de scripts/build-edition.mjs.
-const LANGS = {fr:['Français','fr-FR'], en:['English','en-GB'], es:['Español','es-ES']};
-const ORDER = ['fr','en','es'];
+const LANGS = {fr:['Français','fr-FR'], en:['English','en-GB'], es:['Español','es-ES'],de:['Deutsch','de-DE'],it:['Italiano','it-IT'],ar:['العربية','ar'],zh:['简体中文','zh-CN']};
+const ORDER = ['fr','en','es','de','it','ar','zh'];
 const D = {
  topline:['L’information, sans l’agitation','News, without the noise','La información, sin agitación'],
  kicker:['Le quotidien qui prend le temps','The daily that takes its time','El diario que se toma su tiempo'],
- tagline:['Comprendre le monde. Cultiver sa curiosité.','Understand the world. Nurture your curiosity.','Comprender el mundo. Cultivar la curiosidad.'],
- nav_une:['La Une','Front page','Portada'], nav_journal:['Journal','News','Noticias'], nav_culture:['Culture','Culture','Cultura'], nav_reperes:['Repères','Guides','Datos'], nav_archives:['Archives','Archive','Archivo'],
+ tagline:['c’est celle que les autres n’ont pas','the one others don’t have','es la que los demás no tienen'],
+ nav_une:['La Une','Front page','Portada'], nav_journal:['Actu','News','Noticias'], nav_culture:['Culture','Culture','Cultura'], nav_reperes:['Repères','Guides','Datos'], nav_archives:['Archives','Archive','Archivo'],
  menu:['Rubriques du quotidien','Sections','Secciones'],
  edition_of:['Édition du {d}','Edition of {d}','Edición del {d}'],
  no_edition:['Pas d’édition','No edition','Sin edición'],
  no_edition_b:['<strong>Aucune édition vérifiée n’est disponible.</strong> Aucun article fictif ne sera affiché.','<strong>No verified edition is available.</strong> No fictional article will be shown.','<strong>No hay ninguna edición verificada.</strong> No se mostrará ningún artículo ficticio.'],
  archived:['<strong>Attention : édition archivée.</strong> Dernière date publiée : {d}. Il ne s’agit pas des informations du jour.','<strong>Warning: archived edition.</strong> Last published date: {d}. This is not today’s news.','<strong>Atención: edición archivada.</strong> Última fecha publicada: {d}. No son las noticias de hoy.'],
- offline:['<strong>Consultation hors ligne.</strong> Données enregistrées du {d}. La fraîcheur des prix n’est pas garantie.','<strong>Offline.</strong> Data saved on {d}. Price freshness is not guaranteed.','<strong>Sin conexión.</strong> Datos guardados del {d}. No se garantiza la actualidad de los precios.'],
+ offline:['<strong>Consultation hors ligne.</strong> Données enregistrées du {d}. Les données peuvent être anciennes.','<strong>Offline.</strong> Data saved on {d}. Data may be out of date.','<strong>Sin conexión.</strong> Datos guardados del {d}. Los datos pueden estar desactualizados.'],
  banner_ok:['<strong>Dernière analyse : {t}.</strong> {n} sujets croisant {m} articles de médias variés. Synthèses rédigées automatiquement : vérifiez auprès des sources.','<strong>Last analysis: {t}.</strong> {n} topics cross-checking {m} articles from varied outlets. Automatically written summaries: check the sources.','<strong>Último análisis: {t}.</strong> {n} temas que cruzan {m} artículos de medios variados. Resúmenes redactados automáticamente: compruebe las fuentes.'],
  banner_raw:['<strong>Synthèses indisponibles pour le moment.</strong> Seuls les titres publiés par les médias sont affichés.','<strong>Summaries currently unavailable.</strong> Only headlines published by the outlets are shown.','<strong>Resúmenes no disponibles por ahora.</strong> Solo se muestran los titulares publicados por los medios.'],
  hero_eyebrow:['À la une · synthèse croisée','Top story · cross-checked summary','Portada · resumen contrastado'],
@@ -27,7 +27,7 @@ const D = {
  sources_lbl:['Sources : {s}','Sources: {s}','Fuentes: {s}'],
  raw_hero:['À la une · titre publié par une rédaction','Top story · headline published by a newsroom','Portada · titular publicado por una redacción'],
  read_source:['Lire à la source','Read at the source','Leer en la fuente'],
- s_context:['Contexte','Context','Contexto'], s_summary:['Synthèse','Summary','Síntesis'], s_stakes:['Enjeux','What is at stake','Lo que está en juego'], s_sources:['Sources','Sources','Fuentes'],
+ s_context:['Contexte','Context','Contexto'], s_summary:['Le fait','The fact','El hecho'], s_stakes:['L’enjeu principal','The main issue','La cuestión principal'], s_sources:['Sources','Sources','Fuentes'],
  s_single:['Sujet traité par une seule source : à recouper.','Covered by a single source only: cross-check it.','Tema tratado por una sola fuente: conviene contrastarlo.'],
  s_image:['Image : {s}','Image: {s}','Imagen: {s}'],
  s_ai:['Synthèse rédigée automatiquement à partir des titres et résumés publiés par les médias cités. Elle ne remplace pas la lecture des articles.','Summary written automatically from the headlines and abstracts published by the outlets cited. It does not replace reading the articles.','Resumen redactado automáticamente a partir de los titulares y extractos publicados por los medios citados. No sustituye la lectura de los artículos.'],
@@ -47,7 +47,7 @@ const D = {
  empty_news:['Aucun sujet récent vérifiable','No recent verifiable topic','Ningún tema reciente verificable'], empty_news_d:['Les flux ne sont pas disponibles ou leurs articles sont trop anciens.','Feeds are unavailable or their articles are too old.','Los flujos no están disponibles o sus artículos son demasiado antiguos.'],
  around:['Autour de {n}','Around {n}','Cerca de {n}'], m_gps:['votre position','your location','su ubicación'], m_manual:['ville choisie','chosen city','ciudad elegida'], m_default:['lieu par défaut','default place','lugar por defecto'],
  geo_btn:['Me géolocaliser','Locate me','Localizarme'], searching:['Recherche…','Searching…','Buscando…'], city_ph:['Ou chercher une ville…','Or search for a city…','O busque una ciudad…'], city_btn:['Chercher','Search','Buscar'], city_lbl:['Chercher une ville','Search for a city','Buscar una ciudad'],
- privacy:['Votre position reste sur votre appareil. Des coordonnées arrondies à environ 1 km sont envoyées aux services publics de météo et de prix pour obtenir les données locales.','Your location stays on your device. Coordinates rounded to about 1 km are sent to public weather and price services to get local data.','Su ubicación permanece en su dispositivo. Se envían coordenadas redondeadas a unos 1 km a los servicios públicos de tiempo y precios para obtener datos locales.'],
+ privacy:['Votre position reste sur votre appareil. Des coordonnées arrondies à environ 1 km sont envoyées aux services publics de météo pour obtenir les données locales.','Your location stays on your device. Coordinates rounded to about 1 km are sent to public weather services to get local data.','Su ubicación permanece en su dispositivo. Se envían coordenadas redondeadas a unos 1 km a los servicios públicos de meteorología para obtener datos locales.'],
  allow:['Autorisez la localisation dans votre navigateur…','Allow location access in your browser…','Autorice la ubicación en su navegador…'],
  denied:['Localisation refusée. Vous pouvez chercher une ville à la place.','Location denied. You can search for a city instead.','Ubicación denegada. Puede buscar una ciudad.'],
  notfound:['Position introuvable. Cherchez une ville à la place.','Position not found. Search for a city instead.','Posición no encontrada. Busque una ciudad.'],
@@ -79,7 +79,7 @@ const D = {
  fav_h:['Mes articles favoris','My saved items','Mis favoritos'], fav_search:['Rechercher dans les favoris','Search saved items','Buscar en favoritos'], fav_ph:['Rechercher par titre ou rédaction','Search by title or newsroom','Buscar por título o redacción'], fav_none:['Aucun sujet enregistré','Nothing saved','Nada guardado'], fav_none_d:['Ouvrez Le journal, puis touchez l’étoile d’un sujet à conserver.','Open the news, then tap the star of a topic to keep.','Abra las noticias y toque la estrella de un tema para guardarlo.'],
  prefs:['Préférences de lecture','Reading preferences','Preferencias de lectura'], typo:['Typographie','Typography','Tipografía'], smaller:['Réduire la taille du texte','Decrease text size','Reducir el tamaño del texto'], bigger:['Augmenter la taille du texte','Increase text size','Aumentar el tamaño del texto'],
  look:['Apparence','Appearance','Apariencia'], th_auto:['Automatique','Automatic','Automático'], th_light:['Claire','Light','Claro'], th_dark:['Sombre','Dark','Oscuro'], ink:['Couleur de l’encre secondaire','Secondary ink colour','Color de tinta secundario'], lang_h:['Langue','Language','Idioma'],
- col0:['Kaki','Khaki','Caqui'], col1:['Anthracite','Charcoal','Antracita'], col2:['Sépia','Sepia','Sepia'], col3:['Prune grise','Grey plum','Ciruela gris'],
+ col0:['Or','Gold','Oro'], col1:['Argent','Silver','Plata'], col2:['Sépia','Sepia','Sepia'], col3:['Prune grise','Grey plum','Ciruela gris'],
  charter_h:['Charte de LA BONNE INFO','LA BONNE INFO charter','Carta de LA BONNE INFO'],
  charter:['Les synthèses croisent plusieurs médias de sensibilités et de pays différents et attribuent chaque affirmation contestée à sa source. Un sujet politique ou de société n’est publié que s’il s’appuie sur des médias de sensibilités différentes. Elles sont rédigées automatiquement à partir des titres et résumés publiés ; les sources sont toujours indiquées. Les chiffres sont horodatés. Une information absente n’est pas remplacée par une invention.','The summaries cross-check several outlets of different leanings and countries and attribute each contested claim to its source. A political or social topic is only published if it relies on outlets of different leanings. They are written automatically from published headlines and abstracts; sources are always shown. Figures are timestamped. Missing information is never replaced by invention.','Los resúmenes contrastan varios medios de distintas sensibilidades y países y atribuyen cada afirmación discutida a su fuente. Un tema político o social solo se publica si se apoya en medios de distintas sensibilidades. Se redactan automáticamente a partir de titulares y extractos publicados; las fuentes siempre se indican. Las cifras llevan fecha y hora. Una información ausente no se sustituye por una invención.'],
  tp_politique:['Politique','Politics','Política'], tp_economie:['Économie','Economy','Economía'], tp_societe:['Société','Society','Sociedad'], tp_justice:['Justice et faits divers','Justice and crime','Justicia y sucesos'], tp_sport:['Sport','Sport','Deportes'], tp_culture:['Culture et médias','Culture and media','Cultura y medios'], tp_sciences_tech:['Sciences et technologies','Science and technology','Ciencia y tecnología'], tp_sante:['Santé','Health','Salud'], tp_environnement:['Environnement et climat','Environment and climate','Medio ambiente y clima'], tp_international:['International','World affairs','Internacional'],
@@ -98,25 +98,36 @@ const D = {
  loading:['Chargement du journal…','Loading…','Cargando…'], date_na:['Date non indiquée','Date not given','Fecha no indicada'], badge_arch:['Édition archivée','Archived edition','Edición archivada'],
  alert_load:['Cette édition ne peut pas être chargée pour le moment.','This edition cannot be loaded right now.','Esta edición no se puede cargar ahora.']
 };
+Object.assign(D,{
+ lead_tied:['Parmi les sujets les plus couverts dans notre veille : {c}/{n} médias français suivis.','Among the most covered topics in our monitoring: {c}/{n} French outlets followed.','Entre los temas más cubiertos en nuestro seguimiento: {c}/{n} medios franceses seguidos.'],source_image:['Image du média : {s}','Image from outlet: {s}','Imagen del medio: {s}'],history_section:['Ce jour-là, dans l’histoire','On this day in history','Un día como hoy en la historia'],lead_coverage:['Sujet le plus couvert dans notre veille : {c}/{n} médias français suivis.','Most covered topic in our monitoring: {c}/{n} French outlets followed.','Tema más cubierto en nuestro seguimiento: {c}/{n} medios franceses seguidos.'],lead_majority:['Majorité des médias suivis.','Majority of monitored outlets.','Mayoría de medios seguidos.'],sources_show:['Voir les sources','View sources','Ver fuentes'],feed_local:['Local','Local','Local'],feed_intro:['Le contexte, le fait, l’enjeu. Des sources pour vous faire votre propre idée.','Context, fact, the issue. Sources to form your own view.','Contexto, hecho, cuestión. Fuentes para formar tu propia opinión.'],
+ feed_counts:['Cette édition : {p} positives · {n} négatives · {u} neutres ou non classées. France : {f} · International : {w} · Local : {l}.','This edition: {p} positive · {n} negative · {u} neutral or unclassified. France: {f} · World: {w} · Local: {l}.','Esta edición: {p} positivas · {n} negativas · {u} neutras o sin clasificar. Francia: {f} · Internacional: {w} · Local: {l}.'],
+ feed_prev:['‹ Précédente','‹ Previous','‹ Anterior'],feed_next:['Info suivante','Next story','Siguiente noticia'],feed_progress:['Info {i} sur {n}','Story {i} of {n}','Noticia {i} de {n}'],feed_end:['Vous avez terminé cette édition.','You have finished this edition.','Has terminado esta edición.'],feed_culture:['La culture du jour','Today’s culture','La cultura del día'],
+ stakes_title:['Les enjeux','What is at stake','Lo que está en juego'],reading_aid:['Schéma de lecture','Reading guide','Esquema de lectura'],art_h:['Quatre découvertes culturelles','Four cultural discoveries','Cuatro descubrimientos culturales'],art_photo:['Un jour, une photo','A photo a day','Una foto al día'],art_classic:['Un jour, une œuvre','A work a day','Una obra al día'],art_song:['Un jour, une chanson','A song a day','Una canción al día'],art_film:['Un jour, un film','A film a day','Una película al día'],art_none:['Aucune œuvre documentée disponible pour cette édition.','No documented work available for this edition.','No hay obra documentada disponible para esta edición.'],
+ art_who:['Qui ?','Who?','¿Quién?'],art_what:['Quoi ?','What?','¿Qué?'],art_where:['Où ?','Where?','¿Dónde?'],art_when:['Quand ?','When?','¿Cuándo?'],art_how:['Comment ?','How?','¿Cómo?'],art_why:['Pourquoi ?','Why?','¿Por qué?'],art_relation:['Le lien avec aujourd’hui','The link with today','El vínculo con hoy'],image_enlarge:['Agrandir l’image {n}','Enlarge image {n}','Ampliar imagen {n}']
+});
+Object.assign(D,{
+ feast_title:['Fête du jour','Today’s name day','Fiesta del día'],feast_unknown:['Non documentée pour cette édition','Not documented for this edition','No documentada para esta edición'],
+ history_today:['Un jour comme aujourd’hui','On this day','Un día como hoy'],history_more:['Découvrir son histoire','Discover its story','Descubrir su historia'],
+ feedback_title:['Partage','Share feedback','Compartir opinión'],feedback_pending:['Un espace privé de retour sera disponible prochainement. Aucun message n’est transmis actuellement.','A private feedback area will be available later. No message is sent currently.','Un espacio privado de opinión estará disponible próximamente. Actualmente no se envía ningún mensaje.']
+});
+const EXTRA_I18N={"topline":["Nachrichten ohne Aufregung","Notizie senza clamore","أخبار بلا ضجيج","新闻，无需喧嚣"],"kicker":["Die Tageszeitung, die sich Zeit nimmt","Il quotidiano che si prende il suo tempo","صحيفة يومية تمنحك الوقت للفهم","从容阅读的每日新闻"],"tagline":["die Nachricht, die andere nicht haben","è quella che gli altri non hanno","هي المعلومة التي لا يملكها الآخرون","别人没有的那条资讯"],"nav_journal":["Aktuell","Notizie","الأخبار","新闻"],"nav_culture":["Kultur","Cultura","الثقافة","文化"],"menu":["Rubriken","Sezioni","الأقسام","栏目"],"edition_of":["Ausgabe vom {d}","Edizione del {d}","عدد {d}","{d} 版"],"no_edition":["Keine Ausgabe","Nessuna edizione","لا يوجد عدد","暂无刊期"],"no_edition_b":["<strong>Keine geprüfte Ausgabe verfügbar.</strong> Es werden keine erfundenen Artikel angezeigt.","<strong>Nessuna edizione verificata disponibile.</strong> Nessun articolo inventato sarà pubblicato.","<strong>لا يوجد عدد موثّق.</strong> لن تُعرض أخبار مختلقة。","<strong>暂无已核实的刊期。</strong> 不会显示虚构新闻。"],"offline":["<strong>Offline.</strong> Gespeicherte Daten vom {d}; sie können veraltet sein.","<strong>Offline.</strong> Dati salvati del {d}; potrebbero non essere aggiornati.","<strong>دون اتصال.</strong> بيانات محفوظة بتاريخ {d} وقد تكون قديمة.","<strong>离线阅读。</strong> 数据保存于 {d}，可能已过时。"],"banner_ok":["<strong>Letzte Analyse: {t}.</strong> {n} Themen aus {m} Medienartikeln. Automatische Zusammenfassungen: Quellen prüfen.","<strong>Ultima analisi: {t}.</strong> {n} temi da {m} articoli. Sintesi automatiche: verifica le fonti.","<strong>آخر تحليل: {t}.</strong> {n} موضوعًا من {m} مقالًا. ملخصات آلية؛ تحقّق من المصادر.","<strong>最近分析：{t}。</strong> {n} 个主题参考 {m} 篇媒体文章。自动生成摘要，请核查来源。"],"banner_raw":["<strong>Zusammenfassungen derzeit nicht verfügbar.</strong> Nur Originalüberschriften werden angezeigt.","<strong>Sintesi non disponibili.</strong> Sono mostrati solo i titoli originali.","<strong>الملخصات غير متاحة حاليًا.</strong> تُعرض العناوين الأصلية فقط.","<strong>摘要暂不可用。</strong> 仅显示媒体原始标题。"],"s_context":["Hintergrund","Contesto","السياق","背景"],"s_summary":["Was passiert ist","Il fatto","ما حدث","事实"],"s_stakes":["Die zentrale Frage","La questione principale","القضية الرئيسية","核心问题"],"s_sources":["Quellen","Fonti","المصادر","来源"],"s_single":["Nur eine Quelle: bitte gegenprüfen.","Un’unica fonte: verifica con altre fonti.","مصدر واحد فقط؛ تحقّق من مصادر أخرى.","仅有一个来源，请进一步核实。"],"s_image":["Bild: {s}","Immagine: {s}","الصورة: {s}","图片：{s}"],"s_notrans":["Übersetzung nicht verfügbar: französischer Originaltext.","Traduzione non disponibile: testo originale francese.","الترجمة غير متاحة: النص الفرنسي الأصلي.","暂无翻译，显示法语原文。"],"save":["Thema speichern","Salva la notizia","حفظ الخبر","收藏新闻"],"unsave":["Aus Favoriten entfernen","Rimuovi dai preferiti","إزالة من المفضلة","取消收藏"],"raw_from":["Originalüberschrift des Mediums","Titolo originale della testata","العنوان الأصلي للمصدر","媒体原始标题"],"raw_orig":["Originalartikel lesen","Leggi l’articolo originale","اقرأ المقال الأصلي","阅读原文"],"france":["Frankreich","Francia","فرنسا","法国"],"world":["International","Internazionale","دولي","国际"],"weather":["Wetter","Meteo","الطقس","天气"],"culture_view":["Kultur und Perspektive","Cultura e prospettiva","الثقافة والرؤية","文化与视野"],"journal_k":["Aktuelles, Quellenvergleich","Attualità, sintesi incrociata","أخبار ومقارنة المصادر","时事，多源核实"],"raw_intro":["Originalüberschriften ohne unabhängige Inhaltsprüfung.","Titoli originali senza verifica indipendente dei contenuti.","عناوين المصادر دون تحقق مستقل من المحتوى.","原始标题，内容未经独立核实。"],"empty_news":["Keine aktuellen überprüfbaren Themen","Nessuna notizia recente verificabile","لا أخبار حديثة قابلة للتحقق","暂无可核实的近期新闻"],"empty_news_d":["Quellen fehlen oder Artikel sind zu alt.","Fonti non disponibili o articoli troppo vecchi.","المصادر غير متاحة أو المقالات قديمة.","新闻源不可用或文章已过时。"],"around":["In der Nähe von {n}","Vicino a {n}","بالقرب من {n}","{n} 附近"],"m_gps":["Ihr Standort","La tua posizione","موقعك","您的位置"],"m_manual":["Gewählter Ort","Località scelta","المكان المختار","已选城市"],"m_default":["Standardort","Località predefinita","الموقع الافتراضي","默认地点"],"geo_btn":["Standort ermitteln","Localizzami","تحديد موقعي","定位我"],"searching":["Suche…","Ricerca…","جارٍ البحث…","正在搜索…"],"city_ph":["Oder Ort suchen…","Oppure cerca una città…","أو ابحث عن مدينة…","或搜索城市…"],"city_btn":["Suchen","Cerca","بحث","搜索"],"city_lbl":["Ort suchen","Cerca una città","ابحث عن مدينة","搜索城市"],"privacy":["Der Standort bleibt auf Ihrem Gerät. Auf etwa 1 km gerundete Koordinaten gehen an öffentliche Wetterdienste.","La posizione resta sul dispositivo. Le coordinate arrotondate a circa 1 km sono inviate ai servizi meteo pubblici.","يبقى موقعك على جهازك. تُرسل إحداثيات تقريبية بدقة كيلومتر إلى خدمات الطقس العامة.","位置保存在设备上。约精确至 1 公里的坐标发送给公共天气服务。"],"allow":["Standortzugriff im Browser erlauben…","Consenti la posizione nel browser…","اسمح بالوصول إلى موقعك في المتصفح…","请在浏览器中允许定位…"],"denied":["Standortzugriff verweigert. Suchen Sie einen Ort.","Posizione negata. Cerca una città.","رُفض الوصول إلى الموقع. ابحث عن مدينة.","定位权限被拒绝，请搜索城市。"],"notfound":["Standort nicht gefunden. Suchen Sie einen Ort.","Posizione non trovata. Cerca una città.","تعذر تحديد الموقع. ابحث عن مدينة.","未找到位置，请搜索城市。"],"nocity":["Kein Ort gefunden.","Nessuna città trovata.","لم تُعثر على مدينة.","未找到城市。"],"searchko":["Suche derzeit nicht verfügbar.","Ricerca al momento non disponibile.","البحث غير متاح حاليًا.","搜索暂不可用。"],"w_rain":["Maximale Regenwahrscheinlichkeit: {p} %.","Probabilità massima di pioggia: {p} %.","أعلى احتمال للمطر: {p}٪.","最高降雨概率：{p}%。"],"w0":["Klar","Sereno","صحو","晴"],"w3":["Teilweise bewölkt","Parzialmente nuvoloso","غائم جزئيًا","多云"],"w48":["Nebel","Nebbia","ضباب","雾"],"w57":["Nieselregen","Pioviggine","رذاذ","毛毛雨"],"w67":["Regen","Pioggia","مطر","雨"],"w77":["Schnee","Neve","ثلج","雪"],"w82":["Schauer","Rovesci","زخات","阵雨"],"w95":["Gewitter","Temporali","عواصف رعدية","雷暴"],"wx":["Wechselhaft","Variabile","طقس متقلب","天气多变"],"na":["Nicht verfügbar","Non disponibile","غير متاح","不可用"],"culture_h":["Kultur und Entdeckungen","Cultura e scoperte","الثقافة والاكتشافات","文化与探索"],"culture_k":["Kunst · Geschichte","Arte · Storia","الفن · التاريخ","艺术 · 历史"],"culture_s":["Kunstveranstaltungen in der Nähe","Eventi artistici vicini","فعاليات فنية قريبة","附近的艺术活动"],"from_to":["Vom {a} bis {b}","Dal {a} al {b}","من {a} إلى {b}","{a} 至 {b}"],"official":["Offizielle Informationen — {s}","Informazioni ufficiali — {s}","المعلومات الرسمية — {s}","官方信息 — {s}"],"history_section":["Heute in der Geschichte","Accadde oggi","في مثل هذا اليوم","历史上的今天"],"hist_none":["Historischer Kalender in Vorbereitung","Almanacco in preparazione","يُعدّ التقويم التاريخي","历史资料整理中"],"hist_none_d":["Kein historisches Ereignis für diese Ausgabe bestätigt.","Nessun evento storico verificato per questa edizione.","لم يُوثّق حدث تاريخي لهذا العدد.","本期暂无已核实的历史事件。"],"fav_h":["Meine Favoriten","I miei preferiti","المفضلة","我的收藏"],"fav_search":["Favoriten durchsuchen","Cerca nei preferiti","البحث في المفضلة","搜索收藏"],"fav_ph":["Nach Titel oder Medium suchen","Cerca per titolo o testata","ابحث حسب العنوان أو المصدر","按标题或媒体搜索"],"fav_none":["Keine gespeicherten Themen","Nessuna notizia salvata","لا أخبار محفوظة","暂无收藏"],"fav_none_d":["Tippen Sie auf den Stern eines Themas.","Tocca la stella della notizia.","اضغط على نجمة الخبر لحفظه.","点击新闻旁的星标收藏。"],"prefs":["Leseeinstellungen","Preferenze di lettura","تفضيلات القراءة","阅读设置"],"typo":["Schrift","Caratteri","الخط","字体"],"smaller":["Text verkleinern","Riduci il testo","تصغير النص","缩小字号"],"bigger":["Text vergrößern","Ingrandisci il testo","تكبير النص","增大字号"],"look":["Darstellung","Aspetto","المظهر","外观"],"th_auto":["Automatisch","Automatico","تلقائي","自动"],"th_light":["Hell","Chiaro","فاتح","浅色"],"th_dark":["Dunkel","Scuro","داكن","深色"],"ink":["Akzentfarbe","Colore d’accento","لون التمييز","强调色"],"lang_h":["Sprache","Lingua","اللغة","语言"],"col0":["Gold","Oro","ذهبي","金色"],"col1":["Silber","Argento","فضي","银色"],"col2":["Bronze","Bronzo","برونزي","铜色"],"col3":["Grauviolett","Prugna grigio","بنفسجي رمادي","灰紫色"],"charter_h":["Leitlinien von LA BONNE INFO","Carta di LA BONNE INFO","ميثاق LA BONNE INFO","LA BONNE INFO 编辑准则"],"charter":["Wir vergleichen Medien mit verschiedenen Perspektiven und nennen die Quellen. Zusammenfassungen sind automatisch erstellt; fehlende Informationen werden nicht erfunden.","Confrontiamo testate con punti di vista diversi e citiamo le fonti. Le sintesi sono automatiche; le informazioni mancanti non vengono inventate.","نقارن مصادر إعلامية مختلفة وننسب المعلومات إلى مصادرها. الملخصات آلية، ولا نختلق المعلومات الناقصة.","我们比较不同立场的媒体，并标明来源。摘要自动生成，不编造缺失的信息。"],"tp_politique":["Politik","Politica","السياسة","政治"],"tp_economie":["Wirtschaft","Economia","الاقتصاد","经济"],"tp_societe":["Gesellschaft","Società","المجتمع","社会"],"tp_justice":["Justiz und Ereignisse","Giustizia e cronaca","القضاء والحوادث","司法与社会事件"],"tp_sport":["Sport","Sport","الرياضة","体育"],"tp_culture":["Kultur und Medien","Cultura e media","الثقافة والإعلام","文化与媒体"],"tp_sciences_tech":["Wissenschaft und Technik","Scienza e tecnologia","العلوم والتقنية","科学与技术"],"tp_sante":["Gesundheit","Salute","الصحة","健康"],"tp_environnement":["Umwelt und Klima","Ambiente e clima","البيئة والمناخ","环境与气候"],"tp_international":["International","Internazionale","دولي","国际"],"hello":["Hallo {n}","Ciao {n}","مرحبًا {n}","您好，{n}"],"div_line":["Medien: {m} · Länder: {c} · Sprachen: {l}","Testate: {m} · Paesi: {c} · Lingue: {l}","وسائل الإعلام: {m} · البلدان: {c} · اللغات: {l}","媒体：{m} · 国家：{c} · 语言：{l}"],"s_plain":["Klar erklärt","In parole semplici","بوضوح","通俗解读"],"chart_src":["Zahlen laut {s}","Dati citati da {s}","الأرقام نقلًا عن {s}","数据来源：{s}"],"archived_chip":["Archivierte Ausgabe","Edizione archiviata","عدد مؤرشف","往期刊物"],"stale_note":["<strong>Nicht die heutige Ausgabe.</strong> Letzte Aktualisierung: {d}.","<strong>Non è l’edizione di oggi.</strong> Ultimo aggiornamento: {d}.","<strong>هذا ليس عدد اليوم.</strong> آخر تحديث: {d}.","<strong>非今日刊期。</strong> 最近更新：{d}。"],"event_img_credit":["Bild: {s}","Immagine: {s}","الصورة: {s}","图片：{s}"],"date_na":["Datum nicht angegeben","Data non indicata","التاريخ غير محدد","日期未注明"],"sources_show":["Quellen anzeigen","Mostra le fonti","عرض المصادر","查看来源"],"feed_local":["Lokal","Locale","محلي","本地"],"feed_intro":["Hintergrund, Fakten, Bedeutung. Quellen für ein eigenes Urteil.","Contesto, fatto, posta in gioco. Fonti per farti una tua idea.","السياق والحدث وأهميته. مصادر تساعدك على تكوين رأيك.","背景、事实、影响。通过来源形成自己的判断。"],"feed_counts":["Diese Ausgabe: {p} positiv · {n} negativ · {u} neutral oder unklassifiziert. Frankreich: {f} · International: {w} · Lokal: {l}.","Questa edizione: {p} positive · {n} negative · {u} neutre o non classificate. Francia: {f} · Internazionale: {w} · Locale: {l}.","هذا العدد: {p} إيجابية · {n} سلبية · {u} محايدة أو غير مصنفة. فرنسا: {f} · دولي: {w} · محلي: {l}.","本期：{p} 条正面 · {n} 条负面 · {u} 条中性或未分类。法国：{f} · 国际：{w} · 本地：{l}。"],"feed_prev":["‹ Zurück","‹ Precedente","السابق","上一条"],"feed_next":["Nächste Nachricht","Prossima notizia","الخبر التالي","下一条新闻"],"feed_progress":["Nachricht {i} von {n}","Notizia {i} di {n}","الخبر {i} من {n}","第 {i} 条，共 {n} 条"],"feed_end":["Sie haben diese Ausgabe gelesen.","Hai terminato questa edizione.","انتهيت من قراءة هذا العدد.","您已读完本期。"],"feed_culture":["Kultur des Tages","La cultura del giorno","ثقافة اليوم","每日文化"],"stakes_title":["Worum es geht","La posta in gioco","القضايا المهمة","重要影响"],"reading_aid":["Lesehilfe","Schema di lettura","مخطط القراءة","阅读示意"],"art_h":["Vier Kulturentdeckungen","Quattro scoperte culturali","أربعة اكتشافات ثقافية","四项文化发现"],"art_photo":["Ein Foto pro Tag","Un giorno, una foto","صورة كل يوم","每日一张照片"],"art_classic":["Ein Kunstwerk pro Tag","Un giorno, un’opera","عمل فني كل يوم","每日一件艺术品"],"art_song":["Ein Lied pro Tag","Un giorno, una canzone","أغنية كل يوم","每日一首歌"],"art_film":["Ein Film pro Tag","Un giorno, un film","فيلم كل يوم","每日一部电影"],"art_none":["Keine dokumentierte Entdeckung für diese Ausgabe.","Nessuna scoperta documentata per questa edizione.","لا اكتشاف موثّق لهذا العدد.","本期暂无已核实的文化内容。"],"art_who":["Wer?","Chi?","من؟","谁？"],"art_what":["Was?","Cosa?","ماذا؟","什么？"],"art_where":["Wo?","Dove?","أين؟","哪里？"],"art_when":["Wann?","Quando?","متى؟","何时？"],"art_how":["Wie?","Come?","كيف؟","如何？"],"art_why":["Warum?","Perché?","لماذا؟","为何？"],"art_relation":["Der Bezug zu heute","Il legame con oggi","الصلة باليوم","与今天的联系"],"image_enlarge":["Bild vergrößern {n}","Ingrandisci l’immagine {n}","تكبير الصورة {n}","放大图片 {n}"],"feast_title":["Namenstag","Onomastico del giorno","اسم قديس اليوم","今日命名日"],"feast_unknown":["Für diese Ausgabe nicht dokumentiert","Non documentato per questa edizione","غير موثّق لهذا العدد","本期暂无资料"],"history_today":["An einem Tag wie heute","Un giorno come oggi","في مثل هذا اليوم","历史上的今天"],"history_more":["Die Geschichte entdecken","Scopri la storia","اكتشف القصة","了解历史"],"feedback_title":["Teilen","Condividi","مشاركة","分享"],"feedback_pending":["Privater Feedbackbereich in Vorbereitung. Noch werden keine Nachrichten gesendet.","Lo spazio privato per i commenti è in preparazione. Nessun messaggio viene inviato.","مساحة الملاحظات الخاصة قيد الإعداد. لا تُرسل رسائل حاليًا.","私人反馈区正在准备中，目前不会发送消息。"],"map_show":["Karte anzeigen","Mostra la mappa","عرض الخريطة","显示地图"],"map_hide":["Karte ausblenden","Nascondi la mappa","إخفاء الخريطة","隐藏地图"],"map_priv_w":["OpenStreetMap, offizielle Grenzen, Open-Meteo und RainViewer erhalten Ihre IP-Adresse und die angezeigte Region erst nach Ihrem Klick.","OpenStreetMap, confini ufficiali, Open-Meteo e RainViewer ricevono il tuo indirizzo IP e l’area visualizzata solo dopo il clic.","لا تتلقى خدمات الخرائط والطقس عنوان IP والمنطقة المعروضة إلا بعد النقر.","仅在点击后，地图和天气服务才会收到您的 IP 地址及显示区域。"],"map_fail":["Karte konnte nicht geladen werden.","Impossibile caricare la mappa.","تعذر تحميل الخريطة.","地图加载失败。"],"map_w_h":["Wetterkarte · {p}","Mappa meteo · {p}","خريطة الطقس · {p}","天气地图 · {p}"],"map_w_dept":["Wetterkarte des Départements · {p}","Mappa meteo del dipartimento · {p}","خريطة طقس الإقليم · {p}","省级天气地图 · {p}"],"map_dept_ko":["Grenzen nicht verfügbar; Karte zeigt den Ort.","Confini non disponibili; mappa centrata sulla città.","الحدود غير متاحة؛ الخريطة تتمركز حول المدينة.","行政区边界不可用，地图居中于城市。"],"map_dept_unknown":["Département nicht ermittelt; Karte zeigt den gewählten Ort.","Dipartimento non individuato; mappa centrata sul luogo scelto.","لم يُحدد الإقليم؛ الخريطة تعرض الموقع المختار.","未确定行政区，显示所选地点。"],"map_forecast":["Vorhersage {d} · Open-Meteo · Min./Max. und Regenwahrscheinlichkeit.","Previsioni {d} · Open-Meteo · min/max e probabilità di pioggia.","توقعات {d} · Open-Meteo · الحرارة واحتمال المطر.","{d} 预报 · Open-Meteo · 最低/最高温及降雨概率。"],"map_forecast_ko":["Vorhersage derzeit nicht verfügbar.","Previsioni al momento non disponibili.","التوقعات غير متاحة حاليًا.","预报暂不可用。"],"map_w_local":["Nur Vorhersage für den Ort.","Solo previsioni della località.","توقعات المدينة فقط.","仅显示城市预报。"],"map_radar":["Regenradar: {t}","Radar pioggia: {t}","رادار الأمطار: {t}","降雨雷达：{t}"],"map_radar_ko":["Regenradar nicht verfügbar.","Radar pioggia non disponibile.","رادار الأمطار غير متاح.","降雨雷达不可用。"],"map_you":["Sie sind hier","Sei qui","أنت هنا","您在这里"],"ob_title":["Willkommen bei LA BONNE INFO","Benvenuto su LA BONNE INFO","مرحبًا بك في LA BONNE INFO","欢迎来到 LA BONNE INFO"],"ob_sub":["Richten Sie Ihr Leseprofil ein.","Crea il tuo profilo di lettura.","أنشئ ملف القراءة الخاص بك.","设置您的阅读偏好。"],"ob_lang":["Sprache","Lingua","اللغة","语言"],"ob_name":["Vorname oder Spitzname (optional)","Nome o soprannome (facoltativo)","الاسم أو اللقب (اختياري)","姓名或昵称（可选）"],"ob_name_ph":["Ihr Vorname","Il tuo nome","اسمك","您的名字"],"ob_interests":["Ihre Interessen","I tuoi interessi","اهتماماتك","您的兴趣"],"ob_hint":["Wählen Sie beliebig viele Themen.","Scegli tutti i temi che vuoi.","اختر ما تشاء من المواضيع.","可选择任意多个主题。"],"ob_start":["Starten","Inizia","ابدأ","开始"],"ob_skip":["Jetzt überspringen","Salta per ora","تخطَّ الآن","暂时跳过"],"ob_note":["Ihr Profil bleibt nur auf diesem Gerät. Kein Konto, kein Passwort.","Il profilo resta sul dispositivo. Nessun account o password.","يبقى ملفك على هذا الجهاز. لا حساب ولا كلمة مرور.","个人资料仅保存在本设备，无需账户或密码。"],"prof_h":["Mein Profil","Il mio profilo","ملفي الشخصي","我的资料"],"prof_name":["Vorname oder Spitzname","Nome o soprannome","الاسم أو اللقب","姓名或昵称"],"prof_interests":["Interessen","Interessi","الاهتمامات","兴趣"],"prof_note":["Nur auf diesem Gerät gespeichert. Profilcode für Übertragung exportieren.","Salvato su questo dispositivo. Esporta il codice per trasferirlo.","محفوظ على هذا الجهاز؛ صدّر الرمز لنقله.","仅保存在本设备，可导出资料代码进行转移。"],"prof_export":["Profilcode kopieren","Copia il codice profilo","نسخ رمز الملف","复制资料代码"],"prof_copied":["Code kopiert.","Codice copiato.","تم نسخ الرمز.","代码已复制。"],"prof_copy_ko":["Kopieren fehlgeschlagen: Code unten auswählen.","Copia non riuscita: seleziona il codice qui sotto.","تعذر النسخ؛ حدّد الرمز أدناه.","复制失败，请选择下方代码。"],"prof_import":["Profilcode importieren","Importa un codice profilo","استيراد رمز الملف","导入资料代码"],"prof_code_ph":["LBI1.… einfügen","Incolla LBI1.…","ألصق LBI1.…","粘贴 LBI1.…"],"prof_import_btn":["Importieren","Importa","استيراد","导入"],"prof_import_ok":["Profil importiert.","Profilo importato.","تم استيراد الملف.","已导入资料。"],"prof_import_ko":["Ungültiger Code.","Codice non valido.","رمز غير صالح.","代码无效。"],"prof_reset":["Profil zurücksetzen","Reimposta il profilo","إعادة ضبط الملف","重置资料"],"prof_none":["Keine Interessen ausgewählt.","Nessun interesse scelto.","لا اهتمامات محددة.","未选择兴趣。"],"lead_coverage":["In unserer Medienbeobachtung am häufigsten behandelt: {c}/{n} französische Medien.","Tema più coperto nel nostro monitoraggio: {c}/{n} testate francesi.","الموضوع الأكثر تناولًا في متابعتنا: {c} من {n} وسائل إعلام فرنسية.","本次媒体监测中报道最多的主题：{c}/{n} 家法国媒体。"],"lead_majority":["Mehrheit der beobachteten Medien.","Maggioranza delle testate seguite.","أغلبية وسائل الإعلام التي نتابعها.","已监测媒体中的多数。"],"lead_tied":["Unter den am häufigsten behandelten Themen: {c}/{n} französische Medien.","Tra i temi più coperti: {c}/{n} testate francesi.","من أكثر الموضوعات تناولًا: {c} من {n} وسائل إعلام فرنسية.","媒体监测中报道最多的主题之一：{c}/{n} 家法国媒体。"],"source_image":["Bild des Mediums: {s}","Immagine della testata: {s}","صورة المصدر الإعلامي: {s}","媒体图片：{s}"]};
 function detectLang(){const n=(navigator.language||'fr').slice(0,2).toLowerCase();return LANGS[n]?n:'fr';}
-let state = {tab:'une',theme:'auto',size:17,accent:'#58634A',saved:{},q:'',selectedDate:'',place:null,lang:null,profile:null,topic:'all'};
+let state = {tab:'une',theme:'dark',size:17,accent:'#90702C',saved:{},q:'',selectedDate:'',place:null,lang:null,profile:null,topic:'all'};
 let placeUi = {msg:'',results:[],busy:false};
-const DEFAULT_PLACE = {name:'Montaigu-Vendée',lat:46.9747,lon:-1.3135,country:'FR',mode:'default'};
-const PALETTE = ['#58634A','#3F4A48','#755C4A','#665466'];
+const DEFAULT_PLACE = {name:'Montaigu-Vendée',lat:46.97,lon:-1.31,country:'FR',mode:'default',region:'52',department:'85',departmentName:'Vendée'};
+const PALETTE = ['#90702C','#5A6067','#755C4A','#665466'];
 const NAV = [
- ['une','nav_une','<path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-7h6v7"/>'],
- ['journal','nav_journal','<path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/>'],
- ['culture','nav_culture','<path d="M4 19V5l5-2 6 3 5-2v14l-5 2-6-3z"/><path d="M9 3v14M15 6v14"/>'],
- ['reperes','nav_reperes','<circle cx="12" cy="12" r="9"/><path d="m12 7 2.5 5-5 4 2.5-9z"/>'],
- ['archives','nav_archives','<rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 4v16M11 9h6M11 13h6"/>']
+ ['journal','nav_journal','<path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/>']
 ];
+let feedIndex=0, feedKey='';
 try { const stored = JSON.parse(localStorage.getItem('lbi-v5') || '{}'); Object.assign(state, stored); } catch (_) {}
 if (!LANGS[state.lang]) state.lang = detectLang();
-state.tab = 'une';
+state.tab = 'journal';
+if(state.accent==='#58634A')state.accent='#90702C';
 let data = null, latest = null, archiveIndex = [], loadStatus = 'loading', networkFailure = false;
 
 function t(k, v){
- const row = D[k]; let s = row ? (row[ORDER.indexOf(state.lang)] ?? row[0]) : k;
+ const row = D[k], idx=ORDER.indexOf(state.lang); let s = (idx>=3&&EXTRA_I18N[k]?.[idx-3]) || (row ? (row[idx] ?? row[0]) : k);
  if (v) for (const x in v) s = s.split('{'+x+'}').join(v[x]);
  return s;
 }
@@ -132,17 +143,87 @@ function fmtDatetime(v){const d=parseISO(v);return d?fmt({day:'2-digit',month:'s
 function fmtDate(v){if(!/^\d{4}-\d\d-\d\d$/.test(v||''))return t('date_na');return fmt({timeZone:'UTC',day:'numeric',month:'long',year:'numeric'}).format(new Date(v+'T12:00:00Z'));}
 function currentDay(){return new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());}
 function mix(hex,other,fraction){const a=hex.match(/.{2}/g),b=other.match(/.{2}/g);if(!a||!b)return hex;return '#'+a.map((x,i)=>Math.round(parseInt(x,16)*(1-fraction)+parseInt(b[i],16)*fraction).toString(16).padStart(2,'0')).join('');}
-function setTheme(){let accent=/^#[A-Fa-f0-9]{6}$/.test(state.accent)?state.accent:'#58634A';document.documentElement.dataset.theme=state.theme==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):state.theme;const dark=document.documentElement.dataset.theme==='dark';document.documentElement.style.setProperty('--olive',dark?mix(accent.slice(1),'F6F5EF',.55):accent);document.documentElement.style.setProperty('--fs',Math.max(15,Math.min(23,Number(state.size)||17))+'px');}
+function setTheme(){let accent=/^#[A-Fa-f0-9]{6}$/.test(state.accent)?state.accent:'#90702C';document.documentElement.dataset.theme=state.theme==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'):state.theme;const dark=document.documentElement.dataset.theme==='dark';document.documentElement.style.setProperty('--olive',dark?mix(accent.slice(1),'FFFFFF',.56):accent);document.documentElement.style.setProperty('--fs',Math.max(15,Math.min(23,Number(state.size)||17))+'px');}
 function isCurrent(){return data && data.date===currentDay();}
 
 // ---------- Sujets synthétisés ----------
-function storiesOf(d){const s=d?.stories;return s&&((s.france||[]).length+(s.monde||[]).length)>0?s:null;}
-function allStories(d){const s=storiesOf(d);return s?[...(s.france||[]),...(s.monde||[])]:[];}
-function sx(s){return (state.lang!=='fr'&&s.i18n&&s.i18n[state.lang])||s;}
+function localStories(d,p=place()){
+ const region=p.mode==='default'?'52':String(p.region||'');
+ const e=region&&d?.localEditions?.[region];
+ return Array.isArray(e?.stories)?e.stories:[];
+}
+function storiesOf(d){const s=d?.stories||{};const l=localStories(d);return ((s.france||[]).length+(s.monde||[]).length+l.length)>0?{...s,local:l}:null;}
+function allStories(d){const s=storiesOf(d);return s?[...(s.france||[]),...(s.monde||[]),...(s.local||[])]:[];}
+function editionFeed(d,p=place()){
+ const raw=d?.news||{}, st=d?.stories||{};
+ const groups={france:[],monde:[],local:[]}, seen=new Set(), links=new Set();
+ const input={france:[...(st.france||[]),...(raw.france||[])],monde:[...(st.monde||[]),...(raw.monde||[])],local:localStories(d,p)};
+ for(const scope of Object.keys(groups)){for(const s of input[scope]){
+  if(!s||!s.title)continue;
+  const src=Array.isArray(s.sources)?s.sources.find(x=>safeUrl(x?.link)):null, rawLink=safeUrl(s.link), url=src?safeUrl(src.link):rawLink;
+  if(!url||(!src&&(!s.source||!s.publishedAt)))continue;
+  const id=s.id||url, sourceLinks=(s.sources||[]).map(x=>safeUrl(x?.link)).filter(Boolean);
+  if(seen.has(id)||links.has(url)||sourceLinks.some(x=>links.has(x)))continue;
+  seen.add(id);links.add(url);sourceLinks.forEach(x=>links.add(x));
+  groups[scope].push({...s,_scope:scope,_raw:!src,_tone:src&&['positive','negative','neutral'].includes(s.valence)?s.valence:'unknown'});
+ }}
+ const day=Number(String(d?.date||'').slice(-2))||0, fr=day%2?7:6;
+ const limits={local:7,france:fr,monde:13-fr}, toneNeed={positive:10,negative:10};
+ const picked=[], used=new Set(), order=day%2?['local','france','monde']:['local','monde','france'];
+ function take(item){if(!item||used.has(item))return false;picked.push(item);used.add(item);return true;}
+ function count(scope,tone){return picked.filter(x=>(!scope||x._scope===scope)&&(!tone||x._tone===tone)).length;}
+ for(const scope of order){for(const tone of ['positive','negative']){
+  const n=Math.floor(limits[scope]/2);
+  for(const item of groups[scope].filter(x=>x._tone===tone).slice(0,n))take(item);
+ }}
+ for(const scope of order)while(count(scope)<limits[scope]){
+  const tone=count(null,'positive')<=count(null,'negative')?'positive':'negative', other=tone==='positive'?'negative':'positive';
+  const pool=groups[scope].filter(x=>!used.has(x));
+  const choice=pool.find(x=>x._tone===tone&&count(null,tone)<10)||pool.find(x=>x._tone===other&&count(null,other)<10)||pool.find(x=>x._tone==='neutral')||pool.find(x=>!x._raw)||pool[0];
+  if(!take(choice))break;
+ }
+ // If local coverage or one tone is unavailable, use real remaining news; report actual counts.
+ const rest=order.flatMap(x=>groups[x]).filter(x=>!used.has(x));
+ for(const tone of ['positive','negative'])while(picked.length<20&&count(null,tone)<toneNeed[tone]){
+  if(!take(rest.find(x=>!used.has(x)&&x._tone===tone)))break;
+ }
+ for(const item of [...rest.filter(x=>!x._raw),...rest.filter(x=>x._raw)]){if(picked.length>=20)break;take(item);}
+ // Repair tone balance when there is a replacement in the same scope, preserving geographical quotas.
+ for(const tone of ['positive','negative'])while(count(null,tone)<10){
+  const pos=picked.findIndex(x=>x._tone!==tone&&(count(null,x._tone)>10||['neutral','unknown'].includes(x._tone))&&groups[x._scope].some(y=>y._tone===tone&&!used.has(y)));
+  if(pos<0){
+   const fallback=picked.findIndex(x=>x._tone!==tone&&(count(null,x._tone)>10||['neutral','unknown'].includes(x._tone)));
+   const replacement=order.flatMap(x=>groups[x]).find(y=>y._tone===tone&&!used.has(y));
+   if(fallback<0||!replacement)break;
+   used.delete(picked[fallback]);picked[fallback]=replacement;used.add(replacement);continue;
+  }
+  const replacement=groups[picked[pos]._scope].find(y=>y._tone===tone&&!used.has(y));
+  used.delete(picked[pos]);picked[pos]=replacement;used.add(replacement);
+ }
+ const lid=d?.lead?.storyId, lead=lid&&order.flatMap(k=>groups[k]).find(x=>x.id===lid);
+ if(lead&&!used.has(lead)){
+  const same=picked.findIndex(x=>x._scope===lead._scope&&x._tone===lead._tone);
+  const scope=picked.findIndex(x=>x._scope===lead._scope);
+  const tone=picked.findIndex(x=>x._tone===lead._tone);
+  const idx=[same,scope,tone,picked.length-1].find(i=>i>=0);
+  if(picked.length<20)take(lead);else if(idx!==undefined){used.delete(picked[idx]);picked[idx]=lead;used.add(lead);}
+ }
+ const queues=Object.fromEntries(['positive','negative','neutral','unknown'].map(t=>[t,picked.filter(x=>x._tone===t)]));
+ const mixed=[];let lastScope='';
+ while(mixed.length<picked.length){
+  for(const t of ['positive','negative','neutral','unknown']){const q=queues[t];if(!q.length)continue;
+   const i=q.findIndex(x=>x._scope!==lastScope);const item=q.splice(i<0?0:i,1)[0];mixed.push(item);lastScope=item._scope;
+  }
+ }
+ const li=lead?mixed.indexOf(lead):-1;if(li>0)mixed.unshift(...mixed.splice(li,1));
+ return mixed;
+}
+function translated(s){return state.lang!=='fr'&&s?.i18n?.[state.lang]||null;}
+function sx(s){const tr=translated(s);return tr?{...s,...tr}:s;}
 function sourceNames(s){return [...new Set((s.sources||[]).map(a=>a.name))].join(', ');}
 function cover(s){
  const im=s.image;if(!im||!safeUrl(im.url))return '';
- return `<figure class="cover"><img data-cover="1" src="${esc(safeUrl(im.url))}" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>${link(im.link,t('s_image',{s:im.credit}),'micro')}</figcaption></figure>`;
+ return `<figure class="cover"><img data-cover="1" src="${esc(safeUrl(im.url))}" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>${(link(im.link,t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''}),'micro')||esc(t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''})))}</figcaption></figure>`;
 }
 function starBtn(id){const fav=state.saved?.[id];return `<button class="star" data-save="${esc(id)}" aria-pressed="${!!fav}" title="${esc(fav?t('unsave'):t('save'))}" aria-label="${esc(fav?t('unsave'):t('save'))}">${fav?'★':'☆'}</button>`;}
 function topicArt(k){return window.LBI_ART&&k?window.LBI_ART.banner(k,t('tp_'+k)):'';}
@@ -151,33 +232,80 @@ function eventImg(e){
  if(im&&safeUrl(im.url))return `<figure class="cover"><img data-cover="1" src="${esc(safeUrl(im.url))}" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption>${link(im.link,t('event_img_credit',{s:im.credit||e.source||''}),'micro')}</figcaption></figure>`;
  return topicArt('culture');
 }
-function chartHtml(s){
- const c=s.chart;if(!c||!Array.isArray(c.items)||c.items.length<2)return '';
- const tr=state.lang!=='fr'&&s.i18n&&s.i18n[state.lang]&&s.i18n[state.lang].chart;
- const labels=c.items.map((it,i)=>tr&&tr.labels&&tr.labels[i]!=null?tr.labels[i]:it.label);
- const title=(tr&&tr.title)||c.title||'', unit=((tr&&tr.unit!=null)?tr.unit:c.unit)||'';
- const max=Math.max(...c.items.map(i=>Math.abs(i.value)))||1,rowH=34,left=210,w=640,h=c.items.length*rowH+14;
- const rows=c.items.map((it,i)=>{const y=8+i*rowH,bw=Math.max(3,(Math.abs(it.value)/max)*(w-left-120));return `<text x="${left-10}" y="${y+20}" text-anchor="end" font-size="13" fill="currentColor">${esc(String(labels[i]).slice(0,34))}</text><rect x="${left}" y="${y+4}" width="${bw.toFixed(1)}" height="22" rx="4" fill="var(--olive)"/><text x="${(left+bw+8).toFixed(1)}" y="${y+20}" font-size="13" font-weight="700" fill="currentColor">${esc(num(it.value,Number.isInteger(it.value)?0:2))}${unit?' '+esc(unit):''}</text>`;}).join('');
- const aria=title+' : '+labels.map((l,i)=>l+' '+c.items[i].value+(unit?' '+unit:'')).join(', ');
- return `<figure class="chart"><figcaption><strong>${esc(title)}</strong></figcaption><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${esc(aria)}" font-family="system-ui,sans-serif">${rows}</svg><div class="micro">${link(c.source&&c.source.link,t('chart_src',{s:(c.source&&c.source.name)||''}))} · ${t('chart_note')}</div></figure>`;
+function chartHtml(s,key='chart'){
+ const c=s[key];if(!c||!Array.isArray(c.items)||!safeUrl(c.source?.link)||!c.source?.name)return '';
+ const tr=state.lang!=='fr'&&s.i18n?.[state.lang]?.[key];
+ const items=c.items.filter(it=>it&&typeof it.value==='number'&&Number.isFinite(it.value)&&it.label);
+ if(!items.length||items.length!==c.items.length)return '';
+ const labels=items.map((it,i)=>tr?.labels?.[i]??it.label);
+ const title=tr?.title||c.title||'',unit=tr?.unit??c.unit??'';
+ const val=it=>num(it.value,Number.isInteger(it.value)?0:2)+(unit?' '+unit:'');
+ const legend=items.map((it,i)=>'<li><span>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></li>').join('');
+ let visual='';
+ if(items.length===1&&c.type==='stat')visual='<div class="chart-stat"><strong>'+esc(val(items[0]))+'</strong><span>'+esc(labels[0])+'</span></div>';
+ else if(items.length>=2){
+  const sum=items.reduce((a,x)=>a+x.value,0), max=Math.max(...items.map(x=>x.value))||1;
+  if(c.type==='pie'&&unit==='%'&&items.every(x=>x.value>=0)&&Math.abs(sum-100)<1){
+   const palette=['#C9AE75','#D1D3D5','#6E7073','#887044','#9D9EA0','#E4D6B6','#404245','#AEA17F'];let from=0;
+   const segments=items.map((it,i)=>{const end=from+it.value/sum*100;const part=palette[i%palette.length]+' '+from+'% '+end+'%';from=end;return part;});
+   visual='<div class="chart-pie-layout"><div class="chart-pie" aria-hidden="true" style="background:conic-gradient('+segments.join(',')+')"></div><ul class="chart-legend">'+items.map((it,i)=>'<li><span><i style="background:'+palette[i%palette.length]+'"></i>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></li>').join('')+'</ul></div>';
+  }else if(items.every(it=>it.value>=0)){
+   if(unit==='%'&&max<=100)visual='<ul class="chart-bars">'+items.map((it,i)=>'<li><div><span>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></div><div class="chart-track" aria-hidden="true"><div style="width:'+(it.value).toFixed(2)+'%"></div></div></li>').join('')+'</ul>';
+   else if(items.length<=4)visual='<ul class="chart-columns" style="--count:'+items.length+'">'+items.map((it,i)=>'<li><div class="chart-column-plot"><div class="chart-column-fill" style="--h:'+(it.value/max*100).toFixed(2)+'%"><strong>'+esc(num(it.value,Number.isInteger(it.value)?0:2))+'</strong></div></div><span>'+esc(labels[i])+'</span></li>').join('')+'</ul>'+(unit?'<p class="micro chart-unit">'+esc(unit)+'</p>':'');
+   else visual='<ul class="chart-bars">'+items.map((it,i)=>'<li><div><span>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></div><div class="chart-track" aria-hidden="true"><div style="width:'+(it.value/max*100).toFixed(2)+'%"></div></div></li>').join('')+'</ul>';
+  }
+  else visual='<ul class="chart-legend">'+legend+'</ul>';
+ }
+ return visual?'<figure class="chart"><figcaption><strong>'+esc(title)+'</strong></figcaption>'+visual+'<div class="micro">'+link(c.source.link,t('chart_src',{s:c.source.name}))+'</div></figure>':'';
 }
+function diagramHtml(s){
+ const d=s.diagram, tr=state.lang!=='fr'&&s.i18n?.[state.lang]?.diagram;
+ if(!d||!Array.isArray(d.steps)||d.steps.length<2||!safeUrl(d.source?.link)||!d.source?.name)return '';
+ const steps=tr?.steps||d.steps;
+ if(!steps.every(x=>typeof x==='string'&&x.trim()))return '';
+ return '<figure class="chart"><figcaption><strong>'+esc(tr?.title||d.title)+'</strong></figcaption><ol class="diagram-steps">'+steps.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ol><div class="micro">'+link(d.source.link,t('chart_src',{s:d.source.name}))+'</div></figure>';
+}
+function contextHtml(c){
+ if(!c)return '';
+ const sentences=Array.isArray(c)?c:typeof Intl.Segmenter==='function'?Array.from(new Intl.Segmenter(LOC(),{granularity:'sentence'}).segment(String(c)),x=>x.segment.trim()):String(c).match(/[^.!?]+[.!?]?/g)||[String(c)];
+ return '<div class="context-box"><h4>'+t('s_context')+'</h4><div class="context-sentences">'+sentences.filter(x=>String(x).trim()).map(x=>'<p>'+esc(x)+'</p>').join('')+'</div></div>';
+}
+function stakeHtml(stake){
+ const list=(Array.isArray(stake)?stake:[stake]).filter(x=>typeof x==='string'&&x.trim()).slice(0,3);
+ if(!list.length)return '';
+ return '<aside class="stake-box"><h4>'+t(list.length>1?'stakes_title':'s_stakes')+'</h4><ol class="stake-list">'+list.map(x=>'<li><strong>'+esc(x)+'</strong></li>').join('')+'</ol></aside>';
+}
+function readingAid(s,x){
+ const context=Array.isArray(x.context)?x.context[0]:String(x.context||'').trim();
+ const first=typeof Intl.Segmenter==='function'?Array.from(new Intl.Segmenter(LOC(),{granularity:'sentence'}).segment(String(context||'')))[0]?.segment:context;
+ const stakes=x.stakes||s.stakes||x.stake||s.stake, main=Array.isArray(stakes)?stakes[0]:stakes;
+ const rows=[[t('s_context'),first],[t('s_summary'),x.plain||x.summary],[t('s_stakes'),main]].filter(row=>row[1]);
+ if(rows.length<2)return '';
+ return '<figure class="chart reading-aid"><ol>'+rows.map(row=>'<li><strong>'+esc(row[0])+'</strong><span>'+esc(row[1])+'</span></li>').join('')+'</ol></figure>';
+}
+function scopeName(scope){return scope==='local'?t('feed_local'):scope==='france'?t('france'):t('world');}
 function countryName(c){try{return new Intl.DisplayNames([LOC()],{type:'region'}).of(String(c).toUpperCase())||c;}catch(_){return c;}}
 function diversityLine(s){
  const src=(s.sources||[]).filter(a=>a&&a.name);if(!src.some(a=>a.country))return '';
  const m=new Set(src.map(a=>a.name)).size,c=new Set(src.map(a=>a.country).filter(Boolean)).size,l=new Set(src.map(a=>a.lang).filter(Boolean)).size;
  return `<p class="micro diversity">${esc(t('div_line',{m,c,l}))}</p>`;
 }
+function leadHtml(s){
+ const l=data?.lead;if(!l||l.storyId!==s.id)return '';
+ const c=l.coverage;if(!Number.isInteger(c?.count)||!Number.isInteger(c?.total)||c.count<=0||c.total<c.count)return '';
+ return '<div class="lead-coverage"><span class="eyebrow">'+t(l.tied?'lead_tied':'lead_coverage',{c:c.count,n:c.total})+'</span>'+(c.majority&&c.count>c.total/2?'<span class="micro">'+t('lead_majority')+'</span>':'')+'</div>';
+}
 function storyCard(s){
- const x=sx(s);
- const miss=state.lang!=='fr'&&x===s;
- return `<article class="story">${starBtn(s.id)}${cover(s)||topicArt(s.topic)}${s.topic&&D['tp_'+s.topic]?`<span class="eyebrow">${t('tp_'+s.topic)}</span>`:''}<h3>${esc(x.title)}</h3>
- ${x.plain?`<div class="plain"><strong>${t('s_plain')}</strong> ${esc(x.plain)}</div>`:''}
- ${x.context?`<h4>${t('s_context')}</h4><p>${esc(x.context)}</p>`:''}
- <h4>${t('s_summary')}</h4><p>${esc(x.summary)}</p>
+ const x=sx(s), miss=state.lang!=='fr'&&!translated(s);
+ return `<article class="story" id="current-story" data-topic-color="${esc(s.topic||'general')}">${starBtn(s.id)}${leadHtml(s)}${cover(s)||topicArt(s.topic)}<span class="eyebrow">${esc(scopeName(s._scope||s.scope))}${s.topic&&D['tp_'+s.topic]?' · '+esc(t('tp_'+s.topic)):''}</span><h3 tabindex="-1">${esc(x.title)}</h3>
+ ${contextHtml(x.context)}
+ ${x.plain?`<div class="plain"><strong>${t('s_plain')}</strong> ${esc(x.plain)}</div>`: ''}
  ${chartHtml(s)}
- ${x.stakes&&x.stakes.length?`<h4>${t('s_stakes')}</h4><ul class="stakes">${x.stakes.map(i=>`<li>${esc(i)}</li>`).join('')}</ul>`:''}
- <h4>${t('s_sources')}</h4><ul class="srclist">${(s.sources||[]).map(a=>`<li>${link(a.link,a.name+' — '+a.title,'srclink')}<span class="micro"> · ${esc(fmtDatetime(a.publishedAt))}${a.country?' · '+esc(countryName(a.country)):''}${a.lang&&a.lang!==state.lang?' · '+esc(String(a.lang).toUpperCase()):''}</span></li>`).join('')}</ul>${diversityLine(s)}
- ${(s.sources||[]).length<2?`<p class="micro">${t('s_single')}</p>`:''}${miss?`<p class="micro">${t('s_notrans')}</p>`:''}</article>`;
+ <h4>${t('s_summary')}</h4><p>${esc(x.summary||x.plain)}</p>
+ ${chartHtml(s,'detailChart')||diagramHtml(s)||(s.summaryImage&&cover({image:s.summaryImage}))||readingAid(s,x)}
+ ${stakeHtml(x.stakes||s.stakes||x.stake||s.stake)}
+ <details class="source-disclosure"><summary>${t('sources_show')}</summary><ul class="srclist">${(s.sources||[]).map(a=>`<li>${link(a.link,a.name+' — '+a.title,'srclink')}<span class="micro"> · ${esc(fmtDatetime(a.publishedAt))}${a.country?' · '+esc(countryName(a.country)):''}${a.lang&&a.lang!==state.lang?' · '+esc(String(a.lang).toUpperCase()):''}</span></li>`).join('')}</ul>${diversityLine(s)}
+  ${(s.sources||[]).length<2?`<p class="micro">${t('s_single')}</p>`:''}</details>${miss?`<p class="micro">${t('s_notrans')}</p>`:''}</article>`;
 }
 function mediaCard(article){
  if(!article||!article.title||!safeUrl(article.link)||!article.source||!article.publishedAt)return '';
@@ -243,37 +371,48 @@ function placeBar(){
  return `<div class="placebar"><div class="placeline"><span>📍 ${esc(t('around',{n:p.name}))} <span class="micro">(${esc(mode)})</span></span><button type="button" class="mbtn" data-geo="1"${placeUi.busy?' disabled':''}>${placeUi.busy?t('searching'):t('geo_btn')}</button></div><form id="city-form" class="cityform"><label class="sr-only" for="city-q">${t('city_lbl')}</label><input type="search" id="city-q" placeholder="${esc(t('city_ph'))}" autocomplete="off"><button type="submit" class="mbtn ghost">${t('city_btn')}</button></form>${placeUi.results.length?`<div class="cityresults">${placeUi.results.map((r,i)=>`<button type="button" class="link" data-pick="${i}">${esc(r.name)}${r.label?' · '+esc(r.label):''}</button>`).join('')}</div>`:''}${placeUi.msg?`<p class="micro">${esc(placeUi.msg)}</p>`:''}<p class="micro">${t('privacy')}</p></div>`;
 }
 
-function home(){
- const st=storiesOf(data);
- const hero=st?heroStory(st):null;const tile=(list,fallback,skip)=>{
-  if(st){const l=prefFirst(list.filter(s=>s!==hero)).slice(0,3);return l.length?l.map(s=>`<p><button class="link" data-tab="journal">${esc(sx(s).title)}</button></p>`).join(''):`<p class="micro">${t('none_topic')}</p>`;}
-  return fallback.slice(skip,skip+3).map(a=>`<p>${link(a.link,a.title)}</p>`).join('')||`<p class="micro">${t('none_topic')}</p>`;
- };
- const nCult=(data?.culture||[]).length;
- return `${greeting()}${headline()}<div class="subsection"><div class="kicker-row"><h2 class="section-heading">${t('in_edition')}</h2><button class="link" data-tab="journal">${t('full_journal')}</button></div><div class="grid"><div class="tile"><h2>${t('france')}</h2>${tile(st?.france||[],data?.news?.france||[],st?1:1)}</div><div class="tile"><h2>${t('world')}</h2>${tile(st?.monde||[],data?.news?.monde||[],0)}</div></div></div><div class="subsection"><h2 class="section-heading">${t('practical')}</h2>${placeBar()}<div class="grid"><div class="tile"><h2>${t('weather')}</h2>${weatherCard(false)}<p><button class="link" data-tab="reperes">${t('see_map')}</button></p></div><div class="tile"><h2>${t('fuel')}</h2>${fuelCard(false)}<p><button class="link" data-tab="reperes">${t('see_map')}</button></p></div></div></div><div class="subsection"><h2 class="section-heading">${t('culture_view')}</h2><p>${esc(t('culture_n',{n:nCult}))}</p><button class="mbtn ghost" data-tab="culture">${t('explore')}</button></div>`;
+function home(){return journal();}
+function feedSummary(items){
+ const c=(k,v)=>items.filter(x=>x[k]===v).length;
+ return t('feed_counts',{p:c('_tone','positive'),n:c('_tone','negative'),u:c('_tone','neutral')+c('_tone','unknown'),f:c('_scope','france'),w:c('_scope','monde'),l:c('_scope','local')});
+}
+function frontPage(){
+ const f=sx(data?.feast), h=sx(data?.history?.[0]);
+ return `<section class="edition-cover"><div class="eyebrow">${esc(data?fmtDate(data.date):fmt({day:'numeric',month:'long',year:'numeric'}).format(new Date()))}</div><div class="cover-feast"><strong>${t('feast_title')}</strong><span>${f?.name?esc(f.name):esc(t('feast_unknown'))}</span>${f?link(f.sourceUrl,f.source,'micro'):''}</div><div class="cover-history"><span class="eyebrow">${t('history_today')}</span>${h?`<strong>${esc(h.year)} · ${esc(h.title)}</strong><button class="mbtn ghost" data-tab="culture">${t('history_more')} →</button>`:`<span>${t('hist_none')}</span>`}</div></section>`;
+}
+function feedbackSection(){
+ return `<section class="subsection feedback"><h2 class="section-heading">${t('feedback_title')}</h2><p class="micro">${t('feedback_pending')}</p></section>`;
+}
+function qqoqcp(a){
+ const fields=['who','what','where','when','how','why'];
+ const available=fields.filter(k=>a?.[k]);
+ return available.length?`<dl class="artwork-details">${available.map(k=>`<div><dt>${t('art_'+k)}</dt><dd>${esc(a[k])}</dd></div>`).join('')}</dl>`:'';
 }
 function journal(){
- const st=storiesOf(data);
- const section=(title,list,raw)=>`<section class="subsection"><h2 class="section-heading">${title} <span class="micro">${esc(t('n_topics',{n:(st?list:raw).length}))}</span></h2>${(st?list:raw).length?(st?list.map(storyCard):raw.map(mediaCard)).join(''):infoEmpty(t('empty_news'),t('empty_news_d'))}</section>`;
- if(!st)return `${header(t('journal_h'),t('journal_k'))}<p class="intro">${t('raw_intro')}</p>${section(t('france'),[],data?.news?.france||[])}${section(t('world'),[],data?.news?.monde||[])}`;
- const fr=st.france||[],mo=st.monde||[],all=[...fr,...mo],hasTopics=all.some(s=>s.topic),mine=hasTopics&&interests().length>0,pending=!hasTopics&&interests().length>0;
- const present=Object.keys(D).filter(k=>k.startsWith('tp_')).map(k=>k.slice(3)).filter(k=>all.some(s=>s.topic===k));
- let topic=state.topic||'all';if(topic==='mine'&&!mine)topic='all';
- const chip=(v,label)=>`<button type="button" class="chip" data-topic="${esc(v)}" aria-pressed="${topic===v}">${esc(label)}</button>`;
- const bar=`<div class="chips" role="group" aria-label="${esc(t('topics_lbl'))}">${chip('all',t('flt_all'))}${mine?chip('mine',t('flt_mine')):''}${present.map(k=>chip(k,t('tp_'+k))).join('')}</div>`;
- let body='';
- if(topic==='all'){
-  if(mine){const m=all.filter(isMine);body+=m.length?section(t('for_you'),m,[]):`<section class="subsection"><h2 class="section-heading">${t('for_you')}</h2>${infoEmpty(t('no_match'))}</section>`;body+=section(t('other_fr'),fr.filter(s=>!isMine(s)),[]);body+=section(t('other_world'),mo.filter(s=>!isMine(s)),[]);}
-  else{body+=section(t('france'),fr,[]);body+=section(t('world'),mo,[]);}
- }else{
-  const l=topic==='mine'?all.filter(isMine):all.filter(s=>s.topic===topic);
-  body=`<section class="subsection">${l.length?l.map(storyCard).join(''):infoEmpty(t('empty_filter'))}</section>`;
- }
- return `${header(t('journal_h'),t('journal_k'))}<p class="intro">${t('journal_intro')}</p><p class="micro">${t('s_ai')}</p>${pending?`<p class="micro">${t('topics_pending')}</p>`:''}${bar}${body}`;
+ const feed=editionFeed(data), key=(data?.date||'')+'|'+String(place().region||'');
+ if(key!==feedKey){feedIndex=0;feedKey=key;}
+ feedIndex=Math.max(0,Math.min(feedIndex,feed.length-1));
+ const item=feed[feedIndex], next=feed[feedIndex+1];
+ const pager=item?`<div class="news-pager"><button class="mbtn ghost" data-feed="-1" ${feedIndex===0?'disabled':''}>${t('feed_prev')}</button><span class="micro" aria-live="polite">${t('feed_progress',{i:feedIndex+1,n:feed.length})}</span></div>`:'';
+ const preview=next?`<button type="button" class="news-next" data-feed="1"><span class="eyebrow">${t('feed_next')} · ${esc(scopeName(next._scope))}</span><strong>${esc(sx(next).title)}</strong><span aria-hidden="true">→</span></button>`:(item?`<p class="micro">${t('feed_end')}</p>`:'');
+ return `${greeting()}${frontPage()}${header(t('nav_journal'),t('journal_k'))}<p class="intro">${t('feed_intro')}</p>
+ ${feed.length?`<p class="micro news-summary">${esc(feedSummary(feed))}</p>${pager}${item._raw?`<p class="micro">${t('raw_intro')}</p><div id="current-story" tabindex="-1">${mediaCard(item)}</div>`:storyCard(item)}${preview}` : infoEmpty(t('empty_news'),t('empty_news_d'))}
+ <section class="subsection culture-callout"><h2 class="section-heading">${t('culture_view')}</h2><button class="mbtn ghost" data-tab="culture">${t('feed_culture')} →</button></section>
+ <section class="subsection"><h2 class="section-heading">${t('weather')}</h2>${placeBar()}${mapSlot('weather')}</section>
+ <section class="subsection"><button class="mbtn ghost" data-tab="settings">${t('prefs')}</button></section>${feedbackSection()}`;
+}
+function cultureTranslationNote(a){return state.lang!=='fr'&&a&&!translated(a)?'<p class="micro">'+t('s_notrans')+'</p>':'';}
+function cultureImage(im,title){
+ if(!im||!safeUrl(im.url))return '';
+ const u=safeUrl(im.url), full=safeUrl(im.link)||u, credit=im.credit||'', license=im.license||'';
+ return `<figure class="culture-image"><a href="${esc(full)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t('image_enlarge',{n:title}))}"><img src="${esc(u)}" loading="lazy" alt="${esc(title)}" referrerpolicy="no-referrer"><span class="micro">${t('image_enlarge',{n:''})} ↗</span></a><figcaption class="micro">${link(im.link,credit)||esc(credit)}${license?' · '+(link(im.licenseUrl,license)||esc(license)):''}</figcaption></figure>`;
 }
 function culture(){
- const events=data?.culture||[], hist=data?.history||[];
- return `${header(t('culture_h'),t('culture_k'))}${state.lang!=='fr'?`<p class="micro">${t('culture_fr')}</p>`:''}<section class="subsection"><h2 class="section-heading">${t('culture_s')}</h2>${events.length?events.map(e=>`<article class="event">${eventImg(e)}<span class="eyebrow">${esc(e.discipline)} · ${esc(e.city)}</span><h3>${esc(e.title)}</h3><p>${esc(e.artist)}</p><p class="micro">${esc(e.venue)} · ${esc(t('from_to',{a:fmtDate(e.start),b:fmtDate(e.end)}))}</p><p>${esc(e.details)}</p>${link(e.sourceUrl,t('official',{s:e.source}))}</article>`).join(''):infoEmpty(t('culture_none'),t('culture_none_d'))}</section><section class="subsection"><h2 class="section-heading">${t('hist_h')}</h2>${hist.length?`<ol class="timeline">${hist.map(h=>`<li><span class="year">${esc(h.year)}</span><div><h3>${esc(h.title)}</h3><p>${esc(h.description)}</p><div class="micro">${link(h.sourceUrl,h.source)}</div></div></li>`).join('')}</ol>`:infoEmpty(t('hist_none'),t('hist_none_d'))}</section></section>`;
+ const events=(data?.culture||[]).map(sx), hist=sx((data?.history||[])[0]), arts=(data?.artworks||[]).map(sx);
+ const h=hist?`<article class="story" data-topic-color="history"><span class="year">${esc(hist.year)}</span><h3>${esc(hist.title)}</h3>${cultureTranslationNote(hist)}${cultureImage(hist.image,hist.title)}${contextHtml(hist.context)}<h4>${t('s_summary')}</h4><p>${esc(hist.description)}</p>${qqoqcp(hist)}${stakeHtml(hist.stake)}<p class="micro">${link(hist.sourceUrl,hist.source)}</p></article>`:infoEmpty(t('hist_none'),t('hist_none_d'));
+ const art=(kind)=>{const a=arts.find(x=>x.kind===kind);if(!a)return `<article class="story artwork"><span class="eyebrow">${t(kind==='photo'?'art_photo':'art_classic')}</span>${infoEmpty(t('art_none'))}</article>`;return `<article class="story artwork" data-topic-color="culture"><span class="eyebrow">${t(kind==='photo'?'art_photo':'art_classic')}</span><h3>${esc(a.title)}</h3>${cultureTranslationNote(a)}${cultureImage(a.image,a.title)}${qqoqcp(a)}${a.relation?`<aside class="stake-box"><h4>${t('art_relation')}</h4><p>${esc(a.relation)}</p></aside>`:''}<p class="micro">${link(a.sourceUrl,a.source)}</p></article>`;};
+ const recit=(kind)=>{const a=sx(data?.[kind]), label=t('art_'+kind);return `<article class="story artwork" data-topic-color="culture"><span class="eyebrow">${esc(label)}</span>${a?`<h3>${esc(a.title)}</h3>${cultureTranslationNote(a)}${contextHtml(a.context)}${a.description?`<h4>${t('s_summary')}</h4><p>${esc(a.description)}</p>`:''}${qqoqcp(a)}${stakeHtml(a.stake)}${a.relation?`<aside class="stake-box"><h4>${t('art_relation')}</h4><p>${esc(a.relation)}</p></aside>`:''}<p class="micro">${link(a.sourceUrl,a.source)}</p>`:infoEmpty(t('art_none'))}</article>`;};
+ return `<button class="mbtn ghost" data-tab="journal">← ${t('nav_journal')}</button>${header(t('culture_h'),t('culture_k'))}<section class="subsection"><h2 class="section-heading">${t('history_section')}</h2>${h}</section><section class="subsection"><h2 class="section-heading">${t('art_h')}</h2>${recit('song')}${recit('film')}${art('classic')}${art('photo')}</section>${events.length?`<section class="subsection"><h2 class="section-heading">${t('culture_s')}</h2>${events.map(e=>`<article class="event">${eventImg(e)}<span class="eyebrow">${esc(e.discipline)} · ${esc(e.city)}</span><h3>${esc(e.title)}</h3><p>${esc(e.artist)}</p><p class="micro">${esc(e.venue)} · ${esc(t('from_to',{a:fmtDate(e.start),b:fmtDate(e.end)}))}</p><p>${esc(e.details)}</p>${link(e.sourceUrl,t('official',{s:e.source}))}</article>`).join('')}</section>`:''}`;
 }
 function mapSlot(k){return window.LBI_MAPS?window.LBI_MAPS.slot(k):'';}
 function reperes(){
@@ -284,13 +423,18 @@ function favoriteCards(){const q=state.q.toLocaleLowerCase(LOC()),items=Object.v
 function archives(){
  return `${header(t('arch_h'),t('arch_k'))}<section class="subsection"><h2 class="section-heading">${t('old_h')}</h2><p class="micro">${t('old_note')}</p><div class="controls"><label for="edition-select">${t('ed_lbl')}</label><select id="edition-select" aria-label="${esc(t('old_h'))}"><option value="">${t('latest_opt')}</option>${archiveIndex.map(x=>`<option value="${esc(x.date)}" ${x.date===state.selectedDate?'selected':''}>${esc(fmtDate(x.date))}</option>`).join('')}</select><button id="refresh" data-refresh="1">${t('refresh')}</button></div>${archiveIndex.length?'':infoEmpty(t('no_arch'))}${state.selectedDate?`<p class="micro">${esc(t('ed_sel',{d:fmtDate(state.selectedDate)}))}</p>`:''}</section><section class="subsection"><h2 class="section-heading">${t('fav_h')}</h2><label class="sr-only" for="search">${t('fav_search')}</label><input type="search" id="search" value="${esc(state.q)}" placeholder="${esc(t('fav_ph'))}"><div id="favorite-list">${favoriteCards()}</div></section><section class="subsection"><h2 class="section-heading">${t('prefs')}</h2><p class="micro">${t('lang_h')}</p><div class="controls">${ORDER.map(l=>`<button data-lang="${l}" aria-pressed="${state.lang===l}">${LANGS[l][0]}</button>`).join('')}</div><p class="micro">${t('typo')}</p><div class="controls"><button data-size="-1" aria-label="${esc(t('smaller'))}">A−</button><button data-size="1" aria-label="${esc(t('bigger'))}">A+</button></div><p class="micro">${t('look')}</p><div class="controls">${[['auto','th_auto'],['light','th_light'],['dark','th_dark']].map(x=>`<button data-theme="${x[0]}" aria-pressed="${state.theme===x[0]}">${t(x[1])}</button>`).join('')}</div><p class="micro">${t('ink')}</p><div class="controls">${PALETTE.map((c,i)=>`<button data-accent="${c}" aria-pressed="${state.accent===c}"><span style="color:${c}">●</span> ${t('col'+i)}</button>`).join('')}</div></section>`;
 }
-const PAGES={une:home,journal,culture,reperes,archives};
+function settings(){
+ const archived=archives(), first=archived.indexOf('<section class="subsection"><h2 class="section-heading">'+t('fav_h'));
+ return '<button class="mbtn ghost" data-tab="journal">← '+t('nav_journal')+'</button>'+header(t('prefs'),t('prefs'))+(window.LBI_PROFILE?.section()||'')+(first>=0?archived.slice(first):'');
+}
+const PAGES={une:home,journal,culture,settings};
 function render(){
  setTheme();
- document.documentElement.lang=state.lang;
+ document.documentElement.lang=state.lang==='zh'?'zh-Hans':state.lang;
+ document.documentElement.dir=state.lang==='ar'?'rtl':'ltr';
  $('topline').textContent=t('topline');$('kicker').textContent=t('kicker');$('tagline').textContent=t('tagline');
  $('today').textContent=fmt({weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());
- const sel=$('lang');sel.innerHTML=ORDER.map(l=>`<option value="${l}"${l===state.lang?' selected':''}>${LANGS[l][0]}</option>`).join('');
+ const sel=$('lang');sel.setAttribute('aria-label',t('lang_h'));sel.innerHTML=ORDER.map(l=>`<option value="${l}"${l===state.lang?' selected':''}>${LANGS[l][0]}</option>`).join('');
  banner();
  const content=PAGES[state.tab]||home;
  $('app').innerHTML=`<div class="page">${content()}${(state.tab==='une'||state.tab==='journal')?staleNote():''}${footer()}</div>`;
@@ -306,7 +450,14 @@ async function loadLatest(){try{const j=await requestJson('./data/latest.json');
 // Météo et carburants du lieu choisi (position de l'appareil, ville saisie, ou lieu par défaut).
 async function refreshLocal(){
  if(!latest||!window.enrichEdition)return;
- try{await window.enrichEdition(latest,place());}catch(_){}
+ const before=place();
+ try{
+  if((!before.region||!before.department)&&window.LBI_PLACE?.resolveLocation){
+   const resolved=await window.LBI_PLACE.resolveLocation(before);
+   if(resolved&&state.place===before){state.place=resolved;persist();}
+  }
+  await window.enrichEdition(latest,place());
+ }catch(_){}
  render();
 }
 async function useGeolocation(silent){
@@ -325,9 +476,9 @@ async function searchCity(q){
 }
 async function pickCity(i){
  const r=placeUi.results[i];if(!r)return;
- state.place={name:r.name,lat:r.lat,lon:r.lon,country:r.country,mode:'manual'};persist();placeUi.results=[];placeUi.msg='';render();await refreshLocal();
+ state.place={...r,mode:'manual'};persist();placeUi.results=[];placeUi.msg='';render();await refreshLocal();
 }
-async function loadArchiveIndex(){try{const result=await requestJson('./data/index.json');archiveIndex=Array.isArray(result)?result.filter(v=>/^\d{4}-\d\d-\d\d$/.test(v.date)&&v.path===`data/editions/${v.date}.json`):[];}catch(_){archiveIndex=[];}if(state.tab==='archives')render();}
+async function loadArchiveIndex(){try{const result=await requestJson('./data/index.json');archiveIndex=Array.isArray(result)?result.filter(v=>/^\d{4}-\d\d-\d\d$/.test(v.date)&&v.path===`data/editions/${v.date}.json`):[];}catch(_){archiveIndex=[];}if(state.tab==='settings')render();}
 async function selectArchive(value){if(!value){data=latest;state.selectedDate='';render();return;}if(!archiveIndex.some(x=>x.date===value))return;try{const archive=await requestJson('./data/editions/'+value+'.json');if(!validateEdition(archive)||archive.date!==value)throw Error('Archive invalide');data=archive;state.selectedDate=value;state.tab='une';render();window.scrollTo(0,0);}catch(_){alert(t('alert_load'));}}
 function toggleSaved(id){
  if(!data)return;
@@ -337,7 +488,7 @@ function toggleSaved(id){
  else{const item=[...(data.news?.france||[]),...(data.news?.monde||[])].find(a=>a.id===id);if(!item)return;state.saved[id]={id:item.id,title:item.title,link:item.link,source:item.source,publishedAt:item.publishedAt};}
  persist();render();
 }
-document.addEventListener('click',event=>{const el=event.target.closest('button');if(!el)return;if(el.dataset.topic){state.topic=el.dataset.topic;render();}else if(el.dataset.geo){useGeolocation(false);}else if(el.dataset.pick){pickCity(Number(el.dataset.pick));}else if(el.dataset.lang){if(LANGS[el.dataset.lang]){state.lang=el.dataset.lang;persist();render();}}else if(el.dataset.tab){state.tab=el.dataset.tab;render();window.scrollTo(0,0);}else if(el.dataset.save){toggleSaved(el.dataset.save);}else if(el.dataset.size){state.size=Math.max(15,Math.min(23,state.size+Number(el.dataset.size)));persist();render();}else if(el.dataset.theme){state.theme=el.dataset.theme;persist();render();}else if(el.dataset.accent){state.accent=el.dataset.accent;persist();render();}else if(el.dataset.refresh){Promise.all([loadLatest(),loadArchiveIndex()]);}});
+document.addEventListener('click',event=>{const el=event.target.closest('button');if(!el)return;if(el.dataset.feed){feedIndex+=Number(el.dataset.feed);render();const focus=document.querySelector('#current-story h3')||document.getElementById('current-story');focus?.focus();focus?.scrollIntoView({block:'start'});}else if(el.dataset.topic){state.topic=el.dataset.topic;render();}else if(el.dataset.geo){useGeolocation(false);}else if(el.dataset.pick){pickCity(Number(el.dataset.pick));}else if(el.dataset.lang){if(LANGS[el.dataset.lang]){state.lang=el.dataset.lang;persist();render();}}else if(el.dataset.tab){state.tab=el.dataset.tab;render();window.scrollTo(0,0);}else if(el.dataset.save){toggleSaved(el.dataset.save);}else if(el.dataset.size){state.size=Math.max(15,Math.min(23,state.size+Number(el.dataset.size)));persist();render();}else if(el.dataset.theme){state.theme=el.dataset.theme;persist();render();}else if(el.dataset.accent){state.accent=el.dataset.accent;persist();render();}else if(el.dataset.refresh){loadLatest();}});
 document.addEventListener('submit',event=>{if(event.target.id==='city-form'){event.preventDefault();searchCity(event.target.querySelector('input')?.value);}});
 document.addEventListener('change',event=>{if(event.target.id==='edition-select')selectArchive(event.target.value);else if(event.target.id==='lang'&&LANGS[event.target.value]){state.lang=event.target.value;persist();render();}});
 document.addEventListener('input',event=>{if(event.target.id==='search'){state.q=event.target.value;const area=$('favorite-list');if(area)area.innerHTML=favoriteCards();}});
@@ -345,7 +496,7 @@ document.addEventListener('input',event=>{if(event.target.id==='search'){state.q
 document.addEventListener('error',event=>{const el=event.target;if(el&&el.tagName==='IMG'&&el.dataset.cover)el.closest('figure')?.remove();},true);
 window.addEventListener('online',()=>{networkFailure=false;if(!state.selectedDate)loadLatest();});
 if(window.matchMedia)matchMedia('(prefers-color-scheme:dark)').addEventListener?.('change',()=>{if(state.theme==='auto')setTheme();});
-render();Promise.all([loadLatest(),loadArchiveIndex()]);
+render();loadLatest();
 // Si la position a déjà été autorisée, on la met à jour discrètement (sans nouvelle fenêtre de permission).
 if(state.place?.mode==='gps'&&navigator.permissions?.query)navigator.permissions.query({name:'geolocation'}).then(s=>{if(s.state==='granted')useGeolocation(true);}).catch(()=>{});
 if('serviceWorker' in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
