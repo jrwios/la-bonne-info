@@ -1,0 +1,3215 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29T00:28:51.023Z",
+  "status": "partielle",
+  "stories": {
+    "france": [
+      {
+        "id": "s95549b3837",
+        "topic": "international",
+        "scope": "france",
+        "valence": "negative",
+        "coverage": {
+          "count": 9,
+          "total": 11,
+          "majority": true,
+          "media": [
+            {
+              "name": "Libération",
+              "link": "https://www.liberation.fr/societe/pourquoi-laisse-t-on-faire-trump-a-paris-des-centaines-de-soutiens-a-cuba-apres-les-frappes-americaines-20261228_6L6UEPBXFJHMBMIPSZ2FTCN7M4/"
+            },
+            {
+              "name": "L'Humanité",
+              "link": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-des-frappes-menees-en-violation-du-droit-international"
+            },
+            {
+              "name": "Le JDD",
+              "link": "https://www.lejdd.fr/politique/le-socialo-communisme-mene-toujours-au-malheur-des-peuples-kasbarian-tacle-melenchon-sur-cuba-192435"
+            },
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba"
+            },
+            {
+              "name": "Le Monde (International)",
+              "link": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html"
+            },
+            {
+              "name": "franceinfo",
+              "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/un-drapeau-americain-brule-lors-d-un-rassemblement-a-paris-en-soutien-a-cuba_8347685.html#xtor=RSS-3-%5Bfrance%5D"
+            },
+            {
+              "name": "La Croix",
+              "link": "https://www.la-croix.com/international/cuba-donald-trump-annonce-que-les-etats-unis-ont-frappe-le-port-de-la-havane-20261228"
+            },
+            {
+              "name": "L'Express",
+              "link": "https://www.lexpress.fr/monde/amerique/en-direct-les-etats-unis-annoncent-avoir-frappe-des-sites-militaires-a-cuba-URIZZHILUNHVXABYRWKALJKY6A/"
+            },
+            {
+              "name": "Valeurs actuelles",
+              "link": "https://www.valeursactuelles.com/clubvaleurs/monde/frappes-americaines-a-la-havane-cuba-est-il-pret-pour-la-guerre"
+            }
+          ],
+          "method": "rss-france",
+          "measuredAt": "2026-12-29T00:16:39.550Z"
+        },
+        "title": "Frappes américaines sur Cuba : vives réactions et rassemblements en France",
+        "context": "Les États-Unis ont bombardé un site militaire à La Havane dans la nuit. Washington accuse Cuba d'abriter des technologies de drones menaçant son territoire. Cette intervention ravive les tensions historiques entre les deux nations américaines.",
+        "summary": "Les bombardements menés par l'armée américaine sur le port de La Havane ont suscité une vive désapprobation internationale. En France, le président Emmanuel Macron a déploré une action militaire conduite en violation du droit international, invitant à la retenue. Plusieurs rassemblements de soutien à la population cubaine ont été organisés à Paris et dans d'autres villes françaises à l'appel de partis de gauche. Le sujet a également provoqué des joutes politiques nationales entre représentants de la droite et dirigeants insoumis. Par ailleurs, la crise perturbe le trafic aérien international avec l'interdiction de survol de l'île.",
+        "plain": "EN CLAIR : Les bombardements américains contre une installation militaire cubaine ont déclenché des manifestations en France et de vives réactions politiques. Le président de la République dénonce un non-respect du droit international. La situation ravive les débats politiques nationaux tout en perturbant les liaisons aériennes.",
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "stakes": [
+          "Le risque d'une escalade militaire directe entre Washington et La Havane.",
+          "Les répercussions sur la stabilité politique et les alliances diplomatiques internationales.",
+          "L'impact des perturbations du trafic aérien mondial au-dessus de la région Caraïbes."
+        ],
+        "sources": [
+          {
+            "name": "Libération",
+            "title": "«Pourquoi laisse-t-on faire Trump ?» : à Paris, des centaines de soutiens à Cuba après les frappes américaines",
+            "link": "https://www.liberation.fr/societe/pourquoi-laisse-t-on-faire-trump-a-paris-des-centaines-de-soutiens-a-cuba-apres-les-frappes-americaines-20261228_6L6UEPBXFJHMBMIPSZ2FTCN7M4/",
+            "publishedAt": "2026-12-28T20:14:20.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "L'Humanité",
+            "title": "Emmanuel Macron déplore des frappes menées « en violation du droit international »",
+            "link": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-des-frappes-menees-en-violation-du-droit-international",
+            "publishedAt": "2026-12-28T18:03:06.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le JDD",
+            "title": "«Le socialo-communisme mène toujours au malheur des peuples» : Kasbarian tacle Mélenchon sur Cuba",
+            "link": "https://www.lejdd.fr/politique/le-socialo-communisme-mene-toujours-au-malheur-des-peuples-kasbarian-tacle-melenchon-sur-cuba-192435",
+            "publishedAt": "2026-12-28T16:28:31.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "France 24",
+            "title": "Plusieurs rassemblements en France pour dénoncer l'attaque américaine à Cuba",
+            "link": "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba",
+            "publishedAt": "2026-12-28T18:29:51.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Euronews",
+            "title": "Cuba : Trump attaque Macron et lui conseille de \"se concentrer\" sur la France",
+            "link": "https://fr.euronews.com/2026/12/28/cuba-trump-attaque-macron-et-lui-conseille-de-se-concentrer-sur-la-france",
+            "publishedAt": "2026-12-28T20:17:05.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "Avec les frappes américaines sur Cuba, Donald Trump complique encore un peu plus le trafic aérien mondial",
+            "link": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
+            "publishedAt": "2026-12-28T20:28:17.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-des-frappes-menees-en-violation-du-droit-international",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "summaryImage": {
+          "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/28/17/screenshot-2026-12-28-at-17.13.jpg?VersionId=eaugt6TioTulguB83wMk8cGV7bW2XTPm",
+          "credit": "Le JDD",
+          "link": "https://www.lejdd.fr/politique/le-socialo-communisme-mene-toujours-au-malheur-des-peuples-kasbarian-tacle-melenchon-sur-cuba-192435",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "i18n": {
+          "en": {
+            "title": "US strikes on Cuba: strong reactions and rallies in France",
+            "context": "The United States bombed a military site in Havana overnight. Washington accuses Cuba of harboring drone technology threatening its territory. This intervention revives historical tensions between the two American nations.",
+            "summary": "The bombings carried out by the US military on the port of Havana have drawn strong international condemnation. In France, President Emmanuel Macron deplored a military action conducted in violation of international law, calling for restraint. Several rallies in support of the Cuban people were held in Paris and other French cities following calls from left-wing parties. The issue also sparked domestic political clashes between right-wing representatives and France Unbowed leaders. In addition, the crisis is disrupting international air traffic due to a flight ban over the island.",
+            "plain": "IN BRIEF: US strikes against a Cuban military facility have sparked protests in France and strong political reactions. The President of the Republic condemns a breach of international law. The situation is rekindling domestic political debate while disrupting air routes.",
+            "stakes": [
+              "The risk of direct military escalation between Washington and Havana.",
+              "The repercussions on political stability and international diplomatic alliances.",
+              "The impact of global air traffic disruptions over the Caribbean region."
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "es": {
+            "title": "Ataques estadounidenses contra Cuba: fuertes reacciones y concentraciones en Francia",
+            "context": "Estados Unidos bombardeó un emplazamiento militar en La Habana durante la noche. Washington acusa a Cuba de albergar tecnología de drones que amenaza su territorio. Esta intervención reaviva las tensiones históricas entre ambas naciones americanas.",
+            "summary": "Los bombardeos llevados a cabo por el ejército estadounidense en el puerto de La Habana suscitaron una fuerte condena internacional. En Francia, el presidente Emmanuel Macron deploró una acción militar realizada en violación del derecho internacional, pidiendo moderación. Varios actos de apoyo a la población cubana se organizaron en París y en otras ciudades francesas a convocatoria de partidos de izquierda. El asunto también provocó debates políticos nacionales entre representantes de la derecha y dirigentes de La Francia Insumisa. Por otra parte, la crisis perturba el tráfico aéreo internacional debido a la prohibición de sobrevolar la isla.",
+            "plain": "EN CLARO: Los bombardeos estadounidenses contra una instalación militar cubana provocaron manifestaciones en Francia y fuertes reacciones políticas. El presidente de la República denuncia una vulneración del derecho internacional. La situación reaviva los debates políticos nacionales a la vez que perturba las conexiones aéreas.",
+            "stakes": [
+              "El riesgo de una escalada militar directa entre Washington y La Habana.",
+              "Las repercusiones sobre la estabilidad política y las alianzas diplomáticas internacionales.",
+              "El impacto de las perturbaciones del tráfico aéreo mundial sobre la región del Caribe."
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "de": {
+            "title": "US-Angriffe auf Kuba: heftige Reaktionen und Kundgebungen in Frankreich",
+            "context": "Die Vereinigten Staaten haben in der Nacht einen Militärstandort in Havanna bombardiert. Washington wirft Kuba vor, Drohnentechnologien zu beherbergen, die sein Hoheitsgebiet bedrohen. Diese Intervention lässt die historischen Spannungen zwischen den beiden amerikanischen Staaten wieder aufleben.",
+            "summary": "Die von der US-Armee auf den Hafen von Havanna geflogenen Bombardements stießen international auf scharfe Missbilligung. In Frankreich bedauerte Präsident Emmanuel Macron eine Militäraktion, die unter Verletzung des Völkerrechts durchgeführt worden sei, und rief zur Zurückhaltung auf. Mehrere Kundgebungen zur Unterstützung der kubanischen Bevölkerung wurden auf Aufruf linker Parteien in Paris und weiteren französischen Städten abgehalten. Das Thema löste zudem innenpolitische Auseinandersetzungen zwischen Vertretern der Rechten und der Parteiführung von La France insoumise aus. Darüber hinaus beeinträchtigt die Krise den internationalen Flugverkehr infolge des Überflugverbots über der Insel.",
+            "plain": "KLARTEXT: Die US-Bombardements gegen eine kubanische Militäreinrichtung haben in Frankreich Demonstrationen und scharfe politische Reaktionen ausgelöst. Der Staatspräsident verurteilt einen Verstoß gegen das Völkerrecht. Die Lage facht die innenpolitischen Debatten an und beeinträchtigt zugleich die Flugverbindungen.",
+            "stakes": [
+              "Das Risiko einer direkten militärischen Eskalation zwischen Washington und Havanna.",
+              "Die Auswirkungen auf die politische Stabilität und internationale diplomatische Bündnisse.",
+              "Die Folgen der Störungen des weltweiten Flugverkehrs über der Karibikregion."
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "it": {
+            "title": "Attacchi statunitensi su Cuba: forti reazioni e manifestazioni in Francia",
+            "context": "Gli Stati Uniti hanno bombardato nella notte un sito militare all'Avana. Washington accusa Cuba di ospitare tecnologie di droni che minacciano il suo territorio. Questo intervento riaccende le storiche tensioni tra le due nazioni americane.",
+            "summary": "I bombardamenti condotti dall'esercito statunitense sul porto dell'Avana hanno suscitato una forte disapprovazione internazionale. In Francia, il presidente Emmanuel Macron ha deplorato un'azione militare condotta in violazione del diritto internazionale, invitando alla moderazione. Diverse manifestazioni di sostegno alla popolazione cubana sono state organizzate a Parigi e in altre città francesi su appello dei partiti di sinistra. La vicenda ha inoltre innescato scontri politici nazionali tra esponenti della destra e dirigenti de La France insoumise. Inoltre, la crisi perturba il traffico aereo internazionale con il divieto di sorvolo dell'isola.",
+            "plain": "IN BREVE: I bombardamenti statunitensi contro una struttura militare cubana hanno innescato manifestazioni in Francia e accese reazioni politiche. Il presidente della Repubblica denuncia una violazione del diritto internazionale. La situazione riaccende i dibattiti politici nazionali perturbando al contempo i collegamenti aerei.",
+            "stakes": [
+              "Il rischio di un'escalation militare diretta tra Washington e L'Avana.",
+              "Le ripercussioni sulla stabilità politica e sulle alleanze diplomatiche internazionali.",
+              "L'impatto dei disagi al traffico aereo mondiale sopra la regione dei Caraibi."
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "ar": {
+            "title": "ضربات أمريكية على كوبا: ردود فعل قوية وتجمعات في فرنسا",
+            "context": "قصفت الولايات المتحدة موقعاً عسكرياً في هافانا خلال الليل. وتتهم واشنطن كوبا بإيواء تقنيات طائرات مسيرة تهدد أراضيها. ويعيد هذا التدخل إشعال التوترات التاريخية بين البلدين الأمريكيين.",
+            "summary": "أثارت عمليات القصف التي نفذها الجيش الأمريكي على ميناء هافانا استنكاراً دولياً واسعاً. وفي فرنسا، ندد الرئيس إيمانويل ماكرون بعمل عسكري نُفّذ في انتهاك للقانون الدولي، داعياً إلى ضبط النفس. ونُظّمت عدة تجمعات داعمة للشعب الكوبي في باريس ومدن فرنسية أخرى بدعوة من أحزاب يسارية. كما أثار الموضوع سجالات سياسية داخلية بين ممثلي اليمين وقادة حزب «فرنسا الأبية». بالإضافة إلى ذلك، تؤدي الأزمة إلى اضطراب حركة الطيران الدولية نتيجة حظر التحليق فوق الجزيرة.",
+            "plain": "باختصار: أدى القصف الأمريكي لمنشأة عسكرية كوبية إلى خروج مظاهرات في فرنسا وردود فعل سياسية حادة. ويدين رئيس الجمهورية عدم احترام القانون الدولي. ويعيد هذا الوضع إشعال النقاشات السياسية الداخلية مع تعطيل الرحلات الجوية.",
+            "stakes": [
+              "خطر حدوث تصعيد عسكري مباشر بين واشنطن وهافانا.",
+              "التداعيات على الاستقرار السياسي والتحالفات الدبلوماسية الدولية.",
+              "أثر اضطرابات حركة الطيران العالمية فوق منطقة البحر الكاريبي."
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "zh": {
+            "title": "美国空袭古巴：法国各界反应强烈并举行集会",
+            "context": "美军夜间轰炸了哈瓦那的一处军事据点。华盛顿指责古巴窝藏威胁其领土的无人机技术。此次军事介入使这两个美洲国家之间的历史性紧张局势再度升温。",
+            "summary": "美军对哈瓦那港进行的轰炸引发了国际社会的强烈谴责。在法国，总统埃马纽埃尔·马克龙对这起违反国际法的军事行动表示遗憾，并呼吁保持克制。应左翼政党的号召，巴黎及法国其他城市组织了多场支持古巴民众的集会。该事件还在法国右翼代表与“不屈法国”领导人之间引发了国内政治论战。此外，禁飞古巴领空的措施也导致国际航空交通受到干扰。",
+            "plain": "简明要点：美军对古巴军事设施的轰炸引发了法国境内的游行抗议与强烈的政治反应。共和国总统谴责这一破坏国际法的行为。局势重新点燃了法国国内的政治辩论，同时也扰乱了空中航线。",
+            "stakes": [
+              "华盛顿与哈瓦那之间发生直接军事升级的风险。",
+              "对政治稳定以及国际外交联盟的影响。",
+              "加勒比地区上空全球空中交通受阻所带来的冲击。"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          }
+        },
+        "i18nMeta": {
+          "en": "e62b14cebd52c0540ecc3b1a34cd1c47620b7ec2f64126b565a5712541e13ebf",
+          "es": "e62b14cebd52c0540ecc3b1a34cd1c47620b7ec2f64126b565a5712541e13ebf",
+          "de": "e62b14cebd52c0540ecc3b1a34cd1c47620b7ec2f64126b565a5712541e13ebf",
+          "it": "e62b14cebd52c0540ecc3b1a34cd1c47620b7ec2f64126b565a5712541e13ebf",
+          "ar": "e62b14cebd52c0540ecc3b1a34cd1c47620b7ec2f64126b565a5712541e13ebf",
+          "zh": "e62b14cebd52c0540ecc3b1a34cd1c47620b7ec2f64126b565a5712541e13ebf"
+        }
+      },
+      {
+        "id": "sdab35e2fa9",
+        "topic": "sciences_tech",
+        "scope": "france",
+        "valence": "negative",
+        "coverage": {
+          "count": 2,
+          "total": 11,
+          "majority": false,
+          "media": [
+            {
+              "name": "Le Monde",
+              "link": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html"
+            },
+            {
+              "name": "Libération",
+              "link": "https://www.liberation.fr/societe/police-justice/le-fisc-a-nouveau-victime-dun-vol-de-donnees-20261228_5MES3ZZ2UZFLDGPINRTCS5PHPA/"
+            }
+          ],
+          "method": "rss-france",
+          "measuredAt": "2026-12-29T00:16:39.550Z"
+        },
+        "title": "Bercy victime d'un vol de données sur le service du cadastre",
+        "context": "Le ministère de l'Économie a détecté une intrusion informatique pendant la période de Noël. Le piratage a ciblé la plateforme publique de consultation du plan cadastral. L'accès au service en ligne a été immédiatement interrompu par précaution.",
+        "summary": "Le ministère de l'Économie et des Finances a annoncé l'interruption du site cadastre.gouv.fr à la suite d'un vol de données. L'intrusion s'est produite dans la nuit du 23 au 24 décembre sur le service de consultation en ligne. Les équipes techniques s'emploient à déterminer l'ampleur exacte des informations dérobées. Le nombre d'utilisateurs et de citoyens potentiellement touchés fait actuellement l'objet d'analyses approfondies. Il s'agit d'une nouvelle cyberattaque visant une administration publique française.",
+        "plain": "EN CLAIR : Le ministère de l'Économie a été touché par une cyberattaque sur son site du cadastre. Les services ont fermé le site pour stopper la fuite. Les experts évaluent le nombre de personnes concernées et la nature des données volées.",
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "stakes": [
+          "La vulnérabilité des systèmes d'information des administrations publiques face aux pirates informatiques.",
+          "Les risques d'utilisation malveillante des données personnelles et foncières dérobées.",
+          "La durée de l'interruption des services en ligne pour les usagers et professionnels."
+        ],
+        "sources": [
+          {
+            "name": "Le Monde",
+            "title": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
+            "link": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
+            "publishedAt": "2026-12-28T20:04:39.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Le fisc à nouveau victime d’un vol de données",
+            "link": "https://www.liberation.fr/societe/police-justice/le-fisc-a-nouveau-victime-dun-vol-de-donnees-20261228_5MES3ZZ2UZFLDGPINRTCS5PHPA/",
+            "publishedAt": "2026-12-28T19:52:19.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/09/11/500/0/6000/3000/644/322/60/0/32161c4_ftp-1-huljk38qn5aa-2026-09-11t093419z-396444773-rc2xgnab5qo1-rtrmadp-3-france-budget.JPG",
+          "credit": "Le Monde",
+          "link": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "summaryImage": null,
+        "i18n": {},
+        "i18nMeta": {}
+      },
+      {
+        "id": "s55a7220ba8",
+        "topic": "sport",
+        "scope": "france",
+        "valence": "neutral",
+        "coverage": {
+          "count": 2,
+          "total": 11,
+          "majority": false,
+          "media": [
+            {
+              "name": "Le Figaro",
+              "link": "https://www.lefigaro.fr/medias/football-vent-de-fronde-au-sein-de-la-ligue-1-apres-l-attribution-des-droits-tv-a-bein-sports-20261228"
+            },
+            {
+              "name": "Ouest-France",
+              "link": "https://www.ouest-france.fr/sport/football/ligue-1/notre-proposition-demeure-valable-disney-na-pas-jete-leponge-dans-la-bataille-des-droits-tv-de-la-ligue-1-5303891a-0305-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+            }
+          ],
+          "method": "rss-france",
+          "measuredAt": "2026-12-29T00:16:39.550Z"
+        },
+        "title": "Ligue 1 : contestation autour de l'attribution des droits télévisés",
+        "context": "Les droits de retransmission de la Ligue 1 ont été attribués à beIN Sports. Plusieurs présidents de clubs français contestent le choix retenu par la ligue. L'autre candidat Disney+ affirme maintenir sa proposition concurrentielle pour la diffusion.",
+        "summary": "Un vent de fronde s'élève au sein des dirigeants de la Ligue 1 de football. Les responsables du Paris FC, de Lens, de Marseille et de Rennes demandent un réexamen de la décision. Ils souhaitent que l'attribution des droits à beIN Sports soit débattue à nouveau le 6 janvier. De son côté, l'opérateur Disney+ confirme n'avoir pas fermé la porte à un accord. Le choix final déterminera les revenus audiovisuels futurs des clubs professionnels français.",
+        "plain": "EN CLAIR : Plusieurs dirigeants de clubs de football réclament de réexaminer l'attribution des droits TV de la Ligue 1. Ils contestent le choix attribué à beIN Sports face au concurrent Disney+. La décision impacte directement les finances du football professionnel français.",
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "stakes": [
+          "L'équilibre financier à long terme des clubs de football professionnel en France.",
+          "La visibilité et l'accessibilité du championnat français pour les supporters télévispectateurs.",
+          "La gouvernance et l'unité de la Ligue de football professionnel lors des négociations."
+        ],
+        "sources": [
+          {
+            "name": "Le Figaro",
+            "title": "Football : vent de fronde au sein de la Ligue 1 après l’attribution des droits TV à beIN Sports",
+            "link": "https://www.lefigaro.fr/medias/football-vent-de-fronde-au-sein-de-la-ligue-1-apres-l-attribution-des-droits-tv-a-bein-sports-20261228",
+            "publishedAt": "2026-12-28T20:27:24.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "« Notre proposition demeure valable » : Disney+ n’a pas jeté l’éponge dans la bataille des droits TV de la Ligue 1",
+            "link": "https://www.ouest-france.fr/sport/football/ligue-1/notre-proposition-demeure-valable-disney-na-pas-jete-leponge-dans-la-bataille-des-droits-tv-de-la-ligue-1-5303891a-0305-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-28T22:06:32.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.f1g.fr/media/cms/3000x1688_crop/2026/12/28/6a8e29d49ed98dfb6319a2b09980941f390e3e3799e347fb0964e4345e095413.jpg",
+          "credit": "Le Figaro",
+          "link": "https://www.lefigaro.fr/medias/football-vent-de-fronde-au-sein-de-la-ligue-1-apres-l-attribution-des-droits-tv-a-bein-sports-20261228",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "summaryImage": {
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyOWFmMDIwZmYyMTQzNjllMGI0YjhmZTMyMjRjOWY4ZDY?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=1cbf8892ecdee16a6d44432fed17d05d5c928d94366b38b129b8d269dc148735",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/sport/football/ligue-1/notre-proposition-demeure-valable-disney-na-pas-jete-leponge-dans-la-bataille-des-droits-tv-de-la-ligue-1-5303891a-0305-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "i18n": {},
+        "i18nMeta": {}
+      },
+      {
+        "id": "s2a3716acbe",
+        "topic": "sante",
+        "scope": "france",
+        "valence": "positive",
+        "coverage": {
+          "count": 1,
+          "total": 11,
+          "majority": false,
+          "media": [
+            {
+              "name": "franceinfo",
+              "link": "https://www.franceinfo.fr/sante/medicament/paracetamol-fabrique-en-france-des-retombees-economiques-et-sociales-avec-de-l-emploi-attendues-par-le-maire-de-la-ville-d-isere-ou-est-produit-le-medicament_8347115.html#xtor=RSS-3-%5Bfrance%5D"
+            }
+          ],
+          "method": "rss-france",
+          "measuredAt": "2026-12-29T00:16:39.550Z"
+        },
+        "title": "Isère : relocalisation de la production industrielle de paracétamol",
+        "context": "La France cherche à renforcer sa souveraineté sanitaire en matière de médicaments. Un projet d'usine de principe actif a été mis en place à Roussillon. Le maire de la commune s'est exprimé sur les retombées attendues.",
+        "summary": "La fabrication du principe actif du paracétamol fait son retour sur le territoire national, dans la commune de Roussillon en Isère. Le maire Robert Duranton a salué une très bonne nouvelle pour l'économie locale et régionale. Cette implantation industrielle doit créer des emplois directs et indirects sur le secteur. Elle s'inscrit dans la stratégie de relocalisation de la production de médicaments essentiels en France.",
+        "plain": "EN CLAIR : La production de la matière première du paracétamol réarrive en Isère. Ce projet industriel doit créer des emplois et dynamiser le territoire. Il vise aussi à garantir l'approvisionnement en médicaments de la France.",
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "stakes": [
+          "La garantie de l'approvisionnement en médicaments essentiels en cas de crise sanitaire.",
+          "La création d'emplois industriels durables au sein du territoire de Roussillon.",
+          "La souveraineté pharmaceutique française et européenne face à la dépendance extérieure."
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Paracétamol fabriqué en France : \"des retombées économiques et sociales, avec de l'emploi\", attendues par le maire de la ville d'Isère où est produit le médicament",
+            "link": "https://www.franceinfo.fr/sante/medicament/paracetamol-fabrique-en-france-des-retombees-economiques-et-sociales-avec-de-l-emploi-attendues-par-le-maire-de-la-ville-d-isere-ou-est-produit-le-medicament_8347115.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-28T12:33:41.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/V_YcMio3VoYwvhryPUruLlzjMMw/0x110:2121x1304/432x243/filters:format(jpg)/2021/10/16/phpyMDNjC.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/sante/medicament/paracetamol-fabrique-en-france-des-retombees-economiques-et-sociales-avec-de-l-emploi-attendues-par-le-maire-de-la-ville-d-isere-ou-est-produit-le-medicament_8347115.html#xtor=RSS-3-%5Bfrance%5D",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "summaryImage": null,
+        "i18n": {},
+        "i18nMeta": {}
+      },
+      {
+        "id": "sae5979f5ad",
+        "topic": "environnement",
+        "scope": "france",
+        "valence": "negative",
+        "coverage": {
+          "count": 1,
+          "total": 11,
+          "majority": false,
+          "media": [
+            {
+              "name": "franceinfo",
+              "link": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd-son-statut-indemne_8347010.html#xtor=RSS-3-%5Bfrance%5D"
+            }
+          ],
+          "method": "rss-france",
+          "measuredAt": "2026-12-29T00:16:39.550Z"
+        },
+        "title": "Grippe aviaire : détection d'un nouveau foyer dans les Deux-Sèvres",
+        "context": "Le ministère de l'Agriculture venait d'annoncer la fin des foyers en élevage. Des analyses vétérinaires ont révélé une nouvelle contamination d'animaux. La France a perdu en conséquence son statut sanitaire indemne de maladie.",
+        "summary": "Un nouveau foyer de grippe aviaire a été confirmé par des analyses dans le département des Deux-Sèvres. Cette découverte survient juste après l'annonce ministérielle certifiant l'absence de foyers dans les élevages de volailles. Suite à ce cas, la France perd son statut d'État indemne de la maladie. Les autorités sanitaires réactivent des mesures de surveillance et de précaution dans les exploitations.",
+        "plain": "EN CLAIR : Un cas de grippe aviaire a été identifié dans un élevage des Deux-Sèvres. La France perd son statut sanitaire indemne peu après l'annonce de la fin de l'épidémie. Les contrôles sont renforcés pour éviter la propagation du virus.",
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "stakes": [
+          "Le risque de propagation du virus de la grippe aviaire à d'autres élevages.",
+          "Les conséquences économiques sur les exportations de volailles françaises à l'étranger.",
+          "Le coût financier des mesures de protection et d'abattage pour la filière."
+        ],
+        "sources": [
+          {
+            "name": "franceinfo",
+            "title": "Un nouveau foyer de grippe aviaire détecté dans les Deux-Sèvres, la France perd son \"statut indemne\"",
+            "link": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd-son-statut-indemne_8347010.html#xtor=RSS-3-%5Bfrance%5D",
+            "publishedAt": "2026-12-28T10:56:55.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://www.franceinfo.fr/pictures/64hAiRHFS1oG__3kHgKsoNllipc/0x460:5000x3272/432x243/filters:format(jpg)/2026/12/28/6b32403aceb6b093866061.jpg",
+          "credit": "franceinfo",
+          "link": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd-son-statut-indemne_8347010.html#xtor=RSS-3-%5Bfrance%5D",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "summaryImage": null,
+        "i18n": {},
+        "i18nMeta": {}
+      }
+    ],
+    "monde": [
+      {
+        "id": "sb29520623b",
+        "topic": "international",
+        "scope": "monde",
+        "valence": "negative",
+        "coverage": {
+          "count": 9,
+          "total": 11,
+          "majority": true,
+          "media": [
+            {
+              "name": "Le Monde (International)",
+              "link": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html"
+            },
+            {
+              "name": "Libération",
+              "link": "https://www.liberation.fr/international/amerique/en-direct-les-etats-unis-ont-mene-une-frappe-de-precision-contre-cuba-annonce-donald-trump-20261228_66G4PTGA3JHCJCWPYF5QLQ7ZRE/"
+            },
+            {
+              "name": "franceinfo",
+              "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/un-drapeau-americain-brule-lors-d-un-rassemblement-a-paris-en-soutien-a-cuba_8347685.html#xtor=RSS-3-%5Bfrance%5D"
+            },
+            {
+              "name": "La Croix",
+              "link": "https://www.la-croix.com/international/cuba-donald-trump-annonce-que-les-etats-unis-ont-frappe-le-port-de-la-havane-20261228"
+            },
+            {
+              "name": "L'Express",
+              "link": "https://www.lexpress.fr/monde/amerique/en-direct-les-etats-unis-annoncent-avoir-frappe-des-sites-militaires-a-cuba-URIZZHILUNHVXABYRWKALJKY6A/"
+            },
+            {
+              "name": "L'Humanité",
+              "link": "https://www.humanite.fr/monde/blocus-de-cuba/parlez-autour-de-vous-de-cuba-a-paris-la-gauche-mobilisee-contre-lagression-des-etats-unies"
+            },
+            {
+              "name": "Valeurs actuelles",
+              "link": "https://www.valeursactuelles.com/clubvaleurs/monde/frappes-americaines-a-la-havane-cuba-est-il-pret-pour-la-guerre"
+            },
+            {
+              "name": "Le JDD",
+              "link": "https://www.lejdd.fr/politique/le-socialo-communisme-mene-toujours-au-malheur-des-peuples-kasbarian-tacle-melenchon-sur-cuba-192435"
+            },
+            {
+              "name": "France 24",
+              "link": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261228-usa-cuba-le-retour-d-un-bras-de-fer-historique"
+            }
+          ],
+          "method": "rss-france",
+          "measuredAt": "2026-12-29T00:16:39.550Z"
+        },
+        "title": "Les États-Unis mènent des frappes aériennes contre le port de La Havane",
+        "context": "Les relations entre Washington et La Havane connaissent une vive dégradation. L'administration américaine accuse Cuba d'abriter des technologies de drones menaçantes. Le gouvernement cubain rejette ces accusations et dénonce des sanctions économiques prolongées.",
+        "summary": "Dans la nuit du 27 au 28 décembre, l'armée américaine a bombardé une installation militaire portuaire à La Havane. Le président américain Donald Trump affirme avoir visé un programme de drones, invoquant la défense nationale et la doctrine Monroe. De son côté, le président cubain Miguel Díaz-Canel qualifie l'attaque d'agression illégale et a annoncé la rupture des relations diplomatiques avec Washington. Les autorités cubaines rapportent au moins un blessé et des dégâts matériels importants dans le chantier naval. Plusieurs pays ainsi que des instances internationales ont appelé à une réunion d'urgence du Conseil de sécurité de l'ONU.",
+        "plain": "EN CLAIR : Les États-Unis ont bombardé un site militaire à Cuba en affirmant détruire des drones dangereux. La Havane nie toute menace directe, rompt ses liens diplomatiques et dénonce une violation de sa souveraineté.",
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "stakes": [
+          "Une escalade militaire régionale est-elle possible dans la zone Caraïbes ?",
+          "Quelles seront les conséquences sur le trafic aérien et l'approvisionnement cubain ?",
+          "Le Conseil de sécurité de l'ONU parviendra-t-il à apaiser les tensions ?"
+        ],
+        "sources": [
+          {
+            "name": "Le Monde (International)",
+            "title": "Cuba : Donald Trump peine à clarifier sa stratégie et laisse planer le doute sur la possibilité de nouvelles frappes",
+            "link": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html",
+            "publishedAt": "2026-12-28T19:40:08.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Libération",
+            "title": "Frappes américaines sur Cuba : le Conseil de sécurité de l’ONU se réunira en urgence mardi à 16 heures",
+            "link": "https://www.liberation.fr/international/amerique/en-direct-les-etats-unis-ont-mene-une-frappe-de-precision-contre-cuba-annonce-donald-trump-20261228_66G4PTGA3JHCJCWPYF5QLQ7ZRE/",
+            "publishedAt": "2026-12-28T20:30:59.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Why has the US struck Cuba and what do we know so far?",
+            "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-28T20:28:25.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Tagesschau",
+            "title": "Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++",
+            "link": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+            "publishedAt": "2026-12-28T22:12:21.000Z",
+            "lang": "de",
+            "country": "DE"
+          },
+          {
+            "name": "The New York Times",
+            "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+            "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+            "publishedAt": "2026-12-28T23:59:47.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
+            "link": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece",
+            "publishedAt": "2026-12-28T23:53:15.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "El País",
+            "title": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+            "link": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+            "publishedAt": "2026-12-28T23:34:40.000Z",
+            "lang": "es",
+            "country": "ES"
+          },
+          {
+            "name": "Le Monde (International)",
+            "title": "EN DIRECT, Cuba : « Cuba n’attaquera jamais les Etats-Unis, mais nous ne renoncerons jamais à notre droit souverain de nous défendre », affirme le président Miguel Diaz-Canel",
+            "link": "https://www.lemonde.fr/international/live/2026/12/28/en-direct-cuba-cuba-n-attaquera-jamais-les-etats-unis-mais-nous-ne-renoncerons-jamais-a-notre-droit-souverain-de-nous-defendre-affirme-le-president-miguel-diaz-canel_6826037_3210.html",
+            "publishedAt": "2026-12-28T19:39:50.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://img.lemde.fr/2026/12/28/23/0/5683/2841/644/322/60/0/07232fe_ftp-1-637wun3jiiqn-2312016380.jpg",
+          "credit": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/international/article/2026/12/28/cuba-donald-trump-peine-a-clarifier-sa-strategie-et-laisse-planer-le-doute-sur-la-possibilite-de-nouvelles-frappes_6826089_3210.html",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "summaryImage": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "i18n": {},
+        "i18nMeta": {}
+      },
+      {
+        "id": "s8c5c77e2b0",
+        "topic": "international",
+        "scope": "monde",
+        "valence": "negative",
+        "coverage": {
+          "count": 2,
+          "total": 11,
+          "majority": false,
+          "media": [
+            {
+              "name": "La Croix",
+              "link": "https://www.la-croix.com/international/ukraine-russie-jour-1769-point-conflit-ukrainien-poutine-aujourdhui-20261228"
+            },
+            {
+              "name": "RFI",
+              "link": "https://www.rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie"
+            }
+          ],
+          "method": "rss-france",
+          "measuredAt": "2026-12-29T00:16:39.550Z"
+        },
+        "title": "Moscou reconnaît le survol involontaire d'un missile en territoire finlandais",
+        "context": "Un missile de croisière russe a pénétré l'espace aérien de la Finlande. L'aviation militaire finlandaise a abattu l'engin au-dessus d'une zone forestière. L'incident a renforcé les inquiétudes sécuritaires parmi les pays européens voisins.",
+        "summary": "Le président russe Vladimir Poutine a contacté son homologue finlandais Alexander Stubb pour présenter ses excuses. Selon le dirigeant russe, l'incursion du missile résulterait d'une défaillance technique imprévue. Helsinki confirme la réception de ces explications tout en réaffirmant l'exigence d'une étanchéité stricte des frontières aériennes. Sur le front ukrainien, des frappes russes et des répliques ukrainiennes ont causé plusieurs victimes au cours de la même journée.",
+        "plain": "EN CLAIR : La Russie admet qu'un de ses missiles a violé l'espace aérien finlandais en raison d'une panne technique. La Finlande prend acte des excuses tout en restant vigilante face aux risques de sécurité.",
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "stakes": [
+          "L'incident technique peut-il accroître les risques de confrontation directe avec l'OTAN ?",
+          "Comment les pays nordiques adapteront-ils la surveillance de leurs frontières aériennes ?",
+          "Les garanties offertes par Moscou suffiront-elles à rassurer les gouvernements limitrophes ?"
+        ],
+        "sources": [
+          {
+            "name": "La Croix",
+            "title": "Guerre en Ukraine : Poutine s’excuse, morts à Kharkiv… Le bilan du lundi 28 décembre",
+            "link": "https://www.la-croix.com/international/ukraine-russie-jour-1769-point-conflit-ukrainien-poutine-aujourdhui-20261228",
+            "publishedAt": "2026-12-28T19:02:14.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Sky News",
+            "title": "Putin admits Russian missile crossed into Finland",
+            "link": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+            "publishedAt": "2026-12-28T18:39:00.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Putin tells Finland’s president a malfunction sent missile into Finnish territory",
+            "link": "https://www.washingtonpost.com/world/2026/12/28/putin-tells-finlands-president-malfunction-sent-missile-into-finnish-territory/",
+            "publishedAt": "2026-12-28T21:00:01.000Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "The Hindu",
+            "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
+            "link": "https://www.thehindu.com/news/international/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident/article71866471.ece",
+            "publishedAt": "2026-12-28T18:26:46.000Z",
+            "lang": "en",
+            "country": "IN"
+          },
+          {
+            "name": "The Japan Times",
+            "title": "Russia’s Putin admits Finland missile incursion, blames technical fault",
+            "link": "https://www.japantimes.co.jp/news/2026/12/29/world/politics/russia-putin-finland-missile/",
+            "publishedAt": "2026-12-29T00:12:00.000Z",
+            "lang": "en",
+            "country": "JP"
+          },
+          {
+            "name": "ANSA",
+            "title": "La tela di Putin. Vede Fico e parla con Stubb, 'nostro il missile abbattuto'",
+            "link": "https://www.ansa.it/sito/notizie/mondo/2026/12/28/bombardato-un-ponte-autostradale-nella-regione-ucraina-di-kharkiv_3b1b0bdf-fefa-49bc-a6c5-68df66f0e7be.html",
+            "publishedAt": "2026-12-28T20:51:09.000Z",
+            "lang": "it",
+            "country": "IT"
+          },
+          {
+            "name": "RFI",
+            "title": "Missile abattu en Finlande: Vladimir Poutine reconnaît la responsabilité de la Russie",
+            "link": "https://www.rfi.fr/fr/europe/20261228-missile-abattu-en-finlande-vladimir-poutine-reconna%C3%AEt-la-responsabilit%C3%A9-de-la-russie",
+            "publishedAt": "2026-12-28T19:51:23.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Euronews",
+            "title": "Incursion d'un missile de croisière en Finlande : Poutine reconnaît la \"responsabilité\" de la Russie",
+            "link": "https://fr.euronews.com/2026/12/28/incursion-dun-missile-de-croisiere-en-finlande-poutine-reconnait-la-responsabilite-de-la-r",
+            "publishedAt": "2026-12-28T19:20:40.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://i.la-croix.com/x/2026/12/28/2623315-des-personnes-marchent-parmi-des-debris-sur-le-sit.jpg",
+          "credit": "La Croix",
+          "link": "https://www.la-croix.com/international/ukraine-russie-jour-1769-point-conflit-ukrainien-poutine-aujourdhui-20261228",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "summaryImage": {
+          "url": "https://e3.365dm.com/26/12/1920x1080/skynews-drone-finland-havukkamaki_7440630.jpg?20261223153735",
+          "credit": "Sky News",
+          "link": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "i18n": {},
+        "i18nMeta": {}
+      },
+      {
+        "id": "s0d0b62de5b",
+        "topic": "politique",
+        "scope": "monde",
+        "valence": "positive",
+        "coverage": {
+          "count": 1,
+          "total": 11,
+          "majority": false,
+          "media": [
+            {
+              "name": "L'Express",
+              "link": "https://www.lexpress.fr/monde/europe/radomir-saicic-le-professeur-de-chimie-propulse-a-la-tete-de-la-serbie-URDD2ZLJW5FBRC77UU57RBYXLE/"
+            }
+          ],
+          "method": "rss-france",
+          "measuredAt": "2026-12-29T00:16:39.550Z"
+        },
+        "title": "Radomir Saičić remporte l'élection présidentielle en Serbie",
+        "context": "La Serbie a organisé un scrutin présidentiel à l'issue d'une période d'instabilité. Des mouvements étudiants ont vivement soutenu une nouvelle offre politique alternative. La compétition opposait des figures traditionnelles de la politique et des universitaires.",
+        "summary": "Le professeur de chimie Radomir Saičić, candidat porté par une coalition issue des mouvements étudiants, a remporté l'élection présidentielle serbe. Selon les données provisoires de l'organisme de suivi CRTA, il obtient 83,7 % des suffrages exprimés. Il devance nettement l'ancien premier ministre Ivica Dačić et l'homme d'affaires Bogoljub Karić. Le mouvement étudiant a salué un résultat historique pour le renouveau démocratique du pays.",
+        "plain": "EN CLAIR : Un universitaire soutenu par la jeunesse remporte largement la présidentielle en Serbie. Ce résultat concrétise la victoire d'un mouvement citoyen face aux personnalités politiques établies.",
+        "chart": {
+          "type": "stat",
+          "title": "Score de Radomir Saičić à l'élection présidentielle serbe",
+          "unit": "%",
+          "items": [
+            {
+              "label": "Radomir Saičić",
+              "value": 83.7
+            }
+          ],
+          "source": {
+            "name": "BBC News",
+            "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+          }
+        },
+        "detailChart": null,
+        "diagram": null,
+        "stakes": [
+          "Le nouveau président parviendra-t-il à former un gouvernement stable et réformateur ?",
+          "Quel impact cette élection aura-t-elle sur les relations entre la Serbie et l'Union européenne ?",
+          "Comment les partis traditionnels réagiront-ils face à la victoire du mouvement étudiant ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Express",
+            "title": "Radomir Saicic : le professeur de chimie propulsé à la tête de la Serbie",
+            "link": "https://www.lexpress.fr/monde/europe/radomir-saicic-le-professeur-de-chimie-propulse-a-la-tete-de-la-serbie-URDD2ZLJW5FBRC77UU57RBYXLE/",
+            "publishedAt": "2026-12-28T10:50:59.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "BBC News",
+            "title": "Serbia's student-led movement declares victory in presidential election",
+            "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+            "publishedAt": "2026-12-28T03:10:33.000Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Deutsche Welle",
+            "title": "Serbia's student movement declares victory in presidential election",
+            "link": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-world-4025-rdf",
+            "publishedAt": "2026-12-27T20:31:00.000Z",
+            "lang": "en",
+            "country": "DE"
+          }
+        ],
+        "image": {
+          "url": "https://www.lexpress.fr/resizer/v2/YZ4OX46XLZGE5NF4C2VJOGKBZE.JPG?auth=2ed1eb1b6df3bd4591e440f97e623fbd58938830943434e3898e3faf0ddf3a19&smart=true&width=6000&height=4000",
+          "credit": "L'Express",
+          "link": "https://www.lexpress.fr/monde/europe/radomir-saicic-le-professeur-de-chimie-propulse-a-la-tete-de-la-serbie-URDD2ZLJW5FBRC77UU57RBYXLE/",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "summaryImage": {
+          "url": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+          "credit": "BBC News",
+          "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "i18n": {},
+        "i18nMeta": {}
+      },
+      {
+        "id": "s76c29ba344",
+        "topic": "sport",
+        "scope": "monde",
+        "valence": "positive",
+        "coverage": {
+          "count": 1,
+          "total": 11,
+          "majority": false,
+          "media": [
+            {
+              "name": "Ouest-France",
+              "link": "https://www.ouest-france.fr/sport/echecs/echecs-magnus-carlsen-surpris-par-un-indien-de-20-ans-pranav-venkatesh-sacre-champion-du-monde-de-parties-rapides-cc79e932-0306-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+            }
+          ],
+          "method": "rss-france",
+          "measuredAt": "2026-12-29T00:16:39.550Z"
+        },
+        "title": "Pranav Venkatesh sacré champion du monde de parties rapides aux échecs",
+        "context": "Istanbul accueillait le championnat du monde d'échecs en parties rapides. Les grands maîtres internationaux s'y affrontaient sur un format de treize rondes. Le joueur norvégien Magnus Carlsen remettait son titre mondial en jeu.",
+        "summary": "Le joueur indien Pranav Venkatesh, âgé de 20 ans, a créé la surprise en devenant champion du monde de parties rapides. Il a totalisé 10 points sur 13 possibles lors de la compétition organisée à Istanbul. Il devance Magnus Carlsen, sextuple tenant du titre, qui a obtenu 9,5 points. Il s'agit du premier titre mondial senior à ce niveau pour le jeune grand maître indien.",
+        "plain": "EN CLAIR : Un jeune joueur indien de 20 ans bat le favori Magnus Carlsen et s'empare du titre mondial d'échecs rapides. Cette victoire marque l'émergence d'une nouvelle génération au plus haut niveau.",
+        "chart": {
+          "type": "bar",
+          "title": "Classement final du championnat du monde de parties rapides",
+          "unit": "points",
+          "items": [
+            {
+              "label": "Pranav Venkatesh",
+              "value": 10
+            },
+            {
+              "label": "Magnus Carlsen",
+              "value": 9.5
+            }
+          ],
+          "source": {
+            "name": "Ouest-France",
+            "link": "https://www.ouest-france.fr/sport/echecs/echecs-magnus-carlsen-surpris-par-un-indien-de-20-ans-pranav-venkatesh-sacre-champion-du-monde-de-parties-rapides-cc79e932-0306-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu"
+          }
+        },
+        "detailChart": null,
+        "diagram": null,
+        "stakes": [
+          "Cette victoire confirme-t-elle l'émergence durable de l'Inde parmi les nations majeures des échecs ?",
+          "Comment Magnus Carlsen réagira-t-il lors des prochaines échéances internationales de la saison ?",
+          "Quel sera l'impact de ce sacre sur le développement des échecs chez les jeunes ?"
+        ],
+        "sources": [
+          {
+            "name": "Ouest-France",
+            "title": "Échecs : Magnus Carlsen surpris par un Indien de 20 ans, Pranav Venkatesh sacré champion du monde de parties rapides",
+            "link": "https://www.ouest-france.fr/sport/echecs/echecs-magnus-carlsen-surpris-par-un-indien-de-20-ans-pranav-venkatesh-sacre-champion-du-monde-de-parties-rapides-cc79e932-0306-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "publishedAt": "2026-12-28T22:04:20.000Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyYTYxYmI4ODVjZDQ5OWI0YTAwYWE1MjE0YzViNjBiMzM?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=ae800b75d2bcba5e183c51d6cadd91619ba3a6a697f25b3177fc0bb63acb4bc4",
+          "credit": "Ouest-France",
+          "link": "https://www.ouest-france.fr/sport/echecs/echecs-magnus-carlsen-surpris-par-un-indien-de-20-ans-pranav-venkatesh-sacre-champion-du-monde-de-parties-rapides-cc79e932-0306-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "summaryImage": null,
+        "i18n": {},
+        "i18nMeta": {}
+      },
+      {
+        "id": "s7d76b95618",
+        "topic": "environnement",
+        "scope": "monde",
+        "valence": "negative",
+        "coverage": {
+          "count": 1,
+          "total": 11,
+          "majority": false,
+          "media": [
+            {
+              "name": "L'Humanité",
+              "link": "https://www.humanite.fr/environnement/assurances/136-milliards-de-dollars-et-dinnombrables-vies-le-cout-des-dix-pires-catastrophes-climatiques-de-2026"
+            }
+          ],
+          "method": "rss-france",
+          "measuredAt": "2026-12-29T00:16:39.550Z"
+        },
+        "title": "Christian Aid évalue le coût des catastrophes climatiques de 2026",
+        "context": "Les événements météorologiques extrêmes se sont multipliés à travers le monde en 2026. Les organismes spécialisés évaluent l'impact économique direct subit par les populations. Les compagnies d'assurance mesurent le montant financier des sinistres majeurs recensés.",
+        "summary": "L'organisation non gouvernementale Christian Aid a publié une étude portant sur les dix pires catastrophes climatiques de l'année 2026. Selon ce rapport basé sur des chiffres d'assureurs, les dégâts financiers globaux atteignent 136 milliards de dollars. Outre le coût matériel, l'étude souligne les lourdes pertes en vies humaines et le déplacement de nombreuses familles. L'ONG appelle à un renforcement des financements pour la transition et l'adaptation.",
+        "plain": "EN CLAIR : Un rapport chiffre à 136 milliards de dollars les dégâts des dix plus grandes catastrophes climatiques de 2026. Il alerte sur le coût humain et économique croissant des dérèglements.",
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "stakes": [
+          "Les pays développés augmenteront-ils leur aide financière aux régions vulnérables du globe ?",
+          "Comment les assureurs adapteront-ils leurs couvertures face aux risques climatiques répétés ?",
+          "Les gouvernements renforceront-ils leurs plans nationaux d'adaptation d'ici la prochaine COP ?"
+        ],
+        "sources": [
+          {
+            "name": "L'Humanité",
+            "title": "136 milliards de dollars et « d’innombrables vies » : le coût des dix pires catastrophes climatiques de 2026",
+            "link": "https://www.humanite.fr/environnement/assurances/136-milliards-de-dollars-et-dinnombrables-vies-le-cout-des-dix-pires-catastrophes-climatiques-de-2026",
+            "publishedAt": "2026-12-29T00:01:00.000Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "The Japan Times",
+            "title": "Climate change in 2026: A sobering reality in Japan and abroad",
+            "link": "https://www.japantimes.co.jp/environment/2026/12/29/climate-change/climate-change-reality-2026/",
+            "publishedAt": "2026-12-28T22:00:00.000Z",
+            "lang": "en",
+            "country": "JP"
+          }
+        ],
+        "image": {
+          "url": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_D8BZ8CQ.jpg?w=1200",
+          "credit": "L'Humanité",
+          "link": "https://www.humanite.fr/environnement/assurances/136-milliards-de-dollars-et-dinnombrables-vies-le-cout-des-dix-pires-catastrophes-climatiques-de-2026",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "summaryImage": {
+          "url": "https://www.japantimes.co.jp/japantimes/uploads/images/2026/12/28/thumbs/400x400/581405.jpg",
+          "credit": "The Japan Times",
+          "link": "https://www.japantimes.co.jp/environment/2026/12/29/climate-change/climate-change-reality-2026/",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "i18n": {},
+        "i18nMeta": {}
+      },
+      {
+        "id": "s67f5a51162",
+        "topic": "environnement",
+        "scope": "monde",
+        "valence": "positive",
+        "coverage": {
+          "count": 0,
+          "total": 11,
+          "majority": false,
+          "media": [],
+          "method": "rss-france",
+          "measuredAt": "2026-12-29T00:16:39.550Z"
+        },
+        "title": "La mairie d'Istanbul a planté 253 500 arbres en 2026",
+        "context": "La métropole d'Istanbul cherche à augmenter le couvert forestier autour de la ville. Les autorités locales restaurent des espaces naturels dégradés pour préserver la biodiversité. Des programmes de reboisement urbain ont été déployés tout au long de l'année.",
+        "summary": "Dans le cadre d'un bilan environnemental annuel, les autorités d'Istanbul annoncent la plantation de 253 500 jeunes arbres au cours de l'année 2026. L'opération a couvert une superficie totale de 130 hectares d'espaces verts et forestiers. Selon les données officielles, l'objectif principal vise à restaurer les écosystèmes et à protéger la faune locale. Ces efforts s'inscrivent dans un plan d'aménagement durable de la ville.",
+        "plain": "EN CLAIR : Istanbul a planté plus de 250 000 jeunes arbres sur 130 hectares en 2026. L'initiative vise à étendre les zones vertes et à lutter contre la dégradation des sols.",
+        "chart": {
+          "type": "stat",
+          "title": "Superficie des plantations forestières à Istanbul en 2026",
+          "unit": "hectares",
+          "items": [
+            {
+              "label": "Espaces reboisés",
+              "value": 130
+            }
+          ],
+          "source": {
+            "name": "Daily Sabah",
+            "link": "https://www.dailysabah.com/turkiye/istanbul/istanbul-plants-253500-saplings-to-expand-forest-cover-in-2026"
+          }
+        },
+        "detailChart": null,
+        "diagram": null,
+        "stakes": [
+          "Cette extension forestière permettra-t-elle de réduire l'impact des îlots de chaleur urbains ?",
+          "Les nouvelles plantations seront-elles protégées durablement face au développement des infrastructures ?",
+          "Ce programme servira-t-il de modèle à d'autres métropoles régionales dans le pays ?"
+        ],
+        "sources": [
+          {
+            "name": "Daily Sabah",
+            "title": "Istanbul plants 253,500 saplings to expand forest cover in 2026",
+            "link": "https://www.dailysabah.com/turkiye/istanbul/istanbul-plants-253500-saplings-to-expand-forest-cover-in-2026",
+            "publishedAt": "2026-12-28T11:53:00.000Z",
+            "lang": "en",
+            "country": "TR"
+          }
+        ],
+        "image": {
+          "url": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/28/476962.jpg",
+          "credit": "Daily Sabah",
+          "link": "https://www.dailysabah.com/turkiye/istanbul/istanbul-plants-253500-saplings-to-expand-forest-cover-in-2026",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "summaryImage": null,
+        "i18n": {},
+        "i18nMeta": {}
+      },
+      {
+        "id": "s5d2a8d9bc1",
+        "topic": "sante",
+        "scope": "monde",
+        "valence": "positive",
+        "coverage": {
+          "count": 0,
+          "total": 11,
+          "majority": false,
+          "media": [],
+          "method": "rss-france",
+          "measuredAt": "2026-12-29T00:16:39.550Z"
+        },
+        "title": "La Turquie déploie 600 nouveaux véhicules pour ses services de secours",
+        "context": "Le système de santé turc modernise ses équipements d'intervention médicale urgente. La couverture des zones isolées nécessite des moyens de transport médical adaptés. Le gouvernement investit dans le renouvellement du matériel de secours d'urgence.",
+        "summary": "Le gouvernement turc a mis en service 600 nouveaux véhicules de secours et ambulances terrestres. Cet équipement vise à renforcer le réseau national de prise en charge médicale d'urgence à travers les 81 provinces. Selon la présidence, cette mesure doit réduire les délais d'intervention et améliorer le suivi des patients dans le pays. Les équipes d'intervention médicale rapide bénéficieront également d'engins spécialisés supplémentaires.",
+        "plain": "EN CLAIR : La Turquie a ajouté 600 ambulances et véhicules d'urgence à sa flotte nationale. L'objectif est de garantir un accès rapide aux soins dans toutes les régions.",
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "stakes": [
+          "Ces nouveaux moyens réduiront-ils significativement le temps de prise en charge des urgences ?",
+          "Les zones rurales isolées bénéficieront-elles d'un accès équitable à ces équipements de secours ?",
+          "Le personnel médical sera-t-il suffisant pour armer durablement l'ensemble de ces véhicules ?"
+        ],
+        "sources": [
+          {
+            "name": "Daily Sabah",
+            "title": "Erdoğan hails 24-year revolution in Türkiye’s health services",
+            "link": "https://www.dailysabah.com/turkiye/erdogan-hails-24-year-revolution-in-turkiyes-health-services/news",
+            "publishedAt": "2026-12-28T08:18:17.000Z",
+            "lang": "en",
+            "country": "TR"
+          }
+        ],
+        "image": {
+          "url": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/28/476951.jpg",
+          "credit": "Daily Sabah",
+          "link": "https://www.dailysabah.com/turkiye/erdogan-hails-24-year-revolution-in-turkiyes-health-services/news",
+          "origin": "rss",
+          "kind": "source"
+        },
+        "summaryImage": null,
+        "i18n": {},
+        "i18nMeta": {}
+      }
+    ]
+  },
+  "localEditions": {
+    "52": {
+      "name": "Pays de la Loire",
+      "stories": [
+        {
+          "id": "sbaaf3856ef",
+          "topic": "societe",
+          "scope": "local",
+          "valence": "negative",
+          "coverage": null,
+          "title": "Accident mortel sur la D160 en Vendée à Chanverrie",
+          "context": "Une collision s'est produite dimanche 27 décembre sur la route départementale D160. Le conducteur d'un véhicule a perdu le contrôle près de la commune de Chanverrie. Le choc frontal violent a impliqué deux voitures et quatre personnes au total.",
+          "summary": "Dimanche 27 décembre vers 12 h 15, une grave collision routière est survenue sur la D160 à Chanverrie. Selon les secours, un homme de 70 ans a perdu le contrôle de son véhicule. Sa passagère âgée de 55 ans est décédée sur le coup. La conductrice de la seconde voiture a été grièvement blessée et transportée d'urgence au CHU de Nantes.",
+          "plain": "EN CLAIR : Une collision frontale s'est produite à Chanverrie en Vendée après une perte de contrôle. Une femme de 55 ans est décédée et une autre conductrice est gravement blessée.",
+          "chart": null,
+          "detailChart": null,
+          "diagram": null,
+          "stakes": [
+            "Quelles circonstances exactes ont provoqué cette perte de contrôle tragique ?",
+            "Comment améliorer la sécurité routière sur cet axe départemental D160 ?",
+            "Quel est l'état de santé de la conductrice hospitalisée à Nantes ?"
+          ],
+          "sources": [
+            {
+              "name": "France 3 Vendée",
+              "title": "Choc frontal entre deux voitures en Vendée : une femme de 55 ans décède, une adolescente grièvement blessée",
+              "link": "https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/la-roche-sur-yon/choc-frontal-entre-deux-voitures-en-vendee-une-femme-de-71-ans-decede-une-adolescente-grievement-blessee-3472145.html",
+              "publishedAt": "2026-12-28T08:38:30.000Z",
+              "lang": "fr",
+              "country": "FR"
+            },
+            {
+              "name": "ici Loire Océan",
+              "title": "Un homme perd le contrôle de son véhicule près de Chanverrie, sa femme décède dans l'accident",
+              "link": "https://www.ici.fr/pays-de-la-loire/vendee-85/chanverrie/un-homme-perd-le-controle-de-son-vehicule-pres-de-chanverrie-sa-femme-decede-dans-l-accident-1428517?at_medium=lien_RSS&at_locale=32",
+              "publishedAt": "2026-12-27T18:03:29.000Z",
+              "lang": "fr",
+              "country": "FR"
+            }
+          ],
+          "localArea": {
+            "level": "department",
+            "region": "52",
+            "department": "85",
+            "name": "Vendée"
+          },
+          "image": {
+            "url": "https://france3-regions.franceinfo.fr/image/XMWBa7NSxsvwXrCCP1Ht2HmLe1E/930x620/filters:format(webp)/regions/2026/12/27/6b314b4e5812c913960871.jpg",
+            "credit": "France 3 Vendée",
+            "link": "https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/la-roche-sur-yon/choc-frontal-entre-deux-voitures-en-vendee-une-femme-de-71-ans-decede-une-adolescente-grievement-blessee-3472145.html",
+            "origin": "rss",
+            "kind": "source"
+          },
+          "summaryImage": {
+            "url": "https://www.ici.fr/pikapi/images/c0ce376d-2d55-4fec-b3cc-4a12c774945f/920x517?webp=false",
+            "credit": "ici Loire Océan",
+            "link": "https://www.ici.fr/pays-de-la-loire/vendee-85/chanverrie/un-homme-perd-le-controle-de-son-vehicule-pres-de-chanverrie-sa-femme-decede-dans-l-accident-1428517?at_medium=lien_RSS&at_locale=32",
+            "origin": "rss",
+            "kind": "source"
+          },
+          "i18n": {},
+          "i18nMeta": {}
+        },
+        {
+          "id": "s6b8fcfd5fa",
+          "topic": "economie",
+          "scope": "local",
+          "valence": "neutral",
+          "coverage": null,
+          "title": "Vendée : essor démographique et forte hausse des loyers résidentiels",
+          "context": "La Vendée enregistre une forte attractivité démographique, notamment sur son littoral. De nouveaux habitants s'installent massivement dans les communes côtières et rétro-littorales. Cette hausse de la population exerce une pression croissante sur le marché du logement.",
+          "summary": "La population vendéenne augmente à un rythme plus soutenu que celle de la Loire-Atlantique. Des communes comme Saint-Vincent-sur-Jard et Longeville-sur-Mer connaissent un essor remarquable. En parallèle, les loyers connaissent une forte augmentation dans l'ensemble du département. Les tarifs sur la côte rejoignent ceux des métropoles, tandis que La Roche-sur-Yon enregistre une hausse marquée au niveau national.",
+          "plain": "EN CLAIR : La Vendée gagne rapidement de nouveaux habitants, particulièrement sur la côte. Cette forte demande fait grimper les prix des loyers dans tout le département.",
+          "chart": null,
+          "detailChart": null,
+          "diagram": null,
+          "stakes": [
+            "Comment la région adaptera-t-elle son offre de logements abordables ?",
+            "Quelles seront les conséquences économiques pour les ménages locaux ?",
+            "Comment maintenir l'accès au logement dans les zones très prisées ?"
+          ],
+          "sources": [
+            {
+              "name": "ici Loire Océan",
+              "title": "\"On est bien ici, avec la mer et la campagne\" : le boom de Saint-Vincent-sur-Jard et de Longeville-sur-Mer en Vendée",
+              "link": "https://www.ici.fr/pays-de-la-loire/vendee-85/on-est-bien-ici-avec-la-mer-et-la-campagne-le-boom-de-saint-vincent-sur-jard-et-de-longeville-sur-mer-en-vendee-5086225?at_medium=lien_RSS&at_locale=32",
+              "publishedAt": "2026-12-28T03:58:28.000Z",
+              "lang": "fr",
+              "country": "FR"
+            },
+            {
+              "name": "Le Journal du Pays Yonnais",
+              "title": "Les loyers flambent en Vendée : le littoral aussi cher que des grandes villes et La Roche en tête des hausses nationales",
+              "link": "https://actu.fr/societe/a-la-roche-sur-yon-les-loyers-flambent-plus-quailleurs_65226196.html",
+              "publishedAt": "2026-12-28T13:56:01.000Z",
+              "lang": "fr",
+              "country": "FR"
+            }
+          ],
+          "localArea": {
+            "level": "department",
+            "region": "52",
+            "department": "85",
+            "name": "Vendée"
+          },
+          "image": {
+            "url": "https://www.ici.fr/pikapi/images/a365bee0-0e21-42a6-9460-fd6b9276acb5/920x517?webp=false",
+            "credit": "ici Loire Océan",
+            "link": "https://www.ici.fr/pays-de-la-loire/vendee-85/on-est-bien-ici-avec-la-mer-et-la-campagne-le-boom-de-saint-vincent-sur-jard-et-de-longeville-sur-mer-en-vendee-5086225?at_medium=lien_RSS&at_locale=32",
+            "origin": "rss",
+            "kind": "source"
+          },
+          "summaryImage": {
+            "url": "https://static.actu.fr/uploads/2026/12/dbe2080ad63963a03080ad63982330v-1024x557.jpg",
+            "credit": "Le Journal du Pays Yonnais",
+            "link": "https://actu.fr/societe/a-la-roche-sur-yon-les-loyers-flambent-plus-quailleurs_65226196.html",
+            "origin": "rss",
+            "kind": "source"
+          },
+          "i18n": {},
+          "i18nMeta": {}
+        },
+        {
+          "id": "s47faab9891",
+          "topic": "environnement",
+          "scope": "local",
+          "valence": "negative",
+          "coverage": null,
+          "title": "Nouveau recours juridique contre le supercalculateur dans la Sarthe",
+          "context": "Un grand projet de supercalculateur est actuellement en construction à Bessé-sur-Braye. Des riverains et des associations écologistes dénoncent l'empreinte environnementale du site. Deux premières actions en justice ont déjà été intentées contre cette installation.",
+          "summary": "Le projet de supercalculateur prévu à la frontière de la Sarthe fait face à une opposition persistante. Le collectif Vivantes prépare un troisième recours en justice pour janvier prochain. L'association reproche aux futures installations leur forte consommation d'eau et d'électricité. Surnommé le radiateur géant par ses opposants, le chantier continue d'alimenter le débat local.",
+          "plain": "EN CLAIR : Le projet de supercalculateur à Bessé-sur-Braye fait face à une nouvelle contestation juridique. Un collectif d'opposants dénonce son importante consommation de ressources naturelles.",
+          "chart": null,
+          "detailChart": null,
+          "diagram": null,
+          "stakes": [
+            "Comment concilier innovation technologique et sobriété énergétique locale ?",
+            "Quel sera l'impact de ce troisième recours sur le calendrier du chantier ?",
+            "Quelles garanties environnementales les porteurs du projet apporteront-ils ?"
+          ],
+          "sources": [
+            {
+              "name": "ici Maine",
+              "title": "\"On l'appelle le radiateur géant\" : bientôt un 3e recours contre le projet de supercalculateur dans le sud de la Sarthe",
+              "link": "https://www.ici.fr/pays-de-la-loire/sarthe-72/besse-sur-braye/on-l-appelle-le-radiateur-geant-bientot-un-3e-recours-contre-le-projet-de-supercalculateur-dans-le-sud-de-la-sarthe-4584180?at_medium=lien_RSS&at_locale=91",
+              "publishedAt": "2026-12-28T19:20:27.000Z",
+              "lang": "fr",
+              "country": "FR"
+            }
+          ],
+          "localArea": {
+            "level": "department",
+            "region": "52",
+            "department": "72",
+            "name": "Sarthe"
+          },
+          "image": {
+            "url": "https://www.ici.fr/pikapi/images/67b96e0c-a742-434d-95b9-88042dd03447/920x517?webp=false",
+            "credit": "ici Maine",
+            "link": "https://www.ici.fr/pays-de-la-loire/sarthe-72/besse-sur-braye/on-l-appelle-le-radiateur-geant-bientot-un-3e-recours-contre-le-projet-de-supercalculateur-dans-le-sud-de-la-sarthe-4584180?at_medium=lien_RSS&at_locale=91",
+            "origin": "rss",
+            "kind": "source"
+          },
+          "summaryImage": null,
+          "i18n": {},
+          "i18nMeta": {}
+        },
+        {
+          "id": "sef297d971a",
+          "topic": "environnement",
+          "scope": "local",
+          "valence": "neutral",
+          "coverage": null,
+          "title": "L'observatoire Keraunos confirme le passage d'une tornade à Trans",
+          "context": "Des vents d'une rare violence se sont abattus sur la commune de Trans mi-novembre. De nombreux dégâts matériels avaient été constatés sur les bâtiments de la commune. Les experts en météorologie ont analysé les données de cet épisode violent.",
+          "summary": "L'observatoire spécialisé Keraunos a rendu son expertise concernant les intempéries du 15 novembre à Trans. Après étude des dégâts et des vents, l'organisme confirme qu'il s'agissait bien d'une tornade. Le phénomène avait balayé la commune vers 16 h 30. Cette confirmation scientifique officielle permet de caractériser précisément l'événement météorologique survenu en Mayenne.",
+          "plain": "EN CLAIR : Les spécialistes de Keraunos ont validé qu'une tornade a touché la commune de Trans en novembre. Cela permet de préciser l'origine des dégâts constatés.",
+          "chart": null,
+          "detailChart": null,
+          "diagram": null,
+          "stakes": [
+            "Comment les assurances indemniseront-elles les sinistrés après cette confirmation ?",
+            "Quels dispositifs d'alerte améliorer face aux phénomènes météo extrêmes ?",
+            "Comment la commune poursuit-elle la réparation des dégâts matériels ?"
+          ],
+          "sources": [
+            {
+              "name": "ici Mayenne",
+              "title": "Une tornade a bien balayé la commune de Trans dans le nord-Mayenne, confirme l'observatoire Keraunos",
+              "link": "https://www.ici.fr/pays-de-la-loire/mayenne-53/trans/une-tornade-a-bien-balaye-la-commune-de-trans-dans-le-nord-mayenne-confirme-l-observatoire-keraunos-8802836?at_medium=lien_RSS&at_locale=34",
+              "publishedAt": "2026-12-28T16:57:17.000Z",
+              "lang": "fr",
+              "country": "FR"
+            }
+          ],
+          "localArea": {
+            "level": "department",
+            "region": "52",
+            "department": "53",
+            "name": "Mayenne"
+          },
+          "image": {
+            "url": "https://www.ici.fr/pikapi/images/8588c373-5c40-4060-ad90-e4938d8abcd7/920x517?webp=false",
+            "credit": "ici Mayenne",
+            "link": "https://www.ici.fr/pays-de-la-loire/mayenne-53/trans/une-tornade-a-bien-balaye-la-commune-de-trans-dans-le-nord-mayenne-confirme-l-observatoire-keraunos-8802836?at_medium=lien_RSS&at_locale=34",
+            "origin": "rss",
+            "kind": "source"
+          },
+          "summaryImage": null,
+          "i18n": {},
+          "i18nMeta": {}
+        },
+        {
+          "id": "s3636041a55",
+          "topic": "economie",
+          "scope": "local",
+          "valence": "neutral",
+          "coverage": null,
+          "title": "Cugand-la-Bernardière adopte la prudence budgétaire pour son année 2027",
+          "context": "L'État demande un effort financier accru aux collectivités locales pour l'exercice 2027. Les communes doivent arbitrer leurs dépenses d'investissement face à ces contraintes. La municipalité vendéenne a préparé des orientations budgétaires très prudentes.",
+          "summary": "Les élus de Cugand-la-Bernardière font preuve de retenue pour le budget 2027. La commune inscrit plus de 1,4 million d'euros au chapitre des nouveaux investissements. Aucun projet de grande envergure n'est au programme de cette année. La municipalité explique ce choix par les demandes de rigueur formulées par l'État.",
+          "plain": "EN CLAIR : La commune vendéenne de Cugand-la-Bernardière limite ses dépenses d'investissement en 2027. Elle prévoit 1,4 million d'euros sans grand chantier lourd.",
+          "chart": null,
+          "detailChart": null,
+          "diagram": null,
+          "stakes": [
+            "Comment cette rigueur influencera-t-elle l'entretien des infrastructures communales ?",
+            "Quelles économies d'échelle la commune devra-t-elle réaliser en 2027 ?",
+            "Comment préserver la qualité des services publics locaux sans hausse d'impôts ?"
+          ],
+          "sources": [
+            {
+              "name": "L’Hebdo de Sèvre et Maine",
+              "title": "« L’État nous redemande de faire un effort », cette commune de Vendée mise sur la prudence budgétaire pour 2027",
+              "link": "https://actu.fr/pays-de-la-loire/cugand-la-bernardiere_85076/letat-nous-redemande-de-faire-un-effort-cette-commune-de-vendee-mise-sur-la-prudence-budgetaire-pour-2027_65227097.html",
+              "publishedAt": "2026-12-28T16:03:25.000Z",
+              "lang": "fr",
+              "country": "FR"
+            }
+          ],
+          "localArea": {
+            "level": "department",
+            "region": "52",
+            "department": "85",
+            "name": "Vendée"
+          },
+          "image": {
+            "url": "https://static.actu.fr/uploads/2026/12/39170d93f42b62d170d93f42bf0270v-1024x557.jpg",
+            "credit": "L’Hebdo de Sèvre et Maine",
+            "link": "https://actu.fr/pays-de-la-loire/cugand-la-bernardiere_85076/letat-nous-redemande-de-faire-un-effort-cette-commune-de-vendee-mise-sur-la-prudence-budgetaire-pour-2027_65227097.html",
+            "origin": "rss",
+            "kind": "source"
+          },
+          "summaryImage": null,
+          "i18n": {},
+          "i18nMeta": {}
+        },
+        {
+          "id": "sfa8863c8b0",
+          "topic": "culture",
+          "scope": "local",
+          "valence": "positive",
+          "coverage": null,
+          "title": "Mobilisation citoyenne pour préserver la chapelle des Templiers à Clisson",
+          "context": "La ville de Clisson abrite une chapelle historique datant du douzième siècle. Cet édifice patrimonial du quartier reste fermé au public depuis de nombreuses années. Des habitants du secteur ont décidé de se regrouper pour sa sauvegarde.",
+          "summary": "Des riverains de Clisson se mobilisent pour la sauvegarde du patrimoine local. Ils ont fondé l'association « La Chapelle des Templiers au cœur de notre quartier ». Ce collectif citoyen souhaite restaurer et rouvrir au public ce monument datant du XIIe siècle. L'initiative vise à faire revivre ce site historique emblématique au sein du quartier.",
+          "plain": "EN CLAIR : À Clisson, des habitants créent une association pour restaurer une chapelle du XIIe siècle. Ils espèrent pouvoir la rouvrir prochainement aux visiteurs.",
+          "chart": null,
+          "detailChart": null,
+          "diagram": null,
+          "stakes": [
+            "Quels financements trouver pour engager les travaux de restauration nécessaires ?",
+            "Comment valoriser ce monument au sein du parcours touristique clissonnais ?",
+            "Quelle collaboration établir entre l'association et la municipalité ?"
+          ],
+          "sources": [
+            {
+              "name": "L’Hebdo de Sèvre et Maine",
+              "title": "Ce quartier de cette cité médiévale de Loire-Atlantique engagé pour protéger une chapelle du XIIe siècle",
+              "link": "https://actu.fr/pays-de-la-loire/clisson_44043/ce-quartier-de-cette-cite-medievale-de-loire-atlantique-engage-pour-proteger-une-chapelle-du-xiie-siecle_65225381.html",
+              "publishedAt": "2026-12-28T18:36:01.000Z",
+              "lang": "fr",
+              "country": "FR"
+            }
+          ],
+          "localArea": {
+            "level": "department",
+            "region": "52",
+            "department": "44",
+            "name": "Loire-Atlantique"
+          },
+          "image": {
+            "url": "https://static.actu.fr/uploads/2026/12/160c2fc647fa6f90c2fc647faed0c2v-1024x557.jpg",
+            "credit": "L’Hebdo de Sèvre et Maine",
+            "link": "https://actu.fr/pays-de-la-loire/clisson_44043/ce-quartier-de-cette-cite-medievale-de-loire-atlantique-engage-pour-proteger-une-chapelle-du-xiie-siecle_65225381.html",
+            "origin": "rss",
+            "kind": "source"
+          },
+          "summaryImage": null,
+          "i18n": {},
+          "i18nMeta": {}
+        },
+        {
+          "id": "local-52-aleop-202612",
+          "scope": "local",
+          "localArea": {
+            "level": "region",
+            "region": "52",
+            "name": "Pays de la Loire"
+          },
+          "topic": "economie",
+          "valence": "positive",
+          "title": "Un billet Aléop pour poursuivre son trajet en ville",
+          "context": "Les Pays de la Loire réorganisent les tarifs de leurs cars. Décembre sert de période de découverte. La nouvelle offre commence en janvier.",
+          "plain": "Un seul titre Aléop pourra inclure une correspondance urbaine.",
+          "summary": "À partir du 4 janvier 2027, les nouveaux titres de transport seront disponibles. Le réseau annonce des correspondances intégrées dans neuf agglomérations et un forfait car pour cinq personnes maximum à 15 € la journée. Les cars sont gratuits en décembre 2026 selon la Région. Exemple au Mans : un jeune abonné pourra payer 30 € par mois pour le car et le tram, contre 37 € auparavant.",
+          "stakes": [
+            "Simplifier les trajets avec plusieurs moyens de transport.",
+            "Rendre les déplacements collectifs plus accessibles.",
+            "Évaluer les économies réelles pour les voyageurs."
+          ],
+          "sources": [
+            {
+              "name": "Région Pays de la Loire",
+              "title": "Aléop : des trajets plus simples, des tarifs plus souples",
+              "link": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples",
+              "publishedAt": "2026-10-12",
+              "lang": "fr",
+              "country": "FR"
+            }
+          ],
+          "validUntil": "2027-01-05",
+          "editorialOrigin": "verified-local-pilot",
+          "chart": {
+            "type": "stat",
+            "title": "Correspondances urbaines intégrées",
+            "unit": "agglomérations",
+            "items": [
+              {
+                "label": "Neuf réseaux urbains",
+                "value": 9
+              }
+            ],
+            "source": {
+              "name": "Région Pays de la Loire",
+              "link": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples"
+            }
+          },
+          "i18n": {
+            "en": {
+              "title": "One Aléop ticket for onward urban travel",
+              "context": "Pays de la Loire is restructuring coach fares. December is a trial period. The new offer begins in January.",
+              "plain": "A single Aléop ticket can include an urban connection.",
+              "summary": "New tickets will be available from 4 January 2027. The network announces integrated connections in nine urban areas and a €15 daily coach pass for up to five people. The Region says coaches are free in December 2026. Example in Le Mans: a young subscriber will be able to pay €30 per month for coach and tram, compared with €37 before.",
+              "stakes": [
+                "Simplify journeys involving several modes of transport.",
+                "Make public transport more accessible.",
+                "Assess the actual savings for travellers."
+              ],
+              "chart": {
+                "title": "Integrated urban connections",
+                "unit": "urban areas",
+                "labels": [
+                  "Nine urban networks"
+                ]
+              },
+              "detailChart": {
+                "title": "Le Mans: young traveller’s monthly coach and tram pass",
+                "unit": "€",
+                "labels": [
+                  "Before",
+                  "New offer"
+                ]
+              },
+              "diagram": null
+            },
+            "es": {
+              "title": "Un billete Aléop para continuar el viaje en la ciudad",
+              "context": "Pays de la Loire reorganiza las tarifas de sus autocares. Diciembre es un período de prueba. La nueva oferta empieza en enero.",
+              "plain": "Un solo billete Aléop podrá incluir una conexión urbana.",
+              "summary": "Los nuevos billetes estarán disponibles a partir del 4 de enero de 2027. La red anuncia conexiones integradas en nueve aglomeraciones y un pase diario de autocar para un máximo de cinco personas por 15 €. Según la Región, los autocares son gratuitos en diciembre de 2026. Ejemplo en Le Mans: un joven abonado podrá pagar 30 € al mes por autocar y tranvía, frente a los 37 € anteriores.",
+              "stakes": [
+                "Simplificar los viajes con varios medios de transporte.",
+                "Hacer más accesible el transporte colectivo.",
+                "Evaluar el ahorro real de los viajeros."
+              ],
+              "chart": {
+                "title": "Conexiones urbanas integradas",
+                "unit": "aglomeraciones",
+                "labels": [
+                  "Nueve redes urbanas"
+                ]
+              },
+              "detailChart": {
+                "title": "Le Mans: abono mensual joven, autocar y tranvía",
+                "unit": "€",
+                "labels": [
+                  "Antes",
+                  "Nueva oferta"
+                ]
+              },
+              "diagram": null
+            },
+            "de": {
+              "title": "Ein Aléop-Ticket für die Weiterfahrt in der Stadt",
+              "context": "Pays de la Loire ordnet die Bustarife neu. Der Dezember dient als Testphase. Das neue Angebot beginnt im Januar.",
+              "plain": "Ein Aléop-Ticket kann einen Anschluss im Stadtverkehr umfassen.",
+              "summary": "Ab 4. Januar 2027 sind die neuen Fahrkarten erhältlich. Das Netz kündigt integrierte Anschlüsse in neun Ballungsräumen und eine Tageskarte für bis zu fünf Personen für 15 Euro an. Laut Region fahren die Überlandbusse im Dezember 2026 kostenlos. Beispiel Le Mans: Ein junger Abonnent kann 30 € pro Monat für Bus und Straßenbahn zahlen, gegenüber zuvor 37 €.",
+              "stakes": [
+                "Fahrten mit mehreren Verkehrsmitteln vereinfachen.",
+                "Öffentliche Verkehrsmittel leichter zugänglich machen.",
+                "Die tatsächlichen Einsparungen der Fahrgäste bewerten."
+              ],
+              "chart": {
+                "title": "Integrierte Stadtanschlüsse",
+                "unit": "Ballungsräume",
+                "labels": [
+                  "Neun Stadtnetze"
+                ]
+              },
+              "detailChart": {
+                "title": "Le Mans: Monatsabo für junge Fahrgäste, Bus und Tram",
+                "unit": "€",
+                "labels": [
+                  "Zuvor",
+                  "Neues Angebot"
+                ]
+              },
+              "diagram": null
+            },
+            "it": {
+              "title": "Un biglietto Aléop per proseguire il viaggio in città",
+              "context": "Pays de la Loire riorganizza le tariffe degli autobus extraurbani. Dicembre è un periodo di prova. La nuova offerta parte a gennaio.",
+              "plain": "Un solo biglietto Aléop potrà includere una coincidenza urbana.",
+              "summary": "Dal 4 gennaio 2027 saranno disponibili i nuovi biglietti. La rete annuncia coincidenze integrate in nove aree urbane e un pass giornaliero per un massimo di cinque persone a 15 €. Secondo la Regione, gli autobus sono gratuiti a dicembre 2026. Esempio a Le Mans: un giovane abbonato potrà pagare 30 € al mese per autobus e tram, contro i 37 € precedenti.",
+              "stakes": [
+                "Semplificare i viaggi con più mezzi di trasporto.",
+                "Rendere più accessibile il trasporto pubblico.",
+                "Valutare il risparmio reale per i viaggiatori."
+              ],
+              "chart": {
+                "title": "Coincidenze urbane integrate",
+                "unit": "aree urbane",
+                "labels": [
+                  "Nove reti urbane"
+                ]
+              },
+              "detailChart": {
+                "title": "Le Mans: abbonamento mensile giovani, autobus e tram",
+                "unit": "€",
+                "labels": [
+                  "Prima",
+                  "Nuova offerta"
+                ]
+              },
+              "diagram": null
+            },
+            "ar": {
+              "title": "تذكرة Aléop واحدة لمواصلة الرحلة داخل المدينة",
+              "context": "تعيد منطقة Pays de la Loire تنظيم أسعار حافلاتها. ديسمبر فترة تجريبية. يبدأ العرض الجديد في يناير.",
+              "plain": "يمكن أن تشمل تذكرة Aléop واحدة رحلة متصلة داخل المدينة.",
+              "summary": "تتوفر التذاكر الجديدة ابتداءً من 4 يناير 2027. وتعلن الشبكة دمج الرحلات المتصلة في تسع تجمعات حضرية واشتراك حافلات يومي يصل إلى خمسة أشخاص مقابل 15 يورو. وتقول المنطقة إن الحافلات مجانية في ديسمبر 2026. مثال في Le Mans: سيتمكن مشترك شاب من دفع 30 يورو شهرياً للحافلة والترام بدلاً من 37 يورو سابقاً.",
+              "stakes": [
+                "تبسيط الرحلات التي تتطلب وسائل نقل متعددة.",
+                "تسهيل استخدام النقل العام.",
+                "تقييم التوفير الفعلي للمسافرين."
+              ],
+              "chart": {
+                "title": "رحلات حضرية متصلة",
+                "unit": "تجمعات حضرية",
+                "labels": [
+                  "تسع شبكات حضرية"
+                ]
+              },
+              "detailChart": {
+                "title": "Le Mans: اشتراك الشباب الشهري للحافلة والترام",
+                "unit": "€",
+                "labels": [
+                  "سابقاً",
+                  "العرض الجديد"
+                ]
+              },
+              "diagram": null
+            },
+            "zh": {
+              "title": "一张Aléop车票即可衔接城市交通",
+              "context": "卢瓦尔河地区正在调整长途公交票价。12月是体验期。新方案从1月开始。",
+              "plain": "一张Aléop车票可包含城市交通换乘。",
+              "summary": "新车票将于2027年1月4日起发售。交通网络宣布在九个城市群提供衔接换乘，并推出最多五人使用的15欧元长途公交日票。据大区政府，2026年12月长途公交免费。 以勒芒为例，年轻订户每月可支付30欧元乘坐长途公交和有轨电车，此前为37欧元。",
+              "stakes": [
+                "简化涉及多种交通工具的行程。",
+                "提高公共交通的可及性。",
+                "评估乘客的实际节省金额。"
+              ],
+              "chart": {
+                "title": "衔接城市交通",
+                "unit": "个城市群",
+                "labels": [
+                  "九个城市交通网络"
+                ]
+              },
+              "detailChart": {
+                "title": "勒芒：青年长途公交和有轨电车月票",
+                "unit": "€",
+                "labels": [
+                  "此前",
+                  "新方案"
+                ]
+              },
+              "diagram": null
+            }
+          },
+          "i18nMeta": {
+            "en": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
+            "es": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
+            "de": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
+            "it": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
+            "ar": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
+            "zh": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253"
+          },
+          "detailChart": {
+            "type": "bar",
+            "title": "Au Mans : abonnement mensuel jeune, car et tram",
+            "unit": "€",
+            "items": [
+              {
+                "label": "Avant",
+                "value": 37
+              },
+              {
+                "label": "Nouvelle offre",
+                "value": 30
+              }
+            ],
+            "source": {
+              "name": "Région Pays de la Loire",
+              "link": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples"
+            }
+          }
+        },
+        {
+          "id": "local-85-peche-202612",
+          "scope": "local",
+          "localArea": {
+            "level": "department",
+            "region": "52",
+            "department": "85",
+            "name": "Vendée"
+          },
+          "topic": "economie",
+          "valence": "neutral",
+          "title": "Pêche vendéenne : les quotas 2027 évoluent",
+          "context": "Les possibilités de pêche sont encadrées chaque année. Un accord européen a été conclu mi-décembre. Les ports vendéens sont concernés.",
+          "plain": "Certaines possibilités de pêche progressent, d’autres diminuent.",
+          "summary": "Selon le Département, les possibilités de capture évoluent en 2027 : maquereau +19 %, chinchard +8 %, sole −9 %, merlu −15 % et langoustine −33 %. Le régime de gestion de la sardine reste inchangé. Les répercussions varient selon les ports et les espèces.",
+          "stakes": [
+            "Adapter les sorties en mer aux quotas.",
+            "Préserver les revenus de la filière pêche.",
+            "Concilier activité économique et gestion des ressources."
+          ],
+          "sources": [
+            {
+              "name": "Département de la Vendée",
+              "title": "Quotas de pêche 2027 : ce qui change pour les pêcheurs vendéens",
+              "link": "https://www.vendee.fr/actualite/quotas-de-peche-2027-ce-qui-change-pour-les-pecheurs-vendeens",
+              "publishedAt": "2026-12-16",
+              "lang": "fr",
+              "country": "FR"
+            }
+          ],
+          "validUntil": "2027-01-03",
+          "editorialOrigin": "verified-local-pilot",
+          "chart": {
+            "type": "bar",
+            "title": "Évolution des possibilités de pêche en 2027",
+            "unit": "%",
+            "items": [
+              {
+                "label": "Maquereau",
+                "value": 19
+              },
+              {
+                "label": "Chinchard",
+                "value": 8
+              },
+              {
+                "label": "Sole",
+                "value": -9
+              },
+              {
+                "label": "Merlu",
+                "value": -15
+              },
+              {
+                "label": "Langoustine",
+                "value": -33
+              }
+            ],
+            "source": {
+              "name": "Département de la Vendée",
+              "link": "https://www.vendee.fr/actualite/quotas-de-peche-2027-ce-qui-change-pour-les-pecheurs-vendeens"
+            }
+          },
+          "image": {
+            "url": "https://www.vendee.fr/fileadmin/_processed_/d/b/csm_visuel_pecheurs_2_a9cf0b7f68.jpg",
+            "link": "https://www.vendee.fr/actualite/quotas-de-peche-2027-ce-qui-change-pour-les-pecheurs-vendeens",
+            "kind": "source",
+            "credit": "Département de la Vendée"
+          },
+          "i18n": {
+            "en": {
+              "title": "Vendée fishing: quotas change for 2027",
+              "context": "Fishing opportunities are regulated each year. A European agreement was reached in mid-December. Vendée ports are affected.",
+              "plain": "Some fishing opportunities increase while others decrease.",
+              "summary": "According to the Department, fishing opportunities change in 2027: mackerel +19%, horse mackerel +8%, sole −9%, hake −15% and Norway lobster −33%. Sardine management remains unchanged. Effects vary by port and species.",
+              "stakes": [
+                "Adapt fishing trips to quotas.",
+                "Protect fishing industry incomes.",
+                "Balance economic activity and resource management."
+              ],
+              "chart": {
+                "title": "Fishing opportunities in 2027",
+                "unit": "%",
+                "labels": [
+                  "Mackerel",
+                  "Horse mackerel",
+                  "Sole",
+                  "Hake",
+                  "Norway lobster"
+                ]
+              },
+              "detailChart": null,
+              "diagram": null
+            },
+            "es": {
+              "title": "Pesca en Vendée: cambian las cuotas de 2027",
+              "context": "Las posibilidades de pesca se regulan cada año. Se alcanzó un acuerdo europeo a mediados de diciembre. Los puertos de Vendée están afectados.",
+              "plain": "Algunas posibilidades de pesca aumentan y otras disminuyen.",
+              "summary": "Según el Departamento, las posibilidades de captura cambian en 2027: caballa +19 %, jurel +8 %, lenguado −9 %, merluza −15 % y cigala −33 %. El régimen de gestión de la sardina no cambia. Los efectos varían según el puerto y la especie.",
+              "stakes": [
+                "Adaptar las salidas al mar a las cuotas.",
+                "Proteger los ingresos del sector pesquero.",
+                "Conciliar la actividad económica y la gestión de los recursos."
+              ],
+              "chart": {
+                "title": "Posibilidades de pesca en 2027",
+                "unit": "%",
+                "labels": [
+                  "Caballa",
+                  "Jurel",
+                  "Lenguado",
+                  "Merluza",
+                  "Cigala"
+                ]
+              },
+              "detailChart": null,
+              "diagram": null
+            },
+            "de": {
+              "title": "Fischerei in der Vendée: neue Quoten für 2027",
+              "context": "Fangmöglichkeiten werden jedes Jahr geregelt. Mitte Dezember wurde eine europäische Einigung erzielt. Die Häfen der Vendée sind betroffen.",
+              "plain": "Manche Fangmöglichkeiten steigen, andere sinken.",
+              "summary": "Laut Département ändern sich die Fangmöglichkeiten 2027: Makrele +19 %, Stöcker +8 %, Seezunge −9 %, Seehecht −15 % und Kaisergranat −33 %. Die Regelung für Sardinen bleibt unverändert. Die Auswirkungen hängen von Hafen und Art ab.",
+              "stakes": [
+                "Fangfahrten an die Quoten anpassen.",
+                "Einkommen in der Fischereiwirtschaft sichern.",
+                "Wirtschaft und Ressourcenmanagement vereinbaren."
+              ],
+              "chart": {
+                "title": "Fangmöglichkeiten 2027",
+                "unit": "%",
+                "labels": [
+                  "Makrele",
+                  "Stöcker",
+                  "Seezunge",
+                  "Seehecht",
+                  "Kaisergranat"
+                ]
+              },
+              "detailChart": null,
+              "diagram": null
+            },
+            "it": {
+              "title": "Pesca in Vandea: cambiano le quote del 2027",
+              "context": "Le possibilità di pesca sono regolate ogni anno. Un accordo europeo è stato raggiunto a metà dicembre. I porti della Vandea sono interessati.",
+              "plain": "Alcune possibilità di pesca aumentano, altre diminuiscono.",
+              "summary": "Secondo il Dipartimento, nel 2027 le possibilità di cattura cambiano: sgombro +19 %, sugarello +8 %, sogliola −9 %, nasello −15 % e scampo −33 %. La gestione delle sardine resta invariata. Gli effetti variano in base al porto e alla specie.",
+              "stakes": [
+                "Adeguare le uscite in mare alle quote.",
+                "Tutelare i redditi del settore della pesca.",
+                "Conciliare attività economica e gestione delle risorse."
+              ],
+              "chart": {
+                "title": "Possibilità di pesca nel 2027",
+                "unit": "%",
+                "labels": [
+                  "Sgombro",
+                  "Sugarello",
+                  "Sogliola",
+                  "Nasello",
+                  "Scampo"
+                ]
+              },
+              "detailChart": null,
+              "diagram": null
+            },
+            "ar": {
+              "title": "صيد الأسماك في Vendée: تغيّر حصص عام 2027",
+              "context": "تُنظّم إمكانات الصيد سنوياً. تم التوصل إلى اتفاق أوروبي في منتصف ديسمبر. وتتأثر به موانئ Vendée.",
+              "plain": "تزداد إمكانات صيد بعض الأنواع وتنخفض أخرى.",
+              "summary": "وفقاً للمقاطعة، تتغير إمكانات الصيد في 2027: الإسقمري +19٪، الإسقمري الحصاني +8٪، سمك موسى −9٪، النازلي −15٪، وجراد البحر النرويجي −33٪. وتظل إدارة صيد السردين دون تغيير. تختلف الآثار حسب الميناء والنوع.",
+              "stakes": [
+                "تكييف رحلات الصيد مع الحصص.",
+                "حماية دخل قطاع الصيد.",
+                "التوفيق بين النشاط الاقتصادي وإدارة الموارد."
+              ],
+              "chart": {
+                "title": "إمكانات الصيد في 2027",
+                "unit": "٪",
+                "labels": [
+                  "الإسقمري",
+                  "الإسقمري الحصاني",
+                  "سمك موسى",
+                  "النازلي",
+                  "جراد البحر النرويجي"
+                ]
+              },
+              "detailChart": null,
+              "diagram": null
+            },
+            "zh": {
+              "title": "旺代省渔业：2027年捕捞配额变化",
+              "context": "捕捞机会每年受到监管。欧洲于12月中旬达成协议。旺代省的港口受到影响。",
+              "plain": "部分鱼种可捕捞量增加，其他鱼种减少。",
+              "summary": "据旺代省政府，2027年捕捞机会变化如下：鲭鱼+19%，竹荚鱼+8%，鳎鱼−9%，无须鳕−15%，挪威海螯虾−33%。沙丁鱼的管理制度保持不变。影响因港口和鱼种而异。",
+              "stakes": [
+                "根据配额调整出海捕捞。",
+                "保障渔业收入。",
+                "兼顾经济活动与资源管理。"
+              ],
+              "chart": {
+                "title": "2027年捕捞机会变化",
+                "unit": "%",
+                "labels": [
+                  "鲭鱼",
+                  "竹荚鱼",
+                  "鳎鱼",
+                  "无须鳕",
+                  "挪威海螯虾"
+                ]
+              },
+              "detailChart": null,
+              "diagram": null
+            }
+          },
+          "i18nMeta": {
+            "en": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
+            "es": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
+            "de": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
+            "it": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
+            "ar": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
+            "zh": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2"
+          }
+        },
+        {
+          "id": "local-85146-navettes",
+          "scope": "local",
+          "localArea": {
+            "level": "commune",
+            "region": "52",
+            "department": "85",
+            "communeCode": "85146",
+            "name": "Montaigu-Vendée"
+          },
+          "topic": "societe",
+          "valence": "positive",
+          "title": "Cinq navettes gratuites relient les communes à Montaigu",
+          "context": "Certains habitants n’ont pas de voiture. Terres de Montaigu teste une nouvelle solution de mobilité. Le service a commencé le 19 décembre.",
+          "plain": "Cinq lignes gratuites desservent Montaigu-Vendée les mercredis et samedis après-midi.",
+          "summary": "Les navettes rejoignent le cinéma, la piscine et le quartier de l’hôpital. L’essai se poursuit jusqu’à l’été 2027. Les trajets ordinaires ne nécessitent ni billet ni réservation ; des modalités spécifiques existent pour les personnes à mobilité réduite.",
+          "stakes": [
+            "Faciliter l’accès aux services et aux loisirs.",
+            "Offrir une alternative à la voiture individuelle.",
+            "Mesurer l’utilisation pour adapter le service."
+          ],
+          "sources": [
+            {
+              "name": "Terres de Montaigu",
+              "title": "Cinq lignes de navettes gratuites à l’essai depuis le 19 décembre",
+              "link": "https://www.terresdemontaigu.fr/actualite/cinq-lignes-de-navettes-gratuites-a-lessai-des-le-19-decembre/",
+              "publishedAt": "2026-11-24",
+              "lang": "fr",
+              "country": "FR"
+            }
+          ],
+          "validUntil": "2027-01-06",
+          "editorialOrigin": "verified-local-pilot",
+          "chart": {
+            "type": "stat",
+            "title": "Réseau expérimental",
+            "unit": "lignes",
+            "items": [
+              {
+                "label": "Navettes gratuites",
+                "value": 5
+              }
+            ],
+            "source": {
+              "name": "Terres de Montaigu",
+              "link": "https://www.terresdemontaigu.fr/actualite/cinq-lignes-de-navettes-gratuites-a-lessai-des-le-19-decembre/"
+            }
+          },
+          "diagram": {
+            "title": "Le parcours des navettes",
+            "steps": [
+              "Départ des communes vers 14 h",
+              "Arrêts au cinéma, à la piscine et à l’hôpital",
+              "Retour à partir de 18 h"
+            ],
+            "source": {
+              "name": "Terres de Montaigu",
+              "link": "https://www.terresdemontaigu.fr/actualite/cinq-lignes-de-navettes-gratuites-a-lessai-des-le-19-decembre/"
+            }
+          },
+          "image": {
+            "url": "https://www.terresdemontaigu.fr/wp-content/uploads/2026/11/2026-terres-de-montaigu-navettes-terres-de-montaigu.png",
+            "link": "https://www.terresdemontaigu.fr/actualite/cinq-lignes-de-navettes-gratuites-a-lessai-des-le-19-decembre/",
+            "kind": "source",
+            "credit": "Terres de Montaigu"
+          },
+          "i18n": {
+            "en": {
+              "title": "Five free shuttles link towns to Montaigu",
+              "context": "Some residents have no car. Terres de Montaigu is testing a new mobility option. The service started on 19 December.",
+              "plain": "Five free routes serve Montaigu-Vendée on Wednesday and Saturday afternoons.",
+              "summary": "Shuttles serve the cinema, swimming pool and hospital district. The trial continues until summer 2027. Regular trips require neither a ticket nor a reservation; special arrangements apply for people with reduced mobility.",
+              "stakes": [
+                "Improve access to services and leisure activities.",
+                "Offer an alternative to private cars.",
+                "Measure use to adapt the service."
+              ],
+              "chart": {
+                "title": "Trial network",
+                "unit": "routes",
+                "labels": [
+                  "Free shuttles"
+                ]
+              },
+              "diagram": {
+                "title": "Shuttle route",
+                "steps": [
+                  "Depart the towns around 14:00",
+                  "Stops at cinema, pool and hospital",
+                  "Return from 18:00"
+                ]
+              },
+              "detailChart": null
+            },
+            "es": {
+              "title": "Cinco autobuses gratuitos conectan los municipios con Montaigu",
+              "context": "Algunos habitantes no tienen coche. Terres de Montaigu prueba una nueva solución de movilidad. El servicio comenzó el 19 de diciembre.",
+              "plain": "Cinco líneas gratuitas llegan a Montaigu-Vendée los miércoles y sábados por la tarde.",
+              "summary": "Los autobuses llegan al cine, la piscina y la zona del hospital. La prueba continúa hasta el verano de 2027. Los trayectos habituales no requieren billete ni reserva; existen condiciones específicas para personas con movilidad reducida.",
+              "stakes": [
+                "Facilitar el acceso a servicios y ocio.",
+                "Ofrecer una alternativa al coche particular.",
+                "Medir el uso para adaptar el servicio."
+              ],
+              "chart": {
+                "title": "Red experimental",
+                "unit": "líneas",
+                "labels": [
+                  "Autobuses gratuitos"
+                ]
+              },
+              "diagram": {
+                "title": "Recorrido de los autobuses",
+                "steps": [
+                  "Salida de los municipios hacia las 14 h",
+                  "Paradas en el cine, piscina y hospital",
+                  "Regreso a partir de las 18 h"
+                ]
+              },
+              "detailChart": null
+            },
+            "de": {
+              "title": "Fünf kostenlose Shuttlebusse verbinden Gemeinden mit Montaigu",
+              "context": "Einige Einwohner haben kein Auto. Terres de Montaigu testet eine neue Mobilitätslösung. Der Dienst startete am 19. Dezember.",
+              "plain": "Fünf kostenlose Linien fahren mittwochs und samstags nachmittags nach Montaigu-Vendée.",
+              "summary": "Die Busse fahren zum Kino, Schwimmbad und Krankenhausviertel. Der Versuch läuft bis Sommer 2027. Normale Fahrten benötigen weder Ticket noch Reservierung; für Menschen mit eingeschränkter Mobilität gelten besondere Regelungen.",
+              "stakes": [
+                "Den Zugang zu Dienstleistungen und Freizeit erleichtern.",
+                "Eine Alternative zum eigenen Auto bieten.",
+                "Die Nutzung messen und das Angebot anpassen."
+              ],
+              "chart": {
+                "title": "Testnetz",
+                "unit": "Linien",
+                "labels": [
+                  "Kostenlose Shuttlebusse"
+                ]
+              },
+              "diagram": {
+                "title": "Route der Shuttlebusse",
+                "steps": [
+                  "Abfahrt aus den Gemeinden gegen 14 Uhr",
+                  "Halte am Kino, Schwimmbad und Krankenhaus",
+                  "Rückfahrt ab 18 Uhr"
+                ]
+              },
+              "detailChart": null
+            },
+            "it": {
+              "title": "Cinque navette gratuite collegano i comuni a Montaigu",
+              "context": "Alcuni abitanti non hanno un’auto. Terres de Montaigu sperimenta una nuova soluzione di mobilità. Il servizio è iniziato il 19 dicembre.",
+              "plain": "Cinque linee gratuite servono Montaigu-Vendée il mercoledì e il sabato pomeriggio.",
+              "summary": "Le navette raggiungono il cinema, la piscina e il quartiere dell’ospedale. La prova continua fino all’estate 2027. I viaggi ordinari non richiedono biglietto o prenotazione; sono previste modalità specifiche per le persone a mobilità ridotta.",
+              "stakes": [
+                "Facilitare l’accesso ai servizi e al tempo libero.",
+                "Offrire un’alternativa all’auto privata.",
+                "Misurare l’utilizzo per adattare il servizio."
+              ],
+              "chart": {
+                "title": "Rete sperimentale",
+                "unit": "linee",
+                "labels": [
+                  "Navette gratuite"
+                ]
+              },
+              "diagram": {
+                "title": "Percorso delle navette",
+                "steps": [
+                  "Partenza dai comuni verso le 14",
+                  "Fermate al cinema, piscina e ospedale",
+                  "Ritorno dalle 18"
+                ]
+              },
+              "detailChart": null
+            },
+            "ar": {
+              "title": "خمس حافلات مجانية تربط البلديات بمونتيغو",
+              "context": "لا يملك بعض السكان سيارة. تختبر Terres de Montaigu حلاً جديداً للتنقل. بدأت الخدمة في 19 ديسمبر.",
+              "plain": "تخدم خمس خطوط مجانية Montaigu-Vendée بعد ظهر الأربعاء والسبت.",
+              "summary": "تصل الحافلات إلى السينما والمسبح وحي المستشفى. تستمر التجربة حتى صيف 2027. الرحلات العادية لا تحتاج إلى تذكرة أو حجز؛ وتوجد ترتيبات خاصة لذوي القدرة المحدودة على الحركة.",
+              "stakes": [
+                "تسهيل الوصول إلى الخدمات والترفيه.",
+                "توفير بديل للسيارة الخاصة.",
+                "قياس الاستخدام لتكييف الخدمة."
+              ],
+              "chart": {
+                "title": "شبكة تجريبية",
+                "unit": "خطوط",
+                "labels": [
+                  "حافلات مجانية"
+                ]
+              },
+              "diagram": {
+                "title": "مسار الحافلات",
+                "steps": [
+                  "الانطلاق من البلديات قرابة الساعة 14",
+                  "محطات عند السينما والمسبح والمستشفى",
+                  "العودة ابتداءً من الساعة 18"
+                ]
+              },
+              "detailChart": null
+            },
+            "zh": {
+              "title": "五条免费接驳线路连接各市镇与蒙泰居",
+              "context": "部分居民没有汽车。Terres de Montaigu正在试行新的出行方案。服务于12月19日启动。",
+              "plain": "五条免费线路每周三和周六下午服务Montaigu-Vendée。",
+              "summary": "接驳车通往电影院、游泳池及医院片区。试验持续至2027年夏季。普通乘车无需车票或预约，行动不便人士有专门安排。",
+              "stakes": [
+                "方便居民享受公共服务和休闲活动。",
+                "提供私家车之外的选择。",
+                "根据使用情况调整服务。"
+              ],
+              "chart": {
+                "title": "试行线路网",
+                "unit": "条线路",
+                "labels": [
+                  "免费接驳车"
+                ]
+              },
+              "diagram": {
+                "title": "接驳车路线",
+                "steps": [
+                  "约14时从各市镇出发",
+                  "停靠电影院、游泳池和医院",
+                  "18时起返回"
+                ]
+              },
+              "detailChart": null
+            }
+          },
+          "i18nMeta": {
+            "en": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
+            "es": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
+            "de": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
+            "it": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
+            "ar": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
+            "zh": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb"
+          }
+        },
+        {
+          "id": "local-85146-livre-202612",
+          "scope": "local",
+          "localArea": {
+            "level": "commune",
+            "region": "52",
+            "department": "85",
+            "communeCode": "85146",
+            "name": "Montaigu-Vendée"
+          },
+          "topic": "culture",
+          "valence": "negative",
+          "title": "Printemps du livre : l’édition 2027 doit être repensée",
+          "context": "Le salon devait se tenir du 9 au 11 avril 2027. Le premier tour de la présidentielle tombe désormais le dernier jour. L’organisation doit revoir ses plans.",
+          "plain": "L’édition 2027 du Printemps du livre n’est pas encore fixée définitivement.",
+          "summary": "Le 24 décembre, le président de Terres de Montaigu a expliqué à Ouest-France que plusieurs options étaient à l’étude : déplacer le salon, réduire son format ou renoncer à l’édition. Une décision est attendue en début d’année. Aucune annulation définitive n’est annoncée dans cette source.",
+          "stakes": [
+            "Préserver le rendez-vous littéraire local.",
+            "Permettre aux organisateurs de préparer l’événement.",
+            "Informer les visiteurs et les auteurs dès la décision."
+          ],
+          "sources": [
+            {
+              "name": "Ouest-France (Maville)",
+              "title": "La présidentielle de 2027 menace la tenue du Printemps du livre de Montaigu",
+              "link": "https://saint-nazaire.maville.com/sortir/infos_-c-est-vraiment-le-casse-tete-la-presidentielle-de-2027-menace-la-tenue-du-printemps-du-livre-de-montaigu_fil-7625869_actu.Htm",
+              "publishedAt": "2026-12-24",
+              "lang": "fr",
+              "country": "FR"
+            }
+          ],
+          "validUntil": "2026-12-30",
+          "editorialOrigin": "verified-local-pilot",
+          "i18n": {
+            "en": {
+              "title": "Printemps du livre: the 2027 edition needs a rethink",
+              "context": "The book fair was scheduled for 9–11 April 2027. The first round of the presidential election now falls on its final day. Organisers must reconsider their plans.",
+              "plain": "The 2027 Printemps du livre is not yet definitively settled.",
+              "summary": "On 24 December the president of Terres de Montaigu told Ouest-France that several options were being examined: moving the fair, reducing its scale or dropping the edition. A decision is expected early in the year. This source announces no definitive cancellation.",
+              "stakes": [
+                "Preserve the local literary event.",
+                "Give organisers time to prepare.",
+                "Inform visitors and authors once a decision is made."
+              ],
+              "chart": null,
+              "detailChart": null,
+              "diagram": null
+            },
+            "es": {
+              "title": "Printemps du livre: hay que replantear la edición de 2027",
+              "context": "La feria estaba prevista del 9 al 11 de abril de 2027. La primera vuelta presidencial coincide ahora con el último día. La organización debe revisar sus planes.",
+              "plain": "La edición de 2027 del Printemps du livre aún no está decidida definitivamente.",
+              "summary": "El 24 de diciembre, el presidente de Terres de Montaigu explicó a Ouest-France que se estudiaban varias opciones: trasladar la feria, reducir su formato o renunciar a la edición. Se espera una decisión a principios de año. Esta fuente no anuncia una cancelación definitiva.",
+              "stakes": [
+                "Preservar la cita literaria local.",
+                "Permitir que los organizadores preparen el evento.",
+                "Informar a visitantes y autores en cuanto se decida."
+              ],
+              "chart": null,
+              "detailChart": null,
+              "diagram": null
+            },
+            "de": {
+              "title": "Printemps du livre: Die Ausgabe 2027 muss neu geplant werden",
+              "context": "Die Buchmesse war vom 9. bis 11. April 2027 geplant. Der erste Wahlgang der Präsidentschaftswahl fällt nun auf den letzten Tag. Die Veranstalter müssen neu planen.",
+              "plain": "Die Ausgabe 2027 des Printemps du livre steht noch nicht endgültig fest.",
+              "summary": "Am 24. Dezember erklärte der Präsident von Terres de Montaigu gegenüber Ouest-France, dass mehrere Optionen geprüft würden: Verschiebung, Verkleinerung oder Verzicht auf die Ausgabe. Eine Entscheidung wird Anfang des Jahres erwartet. Die Quelle meldet keine endgültige Absage.",
+              "stakes": [
+                "Das lokale Literaturereignis erhalten.",
+                "Den Veranstaltern die Vorbereitung ermöglichen.",
+                "Besucher und Autoren nach der Entscheidung informieren."
+              ],
+              "chart": null,
+              "detailChart": null,
+              "diagram": null
+            },
+            "it": {
+              "title": "Printemps du livre: da ripensare l’edizione 2027",
+              "context": "Il salone era previsto dal 9 all’11 aprile 2027. Il primo turno delle presidenziali coincide ora con l’ultimo giorno. Gli organizzatori devono rivedere i piani.",
+              "plain": "L’edizione 2027 del Printemps du livre non è ancora definita.",
+              "summary": "Il 24 dicembre il presidente di Terres de Montaigu ha spiegato a Ouest-France che si valutavano diverse opzioni: spostare il salone, ridurne le dimensioni o rinunciare all’edizione. Una decisione è attesa all’inizio dell’anno. La fonte non annuncia una cancellazione definitiva.",
+              "stakes": [
+                "Preservare l’appuntamento letterario locale.",
+                "Consentire agli organizzatori di preparare l’evento.",
+                "Informare visitatori e autori appena presa la decisione."
+              ],
+              "chart": null,
+              "detailChart": null,
+              "diagram": null
+            },
+            "ar": {
+              "title": "معرض Printemps du livre: إعادة النظر في نسخة 2027",
+              "context": "كان من المقرر إقامة المعرض من 9 إلى 11 أبريل 2027. باتت الجولة الأولى من الانتخابات الرئاسية توافق اليوم الأخير. على المنظمين مراجعة خططهم.",
+              "plain": "لم تُحسم بعد بشكل نهائي نسخة 2027 من Printemps du livre.",
+              "summary": "في 24 ديسمبر أوضح رئيس Terres de Montaigu لصحيفة Ouest-France أن عدة خيارات قيد الدراسة: تغيير الموعد، تقليص المعرض أو التخلي عن هذه النسخة. يُنتظر قرار في بداية العام. لا يعلن هذا المصدر إلغاءً نهائياً.",
+              "stakes": [
+                "الحفاظ على الموعد الأدبي المحلي.",
+                "إتاحة الوقت للمنظمين للإعداد.",
+                "إبلاغ الزوار والمؤلفين فور اتخاذ القرار."
+              ],
+              "chart": null,
+              "detailChart": null,
+              "diagram": null
+            },
+            "zh": {
+              "title": "春季书展Printemps du livre：2027年活动需要重新规划",
+              "context": "书展原定于2027年4月9日至11日举行。总统选举首轮投票现在与最后一天重合。主办方需要重新规划。",
+              "plain": "2027年春季书展尚未最终确定。",
+              "summary": "12月24日，Terres de Montaigu主席向Ouest-France表示，正在研究改期、缩小规模或放弃本届活动等选项。预计年初作出决定。该消息来源没有宣布最终取消。",
+              "stakes": [
+                "保留当地文学活动。",
+                "让主办方能够做好准备。",
+                "决定作出后及时告知访客和作者。"
+              ],
+              "chart": null,
+              "detailChart": null,
+              "diagram": null
+            }
+          },
+          "i18nMeta": {
+            "en": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
+            "es": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
+            "de": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
+            "it": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
+            "ar": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
+            "zh": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806"
+          }
+        },
+        {
+          "id": "local-85146-horaires-202612",
+          "scope": "local",
+          "localArea": {
+            "level": "commune",
+            "region": "52",
+            "department": "85",
+            "communeCode": "85146",
+            "name": "Montaigu-Vendée"
+          },
+          "topic": "societe",
+          "valence": "neutral",
+          "title": "Montaigu-Vendée adapte ses services pour les fêtes",
+          "context": "Les services municipaux ajustent leurs horaires pendant les fêtes. La commune a diffusé le calendrier le 15 décembre. Plusieurs modifications restent en vigueur cette semaine.",
+          "plain": "Les permanences et équipements n’ont pas tous leurs horaires habituels.",
+          "summary": "Les mairies déléguées de Boufféré et La Guyonnière ferment du 28 décembre au 2 janvier. La mairie de Montaigu ferme à 16 h le 31 décembre. La déchèterie de La Motte ferme à 17 h ce même jour ; la médiathèque est fermée le 1er janvier.",
+          "stakes": [
+            "Anticiper les démarches administratives.",
+            "Planifier les dépôts de déchets.",
+            "Éviter des déplacements inutiles."
+          ],
+          "sources": [
+            {
+              "name": "Ville de Montaigu-Vendée",
+              "title": "Fermetures exceptionnelles de fin d’année",
+              "link": "https://www.montaigu-vendee.com/actualite/fermetures-exceptionnelles-de-fin-dannee/",
+              "publishedAt": "2026-12-15",
+              "lang": "fr",
+              "country": "FR"
+            }
+          ],
+          "validUntil": "2027-01-03",
+          "editorialOrigin": "verified-local-pilot",
+          "image": {
+            "url": "https://www.montaigu-vendee.com/wp-content/uploads/sites/2/2026/12/2026-montaigu-vendee-fermetures-exceptionnelles.png",
+            "link": "https://www.montaigu-vendee.com/actualite/fermetures-exceptionnelles-de-fin-dannee/",
+            "kind": "source",
+            "credit": "Ville de Montaigu-Vendée"
+          },
+          "i18n": {
+            "en": {
+              "title": "Montaigu-Vendée adjusts holiday service hours",
+              "context": "Municipal services adjust their hours for the holidays. The town published the schedule on 15 December. Several changes remain in effect this week.",
+              "plain": "Not all offices and facilities have their regular hours.",
+              "summary": "The delegated town halls of Boufféré and La Guyonnière close from 28 December to 2 January. Montaigu town hall closes at 16:00 on 31 December. La Motte recycling centre closes at 17:00 that day; the library is closed on 1 January.",
+              "stakes": [
+                "Plan administrative errands.",
+                "Plan waste drop-offs.",
+                "Avoid unnecessary journeys."
+              ],
+              "chart": null,
+              "detailChart": null,
+              "diagram": null
+            },
+            "es": {
+              "title": "Montaigu-Vendée adapta los servicios durante las fiestas",
+              "context": "Los servicios municipales ajustan sus horarios durante las fiestas. El municipio publicó el calendario el 15 de diciembre. Varios cambios siguen vigentes esta semana.",
+              "plain": "No todas las oficinas e instalaciones tienen su horario habitual.",
+              "summary": "Los ayuntamientos delegados de Boufféré y La Guyonnière cierran del 28 de diciembre al 2 de enero. El ayuntamiento de Montaigu cierra a las 16 h el 31 de diciembre. El punto limpio de La Motte cierra a las 17 h ese día; la biblioteca cierra el 1 de enero.",
+              "stakes": [
+                "Anticipar los trámites administrativos.",
+                "Planificar la entrega de residuos.",
+                "Evitar desplazamientos innecesarios."
+              ],
+              "chart": null,
+              "detailChart": null,
+              "diagram": null
+            },
+            "de": {
+              "title": "Montaigu-Vendée passt die Öffnungszeiten zu den Feiertagen an",
+              "context": "Kommunale Dienste ändern ihre Öffnungszeiten zu den Feiertagen. Die Gemeinde veröffentlichte den Kalender am 15. Dezember. Einige Änderungen gelten diese Woche weiterhin.",
+              "plain": "Nicht alle Ämter und Einrichtungen haben ihre regulären Öffnungszeiten.",
+              "summary": "Die Rathäuser von Boufféré und La Guyonnière schließen vom 28. Dezember bis 2. Januar. Das Rathaus von Montaigu schließt am 31. Dezember um 16 Uhr. Der Wertstoffhof La Motte schließt an diesem Tag um 17 Uhr; die Bibliothek ist am 1. Januar geschlossen.",
+              "stakes": [
+                "Behördengänge im Voraus planen.",
+                "Die Abgabe von Abfällen planen.",
+                "Unnötige Wege vermeiden."
+              ],
+              "chart": null,
+              "detailChart": null,
+              "diagram": null
+            },
+            "it": {
+              "title": "Montaigu-Vendée modifica gli orari dei servizi per le feste",
+              "context": "I servizi comunali adeguano gli orari durante le feste. Il comune ha pubblicato il calendario il 15 dicembre. Diversi cambiamenti sono ancora in vigore questa settimana.",
+              "plain": "Non tutti gli uffici e le strutture seguono gli orari abituali.",
+              "summary": "I municipi delegati di Boufféré e La Guyonnière chiudono dal 28 dicembre al 2 gennaio. Il municipio di Montaigu chiude alle 16 il 31 dicembre. Il centro di raccolta La Motte chiude alle 17 quel giorno; la mediateca è chiusa il 1 gennaio.",
+              "stakes": [
+                "Anticipare le pratiche amministrative.",
+                "Pianificare il conferimento dei rifiuti.",
+                "Evitare spostamenti inutili."
+              ],
+              "chart": null,
+              "detailChart": null,
+              "diagram": null
+            },
+            "ar": {
+              "title": "تعديل مواعيد الخدمات في Montaigu-Vendée خلال الأعياد",
+              "context": "تعدل البلديات مواعيد خدماتها خلال الأعياد. نشرت البلدية الجدول في 15 ديسمبر. ولا تزال عدة تغييرات سارية هذا الأسبوع.",
+              "plain": "ليست كل المكاتب والمرافق مفتوحة في مواعيدها المعتادة.",
+              "summary": "تغلق مكاتب البلدية الفرعية في Boufféré وLa Guyonnière من 28 ديسمبر إلى 2 يناير. تغلق بلدية Montaigu في الساعة 16 يوم 31 ديسمبر. يغلق مركز النفايات La Motte في الساعة 17 في اليوم نفسه، وتغلق المكتبة في 1 يناير.",
+              "stakes": [
+                "التخطيط مسبقاً للمعاملات الإدارية.",
+                "تنظيم تسليم النفايات.",
+                "تفادي التنقلات غير الضرورية."
+              ],
+              "chart": null,
+              "detailChart": null,
+              "diagram": null
+            },
+            "zh": {
+              "title": "Montaigu-Vendée调整节日期间公共服务时间",
+              "context": "市政服务在节日期间调整办公时间。市镇于12月15日公布日程。多项调整本周仍然有效。",
+              "plain": "并非所有办公点和设施都按平时时间开放。",
+              "summary": "Boufféré和La Guyonnière的分设市政办公室从12月28日至1月2日关闭。Montaigu市政厅于12月31日16时关闭。La Motte垃圾收集站当天17时关闭，图书馆1月1日关闭。",
+              "stakes": [
+                "提前安排行政事务。",
+                "规划废弃物投放。",
+                "避免不必要的出行。"
+              ],
+              "chart": null,
+              "detailChart": null,
+              "diagram": null
+            }
+          },
+          "i18nMeta": {
+            "en": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
+            "es": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
+            "de": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
+            "it": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
+            "ar": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
+            "zh": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1"
+          }
+        }
+      ]
+    }
+  },
+  "storiesAt": "2026-12-29T00:22:36.078Z",
+  "inputHash": "6243168bd236d6f68de7462a74ab24988a5a388c",
+  "synthStatus": "ok",
+  "lead": {
+    "storyId": "s95549b3837",
+    "scope": "france",
+    "coverage": {
+      "count": 9,
+      "total": 11,
+      "majority": true,
+      "media": [
+        {
+          "name": "Libération",
+          "link": "https://www.liberation.fr/societe/pourquoi-laisse-t-on-faire-trump-a-paris-des-centaines-de-soutiens-a-cuba-apres-les-frappes-americaines-20261228_6L6UEPBXFJHMBMIPSZ2FTCN7M4/"
+        },
+        {
+          "name": "L'Humanité",
+          "link": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-des-frappes-menees-en-violation-du-droit-international"
+        },
+        {
+          "name": "Le JDD",
+          "link": "https://www.lejdd.fr/politique/le-socialo-communisme-mene-toujours-au-malheur-des-peuples-kasbarian-tacle-melenchon-sur-cuba-192435"
+        },
+        {
+          "name": "France 24",
+          "link": "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba"
+        },
+        {
+          "name": "Le Monde (International)",
+          "link": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html"
+        },
+        {
+          "name": "franceinfo",
+          "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/un-drapeau-americain-brule-lors-d-un-rassemblement-a-paris-en-soutien-a-cuba_8347685.html#xtor=RSS-3-%5Bfrance%5D"
+        },
+        {
+          "name": "La Croix",
+          "link": "https://www.la-croix.com/international/cuba-donald-trump-annonce-que-les-etats-unis-ont-frappe-le-port-de-la-havane-20261228"
+        },
+        {
+          "name": "L'Express",
+          "link": "https://www.lexpress.fr/monde/amerique/en-direct-les-etats-unis-annoncent-avoir-frappe-des-sites-militaires-a-cuba-URIZZHILUNHVXABYRWKALJKY6A/"
+        },
+        {
+          "name": "Valeurs actuelles",
+          "link": "https://www.valeursactuelles.com/clubvaleurs/monde/frappes-americaines-a-la-havane-cuba-est-il-pret-pour-la-guerre"
+        }
+      ],
+      "method": "rss-france",
+      "measuredAt": "2026-12-29T00:16:39.550Z"
+    },
+    "tied": true
+  },
+  "news": {
+    "france": [
+      {
+        "id": "a7d76b95618",
+        "title": "136 milliards de dollars et « d’innombrables vies » : le coût des dix pires catastrophes climatiques de 2026",
+        "link": "https://www.humanite.fr/environnement/assurances/136-milliards-de-dollars-et-dinnombrables-vies-le-cout-des-dix-pires-catastrophes-climatiques-de-2026",
+        "summary": "Le changement climatique s’accompagne d’une facture conséquente, dénonce l’ONG Christian Aid dans un rapport basé sur les estimations d’un assureur. Certains événements climatiques ont aussi été particulièrement dévastateurs en termes de vies humaines.",
+        "image": "https://www.humanite.fr/wp-content/uploads/2026/12/AFP_D8BZ8CQ.jpg?w=1200",
+        "publishedAt": "2026-12-29T00:01:00.000Z",
+        "source": "L'Humanité",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -2
+      },
+      {
+        "id": "a31ca6c72b3",
+        "title": "Fusillade sanglante dans un temple sikh aux États-Unis : le bilan monte à un mort et cinq blessés",
+        "link": "https://www.ouest-france.fr/societe/faits-divers/fusillade-sanglante-dans-un-temple-sikh-aux-etats-unis-six-personnes-hospitalisees-en-californie-5cfa057c-028b-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+        "summary": "Un temple sikh de French Camp, en Californie, a été le théâtre d’une fusillade dimanche 27 décembre, entraînant l’hospitalisation de six personnes. Lundi dans la soirée, les autorités ont annoncé qu’une personne était décédée des suites de ses blessures.",
+        "image": "https://media.ouest-france.fr/v1/pictures/MjAyNjEyMDg5NzhlYzk5NTU4MjM1MmQwYzliMTk3NWFjNzYxNDk?width=320&height=240&focuspoint=50%2C25&cropresize=1&client_id=bpeditorial&sign=17b3583deb9b0890eba7d4c4be312e340671e625bc6cf6279f47be9896db8be9",
+        "publishedAt": "2026-12-28T23:45:53.000Z",
+        "source": "Ouest-France",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a647c8a3a96",
+        "title": "\"Les roseaux sont tellement hauts, on ne voyait plus\" : une retraitée sauvée de la noyade par un militaire",
+        "link": "https://www.franceinfo.fr/france/occitanie/aude/les-roseaux-sont-tellement-hauts-on-ne-voyait-plus-une-retraitee-sauvee-de-la-noyade-par-un-militaire_8347610.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Emilienne Poirot a vécu un cauchemar, il y a dix jours : après une sortie de route, elle s’est retrouvée prisonnière de sa voiture qui sombrait dans les eaux du canal du Midi. La sexagénaire a été secourue par un mystérieux inconnu, qu’elle a cherché pendant des jours et enfin retrouvé.",
+        "image": "https://www.franceinfo.fr/pictures/pmDM-Cx3vDi0G4hy02Q4cJ9C2TA/0x83:1368x852/432x243/filters:format(jpg)/2026/12/28/6b32c0e0d9cf8563195849.png",
+        "publishedAt": "2026-12-28T22:35:52.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a9e74cf125c",
+        "title": "«Notre fille avait tant de rêves à réaliser» : après la «très probable» découverte du corps de Joy Valentin, l’hommage poignant de sa famille",
+        "link": "https://www.lefigaro.fr/faits-divers/notre-fille-avait-tant-de-reves-a-realiser-apres-la-tres-probable-decouverte-du-corps-de-joy-valentin-l-hommage-poignant-de-sa-famille-20261228",
+        "summary": "RÉCIT - La mort quasi certaine de l’adolescente de 15 ans a laissé meurtri tout le village de Bauzemont, en Meurthe-et-Moselle. Si la piste accidentelle est privilégiée par les enquêteurs, certaines questions restent en suspens.",
+        "image": "https://i.f1g.fr/media/cms/1280x720_crop/2026/12/28/33a43b7ab047fbf0092f2be56dd66d3c69b26154ab5eacf83047bb04ed2bd497.jpg",
+        "publishedAt": "2026-12-28T22:26:06.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "ada3b65f2aa",
+        "title": "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba",
+        "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/un-drapeau-americain-brule-lors-d-un-rassemblement-a-paris-en-soutien-a-cuba_8347685.html#xtor=RSS-3-%5Bfrance%5D",
+        "summary": "Un drapeau des États-Unis a été mis à feu par des manifestants lors d'un rassemblement organisé place de la République à Paris, lundi 28 décembre au soir. Dans la nuit, Washington avait mené des frappes sur le port de la Havane, la capitale cubaine.",
+        "image": "https://www.franceinfo.fr/pictures/wSK_Gd0wmmlTP_f9u2wDS5b0VM0/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/28/6b32dbef4c066377115589.jpg",
+        "publishedAt": "2026-12-28T22:01:14.000Z",
+        "source": "franceinfo",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0
+      },
+      {
+        "id": "a01539d8b0c",
+        "title": "Gaza : le bilan des morts atteint 75 000, selon le ministère de la santé",
+        "link": "https://www.la-croix.com/international/gaza-le-bilan-des-morts-atteint-75-000-selon-le-ministere-de-la-sante-20261228",
+        "summary": "Le ministère de la santé de Gaza a annoncé lundi 28 décembre que le conflit israélo-palestinien a fait 75 000 morts depuis le 7 octobre 2023, un chiffre qui exclut les décès liés à la malnutrition ou aux maladies.",
+        "image": "https://i.la-croix.com/x/2026/12/28/2623795-deux-hommes-palestiniens-fouillent-les-decombres-d.jpg",
+        "publishedAt": "2026-12-28T21:30:08.000Z",
+        "source": "La Croix",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 0.5
+      },
+      {
+        "id": "ab18470da1b",
+        "title": "Présidentielle 2027 : face à la poussée de David Lisnard, Jean-Luc Mélenchon prépare une rentrée tambour battant",
+        "link": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-face-a-la-poussee-de-david-lisnard-jean-luc-melenchon-prepare-une-rentree-tambour-battant-20261228",
+        "summary": "DÉCRYPTAGE - Après avoir chargé ses jeunes militants de convaincre leurs aînés pendant les repas de Noël, l’Insoumis en chef ouvrira cette année présidentielle avec un premier grand meeting, le 9 janvier, à Montpellier.",
+        "image": "https://i.f1g.fr/media/cms/2409x1355_crop/2026/12/28/b74c36c805af04d1c3b0b81ee1078448e9751c85dbe2c7612605f1445f6e9b65.jpg",
+        "publishedAt": "2026-12-28T20:32:28.000Z",
+        "source": "Le Figaro",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1.5
+      },
+      {
+        "id": "a2ceeae7a7b",
+        "title": "Frappes américaines sur Cuba : le Conseil de sécurité de l’ONU se réunira en urgence mardi à 16 heures",
+        "link": "https://www.liberation.fr/international/amerique/en-direct-les-etats-unis-ont-mene-une-frappe-de-precision-contre-cuba-annonce-donald-trump-20261228_66G4PTGA3JHCJCWPYF5QLQ7ZRE/",
+        "summary": "Les Etats-Unis ont mené ce lundi matin une attaque aérienne contre une installation militaire au port de La Havane. Cuba, la Russie et la Chine avaient demandé aux Nations unies de se saisir en urgence de la situation.",
+        "image": null,
+        "publishedAt": "2026-12-28T20:30:59.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "a95549b3837",
+        "title": "«Pourquoi laisse-t-on faire Trump ?» : à Paris, des centaines de soutiens à Cuba après les frappes américaines",
+        "link": "https://www.liberation.fr/societe/pourquoi-laisse-t-on-faire-trump-a-paris-des-centaines-de-soutiens-a-cuba-apres-les-frappes-americaines-20261228_6L6UEPBXFJHMBMIPSZ2FTCN7M4/",
+        "summary": "Ce lundi 28 décembre, la place de la République s’est remplie de drapeaux de l’île et des partis de gauche, quelques heures après les bombardements sur La Havane. Les manifestants condamnent le président américain mais aussi la réponse française, jugée trop conciliante.",
+        "image": null,
+        "publishedAt": "2026-12-28T20:14:20.000Z",
+        "source": "Libération",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1.5
+      },
+      {
+        "id": "adab35e2fa9",
+        "title": "Bercy annonce avoir été victime d’un nouveau « vol de données » après une intrusion sur son service de consultation du plan cadastral",
+        "link": "https://www.lemonde.fr/pixels/article/2026/12/28/bercy-annonce-avoir-ete-victime-d-un-nouveau-vol-de-donnees-apres-une-intrusion-sur-son-service-de-consultation-du-plan-cadastral_6826092_4408996.html",
+        "summary": "L’accès au site « cadastre.gouv.fr » est interrompu par les services du ministère depuis le 24 décembre. L’ampleur des informations dérobées et le nombre de personnes concernées sont toujours en cours d’analyse.",
+        "image": "https://img.lemde.fr/2026/09/11/500/0/6000/3000/644/322/60/0/32161c4_ftp-1-huljk38qn5aa-2026-09-11t093419z-396444773-rc2xgnab5qo1-rtrmadp-3-france-budget.JPG",
+        "publishedAt": "2026-12-28T20:04:39.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a0e6b971f49",
+        "title": "Renforcement des pouvoirs des préfets : la réforme validée par le Conseil d’Etat",
+        "link": "https://www.lemonde.fr/politique/article/2026/12/28/renforcement-des-pouvoirs-des-prefets-la-reforme-validee-par-le-conseil-d-etat_6826091_823448.html",
+        "summary": "La plus haute juridiction administrative a rejeté, lundi 28 décembre, les recours déposés par l’UNSA-Fonction publique contre des décrets de juillet 2025 venus étendre les compétences des préfets.",
+        "image": "https://img.lemde.fr/2026/10/12/535/0/8192/4096/644/322/60/0/151ad7d_upload-1-14ymkmmczgtn-000-79vj8t4.jpg",
+        "publishedAt": "2026-12-28T20:03:57.000Z",
+        "source": "Le Monde",
+        "lang": "fr",
+        "country": "FR",
+        "lean": -1
+      },
+      {
+        "id": "a486b6049f9",
+        "title": "BHV : les fournisseurs reverront-ils leurs millions d’impayés ?",
+        "link": "https://www.valeursactuelles.com/clubvaleurs/regions/ile-de-france/paris/na/economie/bhv-les-fournisseurs-reverront-ils-leurs-millions-dimpayes",
+        "summary": "29 fournisseurs portent plainte contre la société exploitante du BHV. Ils réclament plus de 4 millions d’euros. La liquidation du grand magasin, qui a fermé ses portes le 27 décembre, sera prononcée le 11 janvier. L’article BHV : les fournisseurs reverront-ils leurs millions d’impayés ? est apparu e",
+        "image": null,
+        "publishedAt": "2026-12-28T20:00:00.000Z",
+        "source": "Valeurs actuelles",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      },
+      {
+        "id": "aa22fb5165c",
+        "title": "\"L’avenir de l’Univers sera très froid et très sombre\" : les éclairages du célèbre astrophysicien Joe Silk",
+        "link": "https://www.lexpress.fr/sciences-sante/sciences/lavenir-de-lunivers-sera-tres-froid-tres-sombre-les-eclairages-du-celebre-astrophysicien-joe-silk-35CSH6MHQFC77COPYPSA6U7D2Q/",
+        "summary": "",
+        "image": "https://www.lexpress.fr/resizer/v2/4GLDAQ6KW5EKHJFK6PNPYJS2ZQ.jpg?auth=63e4ebd4b6294223d0baa0469a708ae70fb1c8d934df630c515066efa1032430&smart=true&width=4472&height=2976",
+        "publishedAt": "2026-12-28T17:00:00.000Z",
+        "source": "L'Express",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 1
+      },
+      {
+        "id": "a3ac5b14f4d",
+        "title": "«Le socialo-communisme mène toujours au malheur des peuples» : Kasbarian tacle Mélenchon sur Cuba",
+        "link": "https://www.lejdd.fr/politique/le-socialo-communisme-mene-toujours-au-malheur-des-peuples-kasbarian-tacle-melenchon-sur-cuba-192435",
+        "summary": "Au lendemain des frappes américaines contre Cuba, l'allié de David Lisnard dénonce le soutien du chef de file insoumis au régime communiste cubain et l’invite à regarder en face son bilan économique, humain et politique.",
+        "image": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/28/17/screenshot-2026-12-28-at-17.13.jpg?VersionId=eaugt6TioTulguB83wMk8cGV7bW2XTPm",
+        "publishedAt": "2026-12-28T16:28:31.000Z",
+        "source": "Le JDD",
+        "lang": "fr",
+        "country": "FR",
+        "lean": 2
+      }
+    ],
+    "monde": [
+      {
+        "id": "a72884ff634",
+        "title": "How Canada is turning its cultural hits into a soft power play",
+        "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+        "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df7d/live/0e3efce0-fa51-11f1-8842-a7f17367fb32.jpg",
+        "publishedAt": "2026-12-29T00:08:40.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      },
+      {
+        "id": "a88d062e163",
+        "title": "The Online Gig Economy Is Supercharging Organized Crime",
+        "link": "https://www.wsj.com/world/europe/the-online-gig-economy-is-supercharging-organized-crime-1ca69ed0?mod=rss_worldnews",
+        "summary": "Teenage hit men and freelancers are being recruited via social networks for violence and drug offenses.",
+        "image": "https://images.wsj.net/im-63302090",
+        "publishedAt": "2026-12-29T00:00:00.000Z",
+        "source": "The Wall Street Journal",
+        "lang": "en",
+        "country": "US",
+        "lean": 1.5
+      },
+      {
+        "id": "a00b3e1b238",
+        "title": "Live Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Cuba’s Leaders",
+        "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+        "summary": "The U.S. strikes on a Cuban military installation were a dramatic escalation of President Trump’s campaign to bring down the Communist government. Cuba said it posed no danger and vowed to defend its sovereignty.",
+        "image": "https://static01.nyt.com/images/2026/12/28/multimedia/28int-cuba-live-promo630-hlbw/28int-cuba-live-promo630-hlbw-mediumSquareAt3X.jpg",
+        "publishedAt": "2026-12-28T23:59:47.000Z",
+        "source": "The New York Times",
+        "lang": "en",
+        "country": "US",
+        "lean": -1
+      },
+      {
+        "id": "ac64abf2069",
+        "title": "tagesthemen",
+        "link": "https://www.tagesschau.de/tagesthemen/tt-13070.html",
+        "summary": "tagesthemen",
+        "image": "https://images.tagesschau.de/image/c109af7b-1b9c-4a9b-a315-738e4d20e84f/AAABor8E-H4/AAABnSSvrFg/16x9-big/sendungsbild-1849204.jpg?width=1920",
+        "publishedAt": "2026-12-28T23:58:54.000Z",
+        "source": "Tagesschau",
+        "lang": "de",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "ad619b9862b",
+        "title": "Photos and videos show extent of damage from U.S. strikes on Cuba",
+        "link": "https://www.washingtonpost.com/investigations/2026/12/28/photos-videos-show-extent-damage-us-strikes-cuba/",
+        "summary": "At least one building was destroyed and others damaged at the Havana Port, images show.",
+        "image": null,
+        "publishedAt": "2026-12-28T23:52:12.000Z",
+        "source": "The Washington Post",
+        "lang": "en",
+        "country": "US",
+        "lean": -1
+      },
+      {
+        "id": "a41703000ef",
+        "title": "British couple imprisoned in Iran plead for international help",
+        "link": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+        "summary": "Craig and Lindsay Foreman, on hunger strike in Evin Prison, urge governments and global bodies to help free them.",
+        "image": null,
+        "publishedAt": "2026-12-28T23:34:13.000Z",
+        "source": "Al Jazeera",
+        "lang": "en",
+        "country": "QA",
+        "lean": 0
+      },
+      {
+        "id": "af43f9cb470",
+        "title": "Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River",
+        "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+        "summary": "Hawks confirm 31-year-old defender involved in ‘serious’ accident AFL working with club and relevant authorities to support family Hawthorn AFL footballer Jarman Impey is missing after a boating accident on the Murray River, the club has confirmed. Emergency services were called to the river at Torr",
+        "image": "https://i.guim.co.uk/img/media/a7d4fa91fafaa251142ba0889e4ef243d1f610a5/500_0_5000_4000/master/5000.jpg?width=140&quality=85&auto=format&fit=max&s=97a5a899f5ea7f1a08f4f4375287e86b",
+        "publishedAt": "2026-12-28T23:14:29.000Z",
+        "source": "The Guardian",
+        "lang": "en",
+        "country": "GB",
+        "lean": -1.5
+      },
+      {
+        "id": "ad0cc51a5ca",
+        "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+        "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+        "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S. has not taken more steps to bring down the Communist-led government.",
+        "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5986x3990+0+0/resize/5986x3990!/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F35%2F18%2F3bf5811c4ca2afcca08589352241%2Fap26362579071234.jpg",
+        "publishedAt": "2026-12-28T23:12:47.000Z",
+        "source": "NPR",
+        "lang": "en",
+        "country": "US",
+        "lean": -0.5
+      },
+      {
+        "id": "aca8a47c97e",
+        "title": "Fastest Sydney Hobart yachts cross the finish line after 'long race'",
+        "link": "https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188",
+        "summary": "Several yachts finished overnight and early this morning, with the majority of the fleet expected to arrive in Hobart over the next two days.",
+        "image": "https://live-production.wcms.abc-cdn.net.au/7432f3fc005a627dd4071d3061bd4eee?impolicy=wcms_crop_resize&cropH=2813&cropW=5000&xPos=0&yPos=8&width=862&height=485",
+        "publishedAt": "2026-12-28T22:49:32.000Z",
+        "source": "ABC News (Australie)",
+        "lang": "en",
+        "country": "AU",
+        "lean": 0
+      },
+      {
+        "id": "a627389bf13",
+        "title": "McParland hat-trick helps Northampton keep in touch with top four",
+        "link": "https://www.telegraph.co.uk/rugby-union/2026/12/28/harlequins-v-northampton-live-score-latest-prem-updates/",
+        "summary": "McParland hat-trick helps Northampton keep in touch with top four",
+        "image": "https://www.telegraph.co.uk/content/dam/rugby-union/2026/12/28/TELEMMGLPICT000516292353_17984820254470_trans_NvBQzQNjv4BqUklTNsDLzTpzw_WlsmV5a0be52BM_aO9B-s6ddpE6VI.jpeg",
+        "publishedAt": "2026-12-28T20:58:33.000Z",
+        "source": "The Telegraph",
+        "lang": "en",
+        "country": "GB",
+        "lean": 1.5
+      },
+      {
+        "id": "a3c8432cc3f",
+        "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
+        "link": "https://www.foxnews.com/world/cuba-strikes-put-russia-china-iran-notice-trump-revives-monroe-doctrine",
+        "summary": "President Donald Trump&apos;s Cuba strikes target Russian and Chinese intelligence footholds, but experts say Moscow and Beijing may stop at protests.",
+        "image": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/12/931/523/cuba-allies-iran-china-russia.jpg?ve=1&tl=1",
+        "publishedAt": "2026-12-28T20:52:52.000Z",
+        "source": "Fox News",
+        "lang": "en",
+        "country": "US",
+        "lean": 2
+      },
+      {
+        "id": "a8a7da14a73",
+        "title": "Putin admits Russian missile crossed into Finland",
+        "link": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188",
+        "summary": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week.",
+        "image": "https://e3.365dm.com/26/12/1920x1080/skynews-drone-finland-havukkamaki_7440630.jpg?20261223153735",
+        "publishedAt": "2026-12-28T18:39:00.000Z",
+        "source": "Sky News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0.5
+      },
+      {
+        "id": "a116e66c6ca",
+        "title": "Why South Korea's students have lost faith in another leader",
+        "link": "https://www.dw.com/en/why-south-korea-s-students-have-lost-faith-in-another-leader/a-80306447?maca=en-rss-en-world-4025-rdf",
+        "summary": "Economic woes and concerns over judicial independence are driving student protests against President Lee Jae Myung. Could the demonstrations signal a broader crisis of confidence in his leadership?",
+        "image": null,
+        "publishedAt": "2026-12-28T17:38:00.000Z",
+        "source": "Deutsche Welle",
+        "lang": "en",
+        "country": "DE",
+        "lean": 0
+      },
+      {
+        "id": "a1829b34c45",
+        "title": "Serbia's student-led movement declares victory in presidential election",
+        "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+        "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+        "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+        "publishedAt": "2026-12-28T03:10:33.000Z",
+        "source": "BBC News",
+        "lang": "en",
+        "country": "GB",
+        "lean": 0
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "franceinfo (FR)",
+      "url": "https://www.francetvinfo.fr/france.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (FR)",
+      "url": "https://www.lemonde.fr/rss/une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Figaro (FR)",
+      "url": "https://www.lefigaro.fr/rss/figaro_actualites-a-la-une.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Libération (FR)",
+      "url": "https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Ouest-France (FR)",
+      "url": "https://www.ouest-france.fr/rss/une",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "La Croix (FR)",
+      "url": "https://www.la-croix.com/RSS",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "L'Express (FR)",
+      "url": "https://www.lexpress.fr/rss/alaune.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Parisien (FR)",
+      "url": "https://feeds.leparisien.fr/leparisien/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "L'Humanité (FR)",
+      "url": "https://www.humanite.fr/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Valeurs actuelles (FR)",
+      "url": "https://www.valeursactuelles.com/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le JDD (FR)",
+      "url": "https://www.lejdd.fr/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "BBC News (GB)",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Guardian (GB)",
+      "url": "https://www.theguardian.com/world/france/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "The Telegraph (GB)",
+      "url": "https://www.telegraph.co.uk/rss.xml",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "Sky News (GB)",
+      "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "Deutsche Welle (DE)",
+      "url": "https://rss.dw.com/rdf/rss-en-world",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "Tagesschau (DE)",
+      "url": "https://www.tagesschau.de/index~rss2.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Der Spiegel (DE)",
+      "url": "https://www.spiegel.de/international/index.rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "NPR (US)",
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The New York Times (US)",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/World.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Washington Post (US)",
+      "url": "https://feeds.washingtonpost.com/rss/world",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Wall Street Journal (US)",
+      "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Fox News (US)",
+      "url": "https://moxie.foxnews.com/google-publisher/world.xml",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "Politico Europe (BE)",
+      "url": "https://www.politico.eu/feed/",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "ABC News (Australie) (AU)",
+      "url": "https://www.abc.net.au/news/feed/2942460/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Al Jazeera (QA)",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Times of Israel (IL)",
+      "url": "https://www.timesofisrael.com/feed/",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Daily Sabah (TR)",
+      "url": "https://www.dailysabah.com/rssFeed/10",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "The Times of India (IN)",
+      "url": "https://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Hindu (IN)",
+      "url": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Japan Times (JP)",
+      "url": "https://www.japantimes.co.jp/feed/",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "The Straits Times (SG)",
+      "url": "https://www.straitstimes.com/news/world/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "South China Morning Post (HK)",
+      "url": "https://www.scmp.com/rss/91/feed",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "El País (ES)",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "ANSA (IT)",
+      "url": "https://www.ansa.it/sito/ansait_rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Soir (BE)",
+      "url": "https://www.lesoir.be/rss/81853/cible_principale_gratuit",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "France 24 (FR)",
+      "url": "https://www.france24.com/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "RFI (FR)",
+      "url": "https://www.rfi.fr/fr/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Euronews (FR)",
+      "url": "https://fr.euronews.com/rss?format=mrss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Le Monde (International) (FR)",
+      "url": "https://www.lemonde.fr/international/rss_full.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "Africanews (FR)",
+      "url": "https://www.africanews.com/feed/rss",
+      "ok": false,
+      "count": 0
+    },
+    {
+      "name": "Jeune Afrique (FR)",
+      "url": "https://www.jeuneafrique.com/feed/",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "France 3 Pays de la Loire (FR)",
+      "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/rss",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "France 3 Vendée (FR)",
+      "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/rss",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "France 3 Loire-Atlantique (FR)",
+      "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/loire-atlantique/rss",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "Ville de Montaigu-Vendée (FR)",
+      "url": "https://www.montaigu-vendee.com/actualite/feed/",
+      "ok": true,
+      "count": 4
+    },
+    {
+      "name": "Terres de Montaigu (FR)",
+      "url": "https://www.terresdemontaigu.fr/actualite/feed/",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "ici Loire Océan (FR)",
+      "url": "https://www.ici.fr/rss/loire-ocean/rubrique/infos.xml",
+      "ok": true,
+      "count": 7
+    },
+    {
+      "name": "ici Mayenne (FR)",
+      "url": "https://www.ici.fr/rss/mayenne/rubrique/infos.xml",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "ici Maine (FR)",
+      "url": "https://www.ici.fr/rss/maine/rubrique/infos.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "actu.fr Pays de la Loire (FR)",
+      "url": "https://actu.fr/pays-de-la-loire/rss.xml",
+      "ok": true,
+      "count": 8
+    },
+    {
+      "name": "L’Hebdo de Sèvre et Maine (FR)",
+      "url": "https://actu.fr/l-hebdo-de-sevre-et-maine/rss.xml",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "Le Journal du Pays Yonnais (FR)",
+      "url": "https://actu.fr/le-journal-du-pays-yonnais/rss.xml",
+      "ok": true,
+      "count": 3
+    }
+  ],
+  "meteo": {
+    "ok": false,
+    "city": "Montaigu-Vendée",
+    "source": "Open-Meteo",
+    "sourceUrl": "https://open-meteo.com/en/docs",
+    "fetchedAt": null
+  },
+  "carburants": {
+    "ok": false,
+    "prices": [],
+    "best": {},
+    "stationsVerifiees": 0,
+    "source": "prix-carburants.gouv.fr",
+    "sourceUrl": "https://www.prix-carburants.gouv.fr/rubrique/opendata/"
+  },
+  "culture": [
+    {
+      "title": "La figure de l’héroïne",
+      "discipline": "Peinture et histoire de l’art",
+      "artist": "Exposition consacrée aux représentations féminines du XIXe siècle",
+      "city": "La Roche-sur-Yon",
+      "venue": "Musée – Espace Malraux",
+      "start": "2026-11-03",
+      "end": "2027-02-07",
+      "details": "Exposition temporaire. Vérifier les horaires d’ouverture avant la visite.",
+      "source": "Ville de La Roche-sur-Yon",
+      "sourceUrl": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/",
+      "image": {
+        "url": "https://larochesuryon.fr/app/uploads/2026/11/IMG_8828-scaled.jpg",
+        "credit": "Ville de La Roche-sur-Yon",
+        "link": "https://larochesuryon.fr/actualites/les-heroines-du-xixe-siecle-sexposent-a-la-roche/"
+      },
+      "i18n": {
+        "en": {
+          "title": "La figure de l’héroïne",
+          "discipline": "Painting and art history",
+          "artist": "Exposition consacrée aux représentations féminines du XIXe siècle",
+          "city": "La Roche-sur-Yon",
+          "venue": "Musée – Espace Malraux",
+          "details": "Temporary exhibition. Check opening hours before visiting."
+        },
+        "es": {
+          "title": "La figure de l’héroïne",
+          "discipline": "Pintura e historia del arte",
+          "artist": "Exposition consacrée aux représentations féminines du XIXe siècle",
+          "city": "La Roche-sur-Yon",
+          "venue": "Musée – Espace Malraux",
+          "details": "Exposición temporal. Comprobar los horarios de apertura antes de la visita."
+        },
+        "de": {
+          "title": "La figure de l’héroïne",
+          "discipline": "Malerei und Kunstgeschichte",
+          "artist": "Exposition consacrée aux représentations féminines du XIXe siècle",
+          "city": "La Roche-sur-Yon",
+          "venue": "Musée – Espace Malraux",
+          "details": "Sonderausstellung. Vor dem Besuch die Öffnungszeiten prüfen."
+        },
+        "it": {
+          "title": "La figure de l’héroïne",
+          "discipline": "Pittura e storia dell'arte",
+          "artist": "Exposition consacrée aux représentations féminines du XIXe siècle",
+          "city": "La Roche-sur-Yon",
+          "venue": "Musée – Espace Malraux",
+          "details": "Mostra temporanea. Verificare gli orari di apertura prima della visita."
+        },
+        "ar": {
+          "title": "La figure de l’héroïne",
+          "discipline": "الرسم وتاريخ الفن",
+          "artist": "Exposition consacrée aux représentations féminines du XIXe siècle",
+          "city": "La Roche-sur-Yon",
+          "venue": "Musée – Espace Malraux",
+          "details": "معرض مؤقت. يرجى التحقق من أوقات العمل قبل الزيارة."
+        },
+        "zh": {
+          "title": "La figure de l’héroïne",
+          "discipline": "绘画与艺术史",
+          "artist": "Exposition consacrée aux représentations féminines du XIXe siècle",
+          "city": "La Roche-sur-Yon",
+          "venue": "Musée – Espace Malraux",
+          "details": "特展。参观前请确认开放时间。"
+        }
+      },
+      "i18nMeta": {
+        "en": "aee24769d7c8b7398976c3a0a5430551ffbfa881b32ec29b450615ac3740b0c7",
+        "es": "aee24769d7c8b7398976c3a0a5430551ffbfa881b32ec29b450615ac3740b0c7",
+        "de": "aee24769d7c8b7398976c3a0a5430551ffbfa881b32ec29b450615ac3740b0c7",
+        "it": "aee24769d7c8b7398976c3a0a5430551ffbfa881b32ec29b450615ac3740b0c7",
+        "ar": "aee24769d7c8b7398976c3a0a5430551ffbfa881b32ec29b450615ac3740b0c7",
+        "zh": "aee24769d7c8b7398976c3a0a5430551ffbfa881b32ec29b450615ac3740b0c7"
+      }
+    }
+  ],
+  "history": [
+    {
+      "year": 1503,
+      "title": "La bataille du Garigliano",
+      "context": "L'Espagne achève la conquête du royaume de Naples à la bataille du Garigliano. Cette confrontation militaire s'inscrit dans le cadre de la troisième guerre d'Italie. L'affrontement se solde par une victoire décisive des troupes espagnoles.",
+      "description": "L'Espagne remporte la bataille du Garigliano, achevant ainsi la conquête du royaume de Naples.",
+      "stake": "L'enjeu principal réside dans la domination politique et territoriale du royaume de Naples entre les puissances française et espagnole.",
+      "who": "Les Français et les Espagnols",
+      "what": "Une bataille achevant la conquête du royaume de Naples",
+      "where": "Au Garigliano",
+      "how": "Par un affrontement militaire",
+      "why": "Dans le cadre de la troisième guerre d'Italie",
+      "when": "29 décembre 1503",
+      "source": "Wikipédia — références de l’article",
+      "sourceUrl": "https://fr.wikipedia.org/wiki/Monarchie_catholique_espagnole",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Spanish_Empire.png/1280px-Spanish_Empire.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "link": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Spanish_Empire.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Spanish_Empire.png",
+        "credit": "Users Albrecht , Arthur Wellesley , XGustaX on en.wikipedia · Originally from en.wikipedia ; description page is (was) here 01:42, 14 May 2006 Albrecht 1357x628 (39,153 bytes) (minor adjustments) 21:51, 13 May 2006 Albrecht 1357x628 (39,167 bytes) (Minor adjustments; fix Chile & Rio de Oro borders) 01:52, 13 May 2006 Alb · Wikimedia Commons",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "i18n": {},
+      "i18nMeta": {}
+    }
+  ],
+  "artworks": [],
+  "feast": {
+    "name": "David",
+    "source": "Calendrier des prénoms — NameDay API",
+    "sourceUrl": "https://github.com/xnekv03/nameday-api/blob/master/json/namedays.json"
+  },
+  "song": null,
+  "film": null,
+  "checks": {
+    "actualites": true,
+    "meteo": false,
+    "carburants": false
+  },
+  "translationStatus": {
+    "en": {
+      "ready": 7,
+      "total": 25,
+      "status": "partial"
+    },
+    "es": {
+      "ready": 7,
+      "total": 25,
+      "status": "partial"
+    },
+    "de": {
+      "ready": 7,
+      "total": 25,
+      "status": "partial"
+    },
+    "it": {
+      "ready": 7,
+      "total": 25,
+      "status": "partial"
+    },
+    "ar": {
+      "ready": 7,
+      "total": 25,
+      "status": "partial"
+    },
+    "zh": {
+      "ready": 7,
+      "total": 25,
+      "status": "partial"
+    }
+  }
+}
