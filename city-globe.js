@@ -40,7 +40,7 @@
  canvas.width=canvas.height=size*2;ctx.scale(2,2);
  const vector=([lon,lat])=>{let a=lon*D,b=lat*D;return [Math.cos(b)*Math.cos(a),Math.cos(b)*Math.sin(a),Math.sin(b)]};
  const lines=window.LBI_GLOBE_LAND.map(p=>p.map(vector));
- const graticule=[];
+ const graticule=[],equator=[];for(let lon=-180;lon<=180;lon+=2)equator.push(vector([lon,0]));
  for(let lon=-180;lon<180;lon+=30){const p=[];for(let lat=-90;lat<=90;lat+=4)p.push(vector([lon,lat]));graticule.push(p);}
  for(let lat=-60;lat<=60;lat+=30){const p=[];for(let lon=-180;lon<=180;lon+=4)p.push(vector([lon,lat]));graticule.push(p);}
  let id='',position=null,started=0,frame=0,last=0;
@@ -56,6 +56,8 @@
   ctx.beginPath();ctx.arc(center,center,radius,0,Math.PI*2);ctx.fillStyle=g;ctx.fill();ctx.strokeStyle='#c9a96d';ctx.lineWidth=1.6;ctx.stroke();
   function stroke(paths,color,width){ctx.beginPath();for(const line of paths){let prev=null;for(const v of line){const p=project(v);if(p[2]>=0){if(prev&&prev[2]>=0)ctx.lineTo(p[0],p[1]);else ctx.moveTo(p[0],p[1]);}prev=p;}}ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke();}
   stroke(graticule,'rgba(205,174,113,.25)',.7);stroke(lines,'#d7b778',1.45);
+  stroke([equator],'rgba(226,197,138,.72)',1.15);
+  const badge=project(vector([angle/D,0]));ctx.save();ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='700 11px system-ui, sans-serif';ctx.lineWidth=3.3;ctx.strokeStyle='#101112';ctx.strokeText('LBI',badge[0],badge[1]);ctx.fillStyle='#E2C58A';ctx.fillText('LBI',badge[0],badge[1]);ctx.restore();
   const p=project(vector(position));
   if(p[2]>=0){ctx.beginPath();ctx.arc(p[0],p[1],6,0,2*Math.PI);ctx.fillStyle='rgba(255,215,128,.25)';ctx.fill();ctx.beginPath();ctx.arc(p[0],p[1],3.2,0,2*Math.PI);ctx.fillStyle='#ffdc8d';ctx.fill();ctx.strokeStyle='#fff4c2';ctx.lineWidth=1;ctx.stroke();}
  }
