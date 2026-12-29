@@ -2,9 +2,9 @@ name: Mise à jour de l'édition
 
 on:
   schedule:
-    - cron: '30 4 * * *'
-    - cron: '30 9 * * *'
-    - cron: '30 15 * * *'
+    # Collecte 30 minutes avant les rendez-vous de 05:45, 11:45 et 18:45.
+    - cron: '15 5,11,18 * * *'
+      timezone: 'Europe/Paris'
   workflow_dispatch:
 
 permissions:
