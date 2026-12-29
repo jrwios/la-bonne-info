@@ -379,7 +379,7 @@ footer{border-top:2px double var(--ink);margin:25px 0 18px;padding-top:17px;font
 .fw-refresh:hover,.fw-refresh:focus-visible{background:#41351c;outline:2px solid #edc56b;outline-offset:2px}
 .fw-map-frame{background:#0b0c0c;border:1px solid #665232;border-radius:14px;overflow:hidden}
 .fw-map{display:block;width:100%;height:auto;max-height:740px}
-.fw-label-bg{fill:#151614;stroke:#9c803f;stroke-width:.7;opacity:.97}
+.fw-label-bg{fill:none;stroke:none;display:none}
 .fw-city-label{fill:#e9c36d;font:700 14px/1 system-ui,sans-serif}
 .fw-temp-label{fill:#f4f2ee;font:800 16px/1 system-ui,sans-serif}
 .fw-legend{color:#d5c9b0;font-size:.82rem;margin:10px 0;text-align:center}
@@ -477,3 +477,21 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 .fw-map-frame{width:min(100%,760px);margin-inline:auto;aspect-ratio:760/740;direction:ltr;touch-action:manipulation;cursor:zoom-in;scrollbar-width:thin}
 .fw-map-frame.fw-zoomed{overflow:auto;cursor:zoom-out;overscroll-behavior:contain}
 .fw-map-frame.fw-zoomed .fw-map{width:150%;max-width:none;max-height:none}
+
+/* Fonds transparents : seul le texte est souligné d'un filet sombre lisible. */
+.fw-map{user-select:none;-webkit-user-select:none}
+.fw-marker{pointer-events:none}
+.fw-city-label,.fw-temp-label{paint-order:stroke fill;stroke:#0b0c0c;stroke-width:3px;stroke-linejoin:round}
+.fw-city-label{font-size:16px}.fw-temp-label{font-size:18px}
+.fw-dept-target{fill:transparent;stroke:#ae8b48;stroke-width:.7;opacity:.76;cursor:pointer;pointer-events:all}
+.fw-dept-target:hover{fill:#d7b77835;stroke:#f0c76b;opacity:1}
+.fw-dept-outline{fill:#211f18;stroke:#d7b778;stroke-width:2}
+.fw-dept-map .fw-city-label{font-size:22px;stroke-width:4px}
+.fw-dept-map .fw-temp-label{font-size:24px;stroke-width:4px}
+.fw-dept-picker{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0}
+.fw-dept-picker label{color:#e2c58a;font-size:.8rem;font-weight:650}
+.fw-dept-picker select{min-width:0;max-width:100%;flex:1;background:#171816;color:#eee8da;border:1px solid #a48a55;border-radius:8px;padding:8px;font:550 .85rem system-ui,sans-serif}
+.fw-dept-picker select:focus-visible{outline:2px solid #E2C58A;outline-offset:3px}
+.fw-dept-title{font:650 clamp(1.25rem,3vw,1.9rem)/1.2 Georgia,serif;color:#E2C58A;margin:12px 0}
+.fw-map-frame.fw-zoomed{cursor:grab}
+@media(max-width:480px){.fw-dept-picker{align-items:flex-start;flex-direction:column}.fw-dept-picker select{width:100%}.fw-dept-picker label{font-size:.8rem}}
