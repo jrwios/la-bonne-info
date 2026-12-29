@@ -38,3 +38,6 @@ Aucun portrait de personne sans nom complet et rôle clair dans le texte de l'ar
 ## Culture — la Photo du jour
 
 Choisir une œuvre photographique authentique et emblématique d'un artiste photographe reconnu, pas une simple illustration documentaire. Rechercher d'abord le titre précis et l'auteur dans les collections de musées, institutions patrimoniales ou archives. Conserver le format et le cadrage d'origine, la possibilité d'agrandir l'image, le QQOQCP (nom, titre, lieu, date, technique, importance artistique), et un lien pertinent avec la date ou un sujet d'actualité. Vérifier la provenance et les droits de diffusion ; en l'absence de droits clairs, choisir une autre œuvre, jamais une imitation générée. Présenter les crédits et la licence dans Sources. Ne pas inventer la notoriété ou l'intention d'un artiste.
+
+### Renouvellement aux quatre éditions
+La couverture cinématographique est renouvelée avec chaque véritable édition (7h, 12h, 19h, minuit), à partir de sa date réelle de rédaction, et ne change pas pour simuler une actualisation. Privilégier la ville de la Une pour la première édition et les vues alternatives de cette ville ; varier les villes et clichés licenciés pour les autres éditions. Les sources, le lieu, l'heure locale et le globe correspondent toujours à la photographie.
