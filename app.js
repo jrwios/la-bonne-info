@@ -348,7 +348,7 @@ function storyCard(s,total){
  const previous=`<button type="button" class="photo-page photo-prev" data-feed="-1" aria-label="${esc(t('feed_prev'))}" ${feedIndex===0?'disabled':''}><span aria-hidden="true">${rtl?'›':'‹'}</span></button>`;
  const following=`<button type="button" class="photo-page photo-next" data-feed="1" aria-label="${esc(t('feed_next_short'))}" ${feedIndex+1===total?'disabled':''}><span aria-hidden="true">${rtl?'‹':'›'}</span></button>`;
  const carousel=`<div class="story-visual-carousel">${visual}${previous}${following}</div>`;
- return `<article class="story" id="current-story" tabindex="-1" data-topic-color="${esc(s.topic||'general')}">${starBtn(s.id)}${carousel}<span class="eyebrow">${esc(scopeName(s._scope||s.scope,s))}${s.topic&&D['tp_'+s.topic]?' · '+esc(t('tp_'+s.topic)):''}</span><h3 tabindex="-1">${esc(x.title)}</h3>${s._scope==='local'&&s.sources?.[0]?.publishedAt?`<p class="micro">${esc(t('local_published'))} ${esc(fmtDate(String(s.sources[0].publishedAt).slice(0,10)))}</p>`:''}
+ return `<article class="story" id="current-story" tabindex="-1" data-topic-color="${esc(s.topic||'general')}">${starBtn(s.id)}${carousel}<span class="eyebrow">${esc(scopeName(s._scope||s.scope,s))}${s.topic&&D['tp_'+s.topic]?' · '+esc(t('tp_'+s.topic)):''}</span><h3 tabindex="-1">${esc(x.title)}</h3>${s.sources?.[0]?.publishedAt?`<p class="micro">${esc(t('local_published'))} ${esc(fmtDate(String(s.sources[0].publishedAt).slice(0,10)))}</p>`:''}
  ${contextHtml(x.context)}
  ${x.plain?`<div class="plain"><strong>${t('s_plain')}</strong> ${esc(String(x.plain).replace(/^(?:EN CLAIR|IN BRIEF|IN CLEAR|EN CLARO)\s*:\s*/i,''))}</div>`: ''}
  ${chartHtml(s)}
@@ -364,7 +364,7 @@ function mediaCard(article){
 }
 
 function ageHours(){const x=parseISO(data&&(data.storiesAt||data.generatedAt));return x?(Date.now()-x.getTime())/36e5:999;}
-function isStale(){return !!data&&(!!state.selectedDate||ageHours()>36);}
+function isStale(){return !!data&&(!!state.selectedDate||!isCurrent()||ageHours()>36);}
 function banner(){
  const bar=$('info-banner'), chip=$('edition-chip');
  bar.className='alert slim';

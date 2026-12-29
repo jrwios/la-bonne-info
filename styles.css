@@ -451,3 +451,12 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 .chart-signed-track>.negative{background:var(--chart-silver)}
 .chart-signed-scale{display:flex;justify-content:space-between;font-size:.78rem;color:var(--muted);direction:ltr;margin-top:3px}
 .chart-diverging strong{font-variant-numeric:tabular-nums;white-space:nowrap;unicode-bidi:isolate}
+
+/* Ville du jour : information locale lisible même sur une image claire. */
+.daily-city .city-banner{position:relative}
+.city-clock{position:absolute;inset:auto 0 0;padding:38px 20px 16px;background:linear-gradient(transparent,rgba(10,11,12,.87));text-align:start;pointer-events:none;color:#E2E3E4;display:flex;flex-direction:column;gap:4px}
+.city-clock strong{font:600 clamp(1.75rem,4vw,2.65rem)/1.12 Georgia,serif;color:#E2C58A;text-shadow:0 2px 6px #000}
+.city-clock time{font:500 clamp(.82rem,1.4vw,1.02rem)/1.4 system-ui,sans-serif;color:#E2E3E4;text-shadow:0 1px 5px #000}
+@media(max-width:560px){.city-clock{padding:42px 15px 15px}}
+
+.city-clock{flex-direction:row;align-items:center;gap:12px}.city-clock-text{display:flex;flex-direction:column;gap:4px;min-width:0}.city-globe{width:78px;height:78px;flex:none;filter:drop-shadow(0 3px 7px #0009)}@media(max-width:560px){.city-globe{width:64px;height:64px}.city-clock{gap:9px}}

@@ -12,6 +12,20 @@
  ['مدينة اليوم: ','تصوير: ','قصّ الصورة وتعديل الألوان','Wikimedia Commons'],
  ['每日城市：','摄影：','裁剪及色彩调整','Wikimedia Commons']
  ];
+ const ZONES={toronto:'America/Toronto','bangkok-street-food':'Asia/Bangkok',shanghai:'Asia/Shanghai','chicago-metro':'America/Chicago',dubai:'Asia/Dubai',rome:'Europe/Rome','new-york-taxi':'America/New_York',tokyo:'Asia/Tokyo','mexico-street':'America/Mexico_City',rio:'America/Sao_Paulo','new-york':'America/New_York','london-offices':'Europe/London','cape-town':'Africa/Johannesburg','hong-kong-tram':'Asia/Hong_Kong',singapore:'Asia/Singapore',london:'Europe/London','new-york-park':'America/New_York',sydney:'Australia/Sydney'};
+ const LOCALES=['fr-FR','en-GB','es-ES','de-DE','it-IT','ar','zh-CN'];
+ function localClock(city,date,idx){
+  const timeZone=ZONES[city.id], locale=LOCALES[idx];
+  const day=new Intl.DateTimeFormat(locale,{timeZone,weekday:'long',day:'numeric',month:'long'}).format(date);
+  const hour=new Intl.DateTimeFormat(locale,{timeZone,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(date);
+  return {day,hour,timeZone};
+ }
+ function renderClock(city,date,idx){
+  const name=document.getElementById('daily-city-name'), time=document.getElementById('daily-city-time');
+  if(!name||!time)return;
+  const c=localClock(city,date,idx);
+  name.textContent=city.names[idx];time.textContent=c.day+' · '+c.hour;time.dateTime=date.toISOString();
+ }
  const EPOCH=Date.UTC(2026,11,28);
  function dateKey(date=new Date()){
   const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(date);
@@ -30,6 +44,7 @@
   const city=selectCity(date), lang=(document.documentElement.lang||'fr').split('-')[0];
   const idx=Math.max(0,LANGS.indexOf(lang)), label=LABELS[idx], name=city.names[idx];
   figure.hidden=photo.dataset.failed===city.id;
+  renderClock(city,date,idx);
   photo.alt=''; // The adjacent caption supplies the place and source to all readers.
   if(photo.dataset.city!==city.id){
    photo.dataset.city=city.id;delete photo.dataset.failed;figure.hidden=false;
@@ -44,14 +59,14 @@
   details.append(bold,document.createTextNode(' · '+label[1]));
   const source=document.createElement('a');safeLink(source,city.source,city.author+' / '+label[3]);
   const license=document.createElement('a');safeLink(license,city.licenseUrl,city.license);
-  details.append(source,document.createTextNode(' · '),license,document.createTextNode(' · '+label[2]));caption.append(details);
+  details.append(source,document.createTextNode(' · '),license,document.createTextNode(' · '+label[2]));const map=document.createElement('a');safeLink(map,'https://www.naturalearthdata.com/about/terms-of-use/','Natural Earth');details.append(document.createTextNode(' · '),map);caption.append(details);
  }
  // Fail closed: no photo or city attribution if the local image cannot load.
  const photo=document.getElementById('daily-city-photo');
  if(photo)photo.addEventListener('error',()=>{photo.dataset.failed=photo.dataset.city;document.getElementById('daily-city').hidden=true;});
  render();
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)render();});
- setInterval(()=>{const photo=document.getElementById('daily-city-photo');if(photo&&photo.dataset.city!==selectCity().id)render();},60000);
+ setInterval(()=>{const photo=document.getElementById('daily-city-photo'),date=new Date(),city=selectCity(date);if(photo&&photo.dataset.city!==city.id)render(date);else renderClock(city,date,Math.max(0,LANGS.indexOf((document.documentElement.lang||'fr').split('-')[0])));},1000*15);
  if(typeof MutationObserver!=='undefined')new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
- window.LBI_CITY={selectCity};
+ window.LBI_CITY={selectCity,localClock};
 })();

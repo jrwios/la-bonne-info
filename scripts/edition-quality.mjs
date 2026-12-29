@@ -1,0 +1,32 @@
+// Validation de publication : une nouvelle collecte ne remplace jamais une édition
+// exploitable lorsque le volume, les découvertes ou les traductions manquent.
+export const LANGS=['en','es','de','it','ar','zh'];
+const goodText=x=>typeof x==='string'&&x.trim().length>0;
+const sourceOK=s=>/^https:\/\//.test(s?.link||'');
+const imageOK=x=>!!x?.image?.url;
+const sentences=(x,l='fr')=>goodText(x)?Array.from(new Intl.Segmenter(l,{granularity:'sentence'}).segment(x)).filter(v=>v.segment.trim()).length:0;
+const validStory=s=>goodText(s?.title)&&goodText(s?.summary)&&goodText(s?.plain)
+ && sentences(s.context)===3&&s.stakes?.length===3&&s.stakes.every(goodText)
+ && new Set(s.stakes).size===3&&s.sources?.some(sourceOK)&&imageOK(s);
+const translatedStory=(s,l)=>{const t=s.i18n?.[l];return !!t&&['title','context','summary','plain'].every(k=>goodText(t[k]))&&sentences(t.context,l)===3&&t.stakes?.length===3&&t.stakes.every(goodText);};
+const cultureFields=['title','who','what','where','when','how','why'];
+const translatedCulture=(x,l)=>{const t=x.i18n?.[l];return !!t&&cultureFields.every(k=>goodText(t[k]))&&(!x.context||(goodText(t.context)&&sentences(t.context,l)===3&&goodText(t.description)&&goodText(t.stake)))&&(!x.relation||goodText(t.relation));};
+function unique(stories){const ids=new Set(),urls=new Set();return stories.filter(s=>{if(!s?.id||ids.has(s.id)||!s.sources?.some(sourceOK)||s.sources.some(x=>urls.has(x.link)))return false;ids.add(s.id);s.sources.forEach(x=>urls.add(x.link));return true;});}
+export function quality(edition){
+ const problems=[];
+ const general=unique([...(edition.stories?.france||[]),...(edition.stories?.monde||[])]);
+ const valid=general.filter(s=>validStory(s)&&LANGS.every(l=>translatedStory(s,l)));
+ const negative=valid.filter(s=>s.valence==='negative'),positive=valid.filter(s=>s.valence==='positive');
+ if(general.length<20)problems.push('moins de 20 synthèses');
+ if(positive.length<10||negative.length<10)problems.push('moins de 10 nouvelles positives et 10 négatives intégralement traduites');
+ if(general.some(s=>!validStory(s)||!LANGS.every(l=>translatedStory(s,l))))problems.push('synthèses de réserve invalides ou non traduites');
+ if(!edition.lead?.storyId||!valid.some(s=>s.id===edition.lead.storyId))problems.push('une absente/non traduite');
+ const local=unique(edition.localEditions?.['52']?.stories||[]).filter(s=>!s.validUntil||s.validUntil>=edition.date);
+ const loc=local.filter(s=>validStory(s)&&LANGS.every(l=>translatedStory(s,l)));
+ const has=(l,p)=>loc.filter(s=>s.localArea?.level===l&&p(s.localArea)).length;
+ if(has('region',a=>a.region==='52')<1||has('department',a=>a.department==='85')<1||has('commune',a=>a.communeCode==='85146')<3)problems.push('couverture Montaigu incomplète');
+ if(local.some(s=>!validStory(s)||!LANGS.every(l=>translatedStory(s,l))))problems.push('réserve locale incomplètement traduite');
+ const cultural=[edition.history?.[0],edition.song,edition.film,edition.artworks?.find(x=>x.kind==='photo'),edition.artworks?.find(x=>x.kind==='classic')];
+ if(!edition.feast?.name||cultural.some(x=>!x||!cultureFields.every(k=>goodText(x[k]))||!imageOK(x)||!/^https:\/\//.test(x.sourceUrl||'')||!LANGS.every(l=>translatedCulture(x,l))))problems.push('éphéméride ou 4 découvertes illustrées et traduites incomplètes');
+ return {ok:!problems.length,problems,general:general.length,positive:positive.length,negative:negative.length,local:loc.length};
+}

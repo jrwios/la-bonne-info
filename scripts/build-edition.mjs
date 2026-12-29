@@ -10,6 +10,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { buildDailyCulture } from './daily-culture.mjs';
 import { translateEdition } from './translate-edition.mjs';
+import {quality} from './edition-quality.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const MAX_AGE_H = 36;
@@ -18,7 +19,7 @@ const PER_FEED = 8;
 // suivant son lieu et son actualité. Les 10 nouvelles positives et 10 négatives sont
 // sélectionnées à l'affichage, sans inventer ni reclasser les faits pour remplir un quota.
 const TARGET = { france: 14, monde: 14, local: 12 };
-const EDITORIAL_VERSION = 'contexte-3-enjeux-3-ton-adulte-une-local-graphiques-v7';
+const EDITORIAL_VERSION = 'contexte-3-enjeux-3-ton-adulte-une-local-graphiques-v8';
 const TOPICS = new Set(['politique', 'economie', 'societe', 'justice', 'sport', 'culture', 'sciences_tech', 'sante', 'environnement', 'international']);
 // Fournisseurs d'IA, essayés dans cet ordre. Il suffit d'en avoir un ; avec plusieurs, le suivant prend le relais
 // quand le précédent est surchargé ou en panne.
@@ -624,6 +625,7 @@ const monitored = new Set([...fr,...mo].filter(r=>r.ok).map(r=>frenchOutlet(r.na
 const measuredAt = new Date().toISOString();
 const news = { france: interleave(fr, TARGET.france), monde: interleave(mo, TARGET.monde) };
 const sources = [...fr,...mo,...localResults].map(r => ({ name: r.name + ' (' + r.country + ')', url: r.url, ok: r.ok, count: r.items.length }));
+const dailyCulturePromise = buildDailyCulture({today,prev,stories:prev?.stories||{},get,claude,parseJson,HAS_AI}).catch(e=>{console.warn('Culture du jour indisponible :',e.message);return null;});
 
 let stories = prev?.stories || { france: [], monde: [] };
 let localEditions = prev?.date === today ? (prev?.localEditions || {}) : {};
@@ -635,7 +637,7 @@ const newHash = sha(EDITORIAL_VERSION + '##' + today + '##' + [...monitored].sor
 
 if (!HAS_AI) {
   console.warn("Aucune clé d'IA : pas de nouvelle synthèse ; titres bruts si aucune synthèse précédente.");
-} else if (newHash === inputHash && stories.france?.length) {
+} else if (newHash === inputHash && quality(prev||{}).ok) {
   console.log('Aucun nouvel article depuis la dernière analyse : synthèses conservées.');
   synthStatus = 'conservée';
   if (prev?.date===today) lead=prev?.lead||null;
@@ -643,16 +645,17 @@ if (!HAS_AI) {
   console.warn('Aucun article récupéré : synthèses précédentes conservées.');
 } else {
   try {
-    let sf = [], sm = [], sl = [];
-    try { sf = await synthesize('france', pool, TARGET.france, monitored, measuredAt); } catch (e) { console.warn('Synthèse France KO :', e.message); }
-    try { sm = await synthesize('monde', pool, TARGET.monde, monitored, measuredAt);
-      const seen = new Set(sf.flatMap(s => s.sources.map(x => x.link)));
-      sm = sm.filter(s => !s.sources.some(x => seen.has(x.link)));
-    } catch (e) { console.warn('Synthèse Monde KO :', e.message); }
-    try { sl = await synthesize('local', localPool, TARGET.local);
-      const seen = new Set([...sf,...sm].flatMap(s => s.sources.map(x => x.link)));
-      sl = sl.filter(s => !s.sources.some(x => seen.has(x.link))).map(s=>({...s,localArea:classifyLocal(s,communes)})).filter(s=>s.localArea);
-    } catch (e) { console.warn('Synthèse locale KO :', e.message); }
+    const collected = await Promise.allSettled([
+      synthesize('france',pool,TARGET.france,monitored,measuredAt),
+      synthesize('monde',pool,TARGET.monde,monitored,measuredAt),
+      synthesize('local',localPool,TARGET.local)
+    ]);
+    const result=(i)=>{if(collected[i].status==='fulfilled')return collected[i].value;console.warn('Synthèse KO :',collected[i].reason?.message);return [];};
+    let sf=result(0),sm=result(1),sl=result(2);
+    let seen=new Set(sf.flatMap(s=>s.sources.map(x=>x.link)));
+    sm=sm.filter(s=>!s.sources.some(x=>seen.has(x.link)));
+    seen=new Set([...sf,...sm].flatMap(s=>s.sources.map(x=>x.link)));
+    sl=sl.filter(s=>!s.sources.some(x=>seen.has(x.link))).map(s=>({...s,localArea:classifyLocal(s,communes)})).filter(s=>s.localArea);
     lead=chooseLead(sf,sm);
     await Promise.all([addImages(sf), addImages(sm), addImages(sl)]);
     if (sf.length + sm.length + sl.length > 0) {
@@ -685,7 +688,7 @@ await updateFuelHistory();
 const keepPrev = prev && prev.date === today;
 let history = keepPrev ? prev?.history || [] : [], artworks = keepPrev ? prev?.artworks || [] : [], feast = keepPrev ? prev?.feast || null : null, song = keepPrev ? prev?.song || null : null, film = keepPrev ? prev?.film || null : null;
 try {
-  const daily = await buildDailyCulture({today,prev,stories,get,claude,parseJson,HAS_AI});
+  const daily = await dailyCulturePromise;
   if (Array.isArray(daily?.history) && daily.history.length) history = daily.history;
   if (Array.isArray(daily?.artworks) && daily.artworks.length) artworks = daily.artworks;
   if (daily?.feast?.name) feast = daily.feast;
@@ -716,6 +719,16 @@ const edition = {
 
 try { await translateEdition({edition,prev,claude,parseJson,HAS_AI}); } catch (e) { console.warn('Traduction KO :', e.message); }
 
+// Fail closed: the workflow must never write an incomplete public edition.
+const check=quality(edition);
+if(!check.ok){
+  console.error('ÉDITION NON PUBLIÉE : '+check.problems.join(' ; '));
+  console.error(JSON.stringify(check));
+  process.exitCode=1;
+  process.exit(1);
+}
+edition.status='complète';
+edition.quality=check;
 const dataDir = new URL('data/', ROOT);
 await mkdir(new URL('editions/', dataDir), { recursive: true });
 const json = JSON.stringify(edition, null, 2);
