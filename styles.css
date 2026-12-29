@@ -553,3 +553,12 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 .story-visual-carousel>.cover-photo img,#current-story>.cover-photo img,.cover-photo img{width:100%;height:auto;aspect-ratio:auto;max-height:min(72vh,620px);object-fit:cover;object-position:center;background:transparent;display:block;border-radius:4px}
 .story-visual-carousel>.cover-full-frame img,#current-story>.cover-full-frame img,.cover-full-frame img{width:100%;height:auto;aspect-ratio:auto;max-height:none;object-fit:contain;background:transparent;display:block;border-radius:4px}
 @media(max-width:760px){.story-visual-carousel>.cover-photo img,#current-story>.cover-photo img,.cover-photo img{max-height:min(78vh,600px);max-height:min(78svh,600px);width:100%;height:auto;aspect-ratio:auto;object-fit:cover}.story-visual-carousel>.cover-full-frame img,#current-story>.cover-full-frame img{max-height:none;aspect-ratio:auto}}
+
+/* Le texte de la ville est dans la légende, jamais superposé à la photo. */
+.city-clock{position:relative;inset:auto;z-index:1;display:flex;flex-direction:row;align-items:flex-end;gap:14px;padding:8px 18px 4px;background:#101112;text-align:start;pointer-events:auto;color:#E2E3E4;min-height:62px}
+.city-clock .city-globe-zoom{position:relative;margin-top:-104px;align-self:flex-end;background:#101112;border-radius:50%;filter:drop-shadow(0 3px 7px #0008)}
+.city-clock-text{min-width:0;padding:4px 0 2px;gap:4px;overflow-wrap:anywhere;align-self:center}
+.city-clock strong{font:650 clamp(1.05rem,2.4vw,1.45rem)/1.18 Georgia,serif;color:#E2C58A;text-shadow:none}
+.city-clock time{font:500 clamp(.74rem,1.4vw,.92rem)/1.35 system-ui,sans-serif;color:#E2E3E4;text-shadow:none}
+@media(max-width:560px){.city-clock{padding:7px 10px 4px;gap:9px;min-height:64px}.city-clock .city-globe-zoom{margin-top:-76px}.city-clock strong{font-size:clamp(1rem,4.4vw,1.28rem)}.city-clock time{font-size:.77rem}}
+@media(max-width:340px){.city-clock{padding-inline:7px;gap:7px}.city-clock strong{font-size:1rem}}

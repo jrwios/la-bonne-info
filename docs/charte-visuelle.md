@@ -10,3 +10,7 @@
 - Vérifier le rendu à la largeur d'un téléphone (environ 360 à 430 px), d'une tablette et sur ordinateur, notamment avec une photo originale 4:3 (Maison-Blanche, article Cuba), une image 16:9 et un portrait. Aucun débordement horizontal.
 
 Cette règle s'applique aux nouvelles illustrations et à toute refonte du site.
+
+## Photographie d’accueil
+
+La ville, le pays, la date et l’heure locale figurent dans une légende discrète sous la photographie, jamais sur sa composition. Le globe LBI conserve son animation, son zoom et son repère géographique au bord inférieur de l’image.
