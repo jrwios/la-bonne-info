@@ -9,12 +9,13 @@ const publicRole=/président|ministre|député|sénateur|maire|parlementaire|pol
 export function extractActors(raw,items,indices){
  if(!Array.isArray(raw))return [];
  const seen=new Set(),allowed=new Set(indices),out=[];
- for(const a of raw.slice(0,4)){
+ for(const a of raw.slice(0,6)){
   if(!['person','organization','role'].includes(a?.kind)||!allowed.has(Number(a.source)))continue;
   const src=items[Number(a.source)-1],name=clean(a.name,100),role=clean(a.role,140),n=norm(name);
   if(!name||!role||!n||seen.has(n)||!src?.link||!norm(src.title+' '+src.summary).includes(n))continue;
   if(a.kind==='person'&&(!a.publicFigure||!publicRole.test(role)))continue;
-  seen.add(n);out.push({kind:a.kind,name,role,sourceUrl:src.link,source:src.source,nationality:a.nationality==='FR'?'FR':null,image:null});
+  const party=clean(a.party,120),verifiedParty=party&&norm(src.title+' '+src.summary).includes(norm(party))?party:null;
+  seen.add(n);out.push({kind:a.kind,name,role,sourceUrl:src.link,source:src.source,nationality:a.nationality==='FR'?'FR':null,...(verifiedParty?{party:verifiedParty,partySource:src.link}:{}),image:null});
  }
  return out;
 }
@@ -48,7 +49,7 @@ export async function hydrateActorImages(stories,previous,get){
  for(const s of [...(previous?.stories?.france||[]),...(previous?.stories?.monde||[]),...Object.values(previous?.localEditions||{}).flatMap(x=>x.stories||[])])for(const a of s.actors||[])if(a.kind==='person'&&openImage(a.image))known.set(norm(a.name),a);
  for(const s of stories||[])for(const a of s.actors||[]){
   if(a.kind!=='person')continue;const n=norm(a.name),old=known.get(n);
-  if(old){a.image=old.image;a.nationality=a.nationality||old.nationality||null;continue;}
+  if(old){a.image=old.image;a.nationality=a.nationality||old.nationality||null;if(!a.party&&old.party&&old.partySource){a.party=old.party;a.partySource=old.partySource;}continue;}
   if(!lookup.has(n))lookup.set(n,[]);lookup.get(n).push(a);
  }
  const entries=[...lookup.values()];let next=0;

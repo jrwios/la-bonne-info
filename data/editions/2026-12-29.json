@@ -118,19 +118,14 @@
           }
         ],
         "image": {
-          "url": "https://www.humanite.fr/wp-content/uploads/2024/04/9.jpg?w=672",
-          "credit": "L'Humanité",
-          "link": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-des-frappes-menees-en-violation-du-droit-international",
-          "origin": "rss",
-          "kind": "source"
+          "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cuba_Nasa.jpg",
+          "credit": "NASA / MODIS · Cuba, 10 juin 2001 (image géographique d’archive)",
+          "link": "https://commons.wikimedia.org/wiki/File:Cuba_Nasa.jpg",
+          "origin": "archive",
+          "kind": "archive",
+          "license": "Public domain"
         },
-        "summaryImage": {
-          "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/28/17/screenshot-2026-12-28-at-17.13.jpg?VersionId=eaugt6TioTulguB83wMk8cGV7bW2XTPm",
-          "credit": "Le JDD",
-          "link": "https://www.lejdd.fr/politique/le-socialo-communisme-mene-toujours-au-malheur-des-peuples-kasbarian-tacle-melenchon-sur-cuba-192435",
-          "origin": "rss",
-          "kind": "source"
-        },
+        "summaryImage": null,
         "i18n": {
           "en": {
             "title": "US strikes on Cuba: strong reactions and rallies in France",
@@ -149,7 +144,21 @@
             "actorRoles": [
               "President of the United States",
               "President of France",
-              "Authorities of the country affected"
+              "Authorities of the country affected",
+              "Member of Parliament for Eure-et-Loir, former minister",
+              "Co-founder of La France insoumise, co-chair of the La Boétie Institute"
+            ],
+            "actorParties": [
+              "Republican Party",
+              "Founder of En Marche! (Renaissance)",
+              "",
+              "Together for the Republic group (affiliated)",
+              "La France insoumise (LFI)"
+            ],
+            "backgroundTexts": [
+              "Fidel Castro and Argentine revolutionary Ernesto “Che” Guevara help overthrow Fulgencio Batista’s regime. Cuba subsequently draws closer to the Soviet Union.",
+              "Washington imposes a trade embargo on Cuba, sharply restricting trade. The policy becomes a lasting source of tension between the two countries.",
+              "The presence of Soviet nuclear missiles in Cuba triggers a crisis between Washington and Moscow. A diplomatic agreement averts nuclear war."
             ]
           },
           "es": {
@@ -169,7 +178,21 @@
             "actorRoles": [
               "Presidente de Estados Unidos",
               "Presidente de Francia",
-              "Autoridades del país afectado"
+              "Autoridades del país afectado",
+              "Diputado de Eure-et-Loir, exministro",
+              "Cofundador de La France insoumise, copresidente del Instituto La Boétie"
+            ],
+            "actorParties": [
+              "Partido Republicano",
+              "Fundador de En Marche! (Renaissance)",
+              "",
+              "Grupo Ensemble pour la République (afiliado)",
+              "La France insoumise (LFI)"
+            ],
+            "backgroundTexts": [
+              "Fidel Castro y el revolucionario argentino Ernesto «Che» Guevara participan en el derrocamiento del régimen de Fulgencio Batista. Cuba se acerca después a la Unión Soviética.",
+              "Washington impone un embargo comercial a Cuba que restringe fuertemente el comercio. Esta política se convierte en una fuente duradera de tensión entre ambos países.",
+              "La presencia de misiles nucleares soviéticos en Cuba desencadena una crisis entre Washington y Moscú. Un acuerdo diplomático evita una guerra nuclear."
             ]
           },
           "de": {
@@ -189,7 +212,21 @@
             "actorRoles": [
               "Präsident der Vereinigten Staaten",
               "Präsident Frankreichs",
-              "Behörden des betroffenen Landes"
+              "Behörden des betroffenen Landes",
+              "Abgeordneter für Eure-et-Loir, ehemaliger Minister",
+              "Mitgründer von La France insoumise, Ko-Vorsitzender des Instituts La Boétie"
+            ],
+            "actorParties": [
+              "Republikanische Partei",
+              "Gründer von En Marche! (Renaissance)",
+              "",
+              "Fraktion Ensemble pour la République (assoziiert)",
+              "La France insoumise (LFI)"
+            ],
+            "backgroundTexts": [
+              "Fidel Castro und der argentinische Revolutionär Ernesto „Che“ Guevara wirken am Sturz des Regimes von Fulgencio Batista mit. Kuba nähert sich danach der Sowjetunion an.",
+              "Washington verhängt ein Handelsembargo gegen Kuba und schränkt den Handel stark ein. Die Politik wird zu einer dauerhaften Quelle der Spannungen zwischen beiden Ländern.",
+              "Sowjetische Atomraketen auf Kuba lösen eine Krise zwischen Washington und Moskau aus. Eine diplomatische Einigung verhindert einen Atomkrieg."
             ]
           },
           "it": {
@@ -209,7 +246,21 @@
             "actorRoles": [
               "Presidente degli Stati Uniti",
               "Presidente della Repubblica francese",
-              "Autorità del paese interessato"
+              "Autorità del paese interessato",
+              "Deputato dell’Eure-et-Loir, ex ministro",
+              "Cofondatore di La France insoumise, copresidente dell’Istituto La Boétie"
+            ],
+            "actorParties": [
+              "Partito Repubblicano",
+              "Fondatore di En Marche! (Renaissance)",
+              "",
+              "Gruppo Ensemble pour la République (apparentato)",
+              "La France insoumise (LFI)"
+            ],
+            "backgroundTexts": [
+              "Fidel Castro e il rivoluzionario argentino Ernesto «Che» Guevara partecipano al rovesciamento del regime di Fulgencio Batista. Cuba si avvicina poi all’Unione Sovietica.",
+              "Washington impone un embargo commerciale a Cuba, limitando drasticamente gli scambi. Questa politica diventa un motivo duraturo di tensione tra i due paesi.",
+              "La presenza di missili nucleari sovietici a Cuba scatena una crisi tra Washington e Mosca. Un accordo diplomatico evita una guerra nucleare."
             ]
           },
           "ar": {
@@ -229,7 +280,21 @@
             "actorRoles": [
               "رئيس الولايات المتحدة",
               "رئيس الجمهورية الفرنسية",
-              "سلطات البلد المعني"
+              "سلطات البلد المعني",
+              "نائب عن إقليم أور ولوار ووزير سابق",
+              "أحد مؤسسي فرنسا الأبية والرئيس المشارك لمعهد لا بويتي"
+            ],
+            "actorParties": [
+              "الحزب الجمهوري",
+              "مؤسس En Marche! (Renaissance)",
+              "",
+              "مجموعة «معاً من أجل الجمهورية» (منتسب)",
+              "فرنسا الأبية (LFI)"
+            ],
+            "backgroundTexts": [
+              "شارك فيدل كاسترو والثوري الأرجنتيني إرنستو «تشي» غيفارا في إسقاط نظام فولغينسيو باتيستا. ثم تقاربت كوبا مع الاتحاد السوفيتي.",
+              "فرضت واشنطن حظراً تجارياً على كوبا، فقيّدت التجارة بشدة. وأصبحت هذه السياسة مصدراً دائماً للتوتر بين البلدين.",
+              "أدى وجود صواريخ نووية سوفيتية في كوبا إلى أزمة بين واشنطن وموسكو. وجنّب اتفاق دبلوماسي الطرفين حرباً نووية."
             ]
           },
           "zh": {
@@ -249,17 +314,31 @@
             "actorRoles": [
               "美国总统",
               "法国总统",
-              "事发国当局"
+              "事发国当局",
+              "厄尔-卢瓦省国民议会议员、前部长",
+              "不屈法国共同创始人、拉博埃蒂研究所联合主席"
+            ],
+            "actorParties": [
+              "共和党",
+              "En Marche!（Renaissance）创始人",
+              "",
+              "“共同保卫共和国”议会党团（关联成员）",
+              "不屈法国（LFI）"
+            ],
+            "backgroundTexts": [
+              "菲德尔·卡斯特罗和阿根廷革命者埃内斯托·“切”·格瓦拉参与推翻富尔亨西奥·巴蒂斯塔政权。随后古巴与苏联关系日益密切。",
+              "华盛顿对古巴实施贸易禁运，严重限制贸易往来。这一政策成为两国长期紧张的根源之一。",
+              "苏联核导弹在古巴的存在引发华盛顿与莫斯科之间的危机。外交协议避免了核战争。"
             ]
           }
         },
         "i18nMeta": {
-          "en": "c5173f6fb898d50e0ffb5d5d3a59a2d4c8d273cf9ee95fdf725347047aa7326a",
-          "es": "c5173f6fb898d50e0ffb5d5d3a59a2d4c8d273cf9ee95fdf725347047aa7326a",
-          "de": "c5173f6fb898d50e0ffb5d5d3a59a2d4c8d273cf9ee95fdf725347047aa7326a",
-          "it": "c5173f6fb898d50e0ffb5d5d3a59a2d4c8d273cf9ee95fdf725347047aa7326a",
-          "ar": "c5173f6fb898d50e0ffb5d5d3a59a2d4c8d273cf9ee95fdf725347047aa7326a",
-          "zh": "c5173f6fb898d50e0ffb5d5d3a59a2d4c8d273cf9ee95fdf725347047aa7326a"
+          "en": "0e23c1e2348bdf1c8780eabd00777de6424a2ed330800190456e70d2d72de8b7",
+          "es": "0e23c1e2348bdf1c8780eabd00777de6424a2ed330800190456e70d2d72de8b7",
+          "de": "0e23c1e2348bdf1c8780eabd00777de6424a2ed330800190456e70d2d72de8b7",
+          "it": "0e23c1e2348bdf1c8780eabd00777de6424a2ed330800190456e70d2d72de8b7",
+          "ar": "0e23c1e2348bdf1c8780eabd00777de6424a2ed330800190456e70d2d72de8b7",
+          "zh": "0e23c1e2348bdf1c8780eabd00777de6424a2ed330800190456e70d2d72de8b7"
         },
         "editorialOrigin": "verified-edition",
         "priorityTitle": "Cuba : tensions diplomatiques après les frappes américaines",
@@ -272,27 +351,33 @@
             "i18n": {
               "en": {
                 "name": "Donald Trump",
-                "role": "President of the United States"
+                "role": "President of the United States",
+                "party": "Republican Party"
               },
               "es": {
                 "name": "Donald Trump",
-                "role": "Presidente de Estados Unidos"
+                "role": "Presidente de Estados Unidos",
+                "party": "Partido Republicano"
               },
               "de": {
                 "name": "Donald Trump",
-                "role": "Präsident der Vereinigten Staaten"
+                "role": "Präsident der Vereinigten Staaten",
+                "party": "Republikanische Partei"
               },
               "it": {
                 "name": "Donald Trump",
-                "role": "Presidente degli Stati Uniti"
+                "role": "Presidente degli Stati Uniti",
+                "party": "Partito Repubblicano"
               },
               "ar": {
                 "name": "Donald Trump",
-                "role": "رئيس الولايات المتحدة"
+                "role": "رئيس الولايات المتحدة",
+                "party": "الحزب الجمهوري"
               },
               "zh": {
                 "name": "Donald Trump",
-                "role": "美国总统"
+                "role": "美国总统",
+                "party": "共和党"
               }
             },
             "sourceUrl": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
@@ -302,7 +387,9 @@
               "credit": "Daniel Torok / Wikimedia Commons",
               "license": "Public domain",
               "licenseUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
-            }
+            },
+            "party": "Parti républicain",
+            "partySource": "https://www.whitehouse.gov/presidents/donald-j-trump/"
           },
           {
             "kind": "person",
@@ -311,27 +398,33 @@
             "i18n": {
               "en": {
                 "name": "Emmanuel Macron",
-                "role": "President of France"
+                "role": "President of France",
+                "party": "Founder of En Marche! (Renaissance)"
               },
               "es": {
                 "name": "Emmanuel Macron",
-                "role": "Presidente de Francia"
+                "role": "Presidente de Francia",
+                "party": "Fundador de En Marche! (Renaissance)"
               },
               "de": {
                 "name": "Emmanuel Macron",
-                "role": "Präsident Frankreichs"
+                "role": "Präsident Frankreichs",
+                "party": "Gründer von En Marche! (Renaissance)"
               },
               "it": {
                 "name": "Emmanuel Macron",
-                "role": "Presidente della Repubblica francese"
+                "role": "Presidente della Repubblica francese",
+                "party": "Fondatore di En Marche! (Renaissance)"
               },
               "ar": {
                 "name": "Emmanuel Macron",
-                "role": "رئيس الجمهورية الفرنسية"
+                "role": "رئيس الجمهورية الفرنسية",
+                "party": "مؤسس En Marche! (Renaissance)"
               },
               "zh": {
                 "name": "Emmanuel Macron",
-                "role": "法国总统"
+                "role": "法国总统",
+                "party": "En Marche!（Renaissance）创始人"
               }
             },
             "sourceUrl": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-des-frappes-menees-en-violation-du-droit-international",
@@ -342,7 +435,9 @@
               "license": "Public domain",
               "licenseUrl": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg"
             },
-            "nationality": "FR"
+            "nationality": "FR",
+            "party": "Fondateur d’En Marche ! (Renaissance)",
+            "partySource": "https://www.elysee.fr/emmanuel-macron"
           },
           {
             "kind": "organization",
@@ -376,6 +471,128 @@
             },
             "sourceUrl": "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba",
             "image": null
+          },
+          {
+            "kind": "person",
+            "name": "Guillaume Kasbarian",
+            "role": "Député d’Eure-et-Loir, ancien ministre",
+            "party": "Groupe Ensemble pour la République (apparenté)",
+            "sourceUrl": "https://www.lejdd.fr/politique/le-socialo-communisme-mene-toujours-au-malheur-des-peuples-kasbarian-tacle-melenchon-sur-cuba-192435",
+            "partySource": "https://www.assemblee-nationale.fr/dyn/deputes/PA719372/fonctions",
+            "nationality": "FR",
+            "image": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Guillaume_Kasbarian_May_2025.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Guillaume_Kasbarian_May_2025.jpg",
+              "credit": "Office of the President, Republic of China (Taiwan) / Wikimedia Commons",
+              "license": "CC0",
+              "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+            },
+            "i18n": {
+              "en": {
+                "name": "Guillaume Kasbarian",
+                "role": "Member of Parliament for Eure-et-Loir, former minister",
+                "party": "Together for the Republic group (affiliated)"
+              },
+              "es": {
+                "name": "Guillaume Kasbarian",
+                "role": "Diputado de Eure-et-Loir, exministro",
+                "party": "Grupo Ensemble pour la République (afiliado)"
+              },
+              "de": {
+                "name": "Guillaume Kasbarian",
+                "role": "Abgeordneter für Eure-et-Loir, ehemaliger Minister",
+                "party": "Fraktion Ensemble pour la République (assoziiert)"
+              },
+              "it": {
+                "name": "Guillaume Kasbarian",
+                "role": "Deputato dell’Eure-et-Loir, ex ministro",
+                "party": "Gruppo Ensemble pour la République (apparentato)"
+              },
+              "ar": {
+                "name": "Guillaume Kasbarian",
+                "role": "نائب عن إقليم أور ولوار ووزير سابق",
+                "party": "مجموعة «معاً من أجل الجمهورية» (منتسب)"
+              },
+              "zh": {
+                "name": "Guillaume Kasbarian",
+                "role": "厄尔-卢瓦省国民议会议员、前部长",
+                "party": "“共同保卫共和国”议会党团（关联成员）"
+              }
+            }
+          },
+          {
+            "kind": "person",
+            "name": "Jean-Luc Mélenchon",
+            "role": "Cofondateur de La France insoumise, coprésident de l’Institut La Boétie",
+            "party": "La France insoumise (LFI)",
+            "sourceUrl": "https://www.lejdd.fr/politique/le-socialo-communisme-mene-toujours-au-malheur-des-peuples-kasbarian-tacle-melenchon-sur-cuba-192435",
+            "partySource": "https://lafranceinsoumise.fr/assemblee-representative-du-12-avril-2026/",
+            "nationality": "FR",
+            "image": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/JLMelenchon23.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:JLMelenchon23.jpg",
+              "credit": "AntoineIDE / Wikimedia Commons",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+            },
+            "i18n": {
+              "en": {
+                "name": "Jean-Luc Mélenchon",
+                "role": "Co-founder of La France insoumise, co-chair of the La Boétie Institute",
+                "party": "La France insoumise (LFI)"
+              },
+              "es": {
+                "name": "Jean-Luc Mélenchon",
+                "role": "Cofundador de La France insoumise, copresidente del Instituto La Boétie",
+                "party": "La France insoumise (LFI)"
+              },
+              "de": {
+                "name": "Jean-Luc Mélenchon",
+                "role": "Mitgründer von La France insoumise, Ko-Vorsitzender des Instituts La Boétie",
+                "party": "La France insoumise (LFI)"
+              },
+              "it": {
+                "name": "Jean-Luc Mélenchon",
+                "role": "Cofondatore di La France insoumise, copresidente dell’Istituto La Boétie",
+                "party": "La France insoumise (LFI)"
+              },
+              "ar": {
+                "name": "Jean-Luc Mélenchon",
+                "role": "أحد مؤسسي فرنسا الأبية والرئيس المشارك لمعهد لا بويتي",
+                "party": "فرنسا الأبية (LFI)"
+              },
+              "zh": {
+                "name": "Jean-Luc Mélenchon",
+                "role": "不屈法国共同创始人、拉博埃蒂研究所联合主席",
+                "party": "不屈法国（LFI）"
+              }
+            }
+          }
+        ],
+        "background": [
+          {
+            "year": "1959",
+            "text": "Fidel Castro et Ernesto « Che » Guevara, révolutionnaire argentin, participent au renversement du régime de Fulgencio Batista. Cuba se rapproche ensuite de l’Union soviétique.",
+            "source": {
+              "name": "PBS — Che Guevara",
+              "link": "https://www.pbs.org/wgbh/americanexperience/features/castro-che-guevara-1928-1967/"
+            }
+          },
+          {
+            "year": "1962",
+            "text": "Washington impose un embargo commercial à Cuba : les échanges sont fortement restreints. Cette politique devient un point durable de tension entre les deux pays.",
+            "source": {
+              "name": "Proclamation 3447 — États-Unis",
+              "link": "https://www.govinfo.gov/app/details/STATUTE-76/STATUTE-76-Pg1446"
+            }
+          },
+          {
+            "year": "1962",
+            "text": "La présence de missiles nucléaires soviétiques à Cuba déclenche une crise entre Washington et Moscou. Un accord diplomatique permet d’éviter une guerre nucléaire.",
+            "source": {
+              "name": "Office of the Historian — crise des missiles de Cuba",
+              "link": "https://history.state.gov/milestones/1961-1968/cuban-missile-crisis"
+            }
           }
         ]
       },
@@ -2307,6 +2524,10 @@
             "actorRoles": [
               "President of the United States",
               "Industry affected by the measure"
+            ],
+            "actorParties": [
+              "Republican Party",
+              ""
             ]
           },
           "es": {
@@ -2323,6 +2544,10 @@
             "actorRoles": [
               "Presidente de Estados Unidos",
               "Sector afectado por la medida"
+            ],
+            "actorParties": [
+              "Partido Republicano",
+              ""
             ]
           },
           "de": {
@@ -2339,6 +2564,10 @@
             "actorRoles": [
               "Präsident der Vereinigten Staaten",
               "Von der Maßnahme betroffene Branche"
+            ],
+            "actorParties": [
+              "Republikanische Partei",
+              ""
             ]
           },
           "it": {
@@ -2355,6 +2584,10 @@
             "actorRoles": [
               "Presidente degli Stati Uniti",
               "Settore interessato dalla misura"
+            ],
+            "actorParties": [
+              "Partito Repubblicano",
+              ""
             ]
           },
           "ar": {
@@ -2371,6 +2604,10 @@
             "actorRoles": [
               "رئيس الولايات المتحدة",
               "القطاع المتأثر بالإجراء"
+            ],
+            "actorParties": [
+              "الحزب الجمهوري",
+              ""
             ]
           },
           "zh": {
@@ -2387,6 +2624,10 @@
             "actorRoles": [
               "美国总统",
               "受政策影响的行业"
+            ],
+            "actorParties": [
+              "共和党",
+              ""
             ]
           }
         },
@@ -2394,12 +2635,12 @@
         "valence": "negative",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "00af56a70179dbd40beeb436a9cf83484b9c8c9a3085c19f8bbbb5d2ba9b355e",
-          "es": "00af56a70179dbd40beeb436a9cf83484b9c8c9a3085c19f8bbbb5d2ba9b355e",
-          "de": "00af56a70179dbd40beeb436a9cf83484b9c8c9a3085c19f8bbbb5d2ba9b355e",
-          "it": "00af56a70179dbd40beeb436a9cf83484b9c8c9a3085c19f8bbbb5d2ba9b355e",
-          "ar": "00af56a70179dbd40beeb436a9cf83484b9c8c9a3085c19f8bbbb5d2ba9b355e",
-          "zh": "00af56a70179dbd40beeb436a9cf83484b9c8c9a3085c19f8bbbb5d2ba9b355e"
+          "en": "af5bc9e40f4012f87ace2cb2a3b47b33f5dd5167804efd9e55c54e4a3829af4a",
+          "es": "af5bc9e40f4012f87ace2cb2a3b47b33f5dd5167804efd9e55c54e4a3829af4a",
+          "de": "af5bc9e40f4012f87ace2cb2a3b47b33f5dd5167804efd9e55c54e4a3829af4a",
+          "it": "af5bc9e40f4012f87ace2cb2a3b47b33f5dd5167804efd9e55c54e4a3829af4a",
+          "ar": "af5bc9e40f4012f87ace2cb2a3b47b33f5dd5167804efd9e55c54e4a3829af4a",
+          "zh": "af5bc9e40f4012f87ace2cb2a3b47b33f5dd5167804efd9e55c54e4a3829af4a"
         },
         "actors": [
           {
@@ -2409,27 +2650,33 @@
             "i18n": {
               "en": {
                 "name": "Donald Trump",
-                "role": "President of the United States"
+                "role": "President of the United States",
+                "party": "Republican Party"
               },
               "es": {
                 "name": "Donald Trump",
-                "role": "Presidente de Estados Unidos"
+                "role": "Presidente de Estados Unidos",
+                "party": "Partido Republicano"
               },
               "de": {
                 "name": "Donald Trump",
-                "role": "Präsident der Vereinigten Staaten"
+                "role": "Präsident der Vereinigten Staaten",
+                "party": "Republikanische Partei"
               },
               "it": {
                 "name": "Donald Trump",
-                "role": "Presidente degli Stati Uniti"
+                "role": "Presidente degli Stati Uniti",
+                "party": "Partito Repubblicano"
               },
               "ar": {
                 "name": "Donald Trump",
-                "role": "رئيس الولايات المتحدة"
+                "role": "رئيس الولايات المتحدة",
+                "party": "الحزب الجمهوري"
               },
               "zh": {
                 "name": "Donald Trump",
-                "role": "美国总统"
+                "role": "美国总统",
+                "party": "共和党"
               }
             },
             "sourceUrl": "https://www.humanite.fr/en-debat/donald-trump/le-noel-camembert-de-donald-trump",
@@ -2439,7 +2686,9 @@
               "credit": "Daniel Torok / Wikimedia Commons",
               "license": "Public domain",
               "licenseUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
-            }
+            },
+            "party": "Parti républicain",
+            "partySource": "https://www.whitehouse.gov/presidents/donald-j-trump/"
           },
           {
             "kind": "role",
@@ -2567,6 +2816,10 @@
             "actorRoles": [
               "Former Prime Minister of Bangladesh",
               "Authority involved in her return"
+            ],
+            "actorParties": [
+              "Awami League",
+              ""
             ]
           },
           "es": {
@@ -2583,6 +2836,10 @@
             "actorRoles": [
               "Ex primera ministra de Bangladés",
               "Autoridad implicada en su regreso"
+            ],
+            "actorParties": [
+              "Liga Awami",
+              ""
             ]
           },
           "de": {
@@ -2599,6 +2856,10 @@
             "actorRoles": [
               "Ehemalige Premierministerin Bangladeschs",
               "Für ihre Rückkehr zuständige Behörde"
+            ],
+            "actorParties": [
+              "Awami-Liga",
+              ""
             ]
           },
           "it": {
@@ -2615,6 +2876,10 @@
             "actorRoles": [
               "Ex prima ministra del Bangladesh",
               "Autorità coinvolta nel suo ritorno"
+            ],
+            "actorParties": [
+              "Lega Awami",
+              ""
             ]
           },
           "ar": {
@@ -2631,6 +2896,10 @@
             "actorRoles": [
               "رئيسة وزراء بنغلاديش السابقة",
               "السلطة المعنية بعودتها"
+            ],
+            "actorParties": [
+              "رابطة عوامي",
+              ""
             ]
           },
           "zh": {
@@ -2647,6 +2916,10 @@
             "actorRoles": [
               "孟加拉国前总理",
               "与其回国有关的当局"
+            ],
+            "actorParties": [
+              "人民联盟（Awami League）",
+              ""
             ]
           }
         },
@@ -2654,12 +2927,12 @@
         "valence": "negative",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "55fa248814143d3d9dd6671ba997edbfb488a8c530940dc8e6bb821066de1340",
-          "es": "55fa248814143d3d9dd6671ba997edbfb488a8c530940dc8e6bb821066de1340",
-          "de": "55fa248814143d3d9dd6671ba997edbfb488a8c530940dc8e6bb821066de1340",
-          "it": "55fa248814143d3d9dd6671ba997edbfb488a8c530940dc8e6bb821066de1340",
-          "ar": "55fa248814143d3d9dd6671ba997edbfb488a8c530940dc8e6bb821066de1340",
-          "zh": "55fa248814143d3d9dd6671ba997edbfb488a8c530940dc8e6bb821066de1340"
+          "en": "6881e173ddd9f4d473257295d511c301da607b79ebaafbfeab860216cfed29de",
+          "es": "6881e173ddd9f4d473257295d511c301da607b79ebaafbfeab860216cfed29de",
+          "de": "6881e173ddd9f4d473257295d511c301da607b79ebaafbfeab860216cfed29de",
+          "it": "6881e173ddd9f4d473257295d511c301da607b79ebaafbfeab860216cfed29de",
+          "ar": "6881e173ddd9f4d473257295d511c301da607b79ebaafbfeab860216cfed29de",
+          "zh": "6881e173ddd9f4d473257295d511c301da607b79ebaafbfeab860216cfed29de"
         },
         "actors": [
           {
@@ -2669,27 +2942,33 @@
             "i18n": {
               "en": {
                 "name": "Sheikh Hasina",
-                "role": "Former Prime Minister of Bangladesh"
+                "role": "Former Prime Minister of Bangladesh",
+                "party": "Awami League"
               },
               "es": {
                 "name": "Sheikh Hasina",
-                "role": "Ex primera ministra de Bangladés"
+                "role": "Ex primera ministra de Bangladés",
+                "party": "Liga Awami"
               },
               "de": {
                 "name": "Sheikh Hasina",
-                "role": "Ehemalige Premierministerin Bangladeschs"
+                "role": "Ehemalige Premierministerin Bangladeschs",
+                "party": "Awami-Liga"
               },
               "it": {
                 "name": "Sheikh Hasina",
-                "role": "Ex prima ministra del Bangladesh"
+                "role": "Ex prima ministra del Bangladesh",
+                "party": "Lega Awami"
               },
               "ar": {
                 "name": "Sheikh Hasina",
-                "role": "رئيسة وزراء بنغلاديش السابقة"
+                "role": "رئيسة وزراء بنغلاديش السابقة",
+                "party": "رابطة عوامي"
               },
               "zh": {
                 "name": "Sheikh Hasina",
-                "role": "孟加拉国前总理"
+                "role": "孟加拉国前总理",
+                "party": "人民联盟（Awami League）"
               }
             },
             "sourceUrl": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
@@ -2699,7 +2978,9 @@
               "credit": "Press Information Department / Wikimedia Commons",
               "license": "Public domain",
               "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_(PID-0011626)_(cropped).jpg"
-            }
+            },
+            "party": "Ligue Awami",
+            "partySource": "https://bdp2100kp.gov.bd/Profile/PrimeMinister"
           },
           {
             "kind": "organization",
@@ -4445,6 +4726,10 @@
             "actorRoles": [
               "President of Türkiye",
               "Emergency network receiving new vehicles"
+            ],
+            "actorParties": [
+              "Justice and Development Party (AKP)",
+              ""
             ]
           },
           "es": {
@@ -4463,6 +4748,10 @@
             "actorRoles": [
               "Presidente de Turquía",
               "Red de emergencias que recibe los vehículos"
+            ],
+            "actorParties": [
+              "Partido de la Justicia y el Desarrollo (AKP)",
+              ""
             ]
           },
           "de": {
@@ -4481,6 +4770,10 @@
             "actorRoles": [
               "Präsident der Türkei",
               "Notfallnetz mit neuen Fahrzeugen"
+            ],
+            "actorParties": [
+              "Partei für Gerechtigkeit und Aufschwung (AKP)",
+              ""
             ]
           },
           "it": {
@@ -4499,6 +4792,10 @@
             "actorRoles": [
               "Presidente della Turchia",
               "Rete di emergenza destinataria dei veicoli"
+            ],
+            "actorParties": [
+              "Partito della Giustizia e dello Sviluppo (AKP)",
+              ""
             ]
           },
           "ar": {
@@ -4517,6 +4814,10 @@
             "actorRoles": [
               "رئيس تركيا",
               "شبكة الطوارئ المعنية بالمركبات الجديدة"
+            ],
+            "actorParties": [
+              "حزب العدالة والتنمية (AKP)",
+              ""
             ]
           },
           "zh": {
@@ -4535,16 +4836,20 @@
             "actorRoles": [
               "土耳其总统",
               "接收新救援车辆的急救网络"
+            ],
+            "actorParties": [
+              "正义与发展党（AKP）",
+              ""
             ]
           }
         },
         "i18nMeta": {
-          "en": "603c8df25910b049d22d4976d9c7e7fda48f6ec038d24134439883a998856c2d",
-          "es": "603c8df25910b049d22d4976d9c7e7fda48f6ec038d24134439883a998856c2d",
-          "de": "603c8df25910b049d22d4976d9c7e7fda48f6ec038d24134439883a998856c2d",
-          "it": "603c8df25910b049d22d4976d9c7e7fda48f6ec038d24134439883a998856c2d",
-          "ar": "603c8df25910b049d22d4976d9c7e7fda48f6ec038d24134439883a998856c2d",
-          "zh": "603c8df25910b049d22d4976d9c7e7fda48f6ec038d24134439883a998856c2d"
+          "en": "cf721e63dc462a22825636f4a7e08456090e5ef5f66ea156f856626c169dd550",
+          "es": "cf721e63dc462a22825636f4a7e08456090e5ef5f66ea156f856626c169dd550",
+          "de": "cf721e63dc462a22825636f4a7e08456090e5ef5f66ea156f856626c169dd550",
+          "it": "cf721e63dc462a22825636f4a7e08456090e5ef5f66ea156f856626c169dd550",
+          "ar": "cf721e63dc462a22825636f4a7e08456090e5ef5f66ea156f856626c169dd550",
+          "zh": "cf721e63dc462a22825636f4a7e08456090e5ef5f66ea156f856626c169dd550"
         },
         "editorialOrigin": "verified-edition",
         "actors": [
@@ -4555,27 +4860,33 @@
             "i18n": {
               "en": {
                 "name": "Recep Tayyip Erdoğan",
-                "role": "President of Türkiye"
+                "role": "President of Türkiye",
+                "party": "Justice and Development Party (AKP)"
               },
               "es": {
                 "name": "Recep Tayyip Erdoğan",
-                "role": "Presidente de Turquía"
+                "role": "Presidente de Turquía",
+                "party": "Partido de la Justicia y el Desarrollo (AKP)"
               },
               "de": {
                 "name": "Recep Tayyip Erdoğan",
-                "role": "Präsident der Türkei"
+                "role": "Präsident der Türkei",
+                "party": "Partei für Gerechtigkeit und Aufschwung (AKP)"
               },
               "it": {
                 "name": "Recep Tayyip Erdoğan",
-                "role": "Presidente della Turchia"
+                "role": "Presidente della Turchia",
+                "party": "Partito della Giustizia e dello Sviluppo (AKP)"
               },
               "ar": {
                 "name": "Recep Tayyip Erdoğan",
-                "role": "رئيس تركيا"
+                "role": "رئيس تركيا",
+                "party": "حزب العدالة والتنمية (AKP)"
               },
               "zh": {
                 "name": "Recep Tayyip Erdoğan",
-                "role": "土耳其总统"
+                "role": "土耳其总统",
+                "party": "正义与发展党（AKP）"
               }
             },
             "sourceUrl": "https://www.dailysabah.com/turkiye/erdogan-hails-24-year-revolution-in-turkiyes-health-services/news",
@@ -4585,7 +4896,9 @@
               "credit": "Rory Arnold / Wikimedia Commons",
               "license": "CC BY 2.0",
               "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
-            }
+            },
+            "party": "Parti de la justice et du développement (AKP)",
+            "partySource": "https://www.tccb.gov.tr/fr/receptayyiperdogan/biographie/"
           },
           {
             "kind": "organization",

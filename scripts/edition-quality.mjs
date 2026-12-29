@@ -9,7 +9,7 @@ const sentences=(x,l='fr')=>goodText(x)?Array.from(new Intl.Segmenter(l,{granula
 export const validStory=s=>goodText(s?.title)&&goodText(s?.summary)&&goodText(s?.plain)
  && sentences(s.context)===3&&shortContext(s.context)&&s.stakes?.length===3&&s.stakes.every(goodText)
  && new Set(s.stakes).size===3&&s.sources?.some(sourceOK)&&imageOK(s);
-export const translatedStory=(s,l)=>{const t=s.i18n?.[l];return !!t&&['title','context','summary','plain'].every(k=>goodText(t[k]))&&sentences(t.context,l)===3&&t.stakes?.length===3&&t.stakes.every(goodText);};
+export const translatedStory=(s,l)=>{const t=s.i18n?.[l];return !!t&&['title','context','summary','plain'].every(k=>goodText(t[k]))&&sentences(t.context,l)===3&&t.stakes?.length===3&&t.stakes.every(goodText)&&(!s.background?.length||(t.backgroundTexts?.length===s.background.length&&t.backgroundTexts.every(goodText)));};
 const cultureFields=['title','who','what','where','when','how','why'];
 const translatedCulture=(x,l)=>{const t=x.i18n?.[l];return !!t&&cultureFields.every(k=>goodText(t[k]))&&(!x.context||(goodText(t.context)&&sentences(t.context,l)===3&&goodText(t.description)&&goodText(t.stake)))&&(!x.relation||goodText(t.relation));};
 export function unique(stories){const ids=new Set(),urls=new Set();return stories.filter(s=>{if(!s?.id||ids.has(s.id)||!s.sources?.some(sourceOK)||s.sources.some(x=>urls.has(x.link)))return false;ids.add(s.id);s.sources.forEach(x=>urls.add(x.link));return true;});}

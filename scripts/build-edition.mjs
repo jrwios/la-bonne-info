@@ -3,7 +3,7 @@
 // Principe :
 //  1. lecture des flux RSS de médias variés (France et étranger) ;
 //  2. l'IA (Gemini, Mistral ou Claude, avec bascule automatique) regroupe les articles par sujet et rédige : contexte, synthèse neutre, enjeux ;
-//  3. les sources, liens et images viennent UNIQUEMENT des flux (jamais de l'IA) ;
+//  3. les faits, sources et liens viennent des sources vérifiées ; les illustrations graphiques générées sont distinguées des photos documentaires ;
 //  4. traduction des synthèses et de la culture dans les langues de l’édition.
 // Sans aucune clé d'IA, seuls les titres bruts sont publiés. Aucune donnée n'est inventée.
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
@@ -13,6 +13,7 @@ import { translateEdition } from './translate-edition.mjs';
 import {quality,usableStory,unique} from './edition-quality.mjs';
 import {classifyPriority,choosePriority} from './priority.mjs';
 import {extractActors,hydrateActorImages,buildDailyPortrait} from './portraits.mjs';
+import {factGraphic,rankImages} from './fact-images.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const MAX_AGE_H = 36;
@@ -21,7 +22,7 @@ const PER_FEED = 8;
 // suivant son lieu et son actualité. Les 10 nouvelles positives et 10 négatives sont
 // sélectionnées à l'affichage, sans inventer ni reclasser les faits pour remplir un quota.
 const TARGET = { france: 14, monde: 14, local: 12 };
-const EDITORIAL_VERSION = 'contexte-3-enjeux-3-ton-adulte-une-local-graphiques-v10';
+const EDITORIAL_VERSION = 'contexte-3-enjeux-3-pedagogie-reperes-visuels-v11';
 const TOPICS = new Set(['politique', 'economie', 'societe', 'justice', 'sport', 'culture', 'sciences_tech', 'sante', 'environnement', 'international']);
 // Fournisseurs d'IA, essayés dans cet ordre. Il suffit d'en avoir un ; avec plusieurs, le suivant prend le relais
 // quand le précédent est surchargé ou en panne.
@@ -167,7 +168,7 @@ function parseFeed(xml) {
     const date = tag(b, 'pubDate') || tag(b, 'dc:date') || tag(b, 'published') || tag(b, 'updated');
     const t = new Date(date);
     const summary = (tag(b, 'description') || tag(b, 'summary')).slice(0, 300);
-    return { title: tag(b, 'title'), link, summary, image: findImage(b), publishedAt: Number.isFinite(t.getTime()) ? t.toISOString() : null };
+    return { title: tag(b, 'title'), link, summary, image: findImage(b), imageHint: tag(b,'media:description')||tag(b,'media:title'), publishedAt: Number.isFinite(t.getTime()) ? t.toISOString() : null };
   });
 }
 
@@ -298,7 +299,9 @@ Règles impératives :
 - Exactement TROIS enjeux distincts, le principal en premier, présentés comme une question ou une conséquence possible, sans prendre parti ni prédire. Chaque enjeu doit être relié à un fait établi ou une difficulté explicitement évoquée dans les articles cités. Trois phrases courtes (18 mots au plus chacune) ; ne répète pas la même idée avec d'autres mots. Si les sources ne permettent pas de dégager trois enjeux distincts, écarte ce sujet plutôt que d'inventer.
 - Classe la tonalité de chaque fait : positive (progrès, solution, amélioration ou initiative bénéfique avérée), negative (dommage, problème, risque ou difficulté avérés), neutral (fait descriptif ou bilan contrasté). Ne juge pas une personne, un parti ou un pays. Recherche autant de faits positifs que négatifs, mais ne force pas la tonalité pour atteindre un quota.
 - INFORMATION PRIORITAIRE : très exceptionnellement, si les sources concordantes établissent une actualité grave, récente, toujours en cours, d'intérêt public immédiat (catastrophe majeure, enlèvement confirmé, crise climatique, politique, économique ou militaire), renseigne priorityCategory parmi disaster, kidnapping, climate, political, economic, military et priorityTitle, une phrase informative autonome de 16 mots maximum. Au moins deux rédactions réellement indépendantes doivent décrire le même événement récent ; ne mélange pas des événements, ne transforme pas un simple débat, bilan, rumeur, fait divers isolé, alerte non confirmée ou nombre de victimes en priorité. Ne divulgue pas de détails opérationnels, horaires d'attaque, armes, tactiques, noms de mineurs, informations privées ou chiffres de victimes. Pas de citation, point d'exclamation ou expression anxiogène. Pour tous les autres sujets, priorityCategory et priorityTitle sont null. Ne force pas de bandeau à chaque édition.
-- Protagonistes : le champ actors contient jusqu'à 4 acteurs explicitement nommés dans le titre ou le chapô d'une source citée : personne publique (responsable politique, personnalité publique, sportif, artiste, chercheur, dirigeant), organisme, ou rôle non identifiant. Pour chaque acteur, indique kind (person, organization, role), name (nom de la source, pas un surnom inventé), role (fonction précisément documentée par cette source), publicFigure (true exclusivement pour une personne publique documentée), nationality ("FR" seulement si la qualité de personnalité française est établie, sinon null) et source (numéro de la source citée). Ne donne ni noms de victimes, mineurs ou personnes privées, ni photos, ni noms de perpétrateurs d'attaques de masse. Ne devine jamais l'identité, la profession, le parti ni le pays à partir du sujet; l'absence de personne est normale (utilise des organismes ou rôles sourcés). Pour un sujet politique, nomme aussi les porte-parole, chefs de cabinet, élus et figures émergentes quand le texte source les identifie et leur fonction est publique, sans spéculer sur leur avenir. Ne privilégie aucun parti.
+- Protagonistes : le champ actors contient jusqu'à 6 acteurs explicitement nommés dans le titre ou le chapô d'une source citée : personne publique (responsable politique, personnalité publique, sportif, artiste, chercheur, dirigeant), organisme, ou rôle non identifiant. Pour chaque acteur, indique kind (person, organization, role), name (nom de la source, pas un surnom inventé), role (fonction précisément documentée par cette source), publicFigure (true exclusivement pour une personne publique documentée), nationality ("FR" seulement si la qualité de personnalité française est établie, sinon null) party (parti ou mouvement politique explicitement cité dans la même source lorsque pertinent, sinon null) et source (numéro de la source citée). Ne donne ni noms de victimes, mineurs ou personnes privées, ni photos, ni noms de perpétrateurs d'attaques de masse. Ne devine jamais l'identité, la profession, le parti ni le pays à partir du sujet; l'absence de personne est normale (utilise des organismes ou rôles sourcés). Pour un sujet politique, nomme aussi les porte-parole, chefs de cabinet, élus et figures émergentes quand le texte source les identifie et leur fonction est publique, sans spéculer sur leur avenir. Ne privilégie aucun parti.
+- LA BONNE INFO est une rédaction pédagogique, pas seulement un agrégateur. Chaque article doit apprendre quelque chose et permettre de comprendre le pourquoi : explique les engagements et les positions des protagonistes en les attribuant précisément ; distingue faits, causes attestées, interprétations et enjeux. Explique les sigles, institutions, notions historiques, économiques ou géopolitiques nécessaires à la compréhension. Dans « background », ajoute jusqu’à 3 repères culturels ou historiques courts, distincts des trois phrases de contexte, uniquement lorsque la date ou le fait figure explicitement dans le titre ou chapô d’une source citée ; source = numéro de cette source, evidence = court extrait littéral vérifiable du texte source, text = reformulation pédagogique. Si aucun repère n'est attesté, ne rien inventer, tableau vide.
+- Image prioritaire : sélectionner dans factImageSources les numéros des sources citées susceptibles d'illustrer le FAIT ou le lieu, plutôt qu'un portrait ou une réaction politique. Éviter les images de personnes anonymes, les montages de protagonistes sans légende et les images trompeuses. Si aucun visuel documentaire exploitable, préférer une illustration non documentaire explicitement présentée comme telle.
 - Le titre doit donner envie de comprendre : précis, concret, factuel, au maximum 12 mots. Ne promets pas une information absente du texte, ne provoque pas de peur, n'utilise pas de piège à clics trompeur.
 - Préfère les sujets traités par plusieurs médias de pays, de langues et de sensibilités politiques différents (presse de gauche, de droite, de centre, française et étrangère). Un sujet traité par un seul média n'est retenu que s'il est clairement important et non politique.
 - Pour chaque sujet, cite TOUS les articles du lot qui traitent le même événement (jusqu'à 8), en veillant à inclure des médias de pays et de bords différents quand ils existent. Ne cite jamais un article qui parle d'autre chose.
@@ -313,7 +316,7 @@ Règles impératives :
 - Écris en français.
 
 Réponds UNIQUEMENT par un objet JSON, sans texte autour :
-{"stories":[{"topic":"politique | economie | societe | justice | sport | culture | sciences_tech | sante | environnement | international (une seule valeur)","title":"titre attrayant, neutre et factuel, 12 mots maximum","valence":"positive | negative | neutral","priorityCategory":null,"priorityTitle":null,"actors":[{"kind":"organization","name":"nom explicitement cité","role":"fonction documentée","publicFigure":false,"nationality":null,"source":1}],"context":"exactement 3 phrases courtes : pourquoi et ce qu'il faut savoir en amont","summary":"4 à 6 phrases : synthèse croisée des articles","plain":"EN CLAIR : 2 à 3 phrases simples, précises et adultes qui expliquent ce qui se passe et pourquoi cela compte","stakes":["enjeu principal, une phrase","deuxième enjeu distinct, une phrase","troisième enjeu distinct, une phrase"],"chart":null,"detailChart":null,"diagram":null,"coverageSources":[numéros des articles français du même événement, sans limite de 8],"sources":[numéros des articles qui traitent ce sujet, 1 à 8, de médias variés]}]}
+{"stories":[{"topic":"politique | economie | societe | justice | sport | culture | sciences_tech | sante | environnement | international (une seule valeur)","title":"titre attrayant, neutre et factuel, 12 mots maximum","valence":"positive | negative | neutral","priorityCategory":null,"priorityTitle":null,"actors":[{"kind":"organization","name":"nom explicitement cité","role":"fonction documentée","publicFigure":false,"nationality":null,"party":null,"source":1}],"background":[{"year":"date ou repère court","text":"repère reformulé","evidence":"court extrait littéral","source":1}],"factImageSources":[numéros des sources citées susceptibles d’illustrer le fait],"context":"exactement 3 phrases courtes : pourquoi et ce qu'il faut savoir en amont","summary":"4 à 6 phrases : synthèse croisée des articles","plain":"EN CLAIR : 2 à 3 phrases simples, précises et adultes qui expliquent ce qui se passe et pourquoi cela compte","stakes":["enjeu principal, une phrase","deuxième enjeu distinct, une phrase","troisième enjeu distinct, une phrase"],"chart":null,"detailChart":null,"diagram":null,"coverageSources":[numéros des articles français du même événement, sans limite de 8],"sources":[numéros des articles qui traitent ce sujet, 1 à 8, de médias variés]}]}
 Exemple de chart : {"type":"stat","title":"Titre du graphique","unit":"unité","items":[{"label":"Libellé","value":12.5}],"source":3}
 Exemple de diagram : {"title":"Un processus décrit dans les sources","steps":["Première étape","Deuxième étape"],"source":3}
 Classe les sujets par importance décroissante.`;
@@ -546,6 +549,8 @@ async function synthesize(scope, items, n, monitored, measuredAt) {
       title: s.title.trim(), context, summary: s.summary.trim(), plain: String(s.plain || '').trim(),
       ...(scope!=='local'?classifyPriority(s.priorityCategory,s.priorityTitle):{}),
       actors:extractActors(s.actors,items,idx),
+      background:cleanBackground(s.background,items,idx),
+      _factImageSources:(Array.isArray(s.factImageSources)?s.factImageSources:[]).map(Number).filter(i=>idx.includes(i)).map(i=>items[i-1].link),
       chart: cleanChart(s.chart, items, idx),
       detailChart: cleanChart(s.detailChart, items, idx),
       diagram: cleanDiagram(s.diagram, items, idx),
@@ -558,18 +563,35 @@ async function synthesize(scope, items, n, monitored, measuredAt) {
   return balancedCandidates(stories, n);
 }
 
+function cleanBackground(raw,items,idx){
+ if(!Array.isArray(raw))return [];
+ const out=[];
+ for(const a of raw.slice(0,3)){
+  const i=Number(a?.source),src=items[i-1],e=String(a?.evidence||'').trim(),t=String(a?.text||'').trim(),year=String(a?.year||'').trim();
+  if(!idx.includes(i)||!src?.link||e.length<20||e.length>220||!sourceText(src).toLowerCase().includes(e.toLowerCase())||!t||t.length>260||/[<>]/.test(t+year)||year.length>36)continue;
+  const digits=t.match(/\d+/g)||[];if(digits.some(n=>!sourceText(src).includes(n))||/\d{4}/.test(year)&&!sourceText(src).includes(year))continue;
+  out.push({year,text:t,source:{name:src.source,link:src.link}});
+ }
+ return out;
+}
+let editorialBackground={};
+try{editorialBackground=JSON.parse(await readFile(new URL('data/editorial-background.json',ROOT),'utf8'));}catch{}
 async function addImages(stories) {
   for (const s of stories) {
-    let src = s._items.find(a => a.image);
-    let url = src?.image, origin = url ? 'rss' : null;
-    if (!url) for (const a of s._items.slice(0, 3)) { url = await ogImage(a.link); if (url) { src = a; origin = 'article-page'; break; } }
-    // L’image est celle publiée par le média, non une reconstitution. Aucune
-    // affirmation qu'elle représente la scène exacte ; conserver sa provenance.
-    s.image = url && src ? { url, credit: src.source, link: src.link, origin, kind: 'source' } : null;
-    // Deuxième image réellement distincte, issue d’une autre source du même sujet.
-    const other=s._items.find(a=>a.link!==src?.link&&a.image&&a.image!==url);
-    s.summaryImage = other ? {url:other.image,credit:other.source,link:other.link,origin:'rss',kind:'source'} : null;
-    delete s._items;
+    const ranked=rankImages(s._items,s._factImageSources);
+    let src=ranked.find(a=>a.image),url=src?.image,origin=url?'rss':null;
+    if(!url)for(const a of ranked.slice(0,3)){url=await ogImage(a.link);if(url){src=a;origin='article-page';break;}}
+    const cuba=editorialBackground.cuba;
+    const topic=[s.title,...s._items.map(a=>a.title)].join(' ');
+    const isCuba=!!(cuba&&/\bcuba\b|la havane/i.test(topic)&&/frappes|tensions|crise|embargo|washington|états-unis|united states|missiles/i.test(topic));
+    s.image=isCuba?cuba.image:url&&src?{url,credit:src.source,link:src.link,origin,kind:'source'}:factGraphic(s);
+    if(isCuba){
+      s.background=cuba.background;
+      for(const a of cuba.actors||[])if(topic.toLowerCase().includes(a.name.split(' ').pop().toLowerCase())&&!s.actors.some(x=>x.name===a.name))s.actors.push(a);
+    }
+    const other=ranked.find(a=>a.link!==src?.link&&a.image&&a.image!==url&&!/portrait|entretien|interview|tacle|réaction|opinion/i.test(a.title));
+    s.summaryImage=!isCuba&&other?{url:other.image,credit:other.source,link:other.link,origin:'rss',kind:'source'}:null;
+    delete s._items;delete s._factImageSources;
   }
 }
 

@@ -154,7 +154,7 @@ function place(){const p=state.place;return p&&Number.isFinite(p.lat)&&Number.is
 function persist(){try {localStorage.setItem('lbi-v5', JSON.stringify({designVersion:state.designVersion,theme:state.theme,size:state.size,accent:state.accent,saved:state.saved,place:state.place,lang:state.lang,profile:state.profile}));}catch(_){}}
 function esc(x){return String(x ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function safeUrl(u){try{const p=new URL(String(u));return p.protocol==='https:'?p.href:null}catch(_){return null}}
-function imageLocation(im,value){if(im?.kind==='ai'&&/^\.\/assets\/culture\/[a-z0-9-]+\.webp$/.test(String(value||'')))return value;return safeUrl(value);}
+function imageLocation(im,value){if(im?.kind==='graphic'&&/^data:image\/svg\+xml;base64,[A-Za-z0-9+/=]{1,40000}$/.test(String(value||'')))return value;if(im?.kind==='ai'&&/^\.\/assets\/culture\/[a-z0-9-]+\.webp$/.test(String(value||'')))return value;return safeUrl(value);}
 function link(u,label,cl='link'){const valid=safeUrl(u);return valid?`<a href="${esc(valid)}" target="_blank" rel="noopener noreferrer" class="${cl}">${esc(label)}</a>`:'';}
 function parseISO(value){const x=new Date(value);return Number.isFinite(x.getTime())?x:null;}
 function fmtDatetime(v){const d=parseISO(v);return d?fmt({day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}).format(d):t('date_na');}
@@ -269,7 +269,7 @@ function sx(s){const tr=translated(s);return tr?{...s,...tr}:s;}
 function sourceNames(s){return [...new Set((s.sources||[]).map(a=>a.name))].join(', ');}
 function cover(s){
  const im=s.image;if(!im||!imageLocation(im,im.url))return '';
- return `<figure class="cover"><img data-cover="1" src="${esc(imageLocation(im,im.url))}" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption><details class="image-sources"><summary>${esc(t('s_sources'))}</summary>${im.kind==='ai'?esc(t('ai_image_note')):(link(im.link,t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''}),'micro')||esc(t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''})))}</details></figcaption></figure>`;
+ return `<figure class="cover"><img data-cover="1" src="${esc(imageLocation(im,im.url))}" alt="" loading="lazy" referrerpolicy="no-referrer"><figcaption><details class="image-sources"><summary>${esc(t('s_sources'))}</summary>${im.kind==='graphic'?esc(({fr:'Illustration graphique générée par LBI, non documentaire.',en:'LBI-generated graphic illustration, not documentary.',es:'Ilustración gráfica generada por LBI, no documental.',de:'Von LBI erzeugte Grafik, kein Dokumentarfoto.',it:'Illustrazione grafica generata da LBI, non documentaria.',ar:'رسم توضيحي من إنتاج LBI، وليس صورة وثائقية.',zh:'LBI生成的示意图，并非纪实照片。'})[state.lang]||'Illustration LBI'):im.kind==='ai'?esc(t('ai_image_note')):(link(im.link,t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''}),'micro')||esc(t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''})))}</details></figcaption></figure>`;
 }
 function starBtn(id){const fav=state.saved?.[id];return `<button class="star" data-save="${esc(id)}" aria-pressed="${!!fav}" title="${esc(fav?t('unsave'):t('save'))}" aria-label="${esc(fav?t('unsave'):t('save'))}">${fav?'★':'☆'}</button>`;}
 function topicArt(k){return window.LBI_ART&&k?window.LBI_ART.banner(k,t('tp_'+k)):'';}
@@ -362,14 +362,14 @@ const portraitCopy=i=>(PORTRAIT_COPY[state.lang]||PORTRAIT_COPY.fr)[i];
 D.nav_portrait=Object.values(PORTRAIT_COPY).slice(0,3).map(x=>x[1]);
 EXTRA_I18N.nav_portrait=['de','it','ar','zh'].map(l=>PORTRAIT_COPY[l][1]);
 function actorCards(s){
- const list=Array.isArray(s.actors)?s.actors.filter(a=>a&&a.name&&a.role).slice(0,4):[];
+ const list=Array.isArray(s.actors)?s.actors.filter(a=>a&&a.name&&a.role).slice(0,6):[];
  if(!list.length)return '';
- const translatedRoles=s.i18n?.[state.lang]?.actorRoles;
- const card=(a,i)=>{const tr=a.i18n?.[state.lang],name=tr?.name||a.name,role=tr?.role||translatedRoles?.[i]||a.role;
+ const translatedRoles=s.i18n?.[state.lang]?.actorRoles,translatedParties=s.i18n?.[state.lang]?.actorParties;
+ const card=(a,i)=>{const tr=a.i18n?.[state.lang],name=tr?.name||a.name,role=tr?.role||translatedRoles?.[i]||a.role,party=tr?.party||translatedParties?.[i]||a.party;
   const im=a.image,u=im&&safeUrl(im.url),target=im&&(safeUrl(im.link)||u);
-  return `<figure class="actor-card${u?'':' actor-no-photo'}">${u?`<a class="actor-photo" href="${esc(target)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t('image_enlarge',{n:name}))}"><img src="${esc(u)}" loading="lazy" decoding="async" alt="${esc(name)}" referrerpolicy="no-referrer"></a>`:''}<figcaption><strong>${esc(name)}</strong><span>${esc(role)}</span></figcaption></figure>`;
+  return `<figure class="actor-card${u?'':' actor-no-photo'}">${u?`<a class="actor-photo" href="${esc(target)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t('image_enlarge',{n:name}))}"><img src="${esc(u)}" loading="lazy" decoding="async" alt="${esc(name)}" referrerpolicy="no-referrer"></a>`:''}<figcaption><strong>${esc(name)}</strong><span>${esc(role)}</span>${party?`<small class="actor-party">${esc(party)}</small>`:''}</figcaption></figure>`;
  };
- return `<section class="actor-panel"><h4>${esc(portraitCopy(0))}</h4><div class="actor-grid">${list.map(card).join('')}</div><details class="source-disclosure actor-sources"><summary>${esc(t('s_sources'))}</summary><ul>${list.map(a=>`<li>${link(a.sourceUrl,a.name)||esc(a.name)}${a.image?' · '+(link(a.image.link,a.image.credit||a.name)||esc(a.image.credit))+' · '+(link(a.image.licenseUrl,a.image.license)||esc(a.image.license)):''}</li>`).join('')}</ul></details></section>`;
+ return `<section class="actor-panel"><h4>${esc(portraitCopy(0))}</h4><div class="actor-grid">${list.map(card).join('')}</div><details class="source-disclosure actor-sources"><summary>${esc(t('s_sources'))}</summary><ul>${list.map(a=>`<li>${link(a.sourceUrl,a.name)||esc(a.name)}${a.image?' · '+(link(a.image.link,a.image.credit||a.name)||esc(a.image.credit))+' · '+(link(a.image.licenseUrl,a.image.license)||esc(a.image.license)):''}${a.partySource&&a.party?' · '+link(a.partySource,a.party):''}</li>`).join('')}</ul></details></section>`;
 }
 function portraitList(label,value){const arr=Array.isArray(value)?value.filter(Boolean):typeof value==='string'&&value.trim()?[value]:[];return arr.length?`<section class="portrait-block"><h3>${esc(label)}</h3><ul>${arr.map(x=>`<li>${esc(typeof x==='string'?x:[x.date,x.text||x.role||x.position].filter(Boolean).join(' · '))}</li>`).join('')}</ul></section>`:'';}
 function portraitDayPage(){
@@ -384,6 +384,9 @@ function portraitDayPage(){
  ${v.context||v.relation||v.whyToday||v.summary||v.description?`<aside class="stake-box"><h4>${esc(portraitCopy(6))}</h4><p>${esc(v.context||v.relation||v.whyToday||v.summary||v.description)}</p></aside>`:''}
  <details class="source-disclosure"><summary>${esc(portraitCopy(8))}</summary><ul>${sources.map(a=>`<li>${link(a.url||a.link,a.name||a.title||a.label||a.url)||esc(a.name||a.title||'')}</li>`).join('')}${image?`<li>${link(image.link,image.credit||name)} · ${link(image.licenseUrl,image.license)||esc(image.license)}</li>`:''}</ul></details></article>`;
 }
+const BACKGROUND_COPY={fr:'Repères pour comprendre',en:'Background to understand',es:'Claves para comprender',de:'Hintergrund zum Verständnis',it:'Contesto per capire',ar:'محطات لفهم الخبر',zh:'理解新闻的背景'};
+function backgroundHtml(s){const arr=Array.isArray(s.background)?s.background:[];if(!arr.length)return '';const texts=s.i18n?.[state.lang]?.backgroundTexts;
+return `<section class="background-panel"><h4>${esc(BACKGROUND_COPY[state.lang]||BACKGROUND_COPY.fr)}</h4><ol>${arr.map((a,i)=>`<li><strong>${esc(a.year||'')}</strong><span>${esc(texts?.[i]||a.text)}</span></li>`).join('')}</ol><details class="source-disclosure"><summary>${esc(t('s_sources'))}</summary><ul>${arr.map(a=>`<li>${link(a.source?.link,a.source?.name||a.year||'Source')}</li>`).join('')}</ul></details></section>`;}
 function storyCard(s,total){
  const x=sx(s), miss=state.lang!=='fr'&&!translated(s), rtl=state.lang==='ar';
  const visual=cover(s)||topicArt(s.topic)||topicArt('international')||'';
@@ -393,6 +396,7 @@ function storyCard(s,total){
  return `<article class="story" id="current-story" tabindex="-1" data-topic-color="${esc(s.topic||'general')}">${starBtn(s.id)}${carousel}<span class="eyebrow">${esc(scopeName(s._scope||s.scope,s))}${s.topic&&D['tp_'+s.topic]?' · '+esc(t('tp_'+s.topic)):''}</span><h3 tabindex="-1">${esc(x.title)}</h3>${s.sources?.[0]?.publishedAt?`<p class="micro">${esc(t('local_published'))} ${esc(fmtDate(String(s.sources[0].publishedAt).slice(0,10)))}</p>`:''}
  ${actorCards(s)}
  ${contextHtml(x.context)}
+ ${backgroundHtml(s)}
  ${x.plain?`<div class="plain"><strong>${t('s_plain')}</strong> ${esc(String(x.plain).replace(/^(?:EN CLAIR|IN BRIEF|IN CLEAR|EN CLARO)\s*:\s*/i,''))}</div>`: ''}
  ${chartHtml(s)}
  <h4>${t('s_summary')}</h4><p>${esc(x.summary||x.plain)}</p>
@@ -502,7 +506,7 @@ function cultureTranslationNote(a){return state.lang!=='fr'&&a&&!translated(a)?'
 function cultureImage(im,title){
  if(!im||!imageLocation(im,im.url))return '';
  const u=imageLocation(im,im.url), full=imageLocation(im,im.link)||u, credit=im.credit||'', license=im.license||'';
- return `<figure class="culture-image"><a href="${esc(full)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t('image_enlarge',{n:title}))}"><img src="${esc(u)}" loading="lazy" alt="${esc(title)}" referrerpolicy="no-referrer"><span class="micro">${t('image_enlarge',{n:''})} ↗</span></a><figcaption class="micro"><details class="image-sources"><summary>${esc(t('s_sources'))}</summary>${im.kind==='ai'?esc(t('ai_image_note')):(link(im.link,credit)||esc(credit))}${license?' · '+(link(im.licenseUrl,license)||esc(license)):''}</details></figcaption></figure>`;
+ return `<figure class="culture-image"><a href="${esc(full)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t('image_enlarge',{n:title}))}"><img src="${esc(u)}" loading="lazy" alt="${esc(title)}" referrerpolicy="no-referrer"><span class="micro">${t('image_enlarge',{n:''})} ↗</span></a><figcaption class="micro"><details class="image-sources"><summary>${esc(t('s_sources'))}</summary>${im.kind==='graphic'?esc(({fr:'Illustration graphique générée par LBI, non documentaire.',en:'LBI-generated graphic illustration, not documentary.',es:'Ilustración gráfica generada por LBI, no documental.',de:'Von LBI erzeugte Grafik, kein Dokumentarfoto.',it:'Illustrazione grafica generata da LBI, non documentaria.',ar:'رسم توضيحي من إنتاج LBI، وليس صورة وثائقية.',zh:'LBI生成的示意图，并非纪实照片。'})[state.lang]||'Illustration LBI'):im.kind==='ai'?esc(t('ai_image_note')):(link(im.link,credit)||esc(credit))}${license?' · '+(link(im.licenseUrl,license)||esc(license)):''}</details></figcaption></figure>`;
 }
 function culture(){
  const hist=sx((data?.history||[])[0]), arts=(data?.artworks||[]).map(sx);
