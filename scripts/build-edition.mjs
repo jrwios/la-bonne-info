@@ -15,6 +15,7 @@ import {classifyPriority,choosePriority} from './priority.mjs';
 import {extractActors,hydrateActorImages,buildDailyPortrait,actorInStory} from './portraits.mjs';
 import {factGraphic,rankImages} from './fact-images.mjs';
 import selection from '../edition-selection.js';
+import {buildSpecialDossier} from './special-dossier.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const MAX_AGE_H = 36;
@@ -225,7 +226,7 @@ async function ogImage(url) {
 }
 
 // ---------- IA ----------
-async function callOnce(P, { model, system, user, maxTokens }) {
+async function callOnce(P, { model, system, user, maxTokens, timeoutMs=180000 }) {
   const fail = async (r, label) => { throw Object.assign(new Error(`API ${label} ${r.status} (${model}) ${(await r.text()).slice(0, 300)}`), { status: r.status }); };
   if (P.name === 'gemini') {
     const r = await fetch(`${P.api}/v1beta/models/${model}:generateContent`, {
@@ -236,7 +237,7 @@ async function callOnce(P, { model, system, user, maxTokens }) {
         contents: [{ role: 'user', parts: [{ text: user }] }],
         generationConfig: { maxOutputTokens: maxTokens, responseMimeType: 'application/json', temperature: 0.3 },
       }),
-      signal: AbortSignal.timeout(180000),
+      signal: AbortSignal.timeout(timeoutMs),
     });
     if (!r.ok) await fail(r, 'Gemini');
     const j = await r.json();
@@ -247,7 +248,7 @@ async function callOnce(P, { model, system, user, maxTokens }) {
       method: 'POST',
       headers: { 'content-type': 'application/json', Authorization: 'Bearer ' + P.key },
       body: JSON.stringify({ model, max_tokens: maxTokens, temperature: 0.3, response_format: { type: 'json_object' }, messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }),
-      signal: AbortSignal.timeout(180000),
+      signal: AbortSignal.timeout(timeoutMs),
     });
     if (!r.ok) await fail(r, 'Mistral');
     const j = await r.json();
@@ -258,7 +259,7 @@ async function callOnce(P, { model, system, user, maxTokens }) {
     method: 'POST',
     headers: { 'content-type': 'application/json', 'x-api-key': P.key, 'anthropic-version': '2023-06-01' },
     body: JSON.stringify({ model, max_tokens: maxTokens, system, messages: [{ role: 'user', content: user }] }),
-    signal: AbortSignal.timeout(180000),
+    signal: AbortSignal.timeout(timeoutMs),
   });
   if (!r.ok) await fail(r, 'Anthropic');
   const j = await r.json();
@@ -825,6 +826,16 @@ if(!check.ok){
 }
 edition.status='complète';
 edition.quality=check;
+// Éditorial facultatif : le dossier n'est jamais publié s'il manque de
+// sources, de traduction ou de documents vérifiables. Un seul appel court,
+// sans réessai ni attente du budget complet de synthèse.
+try {
+ const call=HAS_AI?async ({system,user,maxTokens})=>parseJson(await callOnce(PROVIDERS[0],{model:PROVIDERS[0].synth,system,user,maxTokens,timeoutMs:65000})):null;
+ const dossier=await buildSpecialDossier({edition,prev:previousEdition,get,call});
+ if(dossier){edition.specialDossier=dossier;visible.push(dossier);edition.dossierStatus='complete';}
+ else {edition.dossierStatus='unavailable';console.warn('Dossier spécial non publié : recherche ou traduction insuffisante.');}
+}catch(e){edition.dossierStatus='unavailable';console.warn('Dossier spécial non publié :',e.message);}
+edition.translationStatus=Object.fromEntries(['en','es','de','it','ar','zh'].map(l=>[l,{ready:visible.filter(s=>s.i18n?.[l]).length,total:visible.length,status:visible.every(s=>s.i18n?.[l])?'complete':'partial'}]));
 const dataDir = new URL('data/', ROOT);
 await mkdir(new URL('editions/', dataDir), { recursive: true });
 const json = JSON.stringify(edition, null, 2);
