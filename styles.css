@@ -545,3 +545,11 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 
 /* Liens d'écoute : action explicite, sans lecture automatique ni piste hébergée. */
 .song-listen{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:15px 0 20px}.song-listen .song-play{display:inline-flex;align-items:center;gap:9px;background:#d2b77e;color:#101112;border:1px solid #d2b77e;text-decoration:none;min-height:44px;font-weight:750;line-height:1.2;padding:11px 16px}.song-listen .song-play:hover{background:#e2c992;color:#101112}.song-listen .song-play:focus-visible{outline:2px solid #e2c992;outline-offset:3px}.song-listen .listen-external{font-size:.8rem;margin-inline-start:5px}
+
+/* CHARTE LBI — plein cadre photographique responsive : pas de bandes ajoutées,
+   pas d'étirement. Respecter le ratio de l'original quand l'écran le permet.
+   En cas de photo très haute, recadrage modéré au point focal. Les documents,
+   cartes, graphiques et œuvres restent entiers. */
+.story-visual-carousel>.cover-photo img,#current-story>.cover-photo img,.cover-photo img{width:100%;height:auto;aspect-ratio:auto;max-height:min(72vh,620px);object-fit:cover;object-position:center;background:transparent;display:block;border-radius:4px}
+.story-visual-carousel>.cover-full-frame img,#current-story>.cover-full-frame img,.cover-full-frame img{width:100%;height:auto;aspect-ratio:auto;max-height:none;object-fit:contain;background:transparent;display:block;border-radius:4px}
+@media(max-width:760px){.story-visual-carousel>.cover-photo img,#current-story>.cover-photo img,.cover-photo img{max-height:min(78vh,600px);max-height:min(78svh,600px);width:100%;height:auto;aspect-ratio:auto;object-fit:cover}.story-visual-carousel>.cover-full-frame img,#current-story>.cover-full-frame img{max-height:none;aspect-ratio:auto}}
