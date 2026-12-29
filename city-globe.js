@@ -59,7 +59,16 @@
   stroke([equator],'rgba(226,197,138,.72)',1.15);
   const badge=project(vector([angle/D,0]));ctx.save();ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='700 11px system-ui, sans-serif';ctx.lineWidth=3.3;ctx.strokeStyle='#101112';ctx.strokeText('LBI',badge[0],badge[1]);ctx.fillStyle='#E2C58A';ctx.fillText('LBI',badge[0],badge[1]);ctx.restore();
   const p=project(vector(position));
-  if(p[2]>=0){ctx.beginPath();ctx.arc(p[0],p[1],6,0,2*Math.PI);ctx.fillStyle='rgba(255,215,128,.25)';ctx.fill();ctx.beginPath();ctx.arc(p[0],p[1],3.2,0,2*Math.PI);ctx.fillStyle='#ffdc8d';ctx.fill();ctx.strokeStyle='#fff4c2';ctx.lineWidth=1;ctx.stroke();}
+  if(p[2]>=0){
+   // A slow breathing halo keeps the geographic marker legible. Never flash or hide it.
+   const beat=reduced.matches?0.35:(1-Math.cos(2*Math.PI*(now-started)/2400))/2;
+   ctx.save();
+   ctx.beginPath();ctx.arc(p[0],p[1],6+4*beat,0,2*Math.PI);
+   ctx.fillStyle='rgba(255,215,128,'+(0.13+0.17*beat)+')';ctx.fill();
+   ctx.beginPath();ctx.arc(p[0],p[1],3.2+0.35*beat,0,2*Math.PI);
+   ctx.globalAlpha=0.82+0.18*beat;ctx.fillStyle='#ffdc8d';ctx.fill();
+   ctx.strokeStyle='#fff4c2';ctx.lineWidth=0.8;ctx.stroke();ctx.restore();
+  }
  }
  function tick(now){if(document.hidden||reduced.matches){frame=0;return;}if(now-last>50){draw(now);last=now;}frame=requestAnimationFrame(tick);}
  function resume(){if(frame)cancelAnimationFrame(frame);frame=0;draw(performance.now());if(!document.hidden&&!reduced.matches)frame=requestAnimationFrame(tick);}
