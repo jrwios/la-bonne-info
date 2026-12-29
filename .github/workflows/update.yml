@@ -1,4 +1,4 @@
-name: Préparation de la maquette LBI
+name: Mise à jour de l'édition
 
 on:
   schedule:
@@ -8,7 +8,8 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
+  pages: write
 
 concurrency:
   group: edition
@@ -19,8 +20,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -28,10 +27,24 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      - name: Conserver la maquette validée techniquement (pas de publication)
+      - name: Conserver la maquette validée techniquement pour relecture
         uses: actions/upload-artifact@v4
         with:
           name: maquette-lbi-${{ github.run_id }}-${{ github.run_attempt }}
           path: data/latest.json
           if-no-files-found: error
           retention-days: 3
+      - name: Publier automatiquement l'édition conforme
+        run: |
+          git config user.name "bot-la-bonne-info"
+          git config user.email "bot@users.noreply.github.com"
+          git pull --rebase --autostash
+          git add data
+          if ! git diff --staged --quiet; then
+            git commit -m "Édition automatique"
+            git push
+          fi
+      - name: Demander explicitement la construction de GitHub Pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api --method POST "repos/${GITHUB_REPOSITORY}/pages/builds"
