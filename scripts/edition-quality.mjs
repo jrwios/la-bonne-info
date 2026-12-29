@@ -1,3 +1,4 @@
+import selection from '../edition-selection.js';
 // Validation de publication : une nouvelle collecte ne remplace jamais une édition
 // exploitable lorsque le volume, les découvertes ou les traductions manquent.
 export const LANGS=['en','es','de','it','ar','zh'];
@@ -41,15 +42,25 @@ export function selectMontaiguLocal(fresh,reserve,today,now=Date.now(),maxAgeHou
  return required||unique(candidates);
 }
 
-export function quality(edition){
+export function quality(edition,previous=null){
  const problems=[];
  const general=unique([...(edition.stories?.france||[]),...(edition.stories?.monde||[])]);
  const valid=general.filter(s=>validStory(s)&&LANGS.every(l=>translatedStory(s,l)));
- const negative=valid.filter(s=>s.valence==='negative'),positive=valid.filter(s=>s.valence==='positive');
- if(general.length<20)problems.push('moins de 20 synthèses');
- if(positive.length<10||negative.length<10)problems.push('moins de 10 nouvelles positives et 10 négatives intégralement traduites');
+ const editorial={...edition,stories:{france:valid.filter(s=>s.scope==='france'),monde:valid.filter(s=>s.scope==='monde')}};
+ const candidate=previous?selection.selectGeneral(editorial,previous):{stories:selection.previousVisible(editorial)};
+ const displayed=candidate.stories, positive=displayed.filter(s=>s.valence==='positive'),negative=displayed.filter(s=>s.valence==='negative'),neutral=displayed.length-positive.length-negative.length;
+ const france=displayed.filter(s=>selection.scope(s)==='france').length, monde=displayed.length-france;
+ if(displayed.length!==20)problems.push('moins de 20 sujets réellement distincts et intégralement traduits');
+ if(displayed.some((s,i)=>displayed.slice(i+1).some(x=>selection.sameEvent(s,x))))problems.push('doublon éditorial dans les 20 actualités');
+ // L'équilibre des tonalités reste obligatoire ; un dossier majeur réellement
+ // neutre peut y figurer sans que sa tonalité soit falsifiée.
+ if(Math.abs(positive.length-negative.length)>2||neutral>5)problems.push('déséquilibre positif/négatif des 20 articles affichés');
+ if(france<8||monde<8)problems.push('déséquilibre de la couverture nationale/internationale');
+ if(previous&&candidate.stats.previous&&candidate.stats.fresh<10)problems.push('moins de 10 nouveaux sujets parmi les 20 réellement affichés (reformulations et doublons exclus)');
+ if(previous&&(!Array.isArray(edition.generalOrder)||edition.generalOrder.join('|')!==candidate.ids.join('|')))problems.push('ordre publié incompatible avec la sélection vérifiée');
+
  if(general.some(s=>!validStory(s)||!LANGS.every(l=>translatedStory(s,l))))problems.push('synthèses de réserve invalides ou non traduites');
- if(!edition.lead?.storyId||!valid.some(s=>s.id===edition.lead.storyId))problems.push('une absente/non traduite');
+ if(!edition.lead?.storyId||!displayed.some(s=>s.id===edition.lead.storyId))problems.push('une absente/non traduite');
  const local=unique(edition.localEditions?.['52']?.stories||[]).filter(s=>!s.validUntil||s.validUntil>=edition.date);
  const loc=local.filter(s=>validStory(s)&&LANGS.every(l=>translatedStory(s,l)));
  const has=(l,p)=>loc.filter(s=>s.localArea?.level===l&&p(s.localArea)).length;
@@ -57,5 +68,5 @@ export function quality(edition){
  if(local.some(s=>!validStory(s)||!LANGS.every(l=>translatedStory(s,l))))problems.push('réserve locale incomplètement traduite');
  const cultural=[edition.history?.[0],edition.song,edition.film,edition.artworks?.find(x=>x.kind==='photo'),edition.artworks?.find(x=>x.kind==='classic')];
  if(!edition.feast?.name||cultural.some(x=>!x||!cultureFields.every(k=>goodText(x[k]))||!imageOK(x)||!/^https:\/\//.test(x.sourceUrl||'')||!LANGS.every(l=>translatedCulture(x,l))))problems.push('éphéméride ou 4 découvertes illustrées et traduites incomplètes');
- return {ok:!problems.length,problems,general:general.length,positive:positive.length,negative:negative.length,local:loc.length};
+ return {ok:!problems.length,problems,general:general.length,displayed:displayed.length,positive:positive.length,negative:negative.length,neutral,france,monde,fresh:previous?candidate.stats.fresh:null,local:loc.length};
 }

@@ -198,6 +198,25 @@ function editionFeed(d,p=place()){
   seen.add(id);links.add(url);sourceLinks.forEach(x=>links.add(x));
   groups[scope].push({...s,_scope:scope,_raw:!src,_tone:src&&['positive','negative','neutral'].includes(s.valence)?s.valence:'unknown'});
  }}
+ // L'ordre des vingt synthèses est arrêté dans le générateur. Pour une
+ // édition corrigée/ancienne, appliquer exactement le même sélecteur partagé.
+ if(globalThis.LBISelection){
+  const selection=globalThis.LBISelection, selected=selection.previousVisible(d);
+  if(selected.length){
+   const ranked=selected.map(x=>({...x,_scope:selection.scope(x),_raw:false,_tone:['positive','negative','neutral'].includes(x.valence)?x.valence:'neutral'}));
+   // Uniquement en secours pour les anciennes éditions : des titres bruts
+   // peuvent occuper les places vides, jamais ceux d'une édition validée.
+   const seenIds=new Set(ranked.map(x=>x.id)), urls=new Set(ranked.flatMap(x=>(x.sources||[]).map(y=>selection.canonicalLink(y.link))));
+   for(const x of [...groups.france,...groups.monde].filter(x=>x._raw)){
+    if(ranked.length>=20)break;
+    const url=selection.canonicalLink(x.link);
+    if(!url||urls.has(url)||seenIds.has(x.id))continue;
+    ranked.push(x);urls.add(url);seenIds.add(x.id);
+   }
+   if(!d?.lead?.storyId&&ranked.length&&selection.coverage(ranked[0]))ranked[0]._fallbackLeadCount=selection.coverage(ranked[0]);
+   return ranked.concat(groups.local);
+  }
+ }
  // Garder les quotas de sélection, puis classer les sujets selon les reprises françaises mesurées.
   const countFR=x=>new Set((x.sources||[]).filter(s=>s.country==='FR'&&s.name).map(s=>{const n=String(s.name).toLowerCase().trim();return n.startsWith('le monde')?'le monde':/^(france\s*24|rfi)(?:\b|\s|$)/.test(n)?'france médias monde':n;})).size;
  const coverageRank=x=>x._raw||x._scope==='local'?0:Number.isInteger(x.coverage?.count)?x.coverage.count:countFR(x);
@@ -493,8 +512,8 @@ function feedSummary(items){
  return t('feed_counts',{p:c('_tone','positive'),n:c('_tone','negative'),u:c('_tone','neutral')+c('_tone','unknown'),f:c('_scope','france'),w:c('_scope','monde'),l:c('_scope','local')});
 }
 function frontPage(){
- const f=sx(data?.feast), h=sx(data?.history?.[0]);
- return `<section class="edition-cover"><div class="cover-feast"><strong>${t('feast_title')}</strong><span>${f?.name?esc(f.name):esc(t('feast_unknown'))}</span>${f?link(f.sourceUrl,f.source,'micro'):''}</div><div class="cover-history"><span class="eyebrow">${esc(t('history_today',{d:fmt({day:'numeric',month:'long'}).format(new Date((data?.date||currentDay())+'T12:00:00Z'))}))}</span>${h?`<strong>${esc(h.year)} · ${esc(h.title)}</strong><button class="mbtn ghost" data-tab="culture">${t('history_more')} →</button>`:`<span>${t('hist_none')}</span>`}</div></section>`;
+ const f=sx(data?.feast);
+ return `<section class="edition-cover"><div class="cover-feast"><strong>${t('feast_title')}</strong><span>${f?.name?esc(f.name):esc(t('feast_unknown'))}</span>${f?link(f.sourceUrl,f.source,'micro'):''}</div></section>`;
 }
 function feedbackSection(){
  return `<section class="subsection feedback"><h2 class="section-heading">${t('feedback_title')}</h2><p class="micro">${t('feedback_pending')}</p></section>`;
@@ -554,7 +573,7 @@ function culture(){
  const h=hist?`<article class="story" data-topic-color="history"><span class="year">${esc(hist.year)}</span><h3>${esc(hist.title)}</h3>${cultureTranslationNote(hist)}${cultureImage(hist.image,hist.title)}${contextHtml(hist.context)}<h4>${t('s_summary')}</h4><p>${esc(hist.description)}</p>${qqoqcp(hist)}${stakeHtml(hist.stake)}<p class="micro">${link(hist.sourceUrl,hist.source)}</p></article>`:infoEmpty(t('hist_none'),t('hist_none_d'));
  const art=(kind)=>{const a=arts.find(x=>x.kind===kind);if(!a)return `<article class="story artwork"><span class="eyebrow">${t(kind==='photo'?'art_photo':'art_classic')}</span>${infoEmpty(t('art_none'))}</article>`;return `<article class="story artwork" data-topic-color="culture"><span class="eyebrow">${t(kind==='photo'?'art_photo':'art_classic')}</span><h3>${esc(a.title)}</h3>${cultureTranslationNote(a)}${cultureImage(a.image,a.title)}${qqoqcp(a)}${a.relation?`<aside class="stake-box"><h4>${t('art_relation')}</h4><p>${esc(a.relation)}</p></aside>`:''}<p class="micro">${link(a.sourceUrl,a.source)}</p></article>`;};
  const recit=(kind)=>{const a=sx(data?.[kind]), label=t('art_'+kind);return `<article class="story artwork" data-topic-color="culture"><span class="eyebrow">${esc(label)}</span>${a?`<h3>${esc(a.title)}</h3>${cultureTranslationNote(a)}${cultureImage(a.image,a.title)}${contextHtml(a.context)}${a.description?`<h4>${t('s_summary')}</h4><p>${esc(a.description)}</p>`:''}${qqoqcp(a)}${stakeHtml(a.stake)}${a.relation?`<aside class="stake-box"><h4>${t('art_relation')}</h4><p>${esc(a.relation)}</p></aside>`:''}<p class="micro">${link(a.sourceUrl,a.source)}</p>`:infoEmpty(t('art_none'))}</article>`;};
- return `<button class="mbtn ghost" data-tab="journal">← ${t('nav_journal')}</button>${header(t('culture_h'),t('culture_k'))}<section class="subsection"><h2 class="section-heading">${t('history_section')}</h2>${h}</section><section class="subsection"><h2 class="section-heading">${t('art_h')}</h2>${recit('song')}${recit('film')}${art('classic')}${art('photo')}</section>`;
+ return `<button class="mbtn ghost" data-tab="journal">← ${t('nav_journal')}</button>${header(t('culture_h'),t('culture_k'))}<section class="subsection"><h2 class="section-heading">${esc(t('history_today',{d:fmt({day:'numeric',month:'long'}).format(new Date((data?.date||currentDay())+'T12:00:00Z'))}))}</h2>${h}</section><section class="subsection"><h2 class="section-heading">${t('art_h')}</h2>${recit('song')}${recit('film')}${art('classic')}${art('photo')}</section>`;
 }
 function mapSlot(k){return window.LBI_MAPS?window.LBI_MAPS.slot(k):'';}
 function reperes(){

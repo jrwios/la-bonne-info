@@ -225,7 +225,7 @@ footer{border-top:2px double var(--ink);margin:25px 0 18px;padding-top:17px;font
 .artwork-details>div{display:grid;grid-template-columns:minmax(65px,18%) 1fr;gap:10px;border-bottom:1px solid var(--line);padding:7px 0}
 .artwork-details dt{font-weight:bold;color:var(--topic-accent,var(--olive))}
 .artwork-details dd{margin:0}
-.edition-cover{display:grid;gap:10px;padding:16px 18px;margin:8px 0 24px;border:1px solid var(--line);border-top:3px solid var(--olive);background:var(--paper);border-radius:4px}
+.edition-cover{display:grid;gap:6px;padding:8px 12px;margin:6px 0 14px;border:1px solid var(--line);background:var(--paper);border-radius:4px}
 .cover-feast,.cover-history{display:flex;gap:6px 12px;align-items:center;flex-wrap:wrap}
 .cover-history{border-top:1px solid var(--line);padding-top:12px}
 .cover-history .eyebrow{width:100%}
@@ -308,7 +308,7 @@ footer{border-top:2px double var(--ink);margin:25px 0 18px;padding-top:17px;font
 .city-banner img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 55%}
 .topline{background:#101112;color:#D2B77E;border-bottom:1px solid #8E784F}
 @media(max-width:560px){.masthead{padding:0}.masthead-brand{gap:9px;padding:14px 5px 16px}.brand-icon{width:44px;height:44px}.masthead .brand{font-size:clamp(1.6rem,6.8vw,2.25rem);letter-spacing:-.04em}.masthead .kicker{font-size:.58rem;letter-spacing:.11em}.masthead .tagline{font-size:.75rem}.city-banner{height:142px}.city-banner img{object-position:center 57%}}
-@media(min-width:761px){.edition-cover{grid-template-columns:1fr 1.7fr;align-items:center}.edition-cover>.eyebrow{grid-column:1/-1}.cover-history{border-top:0;border-inline-start:1px solid var(--line);padding-top:0;padding-inline-start:20px}}
+@media(min-width:761px){.edition-cover{grid-template-columns:1fr;align-items:center}.edition-cover>.eyebrow{grid-column:1/-1}.cover-history{border-top:0;border-inline-start:1px solid var(--line);padding-top:0;padding-inline-start:20px}}
 
 /* Mention de droits : conserver sa casse et son nom dans toutes les langues. */
 .topline{text-transform:none;letter-spacing:.04em}
