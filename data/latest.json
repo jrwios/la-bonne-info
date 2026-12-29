@@ -6,6 +6,433 @@
   "stories": {
     "france": [
       {
+        "id": "editorial-lisnard-20261229",
+        "scope": "france",
+        "topic": "politique",
+        "valence": "neutral",
+        "editorialOrigin": "verified-edition",
+        "sources": [
+          {
+            "name": "BFMTV",
+            "title": "Les propositions institutionnelles de David Lisnard",
+            "link": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-souhaite-le-retablissement-du-septennat-renouvelable-une-fois_AD-202612280154.html",
+            "publishedAt": "2026-12-28",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Parisien",
+            "title": "David Lisnard expose sa méthode de gouvernement",
+            "link": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-dit-pour-retablir-le-septennat-et-promet-de-recourir-largement-aux-ordonnances-28-12-2026-YNLXBFLQNBGNRJTP4O3VVPZM7Y.php",
+            "publishedAt": "2026-12-28",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Grand Continent",
+            "title": "Entretien avec David Lisnard",
+            "link": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+            "publishedAt": "2026-12-28",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "LCP",
+            "title": "La vision institutionnelle de David Lisnard",
+            "link": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+            "publishedAt": "2026-12-28",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Ouest-France",
+            "title": "Le candidat détaille ses propositions",
+            "link": "https://www.ouest-france.fr/elections/presidentielle/presidentielle-2027-david-lisnard-candidat-de-nouvelle-energie-favorable-a-un-septennat-renouvelable-une-fois-003fb4ae-0294-11f2-8655-5e6c9321deed",
+            "publishedAt": "2026-12-28",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Élysée",
+            "title": "Calendrier officiel de l’élection présidentielle",
+            "link": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1",
+            "publishedAt": "2026-12-23",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Europe 1",
+            "title": "David Lisnard expose les grandes orientations de sa candidature",
+            "link": "https://www.europe1.fr/politique/david-lisnard-affiche-ses-ambitions-presidentielles-et-detaille-les-contours-de-son-projet-politique-1264936",
+            "publishedAt": "2026-12-28T21:48:00Z",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/960px-David_Lisnard_en_2026.jpg",
+          "link": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg",
+          "credit": "Grégor Sauvagère, 8 octobre 2026 — photographie d’archive, CC BY-SA 4.0",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "actors": [
+          {
+            "kind": "person",
+            "name": "David Lisnard",
+            "role": "Maire de Cannes et candidat à la présidentielle",
+            "party": "Nouvelle Énergie",
+            "sourceUrl": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+            "image": {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/David_Lisnard_en_2026.jpg/960px-David_Lisnard_en_2026.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg",
+              "credit": "Grégor Sauvagère, 8 octobre 2026 — photographie d’archive, CC BY-SA 4.0",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+            }
+          }
+        ],
+        "background": [],
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "title": "Présidentielle : David Lisnard propose de rétablir le septennat",
+        "context": "La présidentielle française se tiendra les 11 et 25 avril 2027. David Lisnard représente Nouvelle Énergie. Le candidat a détaillé son projet institutionnel le 28 décembre.",
+        "summary": "David Lisnard, maire de Cannes, propose de rétablir un mandat présidentiel de sept ans, renouvelable une fois. Il envisage de gouverner largement par ordonnances, des textes pris par le gouvernement avec l'autorisation du Parlement. Il veut aussi interdire le Syndicat de la magistrature, tout en défendant le droit syndical des juges. Ces propositions relèvent de son programme : elles ne sont pas des décisions en vigueur. L'Élysée a annoncé les deux tours les 11 et 25 avril 2027.",
+        "plain": "Le candidat présente sa conception du pouvoir. Le retour à un mandat de sept ans nécessiterait de modifier la Constitution.",
+        "stakes": [
+          "Équilibre entre le président, le gouvernement et le Parlement",
+          "Liberté syndicale et indépendance de la justice",
+          "Choix des électeurs entre différents projets institutionnels"
+        ],
+        "i18n": {
+          "en": {
+            "title": "Presidential election: David Lisnard proposes restoring the seven-year term",
+            "context": "France's presidential election will take place on 11 and 25 April 2027. David Lisnard represents Nouvelle Énergie. The candidate outlined his institutional plans on 28 December.",
+            "summary": "David Lisnard, the mayor of Cannes, proposes restoring a seven-year presidential term renewable once. He envisages making extensive use of ordinances, measures adopted by the government with Parliament's authorization. He also wants to ban the Syndicat de la magistrature while supporting judges' right to unionize. These are campaign proposals, not decisions in force. The Élysée announced the two rounds on 11 and 25 April 2027.",
+            "plain": "The candidate presents his vision of government. Returning to a seven-year term would require amending the Constitution.",
+            "stakes": [
+              "Balance between the president, government and Parliament",
+              "Trade union freedom and judicial independence",
+              "Voters' choice between institutional proposals"
+            ],
+            "actorRoles": [
+              "Mayor of Cannes and presidential candidate"
+            ],
+            "actorParties": [
+              "Nouvelle Énergie"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "es": {
+            "title": "Elecciones presidenciales: David Lisnard propone recuperar el mandato de siete años",
+            "context": "Las elecciones presidenciales francesas serán el 11 y el 25 de abril de 2027. David Lisnard representa a Nouvelle Énergie. El candidato detalló su proyecto institucional el 28 de diciembre.",
+            "summary": "David Lisnard, alcalde de Cannes, propone recuperar un mandato presidencial de siete años, renovable una vez. Prevé recurrir ampliamente a decretos legislativos, normas adoptadas por el Gobierno con autorización del Parlamento. También quiere prohibir el Syndicat de la magistrature, aunque defiende el derecho de los jueces a sindicarse. Son propuestas de su programa, no decisiones vigentes. El Elíseo anunció las dos vueltas para el 11 y el 25 de abril de 2027.",
+            "plain": "El candidato presenta su visión del poder. Recuperar un mandato de siete años exigiría modificar la Constitución.",
+            "stakes": [
+              "Equilibrio entre presidente, Gobierno y Parlamento",
+              "Libertad sindical e independencia judicial",
+              "Elección de los votantes entre diferentes proyectos institucionales"
+            ],
+            "actorRoles": [
+              "Alcalde de Cannes y candidato a la presidencia"
+            ],
+            "actorParties": [
+              "Nouvelle Énergie"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "de": {
+            "title": "Präsidentschaftswahl: David Lisnard schlägt eine siebenjährige Amtszeit vor",
+            "context": "Die französische Präsidentschaftswahl findet am 11. und 25. April 2027 statt. David Lisnard vertritt Nouvelle Énergie. Der Kandidat erläuterte am 28. Dezember seine institutionellen Pläne.",
+            "summary": "David Lisnard, Bürgermeister von Cannes, schlägt eine siebenjährige Amtszeit des Präsidenten vor, die einmal verlängert werden kann. Er möchte umfassend Verordnungen nutzen, die die Regierung mit Ermächtigung des Parlaments erlässt. Er will zudem die Richtergewerkschaft Syndicat de la magistrature verbieten, verteidigt aber das gewerkschaftliche Organisationsrecht der Richter. Dies sind Wahlprogramm-Vorschläge, keine geltenden Beschlüsse. Der Élysée-Palast kündigte die beiden Wahlgänge für den 11. und 25. April 2027 an.",
+            "plain": "Der Kandidat stellt sein Regierungsverständnis vor. Die Rückkehr zur siebenjährigen Amtszeit würde eine Verfassungsänderung erfordern.",
+            "stakes": [
+              "Gleichgewicht zwischen Präsident, Regierung und Parlament",
+              "Gewerkschaftsfreiheit und Unabhängigkeit der Justiz",
+              "Wahl zwischen verschiedenen institutionellen Konzepten"
+            ],
+            "actorRoles": [
+              "Bürgermeister von Cannes und Präsidentschaftskandidat"
+            ],
+            "actorParties": [
+              "Nouvelle Énergie"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "it": {
+            "title": "Presidenziali: David Lisnard propone il ritorno al mandato di sette anni",
+            "context": "Le presidenziali francesi si terranno l'11 e il 25 aprile 2027. David Lisnard rappresenta Nouvelle Énergie. Il candidato ha illustrato il suo progetto istituzionale il 28 dicembre.",
+            "summary": "David Lisnard, sindaco di Cannes, propone di ripristinare il mandato presidenziale di sette anni, rinnovabile una volta. Intende ricorrere ampiamente alle ordinanze, atti adottati dal governo con autorizzazione parlamentare. Vuole inoltre vietare il Syndicat de la magistrature, pur difendendo il diritto dei giudici di sindacalizzarsi. Si tratta di proposte elettorali, non di decisioni in vigore. L'Eliseo ha annunciato i due turni per l'11 e il 25 aprile 2027.",
+            "plain": "Il candidato presenta la sua concezione del potere. Tornare a un mandato di sette anni richiederebbe una modifica della Costituzione.",
+            "stakes": [
+              "Equilibrio tra presidente, governo e Parlamento",
+              "Libertà sindacale e indipendenza della giustizia",
+              "Scelta degli elettori tra diversi progetti istituzionali"
+            ],
+            "actorRoles": [
+              "Sindaco di Cannes e candidato alla presidenza"
+            ],
+            "actorParties": [
+              "Nouvelle Énergie"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "ar": {
+            "title": "الانتخابات الرئاسية: David Lisnard يقترح إعادة الولاية الرئاسية لسبع سنوات",
+            "context": "ستجرى الانتخابات الرئاسية الفرنسية في 11 و25 أبريل 2027. يمثل David Lisnard حزب Nouvelle Énergie. عرض المرشح مشروعه المؤسسي في 28 ديسمبر.",
+            "summary": "يقترح David Lisnard، عمدة مدينة كان، إعادة الولاية الرئاسية لسبع سنوات قابلة للتجديد مرة واحدة. ويعتزم اللجوء على نطاق واسع إلى مراسيم تشريعية تصدرها الحكومة بتفويض من البرلمان. ويريد أيضًا حظر نقابة القضاة Syndicat de la magistrature، مع تأييد حق القضاة في الانضمام إلى النقابات. هذه مقترحات انتخابية وليست قرارات سارية. أعلن قصر الإليزيه أن الجولتين ستجريان في 11 و25 أبريل 2027.",
+            "plain": "يعرض المرشح رؤيته للحكم. وستتطلب العودة إلى ولاية سبع سنوات تعديل الدستور.",
+            "stakes": [
+              "التوازن بين الرئيس والحكومة والبرلمان",
+              "الحرية النقابية واستقلال القضاء",
+              "اختيار الناخبين بين مشاريع مؤسسية مختلفة"
+            ],
+            "actorRoles": [
+              "عمدة مدينة كان ومرشح للرئاسة"
+            ],
+            "actorParties": [
+              "Nouvelle Énergie"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "zh": {
+            "title": "法国总统选举：David Lisnard提议恢复七年任期",
+            "context": "法国总统选举将于2027年四月11日和25日举行。David Lisnard代表Nouvelle Énergie。该候选人于十二月28日详细阐述了制度改革方案。",
+            "summary": "戛纳市长David Lisnard提议恢复七年总统任期，可连任一次。他计划广泛使用由议会授权政府制定的法令。他还主张取缔法国司法官工会Syndicat de la magistrature，同时支持法官的结社权。这些是竞选纲领中的提议，并非已生效的决定。爱丽舍宫宣布两轮投票将于2027年四月11日和25日举行。",
+            "plain": "这位候选人阐述了自己的执政理念。恢复七年任期需要修改宪法。",
+            "stakes": [
+              "总统、政府与议会之间的权力平衡",
+              "工会自由与司法独立",
+              "选民对不同制度方案的选择"
+            ],
+            "actorRoles": [
+              "戛纳市长、总统候选人"
+            ],
+            "actorParties": [
+              "Nouvelle Énergie"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          }
+        },
+        "i18nMeta": {
+          "en": "6db756a736a5011d3b9580a76afc5c789e3016a05acd960ab39a97affaf0501a",
+          "es": "6db756a736a5011d3b9580a76afc5c789e3016a05acd960ab39a97affaf0501a",
+          "de": "6db756a736a5011d3b9580a76afc5c789e3016a05acd960ab39a97affaf0501a",
+          "it": "6db756a736a5011d3b9580a76afc5c789e3016a05acd960ab39a97affaf0501a",
+          "ar": "6db756a736a5011d3b9580a76afc5c789e3016a05acd960ab39a97affaf0501a",
+          "zh": "6db756a736a5011d3b9580a76afc5c789e3016a05acd960ab39a97affaf0501a"
+        }
+      },
+      {
+        "id": "editorial-kattoursi-20261229",
+        "scope": "france",
+        "topic": "justice",
+        "valence": "negative",
+        "editorialOrigin": "verified-edition",
+        "sources": [
+          {
+            "name": "BFMTV",
+            "title": "Un homme condamné pour trafic de stupéfiants est recherché",
+            "link": "https://www.bfmtv.com/police-justice/libere-de-prison-en-raison-d-une-erreur-le-narcotrafiquant-mouez-kattoursi-est-introuvable-depuis-quasiment-une-semaine_AV-202612290217.html",
+            "publishedAt": "2026-12-29T10:08:00Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Monde",
+            "title": "Mandat d’arrêt après une erreur judiciaire",
+            "link": "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html",
+            "publishedAt": "2026-12-29",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Parisien",
+            "title": "La disparition de Mouez Kattoursi",
+            "link": "https://www.leparisien.fr/faits-divers/le-narcotrafiquant-assigne-a-residence-mouez-kattoursi-a-disparu-son-bracelet-electronique-ne-repond-plus-29-12-2026-Z4XNSIZSQVECJJV2MBMXCB26ZI.php",
+            "publishedAt": "2026-12-29",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Europe 1",
+            "title": "Le narcotrafiquant est recherché",
+            "link": "https://www.europe1.fr/police-justice/le-narcotrafiquant-mouez-kattoursi-libere-suite-a-une-erreur-des-magistrats-a-pris-la-fuite-1265158",
+            "publishedAt": "2026-12-29T09:20:00Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "TV5MONDE / AFP",
+            "title": "Libération judiciaire suivie d’une disparition",
+            "link": "https://information.tv5monde.com/societe/libere-apres-une-erreur-de-juges-un-important-narcotrafiquant-en-fuite-2850690",
+            "publishedAt": "2026-12-29",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Palais-justice-cour-du-mai.jpg/1280px-Palais-justice-cour-du-mai.jpg",
+          "link": "https://commons.wikimedia.org/wiki/File:Palais-justice-cour-du-mai.jpg",
+          "credit": "Andre.o.mob — Palais de justice de Paris, 6 janvier 2019, photographie d’archive, CC BY-SA 3.0",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+        },
+        "actors": [
+          {
+            "kind": "person",
+            "name": "Gérald Darmanin",
+            "role": "Ministre de la Justice",
+            "sourceUrl": "https://www.bfmtv.com/police-justice/libere-de-prison-en-raison-d-une-erreur-le-narcotrafiquant-mouez-kattoursi-est-introuvable-depuis-quasiment-une-semaine_AV-202612290217.html",
+            "image": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/French_Justice_Minister_G%C3%A9rald_Darmanin_in_2025_%28cropped_2%29.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:French_Justice_Minister_G%C3%A9rald_Darmanin_in_2025_(cropped_2).jpg",
+              "credit": "Andy Taylor / UK Home Office, 27 mars 2025, archive, CC BY 2.0",
+              "license": "CC BY 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
+            }
+          }
+        ],
+        "background": [],
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "title": "Libéré après une erreur judiciaire, Mouez Kattoursi est recherché",
+        "context": "Mouez Kattoursi a été condamné à 12 ans de prison pour trafic de stupéfiants. Il a fait appel. Une erreur de délai judiciaire a entraîné sa remise en liberté sous contrôle.",
+        "summary": "Le condamné ne respecte plus son contrôle judiciaire depuis le 24 décembre, selon plusieurs rédactions. Un juge a délivré un mandat d'arrêt. Il ne s'agit pas d'une évasion depuis la prison : la cour d'appel de Paris a statué hors du délai légal sur sa demande de libération. Gérald Darmanin, ministre de la Justice, a demandé un rapport et une inspection administrative pour comprendre ce dysfonctionnement.",
+        "plain": "La justice recherche un homme libéré à la suite d'une erreur de procédure. Le délai légal protège les droits des personnes détenues.",
+        "stakes": [
+          "Recherche du condamné et protection de la population",
+          "Respect des délais de procédure et des droits de la défense",
+          "Identification des responsabilités et prévention de nouvelles erreurs"
+        ],
+        "i18n": {
+          "en": {
+            "title": "Mouez Kattoursi wanted after release following a judicial error",
+            "context": "Mouez Kattoursi was sentenced to 12 years in prison for drug trafficking. He appealed. A missed judicial deadline resulted in his release under supervision.",
+            "summary": "According to several newsrooms, the convicted man has failed to comply with judicial supervision since 24 December. A judge issued an arrest warrant. This was not an escape from prison: the Paris Court of Appeal ruled outside the legal deadline on his release request. Justice Minister Gérald Darmanin requested a report and an administrative inspection to understand the failure.",
+            "plain": "The authorities are looking for a man released following a procedural error. The statutory time limit protects the rights of detained people.",
+            "stakes": [
+              "Finding the convicted man and protecting the public",
+              "Respect for procedural deadlines and defence rights",
+              "Identifying responsibilities and preventing further errors"
+            ],
+            "actorRoles": [
+              "Minister of Justice"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "es": {
+            "title": "Mouez Kattoursi, buscado tras ser liberado por un error judicial",
+            "context": "Mouez Kattoursi fue condenado a 12 años de prisión por tráfico de drogas. Recurrió la sentencia. Un error en el plazo judicial provocó su liberación bajo supervisión.",
+            "summary": "Según varios medios, el condenado incumple su control judicial desde el 24 de diciembre. Un juez dictó una orden de detención. No se trata de una fuga de prisión: el Tribunal de Apelación de París resolvió fuera del plazo legal su solicitud de libertad. Gérald Darmanin, ministro de Justicia, solicitó un informe y una inspección administrativa para esclarecer el fallo.",
+            "plain": "La justicia busca a un hombre liberado por un error de procedimiento. El plazo legal protege los derechos de las personas detenidas.",
+            "stakes": [
+              "Localización del condenado y protección de la población",
+              "Respeto de los plazos procesales y los derechos de defensa",
+              "Determinación de responsabilidades y prevención de nuevos errores"
+            ],
+            "actorRoles": [
+              "Ministro de Justicia"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "de": {
+            "title": "Mouez Kattoursi nach Freilassung aufgrund eines Justizfehlers gesucht",
+            "context": "Mouez Kattoursi wurde wegen Drogenhandels zu 12 Jahren Haft verurteilt. Er legte Berufung ein. Eine versäumte gerichtliche Frist führte zur Freilassung unter Auflagen.",
+            "summary": "Mehreren Redaktionen zufolge hält sich der Verurteilte seit dem 24. Dezember nicht mehr an seine gerichtlichen Auflagen. Ein Richter erließ einen Haftbefehl. Es handelt sich nicht um einen Gefängnisausbruch: Das Pariser Berufungsgericht entschied über den Freilassungsantrag nach Ablauf der gesetzlichen Frist. Justizminister Gérald Darmanin forderte einen Bericht und eine administrative Untersuchung zur Klärung des Fehlers.",
+            "plain": "Die Justiz sucht einen Mann, der infolge eines Verfahrensfehlers freigelassen wurde. Die gesetzliche Frist schützt die Rechte inhaftierter Personen.",
+            "stakes": [
+              "Suche nach dem Verurteilten und Schutz der Bevölkerung",
+              "Einhaltung der Verfahrensfristen und Verteidigungsrechte",
+              "Klärung der Verantwortung und Vermeidung weiterer Fehler"
+            ],
+            "actorRoles": [
+              "Justizminister"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "it": {
+            "title": "Mouez Kattoursi ricercato dopo il rilascio per un errore giudiziario",
+            "context": "Mouez Kattoursi è stato condannato a 12 anni di carcere per traffico di stupefacenti. Ha presentato appello. Un errore nei termini giudiziari ne ha causato il rilascio sotto controllo.",
+            "summary": "Secondo diverse redazioni, il condannato non rispetta più il controllo giudiziario dal 24 dicembre. Un giudice ha emesso un mandato di arresto. Non si tratta di evasione dal carcere: la corte d'appello di Parigi si è pronunciata sulla richiesta di scarcerazione oltre il termine legale. Il ministro della Giustizia Gérald Darmanin ha chiesto una relazione e un'ispezione amministrativa per chiarire il disguido.",
+            "plain": "La giustizia cerca un uomo liberato dopo un errore procedurale. Il termine legale tutela i diritti dei detenuti.",
+            "stakes": [
+              "Ricerca del condannato e tutela della popolazione",
+              "Rispetto dei termini procedurali e dei diritti della difesa",
+              "Accertamento delle responsabilità e prevenzione di nuovi errori"
+            ],
+            "actorRoles": [
+              "Ministro della Giustizia"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "ar": {
+            "title": "البحث عن Mouez Kattoursi بعد إطلاق سراحه إثر خطأ قضائي",
+            "context": "حُكم على Mouez Kattoursi بالسجن 12 عامًا بتهمة الاتجار بالمخدرات. استأنف الحكم. أدى تجاوز مهلة قضائية إلى إطلاق سراحه تحت الرقابة.",
+            "summary": "وفقًا لعدة وسائل إعلام، لم يعد المحكوم عليه يلتزم بالرقابة القضائية منذ 24 ديسمبر. أصدر قاضٍ مذكرة توقيف بحقه. لم يكن ذلك هروبًا من السجن، بل أصدرت محكمة الاستئناف في باريس قرارها بشأن طلب الإفراج بعد انتهاء المهلة القانونية. طلب وزير العدل Gérald Darmanin تقريرًا وتفتيشًا إداريًا لفهم هذا الخلل.",
+            "plain": "تبحث السلطات القضائية عن رجل أُفرج عنه إثر خطأ إجرائي. تحمي المهلة القانونية حقوق المحتجزين.",
+            "stakes": [
+              "البحث عن المحكوم عليه وحماية السكان",
+              "احترام المهل الإجرائية وحقوق الدفاع",
+              "تحديد المسؤوليات ومنع تكرار الأخطاء"
+            ],
+            "actorRoles": [
+              "وزير العدل"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "zh": {
+            "title": "Mouez Kattoursi因司法程序错误获释后遭通缉",
+            "context": "Mouez Kattoursi因贩毒被判处12年监禁。他提出上诉。司法程序超过法定期限，导致他在司法监管下获释。",
+            "summary": "据多家媒体报道，该名被判刑者自十二月24日起不再遵守司法监管规定。一名法官已签发逮捕令。这并非越狱：巴黎上诉法院在法定期限之后才对他的释放申请作出裁决。司法部长Gérald Darmanin要求提交报告并开展行政调查，以查明这一失误。",
+            "plain": "司法部门正在寻找因程序错误获释的男子。法定期限旨在保护被拘押者的权利。",
+            "stakes": [
+              "寻找被判刑者并保护公众",
+              "遵守程序期限和保障辩护权",
+              "查明责任并防止再次出错"
+            ],
+            "actorRoles": [
+              "司法部长"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          }
+        },
+        "i18nMeta": {
+          "en": "7d95212d4fb5607474ce40004015066ab4f1cf12dda1906989f9c7cde96edd69",
+          "es": "7d95212d4fb5607474ce40004015066ab4f1cf12dda1906989f9c7cde96edd69",
+          "de": "7d95212d4fb5607474ce40004015066ab4f1cf12dda1906989f9c7cde96edd69",
+          "it": "7d95212d4fb5607474ce40004015066ab4f1cf12dda1906989f9c7cde96edd69",
+          "ar": "7d95212d4fb5607474ce40004015066ab4f1cf12dda1906989f9c7cde96edd69",
+          "zh": "7d95212d4fb5607474ce40004015066ab4f1cf12dda1906989f9c7cde96edd69"
+        }
+      },
+      {
         "id": "sb5e63fe2a6",
         "topic": "international",
         "scope": "france",
@@ -4250,410 +4677,6 @@
               }
             },
             "sourceUrl": "https://www.humanite.fr/en-debat/donald-trump/le-noel-camembert-de-donald-trump",
-            "image": null
-          }
-        ]
-      },
-      {
-        "id": "sb41d3d9189",
-        "topic": "politique",
-        "title": "Tentative manquée de retour de l'ancienne Première ministre au Bangladesh",
-        "context": "Sheikh Hasina est une ancienne dirigeante du Bangladesh. Elle se trouve en Inde. Une tentative de retour a ravivé les tensions.",
-        "summary": "L'ancienne Première ministre du Bangladesh a tenté de rentrer dans son pays depuis le territoire indien, mais les autorités de Dhaka lui ont bloqué l'accès à la frontière. La tentative a provoqué un regain de violences à la frontière, incitant Sheikh Hasina à rebrousser chemin afin d'éviter des pertes humaines. Le gouvernement bangladais qualifie cette démarche d'illégale et réclame qu'elle réponde de ses actes devant la justice. De son côté, l'ex-dirigeante a affirmé qu'elle renouvellerait sa tentative de retour. Le gouvernement de Tarique Rahman exige une extradition formelle, selon un conseiller cité par The Guardian. Sajeeb Wazed Joy doute d’un retour avant un changement de gouvernement.",
-        "plain": "EN CLAIR : L'ancienne dirigeante du Bangladesh, chassée du pouvoir en 2024 et réfugiée en Inde, a tenté de repasser la frontière mais a été bloquée. Cet événement relance de vives tensions politiques dans la région.",
-        "chart": null,
-        "stakes": [
-          "La stabilité politique intérieure du Bangladesh",
-          "Les relations diplomatiques entre le Bangladesh et l'Inde",
-          "Le traitement judiciaire des anciens dirigeants politiques en exil"
-        ],
-        "sources": [
-          {
-            "name": "La Croix",
-            "title": "Le retour raté de Sheikh Hasina au Bangladesh porte le pays à ébullition",
-            "link": "https://www.la-croix.com/international/le-bangladesh-en-ebullition-a-la-veille-du-retour-annonce-de-sheikh-hasina-20261227",
-            "publishedAt": "2026-12-28T12:46:33.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "BBC News",
-            "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-            "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-            "publishedAt": "2026-12-28T10:58:53.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "The Guardian",
-            "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-            "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-            "publishedAt": "2026-12-28T13:06:30.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "Sky News",
-            "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
-            "link": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998",
-            "publishedAt": "2026-12-28T06:25:00.000Z",
-            "lang": "en",
-            "country": "GB"
-          },
-          {
-            "name": "The New York Times",
-            "title": "Bangladesh’s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
-            "link": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-            "publishedAt": "2026-12-28T13:12:47.000Z",
-            "lang": "en",
-            "country": "US"
-          },
-          {
-            "name": "The Hindu",
-            "title": "Sheikh Hasina’s unsuccessful attempt to return to Bangladesh: Here’s what happened",
-            "link": "https://www.thehindu.com/news/international/sheikh-hasina-unsuccessful-attempt-to-return-to-bangladesh-december-28-latest-updates/article71864587.ece",
-            "publishedAt": "2026-12-28T11:20:31.000Z",
-            "lang": "en",
-            "country": "IN"
-          },
-          {
-            "name": "The Japan Times",
-            "title": "Sheikh Hasina unlikely to attempt return to Bangladesh until government changes, son says",
-            "link": "https://www.japantimes.co.jp/news/2026/12/28/asia-pacific/society/sheikh-hasina-bangladesh-india/",
-            "publishedAt": "2026-12-28T08:50:00.000Z",
-            "lang": "en",
-            "country": "JP"
-          },
-          {
-            "name": "Dhaka Tribune / Reuters",
-            "title": "Joy: No point in Hasina trying to return again",
-            "link": "https://www.dhakatribune.com/bangladesh/428872/joy-no-point-in-hasina-trying-to-return-again",
-            "publishedAt": "2026-12-28T00:00:00.000Z",
-            "lang": "en",
-            "country": "BD"
-          }
-        ],
-        "image": {
-          "url": "https://i.la-croix.com/x/2026/12/27/2622886-des-membres-du-parti-national-du-bangladesh-bnp-ma.jpg",
-          "credit": "La Croix",
-          "link": "https://www.la-croix.com/international/le-bangladesh-en-ebullition-a-la-veille-du-retour-annonce-de-sheikh-hasina-20261227"
-        },
-        "i18n": {
-          "en": {
-            "title": "Failed attempt by former Prime Minister to return to Bangladesh",
-            "context": "Sheikh Hasina is a former leader of Bangladesh. She is in India. An attempt to return has revived tensions.",
-            "summary": "The former Prime Minister of Bangladesh attempted to return to her country from Indian territory, but the authorities in Dhaka blocked her access at the border. The attempt triggered a resurgence of violence at the border, prompting Sheikh Hasina to turn back in order to avoid loss of life. The Bangladeshi government described this move as illegal and demanded that she answer for her actions before justice. Meanwhile, the former leader stated that she would repeat her attempt to return. An adviser to Tarique Rahman says the government requires formal extradition. Sajeeb Wazed Joy doubts a return before a change of government.",
-            "plain": "IN BRIEF: The former leader of Bangladesh, ousted in 2024 and taking refuge in India, tried to cross the border back but was blocked. This event revives strong political tensions in the region.",
-            "stakes": [
-              "Bangladesh's internal political stability",
-              "Diplomatic relations between Bangladesh and India",
-              "The legal treatment of former political leaders in exile"
-            ],
-            "chart": null,
-            "actorRoles": [
-              "Sheikh Hasina’s son, speaking to Reuters",
-              "Prime Minister of Bangladesh",
-              "Former Prime Minister of Bangladesh",
-              "Authority involved in her return"
-            ],
-            "actorParties": [
-              "",
-              "Bangladesh Nationalist Party (BNP)",
-              "Awami League",
-              ""
-            ]
-          },
-          "es": {
-            "title": "Intento fallido de regreso de la ex primera ministra a Bangladés",
-            "context": "Sheikh Hasina es una exdirigente de Bangladés. Se encuentra en India. Un intento de regresar reavivó las tensiones.",
-            "summary": "La ex primera ministra de Bangladés intentó regresar a su país desde territorio indio, pero las autoridades de Daca le bloquearon el acceso a la frontera. El intento provocó un recrudecimiento de la violencia en la frontera, lo que incitó a Sheikh Hasina a dar media vuelta para evitar pérdidas humanas. El gobierno bangladesí calificó esta gestión de ilegal y exigió que responda por sus actos ante la justicia. Por su parte, la exdirigente afirmó que renovará su intento de regreso. Un asesor de Tarique Rahman afirma que el gobierno exige la extradición formal. Sajeeb Wazed Joy duda de un regreso antes de un cambio de gobierno.",
-            "plain": "EN CLARA: La exdirigente de Bangladés, expulsada del poder en 2024 y refugiada en la India, intentó cruzar de nuevo la frontera pero fue bloqueada. Este acontecimiento reaviva fuertes tensiones políticas en la región.",
-            "stakes": [
-              "La estabilidad política interior de Bangladés",
-              "Las relaciones diplomáticas entre Bangladés y la India",
-              "El tratamiento judicial de los antiguos dirigentes políticos en el exilio"
-            ],
-            "chart": null,
-            "actorRoles": [
-              "Hijo de Sheikh Hasina, entrevistado por Reuters",
-              "Primer ministro de Bangladés",
-              "Ex primera ministra de Bangladés",
-              "Autoridad implicada en su regreso"
-            ],
-            "actorParties": [
-              "",
-              "Bangladesh Nationalist Party (BNP)",
-              "Liga Awami",
-              ""
-            ]
-          },
-          "de": {
-            "title": "Gescheiterter Rückkehrversuch der ehemaligen Premierministerin von Bangladesch",
-            "context": "Sheikh Hasina ist eine ehemalige Regierungschefin Bangladeschs. Sie befindet sich in Indien. Ein Rückkehrversuch hat die Spannungen verschärft.",
-            "summary": "Die ehemalige Premierministerin von Bangladesch versuchte, aus Indien in ihre Heimat zurückzukehren, doch die Behörden in Dhaka verweigerten ihr den Grenzübertritt. Der Versuch löste neue Gewalt an der Grenze aus und veranlasste Sheikh Hasina zur Umkehr, um Menschenleben zu schonen. Die Regierung von Bangladesch bezeichnete ihr Vorgehen als illegal und verlangte, dass sie sich vor Gericht verantwortet. Die ehemalige Regierungschefin kündigte ihrerseits an, erneut die Rückkehr versuchen zu wollen. Ein Berater von Tarique Rahman erklärte, die Regierung verlange eine förmliche Auslieferung. Sajeeb Wazed Joy bezweifelt eine Rückkehr vor einem Regierungswechsel.",
-            "plain": "KLAR ERKLÄRT: Die ehemalige Regierungschefin von Bangladesch, die 2024 entmachtet wurde und nach Indien geflohen war, versuchte vergeblich, die Grenze zu überqueren. Der Vorfall lässt die politischen Spannungen in der Region erneut aufflammen.",
-            "stakes": [
-              "Innenpolitische Stabilität in Bangladesch",
-              "Diplomatische Beziehungen zwischen Bangladesch und Indien",
-              "Juristischer Umgang mit ehemaligen politischen Führern im Exil"
-            ],
-            "chart": null,
-            "actorRoles": [
-              "Sohn von Sheikh Hasina, Interview mit Reuters",
-              "Premierminister Bangladeschs",
-              "Ehemalige Premierministerin Bangladeschs",
-              "Für ihre Rückkehr zuständige Behörde"
-            ],
-            "actorParties": [
-              "",
-              "Bangladesh Nationalist Party (BNP)",
-              "Awami-Liga",
-              ""
-            ]
-          },
-          "it": {
-            "title": "Fallito il tentativo dell'ex prima ministra di rientrare in Bangladesh",
-            "context": "Sheikh Hasina è un'ex dirigente del Bangladesh. Si trova in India. Un tentativo di rientro ha riacceso le tensioni.",
-            "summary": "L'ex prima ministra del Bangladesh ha tentato di rientrare nel proprio Paese partendo dal territorio indiano, ma le autorità di Dhaka le hanno bloccato l'accesso alla frontiera. Il tentativo ha provocato una recrudescenza delle violenze al confine, inducendo Sheikh Hasina a tornare indietro per evitare perdite umane. Il governo bangladese definisce illegale questa iniziativa e chiede che risponda dei propri atti davanti alla giustizia. Dal canto suo, l'ex dirigente ha affermato che tenterà nuovamente di rientrare. Un consigliere di Tarique Rahman afferma che il governo esige l’estradizione formale. Sajeeb Wazed Joy dubita di un ritorno prima di un cambio di governo.",
-            "plain": "IN PAROLE SEMPLICI: L'ex dirigente del Bangladesh, estromessa dal potere nel 2024 e rifugiatasi in India, ha tentato di attraversare nuovamente la frontiera, ma è stata bloccata. L'evento riaccende forti tensioni politiche nella regione.",
-            "stakes": [
-              "La stabilità politica interna del Bangladesh",
-              "Le relazioni diplomatiche tra Bangladesh e India",
-              "Il trattamento giudiziario degli ex dirigenti politici in esilio"
-            ],
-            "chart": null,
-            "actorRoles": [
-              "Figlio di Sheikh Hasina, intervistato da Reuters",
-              "Primo ministro del Bangladesh",
-              "Ex prima ministra del Bangladesh",
-              "Autorità coinvolta nel suo ritorno"
-            ],
-            "actorParties": [
-              "",
-              "Bangladesh Nationalist Party (BNP)",
-              "Lega Awami",
-              ""
-            ]
-          },
-          "ar": {
-            "title": "إخفاق محاولة عودة رئيسة وزراء بنغلاديش السابقة",
-            "context": "Sheikh Hasina زعيمة سابقة لبنغلاديش. وهي موجودة في الهند. وأعادت محاولة عودتها إشعال التوترات.",
-            "summary": "حاولت رئيسة وزراء بنغلاديش السابقة العودة إلى بلادها من الأراضي الهندية، لكن سلطات دكا منعتها من عبور الحدود. وأثارت المحاولة تجدد العنف على الحدود، ما دفع الشيخة حسينة إلى الرجوع لتجنب خسائر بشرية. وتصف حكومة بنغلاديش هذه الخطوة بأنها غير قانونية وتطالب بمحاسبتها أمام القضاء. وأكدت الزعيمة السابقة من جانبها أنها ستكرر محاولة العودة. قال مستشار Tarique Rahman إن الحكومة تشترط التسليم الرسمي. ويشكك Sajeeb Wazed Joy في العودة قبل تغيير الحكومة.",
-            "plain": "بوضوح: حاولت زعيمة بنغلاديش السابقة، التي أطيحت بها عام 2024 ولجأت إلى الهند، عبور الحدود مجددًا، لكنها مُنعت. ويعيد هذا الحدث تأجيج التوترات السياسية في المنطقة.",
-            "stakes": [
-              "الاستقرار السياسي الداخلي في بنغلاديش",
-              "العلاقات الدبلوماسية بين بنغلاديش والهند",
-              "المعاملة القضائية للقادة السياسيين السابقين في المنفى"
-            ],
-            "chart": null,
-            "actorRoles": [
-              "ابن الشيخة حسينة، تحدث إلى رويترز",
-              "رئيس وزراء بنغلاديش",
-              "رئيسة وزراء بنغلاديش السابقة",
-              "السلطة المعنية بعودتها"
-            ],
-            "actorParties": [
-              "",
-              "Bangladesh Nationalist Party (BNP)",
-              "رابطة عوامي",
-              ""
-            ]
-          },
-          "zh": {
-            "title": "孟加拉国前总理试图回国未果",
-            "context": "Sheikh Hasina 曾任孟加拉国领导人。她目前在印度。一次回国尝试加剧了紧张局势。",
-            "summary": "孟加拉国前总理试图从印度返回本国，但达卡当局在边境阻止了她入境。此次尝试导致边境暴力再次升级，Sheikh Hasina 为避免人员伤亡而选择折返。孟加拉国政府称此举非法，并要求她接受司法审判。这名前领导人则表示，她将再次尝试回国。 Tarique Rahman的顾问称政府要求正式引渡。Sajeeb Wazed Joy认为政府更迭前不太可能返回。",
-            "plain": "简单来说：这位于2024年失去执政权并前往印度避难的孟加拉国前领导人试图越过边境回国，但遭到阻止。这一事件再次引发该地区的严重政治紧张局势。",
-            "stakes": [
-              "孟加拉国内部政治稳定",
-              "孟加拉国与印度的外交关系",
-              "在海外流亡的前政治领导人所面临的司法程序"
-            ],
-            "chart": null,
-            "actorRoles": [
-              "谢赫·哈西娜之子，接受路透社采访",
-              "孟加拉国总理",
-              "孟加拉国前总理",
-              "与其回国有关的当局"
-            ],
-            "actorParties": [
-              "",
-              "Bangladesh Nationalist Party (BNP)",
-              "人民联盟（Awami League）",
-              ""
-            ]
-          }
-        },
-        "scope": "monde",
-        "valence": "negative",
-        "editorialOrigin": "verified-edition",
-        "i18nMeta": {
-          "en": "6881e173ddd9f4d473257295d511c301da607b79ebaafbfeab860216cfed29de",
-          "es": "6881e173ddd9f4d473257295d511c301da607b79ebaafbfeab860216cfed29de",
-          "de": "6881e173ddd9f4d473257295d511c301da607b79ebaafbfeab860216cfed29de",
-          "it": "6881e173ddd9f4d473257295d511c301da607b79ebaafbfeab860216cfed29de",
-          "ar": "6881e173ddd9f4d473257295d511c301da607b79ebaafbfeab860216cfed29de",
-          "zh": "6881e173ddd9f4d473257295d511c301da607b79ebaafbfeab860216cfed29de"
-        },
-        "actors": [
-          {
-            "kind": "person",
-            "name": "Sajeeb Wazed Joy",
-            "role": "Fils de Sheikh Hasina, intervenu auprès de Reuters",
-            "sourceUrl": "https://www.dhakatribune.com/bangladesh/428872/joy-no-point-in-hasina-trying-to-return-again",
-            "image": {
-              "url": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Sajeeb_Wazed_Joy_attending_2018_general_election.jpg",
-              "link": "https://commons.wikimedia.org/wiki/File:Sajeeb_Wazed_Joy_attending_2018_general_election.jpg",
-              "credit": "Press Information Department, Bangladesh (2018) / Wikimedia Commons",
-              "license": "Public domain",
-              "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
-            },
-            "i18n": {
-              "en": {
-                "name": "Sajeeb Wazed Joy",
-                "role": "Sheikh Hasina’s son, speaking to Reuters"
-              },
-              "es": {
-                "name": "Sajeeb Wazed Joy",
-                "role": "Hijo de Sheikh Hasina, entrevistado por Reuters"
-              },
-              "de": {
-                "name": "Sajeeb Wazed Joy",
-                "role": "Sohn von Sheikh Hasina, Interview mit Reuters"
-              },
-              "it": {
-                "name": "Sajeeb Wazed Joy",
-                "role": "Figlio di Sheikh Hasina, intervistato da Reuters"
-              },
-              "ar": {
-                "name": "Sajeeb Wazed Joy",
-                "role": "ابن الشيخة حسينة، تحدث إلى رويترز"
-              },
-              "zh": {
-                "name": "Sajeeb Wazed Joy",
-                "role": "谢赫·哈西娜之子，接受路透社采访"
-              }
-            }
-          },
-          {
-            "kind": "person",
-            "name": "Tarique Rahman",
-            "role": "Premier ministre du Bangladesh",
-            "sourceUrl": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-            "image": {
-              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Prime_minister_Tarique_Rahman1.jpg/330px-Prime_minister_Tarique_Rahman1.jpg",
-              "link": "https://commons.wikimedia.org/wiki/File:Prime_minister_Tarique_Rahman1.jpg",
-              "credit": "SAKIB HOWLADER (2026) / Wikimedia Commons",
-              "license": "CC BY-SA 4.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-            },
-            "party": "Bangladesh Nationalist Party (BNP)",
-            "partySource": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-            "i18n": {
-              "en": {
-                "name": "Tarique Rahman",
-                "role": "Prime Minister of Bangladesh"
-              },
-              "es": {
-                "name": "Tarique Rahman",
-                "role": "Primer ministro de Bangladés"
-              },
-              "de": {
-                "name": "Tarique Rahman",
-                "role": "Premierminister Bangladeschs"
-              },
-              "it": {
-                "name": "Tarique Rahman",
-                "role": "Primo ministro del Bangladesh"
-              },
-              "ar": {
-                "name": "Tarique Rahman",
-                "role": "رئيس وزراء بنغلاديش"
-              },
-              "zh": {
-                "name": "Tarique Rahman",
-                "role": "孟加拉国总理"
-              }
-            }
-          },
-          {
-            "kind": "person",
-            "name": "Sheikh Hasina",
-            "role": "Ancienne Première ministre du Bangladesh",
-            "i18n": {
-              "en": {
-                "name": "Sheikh Hasina",
-                "role": "Former Prime Minister of Bangladesh",
-                "party": "Awami League"
-              },
-              "es": {
-                "name": "Sheikh Hasina",
-                "role": "Ex primera ministra de Bangladés",
-                "party": "Liga Awami"
-              },
-              "de": {
-                "name": "Sheikh Hasina",
-                "role": "Ehemalige Premierministerin Bangladeschs",
-                "party": "Awami-Liga"
-              },
-              "it": {
-                "name": "Sheikh Hasina",
-                "role": "Ex prima ministra del Bangladesh",
-                "party": "Lega Awami"
-              },
-              "ar": {
-                "name": "Sheikh Hasina",
-                "role": "رئيسة وزراء بنغلاديش السابقة",
-                "party": "رابطة عوامي"
-              },
-              "zh": {
-                "name": "Sheikh Hasina",
-                "role": "孟加拉国前总理",
-                "party": "人民联盟（Awami League）"
-              }
-            },
-            "sourceUrl": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-            "image": {
-              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_%28PID-0011626%29_%28cropped%29.jpg/330px-Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_%28PID-0011626%29_%28cropped%29.jpg",
-              "link": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_(PID-0011626)_(cropped).jpg",
-              "credit": "Press Information Department / Wikimedia Commons",
-              "license": "Public domain",
-              "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_(PID-0011626)_(cropped).jpg"
-            },
-            "party": "Ligue Awami",
-            "partySource": "https://bdp2100kp.gov.bd/Profile/PrimeMinister"
-          },
-          {
-            "kind": "organization",
-            "name": "Gouvernement du Bangladesh",
-            "role": "Autorité concernée par son retour",
-            "i18n": {
-              "en": {
-                "name": "Government of Bangladesh",
-                "role": "Authority involved in her return"
-              },
-              "es": {
-                "name": "Gobierno de Bangladés",
-                "role": "Autoridad implicada en su regreso"
-              },
-              "de": {
-                "name": "Regierung Bangladeschs",
-                "role": "Für ihre Rückkehr zuständige Behörde"
-              },
-              "it": {
-                "name": "Governo del Bangladesh",
-                "role": "Autorità coinvolta nel suo ritorno"
-              },
-              "ar": {
-                "name": "حكومة بنغلاديش",
-                "role": "السلطة المعنية بعودتها"
-              },
-              "zh": {
-                "name": "孟加拉国政府",
-                "role": "与其回国有关的当局"
-              }
-            },
-            "sourceUrl": "https://www.la-croix.com/international/le-bangladesh-en-ebullition-a-la-veille-du-retour-annonce-de-sheikh-hasina-20261227",
             "image": null
           }
         ]
@@ -9834,33 +9857,33 @@
   },
   "translationStatus": {
     "en": {
-      "ready": 32,
-      "total": 32,
+      "ready": 33,
+      "total": 33,
       "status": "complete"
     },
     "es": {
-      "ready": 32,
-      "total": 32,
+      "ready": 33,
+      "total": 33,
       "status": "complete"
     },
     "de": {
-      "ready": 32,
-      "total": 32,
+      "ready": 33,
+      "total": 33,
       "status": "complete"
     },
     "it": {
-      "ready": 32,
-      "total": 32,
+      "ready": 33,
+      "total": 33,
       "status": "complete"
     },
     "ar": {
-      "ready": 32,
-      "total": 32,
+      "ready": 33,
+      "total": 33,
       "status": "complete"
     },
     "zh": {
-      "ready": 32,
-      "total": 32,
+      "ready": 33,
+      "total": 33,
       "status": "complete"
     }
   },
@@ -9874,9 +9897,10 @@
   "quality": {
     "ok": true,
     "problems": [],
-    "general": 21,
+    "general": 22,
     "positive": 11,
     "negative": 10,
     "local": 5
-  }
+  },
+  "editorialRevisionAt": "2026-12-29T20:05:35.127Z"
 }
