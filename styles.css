@@ -468,3 +468,12 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 .city-globe-zoom:focus-visible{outline:2px solid #E2C58A;outline-offset:3px}
 @media(max-width:560px){.city-globe-zoom{width:64px;height:64px}.city-globe-zoom[aria-pressed="true"]{width:96px;height:96px}}
 @media(prefers-reduced-motion:reduce){.city-globe-zoom{transition:none}}
+
+/* Carte météo 150% : fenêtre fixe ; déplacement natif horizontal et vertical. */
+.fw-map-tools{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:8px 0;color:#d5c9b0}
+.fw-zoom-btn{border:1px solid #a48a55;background:#171816;color:#E2C58A;border-radius:8px;padding:8px 11px;font:600 .78rem system-ui,sans-serif;cursor:pointer;touch-action:manipulation}
+.fw-zoom-btn:focus-visible,.fw-map-frame:focus-visible{outline:2px solid #E2C58A;outline-offset:3px}
+.fw-zoom-hint{font:400 .72rem/1.35 system-ui,sans-serif}
+.fw-map-frame{width:min(100%,760px);margin-inline:auto;aspect-ratio:760/740;direction:ltr;touch-action:manipulation;cursor:zoom-in;scrollbar-width:thin}
+.fw-map-frame.fw-zoomed{overflow:auto;cursor:zoom-out;overscroll-behavior:contain}
+.fw-map-frame.fw-zoomed .fw-map{width:150%;max-width:none;max-height:none}

@@ -28,6 +28,9 @@
   fw_missing:['Données météo temporairement indisponibles.','Weather data temporarily unavailable.','Datos meteorológicos temporalmente no disponibles.'],
   fw_partial:['Certaines villes sont momentanément indisponibles.','Some cities are temporarily unavailable.','Algunas ciudades no están disponibles temporalmente.'],
   fw_update:['Actualiser','Refresh','Actualizar'],
+  fw_zoom_in:['Agrandir la carte (+50 %)','Enlarge map (+50%)','Ampliar mapa (+50 %)'],
+  fw_zoom_out:['Revenir à la France entière','Fit all of France','Ver Francia entera'],
+  fw_zoom_hint:['Double-tap sur la carte pour zoomer · faire glisser pour se déplacer','Double tap map to zoom · drag to move','Doble toque en el mapa para ampliar · desliza para mover'],
   fw_timestamp:['Conditions à {h} (heure de Paris) · {d}','Conditions at {h} (Paris time) · {d}','Condiciones a las {h} (hora de París) · {d}'],
   fw_details:['Détails par ville : températures du jour','City details: today’s temperatures','Detalles por ciudad: temperaturas del día'],
   fw_current:['En ce moment','Now','Ahora'],
@@ -52,6 +55,9 @@
   fw_missing:['Wetterdaten vorübergehend nicht verfügbar.','Dati meteo temporaneamente non disponibili.','بيانات الطقس غير متاحة مؤقتًا.','天气数据暂不可用。'],
   fw_partial:['Einige Städte sind vorübergehend nicht verfügbar.','Alcune città non sono momentaneamente disponibili.','بيانات بعض المدن غير متاحة مؤقتًا.','部分城市暂无数据。'],
   fw_update:['Aktualisieren','Aggiorna','تحديث','刷新'],
+  fw_zoom_in:['Karte vergrößern (+50 %)','Ingrandisci mappa (+50%)','تكبير الخريطة (+50٪)','放大地图（+50%）'],
+  fw_zoom_out:['Ganz Frankreich anzeigen','Mostra tutta la Francia','عرض فرنسا كاملة','查看法国全图'],
+  fw_zoom_hint:['Doppeltippen zum Zoomen · zum Verschieben wischen','Doppio tocco per ingrandire · trascina per spostare','انقر مرتين للتكبير · اسحب للتنقل','双击地图缩放 · 滑动移动'],
   fw_timestamp:['Wetter um {h} (Pariser Zeit) · {d}','Condizioni alle {h} (ora di Parigi) · {d}','الطقس في الساعة {h} (بتوقيت باريس) · {d}','{d} · 巴黎时间 {h} 的天气'],
   fw_details:['Details nach Stadt: Tagestemperaturen','Dettagli per città: temperature del giorno','تفاصيل المدن: درجات الحرارة اليوم','各城市详情：当日气温'],
   fw_current:['Jetzt','Adesso','الآن','当前'],
@@ -73,7 +79,7 @@
   fw_map_source:['Karte: IGN Admin Express COG 2018 (Etalab Open Licence), vereinfacht über France GeoJSON.','Mappa: IGN Admin Express COG 2018 (licenza aperta Etalab), semplificata tramite France GeoJSON.','الخريطة: IGN Admin Express COG 2018 (ترخيص Etalab المفتوح)، مبسطة عبر France GeoJSON.','地图：IGN Admin Express COG 2018（Etalab 开放许可），经 France GeoJSON 简化。']
  });
  const TTL=10*60*1000;
- let snapshot=null,pending=null,error=false,loadedAt=0;
+ let snapshot=null,pending=null,error=false,loadedAt=0,zoomed=false,down=null,lastTap=null,lastTouch=-Infinity;
  const finite=v=>typeof v==='number'&&Number.isFinite(v);
  const project=c=>[(c.lon+5.25)*44.5+70,(51.3-c.lat)*65.4+45];
  function kind(code){
@@ -132,14 +138,14 @@
  }
  function contents(){
   const rows=(!error&&snapshot)?.rows||CITIES;
-  return `<div class="fw-status" role="status">${esc(statusText())}</div><div class="fw-map-frame">${mapHtml(rows)}</div><p class="fw-legend">${esc(t('fw_leg'))}</p>${table(rows)}`;
+  return `<div class="fw-status" role="status">${esc(statusText())}</div><div class="fw-map-tools"><button type="button" class="fw-zoom-btn" data-fw-zoom aria-pressed="${zoomed}">${esc(t(zoomed?'fw_zoom_out':'fw_zoom_in'))}</button><span class="fw-zoom-hint">${esc(t('fw_zoom_hint'))}</span></div><div class="fw-map-frame${zoomed?' fw-zoomed':''}" tabindex="0" role="region" aria-label="${esc(t('fw_map_alt'))}">${mapHtml(rows)}</div><p class="fw-legend">${esc(t('fw_leg'))}</p>${table(rows)}`;
  }
  function render(){
   return `<section class="fw-page" aria-labelledby="fw-heading"><div class="fw-title-row"><div><p class="fw-kicker">${esc(t('fw_sub'))}</p><h1 id="fw-heading">${esc(t('fw_title'))}</h1></div><button type="button" class="fw-refresh" data-fw-refresh>${esc(t('fw_update'))}</button></div><p class="fw-intro">${esc(t('fw_intro'))}</p><div id="fw-content">${contents()}</div><p class="fw-source"><a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">${esc(t('fw_weather_source'))}</a><br><a href="https://github.com/gregoiredavid/france-geojson" target="_blank" rel="noopener noreferrer">${esc(t('fw_map_source'))}</a></p></section>`;
  }
  function repaint(){
   const el=document.getElementById('fw-content');
-  if(el)el.innerHTML=contents();
+  if(el){const old=el.querySelector('.fw-map-frame'),pos=old?[old.scrollLeft,old.scrollTop]:null;el.innerHTML=contents();const frame=el.querySelector('.fw-map-frame');if(frame&&pos&&zoomed){frame.scrollLeft=pos[0];frame.scrollTop=pos[1];}}
  }
  async function load(force=false){
   if(pending)return pending;
@@ -160,7 +166,28 @@
  function mount(){
   if(document.getElementById('fw-content'))return load();
  }
+ // Keep the tapped point near the same place when the map grows, then allow native scroll/pan.
+ function changeZoom(frame,clientX,clientY){
+  if(!frame)return;
+  const rect=frame.getBoundingClientRect(),x=Number.isFinite(clientX)?clientX-rect.left:rect.width/2,y=Number.isFinite(clientY)?clientY-rect.top:rect.height/2;
+  const prevX=frame.scrollLeft,prevY=frame.scrollTop;
+  zoomed=!zoomed;frame.classList.toggle('fw-zoomed',zoomed);
+  if(zoomed){frame.scrollLeft=(prevX+x)*1.5-x;frame.scrollTop=(prevY+y)*1.5-y;}else{frame.scrollLeft=0;frame.scrollTop=0;}
+  const btn=document.querySelector('[data-fw-zoom]');if(btn){btn.setAttribute('aria-pressed',String(zoomed));btn.textContent=t(zoomed?'fw_zoom_out':'fw_zoom_in');}
+ }
+ document.addEventListener('pointerdown',e=>{const frame=e.target.closest?.('.fw-map-frame');if(frame&&e.pointerType!=='mouse'&&e.isPrimary){down={x:e.clientX,y:e.clientY,id:e.pointerId,frame};}});
+ document.addEventListener('pointercancel',()=>{down=null;lastTap=null;});
+ document.addEventListener('pointerup',e=>{
+  if(e.pointerType==='mouse'||!e.isPrimary||!down||down.id!==e.pointerId)return;
+  const frame=down.frame,now=performance.now(),p={x:e.clientX,y:e.clientY,t:now,frame};lastTouch=now;
+  const moved=Math.hypot(p.x-down.x,p.y-down.y)>12;down=null;
+  if(moved){lastTap=null;return;}
+  if(lastTap&&lastTap.frame===frame&&now-lastTap.t<=400&&Math.hypot(p.x-lastTap.x,p.y-lastTap.y)<=30){lastTap=null;changeZoom(frame,p.x,p.y);}
+  else lastTap=p;
+ });
+ document.addEventListener('dblclick',e=>{const frame=e.target.closest?.('.fw-map-frame');if(frame){e.preventDefault();if(performance.now()-lastTouch>700)changeZoom(frame,e.clientX,e.clientY);}});
  document.addEventListener('click',e=>{
+  if(e.target.closest('[data-fw-zoom]'))changeZoom(document.querySelector('.fw-map-frame'));
   if(e.target.closest('[data-fw-refresh]'))load(true);
  });
  window.LBI_FRANCE_WEATHER={render,mount};
