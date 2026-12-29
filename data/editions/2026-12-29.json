@@ -57,11 +57,123 @@
         },
         "title": "Frappes américaines à La Havane et réunion d'urgence de l'ONU",
         "context": "Les États-Unis ont bombardé des infrastructures militaires dans le port de La Havane. Le gouvernement américain invoque une menace sécuritaire liée à des stocks de drones cubains. Cette action militaire fait suite à des mois de tensions accrues entre Washington et La Havane.",
-        "summary": "Le bombardement américain sur le port de La Havane a déclenché une réunion d'urgence du Conseil de sécurité de l'ONU. Le représentant américain affirme défendre la sécurité nationale contre des réserves de drones. En revanche, l'ambassadeur cubain dénonce une agression illégale et rejette catégoriquement les accusations de Washington. La Chine et plusieurs conférences épiscopales condamnent ces frappes militaires. De leur côté, des experts et diplomates soulignent les risques de déstabilisation économique et politique de l'île.",
+        "summary": "Le bombardement américain sur le port de La Havane a déclenché une réunion d'urgence du Conseil de sécurité de l'ONU. Mike Waltz, ambassadeur américain auprès de l’ONU, affirme défendre la sécurité nationale contre des réserves de drones. En revanche, l’ambassadeur cubain Ernesto Soberón Guzmán dénonce une agression illégale et rejette catégoriquement les accusations de Washington. Fu Cong, ambassadeur chinois auprès de l’ONU, ainsi que plusieurs conférences épiscopales, condamnent ces frappes militaires. De leur côté, des experts et diplomates soulignent les risques de déstabilisation économique et politique de l'île.",
         "plain": "EN CLAIR : Les attaques américaines sur Cuba suscitent de vives tensions diplomatiques internationales. Washington justifie ses frappes par des motifs de sécurité, tandis que Cuba et plusieurs pays dénoncent une violation du droit international. Cette escalade aggrave l'incertitude autour de la situation politique et économique de l'île.",
         "priorityCategory": "military",
         "priorityTitle": "Des frappes américaines sur La Havane provoquent une réunion d'urgence de l'ONU.",
-        "actors": [],
+        "actors": [
+          {
+            "kind": "person",
+            "name": "Mike Waltz",
+            "role": "Ambassadeur des États-Unis auprès de l’ONU",
+            "sourceUrl": "https://usun.usmission.gov/remarks-at-a-un-security-council-meeting-on-cuba/",
+            "image": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Official_Portrait_of_UN_Ambassador_Mike_Waltz_%28cropped%29.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_UN_Ambassador_Mike_Waltz_(cropped).jpg",
+              "credit": "U.S. Mission to the UN · portrait officiel (2025) · recadré",
+              "license": "Public domain",
+              "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+            },
+            "i18n": {
+              "en": {
+                "name": "Mike Waltz",
+                "role": "U.S. ambassador to the UN"
+              },
+              "es": {
+                "name": "Mike Waltz",
+                "role": "Embajador de Estados Unidos ante la ONU"
+              },
+              "de": {
+                "name": "Mike Waltz",
+                "role": "US-Botschafter bei den Vereinten Nationen"
+              },
+              "it": {
+                "name": "Mike Waltz",
+                "role": "Ambasciatore degli Stati Uniti all'ONU"
+              },
+              "ar": {
+                "name": "Mike Waltz",
+                "role": "سفير الولايات المتحدة لدى الأمم المتحدة"
+              },
+              "zh": {
+                "name": "Mike Waltz",
+                "role": "美国常驻联合国代表"
+              }
+            }
+          },
+          {
+            "kind": "person",
+            "name": "Ernesto Soberón Guzmán",
+            "role": "Ambassadeur de Cuba auprès de l’ONU",
+            "sourceUrl": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/cuba-s-u-n-ambassador-challenges-u-s-aggression-ayR0WqRHL5gIjfC0NhSw",
+            "image": null,
+            "i18n": {
+              "en": {
+                "name": "Ernesto Soberón Guzmán",
+                "role": "Cuban ambassador to the UN"
+              },
+              "es": {
+                "name": "Ernesto Soberón Guzmán",
+                "role": "Embajador de Cuba ante la ONU"
+              },
+              "de": {
+                "name": "Ernesto Soberón Guzmán",
+                "role": "Kubas UN-Botschafter"
+              },
+              "it": {
+                "name": "Ernesto Soberón Guzmán",
+                "role": "Ambasciatore di Cuba all'ONU"
+              },
+              "ar": {
+                "name": "Ernesto Soberón Guzmán",
+                "role": "سفير كوبا لدى الأمم المتحدة"
+              },
+              "zh": {
+                "name": "Ernesto Soberón Guzmán",
+                "role": "古巴常驻联合国代表"
+              }
+            }
+          },
+          {
+            "kind": "person",
+            "name": "Fu Cong",
+            "role": "Ambassadeur de Chine auprès de l’ONU",
+            "sourceUrl": "https://www.europe1.fr/international/en-direct-frappe-americaine-a-cuba-donald-trump-a-agi-pour-proteger-le-territoire-americain-face-a-la-menace-militaire-cubaine-1265074",
+            "image": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Fu_Cong_%28cropped%29_%282024%29.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Fu_Cong_(cropped)_(2024).jpg",
+              "credit": "Lukasz Kobus / Union européenne · portrait d’archive (2024), recadré",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+            },
+            "i18n": {
+              "en": {
+                "name": "Fu Cong",
+                "role": "Chinese ambassador to the UN"
+              },
+              "es": {
+                "name": "Fu Cong",
+                "role": "Embajador de China ante la ONU"
+              },
+              "de": {
+                "name": "Fu Cong",
+                "role": "Chinas UN-Botschafter"
+              },
+              "it": {
+                "name": "Fu Cong",
+                "role": "Ambasciatore cinese all'ONU"
+              },
+              "ar": {
+                "name": "Fu Cong",
+                "role": "سفير الصين لدى الأمم المتحدة"
+              },
+              "zh": {
+                "name": "Fu Cong",
+                "role": "中国常驻联合国代表"
+              }
+            }
+          }
+        ],
         "background": [
           {
             "year": "1959",
@@ -160,16 +272,34 @@
             "publishedAt": "2026-12-29T16:50:23.000Z",
             "lang": "fr",
             "country": "FR"
+          },
+          {
+            "name": "Mission des États-Unis auprès de l’ONU",
+            "title": "Déclaration de Mike Waltz lors de la réunion du Conseil de sécurité sur Cuba",
+            "link": "https://usun.usmission.gov/remarks-at-a-un-security-council-meeting-on-cuba/",
+            "publishedAt": "2026-12-29"
+          },
+          {
+            "name": "The Wall Street Journal",
+            "title": "Déclaration d'Ernesto Soberón Guzmán",
+            "link": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/cuba-s-u-n-ambassador-challenges-u-s-aggression-ayR0WqRHL5gIjfC0NhSw",
+            "publishedAt": "2026-12-29T18:47:12Z"
+          },
+          {
+            "name": "Europe 1",
+            "title": "Prise de position de Fu Cong au Conseil de sécurité",
+            "link": "https://www.europe1.fr/international/en-direct-frappe-americaine-a-cuba-donald-trump-a-agi-pour-proteger-le-territoire-americain-face-a-la-menace-militaire-cubaine-1265074",
+            "publishedAt": "2026-12-29"
           }
         ],
         "image": {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/White_House_at_night_in_Washington%2C_D.C.%2C_2012.JPG",
-          "credit": "Another Believer · Maison-Blanche, photo d’archive (2012) · CC BY-SA 3.0",
-          "link": "https://commons.wikimedia.org/wiki/File:White_House_at_night_in_Washington,_D.C.,_2012.JPG",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/United_Nations_Headquarters_-_Security_Council_chamber%2C_angled_view_%28cropped%29.jpg/1280px-United_Nations_Headquarters_-_Security_Council_chamber%2C_angled_view_%28cropped%29.jpg",
+          "credit": "James D. Forrester (Jdforrester) · salle du Conseil de sécurité de l’ONU, photo d’archive 2024, recadrée · CC BY 4.0",
+          "link": "https://commons.wikimedia.org/wiki/File:United_Nations_Headquarters_-_Security_Council_chamber,_angled_view_(cropped).jpg",
           "origin": "archive",
           "kind": "archive",
-          "license": "CC BY-SA 3.0",
-          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
         },
         "summaryImage": {
           "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cuba_Nasa.jpg",
@@ -183,7 +313,7 @@
           "en": {
             "title": "U.S. strikes in Havana and UN emergency meeting",
             "context": "The United States bombed military infrastructure in the port of Havana. The U.S. government cites a security threat linked to Cuban drone stockpiles. This military action follows months of heightened tensions between Washington and Havana.",
-            "summary": "The U.S. bombardment of the port of Havana triggered an emergency meeting of the UN Security Council. The U.S. representative claims to be defending national security against drone stockpiles. In contrast, the Cuban ambassador denounces an illegal aggression and categorically rejects Washington's accusations. China and several bishops' conferences condemn these military strikes. Meanwhile, experts and diplomats highlight the risks of economic and political destabilization on the island.",
+            "summary": "The U.S. bombardment of the port of Havana triggered an emergency meeting of the UN Security Council. Mike Waltz, the U.S. ambassador to the UN, claims to be defending national security against drone stockpiles. In contrast, Cuban ambassador Ernesto Soberón Guzmán denounces an illegal aggression and categorically rejects Washington's accusations. Fu Cong, China's ambassador to the UN, and several bishops' conferences condemn these military strikes. Meanwhile, experts and diplomats highlight the risks of economic and political destabilization on the island.",
             "plain": "IN BRIEF: U.S. attacks on Cuba are causing sharp international diplomatic tensions. Washington justifies its strikes on security grounds, while Cuba and several countries denounce a violation of international law. This escalation worsens the uncertainty surrounding the island's political and economic situation.",
             "priorityTitle": "U.S. strikes on Havana prompt an emergency UN meeting.",
             "stakes": [
@@ -198,12 +328,17 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "U.S. ambassador to the UN",
+              "Cuban ambassador to the UN",
+              "Chinese ambassador to the UN"
+            ]
           },
           "es": {
             "title": "Ataques estadounidenses en La Habana y reunión de urgencia de la ONU",
             "context": "Estados Unidos bombardeó infraestructuras militares en el puerto de La Habana. El gobierno estadounidense alega una amenaza a la seguridad vinculada a arsenales de drones cubanos. Esta acción militar se produce tras meses de crecientes tensiones entre Washington y La Habana.",
-            "summary": "El bombardeo estadounidense sobre el puerto de La Habana provocó una reunión de urgencia del Consejo de Seguridad de la ONU. El representante estadounidense afirma defender la seguridad nacional frente a arsenales de drones. En cambio, el embajador cubano denuncia una agresión ilegal y rechaza categóricamente las acusaciones de Washington. China y varias conferencias episcopales condenan estos ataques militares. Por su parte, expertos y diplomáticos destacan los riesgos de desestabilización económica y política en la isla.",
+            "summary": "El bombardeo estadounidense sobre el puerto de La Habana provocó una reunión de urgencia del Consejo de Seguridad de la ONU. Mike Waltz, embajador estadounidense ante la ONU, afirma defender la seguridad nacional frente a arsenales de drones. En cambio, el embajador cubano Ernesto Soberón Guzmán denuncia una agresión ilegal y rechaza categóricamente las acusaciones de Washington. Fu Cong, embajador chino ante la ONU, y varias conferencias episcopales condenan estos ataques militares. Por su parte, expertos y diplomáticos destacan los riesgos de desestabilización económica y política en la isla.",
             "plain": "EN CLARO: Los ataques estadounidenses en Cuba generan fuertes tensiones diplomáticas internacionales. Washington justifica sus ataques por motivos de seguridad, mientras que Cuba y varios países denuncian una violación del derecho internacional. Esta escalada agrava la incertidumbre en torno a la situación política y económica de la isla.",
             "priorityTitle": "Ataques estadounidenses en La Habana provocan una reunión de urgencia de la ONU.",
             "stakes": [
@@ -218,12 +353,17 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Embajador de Estados Unidos ante la ONU",
+              "Embajador de Cuba ante la ONU",
+              "Embajador de China ante la ONU"
+            ]
           },
           "de": {
             "title": "US-Angriffe auf Havanna und Dringlichkeitssitzung der UN",
             "context": "Die Vereinigten Staaten haben militärische Infrastruktur im Hafen von Havanna bombardiert. Die US-Regierung beruft sich auf eine Sicherheitsbedrohung durch kubanische Drohnenbestände. Diese Militäraktion folgt auf monatelange zunehmende Spannungen zwischen Washington und Havanna.",
-            "summary": "Die Bombardierung des Hafens von Havanna durch die USA hat eine Dringlichkeitssitzung des UN-Sicherheitsrats ausgelöst. Der US-Vertreter erklärt, die nationale Sicherheit gegenüber Drohnenbeständen zu verteidigen. Der kubanische Botschafter verurteilt hingegen eine rechtswidrige Aggression und weist die Anschuldigungen Washingtons kategorisch zurück. China und mehrere Bischofskonferenzen verurteilen diese Militärschläge. Expertinnen, Experten und Diplomaten verweisen ihrerseits auf die Risiken einer wirtschaftlichen und politischen Destabilisierung der Insel.",
+            "summary": "Die Bombardierung des Hafens von Havanna durch die USA hat eine Dringlichkeitssitzung des UN-Sicherheitsrats ausgelöst. Mike Waltz, US-Botschafter bei den Vereinten Nationen, erklärt, die nationale Sicherheit gegenüber Drohnenbeständen zu verteidigen. Der kubanische UN-Botschafter Ernesto Soberón Guzmán verurteilt hingegen eine rechtswidrige Aggression und weist die Anschuldigungen Washingtons kategorisch zurück. Fu Cong, Chinas UN-Botschafter, und mehrere Bischofskonferenzen verurteilen diese Militärschläge. Expertinnen, Experten und Diplomaten verweisen ihrerseits auf die Risiken einer wirtschaftlichen und politischen Destabilisierung der Insel.",
             "plain": "IM KLARTEXT: Die Angriffe der USA auf Kuba sorgen für erhebliche internationale diplomatische Spannungen. Washington begründet die Schläge mit Sicherheitsmotiven, während Kuba und mehrere Staaten einen Bruch des Völkerrechts anprangern. Diese Eskalation verstärkt die Unsicherheit über die politische und wirtschaftliche Lage der Insel.",
             "priorityTitle": "US-Angriffe auf Havanna lösen eine Dringlichkeitssitzung der UN aus.",
             "stakes": [
@@ -238,12 +378,17 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "US-Botschafter bei den Vereinten Nationen",
+              "Kubas UN-Botschafter",
+              "Chinas UN-Botschafter"
+            ]
           },
           "it": {
             "title": "Attacchi statunitensi a L'Avana e riunione d'urgenza dell'ONU",
             "context": "Gli Stati Uniti hanno bombardato infrastrutture militari nel porto di L'Avana. Il governo statunitense invoca una minaccia alla sicurezza legata a scorte di droni cubani. Questa azione militare segue mesi di crescenti tensioni tra Washington e L'Avana.",
-            "summary": "Il bombardamento statunitense sul porto di L'Avana ha innescato una riunione d'urgenza del Consiglio di Sicurezza dell'ONU. Il rappresentante statunitense afferma di difendere la sicurezza nazionale contro riserve di droni. Al contrario, l'ambasciatore cubano denuncia un'aggressione illegale e respinge categoricamente le accuse di Washington. La Cina e diverse conferenze episcopali condannano questi attacchi militari. Da parte loro, esperti e diplomatici evidenziano i rischi di destabilizzazione economica e politica dell'isola.",
+            "summary": "Il bombardamento statunitense sul porto di L'Avana ha innescato una riunione d'urgenza del Consiglio di Sicurezza dell'ONU. Mike Waltz, ambasciatore statunitense all'ONU, afferma di difendere la sicurezza nazionale contro riserve di droni. Al contrario, l'ambasciatore cubano Ernesto Soberón Guzmán denuncia un'aggressione illegale e respinge categoricamente le accuse di Washington. Fu Cong, ambasciatore cinese all'ONU, e diverse conferenze episcopali condannano questi attacchi militari. Da parte loro, esperti e diplomatici evidenziano i rischi di destabilizzazione economica e politica dell'isola.",
             "plain": "IN CHIARO: Gli attacchi statunitensi a Cuba suscitano forti tensioni diplomatiche internazionali. Washington giustifica i raid con motivi di sicurezza, mentre Cuba e diversi Paesi denunciano una violazione del diritto internazionale. Questa escalation aggrava l'incertezza sulla situazione politica ed economica dell'isola.",
             "priorityTitle": "Attacchi statunitensi su L'Avana provocano una riunione d'urgenza dell'ONU.",
             "stakes": [
@@ -258,12 +403,17 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Ambasciatore degli Stati Uniti all'ONU",
+              "Ambasciatore di Cuba all'ONU",
+              "Ambasciatore cinese all'ONU"
+            ]
           },
           "ar": {
             "title": "ضربات أميركية على هافانا واجتماع طارئ للأمم المتحدة",
             "context": "قصفت الولايات المتحدة بنى تحتية عسكرية في ميناء هافانا. وتتذرع الإدارة الأميركية بتهديد أمني مرتبط بمخزونات من الطائرات المسيرة الكوبية. ويأتي هذا العمل العسكري عقب شهور من التوترات المتصاعدة بين واشنطن وهافانا.",
-            "summary": "أدى القصف الأميركي لميناء هافانا إلى عقد اجتماع طارئ لمجلس الأمن التابع للأمم المتحدة. ويؤكد الممثل الأميركي الدفاع عن الأمن القومي في مواجهة مخزونات المسيرات. في المقابل، يندد السفير الكوبي بعدوان غير قانوني ويرفض اتهامات واشنطن بشكل قاطع. وتدين الصين وعدة مجالس أسقفية هذه الضربات العسكرية. ومن جهتهم، يشير خبراء ودبلوماسيون إلى مخاطر زعزعة الاستقرار الاقتصادي والسياسي في الجزيرة.",
+            "summary": "أدى القصف الأميركي لميناء هافانا إلى عقد اجتماع طارئ لمجلس الأمن التابع للأمم المتحدة. ويؤكد سفير الولايات المتحدة لدى الأمم المتحدة Mike Waltz الدفاع عن الأمن القومي في مواجهة مخزونات المسيرات. في المقابل، يندد السفير الكوبي Ernesto Soberón Guzmán بعدوان غير قانوني ويرفض اتهامات واشنطن بشكل قاطع. ويدين سفير الصين لدى الأمم المتحدة Fu Cong وعدة مجالس أسقفية هذه الضربات العسكرية. ومن جهتهم، يشير خبراء ودبلوماسيون إلى مخاطر زعزعة الاستقرار الاقتصادي والسياسي في الجزيرة.",
             "plain": "بوضوح: تثير الهجمات الأميركية على كوبا توترات دبلوماسية دولية حادة. وتبرر واشنطن ضرباتها بدواعٍ أمنية، بينما تندد كوبا ودول عدة بانتهاك القانون الدولي. ويفاقم هذا التصعيد حالة عدم اليقين المحيطة بالوضع السياسي والاقتصادي في الجزيرة.",
             "priorityTitle": "ضربات أميركية على هافانا تستدعي اجتماعاً طارئاً للأمم المتحدة.",
             "stakes": [
@@ -278,12 +428,17 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "سفير الولايات المتحدة لدى الأمم المتحدة",
+              "سفير كوبا لدى الأمم المتحدة",
+              "سفير الصين لدى الأمم المتحدة"
+            ]
           },
           "zh": {
             "title": "美军空袭哈瓦那与联合国紧急会议",
             "context": "美国轰炸了哈瓦那港的军事基础设施。美国政府指称存在与古巴无人机库存相关的安全威胁。此次军事行动是在华盛顿与哈瓦那之间数月紧张局势加剧之后发生的。",
-            "summary": "美军对哈瓦那港的轰炸引发了联合国安理会紧急会议。美国代表称此举是为了针对无人机库存维护国家安全。古巴大使则谴责这是一场非法侵略，并坚决驳斥华盛顿的指控。中国和多个主教团谴责了这些军事打击。专家与外交官则强调了该岛面临经济和政治动荡的风险。",
+            "summary": "美军对哈瓦那港的轰炸引发了联合国安理会紧急会议。美国常驻联合国代表 Mike Waltz 称此举是为了针对无人机库存维护国家安全。古巴常驻联合国代表 Ernesto Soberón Guzmán 则谴责这是一场非法侵略，并坚决驳斥华盛顿的指控。中国常驻联合国代表 Fu Cong 和多个主教团谴责了这些军事打击。专家与外交官则强调了该岛面临经济和政治动荡的风险。",
             "plain": "明晰解读：美国对古巴的袭击引发了剧烈的国际外交紧张局势。华盛顿以安全为由为其空袭辩护，而古巴和多个国家则谴责其违反国际法。这一升级加剧了该岛政治和经济局势的不确定性。",
             "priorityTitle": "美军空袭哈瓦那引发联合国紧急会议。",
             "stakes": [
@@ -298,16 +453,21 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "美国常驻联合国代表",
+              "古巴常驻联合国代表",
+              "中国常驻联合国代表"
+            ]
           }
         },
         "i18nMeta": {
-          "en": "d7b7da825cdfd593fb2cf6cf630f2f150640a9c10ebbac1991bbc8890b3c618b",
-          "es": "d7b7da825cdfd593fb2cf6cf630f2f150640a9c10ebbac1991bbc8890b3c618b",
-          "de": "d7b7da825cdfd593fb2cf6cf630f2f150640a9c10ebbac1991bbc8890b3c618b",
-          "it": "d7b7da825cdfd593fb2cf6cf630f2f150640a9c10ebbac1991bbc8890b3c618b",
-          "ar": "d7b7da825cdfd593fb2cf6cf630f2f150640a9c10ebbac1991bbc8890b3c618b",
-          "zh": "d7b7da825cdfd593fb2cf6cf630f2f150640a9c10ebbac1991bbc8890b3c618b"
+          "en": "00cca1c75d47d4832a3f7ab206a6b23a607f6c4d4c448c9488438eb096cde7b2",
+          "es": "00cca1c75d47d4832a3f7ab206a6b23a607f6c4d4c448c9488438eb096cde7b2",
+          "de": "00cca1c75d47d4832a3f7ab206a6b23a607f6c4d4c448c9488438eb096cde7b2",
+          "it": "00cca1c75d47d4832a3f7ab206a6b23a607f6c4d4c448c9488438eb096cde7b2",
+          "ar": "00cca1c75d47d4832a3f7ab206a6b23a607f6c4d4c448c9488438eb096cde7b2",
+          "zh": "00cca1c75d47d4832a3f7ab206a6b23a607f6c4d4c448c9488438eb096cde7b2"
         }
       },
       {
