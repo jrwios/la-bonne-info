@@ -539,3 +539,6 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 .city-globe-zoom{width:156px;height:156px}.city-globe-zoom[aria-pressed="true"]{width:234px;height:234px}
 @media(max-width:560px){.city-globe-zoom{width:128px;height:128px}.city-globe-zoom[aria-pressed="true"]{width:192px;height:192px}.city-clock-text{overflow-wrap:anywhere}.city-clock strong{font-size:clamp(1.25rem,6.4vw,1.9rem)}}
 @media(max-width:340px){.city-clock{padding-inline:10px;gap:8px}.city-globe-zoom[aria-pressed="true"]{width:168px;height:168px}}
+
+/* Le bandeau d'édition du jour ne répète pas la date. La langue partage la ligne si la largeur le permet. */
+@media(max-width:560px){.datebar-right:has(#edition-chip[hidden]){width:auto;flex:0 1 auto;justify-content:flex-end}.datebar-right:has(#edition-chip[hidden]) #lang{max-width:none;flex:none}}

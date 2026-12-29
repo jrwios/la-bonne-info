@@ -415,21 +415,22 @@ function isStale(){return !!data&&(!!state.selectedDate||!isCurrent()||ageHours(
 function banner(){
  const bar=$('info-banner'), chip=$('edition-chip');
  bar.className='alert slim';
- if(!data){chip.className='date-chip';chip.textContent=t('no_edition');bar.hidden=false;bar.innerHTML=t('no_edition_b');return;}
+ if(!data){chip.hidden=false;chip.className='date-chip';chip.textContent=t('no_edition');bar.hidden=false;bar.innerHTML=t('no_edition_b');return;}
  const stale=isStale();
+ chip.hidden=!stale;
  chip.className='date-chip'+(stale?' chip-warn':'');
  chip.textContent=stale?t('archived_chip')+' · '+fmtDate(data.date):t('edition_of',{d:fmtDate(data.date)});
  if(stale){bar.hidden=true;bar.innerHTML='';return;}
  bar.hidden=false;
  const st=storiesOf(data);
  if(networkFailure)bar.innerHTML=t('offline',{d:esc(fmtDate(data.date))});
- else if(st){const n=allStories(data).length,m=allStories(data).reduce((a,s)=>a+(s.sources||[]).length,0);bar.innerHTML=t('banner_ok',{t:esc(fmtDatetime(data.storiesAt||data.generatedAt)),n,m});}
+ else if(st){const n=allStories(data).length,m=allStories(data).reduce((a,s)=>a+(s.sources||[]).length,0),stamp=data.storiesAt||data.generatedAt,dated=parseISO(stamp),isToday=dated&&new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/Paris',year:'numeric',month:'2-digit',day:'2-digit'}).format(dated)===currentDay();bar.innerHTML=t('banner_ok',{t:esc(isToday?fmt({hour:'2-digit',minute:'2-digit'}).format(dated):fmtDatetime(stamp)),n,m});}
  else bar.innerHTML=t('banner_raw');
 }
 function staleNote(){return isStale()?`<div class="alert stale-note" role="note">${t('stale_note',{d:esc(fmtDate(data.date))})}</div>`:'';}
 function footer(){return `<footer><strong>${t('charter_h')}</strong><br>${esc(t('charter'))}</footer>`;}
 function infoEmpty(what,detail=''){return `<div class="empty"><strong>${esc(what)}</strong>${detail?'<br>'+esc(detail):''}</div>`;}
-function header(title,kicker){return `<div class="kicker-row"><span class="eyebrow">${esc(kicker)}</span><span class="date-chip">${data?esc(fmtDate(data.date)):'—'}</span></div><h2 class="section-title">${esc(title)}</h2>`;}
+function header(title,kicker){return `<div class="kicker-row"><span class="eyebrow">${esc(kicker)}</span></div><h2 class="section-title">${esc(title)}</h2>`;}
 
 function interests(){return state.profile&&Array.isArray(state.profile.interests)?state.profile.interests:[];}
 function isMine(s){const i=interests();return i.length>0&&i.includes(s.topic);}
@@ -476,7 +477,7 @@ function feedSummary(items){
 }
 function frontPage(){
  const f=sx(data?.feast), h=sx(data?.history?.[0]);
- return `<section class="edition-cover"><div class="eyebrow">${esc(data?fmtDate(data.date):fmt({day:'numeric',month:'long',year:'numeric'}).format(new Date()))}</div><div class="cover-feast"><strong>${t('feast_title')}</strong><span>${f?.name?esc(f.name):esc(t('feast_unknown'))}</span>${f?link(f.sourceUrl,f.source,'micro'):''}</div><div class="cover-history"><span class="eyebrow">${t('history_today')}</span>${h?`<strong>${esc(h.year)} · ${esc(h.title)}</strong><button class="mbtn ghost" data-tab="culture">${t('history_more')} →</button>`:`<span>${t('hist_none')}</span>`}</div></section>`;
+ return `<section class="edition-cover"><div class="cover-feast"><strong>${t('feast_title')}</strong><span>${f?.name?esc(f.name):esc(t('feast_unknown'))}</span>${f?link(f.sourceUrl,f.source,'micro'):''}</div><div class="cover-history"><span class="eyebrow">${t('history_today')}</span>${h?`<strong>${esc(h.year)} · ${esc(h.title)}</strong><button class="mbtn ghost" data-tab="culture">${t('history_more')} →</button>`:`<span>${t('hist_none')}</span>`}</div></section>`;
 }
 function feedbackSection(){
  return `<section class="subsection feedback"><h2 class="section-heading">${t('feedback_title')}</h2><p class="micro">${t('feedback_pending')}</p></section>`;
