@@ -20,7 +20,7 @@ function sameNumeric(a,b){
 }
 function payloadFor(x,kind){
   if(kind==='story'){
-    const p=fields(x,['title','context','summary','plain']);
+    const p=fields(x,['title','context','summary','plain','priorityTitle']);
     if(Array.isArray(x.stakes))p.stakes=x.stakes.map(String);
     for (const key of ['chart','detailChart']) {
       if(x[key]&&Array.isArray(x[key].items))p[key]={title:String(x[key].title||''),unit:String(x[key].unit||''),labels:x[key].items.map(i=>String(i.label||''))};

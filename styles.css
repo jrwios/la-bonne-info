@@ -495,3 +495,14 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 .fw-dept-title{font:650 clamp(1.25rem,3vw,1.9rem)/1.2 Georgia,serif;color:#E2C58A;margin:12px 0}
 .fw-map-frame.fw-zoomed{cursor:grab}
 @media(max-width:480px){.fw-dept-picker{align-items:flex-start;flex-direction:column}.fw-dept-picker select{width:100%}.fw-dept-picker label{font-size:.8rem}}
+
+/* Bandeau d'intérêt public exceptionnel, sobre, sans flash ni couleur alarmiste. */
+.priority-strip{margin:8px 0 0;background:#252017;color:#f0e2c6;border:1px solid #ac8b52;border-inline-start:5px solid #d5b56d;border-radius:4px;box-shadow:0 2px 6px #0002}
+.priority-strip[hidden]{display:none}
+.priority-button{display:grid;width:100%;text-align:start;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:11px 15px;cursor:pointer;background:transparent;color:inherit;border:0}
+.priority-label{grid-column:1/-1;color:#e5c785;font:750 .76rem/1.35 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.priority-category{font-weight:550;letter-spacing:0;text-transform:none;color:#ece0c8}
+.priority-button strong{font:650 clamp(1.03rem,2.4vw,1.35rem)/1.3 Georgia,serif;overflow-wrap:anywhere}
+.priority-arrow{color:#e5c785;font-size:1.35rem}
+.priority-button:focus-visible{outline:2px solid #e5c785;outline-offset:3px}
+@media(max-width:560px){.priority-button{padding:10px 12px;gap:4px 8px}.priority-label{font-size:.67rem}}

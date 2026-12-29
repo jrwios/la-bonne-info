@@ -253,6 +253,13 @@ function editionFeed(d,p=place()){
   const idx=[same,scope,tone,picked.length-1].find(i=>i>=0);
   if(picked.length<20)take(lead);else if(idx!==undefined){used.delete(picked[idx]);picked[idx]=lead;used.add(lead);}
  }
+ const priority=activePriority(d),urgent=priority&&order.flatMap(k=>groups[k]).find(x=>x.id===priority.storyId&&!x._raw);
+ if(urgent&&!used.has(urgent)){
+  const idx=picked.findIndex(x=>x!==lead&&x._scope===urgent._scope&&x._tone===urgent._tone);
+  const alternate=picked.findIndex(x=>x!==lead&&x._tone===urgent._tone);
+  const replace=idx>=0?idx:alternate;
+  if(picked.length<20)take(urgent);else if(replace>=0){used.delete(picked[replace]);picked[replace]=urgent;used.add(urgent);}
+ }
  const ranked=[...picked].sort(compareImportance);
  const li=lead?ranked.indexOf(lead):-1;if(li>0)ranked.unshift(...ranked.splice(li,1));
  return ranked.concat(groups.local);
@@ -484,6 +491,28 @@ function nationalWeather(){return window.LBI_FRANCE_WEATHER?.render()||infoEmpty
 const PAGES={une:home,journal,culture,settings,weather:nationalWeather};
 let menuOpen=false;
 function setMenu(open){menuOpen=!!open;const nav=$('section-nav'),button=$('menu-toggle');if(nav)nav.hidden=!menuOpen;if(button){button.setAttribute('aria-expanded',String(menuOpen));button.setAttribute('aria-label',t('menu'));}}
+const PRIORITY_COPY={
+ fr:['Information prioritaire','Catastrophe','Enlèvement','Crise climatique','Crise politique','Crise économique','Crise militaire'],
+ en:['Priority news','Disaster','Kidnapping','Climate crisis','Political crisis','Economic crisis','Military crisis'],
+ es:['Información prioritaria','Catástrofe','Secuestro','Crisis climática','Crisis política','Crisis económica','Crisis militar'],
+ de:['Vorrangige Information','Katastrophe','Entführung','Klimakrise','Politische Krise','Wirtschaftskrise','Militärische Krise'],
+ it:['Informazione prioritaria','Catastrofe','Rapimento','Crisi climatica','Crisi politica','Crisi economica','Crisi militare'],
+ ar:['خبر ذو أولوية','كارثة','اختطاف','أزمة مناخية','أزمة سياسية','أزمة اقتصادية','أزمة عسكرية'],
+ zh:['重点资讯','灾害','绑架','气候危机','政治危机','经济危机','军事危机']
+};
+const PRIORITY_KEYS=['disaster','kidnapping','climate','political','economic','military'];
+function activePriority(d){const p=d?.priority;return p&&typeof p.storyId==='string'&&PRIORITY_KEYS.includes(p.category)&&Number.isInteger(p.sourceCount)&&p.sourceCount>=2&&Date.parse(p.expiresAt)>Date.now()?p:null;}
+let renderedPriority='';
+function renderPriority(){
+ const area=$('priority-strip');if(!area)return;
+ const p=['journal','une'].includes(state.tab)&&!state.selectedDate?activePriority(data):null;
+ const item=p?editionFeed(data).find(s=>s.id===p.storyId&&!s._raw):null;
+ const title=item&&sx(item).priorityTitle,copy=PRIORITY_COPY[state.lang]||PRIORITY_COPY.fr;
+ const token=title?JSON.stringify([p.storyId,p.category,state.lang,title,p.expiresAt]):'';
+ if(token===renderedPriority&&area.hidden===!token)return;renderedPriority=token;
+ area.hidden=!token;area.setAttribute('aria-label',copy[0]);
+ area.innerHTML=token?`<button type="button" class="priority-button" data-priority-story="${esc(p.storyId)}"><span class="priority-label"><span aria-hidden="true">●</span> ${esc(copy[0])} <span class="priority-category">· ${esc(copy[PRIORITY_KEYS.indexOf(p.category)+1])}</span></span><strong>${esc(title)}</strong><span class="priority-arrow" aria-hidden="true">→</span></button>`:'';
+}
 function renderHeadline(){const area=$('headline-strip');if(!area)return;const first=['journal','une'].includes(state.tab)&&data?editionFeed(data)[0]:null;area.hidden=!first;area.innerHTML=first?`<button class="headline-button" type="button" data-headline="1"><span class="headline-label">${esc(t('headline_label'))}</span><strong>${esc(sx(first).title)}</strong><span class="headline-arrow" aria-hidden="true">→</span></button>`:'';}
 
 function render(){
@@ -493,7 +522,7 @@ function render(){
  $('topline').textContent='Tous droits réservés à LUDOVIC BROCHARD-PIEL';$('kicker').textContent=t('kicker');$('tagline').textContent=t('tagline');
  $('today').textContent=fmt({weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());
  const sel=$('lang');sel.setAttribute('aria-label',t('lang_h'));sel.innerHTML=ORDER.map(l=>`<option value="${l}"${l===state.lang?' selected':''}>${LANGS[l][0]}</option>`).join('');
- const topNav=$('section-nav');if(topNav){topNav.setAttribute('aria-label',t('menu'));topNav.innerHTML=[['settings','prefs'],['journal','nav_journal'],['culture','nav_culture'],['weather','weather'],['ludo-photo','']].map(([id,key])=>id==='ludo-photo'?'<a class="photo-link" href="https://ludo-photo.com/" target="_blank" rel="noopener noreferrer">ludo-photo</a>':`<button type="button" data-tab="${id}" aria-current="${state.tab===id?'page':'false'}">${esc(t(key))}</button>`).join('');}setMenu(menuOpen);renderHeadline();
+ const topNav=$('section-nav');if(topNav){topNav.setAttribute('aria-label',t('menu'));topNav.innerHTML=[['settings','prefs'],['journal','nav_journal'],['culture','nav_culture'],['weather','weather'],['ludo-photo','']].map(([id,key])=>id==='ludo-photo'?'<a class="photo-link" href="https://ludo-photo.com/" target="_blank" rel="noopener noreferrer">ludo-photo</a>':`<button type="button" data-tab="${id}" aria-current="${state.tab===id?'page':'false'}">${esc(t(key))}</button>`).join('');}setMenu(menuOpen);renderHeadline();renderPriority();
  banner();
  const content=PAGES[state.tab]||home;
  $('app').innerHTML=`<div class="page">${content()}${(state.tab==='une'||state.tab==='journal')?staleNote():''}${footer()}</div>`;
@@ -552,7 +581,7 @@ let swipeStart=null;
 document.addEventListener('touchstart',event=>{const target=event.target.closest?.('#current-story');if(!target||event.touches.length!==1||event.target.closest('button,a,summary,details,input,textarea,.chart')){swipeStart=null;return;}const p=event.touches[0];swipeStart={x:p.clientX,y:p.clientY,time:Date.now(),target};},{passive:true});
 document.addEventListener('touchcancel',()=>{swipeStart=null;},{passive:true});
 document.addEventListener('touchend',event=>{const start=swipeStart;swipeStart=null;if(!start||event.changedTouches.length!==1||Date.now()-start.time>900)return;const p=event.changedTouches[0],dx=p.clientX-start.x,dy=p.clientY-start.y;if(Math.abs(dx)<55||Math.abs(dx)<Math.abs(dy)*1.5)return;const step=(dx<0?1:-1)*(state.lang==='ar'?-1:1);changeFeed(step);},{passive:true});
-document.addEventListener('click',event=>{const el=event.target.closest('button');if(el?.id==='menu-toggle'){setMenu(!menuOpen);return;}if(menuOpen&&!event.target.closest('.menu-wrap'))setMenu(false);if(event.target.closest('#section-nav a'))setMenu(false);if(!el)return;if(el.dataset.localJump){const i=editionFeed(data).findIndex(s=>s._scope==='local');if(i>=0){feedIndex=i;render();$('current-story')?.scrollIntoView({block:'start',behavior:'smooth'});}return;}if(el.dataset.headline){setMenu(false);state.tab='journal';feedIndex=0;render();const focus=$('current-story');focus?.focus({preventScroll:true});focus?.scrollIntoView({block:'start',behavior:'smooth'});return;}if(el.dataset.feed){changeFeed(Number(el.dataset.feed));}else if(el.dataset.topic){state.topic=el.dataset.topic;render();}else if(el.dataset.geo){useGeolocation(false);}else if(el.dataset.pick){pickCity(Number(el.dataset.pick));}else if(el.dataset.lang){if(LANGS[el.dataset.lang]){state.lang=el.dataset.lang;persist();render();}}else if(el.dataset.tab){setMenu(false);state.tab=el.dataset.tab;render();window.scrollTo(0,0);}else if(el.dataset.save){toggleSaved(el.dataset.save);}else if(el.dataset.size){state.size=Math.max(15,Math.min(23,state.size+Number(el.dataset.size)));persist();render();}else if(el.dataset.theme){state.theme=el.dataset.theme;persist();render();}else if(el.dataset.accent){state.accent=el.dataset.accent;persist();render();}else if(el.dataset.refresh){loadLatest();}});
+document.addEventListener('click',event=>{const el=event.target.closest('button');if(el?.id==='menu-toggle'){setMenu(!menuOpen);return;}if(menuOpen&&!event.target.closest('.menu-wrap'))setMenu(false);if(event.target.closest('#section-nav a'))setMenu(false);if(!el)return;if(el.dataset.localJump){const i=editionFeed(data).findIndex(s=>s._scope==='local');if(i>=0){feedIndex=i;render();$('current-story')?.scrollIntoView({block:'start',behavior:'smooth'});}return;}if(el.dataset.priorityStory){const i=data?editionFeed(data).findIndex(s=>s.id===el.dataset.priorityStory):-1;if(i>=0){state.tab='journal';feedIndex=i;render();const focus=$('current-story');focus?.focus({preventScroll:true});focus?.scrollIntoView({block:'start',behavior:'smooth'});}return;}if(el.dataset.headline){setMenu(false);state.tab='journal';feedIndex=0;render();const focus=$('current-story');focus?.focus({preventScroll:true});focus?.scrollIntoView({block:'start',behavior:'smooth'});return;}if(el.dataset.feed){changeFeed(Number(el.dataset.feed));}else if(el.dataset.topic){state.topic=el.dataset.topic;render();}else if(el.dataset.geo){useGeolocation(false);}else if(el.dataset.pick){pickCity(Number(el.dataset.pick));}else if(el.dataset.lang){if(LANGS[el.dataset.lang]){state.lang=el.dataset.lang;persist();render();}}else if(el.dataset.tab){setMenu(false);state.tab=el.dataset.tab;render();window.scrollTo(0,0);}else if(el.dataset.save){toggleSaved(el.dataset.save);}else if(el.dataset.size){state.size=Math.max(15,Math.min(23,state.size+Number(el.dataset.size)));persist();render();}else if(el.dataset.theme){state.theme=el.dataset.theme;persist();render();}else if(el.dataset.accent){state.accent=el.dataset.accent;persist();render();}else if(el.dataset.refresh){loadLatest();}});
 document.addEventListener('keydown',event=>{if(event.key==='Escape'&&menuOpen){setMenu(false);$('menu-toggle')?.focus();}});
 document.addEventListener('submit',event=>{if(event.target.id==='city-form'){event.preventDefault();searchCity(event.target.querySelector('input')?.value);}});
 document.addEventListener('change',event=>{if(event.target.id==='edition-select')selectArchive(event.target.value);else if(event.target.id==='lang'&&LANGS[event.target.value]){state.lang=event.target.value;persist();render();}});
@@ -565,3 +594,5 @@ render();loadLatest();
 // Si la position a déjà été autorisée, on la met à jour discrètement (sans nouvelle fenêtre de permission).
 if(state.place?.mode==='gps'&&navigator.permissions?.query)navigator.permissions.query({name:'geolocation'}).then(s=>{if(s.state==='granted')useGeolocation(true);}).catch(()=>{});
 if('serviceWorker' in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+
+setInterval(renderPriority,60000);

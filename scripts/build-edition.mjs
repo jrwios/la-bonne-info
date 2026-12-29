@@ -11,6 +11,7 @@ import { createHash } from 'node:crypto';
 import { buildDailyCulture } from './daily-culture.mjs';
 import { translateEdition } from './translate-edition.mjs';
 import {quality,usableStory,unique} from './edition-quality.mjs';
+import {classifyPriority,choosePriority} from './priority.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const MAX_AGE_H = 36;
@@ -19,7 +20,7 @@ const PER_FEED = 8;
 // suivant son lieu et son actualité. Les 10 nouvelles positives et 10 négatives sont
 // sélectionnées à l'affichage, sans inventer ni reclasser les faits pour remplir un quota.
 const TARGET = { france: 14, monde: 14, local: 12 };
-const EDITORIAL_VERSION = 'contexte-3-enjeux-3-ton-adulte-une-local-graphiques-v8';
+const EDITORIAL_VERSION = 'contexte-3-enjeux-3-ton-adulte-une-local-graphiques-v9';
 const TOPICS = new Set(['politique', 'economie', 'societe', 'justice', 'sport', 'culture', 'sciences_tech', 'sante', 'environnement', 'international']);
 // Fournisseurs d'IA, essayés dans cet ordre. Il suffit d'en avoir un ; avec plusieurs, le suivant prend le relais
 // quand le précédent est surchargé ou en panne.
@@ -295,6 +296,7 @@ Règles impératives :
 - Contexte : exactement TROIS phrases complètes, courtes (18 mots au plus par phrase), avec une seule idée par phrase. Explique d'où vient le sujet, pourquoi il arrive et ce qui permet de le comprendre. N'invente jamais une cause absente des sources.
 - Exactement TROIS enjeux distincts, le principal en premier, présentés comme une question ou une conséquence possible, sans prendre parti ni prédire. Chaque enjeu doit être relié à un fait établi ou une difficulté explicitement évoquée dans les articles cités. Trois phrases courtes (18 mots au plus chacune) ; ne répète pas la même idée avec d'autres mots. Si les sources ne permettent pas de dégager trois enjeux distincts, écarte ce sujet plutôt que d'inventer.
 - Classe la tonalité de chaque fait : positive (progrès, solution, amélioration ou initiative bénéfique avérée), negative (dommage, problème, risque ou difficulté avérés), neutral (fait descriptif ou bilan contrasté). Ne juge pas une personne, un parti ou un pays. Recherche autant de faits positifs que négatifs, mais ne force pas la tonalité pour atteindre un quota.
+- INFORMATION PRIORITAIRE : très exceptionnellement, si les sources concordantes établissent une actualité grave, récente, toujours en cours, d'intérêt public immédiat (catastrophe majeure, enlèvement confirmé, crise climatique, politique, économique ou militaire), renseigne priorityCategory parmi disaster, kidnapping, climate, political, economic, military et priorityTitle, une phrase informative autonome de 16 mots maximum. Au moins deux rédactions réellement indépendantes doivent décrire le même événement récent ; ne mélange pas des événements, ne transforme pas un simple débat, bilan, rumeur, fait divers isolé, alerte non confirmée ou nombre de victimes en priorité. Ne divulgue pas de détails opérationnels, horaires d'attaque, armes, tactiques, noms de mineurs, informations privées ou chiffres de victimes. Pas de citation, point d'exclamation ou expression anxiogène. Pour tous les autres sujets, priorityCategory et priorityTitle sont null. Ne force pas de bandeau à chaque édition.
 - Le titre doit donner envie de comprendre : précis, concret, factuel, au maximum 12 mots. Ne promets pas une information absente du texte, ne provoque pas de peur, n'utilise pas de piège à clics trompeur.
 - Préfère les sujets traités par plusieurs médias de pays, de langues et de sensibilités politiques différents (presse de gauche, de droite, de centre, française et étrangère). Un sujet traité par un seul média n'est retenu que s'il est clairement important et non politique.
 - Pour chaque sujet, cite TOUS les articles du lot qui traitent le même événement (jusqu'à 8), en veillant à inclure des médias de pays et de bords différents quand ils existent. Ne cite jamais un article qui parle d'autre chose.
@@ -309,7 +311,7 @@ Règles impératives :
 - Écris en français.
 
 Réponds UNIQUEMENT par un objet JSON, sans texte autour :
-{"stories":[{"topic":"politique | economie | societe | justice | sport | culture | sciences_tech | sante | environnement | international (une seule valeur)","title":"titre attrayant, neutre et factuel, 12 mots maximum","valence":"positive | negative | neutral","context":"exactement 3 phrases courtes : pourquoi et ce qu'il faut savoir en amont","summary":"4 à 6 phrases : synthèse croisée des articles","plain":"EN CLAIR : 2 à 3 phrases simples, précises et adultes qui expliquent ce qui se passe et pourquoi cela compte","stakes":["enjeu principal, une phrase","deuxième enjeu distinct, une phrase","troisième enjeu distinct, une phrase"],"chart":null,"detailChart":null,"diagram":null,"coverageSources":[numéros des articles français du même événement, sans limite de 8],"sources":[numéros des articles qui traitent ce sujet, 1 à 8, de médias variés]}]}
+{"stories":[{"topic":"politique | economie | societe | justice | sport | culture | sciences_tech | sante | environnement | international (une seule valeur)","title":"titre attrayant, neutre et factuel, 12 mots maximum","valence":"positive | negative | neutral","priorityCategory":null,"priorityTitle":null,"context":"exactement 3 phrases courtes : pourquoi et ce qu'il faut savoir en amont","summary":"4 à 6 phrases : synthèse croisée des articles","plain":"EN CLAIR : 2 à 3 phrases simples, précises et adultes qui expliquent ce qui se passe et pourquoi cela compte","stakes":["enjeu principal, une phrase","deuxième enjeu distinct, une phrase","troisième enjeu distinct, une phrase"],"chart":null,"detailChart":null,"diagram":null,"coverageSources":[numéros des articles français du même événement, sans limite de 8],"sources":[numéros des articles qui traitent ce sujet, 1 à 8, de médias variés]}]}
 Exemple de chart : {"type":"stat","title":"Titre du graphique","unit":"unité","items":[{"label":"Libellé","value":12.5}],"source":3}
 Exemple de diagram : {"title":"Un processus décrit dans les sources","steps":["Première étape","Deuxième étape"],"source":3}
 Classe les sujets par importance décroissante.`;
@@ -540,6 +542,7 @@ async function synthesize(scope, items, n, monitored, measuredAt) {
       valence: VALENCES.has(s.valence) ? s.valence : 'neutral',
       coverage: scope === 'local' ? null : measureCoverage(s,items,idx,monitored,measuredAt),
       title: s.title.trim(), context, summary: s.summary.trim(), plain: String(s.plain || '').trim(),
+      ...(scope!=='local'?classifyPriority(s.priorityCategory,s.priorityTitle):{}),
       chart: cleanChart(s.chart, items, idx),
       detailChart: cleanChart(s.detailChart, items, idx),
       diagram: cleanDiagram(s.diagram, items, idx),
@@ -734,6 +737,7 @@ for(const code of Object.keys(edition.localEditions)){
  part.stories=unique([...part.stories.filter(s=>usableStory(s)&&stillValid(s)),...old.filter(s=>usableStory(s)&&stillValid(s))]);
 }
 const visible=[...merged,...Object.values(edition.localEditions).flatMap(x=>x.stories),...edition.history,...edition.artworks,...[edition.song,edition.film].filter(Boolean)];
+edition.priority=choosePriority(merged);
 edition.translationStatus=Object.fromEntries(['en','es','de','it','ar','zh'].map(l=>[l,{ready:visible.filter(s=>s.i18n?.[l]).length,total:visible.length,status:visible.every(s=>s.i18n?.[l])?'complete':'partial'}]));
 
 
