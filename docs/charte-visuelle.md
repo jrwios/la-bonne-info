@@ -16,3 +16,15 @@ Cette règle s'applique aux nouvelles illustrations et à toute refonte du site.
 La ville, le pays, la date et l’heure locale figurent en petite légende au bord inférieur de la photographie, sans bandeau opaque ni superposition sur le sujet principal. Le globe LBI conserve son animation, son zoom et son repère géographique au bord inférieur de l’image.
 
 Ne pas répéter la date sous la photographie lorsqu'elle y figure déjà. Les dates d'archives et les heures de dernière mise à jour restent distinctes et utiles.
+
+## Typographie : trois tailles éditoriales et aucune variation arbitraire
+
+- Gros titres : titres des articles, une et rubriques principales (1,65 × le texte sur mobile ; 1,9 × sur grand écran).
+- Sous-titres : sections, encarts pédagogiques, titres secondaires et noms des protagonistes (1,22 × le texte).
+- Texte courant : corps, légendes, sources, boutons et indications (taille réglable dans Préférences de lecture). Les différences de poids, de capitales et de couleur guident la lecture, sans multiplier les tailles.
+
+La signature typographique LA BONNE INFO demeure un logotype dédié, indépendamment des trois niveaux éditoriaux ; icônes et étiquettes vectorielles de cartes sont des éléments graphiques. Conserver les familles de polices et tester les tailles de lecture minimale et maximale, en particulier sur mobile.
+
+## Encadrement des articles
+
+Chaque article, y compris les récits culturels et le portrait du jour, est délimité par un filet argent fin, continu et légèrement arrondi. Le cadre sépare clairement les sujets sans ajouter de bandeau, de couleur flashy ni de relief agressif. L'image d'ouverture occupe toute la largeur intérieure du cadre.

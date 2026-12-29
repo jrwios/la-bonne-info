@@ -567,3 +567,32 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 .datebar #today{display:none!important}
 body:has(#daily-city[hidden]) .datebar{justify-content:space-between}
 body:has(#daily-city[hidden]) .datebar #today{display:inline!important}
+
+/* CHARTE LBI — trois niveaux typographiques éditoriaux, liés au réglage de lecture. 
+   Le logotype, les symboles graphiques et le texte dans un SVG cartographique ne sont pas des niveaux éditoriaux. */
+:root{--type-body:var(--fs,17px);--type-subtitle:calc(var(--type-body) * 1.22);--type-headline:calc(var(--type-body) * 1.65)}
+@media(min-width:761px){:root{--type-headline:calc(var(--type-body) * 1.9)}}
+body,body :where(*:not(svg,svg *,canvas,.brand,.brand *,.star,.photo-page,.photo-page *,.headline-arrow,.priority-arrow,.news-next>span:last-child,.topline)){font-size:var(--type-body)!important}
+/* Sous-titres : rubriques, encarts pédagogiques, légendes de protagonistes. */
+body :where(h2,h4,h5,h6,.section-heading,.tile h2,.cover-feast strong,.cover-history strong,.priority-button strong,.news-next strong,.plain strong,.actor-card figcaption strong,.portrait-hero figure figcaption,.fw-dept-title,.metric,.timeline .year,.qscore,.rulecard h3){font-size:var(--type-subtitle)!important}
+/* Gros titres : une, titre d'article, titre d'une rubrique et indicateur principal. */
+body :where(h1:not(.brand),.hero h2,.section-title,.story h3,.article h3,.headline-button strong,.chart-stat strong,.fw-page h1,.daily-portrait h2,.modal h2){font-size:var(--type-headline)!important}
+/* Les titres et libellés ne doivent pas provoquer de débordement à taille de lecture agrandie. */
+body :where(h1:not(.brand),h2,h3,h4,.eyebrow,.headline-label,.priority-label,.city-clock-text,.actor-card figcaption){overflow-wrap:anywhere;line-height:1.24}
+body :where(.eyebrow,.headline-label,.priority-label,.kicker,.fw-kicker){letter-spacing:.08em}
+body :where(.date-chip,.pill,.news-progress,.source-disclosure summary,.image-sources summary,.mbtn,.city-clock time,.actor-party,.micro){white-space:normal;overflow-wrap:anywhere}
+.city-clock strong,.city-clock time{font-size:var(--type-body)!important}.city-clock-text{min-width:0}
+.actor-card figcaption{line-height:1.35}.actor-card figcaption span,.actor-card figcaption .actor-party{line-height:1.4}
+@media(max-width:560px){.masthead .kicker{letter-spacing:.04em}.masthead .tagline{line-height:1.3}.datebar-right{max-width:100%}.cover-history strong{flex-basis:100%}.news-progress{gap:4px}.headline-button{gap:5px 7px}.priority-button{gap:4px 7px}}
+
+/* Règle de lecture LBI : filet argent distinct autour de chaque article,
+   y compris les quatre découvertes culturelles ; aucun bandeau supplémentaire. */
+:root{--article-frame:#929BA1;--article-pad:clamp(9px,2vw,18px)}
+:root[data-theme="dark"]{--article-frame:#AEB5BA}
+article.story,article.article{border:1px solid var(--article-frame);border-radius:10px;padding:18px var(--article-pad);margin:14px 0 20px;box-shadow:none;min-width:0}
+article.story#current-story{padding-top:0}
+article.story#current-story>.story-visual-carousel{margin-inline:calc(-1 * var(--article-pad))}
+article.story#current-story>.story-visual-carousel .cover img{border-radius:9px 9px 0 0}
+article.story#current-story>.story-visual-carousel .cover figcaption{padding-inline:var(--article-pad)}
+article.story#current-story>.star{margin-inline-end:7px;z-index:3}
+@media(max-width:560px){:root{--article-pad:9px}article.story,article.article{margin-block:12px 18px;padding:14px var(--article-pad)}article.story#current-story{padding-top:0}}
