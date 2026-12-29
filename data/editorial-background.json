@@ -130,6 +130,53 @@
             "party": "不屈法国（LFI）"
           }
         }
+      },
+      {
+        "kind": "person",
+        "name": "Miguel Díaz-Canel",
+        "role": "Président de la République de Cuba",
+        "party": "Premier secrétaire du Parti communiste de Cuba (PCC)",
+        "sourceUrl": "https://www.europapress.es/internacional/noticia-diaz-canel-denuncia-genocidio-contra-pueblo-cubano-encabeza-multitudinaria-protesta-habana-20261228210345.html",
+        "partySource": "https://www.eldestapeweb.com/internacionales/quien-presidente-cuba-20261228073025",
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_(cropped).jpg",
+          "link": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7%2C_2025_(cropped).jpg",
+          "credit": "Ricardo Stuckert / PR · Wikimedia Commons (recadrage)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+        },
+        "i18n": {
+          "en": {
+            "name": "Miguel Díaz-Canel",
+            "role": "President of the Republic of Cuba",
+            "party": "First Secretary of the Communist Party of Cuba (PCC)"
+          },
+          "es": {
+            "name": "Miguel Díaz-Canel",
+            "role": "Presidente de la República de Cuba",
+            "party": "Primer secretario del Partido Comunista de Cuba (PCC)"
+          },
+          "de": {
+            "name": "Miguel Díaz-Canel",
+            "role": "Präsident der Republik Kuba",
+            "party": "Erster Sekretär der Kommunistischen Partei Kubas (PCC)"
+          },
+          "it": {
+            "name": "Miguel Díaz-Canel",
+            "role": "Presidente della Repubblica di Cuba",
+            "party": "Primo segretario del Partito Comunista di Cuba (PCC)"
+          },
+          "ar": {
+            "name": "Miguel Díaz-Canel",
+            "role": "رئيس جمهورية كوبا",
+            "party": "الأمين الأول للحزب الشيوعي الكوبي (PCC)"
+          },
+          "zh": {
+            "name": "Miguel Díaz-Canel",
+            "role": "古巴共和国主席",
+            "party": "古巴共产党第一书记（PCC）"
+          }
+        }
       }
     ]
   }
