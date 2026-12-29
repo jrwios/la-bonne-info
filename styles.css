@@ -460,3 +460,11 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 @media(max-width:560px){.city-clock{padding:42px 15px 15px}}
 
 .city-clock{flex-direction:row;align-items:center;gap:12px}.city-clock-text{display:flex;flex-direction:column;gap:4px;min-width:0}.city-globe{width:78px;height:78px;flex:none;filter:drop-shadow(0 3px 7px #0009)}@media(max-width:560px){.city-globe{width:64px;height:64px}.city-clock{gap:9px}}
+
+/* Globe : double-tap/clic, agrandissement exact de 50 % sans recouvrir le nom. */
+.city-globe-zoom{appearance:none;display:block;padding:0;border:0;background:transparent;color:inherit;width:78px;height:78px;flex:none;pointer-events:auto;touch-action:manipulation;cursor:zoom-in;border-radius:50%;transition:width .18s ease,height .18s ease}
+.city-globe-zoom .city-globe{display:block;width:100%;height:100%}
+.city-globe-zoom[aria-pressed="true"]{width:117px;height:117px;cursor:zoom-out}
+.city-globe-zoom:focus-visible{outline:2px solid #E2C58A;outline-offset:3px}
+@media(max-width:560px){.city-globe-zoom{width:64px;height:64px}.city-globe-zoom[aria-pressed="true"]{width:96px;height:96px}}
+@media(prefers-reduced-motion:reduce){.city-globe-zoom{transition:none}}

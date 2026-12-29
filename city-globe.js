@@ -5,9 +5,39 @@
  if(!canvas||!Array.isArray(window.LBI_GLOBE_LAND))return;
  const ctx=canvas.getContext('2d');if(!ctx)return;
  const D=Math.PI/180, coords={toronto:[-79.38,43.65],'bangkok-street-food':[100.50,13.76],shanghai:[121.47,31.23],'chicago-metro':[-87.63,41.88],dubai:[55.27,25.20],rome:[12.50,41.90],'new-york-taxi':[-74.01,40.71],tokyo:[139.69,35.68],'mexico-street':[-99.13,19.43],rio:[-43.17,-22.91],'new-york':[-74.01,40.71],'london-offices':[-0.13,51.51],'cape-town':[18.42,-33.92],'hong-kong-tram':[114.17,22.32],singapore:[103.82,1.35],london:[-0.13,51.51],'new-york-park':[-74.01,40.71],sydney:[151.21,-33.87]};
+ // On phones, detect two nearby taps without intercepting a scroll or pinching.
+ const zoom=document.getElementById('city-globe-zoom');
+ if(zoom){
+  const words={
+   fr:['Agrandir le globe de 50 % (double-tap)','Réduire le globe (double-tap)'],
+   en:['Enlarge the globe by 50% (double tap)','Restore globe size (double tap)'],
+   es:['Ampliar el globo un 50 % (doble toque)','Restaurar el tamaño (doble toque)'],
+   de:['Globus um 50 % vergrößern (Doppeltippen)','Globus verkleinern (Doppeltippen)'],
+   it:['Ingrandisci il globo del 50% (doppio tocco)','Ripristina dimensioni (doppio tocco)'],
+   ar:['تكبير الكرة الأرضية بنسبة 50٪ (نقرتان)','إعادة حجم الكرة الأرضية (نقرتان)'],
+   zh:['将地球仪放大50%（双击）','恢复地球仪大小（双击）']
+  };
+  let lastTap=null,down=null,lastTouch=-Infinity;
+  const label=()=>{const l=(document.documentElement.lang||'fr').split('-')[0],s=(words[l]||words.fr)[zoom.getAttribute('aria-pressed')==='true'?1:0];zoom.setAttribute('aria-label',s);zoom.title=s;};
+  const toggle=()=>{zoom.setAttribute('aria-pressed',String(zoom.getAttribute('aria-pressed')!=='true'));label();};
+  zoom.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'&&e.isPrimary){down={x:e.clientX,y:e.clientY,id:e.pointerId};}});
+  zoom.addEventListener('pointercancel',()=>{down=null;lastTap=null;});
+  zoom.addEventListener('pointerup',e=>{
+   if(e.pointerType==='mouse'||!e.isPrimary||!down||down.id!==e.pointerId)return;
+   const now=performance.now(),p={x:e.clientX,y:e.clientY,t:now};lastTouch=now;
+   const moved=Math.hypot(p.x-down.x,p.y-down.y)>12;down=null;
+   if(moved){lastTap=null;return;}
+   if(lastTap&&now-lastTap.t<=400&&Math.hypot(p.x-lastTap.x,p.y-lastTap.y)<=30){lastTap=null;toggle();}
+   else lastTap=p;
+  });
+  zoom.addEventListener('dblclick',e=>{e.preventDefault();if(performance.now()-lastTouch>700)toggle();});
+  zoom.addEventListener('click',e=>{if(e.detail===0)toggle();}); // keyboard / assistive activation
+  label();
+  if(typeof MutationObserver!=='undefined')new MutationObserver(label).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+ }
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  const size=164,center=size/2,radius=size/2-5;
- canvas.width=canvas.height=size;
+ canvas.width=canvas.height=size*2;ctx.scale(2,2);
  const vector=([lon,lat])=>{let a=lon*D,b=lat*D;return [Math.cos(b)*Math.cos(a),Math.cos(b)*Math.sin(a),Math.sin(b)]};
  const lines=window.LBI_GLOBE_LAND.map(p=>p.map(vector));
  const graticule=[];
