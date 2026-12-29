@@ -289,7 +289,23 @@ function chartHtml(s,key='chart'){
  const val=it=>num(it.value,Number.isInteger(it.value)?0:2)+(unit?' '+unit:'');
  const legend=items.map((it,i)=>'<li><span>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></li>').join('');
  let visual='';
- if(items.length===1&&c.type==='stat')visual='<div class="chart-stat"><strong>'+esc(val(items[0]))+'</strong><span>'+esc(labels[0])+'</span></div>';
+
+ if(c.type==='line'&&items.length>=2&&items.every(it=>it.value>=0)){
+  const top=25,bottom=179,left=49,right=340,upper=Math.max(.5,Math.ceil(Math.max(...items.map(it=>it.value))*2)/2);
+  const x=i=>left+(right-left)*i/(items.length-1),y=v=>bottom-(bottom-top)*v/upper;
+  const gold='#D6BD82',bg='#101210';
+  const ticks=Array.from({length:6},(_,i)=>upper*i/5);
+  const grid=ticks.map(v=>'<line x1="'+left+'" y1="'+y(v).toFixed(2)+'" x2="'+right+'" y2="'+y(v).toFixed(2)+'" stroke="'+gold+'" stroke-opacity="'+(v===0?'.58':'.19')+'"/><text x="43" y="'+(y(v)+4).toFixed(2)+'" font-size="12" text-anchor="end" fill="'+gold+'">'+esc(num(v,Number.isInteger(v)?0:1))+'</text>').join('');
+  const points=items.map((it,i)=>x(i).toFixed(2)+','+y(it.value).toFixed(2)).join(' ');
+  const dots=items.map((it,i)=>'<circle cx="'+x(i).toFixed(2)+'" cy="'+y(it.value).toFixed(2)+'" r="'+(i===items.length-1?4:2.6)+'" fill="'+gold+'"><title>'+esc(labels[i]+': '+val(it))+'</title></circle>').join('');
+  const idxs=[...new Set([0,Math.round((items.length-1)/3),Math.round(2*(items.length-1)/3),items.length-1])];
+  const dates=idxs.map(i=>'<text x="'+x(i).toFixed(2)+'" y="200" text-anchor="'+(i===0?'start':i===items.length-1?'end':'middle')+'" font-size="12" fill="'+gold+'">'+esc(labels[i].split('–')[0])+'</text>').join('');
+  const last=items[items.length-1];
+  const valueLabel=(last.value>0?'+':'')+val(last);
+  const detailsLabel=({fr:'Voir les valeurs par décennie',en:'View the values by decade',es:'Ver valores por década',de:'Werte je Jahrzehnt anzeigen',it:'Vedi i valori per decennio',ar:'عرض القيم لكل عقد',zh:'查看各十年数据'})[state.lang]||'Values';
+  visual='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 218" style="display:block;width:100%;height:auto;margin:8px 0;border-radius:8px" role="img" aria-label="'+esc(title+' · '+labels[labels.length-1]+' : '+valueLabel)+'"><rect width="360" height="218" rx="8" fill="'+bg+'"/><text x="12" y="15" font-size="12" fill="'+gold+'">'+esc(unit)+'</text>'+grid+'<polyline points="'+points+'" stroke="'+gold+'" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'+dots+dates+'<text x="337" y="'+Math.max(14,y(last.value)-10).toFixed(2)+'" font-size="14" font-weight="700" fill="'+gold+'" text-anchor="end">'+esc(valueLabel)+'</text></svg><details><summary>'+esc(detailsLabel)+'</summary><ul class="chart-legend">'+legend+'</ul></details>';
+ }
+ else if(items.length===1&&c.type==='stat')visual='<div class="chart-stat"><strong>'+esc(val(items[0]))+'</strong><span>'+esc(labels[0])+'</span></div>';
  else if(items.length>=2){
   const sum=items.reduce((a,x)=>a+x.value,0), max=Math.max(...items.map(x=>x.value))||1;
   if(c.type==='pie'&&isPercent&&items.every(x=>x.value>=0)&&Math.abs(sum-100)<1e-8){
