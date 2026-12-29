@@ -14,3 +14,5 @@ Cette règle s'applique aux nouvelles illustrations et à toute refonte du site.
 ## Photographie d’accueil
 
 La ville, le pays, la date et l’heure locale figurent en petite légende au bord inférieur de la photographie, sans bandeau opaque ni superposition sur le sujet principal. Le globe LBI conserve son animation, son zoom et son repère géographique au bord inférieur de l’image.
+
+Ne pas répéter la date sous la photographie lorsqu'elle y figure déjà. Les dates d'archives et les heures de dernière mise à jour restent distinctes et utiles.

@@ -561,3 +561,9 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 .city-clock time{font:550 clamp(.71rem,1.4vw,.88rem)/1.26 system-ui,sans-serif;color:#fff;text-shadow:0 1px 3px #000,0 0 8px #000}
 @media(max-width:560px){.city-clock{padding:7px 10px 9px;gap:8px}.city-clock strong{font-size:clamp(.94rem,4vw,1.14rem)}.city-clock time{font-size:.72rem}.city-clock-text{max-width:calc(100% - 130px)}}
 @media(max-width:340px){.city-clock{padding-inline:7px;gap:6px}.city-clock strong{font-size:.91rem}.city-clock time{font-size:.69rem}}
+
+/* Date locale : une seule occurrence dans le visuel d'accueil. */
+.datebar{justify-content:flex-end;padding:6px 0}
+.datebar #today{display:none!important}
+body:has(#daily-city[hidden]) .datebar{justify-content:space-between}
+body:has(#daily-city[hidden]) .datebar #today{display:inline!important}
