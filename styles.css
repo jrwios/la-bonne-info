@@ -542,3 +542,6 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 
 /* Le bandeau d'édition du jour ne répète pas la date. La langue partage la ligne si la largeur le permet. */
 @media(max-width:560px){.datebar-right:has(#edition-chip[hidden]){width:auto;flex:0 1 auto;justify-content:flex-end}.datebar-right:has(#edition-chip[hidden]) #lang{max-width:none;flex:none}}
+
+/* Liens d'écoute : action explicite, sans lecture automatique ni piste hébergée. */
+.song-listen{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin:15px 0 20px}.song-listen .song-play{display:inline-flex;align-items:center;gap:9px;background:#d2b77e;color:#101112;border:1px solid #d2b77e;text-decoration:none;min-height:44px;font-weight:750;line-height:1.2;padding:11px 16px}.song-listen .song-play:hover{background:#e2c992;color:#101112}.song-listen .song-play:focus-visible{outline:2px solid #e2c992;outline-offset:3px}.song-listen .listen-external{font-size:.8rem;margin-inline-start:5px}

@@ -278,6 +278,27 @@ async function mediaIllustration(get,candidate,kind) {
   if(!allowed.test(meta)) return null;
   return c.image;
 }
+// Liens de catalogue uniquement : jamais de requête audio, aperçu, fichier, ni lecteur intégré.
+const normalizedSong=x=>String(x||'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/&/g,' and ').replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+async function officialListen(get,song,candidate){
+ if(!song||song.listen||typeof get!=='function')return song;
+ const title=String(song.title||'').replace(/\s+\((?:chanson|song|single)\)$/i,'').trim();
+ if(!title)return song;
+ if(normalizedSong(title)==='molly malone')return {...song,listen:{url:'https://www.youtube.com/watch?v=9w0uwxmEN08',provider:'YouTube',artist:'The Dubliners'}};
+ const evidence=normalizedSong([candidate?.evidence,song.who,song.context,song.description].filter(Boolean).join(' '));
+ try{
+  const term=title+' '+String(song.who||'').slice(0,70);
+  const j=await tryJson(get,api('https://itunes.apple.com/search',{term,entity:'song',country:'FR',limit:20}),6500);
+  const rows=(Array.isArray(j?.results)?j.results:[]).filter(x=>x.kind==='song'&&normalizedSong(x.trackName)===normalizedSong(title));
+  for(const x of rows){
+   const artist=normalizedSong(x.artistName);if(!artist||artist.length<3||!(' '+evidence+' ').includes(' '+artist+' '))continue;
+   let url;try{const u=new URL(x.trackViewUrl);if(u.protocol!=='https:'||!['music.apple.com','itunes.apple.com'].includes(u.hostname)||!/\/(?:album|song)\//.test(u.pathname)||u.username||u.password)continue;url=u.href;}catch{continue;}
+   song={...song,listen:{url,provider:'Apple Music',artist:plain(x.artistName,100)}};
+   break;
+  }
+ }catch{}
+ return song;
+}
 function validMedia(x) {
   return x&&x.title&&x.who&&x.what&&x.where&&x.when&&x.how&&x.why&&x.relation&&
     x.description&&x.stake&&x.source&&threeSentences(x.context)&&https(x.sourceUrl);
@@ -311,6 +332,7 @@ export async function buildDailyCulture({today,prev,stories,get,claude,parseJson
   const history= sameDay ? (Array.isArray(prev.history)?prev.history:[]).filter(validHistory).slice(0,1) : [];
   const artworks= sameDay ? (Array.isArray(prev.artworks)?prev.artworks:[]).filter(validArt).filter((a,i,v)=>v.findIndex(x=>x.kind===a.kind)===i) : [];
   let song=sameDay&&validMedia(prev?.song)?prev.song:null, film=sameDay&&validMedia(prev?.film)?prev.film:null;
+  if(song&&!song.listen&&typeof get==='function')song=await officialListen(get,song,null);
   let feast=sameDay&&prev?.feast?.name&&https(prev.feast.sourceUrl)?prev.feast:null;
   if(!feast&&typeof get==='function') feast=await nameday(get,today);
   if(!HAS_AI||typeof claude!=='function'||typeof get!=='function') return {history,artworks,feast,song,film};
@@ -368,7 +390,7 @@ export async function buildDailyCulture({today,prev,stories,get,claude,parseJson
     if(!song&&Number.isInteger(choice?.song?.index)){
       const candidate=songs[choice.song.index];
       song=mediaRecord(candidate,choice.song,relationEvidence);
-      if(song) song.image=await mediaIllustration(get,candidate,'song');
+      if(song){song.image=await mediaIllustration(get,candidate,'song');song=await officialListen(get,song,candidate);}
     }
     if(!film&&Number.isInteger(choice?.film?.index)){
       const candidate=films[choice.film.index];

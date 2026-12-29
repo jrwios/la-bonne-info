@@ -503,6 +503,29 @@ function journal(){
  <section class="subsection portrait-callout"><h2 class="section-heading">${esc(portraitCopy(1))}</h2><button class="mbtn ghost" data-tab="portrait">${esc(portraitCopy(9))} →</button></section>
  ${feedbackSection()}`;
 }
+const SONG_PLAY_COPY={
+ fr:['Écouter la chanson','Trouver une version à écouter'],
+ en:['Listen to the song','Find a recording'],
+ es:['Escuchar la canción','Buscar una versión'],
+ de:['Lied anhören','Eine Aufnahme finden'],
+ it:['Ascolta la canzone','Trova una registrazione'],
+ ar:['استمع إلى الأغنية','ابحث عن تسجيل'],
+ zh:['收听歌曲','查找录音版本']
+};
+function songListenHtml(a){
+ if(!a?.title)return '';
+ const words=SONG_PLAY_COPY[state.lang]||SONG_PLAY_COPY.fr;
+ const title=String(a.title).replace(/\s+\((?:chanson|song|single)\)$/i,'').trim();
+ const known=title.toLowerCase()==='molly malone'?{url:'https://www.youtube.com/watch?v=9w0uwxmEN08',provider:'YouTube',artist:'The Dubliners'}:null;
+ const recording=known||a.listen;
+ let url=null,provider='',artist='';
+ if(recording?.url){
+  try{const u=new URL(recording.url);if(u.protocol==='https:'&&!u.username&&!u.password&&((u.hostname==='www.youtube.com'&&u.pathname==='/watch'&&/^[A-Za-z0-9_-]{11}$/.test(u.searchParams.get('v')||''))||(['music.apple.com','itunes.apple.com'].includes(u.hostname)&&/\/(?:album|song)\//.test(u.pathname)&&(/\d+(?:$|\/)/.test(u.pathname)||/^\d+$/.test(u.searchParams.get('i')||''))))){url=u.href;provider=recording.provider==='YouTube'?'YouTube':'Apple Music';artist=String(recording.artist||'');}}catch{}
+ }
+ const exact=!!url;
+ if(!url){url='https://music.youtube.com/search?q='+encodeURIComponent(title+' '+(a.who&&a.who.length<70&&!/non renseign|personnage|inconnu/i.test(a.who)?a.who:''));provider='YouTube Music';}
+ return '<div class="song-listen"><a class="mbtn song-play" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc((exact?words[0]:words[1])+' · '+title+' · '+provider)+'"><span aria-hidden="true">▶</span> '+esc(exact?words[0]:words[1])+'<span aria-hidden="true" class="listen-external">↗</span></a><span class="micro">'+esc(provider+(artist?' · '+artist:''))+'</span></div>';
+}
 function cultureTranslationNote(a){return state.lang!=='fr'&&a&&!translated(a)?'<p class="micro">'+t('s_notrans')+'</p>':'';}
 function cultureImage(im,title){
  if(!im||!imageLocation(im,im.url))return '';
@@ -513,7 +536,7 @@ function culture(){
  const hist=sx((data?.history||[])[0]), arts=(data?.artworks||[]).map(sx);
  const h=hist?`<article class="story" data-topic-color="history"><span class="year">${esc(hist.year)}</span><h3>${esc(hist.title)}</h3>${cultureTranslationNote(hist)}${cultureImage(hist.image,hist.title)}${contextHtml(hist.context)}<h4>${t('s_summary')}</h4><p>${esc(hist.description)}</p>${qqoqcp(hist)}${stakeHtml(hist.stake)}<p class="micro">${link(hist.sourceUrl,hist.source)}</p></article>`:infoEmpty(t('hist_none'),t('hist_none_d'));
  const art=(kind)=>{const a=arts.find(x=>x.kind===kind);if(!a)return `<article class="story artwork"><span class="eyebrow">${t(kind==='photo'?'art_photo':'art_classic')}</span>${infoEmpty(t('art_none'))}</article>`;return `<article class="story artwork" data-topic-color="culture"><span class="eyebrow">${t(kind==='photo'?'art_photo':'art_classic')}</span><h3>${esc(a.title)}</h3>${cultureTranslationNote(a)}${cultureImage(a.image,a.title)}${qqoqcp(a)}${a.relation?`<aside class="stake-box"><h4>${t('art_relation')}</h4><p>${esc(a.relation)}</p></aside>`:''}<p class="micro">${link(a.sourceUrl,a.source)}</p></article>`;};
- const recit=(kind)=>{const a=sx(data?.[kind]), label=t('art_'+kind);return `<article class="story artwork" data-topic-color="culture"><span class="eyebrow">${esc(label)}</span>${a?`<h3>${esc(a.title)}</h3>${cultureTranslationNote(a)}${cultureImage(a.image,a.title)}${contextHtml(a.context)}${a.description?`<h4>${t('s_summary')}</h4><p>${esc(a.description)}</p>`:''}${qqoqcp(a)}${stakeHtml(a.stake)}${a.relation?`<aside class="stake-box"><h4>${t('art_relation')}</h4><p>${esc(a.relation)}</p></aside>`:''}<p class="micro">${link(a.sourceUrl,a.source)}</p>`:infoEmpty(t('art_none'))}</article>`;};
+ const recit=(kind)=>{const a=sx(data?.[kind]), label=t('art_'+kind);return `<article class="story artwork" data-topic-color="culture"><span class="eyebrow">${esc(label)}</span>${a?`<h3>${esc(a.title)}</h3>${cultureTranslationNote(a)}${cultureImage(a.image,a.title)}${kind==='song'?songListenHtml(a):''}${contextHtml(a.context)}${a.description?`<h4>${t('s_summary')}</h4><p>${esc(a.description)}</p>`:''}${qqoqcp(a)}${stakeHtml(a.stake)}${a.relation?`<aside class="stake-box"><h4>${t('art_relation')}</h4><p>${esc(a.relation)}</p></aside>`:''}<p class="micro">${link(a.sourceUrl,a.source)}</p>`:infoEmpty(t('art_none'))}</article>`;};
  return `<button class="mbtn ghost" data-tab="journal">← ${t('nav_journal')}</button>${header(t('culture_h'),t('culture_k'))}<section class="subsection"><h2 class="section-heading">${t('history_section')}</h2>${h}</section><section class="subsection"><h2 class="section-heading">${t('art_h')}</h2>${recit('song')}${recit('film')}${art('classic')}${art('photo')}</section>`;
 }
 function mapSlot(k){return window.LBI_MAPS?window.LBI_MAPS.slot(k):'';}
