@@ -145,7 +145,12 @@
             "chart": null,
             "detailChart": null,
             "diagram": null,
-            "priorityTitle": "Cuba: diplomatic tensions after US strikes"
+            "priorityTitle": "Cuba: diplomatic tensions after US strikes",
+            "actorRoles": [
+              "President of the United States",
+              "President of France",
+              "Authorities of the country affected"
+            ]
           },
           "es": {
             "title": "Ataques estadounidenses contra Cuba: fuertes reacciones y concentraciones en Francia",
@@ -160,7 +165,12 @@
             "chart": null,
             "detailChart": null,
             "diagram": null,
-            "priorityTitle": "Cuba: tensiones diplomáticas tras los ataques estadounidenses"
+            "priorityTitle": "Cuba: tensiones diplomáticas tras los ataques estadounidenses",
+            "actorRoles": [
+              "Presidente de Estados Unidos",
+              "Presidente de Francia",
+              "Autoridades del país afectado"
+            ]
           },
           "de": {
             "title": "US-Angriffe auf Kuba: heftige Reaktionen und Kundgebungen in Frankreich",
@@ -175,7 +185,12 @@
             "chart": null,
             "detailChart": null,
             "diagram": null,
-            "priorityTitle": "Kuba: diplomatische Spannungen nach US-Angriffen"
+            "priorityTitle": "Kuba: diplomatische Spannungen nach US-Angriffen",
+            "actorRoles": [
+              "Präsident der Vereinigten Staaten",
+              "Präsident Frankreichs",
+              "Behörden des betroffenen Landes"
+            ]
           },
           "it": {
             "title": "Attacchi statunitensi su Cuba: forti reazioni e manifestazioni in Francia",
@@ -190,7 +205,12 @@
             "chart": null,
             "detailChart": null,
             "diagram": null,
-            "priorityTitle": "Cuba: tensioni diplomatiche dopo gli attacchi statunitensi"
+            "priorityTitle": "Cuba: tensioni diplomatiche dopo gli attacchi statunitensi",
+            "actorRoles": [
+              "Presidente degli Stati Uniti",
+              "Presidente della Repubblica francese",
+              "Autorità del paese interessato"
+            ]
           },
           "ar": {
             "title": "ضربات أمريكية على كوبا: ردود فعل قوية وتجمعات في فرنسا",
@@ -205,7 +225,12 @@
             "chart": null,
             "detailChart": null,
             "diagram": null,
-            "priorityTitle": "كوبا: توترات دبلوماسية بعد الضربات الأمريكية"
+            "priorityTitle": "كوبا: توترات دبلوماسية بعد الضربات الأمريكية",
+            "actorRoles": [
+              "رئيس الولايات المتحدة",
+              "رئيس الجمهورية الفرنسية",
+              "سلطات البلد المعني"
+            ]
           },
           "zh": {
             "title": "美国空袭古巴：法国各界反应强烈并举行集会",
@@ -220,20 +245,139 @@
             "chart": null,
             "detailChart": null,
             "diagram": null,
-            "priorityTitle": "古巴：美国打击行动后外交局势紧张"
+            "priorityTitle": "古巴：美国打击行动后外交局势紧张",
+            "actorRoles": [
+              "美国总统",
+              "法国总统",
+              "事发国当局"
+            ]
           }
         },
         "i18nMeta": {
-          "en": "095c412a804e754e9b4e1395da83ae326fe585417d05ed61fbf8cfc4d6b98311",
-          "es": "095c412a804e754e9b4e1395da83ae326fe585417d05ed61fbf8cfc4d6b98311",
-          "de": "095c412a804e754e9b4e1395da83ae326fe585417d05ed61fbf8cfc4d6b98311",
-          "it": "095c412a804e754e9b4e1395da83ae326fe585417d05ed61fbf8cfc4d6b98311",
-          "ar": "095c412a804e754e9b4e1395da83ae326fe585417d05ed61fbf8cfc4d6b98311",
-          "zh": "095c412a804e754e9b4e1395da83ae326fe585417d05ed61fbf8cfc4d6b98311"
+          "en": "c5173f6fb898d50e0ffb5d5d3a59a2d4c8d273cf9ee95fdf725347047aa7326a",
+          "es": "c5173f6fb898d50e0ffb5d5d3a59a2d4c8d273cf9ee95fdf725347047aa7326a",
+          "de": "c5173f6fb898d50e0ffb5d5d3a59a2d4c8d273cf9ee95fdf725347047aa7326a",
+          "it": "c5173f6fb898d50e0ffb5d5d3a59a2d4c8d273cf9ee95fdf725347047aa7326a",
+          "ar": "c5173f6fb898d50e0ffb5d5d3a59a2d4c8d273cf9ee95fdf725347047aa7326a",
+          "zh": "c5173f6fb898d50e0ffb5d5d3a59a2d4c8d273cf9ee95fdf725347047aa7326a"
         },
         "editorialOrigin": "verified-edition",
         "priorityTitle": "Cuba : tensions diplomatiques après les frappes américaines",
-        "priorityCategory": "military"
+        "priorityCategory": "military",
+        "actors": [
+          {
+            "kind": "person",
+            "name": "Donald Trump",
+            "role": "Président des États-Unis",
+            "i18n": {
+              "en": {
+                "name": "Donald Trump",
+                "role": "President of the United States"
+              },
+              "es": {
+                "name": "Donald Trump",
+                "role": "Presidente de Estados Unidos"
+              },
+              "de": {
+                "name": "Donald Trump",
+                "role": "Präsident der Vereinigten Staaten"
+              },
+              "it": {
+                "name": "Donald Trump",
+                "role": "Presidente degli Stati Uniti"
+              },
+              "ar": {
+                "name": "Donald Trump",
+                "role": "رئيس الولايات المتحدة"
+              },
+              "zh": {
+                "name": "Donald Trump",
+                "role": "美国总统"
+              }
+            },
+            "sourceUrl": "https://www.lemonde.fr/economie/article/2026/12/28/avec-les-frappes-americaines-sur-cuba-donald-trump-complique-encore-un-peu-plus-le-trafic-aerien-mondial_6826093_3234.html",
+            "image": {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+              "credit": "Daniel Torok / Wikimedia Commons",
+              "license": "Public domain",
+              "licenseUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+            }
+          },
+          {
+            "kind": "person",
+            "name": "Emmanuel Macron",
+            "role": "Président de la République française",
+            "i18n": {
+              "en": {
+                "name": "Emmanuel Macron",
+                "role": "President of France"
+              },
+              "es": {
+                "name": "Emmanuel Macron",
+                "role": "Presidente de Francia"
+              },
+              "de": {
+                "name": "Emmanuel Macron",
+                "role": "Präsident Frankreichs"
+              },
+              "it": {
+                "name": "Emmanuel Macron",
+                "role": "Presidente della Repubblica francese"
+              },
+              "ar": {
+                "name": "Emmanuel Macron",
+                "role": "رئيس الجمهورية الفرنسية"
+              },
+              "zh": {
+                "name": "Emmanuel Macron",
+                "role": "法国总统"
+              }
+            },
+            "sourceUrl": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-des-frappes-menees-en-violation-du-droit-international",
+            "image": {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Emmanuel_Macron_2025_%28cropped%29.jpg/330px-Emmanuel_Macron_2025_%28cropped%29.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg",
+              "credit": "Nebojša Tejić / Wikimedia Commons",
+              "license": "Public domain",
+              "licenseUrl": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg"
+            },
+            "nationality": "FR"
+          },
+          {
+            "kind": "organization",
+            "name": "Autorités cubaines",
+            "role": "Autorités du pays concerné",
+            "i18n": {
+              "en": {
+                "name": "Cuban authorities",
+                "role": "Authorities of the country affected"
+              },
+              "es": {
+                "name": "Autoridades cubanas",
+                "role": "Autoridades del país afectado"
+              },
+              "de": {
+                "name": "Kubanische Behörden",
+                "role": "Behörden des betroffenen Landes"
+              },
+              "it": {
+                "name": "Autorità cubane",
+                "role": "Autorità del paese interessato"
+              },
+              "ar": {
+                "name": "السلطات الكوبية",
+                "role": "سلطات البلد المعني"
+              },
+              "zh": {
+                "name": "古巴当局",
+                "role": "事发国当局"
+              }
+            },
+            "sourceUrl": "https://www.france24.com/fr/france/20261228-plusieurs-rassemblements-en-france-pour-d%C3%A9noncer-l-attaque-am%C3%A9ricaine-%C3%A0-cuba",
+            "image": null
+          }
+        ]
       },
       {
         "id": "sae5979f5ad",
@@ -282,7 +426,10 @@
               "Risk of epizootic spread to other farming areas",
               "Impact on poultry export agreements"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Avian influenza monitoring and control"
+            ]
           },
           "es": {
             "title": "Francia pierde su estatus de libre de la enfermedad tras un foco de gripe aviar",
@@ -294,7 +441,10 @@
               "Riesgo de propagación de la epizootia a otras zonas de cría",
               "Incidencia en los acuerdos de exportación de aves de corral"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Vigilancia y control de la gripe aviar"
+            ]
           },
           "de": {
             "title": "Frankreich verliert nach einem Vogelgrippeausbruch seinen Status als seuchenfreies Land",
@@ -306,7 +456,10 @@
               "Risiko der Ausbreitung der Tierseuche auf andere Geflügelzuchtgebiete",
               "Auswirkungen auf die Vereinbarungen zum Geflügelexport"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Überwachung und Bekämpfung der Vogelgrippe"
+            ]
           },
           "it": {
             "title": "La Francia perde lo status di Paese indenne dopo un focolaio di influenza aviaria",
@@ -318,7 +471,10 @@
               "Rischio di diffusione dell'epidemia animale ad altre zone di allevamento",
               "Effetti sugli accordi di esportazione dei prodotti avicoli"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Sorveglianza e controllo dell’influenza aviaria"
+            ]
           },
           "ar": {
             "title": "فرنسا تفقد وضعها كبلد خالٍ من إنفلونزا الطيور بعد ظهور بؤرة للمرض",
@@ -330,7 +486,10 @@
               "خطر انتشار الوباء الحيواني إلى مناطق تربية أخرى",
               "تأثيره في اتفاقات تصدير الدواجن"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "مراقبة إنفلونزا الطيور ومكافحتها"
+            ]
           },
           "zh": {
             "title": "出现禽流感疫情后，法国失去无疫国地位",
@@ -342,20 +501,58 @@
               "疫情扩散至其他养殖地区的风险",
               "对家禽出口协议的影响"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "禽流感监测与防控"
+            ]
           }
         },
         "scope": "france",
         "valence": "negative",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "d1122720de01477f0207872b4dac92efd3b66987c174cfc100e324f955f72dbb",
-          "es": "d1122720de01477f0207872b4dac92efd3b66987c174cfc100e324f955f72dbb",
-          "de": "d1122720de01477f0207872b4dac92efd3b66987c174cfc100e324f955f72dbb",
-          "it": "d1122720de01477f0207872b4dac92efd3b66987c174cfc100e324f955f72dbb",
-          "ar": "d1122720de01477f0207872b4dac92efd3b66987c174cfc100e324f955f72dbb",
-          "zh": "d1122720de01477f0207872b4dac92efd3b66987c174cfc100e324f955f72dbb"
-        }
+          "en": "835d36222115e6c5bdd0510986a70fb758b130e832712ac56fd8f53655ce98c2",
+          "es": "835d36222115e6c5bdd0510986a70fb758b130e832712ac56fd8f53655ce98c2",
+          "de": "835d36222115e6c5bdd0510986a70fb758b130e832712ac56fd8f53655ce98c2",
+          "it": "835d36222115e6c5bdd0510986a70fb758b130e832712ac56fd8f53655ce98c2",
+          "ar": "835d36222115e6c5bdd0510986a70fb758b130e832712ac56fd8f53655ce98c2",
+          "zh": "835d36222115e6c5bdd0510986a70fb758b130e832712ac56fd8f53655ce98c2"
+        },
+        "actors": [
+          {
+            "kind": "organization",
+            "name": "Autorités sanitaires et agricoles",
+            "role": "Surveillance et mesures de lutte contre la grippe aviaire",
+            "i18n": {
+              "en": {
+                "name": "Health and agricultural authorities",
+                "role": "Avian influenza monitoring and control"
+              },
+              "es": {
+                "name": "Autoridades sanitarias y agrarias",
+                "role": "Vigilancia y control de la gripe aviar"
+              },
+              "de": {
+                "name": "Gesundheits- und Agrarbehörden",
+                "role": "Überwachung und Bekämpfung der Vogelgrippe"
+              },
+              "it": {
+                "name": "Autorità sanitarie e agricole",
+                "role": "Sorveglianza e controllo dell’influenza aviaria"
+              },
+              "ar": {
+                "name": "السلطات الصحية والزراعية",
+                "role": "مراقبة إنفلونزا الطيور ومكافحتها"
+              },
+              "zh": {
+                "name": "卫生与农业部门",
+                "role": "禽流感监测与防控"
+              }
+            },
+            "sourceUrl": "https://www.franceinfo.fr/sante/maladie/grippe-aviaire/un-nouveau-foyer-de-grippe-aviaire-detecte-dans-les-deux-sevres-la-france-perd-son-statut-indemne_8347010.html#xtor=RSS-3-%5Bfrance%5D",
+            "image": null
+          }
+        ]
       },
       {
         "id": "s2e4c6c1083",
@@ -396,7 +593,10 @@
               "Protection of confidential data hosted by tech companies",
               "Level of trust granted to national artificial intelligence players"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Company affected by the cyberattack"
+            ]
           },
           "es": {
             "title": "Mistral AI informa a sus clientes de un ciberataque un mes después de los hechos",
@@ -408,7 +608,10 @@
               "Protección de los datos confidenciales albergados por las empresas tecnológicas",
               "Nivel de confianza concedido a los actores nacionales de la inteligencia artificial"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Empresa afectada por el ciberataque"
+            ]
           },
           "de": {
             "title": "Mistral AI informiert seine Kunden einen Monat nach einem Cyberangriff",
@@ -420,7 +623,10 @@
               "Schutz vertraulicher Daten bei Technologieunternehmen",
               "Vertrauen in die französischen Anbieter künstlicher Intelligenz"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Vom Cyberangriff betroffenes Unternehmen"
+            ]
           },
           "it": {
             "title": "Mistral AI informa i propri clienti di un attacco informatico un mese dopo i fatti",
@@ -432,7 +638,10 @@
               "Protezione dei dati riservati custoditi dalle aziende tecnologiche",
               "Livello di fiducia nei confronti degli operatori nazionali dell'intelligenza artificiale"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Azienda colpita dall’attacco informatico"
+            ]
           },
           "ar": {
             "title": "شركة Mistral AI تبلغ عملاءها بهجوم إلكتروني بعد شهر من وقوعه",
@@ -444,7 +653,10 @@
               "حماية البيانات السرية التي تستضيفها شركات التكنولوجيا",
               "مستوى الثقة في الجهات الوطنية العاملة في الذكاء الاصطناعي"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "الشركة المتضررة من الهجوم الإلكتروني"
+            ]
           },
           "zh": {
             "title": "Mistral AI 在网络攻击发生一个月后通知客户",
@@ -456,20 +668,58 @@
               "保护科技企业存储的机密数据",
               "公众对法国本土人工智能企业的信任程度"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "受到网络攻击的企业"
+            ]
           }
         },
         "scope": "france",
         "valence": "negative",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "ee933aea9a0c7a6528e0666b856e3549c05fd63654e42f8e5c3f70d798555bcd",
-          "es": "ee933aea9a0c7a6528e0666b856e3549c05fd63654e42f8e5c3f70d798555bcd",
-          "de": "ee933aea9a0c7a6528e0666b856e3549c05fd63654e42f8e5c3f70d798555bcd",
-          "it": "ee933aea9a0c7a6528e0666b856e3549c05fd63654e42f8e5c3f70d798555bcd",
-          "ar": "ee933aea9a0c7a6528e0666b856e3549c05fd63654e42f8e5c3f70d798555bcd",
-          "zh": "ee933aea9a0c7a6528e0666b856e3549c05fd63654e42f8e5c3f70d798555bcd"
-        }
+          "en": "1f94bd7c5a70b05c93993f97db481a2759cf0e152250430054e3d801635a4707",
+          "es": "1f94bd7c5a70b05c93993f97db481a2759cf0e152250430054e3d801635a4707",
+          "de": "1f94bd7c5a70b05c93993f97db481a2759cf0e152250430054e3d801635a4707",
+          "it": "1f94bd7c5a70b05c93993f97db481a2759cf0e152250430054e3d801635a4707",
+          "ar": "1f94bd7c5a70b05c93993f97db481a2759cf0e152250430054e3d801635a4707",
+          "zh": "1f94bd7c5a70b05c93993f97db481a2759cf0e152250430054e3d801635a4707"
+        },
+        "actors": [
+          {
+            "kind": "organization",
+            "name": "Mistral AI",
+            "role": "Entreprise touchée par la cyberattaque",
+            "i18n": {
+              "en": {
+                "name": "Mistral AI",
+                "role": "Company affected by the cyberattack"
+              },
+              "es": {
+                "name": "Mistral AI",
+                "role": "Empresa afectada por el ciberataque"
+              },
+              "de": {
+                "name": "Mistral AI",
+                "role": "Vom Cyberangriff betroffenes Unternehmen"
+              },
+              "it": {
+                "name": "Mistral AI",
+                "role": "Azienda colpita dall’attacco informatico"
+              },
+              "ar": {
+                "name": "Mistral AI",
+                "role": "الشركة المتضررة من الهجوم الإلكتروني"
+              },
+              "zh": {
+                "name": "Mistral AI",
+                "role": "受到网络攻击的企业"
+              }
+            },
+            "sourceUrl": "https://www.humanite.fr/societe/intelligence-artificielle/cyberattaque-le-francais-mistral-ai-previent-ses-clients-un-mois-apres-les-faits",
+            "image": null
+          }
+        ]
       },
       {
         "id": "s42f8f8bd74",
@@ -510,7 +760,11 @@
               "Transformation of the economic model of traditional department stores",
               "Commercial dynamism of the capital's historic center"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Paris department store affected",
+              "People affected by the closure"
+            ]
           },
           "es": {
             "title": "Cierre definitivo de los grandes almacenes BHV en París tras 170 años",
@@ -522,7 +776,11 @@
               "Transformación del modelo económico de los grandes almacenes tradicionales",
               "Dinamismo comercial del centro histórico de la capital"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Gran almacén parisino afectado",
+              "Personas afectadas por el cierre"
+            ]
           },
           "de": {
             "title": "Das Pariser Kaufhaus BHV schließt nach 170 Jahren endgültig",
@@ -534,7 +792,11 @@
               "Wandel des Geschäftsmodells traditioneller Kaufhäuser",
               "Wirtschaftliche Dynamik der historischen Pariser Innenstadt"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Betroffenes Pariser Kaufhaus",
+              "Von der Schließung betroffene Personen"
+            ]
           },
           "it": {
             "title": "Chiusura definitiva del grande magazzino BHV a Parigi dopo 170 anni",
@@ -546,7 +808,11 @@
               "Trasformazione del modello economico dei grandi magazzini tradizionali",
               "Vitalità commerciale del centro storico della capitale"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Grande magazzino parigino interessato",
+              "Persone interessate dalla chiusura"
+            ]
           },
           "ar": {
             "title": "إغلاق متجر BHV الكبير في باريس نهائيًا بعد 170 عامًا",
@@ -558,7 +824,11 @@
               "تحول النموذج الاقتصادي للمتاجر الكبرى التقليدية",
               "الحفاظ على النشاط التجاري في المركز التاريخي للعاصمة"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "المتجر الباريسي المعني",
+              "المتضررون من الإغلاق"
+            ]
           },
           "zh": {
             "title": "巴黎 BHV 百货商店经营170年后永久关闭",
@@ -570,20 +840,92 @@
               "传统百货商店商业模式的转型",
               "巴黎历史中心商业活力"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "涉事巴黎百货商店",
+              "受停业影响的人群"
+            ]
           }
         },
         "scope": "france",
         "valence": "negative",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "0593578e354ddcaed32de2a81a4c5fa2bba835988ac1572a515d6a156edd597a",
-          "es": "0593578e354ddcaed32de2a81a4c5fa2bba835988ac1572a515d6a156edd597a",
-          "de": "0593578e354ddcaed32de2a81a4c5fa2bba835988ac1572a515d6a156edd597a",
-          "it": "0593578e354ddcaed32de2a81a4c5fa2bba835988ac1572a515d6a156edd597a",
-          "ar": "0593578e354ddcaed32de2a81a4c5fa2bba835988ac1572a515d6a156edd597a",
-          "zh": "0593578e354ddcaed32de2a81a4c5fa2bba835988ac1572a515d6a156edd597a"
-        }
+          "en": "a67799964e77a85df12901a678dc4bf3b97e6f09d9087ef4ee8e97e87861281c",
+          "es": "a67799964e77a85df12901a678dc4bf3b97e6f09d9087ef4ee8e97e87861281c",
+          "de": "a67799964e77a85df12901a678dc4bf3b97e6f09d9087ef4ee8e97e87861281c",
+          "it": "a67799964e77a85df12901a678dc4bf3b97e6f09d9087ef4ee8e97e87861281c",
+          "ar": "a67799964e77a85df12901a678dc4bf3b97e6f09d9087ef4ee8e97e87861281c",
+          "zh": "a67799964e77a85df12901a678dc4bf3b97e6f09d9087ef4ee8e97e87861281c"
+        },
+        "actors": [
+          {
+            "kind": "organization",
+            "name": "BHV",
+            "role": "Grand magasin parisien concerné",
+            "i18n": {
+              "en": {
+                "name": "BHV",
+                "role": "Paris department store affected"
+              },
+              "es": {
+                "name": "BHV",
+                "role": "Gran almacén parisino afectado"
+              },
+              "de": {
+                "name": "BHV",
+                "role": "Betroffenes Pariser Kaufhaus"
+              },
+              "it": {
+                "name": "BHV",
+                "role": "Grande magazzino parigino interessato"
+              },
+              "ar": {
+                "name": "BHV",
+                "role": "المتجر الباريسي المعني"
+              },
+              "zh": {
+                "name": "BHV",
+                "role": "涉事巴黎百货商店"
+              }
+            },
+            "sourceUrl": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+            "image": null
+          },
+          {
+            "kind": "role",
+            "name": "Les salariés",
+            "role": "Personnes concernées par la fermeture",
+            "i18n": {
+              "en": {
+                "name": "Employees",
+                "role": "People affected by the closure"
+              },
+              "es": {
+                "name": "Empleados",
+                "role": "Personas afectadas por el cierre"
+              },
+              "de": {
+                "name": "Beschäftigte",
+                "role": "Von der Schließung betroffene Personen"
+              },
+              "it": {
+                "name": "Dipendenti",
+                "role": "Persone interessate dalla chiusura"
+              },
+              "ar": {
+                "name": "الموظفون",
+                "role": "المتضررون من الإغلاق"
+              },
+              "zh": {
+                "name": "员工",
+                "role": "受停业影响的人群"
+              }
+            },
+            "sourceUrl": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+            "image": null
+          }
+        ]
       },
       {
         "id": "s348813985c",
@@ -632,7 +974,11 @@
               "Prevention of health risks related to heatwaves",
               "Implementation of local ecological transition policies"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Temperature and climate monitoring",
+              "Response to wildfires"
+            ]
           },
           "es": {
             "title": "Balance del año 2026 marcado por olas de calor e incendios en Francia",
@@ -644,7 +990,11 @@
               "Prevención de los riesgos sanitarios vinculados a las olas de calor",
               "Implementación de políticas locales de transición ecológica"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Observación de las temperaturas y del clima",
+              "Respuesta a incendios forestales"
+            ]
           },
           "de": {
             "title": "Jahresbilanz 2026: Hitzewellen und Brände in Frankreich",
@@ -656,7 +1006,11 @@
               "Vorbeugung gegen Gesundheitsrisiken durch Hitzewellen",
               "Umsetzung lokaler Maßnahmen für den ökologischen Wandel"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Überwachung von Temperaturen und Klima",
+              "Bekämpfung von Vegetationsbränden"
+            ]
           },
           "it": {
             "title": "Bilancio del 2026, segnato da ondate di calore e incendi in Francia",
@@ -668,7 +1022,11 @@
               "Prevenzione dei rischi sanitari legati alle ondate di calore",
               "Attuazione delle politiche locali di transizione ecologica"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Monitoraggio delle temperature e del clima",
+              "Intervento contro gli incendi boschivi"
+            ]
           },
           "ar": {
             "title": "حصيلة عام 2026 في فرنسا: موجات حر وحرائق",
@@ -680,7 +1038,11 @@
               "الوقاية من المخاطر الصحية المرتبطة بموجات الحر",
               "تطبيق السياسات المحلية للتحول البيئي"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "رصد درجات الحرارة والمناخ",
+              "مواجهة حرائق الغطاء النباتي"
+            ]
           },
           "zh": {
             "title": "法国2026年回顾：热浪和火灾成为突出现象",
@@ -692,20 +1054,92 @@
               "预防热浪造成的健康风险",
               "落实地方生态转型政策"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "气温与气候监测",
+              "应对野火"
+            ]
           }
         },
         "scope": "france",
         "valence": "negative",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "548bc77288bbb87f4c902b70aa550cbb5d0cb6a2fbed6968c6cdd0a0b3a84150",
-          "es": "548bc77288bbb87f4c902b70aa550cbb5d0cb6a2fbed6968c6cdd0a0b3a84150",
-          "de": "548bc77288bbb87f4c902b70aa550cbb5d0cb6a2fbed6968c6cdd0a0b3a84150",
-          "it": "548bc77288bbb87f4c902b70aa550cbb5d0cb6a2fbed6968c6cdd0a0b3a84150",
-          "ar": "548bc77288bbb87f4c902b70aa550cbb5d0cb6a2fbed6968c6cdd0a0b3a84150",
-          "zh": "548bc77288bbb87f4c902b70aa550cbb5d0cb6a2fbed6968c6cdd0a0b3a84150"
-        }
+          "en": "1242fe45e3d9d90a4319f4e29e8a04653d5dab360bcef93f1b19ab70a170691c",
+          "es": "1242fe45e3d9d90a4319f4e29e8a04653d5dab360bcef93f1b19ab70a170691c",
+          "de": "1242fe45e3d9d90a4319f4e29e8a04653d5dab360bcef93f1b19ab70a170691c",
+          "it": "1242fe45e3d9d90a4319f4e29e8a04653d5dab360bcef93f1b19ab70a170691c",
+          "ar": "1242fe45e3d9d90a4319f4e29e8a04653d5dab360bcef93f1b19ab70a170691c",
+          "zh": "1242fe45e3d9d90a4319f4e29e8a04653d5dab360bcef93f1b19ab70a170691c"
+        },
+        "actors": [
+          {
+            "kind": "role",
+            "name": "Services météorologiques",
+            "role": "Observation des températures et du climat",
+            "i18n": {
+              "en": {
+                "name": "Weather services",
+                "role": "Temperature and climate monitoring"
+              },
+              "es": {
+                "name": "Servicios meteorológicos",
+                "role": "Observación de las temperaturas y del clima"
+              },
+              "de": {
+                "name": "Wetterdienste",
+                "role": "Überwachung von Temperaturen und Klima"
+              },
+              "it": {
+                "name": "Servizi meteorologici",
+                "role": "Monitoraggio delle temperature e del clima"
+              },
+              "ar": {
+                "name": "خدمات الأرصاد الجوية",
+                "role": "رصد درجات الحرارة والمناخ"
+              },
+              "zh": {
+                "name": "气象部门",
+                "role": "气温与气候监测"
+              }
+            },
+            "sourceUrl": "https://www.liberation.fr/environnement/climat/en-infographies-incendies-et-canicules-2026-lannee-de-la-fournaise-20261228_2C4VBUK4J5AILHZNDVOPIDAR5U/",
+            "image": null
+          },
+          {
+            "kind": "role",
+            "name": "Services de lutte contre les incendies",
+            "role": "Intervention face aux feux de végétation",
+            "i18n": {
+              "en": {
+                "name": "Fire services",
+                "role": "Response to wildfires"
+              },
+              "es": {
+                "name": "Servicios de bomberos",
+                "role": "Respuesta a incendios forestales"
+              },
+              "de": {
+                "name": "Feuerwehr",
+                "role": "Bekämpfung von Vegetationsbränden"
+              },
+              "it": {
+                "name": "Vigili del fuoco",
+                "role": "Intervento contro gli incendi boschivi"
+              },
+              "ar": {
+                "name": "فرق الإطفاء",
+                "role": "مواجهة حرائق الغطاء النباتي"
+              },
+              "zh": {
+                "name": "消防部门",
+                "role": "应对野火"
+              }
+            },
+            "sourceUrl": "https://www.liberation.fr/environnement/climat/en-infographies-incendies-et-canicules-2026-lannee-de-la-fournaise-20261228_2C4VBUK4J5AILHZNDVOPIDAR5U/",
+            "image": null
+          }
+        ]
       },
       {
         "id": "s2a3716acbe",
@@ -746,7 +1180,11 @@
               "Maintaining and developing regional industrial employment",
               "Reducing shortage risks for a widely consumed medication"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Municipality affected by the industrial project",
+              "Local elected official quoted by franceinfo"
+            ]
           },
           "es": {
             "title": "Reanudación de la producción de paracetamol en el centro de Roussillon, en Isère",
@@ -758,7 +1196,11 @@
               "Mantenimiento y desarrollo del empleo industrial en la región",
               "Reducción de los riesgos de escasez de un medicamento de gran consumo"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Municipio vinculado al proyecto industrial",
+              "Alcalde citado por franceinfo"
+            ]
           },
           "de": {
             "title": "Wiederaufnahme der Paracetamol-Produktion in Roussillon im Département Isère",
@@ -770,7 +1212,11 @@
               "Erhalt und Ausbau regionaler Industriearbeitsplätze",
               "Verringerung des Engpassrisikos für ein häufig verwendetes Arzneimittel"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Vom Industrieprojekt betroffene Gemeinde",
+              "Von franceinfo zitierter Bürgermeister"
+            ]
           },
           "it": {
             "title": "Ripresa della produzione di paracetamolo nello stabilimento di Roussillon, nell'Isère",
@@ -782,7 +1228,11 @@
               "Salvaguardia e sviluppo dell'occupazione industriale nella regione",
               "Riduzione del rischio di carenza di un farmaco di largo consumo"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Comune interessato dal progetto industriale",
+              "Sindaco citato da franceinfo"
+            ]
           },
           "ar": {
             "title": "استئناف إنتاج الباراسيتامول في موقع Roussillon بإقليم Isère",
@@ -794,7 +1244,11 @@
               "الحفاظ على الوظائف الصناعية في المنطقة وتطويرها",
               "تقليل خطر نقص دواء واسع الاستعمال"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "البلدية المعنية بالمشروع الصناعي",
+              "رئيس البلدية الذي نقلت عنه فرانس إنفو"
+            ]
           },
           "zh": {
             "title": "伊泽尔省 Roussillon 工厂恢复生产对乙酰氨基酚",
@@ -806,20 +1260,92 @@
               "维持和增加地区工业就业岗位",
               "降低常用药品短缺的风险"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "工业项目所在市镇",
+              "法国新闻台引述的市长"
+            ]
           }
         },
         "scope": "france",
         "valence": "positive",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "46ddf0705083ba7a6476a3d902c094d27b1e03f5402480daeec223bbf105badc",
-          "es": "46ddf0705083ba7a6476a3d902c094d27b1e03f5402480daeec223bbf105badc",
-          "de": "46ddf0705083ba7a6476a3d902c094d27b1e03f5402480daeec223bbf105badc",
-          "it": "46ddf0705083ba7a6476a3d902c094d27b1e03f5402480daeec223bbf105badc",
-          "ar": "46ddf0705083ba7a6476a3d902c094d27b1e03f5402480daeec223bbf105badc",
-          "zh": "46ddf0705083ba7a6476a3d902c094d27b1e03f5402480daeec223bbf105badc"
-        }
+          "en": "234a10e7257d9b1c91c950d1f4d7a12440ebcfa0c9bb6747a1a8d458e7d24de1",
+          "es": "234a10e7257d9b1c91c950d1f4d7a12440ebcfa0c9bb6747a1a8d458e7d24de1",
+          "de": "234a10e7257d9b1c91c950d1f4d7a12440ebcfa0c9bb6747a1a8d458e7d24de1",
+          "it": "234a10e7257d9b1c91c950d1f4d7a12440ebcfa0c9bb6747a1a8d458e7d24de1",
+          "ar": "234a10e7257d9b1c91c950d1f4d7a12440ebcfa0c9bb6747a1a8d458e7d24de1",
+          "zh": "234a10e7257d9b1c91c950d1f4d7a12440ebcfa0c9bb6747a1a8d458e7d24de1"
+        },
+        "actors": [
+          {
+            "kind": "organization",
+            "name": "Commune de Roussillon",
+            "role": "Municipalité concernée par le projet industriel",
+            "i18n": {
+              "en": {
+                "name": "Municipality of Roussillon",
+                "role": "Municipality affected by the industrial project"
+              },
+              "es": {
+                "name": "Municipio de Roussillon",
+                "role": "Municipio vinculado al proyecto industrial"
+              },
+              "de": {
+                "name": "Gemeinde Roussillon",
+                "role": "Vom Industrieprojekt betroffene Gemeinde"
+              },
+              "it": {
+                "name": "Comune di Roussillon",
+                "role": "Comune interessato dal progetto industriale"
+              },
+              "ar": {
+                "name": "بلدية روسيون",
+                "role": "البلدية المعنية بالمشروع الصناعي"
+              },
+              "zh": {
+                "name": "鲁西永市镇",
+                "role": "工业项目所在市镇"
+              }
+            },
+            "sourceUrl": "https://www.franceinfo.fr/sante/medicament/paracetamol-fabrique-en-france-des-retombees-economiques-et-sociales-avec-de-l-emploi-attendues-par-le-maire-de-la-ville-d-isere-ou-est-produit-le-medicament_8347115.html#xtor=RSS-3-%5Bfrance%5D",
+            "image": null
+          },
+          {
+            "kind": "role",
+            "name": "Le maire de Roussillon",
+            "role": "Élu municipal cité par franceinfo",
+            "i18n": {
+              "en": {
+                "name": "Mayor of Roussillon",
+                "role": "Local elected official quoted by franceinfo"
+              },
+              "es": {
+                "name": "Alcalde de Roussillon",
+                "role": "Alcalde citado por franceinfo"
+              },
+              "de": {
+                "name": "Bürgermeister von Roussillon",
+                "role": "Von franceinfo zitierter Bürgermeister"
+              },
+              "it": {
+                "name": "Sindaco di Roussillon",
+                "role": "Sindaco citato da franceinfo"
+              },
+              "ar": {
+                "name": "رئيس بلدية روسيون",
+                "role": "رئيس البلدية الذي نقلت عنه فرانس إنفو"
+              },
+              "zh": {
+                "name": "鲁西永市长",
+                "role": "法国新闻台引述的市长"
+              }
+            },
+            "sourceUrl": "https://www.franceinfo.fr/sante/medicament/paracetamol-fabrique-en-france-des-retombees-economiques-et-sociales-avec-de-l-emploi-attendues-par-le-maire-de-la-ville-d-isere-ou-est-produit-le-medicament_8347115.html#xtor=RSS-3-%5Bfrance%5D",
+            "image": null
+          }
+        ]
       },
       {
         "id": "s391be6005a",
@@ -860,7 +1386,10 @@
               "Attractiveness of theatrical cinema against online platform offerings",
               "Vitality and diversity of French film production"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Professionals operating cinemas"
+            ]
           },
           "es": {
             "title": "Recuperación récord de la asistencia a las salas de cine en 2026",
@@ -872,7 +1401,10 @@
               "Atractivo del cine en salas frente a la oferta de las plataformas en línea",
               "Vitalidad y diversidad de la producción cinematográfica francesa"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Profesionales que gestionan salas de cine"
+            ]
           },
           "de": {
             "title": "Rekord bei den Kinobesuchen im Jahr 2026",
@@ -884,7 +1416,10 @@
               "Attraktivität des Kinos gegenüber Onlineplattformen",
               "Lebendigkeit und Vielfalt der französischen Filmproduktion"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Betreiber von Kinos"
+            ]
           },
           "it": {
             "title": "Ripresa record dell'affluenza nelle sale cinematografiche nel 2026",
@@ -896,7 +1431,10 @@
               "Attrattività del cinema in sala rispetto all'offerta delle piattaforme online",
               "Vitalità e diversità della produzione cinematografica francese"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Gestori delle sale cinematografiche"
+            ]
           },
           "ar": {
             "title": "عودة قياسية للجمهور إلى دور السينما في 2026",
@@ -908,7 +1446,10 @@
               "جاذبية السينما في القاعات مقارنة بعروض المنصات الإلكترونية",
               "حيوية الإنتاج السينمائي الفرنسي وتنوعه"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "مشغلو صالات السينما"
+            ]
           },
           "zh": {
             "title": "2026年法国电影院观影人次创纪录回升",
@@ -920,7 +1461,10 @@
               "影院相对于网络平台的吸引力",
               "法国电影创作的活力和多样性"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "电影院经营者"
+            ]
           }
         },
         "summaryImage": {
@@ -933,13 +1477,48 @@
         "valence": "positive",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "0212e4b7335e7bf31d87d2eaf1c29bacc5ba35f1179359f68f28ddba572d03e2",
-          "es": "0212e4b7335e7bf31d87d2eaf1c29bacc5ba35f1179359f68f28ddba572d03e2",
-          "de": "0212e4b7335e7bf31d87d2eaf1c29bacc5ba35f1179359f68f28ddba572d03e2",
-          "it": "0212e4b7335e7bf31d87d2eaf1c29bacc5ba35f1179359f68f28ddba572d03e2",
-          "ar": "0212e4b7335e7bf31d87d2eaf1c29bacc5ba35f1179359f68f28ddba572d03e2",
-          "zh": "0212e4b7335e7bf31d87d2eaf1c29bacc5ba35f1179359f68f28ddba572d03e2"
-        }
+          "en": "de1f158503873b54228b10d93a13861bdb547707d79ce7471659e76fe8471c4b",
+          "es": "de1f158503873b54228b10d93a13861bdb547707d79ce7471659e76fe8471c4b",
+          "de": "de1f158503873b54228b10d93a13861bdb547707d79ce7471659e76fe8471c4b",
+          "it": "de1f158503873b54228b10d93a13861bdb547707d79ce7471659e76fe8471c4b",
+          "ar": "de1f158503873b54228b10d93a13861bdb547707d79ce7471659e76fe8471c4b",
+          "zh": "de1f158503873b54228b10d93a13861bdb547707d79ce7471659e76fe8471c4b"
+        },
+        "actors": [
+          {
+            "kind": "role",
+            "name": "Exploitants de cinémas",
+            "role": "Professionnels responsables des salles",
+            "i18n": {
+              "en": {
+                "name": "Cinema operators",
+                "role": "Professionals operating cinemas"
+              },
+              "es": {
+                "name": "Gestores de cines",
+                "role": "Profesionales que gestionan salas de cine"
+              },
+              "de": {
+                "name": "Kinobetreiber",
+                "role": "Betreiber von Kinos"
+              },
+              "it": {
+                "name": "Gestori dei cinema",
+                "role": "Gestori delle sale cinematografiche"
+              },
+              "ar": {
+                "name": "مشغلو السينما",
+                "role": "مشغلو صالات السينما"
+              },
+              "zh": {
+                "name": "影院经营者",
+                "role": "电影院经营者"
+              }
+            },
+            "sourceUrl": "https://www.la-croix.com/culture/cinema-3-chiffres-d-une-annee-2026-record-pour-les-salles-20261228",
+            "image": null
+          }
+        ]
       },
       {
         "id": "s37a70cebf4",
@@ -988,7 +1567,13 @@
               "Preparation of French teams for upcoming Olympic cycles",
               "Management of national selections by sports federations"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "French road cyclist",
+              "France national basketball team player",
+              "French Para cyclist",
+              "Organises national team selection"
+            ]
           },
           "es": {
             "title": "Designación de los campeones del año y preparación de las clasificaciones olímpicas de boxeo",
@@ -1000,7 +1585,13 @@
               "Preparación de los equipos de Francia para los próximos ciclos olímpicos",
               "Gestión de las selecciones nacionales por parte de las federaciones deportivas"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Ciclista francés",
+              "Jugadora de la selección francesa de baloncesto",
+              "Paraciclista francés",
+              "Organiza la selección nacional"
+            ]
           },
           "de": {
             "title": "Wahl der Sportler des Jahres und Vorbereitung der Olympiaqualifikation im Boxen",
@@ -1012,7 +1603,13 @@
               "Vorbereitung der französischen Nationalmannschaften auf die kommenden Olympiazyklen",
               "Organisation der nationalen Auswahlverfahren durch die Sportverbände"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Französischer Radrennfahrer",
+              "Basketballspielerin der französischen Nationalmannschaft",
+              "Französischer Para-Radsportler",
+              "Organisiert die Auswahl der Nationalmannschaft"
+            ]
           },
           "it": {
             "title": "Designazione dei campioni dell'anno e preparazione delle qualificazioni olimpiche di pugilato",
@@ -1024,7 +1621,13 @@
               "Preparazione delle squadre francesi ai prossimi cicli olimpici",
               "Gestione delle selezioni nazionali da parte delle federazioni sportive"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Ciclista francese",
+              "Cestista della nazionale francese",
+              "Paraciclista francese",
+              "Organizza la selezione nazionale"
+            ]
           },
           "ar": {
             "title": "اختيار أبطال العام والاستعداد للتصفيات الأولمبية للملاكمة",
@@ -1036,7 +1639,13 @@
               "استعداد المنتخبات الفرنسية للدورات الأولمبية المقبلة",
               "إدارة الاتحادات الرياضية لعمليات الاختيار الوطنية"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "دراج فرنسي",
+              "لاعبة منتخب فرنسا لكرة السلة",
+              "دراج فرنسي في رياضة ذوي الإعاقة",
+              "تنظم اختيار المنتخب الوطني"
+            ]
           },
           "zh": {
             "title": "年度体育冠军评选与奥运拳击资格赛备战",
@@ -1048,20 +1657,181 @@
               "为今后的奥运周期做好法国国家队备战",
               "体育联合会管理国家队选拔工作"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "法国公路自行车运动员",
+              "法国国家篮球队球员",
+              "法国残疾人自行车运动员",
+              "组织国家队选拔"
+            ]
           }
         },
         "scope": "france",
         "valence": "positive",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "a5168d6682279e1b26fb87c7a325514208b9fcf3a77f4cda4fbb4c8dc358ca31",
-          "es": "a5168d6682279e1b26fb87c7a325514208b9fcf3a77f4cda4fbb4c8dc358ca31",
-          "de": "a5168d6682279e1b26fb87c7a325514208b9fcf3a77f4cda4fbb4c8dc358ca31",
-          "it": "a5168d6682279e1b26fb87c7a325514208b9fcf3a77f4cda4fbb4c8dc358ca31",
-          "ar": "a5168d6682279e1b26fb87c7a325514208b9fcf3a77f4cda4fbb4c8dc358ca31",
-          "zh": "a5168d6682279e1b26fb87c7a325514208b9fcf3a77f4cda4fbb4c8dc358ca31"
-        }
+          "en": "7d051abcf4885fb91eea5bbfd919c27e34f10e08841f7c81c04c8acf9d5d9a5d",
+          "es": "7d051abcf4885fb91eea5bbfd919c27e34f10e08841f7c81c04c8acf9d5d9a5d",
+          "de": "7d051abcf4885fb91eea5bbfd919c27e34f10e08841f7c81c04c8acf9d5d9a5d",
+          "it": "7d051abcf4885fb91eea5bbfd919c27e34f10e08841f7c81c04c8acf9d5d9a5d",
+          "ar": "7d051abcf4885fb91eea5bbfd919c27e34f10e08841f7c81c04c8acf9d5d9a5d",
+          "zh": "7d051abcf4885fb91eea5bbfd919c27e34f10e08841f7c81c04c8acf9d5d9a5d"
+        },
+        "actors": [
+          {
+            "kind": "person",
+            "name": "Paul Seixas",
+            "role": "Coureur cycliste français",
+            "i18n": {
+              "en": {
+                "name": "Paul Seixas",
+                "role": "French road cyclist"
+              },
+              "es": {
+                "name": "Paul Seixas",
+                "role": "Ciclista francés"
+              },
+              "de": {
+                "name": "Paul Seixas",
+                "role": "Französischer Radrennfahrer"
+              },
+              "it": {
+                "name": "Paul Seixas",
+                "role": "Ciclista francese"
+              },
+              "ar": {
+                "name": "Paul Seixas",
+                "role": "دراج فرنسي"
+              },
+              "zh": {
+                "name": "Paul Seixas",
+                "role": "法国公路自行车运动员"
+              }
+            },
+            "sourceUrl": "https://www.ouest-france.fr/jeux-olympiques/paul-seixas-gabby-williams-alexandre-leaute-les-lecteurs-de-ouest-france-ont-designe-leurs-champions-de-lannee-2026-bbf87c88-02a5-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "image": {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Paul_Seixas_-_podium_medaille_bronze_-_2025_European_road_championship.jpg/330px-Paul_Seixas_-_podium_medaille_bronze_-_2025_European_road_championship.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Paul_Seixas_-_podium_medaille_bronze_-_2025_European_road_championship.jpg",
+              "credit": "Kakoula10 / Wikimedia Commons",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+            },
+            "nationality": "FR"
+          },
+          {
+            "kind": "person",
+            "name": "Gabby Williams",
+            "role": "Basketteuse de l’équipe de France",
+            "i18n": {
+              "en": {
+                "name": "Gabby Williams",
+                "role": "France national basketball team player"
+              },
+              "es": {
+                "name": "Gabby Williams",
+                "role": "Jugadora de la selección francesa de baloncesto"
+              },
+              "de": {
+                "name": "Gabby Williams",
+                "role": "Basketballspielerin der französischen Nationalmannschaft"
+              },
+              "it": {
+                "name": "Gabby Williams",
+                "role": "Cestista della nazionale francese"
+              },
+              "ar": {
+                "name": "Gabby Williams",
+                "role": "لاعبة منتخب فرنسا لكرة السلة"
+              },
+              "zh": {
+                "name": "Gabby Williams",
+                "role": "法国国家篮球队球员"
+              }
+            },
+            "sourceUrl": "https://www.ouest-france.fr/jeux-olympiques/paul-seixas-gabby-williams-alexandre-leaute-les-lecteurs-de-ouest-france-ont-designe-leurs-champions-de-lannee-2026-bbf87c88-02a5-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "image": {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Gabby_Williams_15_France_20260904_%281%29_%28cropped%29.JPG/330px-Gabby_Williams_15_France_20260904_%281%29_%28cropped%29.JPG",
+              "link": "https://commons.wikimedia.org/wiki/File:Gabby_Williams_15_France_20260904_(1)_(cropped).JPG",
+              "credit": "User:Zafer / Wikimedia Commons",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+            },
+            "nationality": "FR"
+          },
+          {
+            "kind": "person",
+            "name": "Alexandre Léauté",
+            "role": "Paracycliste français",
+            "i18n": {
+              "en": {
+                "name": "Alexandre Léauté",
+                "role": "French Para cyclist"
+              },
+              "es": {
+                "name": "Alexandre Léauté",
+                "role": "Paraciclista francés"
+              },
+              "de": {
+                "name": "Alexandre Léauté",
+                "role": "Französischer Para-Radsportler"
+              },
+              "it": {
+                "name": "Alexandre Léauté",
+                "role": "Paraciclista francese"
+              },
+              "ar": {
+                "name": "Alexandre Léauté",
+                "role": "دراج فرنسي في رياضة ذوي الإعاقة"
+              },
+              "zh": {
+                "name": "Alexandre Léauté",
+                "role": "法国残疾人自行车运动员"
+              }
+            },
+            "sourceUrl": "https://www.ouest-france.fr/jeux-olympiques/paul-seixas-gabby-williams-alexandre-leaute-les-lecteurs-de-ouest-france-ont-designe-leurs-champions-de-lannee-2026-bbf87c88-02a5-11f2-8655-5e6c9321deed?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "image": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Alexandre_L%C3%A9aut%C3%A9_%282026%29.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Alexandre_L%C3%A9aut%C3%A9_(2026).jpg",
+              "credit": "Nicola / Wikimedia Commons",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+            },
+            "nationality": "FR"
+          },
+          {
+            "kind": "organization",
+            "name": "Fédération française de boxe",
+            "role": "Organisation de la sélection nationale",
+            "i18n": {
+              "en": {
+                "name": "French Boxing Federation",
+                "role": "Organises national team selection"
+              },
+              "es": {
+                "name": "Federación Francesa de Boxeo",
+                "role": "Organiza la selección nacional"
+              },
+              "de": {
+                "name": "Französischer Boxverband",
+                "role": "Organisiert die Auswahl der Nationalmannschaft"
+              },
+              "it": {
+                "name": "Federazione francese di pugilato",
+                "role": "Organizza la selezione nazionale"
+              },
+              "ar": {
+                "name": "الاتحاد الفرنسي للملاكمة",
+                "role": "تنظم اختيار المنتخب الوطني"
+              },
+              "zh": {
+                "name": "法国拳击联合会",
+                "role": "组织国家队选拔"
+              }
+            },
+            "sourceUrl": "https://www.ouest-france.fr/sport/boxe/jo-2028-un-tournoi-de-boxe-sera-organise-a-linsep-pour-designer-les-bleus-qui-iront-aux-mondiaux-2027-qualificatifs-pour-les-jeux-cf7d70e0-02b6-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "image": null
+          }
+        ]
       },
       {
         "id": "s508e3cb094",
@@ -1102,7 +1872,11 @@
               "Scientific use of satellite data for the environment",
               "Promoting the infrastructure of the space center in Guiana"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Italian Earth observation constellation",
+              "Launch site in French Guiana"
+            ]
           },
           "es": {
             "title": "Puesta en órbita de seis satélites de observación desde la Guayana Francesa",
@@ -1114,7 +1888,11 @@
               "Uso científico de los datos satelitales para el medio ambiente",
               "Valoración de las infraestructuras del centro espacial en la Guayana"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Constelación italiana de observación de la Tierra",
+              "Lugar de lanzamiento en la Guayana Francesa"
+            ]
           },
           "de": {
             "title": "Sechs Erdbeobachtungssatelliten von Französisch-Guayana aus in die Umlaufbahn gebracht",
@@ -1126,7 +1904,11 @@
               "Wissenschaftliche Nutzung von Satellitendaten für die Umwelt",
               "Aufwertung der Infrastruktur des Raumfahrtzentrums in Französisch-Guayana"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Italienische Erdbeobachtungskonstellation",
+              "Startgelände in Französisch-Guayana"
+            ]
           },
           "it": {
             "title": "Messa in orbita di sei satelliti di osservazione dalla Guyana francese",
@@ -1138,7 +1920,11 @@
               "Utilizzo scientifico dei dati satellitari per l'ambiente",
               "Valorizzazione delle infrastrutture del centro spaziale in Guyana"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Costellazione italiana di osservazione della Terra",
+              "Sito di lancio nella Guyana francese"
+            ]
           },
           "ar": {
             "title": "إطلاق 6 أقمار صناعية للرصد إلى المدار من غويانا الفرنسية",
@@ -1150,7 +1936,11 @@
               "الاستخدام العلمي لبيانات الأقمار الصناعية لأغراض بيئية",
               "تعزيز قيمة البنية التحتية للمركز الفضائي في غويانا"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "كوكبة إيطالية لرصد الأرض",
+              "موقع الإطلاق في غويانا الفرنسية"
+            ]
           },
           "zh": {
             "title": "六颗地球观测卫星从法属圭亚那成功进入轨道",
@@ -1162,20 +1952,92 @@
               "利用卫星数据开展环境科学研究",
               "充分发挥法属圭亚那航天中心基础设施的作用"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "意大利地球观测卫星星座",
+              "法属圭亚那发射场"
+            ]
           }
         },
         "scope": "france",
         "valence": "positive",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "5548e883157b2b9afa6c696a31a6ca9c0f954a7d265edbd3e4fb5b32d8993687",
-          "es": "5548e883157b2b9afa6c696a31a6ca9c0f954a7d265edbd3e4fb5b32d8993687",
-          "de": "5548e883157b2b9afa6c696a31a6ca9c0f954a7d265edbd3e4fb5b32d8993687",
-          "it": "5548e883157b2b9afa6c696a31a6ca9c0f954a7d265edbd3e4fb5b32d8993687",
-          "ar": "5548e883157b2b9afa6c696a31a6ca9c0f954a7d265edbd3e4fb5b32d8993687",
-          "zh": "5548e883157b2b9afa6c696a31a6ca9c0f954a7d265edbd3e4fb5b32d8993687"
-        }
+          "en": "cf9461a3d8ea9f68a2d7169b55c4678ac3983a54ac03b00502c1de49c663d017",
+          "es": "cf9461a3d8ea9f68a2d7169b55c4678ac3983a54ac03b00502c1de49c663d017",
+          "de": "cf9461a3d8ea9f68a2d7169b55c4678ac3983a54ac03b00502c1de49c663d017",
+          "it": "cf9461a3d8ea9f68a2d7169b55c4678ac3983a54ac03b00502c1de49c663d017",
+          "ar": "cf9461a3d8ea9f68a2d7169b55c4678ac3983a54ac03b00502c1de49c663d017",
+          "zh": "cf9461a3d8ea9f68a2d7169b55c4678ac3983a54ac03b00502c1de49c663d017"
+        },
+        "actors": [
+          {
+            "kind": "organization",
+            "name": "Programme IRIDE",
+            "role": "Constellation italienne d’observation de la Terre",
+            "i18n": {
+              "en": {
+                "name": "IRIDE programme",
+                "role": "Italian Earth observation constellation"
+              },
+              "es": {
+                "name": "Programa IRIDE",
+                "role": "Constelación italiana de observación de la Tierra"
+              },
+              "de": {
+                "name": "IRIDE-Programm",
+                "role": "Italienische Erdbeobachtungskonstellation"
+              },
+              "it": {
+                "name": "Programma IRIDE",
+                "role": "Costellazione italiana di osservazione della Terra"
+              },
+              "ar": {
+                "name": "برنامج إيريدي",
+                "role": "كوكبة إيطالية لرصد الأرض"
+              },
+              "zh": {
+                "name": "IRIDE项目",
+                "role": "意大利地球观测卫星星座"
+              }
+            },
+            "sourceUrl": "https://fr.euronews.com/2026/12/28/la-constellation-italienne-iride-lance-six-satellites-dobservation-de-la-terre",
+            "image": null
+          },
+          {
+            "kind": "organization",
+            "name": "Centre spatial guyanais",
+            "role": "Site de lancement en Guyane française",
+            "i18n": {
+              "en": {
+                "name": "Guiana Space Centre",
+                "role": "Launch site in French Guiana"
+              },
+              "es": {
+                "name": "Centro Espacial de Guayana",
+                "role": "Lugar de lanzamiento en la Guayana Francesa"
+              },
+              "de": {
+                "name": "Weltraumzentrum Guayana",
+                "role": "Startgelände in Französisch-Guayana"
+              },
+              "it": {
+                "name": "Centro spaziale della Guyana",
+                "role": "Sito di lancio nella Guyana francese"
+              },
+              "ar": {
+                "name": "مركز غويانا الفضائي",
+                "role": "موقع الإطلاق في غويانا الفرنسية"
+              },
+              "zh": {
+                "name": "圭亚那航天中心",
+                "role": "法属圭亚那发射场"
+              }
+            },
+            "sourceUrl": "https://fr.euronews.com/2026/12/28/la-constellation-italienne-iride-lance-six-satellites-dobservation-de-la-terre",
+            "image": null
+          }
+        ]
       },
       {
         "id": "sa647c8a3a96",
@@ -1225,7 +2087,11 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Rescued person; identity not shown",
+              "Rescuer; identity not shown"
+            ]
           },
           "es": {
             "title": "Una jubilada salvada por un desconocido encuentra a su rescatador",
@@ -1239,7 +2105,11 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Persona rescatada; identidad no mostrada",
+              "Rescatador; identidad no mostrada"
+            ]
           },
           "de": {
             "title": "Gerettete Rentnerin findet ihren Retter wieder",
@@ -1253,7 +2123,11 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Gerettete Person; Identität nicht angezeigt",
+              "Retter; Identität nicht angezeigt"
+            ]
           },
           "it": {
             "title": "Una pensionata salvata da uno sconosciuto ritrova il suo soccorritore",
@@ -1267,7 +2141,11 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Persona soccorsa; identità non mostrata",
+              "Soccorritore; identità non mostrata"
+            ]
           },
           "ar": {
             "title": "متقاعدة تنجو بفضل شخص غريب وتعثر على منقذها",
@@ -1281,7 +2159,11 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "الشخص الذي تم إنقاذه؛ لا تُعرض هويته",
+              "المنقذ؛ لا تُعرض هويته"
+            ]
           },
           "zh": {
             "title": "获陌生人救助的退休女子找到了救命恩人",
@@ -1295,18 +2177,90 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "获救者；不公开身份",
+              "救援者；不公开身份"
+            ]
           }
         },
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "3acaef4c1365f21c02a7341da49e7c123a0992ea53dfd7b1d16372dea8057820",
-          "es": "3acaef4c1365f21c02a7341da49e7c123a0992ea53dfd7b1d16372dea8057820",
-          "de": "3acaef4c1365f21c02a7341da49e7c123a0992ea53dfd7b1d16372dea8057820",
-          "it": "3acaef4c1365f21c02a7341da49e7c123a0992ea53dfd7b1d16372dea8057820",
-          "ar": "3acaef4c1365f21c02a7341da49e7c123a0992ea53dfd7b1d16372dea8057820",
-          "zh": "3acaef4c1365f21c02a7341da49e7c123a0992ea53dfd7b1d16372dea8057820"
-        }
+          "en": "17f294c3320b022be3537cf8825f0ccd83f31b89df331e1f3f175c98ee5ad8d2",
+          "es": "17f294c3320b022be3537cf8825f0ccd83f31b89df331e1f3f175c98ee5ad8d2",
+          "de": "17f294c3320b022be3537cf8825f0ccd83f31b89df331e1f3f175c98ee5ad8d2",
+          "it": "17f294c3320b022be3537cf8825f0ccd83f31b89df331e1f3f175c98ee5ad8d2",
+          "ar": "17f294c3320b022be3537cf8825f0ccd83f31b89df331e1f3f175c98ee5ad8d2",
+          "zh": "17f294c3320b022be3537cf8825f0ccd83f31b89df331e1f3f175c98ee5ad8d2"
+        },
+        "actors": [
+          {
+            "kind": "role",
+            "name": "Une retraitée",
+            "role": "Personne secourue ; identité non affichée",
+            "i18n": {
+              "en": {
+                "name": "A retired woman",
+                "role": "Rescued person; identity not shown"
+              },
+              "es": {
+                "name": "Una jubilada",
+                "role": "Persona rescatada; identidad no mostrada"
+              },
+              "de": {
+                "name": "Eine Rentnerin",
+                "role": "Gerettete Person; Identität nicht angezeigt"
+              },
+              "it": {
+                "name": "Una pensionata",
+                "role": "Persona soccorsa; identità non mostrata"
+              },
+              "ar": {
+                "name": "امرأة متقاعدة",
+                "role": "الشخص الذي تم إنقاذه؛ لا تُعرض هويته"
+              },
+              "zh": {
+                "name": "一名退休女性",
+                "role": "获救者；不公开身份"
+              }
+            },
+            "sourceUrl": "https://www.franceinfo.fr/france/occitanie/aude/les-roseaux-sont-tellement-hauts-on-ne-voyait-plus-une-retraitee-sauvee-de-la-noyade-par-un-militaire_8347610.html#xtor=RSS-3-%5Bfrance%5D",
+            "image": null
+          },
+          {
+            "kind": "role",
+            "name": "Un militaire",
+            "role": "Sauveteur ; identité non affichée",
+            "i18n": {
+              "en": {
+                "name": "A service member",
+                "role": "Rescuer; identity not shown"
+              },
+              "es": {
+                "name": "Un militar",
+                "role": "Rescatador; identidad no mostrada"
+              },
+              "de": {
+                "name": "Ein Soldat",
+                "role": "Retter; Identität nicht angezeigt"
+              },
+              "it": {
+                "name": "Un militare",
+                "role": "Soccorritore; identità non mostrata"
+              },
+              "ar": {
+                "name": "عسكري",
+                "role": "المنقذ؛ لا تُعرض هويته"
+              },
+              "zh": {
+                "name": "一名军人",
+                "role": "救援者；不公开身份"
+              }
+            },
+            "sourceUrl": "https://www.franceinfo.fr/france/occitanie/aude/les-roseaux-sont-tellement-hauts-on-ne-voyait-plus-une-retraitee-sauvee-de-la-noyade-par-un-militaire_8347610.html#xtor=RSS-3-%5Bfrance%5D",
+            "image": null
+          }
+        ]
       }
     ],
     "monde": [
@@ -1349,7 +2303,11 @@
               "Commercial competition for French cheese exporters",
               "Defense of the agricultural model based on quality and terroir"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "President of the United States",
+              "Industry affected by the measure"
+            ]
           },
           "es": {
             "title": "La ley estadounidense Farm Bill autoriza la producción de quesos con denominación francesa",
@@ -1361,7 +2319,11 @@
               "Competencia comercial para los exportadores de queso francés",
               "Defensa del modelo agrícola basado en la calidad y el terruño"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Presidente de Estados Unidos",
+              "Sector afectado por la medida"
+            ]
           },
           "de": {
             "title": "US-Agrargesetz Farm Bill erlaubt Herstellung von Käsesorten französischer Herkunft",
@@ -1373,7 +2335,11 @@
               "Wettbewerbsdruck für französische Käseexporteure",
               "Verteidigung eines auf Qualität und regionaler Herkunft beruhenden Landwirtschaftsmodells"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Präsident der Vereinigten Staaten",
+              "Von der Maßnahme betroffene Branche"
+            ]
           },
           "it": {
             "title": "La legge americana Farm Bill autorizza la produzione di formaggi con denominazione francese",
@@ -1385,7 +2351,11 @@
               "Concorrenza commerciale per gli esportatori di formaggio francese",
               "Difesa del modello agricolo fondato sulla qualità e sul legame con il territorio"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Presidente degli Stati Uniti",
+              "Settore interessato dalla misura"
+            ]
           },
           "ar": {
             "title": "قانون Farm Bill الأمريكي يسمح بإنتاج أجبان تحمل تسميات فرنسية",
@@ -1397,7 +2367,11 @@
               "المنافسة التجارية بالنسبة لمصدري الأجبان الفرنسيين",
               "الدفاع عن النموذج الزراعي القائم على الجودة والمنتجات المحلية"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "رئيس الولايات المتحدة",
+              "القطاع المتأثر بالإجراء"
+            ]
           },
           "zh": {
             "title": "美国农业法案 Farm Bill 允许生产使用法国原产地名称的奶酪",
@@ -1409,20 +2383,98 @@
               "法国奶酪出口商面临的商业竞争",
               "捍卫以品质和地方特色为基础的农业模式"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "美国总统",
+              "受政策影响的行业"
+            ]
           }
         },
         "scope": "monde",
         "valence": "negative",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "2be24e0cd39750840cf598ed863454cfcb394f7824ff99b0a703ad51e6cdca3c",
-          "es": "2be24e0cd39750840cf598ed863454cfcb394f7824ff99b0a703ad51e6cdca3c",
-          "de": "2be24e0cd39750840cf598ed863454cfcb394f7824ff99b0a703ad51e6cdca3c",
-          "it": "2be24e0cd39750840cf598ed863454cfcb394f7824ff99b0a703ad51e6cdca3c",
-          "ar": "2be24e0cd39750840cf598ed863454cfcb394f7824ff99b0a703ad51e6cdca3c",
-          "zh": "2be24e0cd39750840cf598ed863454cfcb394f7824ff99b0a703ad51e6cdca3c"
-        }
+          "en": "00af56a70179dbd40beeb436a9cf83484b9c8c9a3085c19f8bbbb5d2ba9b355e",
+          "es": "00af56a70179dbd40beeb436a9cf83484b9c8c9a3085c19f8bbbb5d2ba9b355e",
+          "de": "00af56a70179dbd40beeb436a9cf83484b9c8c9a3085c19f8bbbb5d2ba9b355e",
+          "it": "00af56a70179dbd40beeb436a9cf83484b9c8c9a3085c19f8bbbb5d2ba9b355e",
+          "ar": "00af56a70179dbd40beeb436a9cf83484b9c8c9a3085c19f8bbbb5d2ba9b355e",
+          "zh": "00af56a70179dbd40beeb436a9cf83484b9c8c9a3085c19f8bbbb5d2ba9b355e"
+        },
+        "actors": [
+          {
+            "kind": "person",
+            "name": "Donald Trump",
+            "role": "Président des États-Unis",
+            "i18n": {
+              "en": {
+                "name": "Donald Trump",
+                "role": "President of the United States"
+              },
+              "es": {
+                "name": "Donald Trump",
+                "role": "Presidente de Estados Unidos"
+              },
+              "de": {
+                "name": "Donald Trump",
+                "role": "Präsident der Vereinigten Staaten"
+              },
+              "it": {
+                "name": "Donald Trump",
+                "role": "Presidente degli Stati Uniti"
+              },
+              "ar": {
+                "name": "Donald Trump",
+                "role": "رئيس الولايات المتحدة"
+              },
+              "zh": {
+                "name": "Donald Trump",
+                "role": "美国总统"
+              }
+            },
+            "sourceUrl": "https://www.humanite.fr/en-debat/donald-trump/le-noel-camembert-de-donald-trump",
+            "image": {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/330px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+              "credit": "Daniel Torok / Wikimedia Commons",
+              "license": "Public domain",
+              "licenseUrl": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+            }
+          },
+          {
+            "kind": "role",
+            "name": "Producteurs de fromages français",
+            "role": "Filière concernée par la mesure",
+            "i18n": {
+              "en": {
+                "name": "French cheese producers",
+                "role": "Industry affected by the measure"
+              },
+              "es": {
+                "name": "Productores franceses de queso",
+                "role": "Sector afectado por la medida"
+              },
+              "de": {
+                "name": "Französische Käsehersteller",
+                "role": "Von der Maßnahme betroffene Branche"
+              },
+              "it": {
+                "name": "Produttori francesi di formaggio",
+                "role": "Settore interessato dalla misura"
+              },
+              "ar": {
+                "name": "منتجو الأجبان الفرنسيون",
+                "role": "القطاع المتأثر بالإجراء"
+              },
+              "zh": {
+                "name": "法国奶酪生产商",
+                "role": "受政策影响的行业"
+              }
+            },
+            "sourceUrl": "https://www.humanite.fr/en-debat/donald-trump/le-noel-camembert-de-donald-trump",
+            "image": null
+          }
+        ]
       },
       {
         "id": "sb41d3d9189",
@@ -1511,7 +2563,11 @@
               "Diplomatic relations between Bangladesh and India",
               "The legal treatment of former political leaders in exile"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Former Prime Minister of Bangladesh",
+              "Authority involved in her return"
+            ]
           },
           "es": {
             "title": "Intento fallido de regreso de la ex primera ministra a Bangladés",
@@ -1523,7 +2579,11 @@
               "Las relaciones diplomáticas entre Bangladés y la India",
               "El tratamiento judicial de los antiguos dirigentes políticos en el exilio"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Ex primera ministra de Bangladés",
+              "Autoridad implicada en su regreso"
+            ]
           },
           "de": {
             "title": "Gescheiterter Rückkehrversuch der ehemaligen Premierministerin von Bangladesch",
@@ -1535,7 +2595,11 @@
               "Diplomatische Beziehungen zwischen Bangladesch und Indien",
               "Juristischer Umgang mit ehemaligen politischen Führern im Exil"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Ehemalige Premierministerin Bangladeschs",
+              "Für ihre Rückkehr zuständige Behörde"
+            ]
           },
           "it": {
             "title": "Fallito il tentativo dell'ex prima ministra di rientrare in Bangladesh",
@@ -1547,7 +2611,11 @@
               "Le relazioni diplomatiche tra Bangladesh e India",
               "Il trattamento giudiziario degli ex dirigenti politici in esilio"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Ex prima ministra del Bangladesh",
+              "Autorità coinvolta nel suo ritorno"
+            ]
           },
           "ar": {
             "title": "إخفاق محاولة عودة رئيسة وزراء بنغلاديش السابقة",
@@ -1559,7 +2627,11 @@
               "العلاقات الدبلوماسية بين بنغلاديش والهند",
               "المعاملة القضائية للقادة السياسيين السابقين في المنفى"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "رئيسة وزراء بنغلاديش السابقة",
+              "السلطة المعنية بعودتها"
+            ]
           },
           "zh": {
             "title": "孟加拉国前总理试图回国未果",
@@ -1571,20 +2643,98 @@
               "孟加拉国与印度的外交关系",
               "在海外流亡的前政治领导人所面临的司法程序"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "孟加拉国前总理",
+              "与其回国有关的当局"
+            ]
           }
         },
         "scope": "monde",
         "valence": "negative",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "6abf2529925c06d1e8ee92bb27323912068ce8e50d878d370e0e0bfd58d2142a",
-          "es": "6abf2529925c06d1e8ee92bb27323912068ce8e50d878d370e0e0bfd58d2142a",
-          "de": "6abf2529925c06d1e8ee92bb27323912068ce8e50d878d370e0e0bfd58d2142a",
-          "it": "6abf2529925c06d1e8ee92bb27323912068ce8e50d878d370e0e0bfd58d2142a",
-          "ar": "6abf2529925c06d1e8ee92bb27323912068ce8e50d878d370e0e0bfd58d2142a",
-          "zh": "6abf2529925c06d1e8ee92bb27323912068ce8e50d878d370e0e0bfd58d2142a"
-        }
+          "en": "55fa248814143d3d9dd6671ba997edbfb488a8c530940dc8e6bb821066de1340",
+          "es": "55fa248814143d3d9dd6671ba997edbfb488a8c530940dc8e6bb821066de1340",
+          "de": "55fa248814143d3d9dd6671ba997edbfb488a8c530940dc8e6bb821066de1340",
+          "it": "55fa248814143d3d9dd6671ba997edbfb488a8c530940dc8e6bb821066de1340",
+          "ar": "55fa248814143d3d9dd6671ba997edbfb488a8c530940dc8e6bb821066de1340",
+          "zh": "55fa248814143d3d9dd6671ba997edbfb488a8c530940dc8e6bb821066de1340"
+        },
+        "actors": [
+          {
+            "kind": "person",
+            "name": "Sheikh Hasina",
+            "role": "Ancienne Première ministre du Bangladesh",
+            "i18n": {
+              "en": {
+                "name": "Sheikh Hasina",
+                "role": "Former Prime Minister of Bangladesh"
+              },
+              "es": {
+                "name": "Sheikh Hasina",
+                "role": "Ex primera ministra de Bangladés"
+              },
+              "de": {
+                "name": "Sheikh Hasina",
+                "role": "Ehemalige Premierministerin Bangladeschs"
+              },
+              "it": {
+                "name": "Sheikh Hasina",
+                "role": "Ex prima ministra del Bangladesh"
+              },
+              "ar": {
+                "name": "Sheikh Hasina",
+                "role": "رئيسة وزراء بنغلاديش السابقة"
+              },
+              "zh": {
+                "name": "Sheikh Hasina",
+                "role": "孟加拉国前总理"
+              }
+            },
+            "sourceUrl": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+            "image": {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_%28PID-0011626%29_%28cropped%29.jpg/330px-Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_%28PID-0011626%29_%28cropped%29.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_(PID-0011626)_(cropped).jpg",
+              "credit": "Press Information Department / Wikimedia Commons",
+              "license": "Public domain",
+              "licenseUrl": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_(PID-0011626)_(cropped).jpg"
+            }
+          },
+          {
+            "kind": "organization",
+            "name": "Gouvernement du Bangladesh",
+            "role": "Autorité concernée par son retour",
+            "i18n": {
+              "en": {
+                "name": "Government of Bangladesh",
+                "role": "Authority involved in her return"
+              },
+              "es": {
+                "name": "Gobierno de Bangladés",
+                "role": "Autoridad implicada en su regreso"
+              },
+              "de": {
+                "name": "Regierung Bangladeschs",
+                "role": "Für ihre Rückkehr zuständige Behörde"
+              },
+              "it": {
+                "name": "Governo del Bangladesh",
+                "role": "Autorità coinvolta nel suo ritorno"
+              },
+              "ar": {
+                "name": "حكومة بنغلاديش",
+                "role": "السلطة المعنية بعودتها"
+              },
+              "zh": {
+                "name": "孟加拉国政府",
+                "role": "与其回国有关的当局"
+              }
+            },
+            "sourceUrl": "https://www.la-croix.com/international/le-bangladesh-en-ebullition-a-la-veille-du-retour-annonce-de-sheikh-hasina-20261227",
+            "image": null
+          }
+        ]
       },
       {
         "id": "s7572e7beed",
@@ -1673,7 +2823,11 @@
               "The security of civilian populations in Lebanon and northern Israel",
               "The weakening of the relative calm observed in recent months"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Authorities involved in the conflict",
+              "Institution conducting the investigation"
+            ]
           },
           "es": {
             "title": "Escalada de los ataques israelíes contra Hezbolá en el Líbano",
@@ -1685,7 +2839,11 @@
               "La seguridad de las poblaciones civiles en el Líbano y en el norte de Israel",
               "La fragilización de la calma relativa observada en los últimos meses"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Autoridades implicadas en el conflicto",
+              "Institución a cargo de la investigación"
+            ]
           },
           "de": {
             "title": "Eskalation israelischer Angriffe gegen die Hisbollah im Libanon",
@@ -1697,7 +2855,11 @@
               "Sicherheit der Zivilbevölkerung im Libanon und in Nordisrael",
               "Gefährdung der relativen Ruhe der vergangenen Monate"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Am Konflikt beteiligte Behörden",
+              "Für die Untersuchung zuständige Institution"
+            ]
           },
           "it": {
             "title": "Escalation degli attacchi israeliani contro Hezbollah in Libano",
@@ -1709,7 +2871,11 @@
               "La sicurezza delle popolazioni civili in Libano e nel nord di Israele",
               "L'indebolimento della relativa calma osservata negli ultimi mesi"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Autorità coinvolte nel conflitto",
+              "Istituzione incaricata dell’indagine"
+            ]
           },
           "ar": {
             "title": "تصاعد الضربات الإسرائيلية ضد حزب الله في لبنان",
@@ -1721,7 +2887,11 @@
               "سلامة المدنيين في لبنان وشمال إسرائيل",
               "تهديد الهدوء النسبي الذي ساد خلال الأشهر الماضية"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "السلطات المشاركة في النزاع",
+              "المؤسسة المكلفة بالتحقيق"
+            ]
           },
           "zh": {
             "title": "以色列对黎巴嫩真主党的空袭升级",
@@ -1733,20 +2903,92 @@
               "黎巴嫩和以色列北部平民的安全",
               "过去数月相对平静的局势受到破坏"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "涉及冲突的当局",
+              "负责调查的机构"
+            ]
           }
         },
         "scope": "monde",
         "valence": "negative",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "23baeee84d35d872828754dbc911f44f1f45e300680e1b00d5d6e17752a5ba1c",
-          "es": "23baeee84d35d872828754dbc911f44f1f45e300680e1b00d5d6e17752a5ba1c",
-          "de": "23baeee84d35d872828754dbc911f44f1f45e300680e1b00d5d6e17752a5ba1c",
-          "it": "23baeee84d35d872828754dbc911f44f1f45e300680e1b00d5d6e17752a5ba1c",
-          "ar": "23baeee84d35d872828754dbc911f44f1f45e300680e1b00d5d6e17752a5ba1c",
-          "zh": "23baeee84d35d872828754dbc911f44f1f45e300680e1b00d5d6e17752a5ba1c"
-        }
+          "en": "1646e3dcc9c11bb153fcaf575290b3006ce182b006f59d8d8094590b19bc65e4",
+          "es": "1646e3dcc9c11bb153fcaf575290b3006ce182b006f59d8d8094590b19bc65e4",
+          "de": "1646e3dcc9c11bb153fcaf575290b3006ce182b006f59d8d8094590b19bc65e4",
+          "it": "1646e3dcc9c11bb153fcaf575290b3006ce182b006f59d8d8094590b19bc65e4",
+          "ar": "1646e3dcc9c11bb153fcaf575290b3006ce182b006f59d8d8094590b19bc65e4",
+          "zh": "1646e3dcc9c11bb153fcaf575290b3006ce182b006f59d8d8094590b19bc65e4"
+        },
+        "actors": [
+          {
+            "kind": "organization",
+            "name": "Autorités israéliennes",
+            "role": "Autorités impliquées dans le conflit",
+            "i18n": {
+              "en": {
+                "name": "Israeli authorities",
+                "role": "Authorities involved in the conflict"
+              },
+              "es": {
+                "name": "Autoridades israelíes",
+                "role": "Autoridades implicadas en el conflicto"
+              },
+              "de": {
+                "name": "Israelische Behörden",
+                "role": "Am Konflikt beteiligte Behörden"
+              },
+              "it": {
+                "name": "Autorità israeliane",
+                "role": "Autorità coinvolte nel conflitto"
+              },
+              "ar": {
+                "name": "السلطات الإسرائيلية",
+                "role": "السلطات المشاركة في النزاع"
+              },
+              "zh": {
+                "name": "以色列当局",
+                "role": "涉及冲突的当局"
+              }
+            },
+            "sourceUrl": "https://news.sky.com/story/israel-warns-it-will-strike-without-mercy-after-killing-hezbollah-commander-in-lebanon-13627948",
+            "image": null
+          },
+          {
+            "kind": "organization",
+            "name": "Armée libanaise",
+            "role": "Institution chargée de l’enquête",
+            "i18n": {
+              "en": {
+                "name": "Lebanese Armed Forces",
+                "role": "Institution conducting the investigation"
+              },
+              "es": {
+                "name": "Fuerzas Armadas Libanesas",
+                "role": "Institución a cargo de la investigación"
+              },
+              "de": {
+                "name": "Libanesische Streitkräfte",
+                "role": "Für die Untersuchung zuständige Institution"
+              },
+              "it": {
+                "name": "Forze armate libanesi",
+                "role": "Istituzione incaricata dell’indagine"
+              },
+              "ar": {
+                "name": "الجيش اللبناني",
+                "role": "المؤسسة المكلفة بالتحقيق"
+              },
+              "zh": {
+                "name": "黎巴嫩军队",
+                "role": "负责调查的机构"
+              }
+            },
+            "sourceUrl": "https://www.france24.com/fr/moyen-orient/20261228-armee-libanaise-enquete-explosions-beyrouth-hezbollah",
+            "image": null
+          }
+        ]
       },
       {
         "id": "s176ea3f756",
@@ -1811,7 +3053,12 @@
               "The effectiveness of the regulation of sensitive electronic chip trade",
               "The judicial consequences for intermediary companies based in Asia"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Company facing charges",
+              "Manufacturer of the chips involved",
+              "Judicial authorities handling the case"
+            ]
           },
           "es": {
             "title": "Procesamientos en Singapur en un caso de chips informáticos de Nvidia",
@@ -1823,7 +3070,12 @@
               "La eficacia de la regulación del comercio de chips electrónicos sensibles",
               "Las consecuencias judiciales para las sociedades intermediarias basadas en Asia"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Empresa objeto de la acusación",
+              "Fabricante de los chips implicados",
+              "Autoridades judiciales encargadas del caso"
+            ]
           },
           "de": {
             "title": "Strafverfahren in Singapur im Zusammenhang mit Nvidia-Computerchips",
@@ -1835,7 +3087,12 @@
               "Wirksamkeit der Regulierung des Handels mit sensiblen Elektronikchips",
               "Rechtliche Folgen für Vermittlungsunternehmen mit Sitz in Asien"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Unternehmen, gegen das Anklage erhoben wurde",
+              "Hersteller der betreffenden Chips",
+              "Für den Fall zuständige Justizbehörden"
+            ]
           },
           "it": {
             "title": "Procedimenti giudiziari a Singapore in un caso riguardante chip informatici Nvidia",
@@ -1847,7 +3104,12 @@
               "L'efficacia della regolamentazione del commercio di chip elettronici sensibili",
               "Le conseguenze giudiziarie per le società intermediarie con sede in Asia"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Società oggetto del procedimento",
+              "Produttore dei chip in questione",
+              "Autorità giudiziarie incaricate del caso"
+            ]
           },
           "ar": {
             "title": "ملاحقات قضائية في سنغافورة بشأن رقائق Nvidia الحاسوبية",
@@ -1859,7 +3121,12 @@
               "فعالية تنظيم تجارة الرقائق الإلكترونية الحساسة",
               "العواقب القضائية على الشركات الوسيطة الموجودة في آسيا"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "الشركة التي تواجه الملاحقة القضائية",
+              "الشركة المصنعة للرقائق المعنية",
+              "السلطات القضائية المكلفة بالقضية"
+            ]
           },
           "zh": {
             "title": "新加坡就 Nvidia 计算机芯片相关案件提起诉讼",
@@ -1871,20 +3138,126 @@
               "敏感电子芯片贸易监管的有效性",
               "对位于亚洲的中间商所产生的司法后果"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "受到起诉的公司",
+              "涉事芯片制造商",
+              "负责案件的司法部门"
+            ]
           }
         },
         "scope": "monde",
         "valence": "negative",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "ac5698029502d85168f67da14f0064697de6b3d9872acb550e95cfeaf34ad603",
-          "es": "ac5698029502d85168f67da14f0064697de6b3d9872acb550e95cfeaf34ad603",
-          "de": "ac5698029502d85168f67da14f0064697de6b3d9872acb550e95cfeaf34ad603",
-          "it": "ac5698029502d85168f67da14f0064697de6b3d9872acb550e95cfeaf34ad603",
-          "ar": "ac5698029502d85168f67da14f0064697de6b3d9872acb550e95cfeaf34ad603",
-          "zh": "ac5698029502d85168f67da14f0064697de6b3d9872acb550e95cfeaf34ad603"
-        }
+          "en": "fc1062288c6cf0bd79d81d5c7da86ca5f8c6628d3db0142ab4910c2786c12488",
+          "es": "fc1062288c6cf0bd79d81d5c7da86ca5f8c6628d3db0142ab4910c2786c12488",
+          "de": "fc1062288c6cf0bd79d81d5c7da86ca5f8c6628d3db0142ab4910c2786c12488",
+          "it": "fc1062288c6cf0bd79d81d5c7da86ca5f8c6628d3db0142ab4910c2786c12488",
+          "ar": "fc1062288c6cf0bd79d81d5c7da86ca5f8c6628d3db0142ab4910c2786c12488",
+          "zh": "fc1062288c6cf0bd79d81d5c7da86ca5f8c6628d3db0142ab4910c2786c12488"
+        },
+        "actors": [
+          {
+            "kind": "organization",
+            "name": "Megaspeed International",
+            "role": "Société visée par les poursuites",
+            "i18n": {
+              "en": {
+                "name": "Megaspeed International",
+                "role": "Company facing charges"
+              },
+              "es": {
+                "name": "Megaspeed International",
+                "role": "Empresa objeto de la acusación"
+              },
+              "de": {
+                "name": "Megaspeed International",
+                "role": "Unternehmen, gegen das Anklage erhoben wurde"
+              },
+              "it": {
+                "name": "Megaspeed International",
+                "role": "Società oggetto del procedimento"
+              },
+              "ar": {
+                "name": "Megaspeed International",
+                "role": "الشركة التي تواجه الملاحقة القضائية"
+              },
+              "zh": {
+                "name": "Megaspeed International",
+                "role": "受到起诉的公司"
+              }
+            },
+            "sourceUrl": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+            "image": null
+          },
+          {
+            "kind": "organization",
+            "name": "Nvidia",
+            "role": "Fabricant des puces concernées",
+            "i18n": {
+              "en": {
+                "name": "Nvidia",
+                "role": "Manufacturer of the chips involved"
+              },
+              "es": {
+                "name": "Nvidia",
+                "role": "Fabricante de los chips implicados"
+              },
+              "de": {
+                "name": "Nvidia",
+                "role": "Hersteller der betreffenden Chips"
+              },
+              "it": {
+                "name": "Nvidia",
+                "role": "Produttore dei chip in questione"
+              },
+              "ar": {
+                "name": "Nvidia",
+                "role": "الشركة المصنعة للرقائق المعنية"
+              },
+              "zh": {
+                "name": "Nvidia",
+                "role": "涉事芯片制造商"
+              }
+            },
+            "sourceUrl": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+            "image": null
+          },
+          {
+            "kind": "organization",
+            "name": "Justice de Singapour",
+            "role": "Autorités judiciaires chargées de l’affaire",
+            "i18n": {
+              "en": {
+                "name": "Singapore judiciary",
+                "role": "Judicial authorities handling the case"
+              },
+              "es": {
+                "name": "Justicia de Singapur",
+                "role": "Autoridades judiciales encargadas del caso"
+              },
+              "de": {
+                "name": "Justiz Singapurs",
+                "role": "Für den Fall zuständige Justizbehörden"
+              },
+              "it": {
+                "name": "Giustizia di Singapore",
+                "role": "Autorità giudiziarie incaricate del caso"
+              },
+              "ar": {
+                "name": "القضاء في سنغافورة",
+                "role": "السلطات القضائية المكلفة بالقضية"
+              },
+              "zh": {
+                "name": "新加坡司法部门",
+                "role": "负责案件的司法部门"
+              }
+            },
+            "sourceUrl": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+            "image": null
+          }
+        ]
       },
       {
         "id": "s5a3b93d83b",
@@ -1933,7 +3306,11 @@
               "The effectiveness of international humanitarian and health aid",
               "The risk of the disease spreading to other regions or neighboring countries"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Authority issuing the health update",
+              "Medical care professionals"
+            ]
           },
           "es": {
             "title": "Balance alarmante de la epidemia de ébola en la República Democrática del Congo",
@@ -1945,7 +3322,11 @@
               "La eficacia de la ayuda humanitaria y sanitaria internacional",
               "El riesgo de propagación de la enfermedad a otras regiones o países vecinos"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Autoridad que comunica el balance sanitario",
+              "Profesionales de la atención médica"
+            ]
           },
           "de": {
             "title": "Alarmierende Bilanz der Ebola-Epidemie in der Demokratischen Republik Kongo",
@@ -1957,7 +3338,11 @@
               "Wirksamkeit der internationalen humanitären Hilfe und Gesundheitsversorgung",
               "Risiko der Ausbreitung der Krankheit auf weitere Regionen oder Nachbarländer"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Behörde für den Gesundheitsbericht",
+              "Medizinisches Fachpersonal"
+            ]
           },
           "it": {
             "title": "Bilancio allarmante dell'epidemia di Ebola nella Repubblica Democratica del Congo",
@@ -1969,7 +3354,11 @@
               "L'efficacia degli aiuti umanitari e sanitari internazionali",
               "Il rischio di diffusione della malattia verso altre regioni o Paesi confinanti"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "Autorità responsabile del bollettino sanitario",
+              "Professionisti dell’assistenza medica"
+            ]
           },
           "ar": {
             "title": "حصيلة مقلقة لوباء إيبولا في جمهورية الكونغو الديمقراطية",
@@ -1981,7 +3370,11 @@
               "فعالية المساعدات الإنسانية والصحية الدولية",
               "خطر انتشار المرض إلى مناطق أخرى أو بلدان مجاورة"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "السلطة التي تصدر الحصيلة الصحية",
+              "فرق الرعاية الطبية"
+            ]
           },
           "zh": {
             "title": "刚果民主共和国埃博拉疫情形势严峻",
@@ -1993,20 +3386,92 @@
               "国际人道和公共卫生援助的有效性",
               "疾病扩散至其他地区或邻国的风险"
             ],
-            "chart": null
+            "chart": null,
+            "actorRoles": [
+              "发布卫生统计的部门",
+              "医护人员"
+            ]
           }
         },
         "scope": "monde",
         "valence": "negative",
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "863d1dfaf1a4de59e252f98f89f5a04a1bb77a59b11a0f692077791b721eb00a",
-          "es": "863d1dfaf1a4de59e252f98f89f5a04a1bb77a59b11a0f692077791b721eb00a",
-          "de": "863d1dfaf1a4de59e252f98f89f5a04a1bb77a59b11a0f692077791b721eb00a",
-          "it": "863d1dfaf1a4de59e252f98f89f5a04a1bb77a59b11a0f692077791b721eb00a",
-          "ar": "863d1dfaf1a4de59e252f98f89f5a04a1bb77a59b11a0f692077791b721eb00a",
-          "zh": "863d1dfaf1a4de59e252f98f89f5a04a1bb77a59b11a0f692077791b721eb00a"
-        }
+          "en": "38b7c37defc4e2f1b69c2db523a1726d6f741db26117ba1f684c5531e64acac7",
+          "es": "38b7c37defc4e2f1b69c2db523a1726d6f741db26117ba1f684c5531e64acac7",
+          "de": "38b7c37defc4e2f1b69c2db523a1726d6f741db26117ba1f684c5531e64acac7",
+          "it": "38b7c37defc4e2f1b69c2db523a1726d6f741db26117ba1f684c5531e64acac7",
+          "ar": "38b7c37defc4e2f1b69c2db523a1726d6f741db26117ba1f684c5531e64acac7",
+          "zh": "38b7c37defc4e2f1b69c2db523a1726d6f741db26117ba1f684c5531e64acac7"
+        },
+        "actors": [
+          {
+            "kind": "organization",
+            "name": "Ministère de la Santé de la RDC",
+            "role": "Autorité chargée du bilan sanitaire",
+            "i18n": {
+              "en": {
+                "name": "DR Congo Ministry of Health",
+                "role": "Authority issuing the health update"
+              },
+              "es": {
+                "name": "Ministerio de Salud de la RDC",
+                "role": "Autoridad que comunica el balance sanitario"
+              },
+              "de": {
+                "name": "Gesundheitsministerium der DR Kongo",
+                "role": "Behörde für den Gesundheitsbericht"
+              },
+              "it": {
+                "name": "Ministero della Salute della RDC",
+                "role": "Autorità responsabile del bollettino sanitario"
+              },
+              "ar": {
+                "name": "وزارة الصحة في جمهورية الكونغو الديمقراطية",
+                "role": "السلطة التي تصدر الحصيلة الصحية"
+              },
+              "zh": {
+                "name": "刚果民主共和国卫生部",
+                "role": "发布卫生统计的部门"
+              }
+            },
+            "sourceUrl": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+            "image": null
+          },
+          {
+            "kind": "role",
+            "name": "Équipes sanitaires",
+            "role": "Professionnels de la prise en charge médicale",
+            "i18n": {
+              "en": {
+                "name": "Health teams",
+                "role": "Medical care professionals"
+              },
+              "es": {
+                "name": "Equipos sanitarios",
+                "role": "Profesionales de la atención médica"
+              },
+              "de": {
+                "name": "Gesundheitsteams",
+                "role": "Medizinisches Fachpersonal"
+              },
+              "it": {
+                "name": "Équipe sanitarie",
+                "role": "Professionisti dell’assistenza medica"
+              },
+              "ar": {
+                "name": "الفرق الصحية",
+                "role": "فرق الرعاية الطبية"
+              },
+              "zh": {
+                "name": "医疗团队",
+                "role": "医护人员"
+              }
+            },
+            "sourceUrl": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+            "image": null
+          }
+        ]
       },
       {
         "id": "sa72884ff634",
@@ -2056,7 +3521,10 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Authors and artists behind the works discussed"
+            ]
           },
           "es": {
             "title": "Canadá destaca por sus creaciones culturales",
@@ -2070,7 +3538,10 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Autores y artistas de las obras mencionadas"
+            ]
           },
           "de": {
             "title": "Kanada glänzt mit seinen kulturellen Werken",
@@ -2084,7 +3555,10 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Urheber und Künstler der genannten Werke"
+            ]
           },
           "it": {
             "title": "Il Canada brilla grazie alle sue produzioni culturali",
@@ -2098,7 +3572,10 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Autori e artisti delle opere citate"
+            ]
           },
           "ar": {
             "title": "كندا تتألق بإبداعاتها الثقافية",
@@ -2112,7 +3589,10 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "مؤلفو وفنانو الأعمال المذكورة"
+            ]
           },
           "zh": {
             "title": "加拿大凭借文化作品展现影响力",
@@ -2126,18 +3606,56 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "所述作品的作者与艺术家"
+            ]
           }
         },
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "723254e211c5d3043e1de340dafb9b59b750255dbb5fa16add357ed4789f275e",
-          "es": "723254e211c5d3043e1de340dafb9b59b750255dbb5fa16add357ed4789f275e",
-          "de": "723254e211c5d3043e1de340dafb9b59b750255dbb5fa16add357ed4789f275e",
-          "it": "723254e211c5d3043e1de340dafb9b59b750255dbb5fa16add357ed4789f275e",
-          "ar": "723254e211c5d3043e1de340dafb9b59b750255dbb5fa16add357ed4789f275e",
-          "zh": "723254e211c5d3043e1de340dafb9b59b750255dbb5fa16add357ed4789f275e"
-        }
+          "en": "658d01c5fd4d6af8cb53d85163b5bae89f4f7e554b4a424b99db5fd3edcad138",
+          "es": "658d01c5fd4d6af8cb53d85163b5bae89f4f7e554b4a424b99db5fd3edcad138",
+          "de": "658d01c5fd4d6af8cb53d85163b5bae89f4f7e554b4a424b99db5fd3edcad138",
+          "it": "658d01c5fd4d6af8cb53d85163b5bae89f4f7e554b4a424b99db5fd3edcad138",
+          "ar": "658d01c5fd4d6af8cb53d85163b5bae89f4f7e554b4a424b99db5fd3edcad138",
+          "zh": "658d01c5fd4d6af8cb53d85163b5bae89f4f7e554b4a424b99db5fd3edcad138"
+        },
+        "actors": [
+          {
+            "kind": "role",
+            "name": "Créateurs culturels canadiens",
+            "role": "Auteurs et artistes des œuvres évoquées",
+            "i18n": {
+              "en": {
+                "name": "Canadian cultural creators",
+                "role": "Authors and artists behind the works discussed"
+              },
+              "es": {
+                "name": "Creadores culturales canadienses",
+                "role": "Autores y artistas de las obras mencionadas"
+              },
+              "de": {
+                "name": "Kanadische Kulturschaffende",
+                "role": "Urheber und Künstler der genannten Werke"
+              },
+              "it": {
+                "name": "Creatori culturali canadesi",
+                "role": "Autori e artisti delle opere citate"
+              },
+              "ar": {
+                "name": "المبدعون الثقافيون الكنديون",
+                "role": "مؤلفو وفنانو الأعمال المذكورة"
+              },
+              "zh": {
+                "name": "加拿大文化创作者",
+                "role": "所述作品的作者与艺术家"
+              }
+            },
+            "sourceUrl": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
+            "image": null
+          }
+        ]
       },
       {
         "id": "saca8a47c97e",
@@ -2187,7 +3705,10 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Sailors competing in the race"
+            ]
           },
           "es": {
             "title": "Los primeros veleros de Sídney-Hobart cruzan la meta",
@@ -2201,7 +3722,10 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Regatistas participantes"
+            ]
           },
           "de": {
             "title": "Erste Jachten der Sydney-Hobart-Regatta erreichen das Ziel",
@@ -2215,7 +3739,10 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "An der Regatta teilnehmende Segler"
+            ]
           },
           "it": {
             "title": "Le prime barche della Sydney-Hobart tagliano il traguardo",
@@ -2229,7 +3756,10 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Velisti impegnati nella regata"
+            ]
           },
           "ar": {
             "title": "أولى يخوت سباق سيدني–هوبارت تعبر خط النهاية",
@@ -2243,7 +3773,10 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "البحارة المشاركون في السباق"
+            ]
           },
           "zh": {
             "title": "悉尼至霍巴特帆船赛首批船只抵达终点",
@@ -2257,18 +3790,56 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "参赛船员"
+            ]
           }
         },
         "editorialOrigin": "verified-edition",
         "i18nMeta": {
-          "en": "66045c97b9d76233754c2be2c302f62d3344ed60af3f7f17657821bab41ae80c",
-          "es": "66045c97b9d76233754c2be2c302f62d3344ed60af3f7f17657821bab41ae80c",
-          "de": "66045c97b9d76233754c2be2c302f62d3344ed60af3f7f17657821bab41ae80c",
-          "it": "66045c97b9d76233754c2be2c302f62d3344ed60af3f7f17657821bab41ae80c",
-          "ar": "66045c97b9d76233754c2be2c302f62d3344ed60af3f7f17657821bab41ae80c",
-          "zh": "66045c97b9d76233754c2be2c302f62d3344ed60af3f7f17657821bab41ae80c"
-        }
+          "en": "856b64b66ac1f73be0c433aaf7956127b894e540234208557ae7fd18b126b155",
+          "es": "856b64b66ac1f73be0c433aaf7956127b894e540234208557ae7fd18b126b155",
+          "de": "856b64b66ac1f73be0c433aaf7956127b894e540234208557ae7fd18b126b155",
+          "it": "856b64b66ac1f73be0c433aaf7956127b894e540234208557ae7fd18b126b155",
+          "ar": "856b64b66ac1f73be0c433aaf7956127b894e540234208557ae7fd18b126b155",
+          "zh": "856b64b66ac1f73be0c433aaf7956127b894e540234208557ae7fd18b126b155"
+        },
+        "actors": [
+          {
+            "kind": "role",
+            "name": "Équipages de Sydney-Hobart",
+            "role": "Marins engagés dans la course",
+            "i18n": {
+              "en": {
+                "name": "Sydney-Hobart crews",
+                "role": "Sailors competing in the race"
+              },
+              "es": {
+                "name": "Tripulaciones de Sídney-Hobart",
+                "role": "Regatistas participantes"
+              },
+              "de": {
+                "name": "Sydney-Hobart-Crews",
+                "role": "An der Regatta teilnehmende Segler"
+              },
+              "it": {
+                "name": "Equipaggi della Sydney-Hobart",
+                "role": "Velisti impegnati nella regata"
+              },
+              "ar": {
+                "name": "أطقم سباق سيدني هوبارت",
+                "role": "البحارة المشاركون في السباق"
+              },
+              "zh": {
+                "name": "悉尼霍巴特帆船赛船员",
+                "role": "参赛船员"
+              }
+            },
+            "sourceUrl": "https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188",
+            "image": null
+          }
+        ]
       },
       {
         "id": "s76c29ba344",
@@ -2356,7 +3927,11 @@
               ]
             },
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Indian chess grandmaster",
+              "Norwegian chess grandmaster"
+            ]
           },
           "es": {
             "title": "Un joven indio gana el mundial de ajedrez rápido",
@@ -2377,7 +3952,11 @@
               ]
             },
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Gran maestro indio de ajedrez",
+              "Gran maestro noruego de ajedrez"
+            ]
           },
           "de": {
             "title": "Junger Inder gewinnt Schnellschach-Weltmeisterschaft",
@@ -2398,7 +3977,11 @@
               ]
             },
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Indischer Schachgroßmeister",
+              "Norwegischer Schachgroßmeister"
+            ]
           },
           "it": {
             "title": "Un giovane indiano vince il mondiale di scacchi rapidi",
@@ -2419,7 +4002,11 @@
               ]
             },
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Grande maestro indiano di scacchi",
+              "Grande maestro norvegese di scacchi"
+            ]
           },
           "ar": {
             "title": "شاب هندي يفوز ببطولة العالم للشطرنج السريع",
@@ -2440,7 +4027,11 @@
               ]
             },
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "أستاذ هندي كبير في الشطرنج",
+              "أستاذ نرويجي كبير في الشطرنج"
+            ]
           },
           "zh": {
             "title": "印度年轻棋手赢得国际象棋快棋世界冠军",
@@ -2461,18 +4052,96 @@
               ]
             },
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "印度国际象棋特级大师",
+              "挪威国际象棋特级大师"
+            ]
           }
         },
         "i18nMeta": {
-          "en": "0aebbd35bc1b02ad6cce80494aa996c49975d29a89e8d161c3fde2db33dbb136",
-          "es": "0aebbd35bc1b02ad6cce80494aa996c49975d29a89e8d161c3fde2db33dbb136",
-          "de": "0aebbd35bc1b02ad6cce80494aa996c49975d29a89e8d161c3fde2db33dbb136",
-          "it": "0aebbd35bc1b02ad6cce80494aa996c49975d29a89e8d161c3fde2db33dbb136",
-          "ar": "0aebbd35bc1b02ad6cce80494aa996c49975d29a89e8d161c3fde2db33dbb136",
-          "zh": "0aebbd35bc1b02ad6cce80494aa996c49975d29a89e8d161c3fde2db33dbb136"
+          "en": "df7e7b1b562c1ef5c64664d486a0a1f0f10a375562b9878ec0f550f251b7a3d6",
+          "es": "df7e7b1b562c1ef5c64664d486a0a1f0f10a375562b9878ec0f550f251b7a3d6",
+          "de": "df7e7b1b562c1ef5c64664d486a0a1f0f10a375562b9878ec0f550f251b7a3d6",
+          "it": "df7e7b1b562c1ef5c64664d486a0a1f0f10a375562b9878ec0f550f251b7a3d6",
+          "ar": "df7e7b1b562c1ef5c64664d486a0a1f0f10a375562b9878ec0f550f251b7a3d6",
+          "zh": "df7e7b1b562c1ef5c64664d486a0a1f0f10a375562b9878ec0f550f251b7a3d6"
         },
-        "editorialOrigin": "verified-edition"
+        "editorialOrigin": "verified-edition",
+        "actors": [
+          {
+            "kind": "person",
+            "name": "Pranav Venkatesh",
+            "role": "Grand maître indien d’échecs",
+            "i18n": {
+              "en": {
+                "name": "Pranav Venkatesh",
+                "role": "Indian chess grandmaster"
+              },
+              "es": {
+                "name": "Pranav Venkatesh",
+                "role": "Gran maestro indio de ajedrez"
+              },
+              "de": {
+                "name": "Pranav Venkatesh",
+                "role": "Indischer Schachgroßmeister"
+              },
+              "it": {
+                "name": "Pranav Venkatesh",
+                "role": "Grande maestro indiano di scacchi"
+              },
+              "ar": {
+                "name": "Pranav Venkatesh",
+                "role": "أستاذ هندي كبير في الشطرنج"
+              },
+              "zh": {
+                "name": "Pranav Venkatesh",
+                "role": "印度国际象棋特级大师"
+              }
+            },
+            "sourceUrl": "https://www.ouest-france.fr/sport/echecs/echecs-magnus-carlsen-surpris-par-un-indien-de-20-ans-pranav-venkatesh-sacre-champion-du-monde-de-parties-rapides-cc79e932-0306-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "image": null
+          },
+          {
+            "kind": "person",
+            "name": "Magnus Carlsen",
+            "role": "Grand maître norvégien d’échecs",
+            "i18n": {
+              "en": {
+                "name": "Magnus Carlsen",
+                "role": "Norwegian chess grandmaster"
+              },
+              "es": {
+                "name": "Magnus Carlsen",
+                "role": "Gran maestro noruego de ajedrez"
+              },
+              "de": {
+                "name": "Magnus Carlsen",
+                "role": "Norwegischer Schachgroßmeister"
+              },
+              "it": {
+                "name": "Magnus Carlsen",
+                "role": "Grande maestro norvegese di scacchi"
+              },
+              "ar": {
+                "name": "Magnus Carlsen",
+                "role": "أستاذ نرويجي كبير في الشطرنج"
+              },
+              "zh": {
+                "name": "Magnus Carlsen",
+                "role": "挪威国际象棋特级大师"
+              }
+            },
+            "sourceUrl": "https://www.ouest-france.fr/sport/echecs/echecs-magnus-carlsen-surpris-par-un-indien-de-20-ans-pranav-venkatesh-sacre-champion-du-monde-de-parties-rapides-cc79e932-0306-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+            "image": {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Magnus_Carlsen_Tata_2023_-_71_%28cropped_v4%29.jpg/330px-Magnus_Carlsen_Tata_2023_-_71_%28cropped_v4%29.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg",
+              "credit": "Frans Peeters Photography / Wikimedia Commons",
+              "license": "CC BY-SA 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
+            }
+          }
+        ]
       },
       {
         "id": "s67f5a51162",
@@ -2550,7 +4219,10 @@
               ]
             },
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Authorities involved in the planting programme"
+            ]
           },
           "es": {
             "title": "Estambul planta 253.500 árboles jóvenes en 2026",
@@ -2570,7 +4242,10 @@
               ]
             },
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Autoridades del programa de plantación"
+            ]
           },
           "de": {
             "title": "Istanbul pflanzt 2026 253.500 junge Bäume",
@@ -2590,7 +4265,10 @@
               ]
             },
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Behörden des Aufforstungsprogramms"
+            ]
           },
           "it": {
             "title": "Istanbul pianta 253.500 alberelli nel 2026",
@@ -2610,7 +4288,10 @@
               ]
             },
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Autorità del programma di piantumazione"
+            ]
           },
           "ar": {
             "title": "إسطنبول تزرع 253500 شجرة صغيرة في 2026",
@@ -2630,7 +4311,10 @@
               ]
             },
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "السلطات المعنية ببرنامج التشجير"
+            ]
           },
           "zh": {
             "title": "伊斯坦布尔2026年种植253500棵树苗",
@@ -2650,18 +4334,56 @@
               ]
             },
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "参与植树项目的当局"
+            ]
           }
         },
         "i18nMeta": {
-          "en": "60fe90a19b265230ce10c824ed91d27c920c2fc5dabb9b1fb3fe54dd49911306",
-          "es": "60fe90a19b265230ce10c824ed91d27c920c2fc5dabb9b1fb3fe54dd49911306",
-          "de": "60fe90a19b265230ce10c824ed91d27c920c2fc5dabb9b1fb3fe54dd49911306",
-          "it": "60fe90a19b265230ce10c824ed91d27c920c2fc5dabb9b1fb3fe54dd49911306",
-          "ar": "60fe90a19b265230ce10c824ed91d27c920c2fc5dabb9b1fb3fe54dd49911306",
-          "zh": "60fe90a19b265230ce10c824ed91d27c920c2fc5dabb9b1fb3fe54dd49911306"
+          "en": "2d625181ff43bdb04ee7d126972109753c79653bd4c76df193085fe892102446",
+          "es": "2d625181ff43bdb04ee7d126972109753c79653bd4c76df193085fe892102446",
+          "de": "2d625181ff43bdb04ee7d126972109753c79653bd4c76df193085fe892102446",
+          "it": "2d625181ff43bdb04ee7d126972109753c79653bd4c76df193085fe892102446",
+          "ar": "2d625181ff43bdb04ee7d126972109753c79653bd4c76df193085fe892102446",
+          "zh": "2d625181ff43bdb04ee7d126972109753c79653bd4c76df193085fe892102446"
         },
-        "editorialOrigin": "verified-edition"
+        "editorialOrigin": "verified-edition",
+        "actors": [
+          {
+            "kind": "organization",
+            "name": "Autorités d’Istanbul",
+            "role": "Acteurs du programme de plantations",
+            "i18n": {
+              "en": {
+                "name": "Istanbul authorities",
+                "role": "Authorities involved in the planting programme"
+              },
+              "es": {
+                "name": "Autoridades de Estambul",
+                "role": "Autoridades del programa de plantación"
+              },
+              "de": {
+                "name": "Behörden Istanbuls",
+                "role": "Behörden des Aufforstungsprogramms"
+              },
+              "it": {
+                "name": "Autorità di Istanbul",
+                "role": "Autorità del programma di piantumazione"
+              },
+              "ar": {
+                "name": "سلطات إسطنبول",
+                "role": "السلطات المعنية ببرنامج التشجير"
+              },
+              "zh": {
+                "name": "伊斯坦布尔当局",
+                "role": "参与植树项目的当局"
+              }
+            },
+            "sourceUrl": "https://www.dailysabah.com/turkiye/istanbul/istanbul-plants-253500-saplings-to-expand-forest-cover-in-2026",
+            "image": null
+          }
+        ]
       },
       {
         "id": "s5d2a8d9bc1",
@@ -2719,7 +4441,11 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "President of Türkiye",
+              "Emergency network receiving new vehicles"
+            ]
           },
           "es": {
             "title": "Turquía refuerza sus medios de emergencia",
@@ -2733,7 +4459,11 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Presidente de Turquía",
+              "Red de emergencias que recibe los vehículos"
+            ]
           },
           "de": {
             "title": "Die Türkei stärkt ihre Rettungsdienste",
@@ -2747,7 +4477,11 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Präsident der Türkei",
+              "Notfallnetz mit neuen Fahrzeugen"
+            ]
           },
           "it": {
             "title": "La Turchia rafforza i servizi di soccorso",
@@ -2761,7 +4495,11 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "Presidente della Turchia",
+              "Rete di emergenza destinataria dei veicoli"
+            ]
           },
           "ar": {
             "title": "تركيا تعزز إمكانات خدمات الطوارئ",
@@ -2775,7 +4513,11 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "رئيس تركيا",
+              "شبكة الطوارئ المعنية بالمركبات الجديدة"
+            ]
           },
           "zh": {
             "title": "土耳其加强急救服务能力",
@@ -2789,18 +4531,96 @@
             ],
             "chart": null,
             "detailChart": null,
-            "diagram": null
+            "diagram": null,
+            "actorRoles": [
+              "土耳其总统",
+              "接收新救援车辆的急救网络"
+            ]
           }
         },
         "i18nMeta": {
-          "en": "47cc3b55a2448c542b666069b008cc80b1b5a76b883b2fa4ceefe079d86c2348",
-          "es": "47cc3b55a2448c542b666069b008cc80b1b5a76b883b2fa4ceefe079d86c2348",
-          "de": "47cc3b55a2448c542b666069b008cc80b1b5a76b883b2fa4ceefe079d86c2348",
-          "it": "47cc3b55a2448c542b666069b008cc80b1b5a76b883b2fa4ceefe079d86c2348",
-          "ar": "47cc3b55a2448c542b666069b008cc80b1b5a76b883b2fa4ceefe079d86c2348",
-          "zh": "47cc3b55a2448c542b666069b008cc80b1b5a76b883b2fa4ceefe079d86c2348"
+          "en": "603c8df25910b049d22d4976d9c7e7fda48f6ec038d24134439883a998856c2d",
+          "es": "603c8df25910b049d22d4976d9c7e7fda48f6ec038d24134439883a998856c2d",
+          "de": "603c8df25910b049d22d4976d9c7e7fda48f6ec038d24134439883a998856c2d",
+          "it": "603c8df25910b049d22d4976d9c7e7fda48f6ec038d24134439883a998856c2d",
+          "ar": "603c8df25910b049d22d4976d9c7e7fda48f6ec038d24134439883a998856c2d",
+          "zh": "603c8df25910b049d22d4976d9c7e7fda48f6ec038d24134439883a998856c2d"
         },
-        "editorialOrigin": "verified-edition"
+        "editorialOrigin": "verified-edition",
+        "actors": [
+          {
+            "kind": "person",
+            "name": "Recep Tayyip Erdoğan",
+            "role": "Président de la Turquie",
+            "i18n": {
+              "en": {
+                "name": "Recep Tayyip Erdoğan",
+                "role": "President of Türkiye"
+              },
+              "es": {
+                "name": "Recep Tayyip Erdoğan",
+                "role": "Presidente de Turquía"
+              },
+              "de": {
+                "name": "Recep Tayyip Erdoğan",
+                "role": "Präsident der Türkei"
+              },
+              "it": {
+                "name": "Recep Tayyip Erdoğan",
+                "role": "Presidente della Turchia"
+              },
+              "ar": {
+                "name": "Recep Tayyip Erdoğan",
+                "role": "رئيس تركيا"
+              },
+              "zh": {
+                "name": "Recep Tayyip Erdoğan",
+                "role": "土耳其总统"
+              }
+            },
+            "sourceUrl": "https://www.dailysabah.com/turkiye/erdogan-hails-24-year-revolution-in-turkiyes-health-services/news",
+            "image": {
+              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_%28cropped%29.jpg/330px-Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_%28cropped%29.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_(cropped).jpg",
+              "credit": "Rory Arnold / Wikimedia Commons",
+              "license": "CC BY 2.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+            }
+          },
+          {
+            "kind": "organization",
+            "name": "Services d’urgence turcs",
+            "role": "Réseau concerné par les nouveaux véhicules",
+            "i18n": {
+              "en": {
+                "name": "Turkish emergency services",
+                "role": "Emergency network receiving new vehicles"
+              },
+              "es": {
+                "name": "Servicios de emergencia turcos",
+                "role": "Red de emergencias que recibe los vehículos"
+              },
+              "de": {
+                "name": "Türkische Rettungsdienste",
+                "role": "Notfallnetz mit neuen Fahrzeugen"
+              },
+              "it": {
+                "name": "Servizi di emergenza turchi",
+                "role": "Rete di emergenza destinataria dei veicoli"
+              },
+              "ar": {
+                "name": "خدمات الطوارئ التركية",
+                "role": "شبكة الطوارئ المعنية بالمركبات الجديدة"
+              },
+              "zh": {
+                "name": "土耳其紧急救援部门",
+                "role": "接收新救援车辆的急救网络"
+              }
+            },
+            "sourceUrl": "https://www.dailysabah.com/turkiye/erdogan-hails-24-year-revolution-in-turkiyes-health-services/news",
+            "image": null
+          }
+        ]
       }
     ]
   },
@@ -2880,7 +4700,11 @@
                   "New offer"
                 ]
               },
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Regional authority responsible for the network",
+                "Regional transport network"
+              ]
             },
             "es": {
               "title": "Un billete Aléop para continuar el viaje en la ciudad",
@@ -2907,7 +4731,11 @@
                   "Nueva oferta"
                 ]
               },
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Autoridad regional responsable de la red",
+                "Red regional de transporte"
+              ]
             },
             "de": {
               "title": "Ein Aléop-Ticket für die Weiterfahrt in der Stadt",
@@ -2934,7 +4762,11 @@
                   "Neues Angebot"
                 ]
               },
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Für das Verkehrsnetz zuständige Regionalbehörde",
+                "Regionales Verkehrsnetz"
+              ]
             },
             "it": {
               "title": "Un biglietto Aléop per proseguire il viaggio in città",
@@ -2961,7 +4793,11 @@
                   "Nuova offerta"
                 ]
               },
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Autorità regionale responsabile della rete",
+                "Rete di trasporto regionale"
+              ]
             },
             "ar": {
               "title": "تذكرة Aléop واحدة لمواصلة الرحلة داخل المدينة",
@@ -2988,7 +4824,11 @@
                   "العرض الجديد"
                 ]
               },
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "السلطة الإقليمية المسؤولة عن الشبكة",
+                "شبكة النقل الإقليمية"
+              ]
             },
             "zh": {
               "title": "一张Aléop车票即可衔接城市交通",
@@ -3015,16 +4855,20 @@
                   "新方案"
                 ]
               },
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "负责区域交通网络的大区政府",
+                "区域交通网络"
+              ]
             }
           },
           "i18nMeta": {
-            "en": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
-            "es": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
-            "de": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
-            "it": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
-            "ar": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
-            "zh": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253"
+            "en": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+            "es": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+            "de": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+            "it": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+            "ar": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+            "zh": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c"
           },
           "detailChart": {
             "type": "bar",
@@ -3050,7 +4894,75 @@
             "credit": "Région Pays de la Loire / J. Sarago",
             "link": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples",
             "kind": "source"
-          }
+          },
+          "actors": [
+            {
+              "kind": "organization",
+              "name": "Région Pays de la Loire",
+              "role": "Collectivité responsable du réseau régional",
+              "i18n": {
+                "en": {
+                  "name": "Pays de la Loire Region",
+                  "role": "Regional authority responsible for the network"
+                },
+                "es": {
+                  "name": "Región del País del Loira",
+                  "role": "Autoridad regional responsable de la red"
+                },
+                "de": {
+                  "name": "Region Pays de la Loire",
+                  "role": "Für das Verkehrsnetz zuständige Regionalbehörde"
+                },
+                "it": {
+                  "name": "Regione Paesi della Loira",
+                  "role": "Autorità regionale responsabile della rete"
+                },
+                "ar": {
+                  "name": "منطقة بايي دو لا لوار",
+                  "role": "السلطة الإقليمية المسؤولة عن الشبكة"
+                },
+                "zh": {
+                  "name": "卢瓦尔河地区大区",
+                  "role": "负责区域交通网络的大区政府"
+                }
+              },
+              "sourceUrl": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples",
+              "image": null
+            },
+            {
+              "kind": "organization",
+              "name": "Aléop",
+              "role": "Réseau régional de transport",
+              "i18n": {
+                "en": {
+                  "name": "Aléop",
+                  "role": "Regional transport network"
+                },
+                "es": {
+                  "name": "Aléop",
+                  "role": "Red regional de transporte"
+                },
+                "de": {
+                  "name": "Aléop",
+                  "role": "Regionales Verkehrsnetz"
+                },
+                "it": {
+                  "name": "Aléop",
+                  "role": "Rete di trasporto regionale"
+                },
+                "ar": {
+                  "name": "Aléop",
+                  "role": "شبكة النقل الإقليمية"
+                },
+                "zh": {
+                  "name": "Aléop",
+                  "role": "区域交通网络"
+                }
+              },
+              "sourceUrl": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples",
+              "image": null
+            }
+          ]
         },
         {
           "id": "local-85-peche-202612",
@@ -3144,7 +5056,11 @@
                 ]
               },
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Departmental authority informing the sector",
+                "Professionals affected by the quotas"
+              ]
             },
             "es": {
               "title": "Pesca en Vendée: cambian las cuotas de 2027",
@@ -3168,7 +5084,11 @@
                 ]
               },
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Autoridad departamental que informa al sector",
+                "Profesionales afectados por las cuotas"
+              ]
             },
             "de": {
               "title": "Fischerei in der Vendée: neue Quoten für 2027",
@@ -3192,7 +5112,11 @@
                 ]
               },
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Departement, das die Branche informiert",
+                "Von den Quoten betroffene Fachkräfte"
+              ]
             },
             "it": {
               "title": "Pesca in Vandea: cambiano le quote del 2027",
@@ -3216,7 +5140,11 @@
                 ]
               },
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Ente dipartimentale che informa il settore",
+                "Professionisti interessati dalle quote"
+              ]
             },
             "ar": {
               "title": "صيد الأسماك في Vendée: تغيّر حصص عام 2027",
@@ -3240,7 +5168,11 @@
                 ]
               },
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "السلطة المحلية التي تُطلع القطاع",
+                "المهنيون المتأثرون بحصص الصيد"
+              ]
             },
             "zh": {
               "title": "旺代省渔业：2027年捕捞配额变化",
@@ -3264,17 +5196,89 @@
                 ]
               },
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "向行业通报信息的省政府",
+                "受捕捞配额影响的从业者"
+              ]
             }
           },
           "i18nMeta": {
-            "en": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
-            "es": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
-            "de": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
-            "it": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
-            "ar": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
-            "zh": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2"
-          }
+            "en": "610af98052520b424b994babb1ae063fcf8fc0d1b972cd0c174c88eecfc69692",
+            "es": "610af98052520b424b994babb1ae063fcf8fc0d1b972cd0c174c88eecfc69692",
+            "de": "610af98052520b424b994babb1ae063fcf8fc0d1b972cd0c174c88eecfc69692",
+            "it": "610af98052520b424b994babb1ae063fcf8fc0d1b972cd0c174c88eecfc69692",
+            "ar": "610af98052520b424b994babb1ae063fcf8fc0d1b972cd0c174c88eecfc69692",
+            "zh": "610af98052520b424b994babb1ae063fcf8fc0d1b972cd0c174c88eecfc69692"
+          },
+          "actors": [
+            {
+              "kind": "organization",
+              "name": "Département de la Vendée",
+              "role": "Collectivité qui informe la filière",
+              "i18n": {
+                "en": {
+                  "name": "Vendée Department",
+                  "role": "Departmental authority informing the sector"
+                },
+                "es": {
+                  "name": "Departamento de Vendée",
+                  "role": "Autoridad departamental que informa al sector"
+                },
+                "de": {
+                  "name": "Departement Vendée",
+                  "role": "Departement, das die Branche informiert"
+                },
+                "it": {
+                  "name": "Dipartimento della Vandea",
+                  "role": "Ente dipartimentale che informa il settore"
+                },
+                "ar": {
+                  "name": "إقليم فونديه",
+                  "role": "السلطة المحلية التي تُطلع القطاع"
+                },
+                "zh": {
+                  "name": "旺代省",
+                  "role": "向行业通报信息的省政府"
+                }
+              },
+              "sourceUrl": "https://www.vendee.fr/actualite/quotas-de-peche-2027-ce-qui-change-pour-les-pecheurs-vendeens",
+              "image": null
+            },
+            {
+              "kind": "role",
+              "name": "Pêcheurs de Vendée",
+              "role": "Professionnels concernés par les quotas",
+              "i18n": {
+                "en": {
+                  "name": "Vendée fishers",
+                  "role": "Professionals affected by the quotas"
+                },
+                "es": {
+                  "name": "Pescadores de Vendée",
+                  "role": "Profesionales afectados por las cuotas"
+                },
+                "de": {
+                  "name": "Fischer der Vendée",
+                  "role": "Von den Quoten betroffene Fachkräfte"
+                },
+                "it": {
+                  "name": "Pescatori della Vandea",
+                  "role": "Professionisti interessati dalle quote"
+                },
+                "ar": {
+                  "name": "صيادو فونديه",
+                  "role": "المهنيون المتأثرون بحصص الصيد"
+                },
+                "zh": {
+                  "name": "旺代渔民",
+                  "role": "受捕捞配额影响的从业者"
+                }
+              },
+              "sourceUrl": "https://www.vendee.fr/actualite/quotas-de-peche-2027-ce-qui-change-pour-les-pecheurs-vendeens",
+              "image": null
+            }
+          ]
         },
         {
           "id": "local-85146-navettes",
@@ -3368,7 +5372,10 @@
                   "Return from 18:00"
                 ]
               },
-              "detailChart": null
+              "detailChart": null,
+              "actorRoles": [
+                "Intermunicipal authority organising shuttles"
+              ]
             },
             "es": {
               "title": "Cinco autobuses gratuitos conectan los municipios con Montaigu",
@@ -3395,7 +5402,10 @@
                   "Regreso a partir de las 18 h"
                 ]
               },
-              "detailChart": null
+              "detailChart": null,
+              "actorRoles": [
+                "Entidad intermunicipal que organiza los autobuses"
+              ]
             },
             "de": {
               "title": "Fünf kostenlose Shuttlebusse verbinden Gemeinden mit Montaigu",
@@ -3422,7 +5432,10 @@
                   "Rückfahrt ab 18 Uhr"
                 ]
               },
-              "detailChart": null
+              "detailChart": null,
+              "actorRoles": [
+                "Gemeindeverband, der die Shuttlebusse organisiert"
+              ]
             },
             "it": {
               "title": "Cinque navette gratuite collegano i comuni a Montaigu",
@@ -3449,7 +5462,10 @@
                   "Ritorno dalle 18"
                 ]
               },
-              "detailChart": null
+              "detailChart": null,
+              "actorRoles": [
+                "Ente intercomunale che organizza le navette"
+              ]
             },
             "ar": {
               "title": "خمس حافلات مجانية تربط البلديات بمونتيغو",
@@ -3476,7 +5492,10 @@
                   "العودة ابتداءً من الساعة 18"
                 ]
               },
-              "detailChart": null
+              "detailChart": null,
+              "actorRoles": [
+                "الهيئة المشتركة بين البلديات التي تنظم الحافلات"
+              ]
             },
             "zh": {
               "title": "五条免费接驳线路连接各市镇与蒙泰居",
@@ -3503,17 +5522,55 @@
                   "18时起返回"
                 ]
               },
-              "detailChart": null
+              "detailChart": null,
+              "actorRoles": [
+                "组织接驳车的市镇联合体"
+              ]
             }
           },
           "i18nMeta": {
-            "en": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
-            "es": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
-            "de": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
-            "it": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
-            "ar": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
-            "zh": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb"
-          }
+            "en": "54d9fa84e8bb64be5b9fb2e94f7c1cf05ab99059fe5f74ed24a3e505913697b7",
+            "es": "54d9fa84e8bb64be5b9fb2e94f7c1cf05ab99059fe5f74ed24a3e505913697b7",
+            "de": "54d9fa84e8bb64be5b9fb2e94f7c1cf05ab99059fe5f74ed24a3e505913697b7",
+            "it": "54d9fa84e8bb64be5b9fb2e94f7c1cf05ab99059fe5f74ed24a3e505913697b7",
+            "ar": "54d9fa84e8bb64be5b9fb2e94f7c1cf05ab99059fe5f74ed24a3e505913697b7",
+            "zh": "54d9fa84e8bb64be5b9fb2e94f7c1cf05ab99059fe5f74ed24a3e505913697b7"
+          },
+          "actors": [
+            {
+              "kind": "organization",
+              "name": "Terres de Montaigu",
+              "role": "Intercommunalité organisatrice des navettes",
+              "i18n": {
+                "en": {
+                  "name": "Terres de Montaigu",
+                  "role": "Intermunicipal authority organising shuttles"
+                },
+                "es": {
+                  "name": "Terres de Montaigu",
+                  "role": "Entidad intermunicipal que organiza los autobuses"
+                },
+                "de": {
+                  "name": "Terres de Montaigu",
+                  "role": "Gemeindeverband, der die Shuttlebusse organisiert"
+                },
+                "it": {
+                  "name": "Terres de Montaigu",
+                  "role": "Ente intercomunale che organizza le navette"
+                },
+                "ar": {
+                  "name": "Terres de Montaigu",
+                  "role": "الهيئة المشتركة بين البلديات التي تنظم الحافلات"
+                },
+                "zh": {
+                  "name": "Terres de Montaigu",
+                  "role": "组织接驳车的市镇联合体"
+                }
+              },
+              "sourceUrl": "https://www.terresdemontaigu.fr/actualite/cinq-lignes-de-navettes-gratuites-a-lessai-des-le-19-decembre/",
+              "image": null
+            }
+          ]
         },
         {
           "id": "local-85146-livre-202612",
@@ -3561,7 +5618,10 @@
               ],
               "chart": null,
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Intermunicipal authority involved in organising the fair"
+              ]
             },
             "es": {
               "title": "Printemps du livre: hay que replantear la edición de 2027",
@@ -3575,7 +5635,10 @@
               ],
               "chart": null,
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Entidad intermunicipal implicada en la organización de la feria"
+              ]
             },
             "de": {
               "title": "Printemps du livre: Die Ausgabe 2027 muss neu geplant werden",
@@ -3589,7 +5652,10 @@
               ],
               "chart": null,
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "An der Organisation der Messe beteiligter Gemeindeverband"
+              ]
             },
             "it": {
               "title": "Printemps du livre: da ripensare l’edizione 2027",
@@ -3603,7 +5669,10 @@
               ],
               "chart": null,
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Ente intercomunale coinvolto nell’organizzazione della fiera"
+              ]
             },
             "ar": {
               "title": "معرض Printemps du livre: إعادة النظر في نسخة 2027",
@@ -3617,7 +5686,10 @@
               ],
               "chart": null,
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "الهيئة المشتركة بين البلديات المعنية بتنظيم المعرض"
+              ]
             },
             "zh": {
               "title": "春季书展Printemps du livre：2027年活动需要重新规划",
@@ -3631,23 +5703,61 @@
               ],
               "chart": null,
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "参与书展组织的市镇联合体"
+              ]
             }
           },
           "i18nMeta": {
-            "en": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
-            "es": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
-            "de": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
-            "it": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
-            "ar": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
-            "zh": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806"
+            "en": "4b7ca8799702dd3f7ca79742833d020212f768210b70a561b317096c2c8c9595",
+            "es": "4b7ca8799702dd3f7ca79742833d020212f768210b70a561b317096c2c8c9595",
+            "de": "4b7ca8799702dd3f7ca79742833d020212f768210b70a561b317096c2c8c9595",
+            "it": "4b7ca8799702dd3f7ca79742833d020212f768210b70a561b317096c2c8c9595",
+            "ar": "4b7ca8799702dd3f7ca79742833d020212f768210b70a561b317096c2c8c9595",
+            "zh": "4b7ca8799702dd3f7ca79742833d020212f768210b70a561b317096c2c8c9595"
           },
           "image": {
             "url": "https://printempsdulivre.terresdemontaigu.fr/wp-content/uploads/sites/13/2026/05/2026-terres-de-montaigu-printemps-du-livre-bilan.png",
             "credit": "Terres de Montaigu — bilan de l’édition 2026 (archive)",
             "link": "https://printempsdulivre.terresdemontaigu.fr/actualite/une-edition-2026-reussie-pour-le-printemps-du-livre-de-montaigu/",
             "kind": "source"
-          }
+          },
+          "actors": [
+            {
+              "kind": "organization",
+              "name": "Terres de Montaigu",
+              "role": "Intercommunalité concernée par l’organisation du salon",
+              "i18n": {
+                "en": {
+                  "name": "Terres de Montaigu",
+                  "role": "Intermunicipal authority involved in organising the fair"
+                },
+                "es": {
+                  "name": "Terres de Montaigu",
+                  "role": "Entidad intermunicipal implicada en la organización de la feria"
+                },
+                "de": {
+                  "name": "Terres de Montaigu",
+                  "role": "An der Organisation der Messe beteiligter Gemeindeverband"
+                },
+                "it": {
+                  "name": "Terres de Montaigu",
+                  "role": "Ente intercomunale coinvolto nell’organizzazione della fiera"
+                },
+                "ar": {
+                  "name": "Terres de Montaigu",
+                  "role": "الهيئة المشتركة بين البلديات المعنية بتنظيم المعرض"
+                },
+                "zh": {
+                  "name": "Terres de Montaigu",
+                  "role": "参与书展组织的市镇联合体"
+                }
+              },
+              "sourceUrl": "https://saint-nazaire.maville.com/sortir/infos_-c-est-vraiment-le-casse-tete-la-presidentielle-de-2027-menace-la-tenue-du-printemps-du-livre-de-montaigu_fil-7625869_actu.Htm",
+              "image": null
+            }
+          ]
         },
         {
           "id": "local-85146-horaires-202612",
@@ -3701,7 +5811,10 @@
               ],
               "chart": null,
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Municipality announcing adjusted opening hours"
+              ]
             },
             "es": {
               "title": "Montaigu-Vendée adapta los servicios durante las fiestas",
@@ -3715,7 +5828,10 @@
               ],
               "chart": null,
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Municipio que anuncia los horarios adaptados"
+              ]
             },
             "de": {
               "title": "Montaigu-Vendée passt die Öffnungszeiten zu den Feiertagen an",
@@ -3729,7 +5845,10 @@
               ],
               "chart": null,
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Gemeinde, die geänderte Öffnungszeiten bekannt gibt"
+              ]
             },
             "it": {
               "title": "Montaigu-Vendée modifica gli orari dei servizi per le feste",
@@ -3743,7 +5862,10 @@
               ],
               "chart": null,
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "Comune che annuncia gli orari modificati"
+              ]
             },
             "ar": {
               "title": "تعديل مواعيد الخدمات في Montaigu-Vendée خلال الأعياد",
@@ -3757,7 +5879,10 @@
               ],
               "chart": null,
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "البلدية التي تعلن المواعيد المعدلة"
+              ]
             },
             "zh": {
               "title": "Montaigu-Vendée调整节日期间公共服务时间",
@@ -3771,17 +5896,55 @@
               ],
               "chart": null,
               "detailChart": null,
-              "diagram": null
+              "diagram": null,
+              "actorRoles": [
+                "公布调整后开放时间的市镇"
+              ]
             }
           },
           "i18nMeta": {
-            "en": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
-            "es": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
-            "de": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
-            "it": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
-            "ar": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
-            "zh": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1"
-          }
+            "en": "fdbe44a1bb3604647718ba9acacc02b7d06789f6cbdcf72267cb76f1f81bbdf1",
+            "es": "fdbe44a1bb3604647718ba9acacc02b7d06789f6cbdcf72267cb76f1f81bbdf1",
+            "de": "fdbe44a1bb3604647718ba9acacc02b7d06789f6cbdcf72267cb76f1f81bbdf1",
+            "it": "fdbe44a1bb3604647718ba9acacc02b7d06789f6cbdcf72267cb76f1f81bbdf1",
+            "ar": "fdbe44a1bb3604647718ba9acacc02b7d06789f6cbdcf72267cb76f1f81bbdf1",
+            "zh": "fdbe44a1bb3604647718ba9acacc02b7d06789f6cbdcf72267cb76f1f81bbdf1"
+          },
+          "actors": [
+            {
+              "kind": "organization",
+              "name": "Montaigu-Vendée",
+              "role": "Commune qui annonce les horaires adaptés",
+              "i18n": {
+                "en": {
+                  "name": "Montaigu-Vendée",
+                  "role": "Municipality announcing adjusted opening hours"
+                },
+                "es": {
+                  "name": "Montaigu-Vendée",
+                  "role": "Municipio que anuncia los horarios adaptados"
+                },
+                "de": {
+                  "name": "Montaigu-Vendée",
+                  "role": "Gemeinde, die geänderte Öffnungszeiten bekannt gibt"
+                },
+                "it": {
+                  "name": "Montaigu-Vendée",
+                  "role": "Comune che annuncia gli orari modificati"
+                },
+                "ar": {
+                  "name": "Montaigu-Vendée",
+                  "role": "البلدية التي تعلن المواعيد المعدلة"
+                },
+                "zh": {
+                  "name": "Montaigu-Vendée",
+                  "role": "公布调整后开放时间的市镇"
+                }
+              },
+              "sourceUrl": "https://www.montaigu-vendee.com/actualite/fermetures-exceptionnelles-de-fin-dannee/",
+              "image": null
+            }
+          ]
         }
       ]
     }
@@ -5066,33 +7229,33 @@
   },
   "translationStatus": {
     "en": {
-      "ready": 30,
-      "total": 30,
+      "ready": 31,
+      "total": 31,
       "status": "complete"
     },
     "es": {
-      "ready": 30,
-      "total": 30,
+      "ready": 31,
+      "total": 31,
       "status": "complete"
     },
     "de": {
-      "ready": 30,
-      "total": 30,
+      "ready": 31,
+      "total": 31,
       "status": "complete"
     },
     "it": {
-      "ready": 30,
-      "total": 30,
+      "ready": 31,
+      "total": 31,
       "status": "complete"
     },
     "ar": {
-      "ready": 30,
-      "total": 30,
+      "ready": 31,
+      "total": 31,
       "status": "complete"
     },
     "zh": {
-      "ready": 30,
-      "total": 30,
+      "ready": 31,
+      "total": 31,
       "status": "complete"
     }
   },
@@ -5112,5 +7275,279 @@
     "checkedAt": "2026-12-29T07:04:06.262Z",
     "expiresAt": "2026-12-29T20:28:17.000Z",
     "sourceCount": 6
+  },
+  "portraitDay": {
+    "kind": "person",
+    "name": "Emmanuel Macron",
+    "role": "Président de la République française",
+    "i18n": {
+      "en": {
+        "name": "Emmanuel Macron",
+        "role": "President of France",
+        "title": "Emmanuel Macron: his career and policy positions",
+        "timeline": [
+          "2012–2014: deputy secretary-general of the Élysée under François Hollande.",
+          "2014–2016: Minister for Economy, Industry and Digital Affairs.",
+          "2016: founded En Marche!",
+          "2017: elected president of France; reelected in 2022."
+        ],
+        "party": "Founder of En Marche!, the movement that became Renaissance in 2022. His movement brings together different political backgrounds and supports European integration.",
+        "positions": [
+          "Economy: his 2017 labour ordinances expanded the scope of company-level bargaining.",
+          "Pensions: he supported the 2023 reform aiming to gradually raise the legal retirement age from 62 to 64. It drew major protests. The 2026 social security financing law suspended its timetable until January 2028.",
+          "Europe: in his 2024 Sorbonne speech, he advocated greater EU autonomy, including in defence and industry."
+        ],
+        "context": "On 28 December 2026 he said the US strikes on Cuba breached international law and urged Washington to exercise restraint. Donald Trump publicly disputed his position.",
+        "summary": "President of France since 2017, Emmanuel Macron has responded to the US strikes on Cuba. His political career has featured economic reforms and a push for greater European autonomy.",
+        "lines": [
+          "On 28 December 2026 he said the US strikes on Cuba breached international law and urged Washington to exercise restraint. Donald Trump publicly disputed his position.",
+          "2012–2014: deputy secretary-general of the Élysée under François Hollande.",
+          "2014–2016: Minister for Economy, Industry and Digital Affairs.",
+          "2016: founded En Marche!",
+          "2017: elected president of France; reelected in 2022.",
+          "Founder of En Marche!, the movement that became Renaissance in 2022. His movement brings together different political backgrounds and supports European integration.",
+          "Economy: his 2017 labour ordinances expanded the scope of company-level bargaining.",
+          "Pensions: he supported the 2023 reform aiming to gradually raise the legal retirement age from 62 to 64. It drew major protests. The 2026 social security financing law suspended its timetable until January 2028.",
+          "Europe: in his 2024 Sorbonne speech, he advocated greater EU autonomy, including in defence and industry."
+        ]
+      },
+      "es": {
+        "name": "Emmanuel Macron",
+        "role": "Presidente de Francia",
+        "title": "Emmanuel Macron: trayectoria y posiciones políticas",
+        "timeline": [
+          "2012–2014: secretario general adjunto del Elíseo con François Hollande.",
+          "2014–2016: ministro de Economía, Industria y Asuntos Digitales.",
+          "2016: fundó En Marche!",
+          "2017: elegido presidente de Francia y reelegido en 2022."
+        ],
+        "party": "Fundador de En Marche!, movimiento convertido en Renaissance en 2022. Reúne distintas sensibilidades políticas y defiende la integración europea.",
+        "positions": [
+          "Economía: sus decretos laborales de 2017 ampliaron la negociación a escala empresarial.",
+          "Pensiones: apoyó la reforma de 2023 que buscaba elevar progresivamente la edad legal de jubilación de 62 a 64 años. Provocó grandes movilizaciones. La ley de financiación de la Seguridad Social de 2026 suspendió su calendario hasta enero de 2028.",
+          "Europa: en su discurso de la Sorbona de 2024 defendió una Unión Europea más autónoma, también en defensa e industria."
+        ],
+        "context": "El 28 de diciembre de 2026 consideró que los ataques estadounidenses contra Cuba vulneraban el derecho internacional y pidió moderación a Washington. Donald Trump cuestionó públicamente su postura.",
+        "summary": "Presidente de Francia desde 2017, Emmanuel Macron reaccionó a los ataques estadounidenses contra Cuba. Su trayectoria se ha caracterizado por reformas económicas y la búsqueda de autonomía europea.",
+        "lines": [
+          "El 28 de diciembre de 2026 consideró que los ataques estadounidenses contra Cuba vulneraban el derecho internacional y pidió moderación a Washington. Donald Trump cuestionó públicamente su postura.",
+          "2012–2014: secretario general adjunto del Elíseo con François Hollande.",
+          "2014–2016: ministro de Economía, Industria y Asuntos Digitales.",
+          "2016: fundó En Marche!",
+          "2017: elegido presidente de Francia y reelegido en 2022.",
+          "Fundador de En Marche!, movimiento convertido en Renaissance en 2022. Reúne distintas sensibilidades políticas y defiende la integración europea.",
+          "Economía: sus decretos laborales de 2017 ampliaron la negociación a escala empresarial.",
+          "Pensiones: apoyó la reforma de 2023 que buscaba elevar progresivamente la edad legal de jubilación de 62 a 64 años. Provocó grandes movilizaciones. La ley de financiación de la Seguridad Social de 2026 suspendió su calendario hasta enero de 2028.",
+          "Europa: en su discurso de la Sorbona de 2024 defendió una Unión Europea más autónoma, también en defensa e industria."
+        ]
+      },
+      "de": {
+        "name": "Emmanuel Macron",
+        "role": "Präsident Frankreichs",
+        "title": "Emmanuel Macron: Werdegang und politische Positionen",
+        "timeline": [
+          "2012–2014: stellvertretender Generalsekretär des Élysée-Palastes unter François Hollande.",
+          "2014–2016: Minister für Wirtschaft, Industrie und Digitales.",
+          "2016: Gründer von En Marche!",
+          "2017: zum französischen Präsidenten gewählt; 2022 wiedergewählt."
+        ],
+        "party": "Gründer von En Marche!, der Bewegung, aus der 2022 Renaissance wurde. Sie vereint unterschiedliche politische Strömungen und unterstützt die europäische Integration.",
+        "positions": [
+          "Wirtschaft: Seine Arbeitsrechtsverordnungen von 2017 stärkten Verhandlungen auf Unternehmensebene.",
+          "Rente: Er unterstützte 2023 die schrittweise Anhebung des gesetzlichen Rentenalters von 62 auf 64 Jahre. Die Reform löste große Proteste aus. Das Sozialversicherungsgesetz 2026 setzte ihren Zeitplan bis Januar 2028 aus.",
+          "Europa: In seiner Sorbonne-Rede 2024 sprach er sich für mehr Eigenständigkeit der EU aus, auch in Verteidigung und Industrie."
+        ],
+        "context": "Am 28. Dezember 2026 erklärte er, die US-Angriffe auf Kuba verstießen gegen das Völkerrecht, und forderte Washington zur Zurückhaltung auf. Donald Trump widersprach ihm öffentlich.",
+        "summary": "Emmanuel Macron, seit 2017 französischer Präsident, reagierte auf die US-Angriffe auf Kuba. Seine politische Laufbahn ist unter anderem durch Wirtschaftsreformen und das Streben nach europäischer Eigenständigkeit geprägt.",
+        "lines": [
+          "Am 28. Dezember 2026 erklärte er, die US-Angriffe auf Kuba verstießen gegen das Völkerrecht, und forderte Washington zur Zurückhaltung auf. Donald Trump widersprach ihm öffentlich.",
+          "2012–2014: stellvertretender Generalsekretär des Élysée-Palastes unter François Hollande.",
+          "2014–2016: Minister für Wirtschaft, Industrie und Digitales.",
+          "2016: Gründer von En Marche!",
+          "2017: zum französischen Präsidenten gewählt; 2022 wiedergewählt.",
+          "Gründer von En Marche!, der Bewegung, aus der 2022 Renaissance wurde. Sie vereint unterschiedliche politische Strömungen und unterstützt die europäische Integration.",
+          "Wirtschaft: Seine Arbeitsrechtsverordnungen von 2017 stärkten Verhandlungen auf Unternehmensebene.",
+          "Rente: Er unterstützte 2023 die schrittweise Anhebung des gesetzlichen Rentenalters von 62 auf 64 Jahre. Die Reform löste große Proteste aus. Das Sozialversicherungsgesetz 2026 setzte ihren Zeitplan bis Januar 2028 aus.",
+          "Europa: In seiner Sorbonne-Rede 2024 sprach er sich für mehr Eigenständigkeit der EU aus, auch in Verteidigung und Industrie."
+        ]
+      },
+      "it": {
+        "name": "Emmanuel Macron",
+        "role": "Presidente della Repubblica francese",
+        "title": "Emmanuel Macron: percorso e posizioni politiche",
+        "timeline": [
+          "2012–2014: segretario generale aggiunto dell’Eliseo sotto François Hollande.",
+          "2014–2016: ministro dell’Economia, dell’Industria e del Digitale.",
+          "2016: fonda En Marche!",
+          "2017: eletto presidente della Francia; rieletto nel 2022."
+        ],
+        "party": "Fondatore di En Marche!, movimento divenuto Renaissance nel 2022. Riunisce diverse sensibilità politiche e sostiene l’integrazione europea.",
+        "positions": [
+          "Economia: le ordinanze sul lavoro del 2017 ampliarono la contrattazione a livello aziendale.",
+          "Pensioni: sostenne la riforma del 2023 per portare gradualmente l’età pensionabile legale da 62 a 64 anni. La riforma suscitò ampie proteste. La legge di finanziamento della previdenza sociale 2026 ne sospese il calendario fino a gennaio 2028.",
+          "Europa: nel discorso alla Sorbona del 2024 sostenne una maggiore autonomia dell’UE, anche nella difesa e nell’industria."
+        ],
+        "context": "Il 28 dicembre 2026 dichiarò che gli attacchi statunitensi contro Cuba violavano il diritto internazionale e invitò Washington alla moderazione. Donald Trump contestò pubblicamente la sua posizione.",
+        "summary": "Presidente della Francia dal 2017, Emmanuel Macron ha reagito agli attacchi statunitensi contro Cuba. Il suo percorso politico è caratterizzato da riforme economiche e dalla ricerca di autonomia europea.",
+        "lines": [
+          "Il 28 dicembre 2026 dichiarò che gli attacchi statunitensi contro Cuba violavano il diritto internazionale e invitò Washington alla moderazione. Donald Trump contestò pubblicamente la sua posizione.",
+          "2012–2014: segretario generale aggiunto dell’Eliseo sotto François Hollande.",
+          "2014–2016: ministro dell’Economia, dell’Industria e del Digitale.",
+          "2016: fonda En Marche!",
+          "2017: eletto presidente della Francia; rieletto nel 2022.",
+          "Fondatore di En Marche!, movimento divenuto Renaissance nel 2022. Riunisce diverse sensibilità politiche e sostiene l’integrazione europea.",
+          "Economia: le ordinanze sul lavoro del 2017 ampliarono la contrattazione a livello aziendale.",
+          "Pensioni: sostenne la riforma del 2023 per portare gradualmente l’età pensionabile legale da 62 a 64 anni. La riforma suscitò ampie proteste. La legge di finanziamento della previdenza sociale 2026 ne sospese il calendario fino a gennaio 2028.",
+          "Europa: nel discorso alla Sorbona del 2024 sostenne una maggiore autonomia dell’UE, anche nella difesa e nell’industria."
+        ]
+      },
+      "ar": {
+        "name": "Emmanuel Macron",
+        "role": "رئيس الجمهورية الفرنسية",
+        "title": "إيمانويل ماكرون: مسيرته ومواقفه السياسية",
+        "timeline": [
+          "2012–2014: نائب الأمين العام لقصر الإليزيه في عهد فرانسوا هولاند.",
+          "2014–2016: وزير الاقتصاد والصناعة والشؤون الرقمية.",
+          "2016: أسس حركة «إلى الأمام!».",
+          "2017: انتخب رئيساً لفرنسا وأعيد انتخابه عام 2022."
+        ],
+        "party": "مؤسس حركة «إلى الأمام!» التي أصبحت حزب النهضة (Renaissance) عام 2022. تجمع الحركة توجهات سياسية متنوعة وتدعم التكامل الأوروبي.",
+        "positions": [
+          "الاقتصاد: وسّعت مراسيم العمل التي صدرت في عهده عام 2017 نطاق التفاوض على مستوى الشركات.",
+          "التقاعد: دعم إصلاح عام 2023 الرامي إلى رفع سن التقاعد القانوني تدريجياً من 62 إلى 64 عاماً، مما أثار احتجاجات واسعة. وجمّد قانون تمويل الضمان الاجتماعي لعام 2026 جدول تطبيقه حتى يناير 2028.",
+          "أوروبا: دعا في خطابه بجامعة السوربون عام 2024 إلى تعزيز استقلالية الاتحاد الأوروبي، بما يشمل الدفاع والصناعة."
+        ],
+        "context": "في 28 ديسمبر 2026 اعتبر أن الضربات الأمريكية ضد كوبا تخالف القانون الدولي، ودعا واشنطن إلى ضبط النفس. واعترض دونالد ترامب علناً على موقفه.",
+        "summary": "رئيس فرنسا منذ 2017، علّق إيمانويل ماكرون على الضربات الأمريكية ضد كوبا. ومن أبرز ملامح مسيرته الإصلاحات الاقتصادية والسعي إلى تعزيز استقلالية أوروبا.",
+        "lines": [
+          "في 28 ديسمبر 2026 اعتبر أن الضربات الأمريكية ضد كوبا تخالف القانون الدولي، ودعا واشنطن إلى ضبط النفس. واعترض دونالد ترامب علناً على موقفه.",
+          "2012–2014: نائب الأمين العام لقصر الإليزيه في عهد فرانسوا هولاند.",
+          "2014–2016: وزير الاقتصاد والصناعة والشؤون الرقمية.",
+          "2016: أسس حركة «إلى الأمام!».",
+          "2017: انتخب رئيساً لفرنسا وأعيد انتخابه عام 2022.",
+          "مؤسس حركة «إلى الأمام!» التي أصبحت حزب النهضة (Renaissance) عام 2022. تجمع الحركة توجهات سياسية متنوعة وتدعم التكامل الأوروبي.",
+          "الاقتصاد: وسّعت مراسيم العمل التي صدرت في عهده عام 2017 نطاق التفاوض على مستوى الشركات.",
+          "التقاعد: دعم إصلاح عام 2023 الرامي إلى رفع سن التقاعد القانوني تدريجياً من 62 إلى 64 عاماً، مما أثار احتجاجات واسعة. وجمّد قانون تمويل الضمان الاجتماعي لعام 2026 جدول تطبيقه حتى يناير 2028.",
+          "أوروبا: دعا في خطابه بجامعة السوربون عام 2024 إلى تعزيز استقلالية الاتحاد الأوروبي، بما يشمل الدفاع والصناعة."
+        ]
+      },
+      "zh": {
+        "name": "Emmanuel Macron",
+        "role": "法国总统",
+        "title": "埃马纽埃尔·马克龙：政治生涯与立场",
+        "timeline": [
+          "2012–2014年：奥朗德总统任内担任爱丽舍宫副秘书长。",
+          "2014–2016年：担任经济、工业和数字事务部长。",
+          "2016年：创立“前进！”运动。",
+          "2017年：当选法国总统，2022年连任。"
+        ],
+        "party": "“前进！”运动创始人，该运动于2022年发展为复兴党（Renaissance）。该党汇集不同政治背景的人士，支持欧洲一体化。",
+        "positions": [
+          "经济：2017年的劳动法规扩大了企业层面协商的范围。",
+          "养老金：他支持2023年改革，旨在将法定退休年龄从62岁逐步提高至64岁，引发大规模抗议。2026年社会保障融资法将改革时间表暂停至2028年1月。",
+          "欧洲：他在2024年索邦大学演讲中主张增强欧盟自主性，包括国防和工业领域。"
+        ],
+        "context": "2026年12月28日，他认为美国对古巴的打击违反国际法，并呼吁华盛顿保持克制。唐纳德·特朗普公开反驳了他的立场。",
+        "summary": "埃马纽埃尔·马克龙自2017年起担任法国总统，近日对美国打击古巴作出回应。他的政治生涯以经济改革和追求欧洲自主性等议题为特点。",
+        "lines": [
+          "2026年12月28日，他认为美国对古巴的打击违反国际法，并呼吁华盛顿保持克制。唐纳德·特朗普公开反驳了他的立场。",
+          "2012–2014年：奥朗德总统任内担任爱丽舍宫副秘书长。",
+          "2014–2016年：担任经济、工业和数字事务部长。",
+          "2016年：创立“前进！”运动。",
+          "2017年：当选法国总统，2022年连任。",
+          "“前进！”运动创始人，该运动于2022年发展为复兴党（Renaissance）。该党汇集不同政治背景的人士，支持欧洲一体化。",
+          "经济：2017年的劳动法规扩大了企业层面协商的范围。",
+          "养老金：他支持2023年改革，旨在将法定退休年龄从62岁逐步提高至64岁，引发大规模抗议。2026年社会保障融资法将改革时间表暂停至2028年1月。",
+          "欧洲：他在2024年索邦大学演讲中主张增强欧盟自主性，包括国防和工业领域。"
+        ]
+      }
+    },
+    "sourceUrl": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-des-frappes-menees-en-violation-du-droit-international",
+    "image": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Emmanuel_Macron_2025_%28cropped%29.jpg/330px-Emmanuel_Macron_2025_%28cropped%29.jpg",
+      "link": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg",
+      "credit": "Nebojša Tejić / Wikimedia Commons",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg"
+    },
+    "date": "2026-12-29",
+    "title": "Emmanuel Macron : son parcours et ses positions",
+    "timeline": [
+      "2012–2014 : secrétaire général adjoint de l’Élysée, sous François Hollande.",
+      "2014–2016 : ministre de l’Économie, de l’Industrie et du Numérique.",
+      "2016 : fondateur d’En Marche !",
+      "2017 : élu président de la République ; réélu en 2022."
+    ],
+    "party": "Fondateur d’En Marche !, mouvement devenu Renaissance en 2022. Son mouvement rassemble des sensibilités politiques diverses et défend l’intégration européenne.",
+    "positions": [
+      "Économie : en 2017, ses ordonnances sur le travail ont élargi la place de la négociation au niveau des entreprises.",
+      "Retraites : il a soutenu la réforme de 2023 visant à porter progressivement l’âge légal de 62 à 64 ans. Elle a suscité de fortes mobilisations. La loi de financement de la Sécurité sociale de 2026 en a suspendu le calendrier jusqu’en janvier 2028.",
+      "Europe : dans son discours de la Sorbonne en 2024, il a plaidé pour une Union européenne plus autonome, y compris en matière de défense et d’industrie."
+    ],
+    "context": "Le 28 décembre 2026, il a estimé que les frappes américaines sur Cuba contrevenaient au droit international et a appelé Washington à la retenue. Donald Trump a contesté publiquement sa prise de position.",
+    "summary": "Président de la République depuis 2017, Emmanuel Macron a réagi aux frappes américaines sur Cuba. Ses prises de position s’inscrivent dans un parcours marqué notamment par des réformes économiques et une volonté d’autonomie européenne.",
+    "lines": [
+      "Le 28 décembre 2026, il a estimé que les frappes américaines sur Cuba contrevenaient au droit international et a appelé Washington à la retenue. Donald Trump a contesté publiquement sa prise de position.",
+      "2012–2014 : secrétaire général adjoint de l’Élysée, sous François Hollande.",
+      "2014–2016 : ministre de l’Économie, de l’Industrie et du Numérique.",
+      "2016 : fondateur d’En Marche !",
+      "2017 : élu président de la République ; réélu en 2022.",
+      "Fondateur d’En Marche !, mouvement devenu Renaissance en 2022. Son mouvement rassemble des sensibilités politiques diverses et défend l’intégration européenne.",
+      "Économie : en 2017, ses ordonnances sur le travail ont élargi la place de la négociation au niveau des entreprises.",
+      "Retraites : il a soutenu la réforme de 2023 visant à porter progressivement l’âge légal de 62 à 64 ans. Elle a suscité de fortes mobilisations. La loi de financement de la Sécurité sociale de 2026 en a suspendu le calendrier jusqu’en janvier 2028.",
+      "Europe : dans son discours de la Sorbonne en 2024, il a plaidé pour une Union européenne plus autonome, y compris en matière de défense et d’industrie."
+    ],
+    "sources": [
+      {
+        "name": "Élysée — Biographie officielle",
+        "link": "https://www.elysee.fr/emmanuel-macron"
+      },
+      {
+        "name": "Élysée — Investitures 2017 et 2022",
+        "link": "https://www.elysee.fr/linvestiture-demmanuel-macron"
+      },
+      {
+        "name": "Renaissance — Historique et organisation",
+        "link": "https://parti-renaissance.fr/le-parti"
+      },
+      {
+        "name": "Élysée — Discours de la Sorbonne (2024)",
+        "link": "https://www.elysee.fr/emmanuel-macron/2024/04/25/discours-sur-leurope"
+      },
+      {
+        "name": "Vie publique — Ordonnances travail 2017",
+        "link": "https://www.vie-publique.fr/files/rapport/pdf/275567.pdf"
+      },
+      {
+        "name": "Vie publique — Réforme des retraites 2023",
+        "link": "https://vie-publique.fr/loi/287916-loi-reforme-des-retraites-2023-plfss-rectificatif"
+      },
+      {
+        "name": "Vie publique — Loi de financement de la sécurité sociale 2026",
+        "link": "https://www.vie-publique.fr/loi/300445-loi-de-financement-de-la-securite-sociale-2026-retraites-lfss"
+      },
+      {
+        "name": "Ouest-France — Réactions aux frappes sur Cuba",
+        "link": "https://www.ouest-france.fr/monde/cuba/direct-frappes-americaines-a-cuba-emmanuel-macron-deplore-une-action-menee-en-violation-du-droit-international-4f47cd63-bd03-408e-85f4-d30fe2173a68"
+      },
+      {
+        "name": "Vie publique — Conférence Travail Emploi Retraite 2026",
+        "link": "https://www.vie-publique.fr/files/rapport/pdf/304660.pdf"
+      },
+      {
+        "name": "Le Parisien — Réaction de Donald Trump",
+        "link": "https://www.leparisien.fr/international/cuba/emmanuel-devrait-se-concentrer-sur-la-revolution-francaise-qui-semble-avoir-lieu-trump-etrille-macron-apres-sa-condamnation-des-frappes-a-cuba-28-12-2026-EAT3K6R6ORC2BEL6LEEVQ7QV7Q.php"
+      }
+    ],
+    "storyId": "s95549b3837",
+    "editorialOrigin": "verified-edition",
+    "i18nMeta": {
+      "en": "ded4751f42d3db57258ffb0b42a35d919f5d7555df532273cc1ba6d994dc490b",
+      "es": "ded4751f42d3db57258ffb0b42a35d919f5d7555df532273cc1ba6d994dc490b",
+      "de": "ded4751f42d3db57258ffb0b42a35d919f5d7555df532273cc1ba6d994dc490b",
+      "it": "ded4751f42d3db57258ffb0b42a35d919f5d7555df532273cc1ba6d994dc490b",
+      "ar": "ded4751f42d3db57258ffb0b42a35d919f5d7555df532273cc1ba6d994dc490b",
+      "zh": "ded4751f42d3db57258ffb0b42a35d919f5d7555df532273cc1ba6d994dc490b"
+    }
   }
 }

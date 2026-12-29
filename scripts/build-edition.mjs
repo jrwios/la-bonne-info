@@ -12,6 +12,7 @@ import { buildDailyCulture } from './daily-culture.mjs';
 import { translateEdition } from './translate-edition.mjs';
 import {quality,usableStory,unique} from './edition-quality.mjs';
 import {classifyPriority,choosePriority} from './priority.mjs';
+import {extractActors,hydrateActorImages,buildDailyPortrait} from './portraits.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const MAX_AGE_H = 36;
@@ -20,7 +21,7 @@ const PER_FEED = 8;
 // suivant son lieu et son actualité. Les 10 nouvelles positives et 10 négatives sont
 // sélectionnées à l'affichage, sans inventer ni reclasser les faits pour remplir un quota.
 const TARGET = { france: 14, monde: 14, local: 12 };
-const EDITORIAL_VERSION = 'contexte-3-enjeux-3-ton-adulte-une-local-graphiques-v9';
+const EDITORIAL_VERSION = 'contexte-3-enjeux-3-ton-adulte-une-local-graphiques-v10';
 const TOPICS = new Set(['politique', 'economie', 'societe', 'justice', 'sport', 'culture', 'sciences_tech', 'sante', 'environnement', 'international']);
 // Fournisseurs d'IA, essayés dans cet ordre. Il suffit d'en avoir un ; avec plusieurs, le suivant prend le relais
 // quand le précédent est surchargé ou en panne.
@@ -297,6 +298,7 @@ Règles impératives :
 - Exactement TROIS enjeux distincts, le principal en premier, présentés comme une question ou une conséquence possible, sans prendre parti ni prédire. Chaque enjeu doit être relié à un fait établi ou une difficulté explicitement évoquée dans les articles cités. Trois phrases courtes (18 mots au plus chacune) ; ne répète pas la même idée avec d'autres mots. Si les sources ne permettent pas de dégager trois enjeux distincts, écarte ce sujet plutôt que d'inventer.
 - Classe la tonalité de chaque fait : positive (progrès, solution, amélioration ou initiative bénéfique avérée), negative (dommage, problème, risque ou difficulté avérés), neutral (fait descriptif ou bilan contrasté). Ne juge pas une personne, un parti ou un pays. Recherche autant de faits positifs que négatifs, mais ne force pas la tonalité pour atteindre un quota.
 - INFORMATION PRIORITAIRE : très exceptionnellement, si les sources concordantes établissent une actualité grave, récente, toujours en cours, d'intérêt public immédiat (catastrophe majeure, enlèvement confirmé, crise climatique, politique, économique ou militaire), renseigne priorityCategory parmi disaster, kidnapping, climate, political, economic, military et priorityTitle, une phrase informative autonome de 16 mots maximum. Au moins deux rédactions réellement indépendantes doivent décrire le même événement récent ; ne mélange pas des événements, ne transforme pas un simple débat, bilan, rumeur, fait divers isolé, alerte non confirmée ou nombre de victimes en priorité. Ne divulgue pas de détails opérationnels, horaires d'attaque, armes, tactiques, noms de mineurs, informations privées ou chiffres de victimes. Pas de citation, point d'exclamation ou expression anxiogène. Pour tous les autres sujets, priorityCategory et priorityTitle sont null. Ne force pas de bandeau à chaque édition.
+- Protagonistes : le champ actors contient jusqu'à 4 acteurs explicitement nommés dans le titre ou le chapô d'une source citée : personne publique (responsable politique, personnalité publique, sportif, artiste, chercheur, dirigeant), organisme, ou rôle non identifiant. Pour chaque acteur, indique kind (person, organization, role), name (nom de la source, pas un surnom inventé), role (fonction précisément documentée par cette source), publicFigure (true exclusivement pour une personne publique documentée), nationality ("FR" seulement si la qualité de personnalité française est établie, sinon null) et source (numéro de la source citée). Ne donne ni noms de victimes, mineurs ou personnes privées, ni photos, ni noms de perpétrateurs d'attaques de masse. Ne devine jamais l'identité, la profession, le parti ni le pays à partir du sujet; l'absence de personne est normale (utilise des organismes ou rôles sourcés). Pour un sujet politique, nomme aussi les porte-parole, chefs de cabinet, élus et figures émergentes quand le texte source les identifie et leur fonction est publique, sans spéculer sur leur avenir. Ne privilégie aucun parti.
 - Le titre doit donner envie de comprendre : précis, concret, factuel, au maximum 12 mots. Ne promets pas une information absente du texte, ne provoque pas de peur, n'utilise pas de piège à clics trompeur.
 - Préfère les sujets traités par plusieurs médias de pays, de langues et de sensibilités politiques différents (presse de gauche, de droite, de centre, française et étrangère). Un sujet traité par un seul média n'est retenu que s'il est clairement important et non politique.
 - Pour chaque sujet, cite TOUS les articles du lot qui traitent le même événement (jusqu'à 8), en veillant à inclure des médias de pays et de bords différents quand ils existent. Ne cite jamais un article qui parle d'autre chose.
@@ -311,7 +313,7 @@ Règles impératives :
 - Écris en français.
 
 Réponds UNIQUEMENT par un objet JSON, sans texte autour :
-{"stories":[{"topic":"politique | economie | societe | justice | sport | culture | sciences_tech | sante | environnement | international (une seule valeur)","title":"titre attrayant, neutre et factuel, 12 mots maximum","valence":"positive | negative | neutral","priorityCategory":null,"priorityTitle":null,"context":"exactement 3 phrases courtes : pourquoi et ce qu'il faut savoir en amont","summary":"4 à 6 phrases : synthèse croisée des articles","plain":"EN CLAIR : 2 à 3 phrases simples, précises et adultes qui expliquent ce qui se passe et pourquoi cela compte","stakes":["enjeu principal, une phrase","deuxième enjeu distinct, une phrase","troisième enjeu distinct, une phrase"],"chart":null,"detailChart":null,"diagram":null,"coverageSources":[numéros des articles français du même événement, sans limite de 8],"sources":[numéros des articles qui traitent ce sujet, 1 à 8, de médias variés]}]}
+{"stories":[{"topic":"politique | economie | societe | justice | sport | culture | sciences_tech | sante | environnement | international (une seule valeur)","title":"titre attrayant, neutre et factuel, 12 mots maximum","valence":"positive | negative | neutral","priorityCategory":null,"priorityTitle":null,"actors":[{"kind":"organization","name":"nom explicitement cité","role":"fonction documentée","publicFigure":false,"nationality":null,"source":1}],"context":"exactement 3 phrases courtes : pourquoi et ce qu'il faut savoir en amont","summary":"4 à 6 phrases : synthèse croisée des articles","plain":"EN CLAIR : 2 à 3 phrases simples, précises et adultes qui expliquent ce qui se passe et pourquoi cela compte","stakes":["enjeu principal, une phrase","deuxième enjeu distinct, une phrase","troisième enjeu distinct, une phrase"],"chart":null,"detailChart":null,"diagram":null,"coverageSources":[numéros des articles français du même événement, sans limite de 8],"sources":[numéros des articles qui traitent ce sujet, 1 à 8, de médias variés]}]}
 Exemple de chart : {"type":"stat","title":"Titre du graphique","unit":"unité","items":[{"label":"Libellé","value":12.5}],"source":3}
 Exemple de diagram : {"title":"Un processus décrit dans les sources","steps":["Première étape","Deuxième étape"],"source":3}
 Classe les sujets par importance décroissante.`;
@@ -543,6 +545,7 @@ async function synthesize(scope, items, n, monitored, measuredAt) {
       coverage: scope === 'local' ? null : measureCoverage(s,items,idx,monitored,measuredAt),
       title: s.title.trim(), context, summary: s.summary.trim(), plain: String(s.plain || '').trim(),
       ...(scope!=='local'?classifyPriority(s.priorityCategory,s.priorityTitle):{}),
+      actors:extractActors(s.actors,items,idx),
       chart: cleanChart(s.chart, items, idx),
       detailChart: cleanChart(s.detailChart, items, idx),
       diagram: cleanDiagram(s.diagram, items, idx),
@@ -660,7 +663,7 @@ if (!HAS_AI) {
     seen=new Set([...sf,...sm].flatMap(s=>s.sources.map(x=>x.link)));
     sl=sl.filter(s=>!s.sources.some(x=>seen.has(x.link))).map(s=>({...s,localArea:classifyLocal(s,communes)})).filter(s=>s.localArea);
     lead=chooseLead(sf,sm);
-    await Promise.all([addImages(sf), addImages(sm), addImages(sl)]);
+    await Promise.all([addImages(sf), addImages(sm), addImages(sl),hydrateActorImages([...sf,...sm,...sl],prev,get)]);
     if (sf.length + sm.length + sl.length > 0) {
       // Si un seul des deux côtés nationaux/international a abouti, l'autre
       // conserve son secours existant. Ne pas afficher d'actualité locale de la veille.
@@ -720,6 +723,12 @@ const edition = {
   checks: { actualites: news.france.length + news.monde.length > 0, meteo: false, carburants: false },
 };
 
+try {
+ const profiles=JSON.parse(await readFile(new URL('data/portrait-profiles.json',ROOT),'utf8')).profiles||[];
+ edition.portraitDay=await buildDailyPortrait({edition,prev,profiles,claude,parseJson,HAS_AI,get});
+} catch(e) { console.warn('Portrait du jour indisponible :',e.message);edition.portraitDay=null; }
+// Biography extracts are editorial evidence, never published wholesale.
+for(const s of [...edition.stories.france,...edition.stories.monde,...Object.values(edition.localEditions).flatMap(x=>x.stories||[])])for(const a of s.actors||[])delete a.bioSource;
 try { await translateEdition({edition,prev,claude,parseJson,HAS_AI}); } catch (e) { console.warn('Traduction KO :', e.message); }
 // Intégrer d'abord les nouveautés réellement utilisables, puis conserver les
 // synthèses traduites encore récentes (les dates originales restent affichées).
@@ -736,7 +745,7 @@ for(const code of Object.keys(edition.localEditions)){
  // La réserve locale relue a priorité sur des titres proches mais non traduits.
  part.stories=unique([...part.stories.filter(s=>usableStory(s)&&stillValid(s)),...old.filter(s=>usableStory(s)&&stillValid(s))]);
 }
-const visible=[...merged,...Object.values(edition.localEditions).flatMap(x=>x.stories),...edition.history,...edition.artworks,...[edition.song,edition.film].filter(Boolean)];
+const visible=[...merged,...Object.values(edition.localEditions).flatMap(x=>x.stories),...edition.history,...edition.artworks,...[edition.song,edition.film,edition.portraitDay].filter(Boolean)];
 edition.priority=choosePriority(merged);
 edition.translationStatus=Object.fromEntries(['en','es','de','it','ar','zh'].map(l=>[l,{ready:visible.filter(s=>s.i18n?.[l]).length,total:visible.length,status:visible.every(s=>s.i18n?.[l])?'complete':'partial'}]));
 

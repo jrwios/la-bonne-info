@@ -74,7 +74,11 @@
               "New offer"
             ]
           },
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Regional authority responsible for the network",
+            "Regional transport network"
+          ]
         },
         "es": {
           "title": "Un billete Aléop para continuar el viaje en la ciudad",
@@ -101,7 +105,11 @@
               "Nueva oferta"
             ]
           },
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Autoridad regional responsable de la red",
+            "Red regional de transporte"
+          ]
         },
         "de": {
           "title": "Ein Aléop-Ticket für die Weiterfahrt in der Stadt",
@@ -128,7 +136,11 @@
               "Neues Angebot"
             ]
           },
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Für das Verkehrsnetz zuständige Regionalbehörde",
+            "Regionales Verkehrsnetz"
+          ]
         },
         "it": {
           "title": "Un biglietto Aléop per proseguire il viaggio in città",
@@ -155,7 +167,11 @@
               "Nuova offerta"
             ]
           },
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Autorità regionale responsabile della rete",
+            "Rete di trasporto regionale"
+          ]
         },
         "ar": {
           "title": "تذكرة Aléop واحدة لمواصلة الرحلة داخل المدينة",
@@ -182,7 +198,11 @@
               "العرض الجديد"
             ]
           },
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "السلطة الإقليمية المسؤولة عن الشبكة",
+            "شبكة النقل الإقليمية"
+          ]
         },
         "zh": {
           "title": "一张Aléop车票即可衔接城市交通",
@@ -209,16 +229,20 @@
               "新方案"
             ]
           },
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "负责区域交通网络的大区政府",
+            "区域交通网络"
+          ]
         }
       },
       "i18nMeta": {
-        "en": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
-        "es": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
-        "de": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
-        "it": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
-        "ar": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253",
-        "zh": "a2b3da6dc943e092f136a15baf237ea6e39ab7c86fbab9aac519e969ec788253"
+        "en": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+        "es": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+        "de": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+        "it": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+        "ar": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+        "zh": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c"
       },
       "detailChart": {
         "type": "bar",
@@ -244,7 +268,75 @@
         "credit": "Région Pays de la Loire / J. Sarago",
         "link": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples",
         "kind": "source"
-      }
+      },
+      "actors": [
+        {
+          "kind": "organization",
+          "name": "Région Pays de la Loire",
+          "role": "Collectivité responsable du réseau régional",
+          "i18n": {
+            "en": {
+              "name": "Pays de la Loire Region",
+              "role": "Regional authority responsible for the network"
+            },
+            "es": {
+              "name": "Región del País del Loira",
+              "role": "Autoridad regional responsable de la red"
+            },
+            "de": {
+              "name": "Region Pays de la Loire",
+              "role": "Für das Verkehrsnetz zuständige Regionalbehörde"
+            },
+            "it": {
+              "name": "Regione Paesi della Loira",
+              "role": "Autorità regionale responsabile della rete"
+            },
+            "ar": {
+              "name": "منطقة بايي دو لا لوار",
+              "role": "السلطة الإقليمية المسؤولة عن الشبكة"
+            },
+            "zh": {
+              "name": "卢瓦尔河地区大区",
+              "role": "负责区域交通网络的大区政府"
+            }
+          },
+          "sourceUrl": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples",
+          "image": null
+        },
+        {
+          "kind": "organization",
+          "name": "Aléop",
+          "role": "Réseau régional de transport",
+          "i18n": {
+            "en": {
+              "name": "Aléop",
+              "role": "Regional transport network"
+            },
+            "es": {
+              "name": "Aléop",
+              "role": "Red regional de transporte"
+            },
+            "de": {
+              "name": "Aléop",
+              "role": "Regionales Verkehrsnetz"
+            },
+            "it": {
+              "name": "Aléop",
+              "role": "Rete di trasporto regionale"
+            },
+            "ar": {
+              "name": "Aléop",
+              "role": "شبكة النقل الإقليمية"
+            },
+            "zh": {
+              "name": "Aléop",
+              "role": "区域交通网络"
+            }
+          },
+          "sourceUrl": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples",
+          "image": null
+        }
+      ]
     },
     {
       "id": "local-85-peche-202612",
@@ -338,7 +430,11 @@
             ]
           },
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Departmental authority informing the sector",
+            "Professionals affected by the quotas"
+          ]
         },
         "es": {
           "title": "Pesca en Vendée: cambian las cuotas de 2027",
@@ -362,7 +458,11 @@
             ]
           },
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Autoridad departamental que informa al sector",
+            "Profesionales afectados por las cuotas"
+          ]
         },
         "de": {
           "title": "Fischerei in der Vendée: neue Quoten für 2027",
@@ -386,7 +486,11 @@
             ]
           },
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Departement, das die Branche informiert",
+            "Von den Quoten betroffene Fachkräfte"
+          ]
         },
         "it": {
           "title": "Pesca in Vandea: cambiano le quote del 2027",
@@ -410,7 +514,11 @@
             ]
           },
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Ente dipartimentale che informa il settore",
+            "Professionisti interessati dalle quote"
+          ]
         },
         "ar": {
           "title": "صيد الأسماك في Vendée: تغيّر حصص عام 2027",
@@ -434,7 +542,11 @@
             ]
           },
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "السلطة المحلية التي تُطلع القطاع",
+            "المهنيون المتأثرون بحصص الصيد"
+          ]
         },
         "zh": {
           "title": "旺代省渔业：2027年捕捞配额变化",
@@ -458,17 +570,89 @@
             ]
           },
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "向行业通报信息的省政府",
+            "受捕捞配额影响的从业者"
+          ]
         }
       },
       "i18nMeta": {
-        "en": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
-        "es": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
-        "de": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
-        "it": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
-        "ar": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2",
-        "zh": "985804e21e17e3ced9c2d015016be0b28c3785c47541f04aa3ac2cbd73a68af2"
-      }
+        "en": "610af98052520b424b994babb1ae063fcf8fc0d1b972cd0c174c88eecfc69692",
+        "es": "610af98052520b424b994babb1ae063fcf8fc0d1b972cd0c174c88eecfc69692",
+        "de": "610af98052520b424b994babb1ae063fcf8fc0d1b972cd0c174c88eecfc69692",
+        "it": "610af98052520b424b994babb1ae063fcf8fc0d1b972cd0c174c88eecfc69692",
+        "ar": "610af98052520b424b994babb1ae063fcf8fc0d1b972cd0c174c88eecfc69692",
+        "zh": "610af98052520b424b994babb1ae063fcf8fc0d1b972cd0c174c88eecfc69692"
+      },
+      "actors": [
+        {
+          "kind": "organization",
+          "name": "Département de la Vendée",
+          "role": "Collectivité qui informe la filière",
+          "i18n": {
+            "en": {
+              "name": "Vendée Department",
+              "role": "Departmental authority informing the sector"
+            },
+            "es": {
+              "name": "Departamento de Vendée",
+              "role": "Autoridad departamental que informa al sector"
+            },
+            "de": {
+              "name": "Departement Vendée",
+              "role": "Departement, das die Branche informiert"
+            },
+            "it": {
+              "name": "Dipartimento della Vandea",
+              "role": "Ente dipartimentale che informa il settore"
+            },
+            "ar": {
+              "name": "إقليم فونديه",
+              "role": "السلطة المحلية التي تُطلع القطاع"
+            },
+            "zh": {
+              "name": "旺代省",
+              "role": "向行业通报信息的省政府"
+            }
+          },
+          "sourceUrl": "https://www.vendee.fr/actualite/quotas-de-peche-2027-ce-qui-change-pour-les-pecheurs-vendeens",
+          "image": null
+        },
+        {
+          "kind": "role",
+          "name": "Pêcheurs de Vendée",
+          "role": "Professionnels concernés par les quotas",
+          "i18n": {
+            "en": {
+              "name": "Vendée fishers",
+              "role": "Professionals affected by the quotas"
+            },
+            "es": {
+              "name": "Pescadores de Vendée",
+              "role": "Profesionales afectados por las cuotas"
+            },
+            "de": {
+              "name": "Fischer der Vendée",
+              "role": "Von den Quoten betroffene Fachkräfte"
+            },
+            "it": {
+              "name": "Pescatori della Vandea",
+              "role": "Professionisti interessati dalle quote"
+            },
+            "ar": {
+              "name": "صيادو فونديه",
+              "role": "المهنيون المتأثرون بحصص الصيد"
+            },
+            "zh": {
+              "name": "旺代渔民",
+              "role": "受捕捞配额影响的从业者"
+            }
+          },
+          "sourceUrl": "https://www.vendee.fr/actualite/quotas-de-peche-2027-ce-qui-change-pour-les-pecheurs-vendeens",
+          "image": null
+        }
+      ]
     },
     {
       "id": "local-85146-navettes",
@@ -562,7 +746,10 @@
               "Return from 18:00"
             ]
           },
-          "detailChart": null
+          "detailChart": null,
+          "actorRoles": [
+            "Intermunicipal authority organising shuttles"
+          ]
         },
         "es": {
           "title": "Cinco autobuses gratuitos conectan los municipios con Montaigu",
@@ -589,7 +776,10 @@
               "Regreso a partir de las 18 h"
             ]
           },
-          "detailChart": null
+          "detailChart": null,
+          "actorRoles": [
+            "Entidad intermunicipal que organiza los autobuses"
+          ]
         },
         "de": {
           "title": "Fünf kostenlose Shuttlebusse verbinden Gemeinden mit Montaigu",
@@ -616,7 +806,10 @@
               "Rückfahrt ab 18 Uhr"
             ]
           },
-          "detailChart": null
+          "detailChart": null,
+          "actorRoles": [
+            "Gemeindeverband, der die Shuttlebusse organisiert"
+          ]
         },
         "it": {
           "title": "Cinque navette gratuite collegano i comuni a Montaigu",
@@ -643,7 +836,10 @@
               "Ritorno dalle 18"
             ]
           },
-          "detailChart": null
+          "detailChart": null,
+          "actorRoles": [
+            "Ente intercomunale che organizza le navette"
+          ]
         },
         "ar": {
           "title": "خمس حافلات مجانية تربط البلديات بمونتيغو",
@@ -670,7 +866,10 @@
               "العودة ابتداءً من الساعة 18"
             ]
           },
-          "detailChart": null
+          "detailChart": null,
+          "actorRoles": [
+            "الهيئة المشتركة بين البلديات التي تنظم الحافلات"
+          ]
         },
         "zh": {
           "title": "五条免费接驳线路连接各市镇与蒙泰居",
@@ -697,17 +896,55 @@
               "18时起返回"
             ]
           },
-          "detailChart": null
+          "detailChart": null,
+          "actorRoles": [
+            "组织接驳车的市镇联合体"
+          ]
         }
       },
       "i18nMeta": {
-        "en": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
-        "es": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
-        "de": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
-        "it": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
-        "ar": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb",
-        "zh": "1a1d6653d819668d60eda1be7b276df0917af14297c1e04075ed901034e6a6cb"
-      }
+        "en": "54d9fa84e8bb64be5b9fb2e94f7c1cf05ab99059fe5f74ed24a3e505913697b7",
+        "es": "54d9fa84e8bb64be5b9fb2e94f7c1cf05ab99059fe5f74ed24a3e505913697b7",
+        "de": "54d9fa84e8bb64be5b9fb2e94f7c1cf05ab99059fe5f74ed24a3e505913697b7",
+        "it": "54d9fa84e8bb64be5b9fb2e94f7c1cf05ab99059fe5f74ed24a3e505913697b7",
+        "ar": "54d9fa84e8bb64be5b9fb2e94f7c1cf05ab99059fe5f74ed24a3e505913697b7",
+        "zh": "54d9fa84e8bb64be5b9fb2e94f7c1cf05ab99059fe5f74ed24a3e505913697b7"
+      },
+      "actors": [
+        {
+          "kind": "organization",
+          "name": "Terres de Montaigu",
+          "role": "Intercommunalité organisatrice des navettes",
+          "i18n": {
+            "en": {
+              "name": "Terres de Montaigu",
+              "role": "Intermunicipal authority organising shuttles"
+            },
+            "es": {
+              "name": "Terres de Montaigu",
+              "role": "Entidad intermunicipal que organiza los autobuses"
+            },
+            "de": {
+              "name": "Terres de Montaigu",
+              "role": "Gemeindeverband, der die Shuttlebusse organisiert"
+            },
+            "it": {
+              "name": "Terres de Montaigu",
+              "role": "Ente intercomunale che organizza le navette"
+            },
+            "ar": {
+              "name": "Terres de Montaigu",
+              "role": "الهيئة المشتركة بين البلديات التي تنظم الحافلات"
+            },
+            "zh": {
+              "name": "Terres de Montaigu",
+              "role": "组织接驳车的市镇联合体"
+            }
+          },
+          "sourceUrl": "https://www.terresdemontaigu.fr/actualite/cinq-lignes-de-navettes-gratuites-a-lessai-des-le-19-decembre/",
+          "image": null
+        }
+      ]
     },
     {
       "id": "local-85146-livre-202612",
@@ -755,7 +992,10 @@
           ],
           "chart": null,
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Intermunicipal authority involved in organising the fair"
+          ]
         },
         "es": {
           "title": "Printemps du livre: hay que replantear la edición de 2027",
@@ -769,7 +1009,10 @@
           ],
           "chart": null,
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Entidad intermunicipal implicada en la organización de la feria"
+          ]
         },
         "de": {
           "title": "Printemps du livre: Die Ausgabe 2027 muss neu geplant werden",
@@ -783,7 +1026,10 @@
           ],
           "chart": null,
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "An der Organisation der Messe beteiligter Gemeindeverband"
+          ]
         },
         "it": {
           "title": "Printemps du livre: da ripensare l’edizione 2027",
@@ -797,7 +1043,10 @@
           ],
           "chart": null,
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Ente intercomunale coinvolto nell’organizzazione della fiera"
+          ]
         },
         "ar": {
           "title": "معرض Printemps du livre: إعادة النظر في نسخة 2027",
@@ -811,7 +1060,10 @@
           ],
           "chart": null,
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "الهيئة المشتركة بين البلديات المعنية بتنظيم المعرض"
+          ]
         },
         "zh": {
           "title": "春季书展Printemps du livre：2027年活动需要重新规划",
@@ -825,23 +1077,61 @@
           ],
           "chart": null,
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "参与书展组织的市镇联合体"
+          ]
         }
       },
       "i18nMeta": {
-        "en": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
-        "es": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
-        "de": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
-        "it": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
-        "ar": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806",
-        "zh": "a48fe555aa606ccf3a33b77bc37b393120201943ffdaf462bb6d273d7a5b3806"
+        "en": "4b7ca8799702dd3f7ca79742833d020212f768210b70a561b317096c2c8c9595",
+        "es": "4b7ca8799702dd3f7ca79742833d020212f768210b70a561b317096c2c8c9595",
+        "de": "4b7ca8799702dd3f7ca79742833d020212f768210b70a561b317096c2c8c9595",
+        "it": "4b7ca8799702dd3f7ca79742833d020212f768210b70a561b317096c2c8c9595",
+        "ar": "4b7ca8799702dd3f7ca79742833d020212f768210b70a561b317096c2c8c9595",
+        "zh": "4b7ca8799702dd3f7ca79742833d020212f768210b70a561b317096c2c8c9595"
       },
       "image": {
         "url": "https://printempsdulivre.terresdemontaigu.fr/wp-content/uploads/sites/13/2026/05/2026-terres-de-montaigu-printemps-du-livre-bilan.png",
         "credit": "Terres de Montaigu — bilan de l’édition 2026 (archive)",
         "link": "https://printempsdulivre.terresdemontaigu.fr/actualite/une-edition-2026-reussie-pour-le-printemps-du-livre-de-montaigu/",
         "kind": "source"
-      }
+      },
+      "actors": [
+        {
+          "kind": "organization",
+          "name": "Terres de Montaigu",
+          "role": "Intercommunalité concernée par l’organisation du salon",
+          "i18n": {
+            "en": {
+              "name": "Terres de Montaigu",
+              "role": "Intermunicipal authority involved in organising the fair"
+            },
+            "es": {
+              "name": "Terres de Montaigu",
+              "role": "Entidad intermunicipal implicada en la organización de la feria"
+            },
+            "de": {
+              "name": "Terres de Montaigu",
+              "role": "An der Organisation der Messe beteiligter Gemeindeverband"
+            },
+            "it": {
+              "name": "Terres de Montaigu",
+              "role": "Ente intercomunale coinvolto nell’organizzazione della fiera"
+            },
+            "ar": {
+              "name": "Terres de Montaigu",
+              "role": "الهيئة المشتركة بين البلديات المعنية بتنظيم المعرض"
+            },
+            "zh": {
+              "name": "Terres de Montaigu",
+              "role": "参与书展组织的市镇联合体"
+            }
+          },
+          "sourceUrl": "https://saint-nazaire.maville.com/sortir/infos_-c-est-vraiment-le-casse-tete-la-presidentielle-de-2027-menace-la-tenue-du-printemps-du-livre-de-montaigu_fil-7625869_actu.Htm",
+          "image": null
+        }
+      ]
     },
     {
       "id": "local-85146-horaires-202612",
@@ -895,7 +1185,10 @@
           ],
           "chart": null,
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Municipality announcing adjusted opening hours"
+          ]
         },
         "es": {
           "title": "Montaigu-Vendée adapta los servicios durante las fiestas",
@@ -909,7 +1202,10 @@
           ],
           "chart": null,
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Municipio que anuncia los horarios adaptados"
+          ]
         },
         "de": {
           "title": "Montaigu-Vendée passt die Öffnungszeiten zu den Feiertagen an",
@@ -923,7 +1219,10 @@
           ],
           "chart": null,
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Gemeinde, die geänderte Öffnungszeiten bekannt gibt"
+          ]
         },
         "it": {
           "title": "Montaigu-Vendée modifica gli orari dei servizi per le feste",
@@ -937,7 +1236,10 @@
           ],
           "chart": null,
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "Comune che annuncia gli orari modificati"
+          ]
         },
         "ar": {
           "title": "تعديل مواعيد الخدمات في Montaigu-Vendée خلال الأعياد",
@@ -951,7 +1253,10 @@
           ],
           "chart": null,
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "البلدية التي تعلن المواعيد المعدلة"
+          ]
         },
         "zh": {
           "title": "Montaigu-Vendée调整节日期间公共服务时间",
@@ -965,17 +1270,55 @@
           ],
           "chart": null,
           "detailChart": null,
-          "diagram": null
+          "diagram": null,
+          "actorRoles": [
+            "公布调整后开放时间的市镇"
+          ]
         }
       },
       "i18nMeta": {
-        "en": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
-        "es": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
-        "de": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
-        "it": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
-        "ar": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1",
-        "zh": "57f5670cacb5f2ce246c5ed2db700d85de728006a373eed7d252baff8d1145a1"
-      }
+        "en": "fdbe44a1bb3604647718ba9acacc02b7d06789f6cbdcf72267cb76f1f81bbdf1",
+        "es": "fdbe44a1bb3604647718ba9acacc02b7d06789f6cbdcf72267cb76f1f81bbdf1",
+        "de": "fdbe44a1bb3604647718ba9acacc02b7d06789f6cbdcf72267cb76f1f81bbdf1",
+        "it": "fdbe44a1bb3604647718ba9acacc02b7d06789f6cbdcf72267cb76f1f81bbdf1",
+        "ar": "fdbe44a1bb3604647718ba9acacc02b7d06789f6cbdcf72267cb76f1f81bbdf1",
+        "zh": "fdbe44a1bb3604647718ba9acacc02b7d06789f6cbdcf72267cb76f1f81bbdf1"
+      },
+      "actors": [
+        {
+          "kind": "organization",
+          "name": "Montaigu-Vendée",
+          "role": "Commune qui annonce les horaires adaptés",
+          "i18n": {
+            "en": {
+              "name": "Montaigu-Vendée",
+              "role": "Municipality announcing adjusted opening hours"
+            },
+            "es": {
+              "name": "Montaigu-Vendée",
+              "role": "Municipio que anuncia los horarios adaptados"
+            },
+            "de": {
+              "name": "Montaigu-Vendée",
+              "role": "Gemeinde, die geänderte Öffnungszeiten bekannt gibt"
+            },
+            "it": {
+              "name": "Montaigu-Vendée",
+              "role": "Comune che annuncia gli orari modificati"
+            },
+            "ar": {
+              "name": "Montaigu-Vendée",
+              "role": "البلدية التي تعلن المواعيد المعدلة"
+            },
+            "zh": {
+              "name": "Montaigu-Vendée",
+              "role": "公布调整后开放时间的市镇"
+            }
+          },
+          "sourceUrl": "https://www.montaigu-vendee.com/actualite/fermetures-exceptionnelles-de-fin-dannee/",
+          "image": null
+        }
+      ]
     }
   ]
 }

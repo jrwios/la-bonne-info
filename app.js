@@ -349,6 +349,41 @@ function leadHtml(s){
  const c=l.coverage;if(!Number.isInteger(c?.count)||!Number.isInteger(c?.total)||c.count<=0||c.total<c.count)return '';
  return '<div class="lead-coverage"><span class="eyebrow">'+t(l.tied?'lead_tied':'lead_coverage',{c:c.count,n:c.total})+'</span>'+(c.majority&&c.count>c.total/2?'<span class="micro">'+t('lead_majority')+'</span>':'')+'</div>';
 }
+const PORTRAIT_COPY={
+ fr:['Les protagonistes','Le portrait du jour','Une personnalité dans l’actualité','Parcours et fonctions','Partis et affiliations','Positions et orientations','Pourquoi aujourd’hui ?','Portrait en préparation','Sources et crédits','Voir le portrait du jour','Repères'],
+ en:['Key people and organisations','Portrait of the day','A person in the news','Career and public roles','Parties and affiliations','Positions and policy orientations','Why today?','Portrait in preparation','Sources and credits','See the portrait of the day','Key facts'],
+ es:['Los protagonistas','El retrato del día','Una personalidad de actualidad','Trayectoria y funciones','Partidos y afiliaciones','Posiciones y orientaciones','¿Por qué hoy?','Retrato en preparación','Fuentes y créditos','Ver el retrato del día','Datos clave'],
+ de:['Die Beteiligten','Porträt des Tages','Eine Person in den Nachrichten','Werdegang und Ämter','Parteien und Zugehörigkeiten','Positionen und Ausrichtungen','Warum heute?','Porträt in Vorbereitung','Quellen und Bildnachweise','Porträt des Tages ansehen','Eckpunkte'],
+ it:['I protagonisti','Il ritratto del giorno','Una personalità di attualità','Percorso e incarichi','Partiti e appartenenze','Posizioni e orientamenti','Perché oggi?','Ritratto in preparazione','Fonti e crediti','Vedi il ritratto del giorno','Punti chiave'],
+ ar:['الأشخاص والجهات المعنية','شخصية اليوم','شخصية في الأخبار','المسار والمناصب','الأحزاب والانتماءات','المواقف والتوجهات','لماذا اليوم؟','الملف قيد الإعداد','المصادر وحقوق الصورة','عرض شخصية اليوم','محطات رئيسية'],
+ zh:['主要人物与机构','今日人物','新闻人物','经历与职务','政党与所属组织','立场与政策取向','为何今日关注？','人物介绍正在准备','来源及图片署名','查看今日人物','要点']
+};
+const portraitCopy=i=>(PORTRAIT_COPY[state.lang]||PORTRAIT_COPY.fr)[i];
+D.nav_portrait=Object.values(PORTRAIT_COPY).slice(0,3).map(x=>x[1]);
+EXTRA_I18N.nav_portrait=['de','it','ar','zh'].map(l=>PORTRAIT_COPY[l][1]);
+function actorCards(s){
+ const list=Array.isArray(s.actors)?s.actors.filter(a=>a&&a.name&&a.role).slice(0,4):[];
+ if(!list.length)return '';
+ const translatedRoles=s.i18n?.[state.lang]?.actorRoles;
+ const card=(a,i)=>{const tr=a.i18n?.[state.lang],name=tr?.name||a.name,role=tr?.role||translatedRoles?.[i]||a.role;
+  const im=a.image,u=im&&safeUrl(im.url),target=im&&(safeUrl(im.link)||u);
+  return `<figure class="actor-card${u?'':' actor-no-photo'}">${u?`<a class="actor-photo" href="${esc(target)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t('image_enlarge',{n:name}))}"><img src="${esc(u)}" loading="lazy" decoding="async" alt="${esc(name)}" referrerpolicy="no-referrer"></a>`:''}<figcaption><strong>${esc(name)}</strong><span>${esc(role)}</span></figcaption></figure>`;
+ };
+ return `<section class="actor-panel"><h4>${esc(portraitCopy(0))}</h4><div class="actor-grid">${list.map(card).join('')}</div><details class="source-disclosure actor-sources"><summary>${esc(t('s_sources'))}</summary><ul>${list.map(a=>`<li>${link(a.sourceUrl,a.name)||esc(a.name)}${a.image?' · '+(link(a.image.link,a.image.credit||a.name)||esc(a.image.credit))+' · '+(link(a.image.licenseUrl,a.image.license)||esc(a.image.license)):''}</li>`).join('')}</ul></details></section>`;
+}
+function portraitList(label,value){const arr=Array.isArray(value)?value.filter(Boolean):typeof value==='string'&&value.trim()?[value]:[];return arr.length?`<section class="portrait-block"><h3>${esc(label)}</h3><ul>${arr.map(x=>`<li>${esc(typeof x==='string'?x:[x.date,x.text||x.role||x.position].filter(Boolean).join(' · '))}</li>`).join('')}</ul></section>`:'';}
+function portraitDayPage(){
+ const p=data?.portraitDay,v=p&&(state.lang==='fr'?p:{...p,...p.i18n?.[state.lang]});
+ if(!p||p.date!==data?.date||!p.name)return `<button class="mbtn ghost" data-tab="journal">← ${t('nav_journal')}</button>${header(portraitCopy(1),portraitCopy(2))}${infoEmpty(portraitCopy(7))}`;
+ const image=p.image,u=image&&safeUrl(image.url),target=image&&(safeUrl(image.link)||u),name=v.name||p.name;
+ const sources=Array.isArray(p.sources)?p.sources:p.sourceUrl?[{name:p.source||p.name,url:p.sourceUrl}]:[];
+ const intro=Array.isArray(v.timeline)&&v.timeline.length?v.summary:(v.lines||v.context||v.summary);
+ return `<button class="mbtn ghost" data-tab="journal">← ${t('nav_journal')}</button>${header(portraitCopy(1),portraitCopy(2))}
+ <article class="daily-portrait story"><div class="portrait-hero">${u?`<figure><a href="${esc(target)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t('image_enlarge',{n:name}))}"><img src="${esc(u)}" alt="${esc(name)}" referrerpolicy="no-referrer"></a><figcaption>${esc(name)}<span>${esc(v.role||p.role||'')}</span></figcaption></figure>`:''}<div><span class="eyebrow">${esc(fmtDate(p.date))}</span><h2>${esc(name)}</h2><p class="portrait-role">${esc(v.role||p.role||'')}</p>${v.title&&v.title!==name?`<h3>${esc(v.title)}</h3>`:''}${Array.isArray(intro)?intro.map(x=>`<p>${esc(x)}</p>`).join(''):intro?contextHtml(intro):''}</div></div>
+ ${portraitList(portraitCopy(3),v.timeline||v.career)}${portraitList(portraitCopy(4),v.affiliations||v.parties||v.party)}${portraitList(portraitCopy(5),v.positions||v.orientations)}
+ ${v.context||v.relation||v.whyToday||v.summary||v.description?`<aside class="stake-box"><h4>${esc(portraitCopy(6))}</h4><p>${esc(v.context||v.relation||v.whyToday||v.summary||v.description)}</p></aside>`:''}
+ <details class="source-disclosure"><summary>${esc(portraitCopy(8))}</summary><ul>${sources.map(a=>`<li>${link(a.url||a.link,a.name||a.title||a.label||a.url)||esc(a.name||a.title||'')}</li>`).join('')}${image?`<li>${link(image.link,image.credit||name)} · ${link(image.licenseUrl,image.license)||esc(image.license)}</li>`:''}</ul></details></article>`;
+}
 function storyCard(s,total){
  const x=sx(s), miss=state.lang!=='fr'&&!translated(s), rtl=state.lang==='ar';
  const visual=cover(s)||topicArt(s.topic)||topicArt('international')||'';
@@ -356,6 +391,7 @@ function storyCard(s,total){
  const following=`<button type="button" class="photo-page photo-next" data-feed="1" aria-label="${esc(t('feed_next_short'))}" ${feedIndex+1===total?'disabled':''}><span aria-hidden="true">${rtl?'‹':'›'}</span></button>`;
  const carousel=`<div class="story-visual-carousel">${visual}${previous}${following}</div>`;
  return `<article class="story" id="current-story" tabindex="-1" data-topic-color="${esc(s.topic||'general')}">${starBtn(s.id)}${carousel}<span class="eyebrow">${esc(scopeName(s._scope||s.scope,s))}${s.topic&&D['tp_'+s.topic]?' · '+esc(t('tp_'+s.topic)):''}</span><h3 tabindex="-1">${esc(x.title)}</h3>${s.sources?.[0]?.publishedAt?`<p class="micro">${esc(t('local_published'))} ${esc(fmtDate(String(s.sources[0].publishedAt).slice(0,10)))}</p>`:''}
+ ${actorCards(s)}
  ${contextHtml(x.context)}
  ${x.plain?`<div class="plain"><strong>${t('s_plain')}</strong> ${esc(String(x.plain).replace(/^(?:EN CLAIR|IN BRIEF|IN CLEAR|EN CLARO)\s*:\s*/i,''))}</div>`: ''}
  ${chartHtml(s)}
@@ -459,6 +495,7 @@ function journal(){
  ${localJump(feed)}
  ${feed.length?`${pager}${item._raw?`<p class="micro">${t('raw_intro')}</p><div id="current-story" tabindex="-1">${mediaCard(item)}</div>`:storyCard(item,feed.length)}${preview}` : infoEmpty(t('empty_news'),t('empty_news_d'))}
  <section class="subsection culture-callout"><h2 class="section-heading">${t('culture_view')}</h2><button class="mbtn ghost" data-tab="culture">${t('feed_culture')} →</button></section>
+ <section class="subsection portrait-callout"><h2 class="section-heading">${esc(portraitCopy(1))}</h2><button class="mbtn ghost" data-tab="portrait">${esc(portraitCopy(9))} →</button></section>
  ${feedbackSection()}`;
 }
 function cultureTranslationNote(a){return state.lang!=='fr'&&a&&!translated(a)?'<p class="micro">'+t('s_notrans')+'</p>':'';}
@@ -488,7 +525,7 @@ function settings(){
  return '<button class="mbtn ghost" data-tab="journal">← '+t('nav_journal')+'</button>'+header(t('prefs'),t('prefs'))+(window.LBI_PROFILE?.section()||'')+'<section class="subsection"><h2 class="section-heading">'+t('local_pref')+'</h2>'+placeBar()+'</section>'+(first>=0?archived.slice(first):'');
 }
 function nationalWeather(){return window.LBI_FRANCE_WEATHER?.render()||infoEmpty(t('w_na'));}
-const PAGES={une:home,journal,culture,settings,weather:nationalWeather};
+const PAGES={une:home,journal,culture,portrait:portraitDayPage,settings,weather:nationalWeather};
 let menuOpen=false;
 function setMenu(open){menuOpen=!!open;const nav=$('section-nav'),button=$('menu-toggle');if(nav)nav.hidden=!menuOpen;if(button){button.setAttribute('aria-expanded',String(menuOpen));button.setAttribute('aria-label',t('menu'));}}
 const PRIORITY_COPY={
@@ -522,14 +559,14 @@ function render(){
  $('topline').textContent='Tous droits réservés à LUDOVIC BROCHARD-PIEL';$('kicker').textContent=t('kicker');$('tagline').textContent=t('tagline');
  $('today').textContent=fmt({weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());
  const sel=$('lang');sel.setAttribute('aria-label',t('lang_h'));sel.innerHTML=ORDER.map(l=>`<option value="${l}"${l===state.lang?' selected':''}>${LANGS[l][0]}</option>`).join('');
- const topNav=$('section-nav');if(topNav){topNav.setAttribute('aria-label',t('menu'));topNav.innerHTML=[['settings','prefs'],['journal','nav_journal'],['culture','nav_culture'],['weather','weather'],['ludo-photo','']].map(([id,key])=>id==='ludo-photo'?'<a class="photo-link" href="https://ludo-photo.com/" target="_blank" rel="noopener noreferrer">ludo-photo</a>':`<button type="button" data-tab="${id}" aria-current="${state.tab===id?'page':'false'}">${esc(t(key))}</button>`).join('');}setMenu(menuOpen);renderHeadline();renderPriority();
+ const topNav=$('section-nav');if(topNav){topNav.setAttribute('aria-label',t('menu'));topNav.innerHTML=[['settings','prefs'],['journal','nav_journal'],['portrait','nav_portrait'],['culture','nav_culture'],['weather','weather'],['ludo-photo','']].map(([id,key])=>id==='ludo-photo'?'<a class="photo-link" href="https://ludo-photo.com/" target="_blank" rel="noopener noreferrer">ludo-photo</a>':`<button type="button" data-tab="${id}" aria-current="${state.tab===id?'page':'false'}">${esc(t(key))}</button>`).join('');}setMenu(menuOpen);renderHeadline();renderPriority();
  banner();
  const content=PAGES[state.tab]||home;
  $('app').innerHTML=`<div class="page">${content()}${(state.tab==='une'||state.tab==='journal')?staleNote():''}${footer()}</div>`;
  if(state.tab==='weather')window.LBI_FRANCE_WEATHER?.mount();
  $('nav').setAttribute('aria-label',t('menu'));
  $('nav').innerHTML=NAV.map(([id,key,svg])=>`<button type="button" data-tab="${id}" aria-current="${state.tab===id?'page':'false'}"><svg viewBox="0 0 24 24" aria-hidden="true">${svg}</svg>${t(key)}</button>`).join('');
- document.title=t(({journal:'nav_journal',une:'nav_journal',culture:'nav_culture',settings:'prefs',weather:'weather'})[state.tab]||'nav_une')+' — LA BONNE INFO';
+ document.title=t(({journal:'nav_journal',une:'nav_journal',culture:'nav_culture',portrait:'nav_portrait',settings:'prefs',weather:'weather'})[state.tab]||'nav_une')+' — LA BONNE INFO';
 }
 
 // ---------- Données ----------

@@ -506,3 +506,20 @@ body{padding-bottom:30px}.bottom-nav[hidden]{display:none}
 .priority-arrow{color:#e5c785;font-size:1.35rem}
 .priority-button:focus-visible{outline:2px solid #e5c785;outline-offset:3px}
 @media(max-width:560px){.priority-button{padding:10px 12px;gap:4px 8px}.priority-label{font-size:.67rem}}
+
+/* Portraits documentaires : photo entière (sans recadrage trompeur), légende nom et rôle. */
+.actor-panel{margin:16px 0 20px;padding:13px;border:1px solid #aa8d594f;border-radius:12px;background:var(--card)}
+.actor-panel h4{margin:0 0 12px;color:var(--olive)}
+.actor-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(126px,100%),1fr));gap:10px;align-items:start}
+.actor-card{margin:0;text-align:center;min-width:0;padding:6px;border-radius:8px;border:1px solid #aa8d5940}
+.actor-photo{display:block;width:100%;height:clamp(125px,25vw,186px);background:#101112;border-radius:6px;overflow:hidden}
+.actor-photo img{width:100%;height:100%;object-fit:contain;display:block}
+.actor-card figcaption{padding:9px 3px 4px;overflow-wrap:anywhere;line-height:1.35}
+.actor-card figcaption strong,.actor-card figcaption span{display:block}.actor-card figcaption strong{font-family:Georgia,serif;color:var(--ink)}.actor-card figcaption span{font-size:.82rem;color:var(--muted);margin-top:4px}
+.actor-no-photo{text-align:start;padding:9px 10px}
+.actor-sources{margin-top:9px;font-size:.73rem}
+.portrait-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:22px;align-items:start}
+.portrait-hero figure{margin:0;min-width:0;border:1px solid #ac925858;border-radius:12px;overflow:hidden;background:#101112}
+.portrait-hero figure img{width:100%;max-height:430px;object-fit:contain;display:block}.portrait-hero figure figcaption{padding:10px 12px;color:#e3c587;font:650 1.05rem Georgia,serif}.portrait-hero figure figcaption span{display:block;color:#d4d7da;font:500 .84rem system-ui,sans-serif;margin-top:3px}
+.portrait-role{color:var(--olive);font-weight:650}.portrait-block{margin:18px 0;padding:12px;border-top:1px solid #ad8b5655}.portrait-block h3{margin:0 0 8px;color:var(--olive)}.portrait-block ul{padding-inline-start:1.2rem;margin:0}.portrait-block li{padding:.35rem 0;line-height:1.5}
+@media(max-width:600px){.portrait-hero{grid-template-columns:1fr;gap:12px}.portrait-hero figure img{max-height:320px}.actor-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
