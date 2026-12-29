@@ -6,6 +6,12 @@ const clean=(x,n=120)=>typeof x==='string'&&!/[<>]/.test(x)?x.trim().slice(0,n):
 const urlOK=x=>/^https:\/\//.test(x||'');
 const openImage=i=>i&&urlOK(i.url)&&urlOK(i.link)&&urlOK(i.licenseUrl)&&i.credit&&/^(?:CC BY|CC0|Public domain|Domaine public)/i.test(i.license||'');
 const publicRole=/président|ministre|député|sénateur|maire|parlementaire|politicien|politique|porte.parole|chef de cabinet|chef de parti|secrétaire général|conseiller|ambassadeur|gouverneur|sportif|athlète|joueur|champion|écrivain|artiste|cinéaste|acteur|chercheur|scientifique|directeur|dirigeant|president|minister|politician|spokesperson|chief of staff|cabinet director|member of parliament|athlete|player|scientist|director|mayor|writer|actor/i;
+// Aucun portrait de personne ne peut être affiché sans identification dans le récit lui-même.
+export function actorInStory(a,story){
+ if(a?.kind!=='person')return true;
+ const name=norm(a.name),body=norm([story?.context,story?.summary,story?.plain].filter(Boolean).join(' '));
+ return !!name&&(' '+body+' ').includes(' '+name+' ');
+}
 export function extractActors(raw,items,indices){
  if(!Array.isArray(raw))return [];
  const seen=new Set(),allowed=new Set(indices),out=[];

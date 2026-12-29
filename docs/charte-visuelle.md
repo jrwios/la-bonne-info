@@ -28,3 +28,7 @@ La signature typographique LA BONNE INFO demeure un logotype dédié, indépenda
 ## Encadrement des articles
 
 Chaque article, y compris les récits culturels et le portrait du jour, est délimité par un filet argent fin, continu et légèrement arrondi. Le cadre sépare clairement les sujets sans ajouter de bandeau, de couleur flashy ni de relief agressif. L'image d'ouverture occupe toute la largeur intérieure du cadre.
+
+## Protagonistes et récit
+
+Aucun portrait de personne sans nom complet et rôle clair dans le texte de l'article : le lecteur doit comprendre pourquoi cette personne intervient, quelle action ou prise de position est rapportée et quelle source l'établit. Ce principe vaut pour tous les articles et les langues. La légende n'est pas un substitut à l'explication.
