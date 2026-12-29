@@ -2,8 +2,8 @@ name: Mise à jour de l'édition
 
 on:
   schedule:
-    # Collecte 30 minutes avant les rendez-vous de 05:45, 11:45 et 18:45.
-    - cron: '15 5,11,18 * * *'
+    # Collecte 1 heure avant les éditions de 07:00, 12:00, 19:00 et 00:00 (heure de Paris).
+    - cron: '58 5,10,17,22 * * *' # 62 min de marge, hors du pic GitHub de début d’heure
       timezone: 'Europe/Paris'
   workflow_dispatch:
 
