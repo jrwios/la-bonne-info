@@ -27,12 +27,13 @@
       }
     ],
     "image": {
-      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cuba_Nasa.jpg",
-      "credit": "NASA / MODIS · Cuba, 10 juin 2001 (image géographique d’archive)",
-      "link": "https://commons.wikimedia.org/wiki/File:Cuba_Nasa.jpg",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/White_House_at_night_in_Washington%2C_D.C.%2C_2012.JPG",
+      "credit": "Another Believer · Maison-Blanche, photo d’archive (2012) · CC BY-SA 3.0",
+      "link": "https://commons.wikimedia.org/wiki/File:White_House_at_night_in_Washington,_D.C.,_2012.JPG",
       "origin": "archive",
       "kind": "archive",
-      "license": "Public domain"
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
     },
     "actors": [
       {
@@ -178,6 +179,14 @@
           }
         }
       }
-    ]
+    ],
+    "summaryImage": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Cuba_Nasa.jpg",
+      "credit": "NASA / MODIS · Cuba, 10 juin 2001 (image géographique d’archive)",
+      "link": "https://commons.wikimedia.org/wiki/File:Cuba_Nasa.jpg",
+      "origin": "archive",
+      "kind": "archive",
+      "license": "Public domain"
+    }
   }
 }

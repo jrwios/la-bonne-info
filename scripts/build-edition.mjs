@@ -590,7 +590,7 @@ async function addImages(stories) {
       for(const a of cuba.actors||[])if(topic.toLowerCase().includes(a.name.split(' ').pop().toLowerCase())&&!s.actors.some(x=>x.name===a.name))s.actors.push(a);
     }
     const other=ranked.find(a=>a.link!==src?.link&&a.image&&a.image!==url&&!/portrait|entretien|interview|tacle|réaction|opinion/i.test(a.title));
-    s.summaryImage=!isCuba&&other?{url:other.image,credit:other.source,link:other.link,origin:'rss',kind:'source'}:null;
+    s.summaryImage=isCuba?(cuba.summaryImage||null):other?{url:other.image,credit:other.source,link:other.link,origin:'rss',kind:'source'}:null;
     delete s._items;delete s._factImageSources;
   }
 }
