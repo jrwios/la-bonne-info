@@ -6,6 +6,10 @@ on:
     - cron: '58 5,10,17,22 * * *' # 62 min de marge, hors du pic GitHub de début d’heure
       timezone: 'Europe/Paris'
   workflow_dispatch:
+  # Déclenchement de secours explicite, sans attendre le cron.
+  push:
+    branches: [main]
+    paths: ['.github/lbi-refresh-request.txt']
 
 permissions:
   contents: write
