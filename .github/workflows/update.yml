@@ -27,6 +27,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Tester les règles de sélection locale
+        run: node --test scripts/edition-quality.test.mjs
       - run: node scripts/build-edition.mjs
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

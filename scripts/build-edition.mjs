@@ -10,7 +10,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { buildDailyCulture } from './daily-culture.mjs';
 import { translateEdition } from './translate-edition.mjs';
-import {quality,usableStory,unique} from './edition-quality.mjs';
+import {quality,usableStory,unique,selectMontaiguLocal} from './edition-quality.mjs';
 import {classifyPriority,choosePriority} from './priority.mjs';
 import {extractActors,hydrateActorImages,buildDailyPortrait,actorInStory} from './portraits.mjs';
 import {factGraphic,rankImages} from './fact-images.mjs';
@@ -640,6 +640,7 @@ async function previous() { try { return JSON.parse(await readFile(new URL('data
 
 // ---------- Programme principal ----------
 const prev = await previous();
+const previousEdition = prev ? structuredClone(prev) : null; // Réserve intacte : la traduction modifie les objets de travail.
 const [fr, mo, localResults, communes] = await Promise.all([
   Promise.all(FEEDS.france.map(readFeed)),
   Promise.all(FEEDS.monde.map(readFeed)),
@@ -757,15 +758,18 @@ try { await translateEdition({edition,prev,claude,parseJson,HAS_AI}); } catch (e
 // Aucune traduction incomplète ni simple titre RSS ne remplit artificiellement les quotas.
 const recent=s=>s.sources?.some(x=>Number.isFinite(Date.parse(x.publishedAt))&&Date.parse(x.publishedAt)>=Date.now()-MAX_AGE_H*3600e3);
 const currentGeneral=unique([...edition.stories.france,...edition.stories.monde].filter(usableStory));
-const formerGeneral=[...(prev?.stories?.france||[]),...(prev?.stories?.monde||[])].filter(s=>usableStory(s)&&recent(s));
+const formerGeneral=[...(previousEdition?.stories?.france||[]),...(previousEdition?.stories?.monde||[])].filter(s=>usableStory(s)&&recent(s));
 const merged=unique([...currentGeneral,...formerGeneral]);
 edition.stories={france:merged.filter(s=>s.scope==='france'),monde:merged.filter(s=>s.scope==='monde')};
 if(!edition.lead||!merged.some(s=>s.id===edition.lead.storyId))edition.lead=prev?.lead&&merged.some(s=>s.id===prev.lead.storyId)?prev.lead:null;
-for(const code of Object.keys(edition.localEditions)){
- const part=edition.localEditions[code],old=prev?.localEditions?.[code]?.stories||[];
+for(const code of new Set([...Object.keys(edition.localEditions),...Object.keys(previousEdition?.localEditions||{})])){
+ const former=previousEdition?.localEditions?.[code],part=edition.localEditions[code]||{name:former?.name,stories:[]};
+ const old=former?.stories||[];
  const stillValid=s=>s.validUntil?s.validUntil>=today:recent(s);
- // La réserve locale relue a priorité sur des titres proches mais non traduits.
- part.stories=unique([...part.stories.filter(s=>usableStory(s)&&stillValid(s)),...old.filter(s=>usableStory(s)&&stillValid(s))]);
+ // Réserver d'abord les cinq niveaux/territoires obligatoires avec des
+ // données fraîches ou des sujets vérifiés non expirés de l'édition précédente.
+ part.stories=code==='52'?selectMontaiguLocal(part.stories||[],old,today,Date.now(),MAX_AGE_H):unique([...part.stories.filter(s=>usableStory(s)&&stillValid(s)),...old.filter(s=>usableStory(s)&&stillValid(s))]);
+ edition.localEditions[code]=part;
 }
 const visible=[...merged,...Object.values(edition.localEditions).flatMap(x=>x.stories),...edition.history,...edition.artworks,...[edition.song,edition.film,edition.portraitDay].filter(Boolean)];
 edition.priority=choosePriority(merged);

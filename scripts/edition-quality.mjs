@@ -14,6 +14,33 @@ const cultureFields=['title','who','what','where','when','how','why'];
 const translatedCulture=(x,l)=>{const t=x.i18n?.[l];return !!t&&cultureFields.every(k=>goodText(t[k]))&&(!x.context||(goodText(t.context)&&sentences(t.context,l)===3&&goodText(t.description)&&goodText(t.stake)))&&(!x.relation||goodText(t.relation));};
 export function unique(stories){const ids=new Set(),urls=new Set();return stories.filter(s=>{if(!s?.id||ids.has(s.id)||!s.sources?.some(sourceOK)||s.sources.some(x=>urls.has(x.link)))return false;ids.add(s.id);s.sources.forEach(x=>urls.add(x.link));return true;});}
 export const usableStory=s=>validStory(s)&&LANGS.every(l=>translatedStory(s,l));
+
+// Sélection des cinq emplacements locaux obligatoires avant les extras.
+// Une synthèse récente agrégeant plusieurs sources ne doit pas éliminer
+// toute une réserve de sujets distincts et encore valables.
+export function selectMontaiguLocal(fresh,reserve,today,now=Date.now(),maxAgeHours=36){
+ const stillValid=s=>s.validUntil?s.validUntil>=today:s.sources?.some(x=>Number.isFinite(Date.parse(x.publishedAt))&&Date.parse(x.publishedAt)>=now-maxAgeHours*3600e3);
+ const candidates=[...fresh,...reserve].filter(s=>usableStory(s)&&stillValid(s));
+ const requirements=[
+  s=>s.localArea?.level==='region'&&s.localArea.region==='52',
+  s=>s.localArea?.level==='department'&&s.localArea.department==='85',
+  ...Array(3).fill(s=>s.localArea?.level==='commune'&&s.localArea.communeCode==='85146')
+ ];
+ const pools=requirements.map(fn=>candidates.filter(fn));
+ function solve(i,chosen){
+  if(i===pools.length)return chosen;
+  for(const s of pools[i]){
+   if(unique([...chosen,s]).length!==chosen.length+1)continue;
+   const result=solve(i+1,[...chosen,s]);
+   if(result)return result;
+  }
+  return null;
+ }
+ const required=solve(0,[]);
+ // Si aucun ensemble conforme n'existe, quality bloque la publication.
+ return required||unique(candidates);
+}
+
 export function quality(edition){
  const problems=[];
  const general=unique([...(edition.stories?.france||[]),...(edition.stories?.monde||[])]);
