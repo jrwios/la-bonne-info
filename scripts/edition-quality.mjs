@@ -4,7 +4,7 @@ export const LANGS=['en','es','de','it','ar','zh'];
 const goodText=x=>typeof x==='string'&&x.trim().length>0;
 const sourceOK=s=>/^https:\/\//.test(s?.link||'');
 const imageOK=x=>!!x?.image?.url;
-const sentences=(x,l='fr')=>goodText(x)?Array.from(new Intl.Segmenter(l,{granularity:'sentence'}).segment(x)).filter(v=>v.segment.trim()).length:0;
+const sentences=(x,l='fr')=>goodText(x)?Array.from(new Intl.Segmenter(l,{granularity:'sentence'}).segment(l==='de'?x.replace(/(\d)\.(?=\s+(?:bis|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\b)/g,'$1'):x)).filter(v=>v.segment.trim()).length:0;
 const validStory=s=>goodText(s?.title)&&goodText(s?.summary)&&goodText(s?.plain)
  && sentences(s.context)===3&&s.stakes?.length===3&&s.stakes.every(goodText)
  && new Set(s.stakes).size===3&&s.sources?.some(sourceOK)&&imageOK(s);

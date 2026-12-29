@@ -7,7 +7,7 @@ const hash=x=>createHash('sha256').update(JSON.stringify(x)).digest('hex');
 const isString=x=>typeof x==='string';
 const safeText=x=>typeof x==='string' && !/[<>]/.test(x) && x.length<=8000;
 const fields=(x,keys)=>Object.fromEntries(keys.filter(k=>isString(x[k])).map(k=>[k,x[k]]));
-const contextCount=(s,l)=>Array.from(new Intl.Segmenter(l==='zh'?'zh-Hans':l,{granularity:'sentence'}).segment(s),x=>x.segment.trim()).filter(Boolean).length;
+const contextCount=(s,l)=>Array.from(new Intl.Segmenter(l==='zh'?'zh-Hans':l,{granularity:'sentence'}).segment(l==='de'?s.replace(/(\d)\.(?=\s+(?:bis|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\b)/g,'$1'):s),x=>x.segment.trim()).filter(Boolean).length;
 function numbers(s){
   // Conserver les chiffres substantiels, mais accepter les chiffres arabes
   // orientaux et les séparateurs de milliers usuels de la langue cible.
@@ -102,7 +102,9 @@ export async function translateEdition({edition,prev,claude,parseJson,HAS_AI,lan
       // est strictement le même. Les anciens formats sont validés également.
       const candidate=(originalMeta[lang]===e.fingerprint?originalI18n[lang]:null)||priorI18n[lang];
       // Les traductions relues de la réserve éditoriale locale sont déjà vérifiées et liées au texte français par empreinte. Les formats de dates (notamment chinois) diffèrent des chiffres français.
-      const editorial=e.x.editorialOrigin==='verified-local-pilot'&&originalMeta[lang]===e.fingerprint&&originalI18n[lang]&&['title','context','summary','plain'].every(k=>safeText(originalI18n[lang][k])&&originalI18n[lang][k].trim())&&Array.isArray(originalI18n[lang].stakes)&&originalI18n[lang].stakes.length===3&&originalI18n[lang].stakes.every(safeText);
+      const curated=['verified-local-pilot','verified-edition'].includes(e.x.editorialOrigin);
+      const structurallyValid=t=>t&&Object.entries(e.payload).every(([k,v])=>typeof v==='string'?safeText(t[k])&&(!v||!!t[k].trim()):Array.isArray(v)?Array.isArray(t[k])&&t[k].length===v.length&&t[k].every(safeText):v==null||t[k]&&typeof t[k]==='object');
+      const editorial=curated&&originalMeta[lang]===e.fingerprint&&structurallyValid(originalI18n[lang]);
       const saved=editorial?originalI18n[lang]:validate(e,candidate,lang);
       if(saved){e.x.i18n[lang]=saved;e.x.i18nMeta[lang]=e.fingerprint;cached++;}
       else missing.push(lang);
@@ -112,6 +114,7 @@ export async function translateEdition({edition,prev,claude,parseJson,HAS_AI,lan
   if(HAS_AI&&typeof claude==='function'){
     // Trois entrées maximum, moins si le texte multiplié par langues est long.
     // Les erreurs restent localisées à un lot, sans écraser un cache valide.
+    const batches=[];
     for(let i=0;i<jobs.length;){
       const batch=[]; let cost=0;
       while(i<jobs.length&&batch.length<3){
@@ -119,13 +122,16 @@ export async function translateEdition({edition,prev,claude,parseJson,HAS_AI,lan
         if(batch.length&&cost+weight>18000)break;
         batch.push(j);cost+=weight;i++;
       }
+      batches.push(batch);
+    }
+    const processBatch=async batch=>{
       const input=batch.map((j,k)=>({id:'i'+k,type:j.e.kind,languages:j.missing,fields:j.e.payload}));
       calls++;
       let output;
       try{output=await claude({role:'trans',system:SYSTEM,user:JSON.stringify({items:input}),maxTokens:16000,parse:parseJson});}
-      catch{continue;}
-      if(!Array.isArray(output?.items)||output.items.length!==input.length)continue;
-      if(new Set(output.items.map(x=>x?.id)).size!==input.length)continue;
+      catch{return;}
+      if(!Array.isArray(output?.items)||output.items.length!==input.length)return;
+      if(new Set(output.items.map(x=>x?.id)).size!==input.length)return;
       for(let k=0;k<batch.length;k++){
         const j=batch[k],r=output.items.find(x=>x?.id===input[k].id);
         if(!r||!r.translations||typeof r.translations!=='object')continue;
@@ -135,7 +141,10 @@ export async function translateEdition({edition,prev,claude,parseJson,HAS_AI,lan
           j.e.x.i18n[lang]=valid;j.e.x.i18nMeta[lang]=j.e.fingerprint;translated++;
         }
       }
-    }
+    };
+    let next=0;
+    const worker=async()=>{while(next<batches.length){const batch=batches[next++];await processBatch(batch);}};
+    await Promise.all([worker(),worker()]);
   }
   const availability=Object.fromEntries(selected.map(lang=>{
     const ready=current.filter(x=>x.x.i18n?.[lang]).length;
