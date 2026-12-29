@@ -1,10 +1,956 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-29",
-  "generatedAt": "2026-12-29T18:45:35.231Z",
+  "generatedAt": "2026-12-29T22:33:22.695Z",
   "status": "complète",
   "stories": {
     "france": [
+      {
+        "id": "ed-intercites-gel-20261229",
+        "scope": "france",
+        "topic": "economie",
+        "valence": "positive",
+        "editorialOrigin": "verified-edition",
+        "title": "Intercités : tarifs gelés en 2027 sur les lignes Paris-Clermont et Paris-Toulouse",
+        "context": "Les tarifs ferroviaires sont habituellement ajustés en janvier. Les deux lignes Intercités connaissent des difficultés récurrentes. Le ministère des Transports a annoncé un nouveau gel tarifaire.",
+        "summary": "Philippe Tabarot a annoncé le maintien des tarifs en 2027 sur les relations Paris-Clermont-Ferrand et Paris-Orléans-Limoges-Toulouse. Le ministère indique que l'inflation estimée à 1,9 % ne sera pas répercutée. La mesure concerne environ quatre millions de voyages annuels.",
+        "plain": "Les voyageurs de ces deux lignes ne subiront pas la hausse annuelle annoncée. Le gel ne signifie pas que tous les billets auront le même prix.",
+        "stakes": [
+          "Préserver le budget des usagers",
+          "Maintenir l'accès au rail dans les territoires desservis",
+          "Poursuivre la modernisation des lignes et améliorer leur fiabilité"
+        ],
+        "chart": null,
+        "actorRoles": [
+          "Ministre des Transports"
+        ],
+        "actorParties": [],
+        "i18n": {
+          "en": {
+            "title": "Intercités fares frozen in 2027 on Paris-Clermont and Paris-Toulouse routes",
+            "context": "Rail fares are usually adjusted in January. The two Intercités lines face recurring problems. The Transport Ministry announced another fare freeze.",
+            "summary": "Philippe Tabarot announced that fares will remain unchanged in 2027 on the Paris-Clermont-Ferrand and Paris-Orléans-Limoges-Toulouse routes. The ministry says estimated inflation of 1.9% will not be passed on. This measure concerns around four million annual journeys.",
+            "plain": "Travellers on these routes will not face the announced annual fare rise. A fare freeze does not mean all tickets will cost the same.",
+            "stakes": [
+              "Protect passengers' budgets",
+              "Preserve rail access in the regions served",
+              "Continue upgrading the lines and improve reliability"
+            ],
+            "chart": null,
+            "actorRoles": [
+              "Transport Minister"
+            ],
+            "actorParties": []
+          },
+          "es": {
+            "title": "Intercités: tarifas congeladas en 2027 en las líneas París-Clermont y París-Toulouse",
+            "context": "Las tarifas ferroviarias suelen ajustarse en enero. Las dos líneas Intercités sufren problemas recurrentes. El Ministerio de Transportes anunció una nueva congelación tarifaria.",
+            "summary": "Philippe Tabarot anunció el mantenimiento de las tarifas en 2027 en las líneas París-Clermont-Ferrand y París-Orléans-Limoges-Toulouse. El ministerio indica que no se repercutirá la inflación estimada del 1,9 %. La medida afecta a unos cuatro millones de viajes anuales.",
+            "plain": "Los viajeros de estas dos líneas no sufrirán el aumento anual anunciado. La congelación no significa que todos los billetes tengan el mismo precio.",
+            "stakes": [
+              "Proteger el presupuesto de los usuarios",
+              "Mantener el acceso ferroviario en las regiones atendidas",
+              "Continuar la modernización y mejorar la fiabilidad"
+            ],
+            "chart": null,
+            "actorRoles": [
+              "Ministro de Transportes"
+            ],
+            "actorParties": []
+          },
+          "de": {
+            "title": "Intercités: Preise 2027 auf den Strecken Paris-Clermont und Paris-Toulouse eingefroren",
+            "context": "Bahnpreise werden gewöhnlich im Januar angepasst. Die beiden Intercités-Strecken haben wiederkehrende Probleme. Das Verkehrsministerium kündigte einen weiteren Preisstopp an.",
+            "summary": "Philippe Tabarot kündigte an, dass die Preise 2027 auf den Strecken Paris-Clermont-Ferrand und Paris-Orléans-Limoges-Toulouse unverändert bleiben. Die geschätzte Inflation von 1,9 Prozent werde laut Ministerium nicht weitergegeben. Die Maßnahme betrifft rund vier Millionen Fahrten jährlich.",
+            "plain": "Fahrgäste dieser Strecken bleiben von der angekündigten jährlichen Preiserhöhung verschont. Der Preisstopp bedeutet nicht, dass alle Fahrkarten gleich viel kosten.",
+            "stakes": [
+              "Budgets der Fahrgäste schützen",
+              "Bahnzugang in den bedienten Regionen erhalten",
+              "Modernisierung fortsetzen und Zuverlässigkeit verbessern"
+            ],
+            "chart": null,
+            "actorRoles": [
+              "Verkehrsminister"
+            ],
+            "actorParties": []
+          },
+          "it": {
+            "title": "Intercités: tariffe bloccate nel 2027 sulle linee Parigi-Clermont e Parigi-Tolosa",
+            "context": "Le tariffe ferroviarie vengono normalmente aggiornate a gennaio. Le due linee Intercités hanno problemi ricorrenti. Il ministero dei Trasporti ha annunciato un nuovo blocco tariffario.",
+            "summary": "Philippe Tabarot ha annunciato tariffe invariate nel 2027 sulle linee Parigi-Clermont-Ferrand e Parigi-Orléans-Limoges-Tolosa. Il ministero indica che l'inflazione stimata dell'1,9% non sarà trasferita ai viaggiatori. La misura riguarda circa quattro milioni di viaggi annuali.",
+            "plain": "I viaggiatori delle due linee non subiranno l'aumento annuale annunciato. Il blocco non significa che tutti i biglietti costino uguale.",
+            "stakes": [
+              "Tutelare il bilancio dei viaggiatori",
+              "Mantenere l'accesso ferroviario dei territori serviti",
+              "Proseguire gli ammodernamenti e migliorare l'affidabilità"
+            ],
+            "chart": null,
+            "actorRoles": [
+              "Ministro dei Trasporti"
+            ],
+            "actorParties": []
+          },
+          "ar": {
+            "title": "تجميد أسعار قطارات إنترسيتي في 2027 على خطي باريس-كليرمون وباريس-تولوز",
+            "context": "تُعدّل أسعار القطارات عادة في يناير. ويواجه خطا إنترسيتي مشكلات متكررة. وأعلنت وزارة النقل تجميد الأسعار مرة أخرى.",
+            "summary": "أعلن فيليب تابارو تثبيت الأسعار عام 2027 على خطي باريس-كليرمون فيران وباريس-أورليان-ليموج-تولوز. وأوضحت الوزارة أن التضخم المقدر بنحو 1.9 بالمئة لن ينعكس على الأسعار. ويخص الإجراء نحو أربعة ملايين رحلة سنويا.",
+            "plain": "لن يخضع ركاب الخطين للزيادة السنوية المعلنة. ولا يعني التجميد أن جميع التذاكر ستباع بالسعر نفسه.",
+            "stakes": [
+              "حماية ميزانيات المسافرين",
+              "الحفاظ على خدمات القطارات في المناطق المعنية",
+              "مواصلة تحديث الخطوط وتحسين موثوقيتها"
+            ],
+            "chart": null,
+            "actorRoles": [
+              "وزير النقل"
+            ],
+            "actorParties": []
+          },
+          "zh": {
+            "title": "城际列车：巴黎—克莱蒙与巴黎—图卢兹线路2027年票价冻结",
+            "context": "铁路票价通常在一月调整。两条城际线路反复出现运营问题。交通部宣布再次冻结票价。",
+            "summary": "菲利普·塔巴罗宣布巴黎—克莱蒙费朗和巴黎—奥尔良—利摩日—图卢兹线路2027年票价维持不变。交通部表示预计1.9%的通胀不会转嫁给乘客。该措施涉及每年约四百万次出行。",
+            "plain": "这两条线路的乘客不会面对宣布的年度票价上涨。冻结并不意味着所有车票价格相同。",
+            "stakes": [
+              "保护乘客预算",
+              "维持沿线地区铁路出行服务",
+              "继续升级线路并提高可靠性"
+            ],
+            "chart": null,
+            "actorRoles": [
+              "交通部长"
+            ],
+            "actorParties": []
+          }
+        },
+        "sources": [
+          {
+            "name": "TF1 Info",
+            "title": "Lignes Paris-Clermont-Ferrand et Paris-Toulouse : les tarifs resteront gelés en 2027",
+            "link": "https://www.tf1info.fr/transports/lignes-paris-clermont-ferrand-et-paris-toulouse-les-tarifs-resteront-geles-en-2027-2485450.html",
+            "publishedAt": "2026-12-29",
+            "country": "FR",
+            "lang": "fr"
+          },
+          {
+            "name": "Le Figaro",
+            "title": "Les tarifs des trains Intercités Paris-Clermont et Paris-Toulouse restent gelés en 2027, annonce le gouvernement",
+            "link": "https://www.lefigaro.fr/societes/les-tarifs-des-trains-intercites-paris-clermont-et-paris-toulouse-restent-geles-en-2027-annonce-le-gouvernement-20261229",
+            "publishedAt": "2026-12-29T14:04:00Z",
+            "country": "FR",
+            "lang": "fr"
+          }
+        ],
+        "actors": [
+          {
+            "kind": "person",
+            "name": "Philippe Tabarot",
+            "role": "Ministre des Transports",
+            "nationality": "FR",
+            "sourceUrl": "https://www.tf1info.fr/transports/lignes-paris-clermont-ferrand-et-paris-toulouse-les-tarifs-resteront-geles-en-2027-2485450.html",
+            "image": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Philippe_Tabarot%2C_2025_%28cropped%29.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Philippe_Tabarot,_2025_(cropped).jpg",
+              "credit": "Nicolas Kovarik / Union européenne, 2025, EC Audiovisual Service, recadrage Wikimedia",
+              "license": "CC BY 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "kind": "archive",
+              "origin": "archive"
+            },
+            "i18n": {
+              "en": {
+                "name": "Philippe Tabarot",
+                "role": "Transport Minister"
+              },
+              "es": {
+                "name": "Philippe Tabarot",
+                "role": "Ministro de Transportes"
+              },
+              "de": {
+                "name": "Philippe Tabarot",
+                "role": "Verkehrsminister"
+              },
+              "it": {
+                "name": "Philippe Tabarot",
+                "role": "Ministro dei Trasporti"
+              },
+              "ar": {
+                "name": "Philippe Tabarot",
+                "role": "وزير النقل"
+              },
+              "zh": {
+                "name": "Philippe Tabarot",
+                "role": "交通部长"
+              }
+            }
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/BB_26015_et_Intercit%C3%A9s_pour_Clermont-Ferrand_%C3%A0_Paris_%28juillet_2025%29.JPG/1280px-BB_26015_et_Intercit%C3%A9s_pour_Clermont-Ferrand_%C3%A0_Paris_%28juillet_2025%29.JPG",
+          "link": "https://commons.wikimedia.org/wiki/File:BB_26015_et_Intercit%C3%A9s_pour_Clermont-Ferrand_%C3%A0_Paris_(juillet_2025).JPG",
+          "credit": "Florian Pépellin / Wikimedia Commons — Intercités Paris-Clermont, juillet 2025, photo d'archive",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "kind": "archive",
+          "origin": "archive"
+        },
+        "i18nMeta": {
+          "en": "941b6a49674174c7ff7a7ae699afc691a73883b615f8184dfb43fe7065717651",
+          "es": "941b6a49674174c7ff7a7ae699afc691a73883b615f8184dfb43fe7065717651",
+          "de": "941b6a49674174c7ff7a7ae699afc691a73883b615f8184dfb43fe7065717651",
+          "it": "941b6a49674174c7ff7a7ae699afc691a73883b615f8184dfb43fe7065717651",
+          "ar": "941b6a49674174c7ff7a7ae699afc691a73883b615f8184dfb43fe7065717651",
+          "zh": "941b6a49674174c7ff7a7ae699afc691a73883b615f8184dfb43fe7065717651"
+        }
+      },
+      {
+        "id": "ed-covid-long-decret-20261229",
+        "scope": "france",
+        "topic": "sante",
+        "valence": "positive",
+        "editorialOrigin": "verified-edition",
+        "title": "Covid long : un décret fixe le cadre d'une plateforme de suivi",
+        "context": "Des symptômes peuvent persister après une infection au Covid-19. Une loi de 2022 prévoit une plateforme gratuite de suivi. Son décret d'application est paru ce 29 décembre.",
+        "summary": "Le dispositif permettra aux personnes concernées de signaler leurs symptômes dans leur espace numérique de santé et de remplir un questionnaire sur Santé.fr. Le décret fixe ce cadre ; il ne signifie pas que tous les services sont déjà opérationnels.",
+        "plain": "Une étape réglementaire concrète est franchie pour mieux orienter les personnes souffrant de Covid long.",
+        "stakes": [
+          "Améliorer l'orientation vers les soins",
+          "Faciliter le suivi des symptômes persistants",
+          "Garantir la confidentialité des données de santé"
+        ],
+        "chart": null,
+        "actorRoles": [],
+        "actorParties": [],
+        "i18n": {
+          "en": {
+            "title": "Long Covid: decree establishes a framework for a follow-up platform",
+            "context": "Symptoms can persist after a Covid-19 infection. A 2022 law provides for a free follow-up platform. Its implementing decree was published on 29 December.",
+            "summary": "The scheme will allow people affected to report symptoms in their digital health account and complete a questionnaire on Santé.fr. The decree establishes the framework; it does not mean every service is already operational.",
+            "plain": "A concrete regulatory step has been taken to improve guidance for people with long Covid.",
+            "stakes": [
+              "Improve access to appropriate care",
+              "Facilitate follow-up of persistent symptoms",
+              "Safeguard health data confidentiality"
+            ],
+            "chart": null,
+            "actorRoles": [],
+            "actorParties": []
+          },
+          "es": {
+            "title": "Covid persistente: decreto fija el marco de una plataforma de seguimiento",
+            "context": "Los síntomas pueden persistir tras una infección por Covid-19. Una ley de 2022 prevé una plataforma gratuita de seguimiento. Su decreto de aplicación se publicó el 29 de diciembre.",
+            "summary": "El sistema permitirá comunicar síntomas en el espacio digital de salud y completar un cuestionario en Santé.fr. El decreto establece el marco, pero no significa que todos los servicios funcionen ya.",
+            "plain": "Se ha dado un paso reglamentario concreto para orientar mejor a las personas con Covid persistente.",
+            "stakes": [
+              "Mejorar la orientación hacia la atención sanitaria",
+              "Facilitar el seguimiento de síntomas persistentes",
+              "Garantizar la confidencialidad de los datos médicos"
+            ],
+            "chart": null,
+            "actorRoles": [],
+            "actorParties": []
+          },
+          "de": {
+            "title": "Long Covid: Verordnung schafft Rahmen für eine Betreuungsplattform",
+            "context": "Nach einer Covid-19-Infektion können Symptome fortbestehen. Ein Gesetz von 2022 sieht eine kostenlose Betreuungsplattform vor. Die Durchführungsverordnung erschien am 29. Dezember.",
+            "summary": "Betroffene sollen ihre Symptome im digitalen Gesundheitskonto melden und einen Fragebogen auf Santé.fr ausfüllen können. Die Verordnung schafft den Rahmen; nicht alle Dienste sind damit bereits verfügbar.",
+            "plain": "Ein konkreter rechtlicher Schritt verbessert perspektivisch die Versorgung von Menschen mit Long Covid.",
+            "stakes": [
+              "Bessere Orientierung im Gesundheitswesen",
+              "Nachverfolgung anhaltender Symptome erleichtern",
+              "Vertraulichkeit von Gesundheitsdaten gewährleisten"
+            ],
+            "chart": null,
+            "actorRoles": [],
+            "actorParties": []
+          },
+          "it": {
+            "title": "Long Covid: un decreto definisce la piattaforma di monitoraggio",
+            "context": "I sintomi possono persistere dopo un'infezione da Covid-19. Una legge del 2022 prevede una piattaforma gratuita di monitoraggio. Il decreto attuativo è stato pubblicato il 29 dicembre.",
+            "summary": "Le persone interessate potranno segnalare i sintomi nello spazio sanitario digitale e compilare un questionario su Santé.fr. Il decreto definisce il quadro, ma non significa che tutti i servizi siano già operativi.",
+            "plain": "È stato compiuto un passo normativo concreto per orientare meglio chi soffre di Long Covid.",
+            "stakes": [
+              "Migliorare l'orientamento alle cure",
+              "Agevolare il monitoraggio dei sintomi persistenti",
+              "Garantire la riservatezza dei dati sanitari"
+            ],
+            "chart": null,
+            "actorRoles": [],
+            "actorParties": []
+          },
+          "ar": {
+            "title": "كوفيد طويل الأمد: مرسوم يحدد إطار منصة المتابعة",
+            "context": "قد تستمر الأعراض بعد الإصابة بكوفيد-19. وينص قانون 2022 على منصة متابعة مجانية. ونُشر المرسوم التنفيذي في 29 ديسمبر.",
+            "summary": "سيسمح النظام للمرضى بالإبلاغ عن الأعراض في حسابهم الصحي الرقمي وملء استبيان على موقع Santé.fr. يحدد المرسوم الإطار، ولا يعني أن جميع الخدمات تعمل بالفعل.",
+            "plain": "تم اتخاذ خطوة تنظيمية ملموسة لتحسين توجيه المصابين بكوفيد طويل الأمد.",
+            "stakes": [
+              "تحسين التوجيه نحو الرعاية الصحية",
+              "تسهيل متابعة الأعراض المستمرة",
+              "ضمان سرية البيانات الصحية"
+            ],
+            "chart": null,
+            "actorRoles": [],
+            "actorParties": []
+          },
+          "zh": {
+            "title": "长新冠：法令确定随访平台框架",
+            "context": "感染COVID-19后可能出现持续症状。2022年的法律规定建立免费随访平台。相关实施法令于十二月29日公布。",
+            "summary": "患者将能在数字健康账户中报告症状，并在Santé.fr网站填写问卷。法令确定了制度框架，但并不意味着所有服务已经启用。",
+            "plain": "这一监管措施为改善长新冠患者的就医指导迈出实质性一步。",
+            "stakes": [
+              "改善就医指导",
+              "促进持续症状随访",
+              "保护健康数据隐私"
+            ],
+            "chart": null,
+            "actorRoles": [],
+            "actorParties": []
+          }
+        },
+        "sources": [
+          {
+            "name": "Sud Radio / AFP",
+            "title": "Covid long : la plateforme permettant l'information et le suivi des malades voit enfin le jour",
+            "link": "https://www.sudradio.fr/societe/covid-long-la-plateforme-permettant-linformation-et-le-suivi-des-malades-voit-enfin-le-jour",
+            "publishedAt": "2026-12-29T16:30:00Z",
+            "country": "FR",
+            "lang": "fr"
+          },
+          {
+            "name": "Le Figaro",
+            "title": "Covid long : l’État acte la création de la plateforme permettant l'information et le suivi des malades",
+            "link": "https://sante.lefigaro.fr/social/sante-publique/covid-long-l-etat-acte-la-creation-de-la-plateforme-permettant-l-information-et-le-suivi-des-malades-20261229",
+            "publishedAt": "2026-12-29",
+            "country": "FR",
+            "lang": "fr"
+          }
+        ],
+        "actors": [],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Doctor_examines_patient_with_stethoscope.jpg/1280px-Doctor_examines_patient_with_stethoscope.jpg",
+          "link": "https://commons.wikimedia.org/wiki/File:Doctor_examines_patient_with_stethoscope.jpg",
+          "credit": "National Institutes of Health / Wikimedia Commons — consultation médicale, illustration d'archive, pas un patient identifié Covid long",
+          "kind": "archive",
+          "origin": "archive",
+          "license": "Domaine public",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+        },
+        "i18nMeta": {
+          "en": "d52ea972b4f5639c9da76ca92f1e6f3aae2cbb5df97e99daaa2ad33ce903350d",
+          "es": "d52ea972b4f5639c9da76ca92f1e6f3aae2cbb5df97e99daaa2ad33ce903350d",
+          "de": "d52ea972b4f5639c9da76ca92f1e6f3aae2cbb5df97e99daaa2ad33ce903350d",
+          "it": "d52ea972b4f5639c9da76ca92f1e6f3aae2cbb5df97e99daaa2ad33ce903350d",
+          "ar": "d52ea972b4f5639c9da76ca92f1e6f3aae2cbb5df97e99daaa2ad33ce903350d",
+          "zh": "d52ea972b4f5639c9da76ca92f1e6f3aae2cbb5df97e99daaa2ad33ce903350d"
+        }
+      },
+      {
+        "id": "ed-fuligule-moratoire-20261229",
+        "scope": "france",
+        "topic": "environnement",
+        "valence": "positive",
+        "editorialOrigin": "verified-edition",
+        "title": "Fuligule milouin : un moratoire de chasse ordonné pour protéger l'espèce",
+        "context": "Le fuligule milouin est un canard plongeur en déclin. Le Conseil d'État a ordonné la suspension de sa chasse. Le moratoire nécessite encore un arrêté ministériel.",
+        "summary": "Dans une décision du 16 décembre, le Conseil d'État a demandé au gouvernement de suspendre la chasse du fuligule milouin. La Fédération des chasseurs de Seine-et-Marne rappelle que la chasse reste autorisée avant publication de l'arrêté. Le suivi des populations sera décisif.",
+        "plain": "La justice administrative a engagé une mesure de protection nationale. La suspension effective dépend de la publication de l'arrêté.",
+        "stakes": [
+          "Protéger les populations de l'espèce",
+          "Appuyer les décisions sur les données naturalistes",
+          "Informer les chasseurs des règles en vigueur"
+        ],
+        "chart": null,
+        "actorRoles": [],
+        "actorParties": [],
+        "i18n": {
+          "en": {
+            "title": "Common pochard: hunting moratorium ordered to protect the species",
+            "context": "The common pochard is a declining diving duck. The Council of State ordered hunting to be suspended. The moratorium still requires a ministerial order.",
+            "summary": "In its decision of 16 December, the Council of State instructed the government to suspend common pochard hunting. The Seine-et-Marne hunters' federation notes that hunting remains permitted until the order is published. Monitoring populations will be crucial.",
+            "plain": "The administrative court has initiated a nationwide protection measure. Effective suspension depends on publication of the order.",
+            "stakes": [
+              "Protect populations of the species",
+              "Base decisions on wildlife monitoring data",
+              "Inform hunters about the rules in force"
+            ],
+            "chart": null,
+            "actorRoles": [],
+            "actorParties": []
+          },
+          "es": {
+            "title": "Porrón europeo: ordenada una moratoria de caza para proteger la especie",
+            "context": "El porrón europeo es un pato buceador en declive. El Consejo de Estado ordenó suspender su caza. La moratoria aún requiere una orden ministerial.",
+            "summary": "En su decisión del 16 de diciembre, el Consejo de Estado ordenó al gobierno suspender la caza del porrón europeo. La federación de cazadores de Seine-et-Marne recuerda que la caza sigue autorizada hasta publicarse la orden. El seguimiento de las poblaciones será decisivo.",
+            "plain": "La justicia administrativa ha iniciado una medida de protección nacional. La suspensión efectiva depende de la publicación de la orden.",
+            "stakes": [
+              "Proteger las poblaciones de la especie",
+              "Basar las decisiones en datos naturalistas",
+              "Informar a los cazadores de las normas vigentes"
+            ],
+            "chart": null,
+            "actorRoles": [],
+            "actorParties": []
+          },
+          "de": {
+            "title": "Tafelente: Jagdmoratorium zum Schutz der Art angeordnet",
+            "context": "Die Tafelente ist eine Tauchente mit rückläufigem Bestand. Der Staatsrat ordnete die Aussetzung ihrer Bejagung an. Für das Moratorium ist noch ein Ministerialerlass erforderlich.",
+            "summary": "Mit seiner Entscheidung vom 16. Dezember verpflichtete der Staatsrat die Regierung, die Jagd auf Tafelenten auszusetzen. Der Jagdverband von Seine-et-Marne weist darauf hin, dass die Jagd bis zur Veröffentlichung des Erlasses zulässig bleibt. Die Beobachtung der Bestände wird entscheidend sein.",
+            "plain": "Das Verwaltungsgericht hat eine landesweite Schutzmaßnahme eingeleitet. Die tatsächliche Aussetzung hängt von der Veröffentlichung des Erlasses ab.",
+            "stakes": [
+              "Bestände der Art schützen",
+              "Entscheidungen auf Naturbeobachtungsdaten stützen",
+              "Jäger über geltende Regeln informieren"
+            ],
+            "chart": null,
+            "actorRoles": [],
+            "actorParties": []
+          },
+          "it": {
+            "title": "Moriglione: ordinata una moratoria sulla caccia per proteggere la specie",
+            "context": "Il moriglione è un'anatra tuffatrice in declino. Il Consiglio di Stato ha ordinato la sospensione della caccia. La moratoria richiede ancora un decreto ministeriale.",
+            "summary": "Nella decisione del 16 dicembre, il Consiglio di Stato ha chiesto al governo di sospendere la caccia al moriglione. La federazione dei cacciatori di Seine-et-Marne ricorda che la caccia resta autorizzata fino alla pubblicazione del decreto. Il monitoraggio delle popolazioni sarà decisivo.",
+            "plain": "La giustizia amministrativa ha avviato una misura di tutela nazionale. La sospensione effettiva dipende dalla pubblicazione del decreto.",
+            "stakes": [
+              "Proteggere le popolazioni della specie",
+              "Fondare le decisioni sui dati naturalistici",
+              "Informare i cacciatori sulle norme in vigore"
+            ],
+            "chart": null,
+            "actorRoles": [],
+            "actorParties": []
+          },
+          "ar": {
+            "title": "البط الغطاس: أمر بوقف الصيد لحماية النوع",
+            "context": "يتراجع عدد البط الغطاس من نوع البوشار الشائع. وأمر مجلس الدولة بوقف صيده. ولا يزال الوقف يتطلب قرارا وزاريا.",
+            "summary": "في قراره الصادر في 16 ديسمبر أمر مجلس الدولة الحكومة بوقف صيد هذا البط. وتذكر هيئة الصيادين في سين إيه مارن بأن الصيد يبقى مسموحا قبل نشر القرار. وستكون مراقبة أعداد الطيور حاسمة.",
+            "plain": "بدأ القضاء الإداري إجراء وطنيا للحماية. ويتوقف دخول التعليق الفعلي حيز التنفيذ على نشر القرار.",
+            "stakes": [
+              "حماية أعداد هذا النوع",
+              "بناء القرارات على بيانات رصد الطبيعة",
+              "إبلاغ الصيادين بالقواعد السارية"
+            ],
+            "chart": null,
+            "actorRoles": [],
+            "actorParties": []
+          },
+          "zh": {
+            "title": "红头潜鸭：法国下令暂停猎捕以保护物种",
+            "context": "红头潜鸭是一种数量下降的潜水鸭。法国最高行政法院下令暂停猎捕。暂停措施仍需发布部长令。",
+            "summary": "法国最高行政法院在十二月16日的裁决中要求政府暂停猎捕红头潜鸭。塞纳-马恩省猎人联合会提醒，在部长令发布之前仍可依法猎捕。持续监测种群数量将十分重要。",
+            "plain": "行政司法机关已启动全国性保护措施。正式暂停取决于部长令的发布。",
+            "stakes": [
+              "保护物种种群",
+              "根据自然监测数据制定决策",
+              "向猎人明确现行规定"
+            ],
+            "chart": null,
+            "actorRoles": [],
+            "actorParties": []
+          }
+        },
+        "sources": [
+          {
+            "name": "Fédération des chasseurs de Seine-et-Marne",
+            "title": "Fuligule milouin : la chasse reste autorisée dans l’attente de l’arrêté instaurant le moratoire",
+            "link": "https://www.fdc77.fr/fuligule-milouin-chasse-autorisee-moratoire/",
+            "publishedAt": "2026-12-29",
+            "country": "FR",
+            "lang": "fr"
+          },
+          {
+            "name": "Ouest-France / Passion Aquitaine",
+            "title": "Le Conseil d'État ordonne d'arrêter de chasser ce canard",
+            "link": "https://passion-aquitaine.ouest-france.fr/fuligule-milouin-moratoire-chasse-conseil-etat/",
+            "publishedAt": "2026-12-28T06:30:00Z",
+            "country": "FR",
+            "lang": "fr"
+          },
+          {
+            "name": "Conseil d'État",
+            "title": "Décision n° 507719 du 16 décembre 2026",
+            "link": "https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2026-12-16/507719",
+            "publishedAt": "2026-12-16",
+            "country": "FR",
+            "lang": "fr"
+          }
+        ],
+        "actors": [],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Aythya_ferina_France.jpg/1280px-Aythya_ferina_France.jpg",
+          "link": "https://commons.wikimedia.org/wiki/File:Aythya_ferina_France.jpg",
+          "credit": "Sébastien Bertru / Wikimedia Commons — fuligule milouin, photo d'archive 2010 en France",
+          "kind": "archive",
+          "origin": "archive",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+        },
+        "i18nMeta": {
+          "en": "31a1bab975697e6c1eddb99be562b5fd149f04f737c7090ef1185461f6333894",
+          "es": "31a1bab975697e6c1eddb99be562b5fd149f04f737c7090ef1185461f6333894",
+          "de": "31a1bab975697e6c1eddb99be562b5fd149f04f737c7090ef1185461f6333894",
+          "it": "31a1bab975697e6c1eddb99be562b5fd149f04f737c7090ef1185461f6333894",
+          "ar": "31a1bab975697e6c1eddb99be562b5fd149f04f737c7090ef1185461f6333894",
+          "zh": "31a1bab975697e6c1eddb99be562b5fd149f04f737c7090ef1185461f6333894"
+        }
+      },
+      {
+        "id": "editorial-antai-20261229",
+        "scope": "france",
+        "topic": "justice",
+        "valence": "negative",
+        "editorialOrigin": "verified-edition",
+        "sources": [
+          {
+            "name": "RMC",
+            "title": "Amendes : un délai de tolérance après la suspension du paiement en ligne",
+            "link": "https://rmc.bfmtv.com/actualites/police-justice/info-rmc-suspicion-de-cyberattaque-du-systeme-de-telepaiement-des-amendes-un-delai-de-tolerance-accoorde-pour-payer-en-ligne_AN-202612280387.html",
+            "publishedAt": "2026-12-28T16:40:00Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Parisien",
+            "title": "Tolérance de paiement après une suspicion de cyberattaque",
+            "link": "https://www.leparisien.fr/economie/un-delai-de-tolerance-accorde-pour-payer-ses-amendes-sur-le-site-de-lantai-apres-une-suspicion-de-cyberattaque-29-12-2026-GZOELKLCEBGLNH2GRK63QKJZCI.php",
+            "publishedAt": "2026-12-29",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Le Figaro",
+            "title": "Bercy confirme une tolérance de paiement",
+            "link": "https://www.lefigaro.fr/conjoncture/bercy-accorde-un-delai-de-tolerance-pour-payer-les-amendes-en-ligne-apres-une-suspicion-de-cyberattaque-20261229",
+            "publishedAt": "2026-12-29",
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bercy_Minist%C3%A8re_des_Finances.JPG/960px-Bercy_Minist%C3%A8re_des_Finances.JPG",
+          "link": "https://commons.wikimedia.org/wiki/File:Bercy_Minist%C3%A8re_des_Finances.JPG",
+          "credit": "Dinkum — ministère des Finances à Bercy, photo d’archive, CC0",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "kind": "archive",
+          "origin": "archive"
+        },
+        "actors": [],
+        "background": [],
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "title": "Le paiement en ligne des amendes suspendu, Bercy annonce une tolérance",
+        "context": "Le télépaiement national des amendes est indisponible depuis le 24 décembre. Une cyberattaque est soupçonnée, mais non confirmée. L’administration prépare un délai supplémentaire.",
+        "summary": "La Direction générale des finances publiques confirme qu'elle tiendra compte de la durée d'indisponibilité pour les personnes empêchées de payer à temps. Les modalités précises restent à publier. D'autres moyens de règlement figurent sur les avis de contravention.",
+        "plain": "Un incident informatique empêche de régler les amendes en ligne. L’administration prévoit de ne pas pénaliser les personnes concernées.",
+        "stakes": [
+          "Continuité des services publics numériques",
+          "Éviter des majorations injustifiées",
+          "Comprendre et sécuriser le système"
+        ],
+        "i18n": {
+          "en": {
+            "title": "Online fines payment suspended; Treasury announces a grace period",
+            "context": "The national online fines payment service has been unavailable since 24 December. A cyberattack is suspected but not confirmed. The authorities are preparing an extension.",
+            "summary": "The public finance directorate confirms it will take account of the outage when people could not pay in time. Precise arrangements remain to be published. Alternative payment methods appear on the penalty notices.",
+            "plain": "An IT incident prevents online payment of fines. The authorities intend not to penalise affected people.",
+            "stakes": [
+              "Continuity of digital public services",
+              "Avoid unjustified surcharges",
+              "Identify and secure the system"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "es": {
+            "title": "Suspendido el pago de multas por internet; Hacienda anuncia un plazo de gracia",
+            "context": "El servicio nacional de pago de multas en línea no funciona desde el 24 de diciembre. Se sospecha un ciberataque, sin confirmación. La administración prepara una prórroga.",
+            "summary": "La Dirección General de Finanzas Públicas confirma que tendrá en cuenta la interrupción para quienes no pudieron pagar a tiempo. Los detalles aún deben publicarse. Los avisos de multa indican otros métodos de pago.",
+            "plain": "Una incidencia informática impide pagar multas por internet. La administración prevé no penalizar a los afectados.",
+            "stakes": [
+              "Continuidad de los servicios públicos digitales",
+              "Evitar recargos injustificados",
+              "Identificar y proteger el sistema"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "de": {
+            "title": "Onlinezahlung von Bußgeldern ausgesetzt; Finanzverwaltung kündigt Kulanzfrist an",
+            "context": "Die landesweite Onlinezahlung von Bußgeldern ist seit dem 24. Dezember nicht verfügbar. Ein Cyberangriff wird vermutet, ist aber nicht bestätigt. Die Verwaltung bereitet eine Fristverlängerung vor.",
+            "summary": "Die Finanzverwaltung bestätigt, dass sie bei verhinderten rechtzeitigen Zahlungen die Dauer des Ausfalls berücksichtigen wird. Die Einzelheiten stehen noch aus. Andere Zahlungswege stehen auf den Bußgeldbescheiden.",
+            "plain": "Eine IT-Störung verhindert die Onlinezahlung von Bußgeldern. Die Verwaltung will Betroffene nicht benachteiligen.",
+            "stakes": [
+              "Kontinuität digitaler öffentlicher Dienste",
+              "Ungerechtfertigte Zuschläge vermeiden",
+              "Ursache ermitteln und System absichern"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "it": {
+            "title": "Pagamento online delle multe sospeso; il Tesoro annuncia una proroga",
+            "context": "Il servizio nazionale di pagamento online delle multe non funziona dal 24 dicembre. Si sospetta un attacco informatico, non ancora confermato. L'amministrazione prepara una proroga.",
+            "summary": "La Direzione generale delle finanze pubbliche conferma che terrà conto della durata del disservizio per chi non ha potuto pagare in tempo. Le modalità precise devono ancora essere pubblicate. Altri metodi di pagamento sono indicati sui verbali.",
+            "plain": "Un problema informatico impedisce il pagamento online delle multe. L'amministrazione intende non penalizzare gli interessati.",
+            "stakes": [
+              "Continuità dei servizi pubblici digitali",
+              "Evitare maggiorazioni ingiustificate",
+              "Individuare il problema e proteggere il sistema"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "ar": {
+            "title": "تعليق دفع المخالفات عبر الإنترنت ووزارة المالية تعلن مهلة إضافية",
+            "context": "توقفت خدمة دفع المخالفات الوطنية عبر الإنترنت منذ 24 ديسمبر. هناك اشتباه بهجوم إلكتروني لكنه غير مؤكد. تعد الإدارة مهلة إضافية.",
+            "summary": "تؤكد المديرية العامة للمالية العامة أنها ستراعي مدة التعطل بالنسبة إلى من تعذر عليهم الدفع في الموعد. لم تنشر بعد التفاصيل الدقيقة. تتضمن إشعارات المخالفات وسائل دفع أخرى.",
+            "plain": "خلل معلوماتي يمنع دفع المخالفات عبر الإنترنت. تعتزم الإدارة عدم معاقبة المتضررين.",
+            "stakes": [
+              "استمرارية الخدمات العامة الرقمية",
+              "تفادي الزيادات غير المبررة",
+              "تحديد الخلل وتأمين النظام"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "zh": {
+            "title": "网上缴纳罚款服务暂停，财政部门宣布宽限期",
+            "context": "全国网上缴纳罚款服务自十二月24日起无法使用。有关网络攻击的怀疑尚未得到证实。政府正准备延长缴款期限。",
+            "summary": "公共财政总局证实，将在无法按时缴款的情况下考虑服务中断的持续时间。具体安排尚未公布。罚款通知上列有其他付款方式。",
+            "plain": "信息系统故障导致无法在线缴纳罚款。政府计划不让受影响者因此受罚。",
+            "stakes": [
+              "保持数字公共服务连续性",
+              "避免不合理的附加罚款",
+              "查明故障并保护系统"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          }
+        },
+        "i18nMeta": {
+          "en": "ec133124f8297db7a3e3dba990691d684d174a22b66b2087fb8dad8981d50965",
+          "es": "ec133124f8297db7a3e3dba990691d684d174a22b66b2087fb8dad8981d50965",
+          "de": "ec133124f8297db7a3e3dba990691d684d174a22b66b2087fb8dad8981d50965",
+          "it": "ec133124f8297db7a3e3dba990691d684d174a22b66b2087fb8dad8981d50965",
+          "ar": "ec133124f8297db7a3e3dba990691d684d174a22b66b2087fb8dad8981d50965",
+          "zh": "ec133124f8297db7a3e3dba990691d684d174a22b66b2087fb8dad8981d50965"
+        }
+      },
+      {
+        "id": "editorial-gaz-janvier2027-20261229",
+        "scope": "france",
+        "topic": "economie",
+        "valence": "negative",
+        "editorialOrigin": "verified-edition",
+        "sources": [
+          {
+            "name": "Europe 1",
+            "title": "Gaz, transports et tarifs : les hausses du 1er janvier",
+            "link": "https://www.europe1.fr/societe/gaz-assurances-transports-timbres-voici-tout-ce-qui-va-augmenter-au-1er-janvier-2027-1264816",
+            "publishedAt": "2026-12-29",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "CRE",
+            "title": "Le prix repère de vente de gaz augmente de 3,9 % TTC au 1er janvier 2027",
+            "link": "https://www.cre.fr/actualites/toute-lactualite/le-prix-repere-de-vente-de-gaz-augmente-de-39-ttc-au-1er-janvier-2027.html",
+            "publishedAt": null,
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Gazpar_%282%29.jpg/960px-Gazpar_%282%29.jpg",
+          "link": "https://commons.wikimedia.org/wiki/File:Gazpar_(2).jpg",
+          "credit": "Cjp24 — compteur Gazpar, photographie d’archive du 11 juin 2023, CC BY-SA 4.0",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "kind": "archive",
+          "origin": "archive"
+        },
+        "actors": [],
+        "background": [],
+        "title": "Gaz : le prix repère augmentera en janvier 2027",
+        "context": "La Commission de régulation de l’énergie publie chaque mois un prix de référence. Ce repère aide les consommateurs à comparer les offres. Il augmente au 1er janvier 2027.",
+        "summary": "La CRE annonce une hausse de 3,9 % TTC du prix repère du gaz naturel. Les ménages disposant d'un contrat indexé sur ce repère sont particulièrement concernés. Ce prix de référence n'est pas un tarif obligatoire pour tous les fournisseurs.",
+        "plain": "Le gaz de référence coûtera plus cher en janvier. L'effet sur la facture dépend de l'offre souscrite.",
+        "stakes": [
+          "Pouvoir d’achat en période hivernale",
+          "Lisibilité des offres de fourniture",
+          "Évolution des coûts d’énergie"
+        ],
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "i18n": {
+          "en": {
+            "title": "Gas benchmark price to rise in January 2027",
+            "context": "The energy regulator publishes a benchmark price every month. It helps consumers compare offers. It rises on 1 January 2027.",
+            "summary": "The CRE announces a 3.9% increase including tax in the natural gas reference price. Households on contracts indexed to this benchmark are particularly affected. It is not a mandatory tariff for all suppliers.",
+            "plain": "The reference gas price will be higher in January. The impact on bills depends on the contract.",
+            "stakes": [
+              "Winter purchasing power",
+              "Clarity of supply offers",
+              "Changes in energy costs"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "es": {
+            "title": "Gas: el precio de referencia subirá en enero de 2027",
+            "context": "La Comisión de Regulación de la Energía publica cada mes un precio de referencia. Sirve para comparar las ofertas. Sube el 1 de enero de 2027.",
+            "summary": "La CRE anuncia una subida del 3,9 % con impuestos del precio de referencia del gas natural. Afecta especialmente a los hogares con contratos indexados a ese indicador. No es una tarifa obligatoria para todos los proveedores.",
+            "plain": "El precio de referencia del gas subirá en enero. El impacto en la factura depende del contrato.",
+            "stakes": [
+              "Poder adquisitivo en invierno",
+              "Claridad de las ofertas de suministro",
+              "Evolución de los costes energéticos"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "de": {
+            "title": "Gas: Referenzpreis steigt im Januar 2027",
+            "context": "Die Energieregulierungskommission veröffentlicht monatlich einen Referenzpreis. Er hilft beim Vergleich der Angebote. Er steigt am 1. Januar 2027.",
+            "summary": "Die CRE kündigt einen Anstieg des Erdgas-Referenzpreises um 3,9 % inklusive Steuern an. Besonders betroffen sind Haushalte mit daran gekoppelten Verträgen. Der Referenzpreis ist kein verbindlicher Tarif für alle Anbieter.",
+            "plain": "Der Gas-Referenzpreis steigt im Januar. Die Auswirkungen auf die Rechnung hängen vom Vertrag ab.",
+            "stakes": [
+              "Kaufkraft im Winter",
+              "Transparenz der Lieferangebote",
+              "Entwicklung der Energiekosten"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "it": {
+            "title": "Gas: aumento del prezzo di riferimento a gennaio 2027",
+            "context": "La Commissione di regolazione dell'energia pubblica ogni mese un prezzo di riferimento. Aiuta i consumatori a confrontare le offerte. Aumenta il 1 gennaio 2027.",
+            "summary": "La CRE annuncia un aumento del 3,9% tasse incluse del prezzo di riferimento del gas naturale. Sono particolarmente interessate le famiglie con contratti indicizzati a questo parametro. Non è una tariffa obbligatoria per tutti i fornitori.",
+            "plain": "Il prezzo di riferimento del gas aumenterà a gennaio. L'impatto sulla bolletta dipende dal contratto.",
+            "stakes": [
+              "Potere d'acquisto in inverno",
+              "Chiarezza delle offerte di fornitura",
+              "Evoluzione dei costi energetici"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "ar": {
+            "title": "ارتفاع السعر المرجعي للغاز في يناير 2027",
+            "context": "تنشر لجنة تنظيم الطاقة سعرا مرجعيا كل شهر. يساعد المستهلكين على مقارنة العروض. يرتفع في 1 يناير 2027.",
+            "summary": "أعلنت اللجنة زيادة السعر المرجعي للغاز الطبيعي بنسبة 3,9 % شاملة الضرائب. تتأثر خصوصا الأسر ذات العقود المرتبطة بهذا المؤشر. ليس السعر المرجعي تعرفة إلزامية لجميع الموردين.",
+            "plain": "سيزداد السعر المرجعي للغاز في يناير. يعتمد الأثر على الفاتورة على العقد.",
+            "stakes": [
+              "القدرة الشرائية خلال الشتاء",
+              "وضوح عروض التوريد",
+              "تطور تكاليف الطاقة"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "zh": {
+            "title": "天然气参考价格将于2027年一月上涨",
+            "context": "能源监管委员会每月公布参考价格。它帮助消费者比较供应方案。该价格将于2027年一月1日上涨。",
+            "summary": "能源监管委员会宣布天然气含税参考价上涨3.9%。与该基准挂钩的合同用户尤其受到影响。这并不是所有供应商必须执行的价格。",
+            "plain": "一月的天然气参考价格将提高。账单受到的影响取决于合同。",
+            "stakes": [
+              "冬季购买力",
+              "供气方案透明度",
+              "能源成本变化"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          }
+        },
+        "i18nMeta": {
+          "en": "ed53054582a4ddc6fdbd041d3f7ef57350841f451e2d2690949818ede8a93e11",
+          "es": "ed53054582a4ddc6fdbd041d3f7ef57350841f451e2d2690949818ede8a93e11",
+          "de": "ed53054582a4ddc6fdbd041d3f7ef57350841f451e2d2690949818ede8a93e11",
+          "it": "ed53054582a4ddc6fdbd041d3f7ef57350841f451e2d2690949818ede8a93e11",
+          "ar": "ed53054582a4ddc6fdbd041d3f7ef57350841f451e2d2690949818ede8a93e11",
+          "zh": "ed53054582a4ddc6fdbd041d3f7ef57350841f451e2d2690949818ede8a93e11"
+        }
+      },
+      {
+        "id": "editorial-france-travail-decret-20261229",
+        "scope": "france",
+        "topic": "societe",
+        "valence": "neutral",
+        "editorialOrigin": "verified-edition",
+        "sources": [
+          {
+            "name": "Économie Matin",
+            "title": "Allocations suspendues : publication du décret sur les recours",
+            "link": "https://www.economiematin.fr/france-travail-suspension-allocations-fraude-14-jours-decret-2026",
+            "publishedAt": "2026-12-29",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Service Public",
+            "title": "Suspension des allocations chômage en cas de suspicion de fraude, explications de la loi",
+            "link": "https://www.service-public.gouv.fr/particuliers/actualites/A18941",
+            "publishedAt": null,
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Journal officiel",
+            "title": "Décret n° 2026-1264 du 26 décembre 2026",
+            "link": "https://www.legifrance.gouv.fr/eli/decret/2026/12/26/TRSD2623783D/jo/texte",
+            "publishedAt": "2026-12-29",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Capital",
+            "title": "France Travail et la suspension des allocations en cas d’indices sérieux de fraude",
+            "link": "https://www.capital.fr/votre-carriere/chomage-des-mercredi-france-travail-pourra-suspendre-vos-allocations-en-cas-d-indices-serieux-de-fraude-1532941",
+            "publishedAt": "2026-12-29T10:37:00Z",
+            "lang": "fr",
+            "country": "FR"
+          },
+          {
+            "name": "Légifrance",
+            "title": "Code du travail, article L. 5312-18",
+            "link": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054315141/",
+            "publishedAt": null,
+            "lang": "fr",
+            "country": "FR"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/France_Travail_Nantes_Malakoff.jpg/960px-France_Travail_Nantes_Malakoff.jpg",
+          "link": "https://commons.wikimedia.org/wiki/File:France_Travail_Nantes_Malakoff.jpg",
+          "credit": "Kalepom — agence France Travail à Nantes Malakoff, photo d’archive du 21 mars 2025, CC0",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "kind": "archive",
+          "origin": "archive"
+        },
+        "actors": [],
+        "background": [],
+        "title": "France Travail : un décret précise la suspension provisoire de certaines allocations",
+        "context": "La loi de juin 2026 permet une suspension provisoire en cas de plusieurs indices sérieux de fraude. Un décret publié le 29 décembre encadre la procédure. Il entre en vigueur le 30 décembre.",
+        "summary": "Selon Économie Matin, la personne concernée dispose de 14 jours pour présenter ses observations et demander une audition. France Travail dispose ensuite de 14 jours pour répondre après réception des observations ou audition. Un minimum de ressources du ménage doit être préservé. La suspension n'est pas une sanction définitive.",
+        "plain": "La procédure est encadrée et laisse à l’allocataire le droit de s’expliquer. Ce n'est pas une suppression automatique des allocations.",
+        "stakes": [
+          "Lutte contre les fraudes sociales",
+          "Respect des droits de la défense",
+          "Protection des ressources des ménages"
+        ],
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "i18n": {
+          "en": {
+            "title": "France Travail: decree sets rules for temporary suspension of certain benefits",
+            "context": "The June 2026 law permits temporary suspension where there is several serious indications of fraud. A decree published on 29 December defines the procedure. It takes effect on 30 December.",
+            "summary": "According to Économie Matin, the person concerned has 14 days to submit observations and request a hearing. France Travail then has 14 days to respond after receiving the observations or holding the hearing. The household must retain a minimum level of resources. Suspension is not a definitive sanction.",
+            "plain": "The procedure is regulated and recipients have the right to explain their circumstances. Benefits are not automatically withdrawn.",
+            "stakes": [
+              "Combating social benefit fraud",
+              "Respect for the right to defence",
+              "Protecting household income"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "es": {
+            "title": "France Travail: un decreto regula la suspensión temporal de ciertas prestaciones",
+            "context": "La ley de junio de 2026 permite suspender temporalmente prestaciones cuando existen varios indicios serios de fraude. Un decreto publicado el 29 de diciembre regula el procedimiento. Entra en vigor el 30 de diciembre.",
+            "summary": "Según Économie Matin, la persona afectada tiene 14 días para presentar observaciones y solicitar audiencia. France Travail dispone luego de 14 días para responder tras recibir las observaciones o celebrar la audiencia. Debe preservarse un mínimo de recursos del hogar. La suspensión no es una sanción definitiva.",
+            "plain": "El procedimiento está regulado y el beneficiario tiene derecho a explicar su situación. No hay retirada automática de prestaciones.",
+            "stakes": [
+              "Lucha contra el fraude social",
+              "Respeto de los derechos de defensa",
+              "Protección de los recursos de los hogares"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "de": {
+            "title": "France Travail: Verordnung regelt die vorläufige Aussetzung bestimmter Leistungen",
+            "context": "Das Gesetz vom Juni 2026 erlaubt bei mehreren ernsthaften Betrugsindizien eine vorläufige Aussetzung. Eine am 29. Dezember veröffentlichte Verordnung regelt das Verfahren. Sie tritt am 30. Dezember in Kraft.",
+            "summary": "Laut Économie Matin hat die betroffene Person 14 Tage Zeit für eine Stellungnahme und einen Antrag auf Anhörung. Nach Eingang der Stellungnahme oder der Anhörung hat France Travail wiederum 14 Tage Zeit für eine Antwort. Ein Mindestmaß an Haushaltsmitteln muss erhalten bleiben. Die Aussetzung ist keine endgültige Sanktion.",
+            "plain": "Das Verfahren ist geregelt und Betroffene dürfen sich erklären. Leistungen werden nicht automatisch gestrichen.",
+            "stakes": [
+              "Bekämpfung von Sozialleistungsbetrug",
+              "Wahrung der Verteidigungsrechte",
+              "Schutz des Haushaltseinkommens"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "it": {
+            "title": "France Travail: un decreto disciplina la sospensione temporanea di alcune prestazioni",
+            "context": "La legge del giugno 2026 consente una sospensione temporanea in presenza di diversi seri indizi di frode. Un decreto pubblicato il 29 dicembre disciplina la procedura. Entra in vigore il 30 dicembre.",
+            "summary": "Secondo Économie Matin, l'interessato dispone di 14 giorni per presentare osservazioni e chiedere un'audizione. France Travail ha poi 14 giorni per rispondere dopo aver ricevuto le osservazioni o svolto l'audizione. Va preservato un livello minimo di risorse familiari. La sospensione non è una sanzione definitiva.",
+            "plain": "La procedura è regolata e il beneficiario ha diritto di spiegare la sua situazione. Non si tratta di una soppressione automatica delle prestazioni.",
+            "stakes": [
+              "Lotta contro le frodi sociali",
+              "Rispetto del diritto di difesa",
+              "Tutela delle risorse familiari"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "ar": {
+            "title": "France Travail: مرسوم يحدد قواعد التعليق المؤقت لبعض الإعانات",
+            "context": "يسمح قانون يونيو 2026 بالتعليق المؤقت عند وجود عدة مؤشرات جدية على الاحتيال. يحدد مرسوم نشر في 29 ديسمبر الإجراءات. يدخل حيز التنفيذ في 30 ديسمبر.",
+            "summary": "وفقا لـ Économie Matin، لدى الشخص المعني 14 يوما لتقديم ملاحظاته وطلب الاستماع إليه. ولدى France Travail بعدها 14 يوما للرد بعد تلقي الملاحظات أو جلسة الاستماع. يجب حماية حد أدنى من موارد الأسرة. التعليق ليس عقوبة نهائية.",
+            "plain": "الإجراءات منظمة ويحق للمستفيد شرح وضعه. لا يجري إلغاء الإعانات تلقائيا.",
+            "stakes": [
+              "مكافحة الاحتيال في الإعانات الاجتماعية",
+              "احترام حقوق الدفاع",
+              "حماية موارد الأسر"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "zh": {
+            "title": "法国就业服务机构：新法令明确部分津贴的暂时停发程序",
+            "context": "2026年六月的法律允许在存在多项严重欺诈迹象时暂时停发津贴。十二月29日公布的法令明确了程序。该法令于十二月30日生效。",
+            "summary": "据 Économie Matin 报道，当事人有14天时间提交说明并申请听证。France Travail 在收到说明或听证结束后有14天作出答复。家庭必须保留最低生活资源。暂时停发并非最终处罚。",
+            "plain": "程序受到规范，津贴领取人有权说明情况。这不是自动取消津贴。",
+            "stakes": [
+              "防范社会福利欺诈",
+              "保障辩护权",
+              "保护家庭生活资源"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          }
+        },
+        "i18nMeta": {
+          "en": "8e77dd553d0deadbae7ac1c0759b634877dbaff0bf1da282094e4077aa3296e5",
+          "es": "8e77dd553d0deadbae7ac1c0759b634877dbaff0bf1da282094e4077aa3296e5",
+          "de": "8e77dd553d0deadbae7ac1c0759b634877dbaff0bf1da282094e4077aa3296e5",
+          "it": "8e77dd553d0deadbae7ac1c0759b634877dbaff0bf1da282094e4077aa3296e5",
+          "ar": "8e77dd553d0deadbae7ac1c0759b634877dbaff0bf1da282094e4077aa3296e5",
+          "zh": "8e77dd553d0deadbae7ac1c0759b634877dbaff0bf1da282094e4077aa3296e5"
+        }
+      },
       {
         "id": "editorial-lisnard-20261229",
         "scope": "france",
@@ -3533,289 +4479,6 @@
         ]
       },
       {
-        "id": "s508e3cb094",
-        "topic": "sciences_tech",
-        "title": "Mise en orbite de six satellites d'observation depuis la Guyane française",
-        "context": "La constellation Iride est un programme italien. Ses satellites observent la Terre. Le port spatial de Guyane accueille des lancements européens.",
-        "summary": "La constellation italienne Iride a réussi la mise en orbite de six nouveaux satellites dédiés à la surveillance de la Terre. L'opération a été réalisée depuis le port spatial européen situé en Guyane française. Ce déploiement vient renforcer deux réseaux de satellites déjà opérationnels dans l'espace. Les engins ont pour mission de fournir des données précises sur les écosystèmes et le territoire. Giampiero Di Paolo, directeur de Thales Alenia Space Italie, a salué le succès de ce lancement.",
-        "plain": "EN CLAIR : Six satellites italiens d'observation de la Terre ont été lancés avec succès depuis la Guyane. Ils viennent enrichir la surveillance spatiale européenne.",
-        "chart": null,
-        "stakes": [
-          "Renforcement des capacités spatiales d'observation de la Terre",
-          "Utilisation scientifique des données satellitaires pour l'environnement",
-          "Valorisation des infrastructures du centre spatial en Guyane"
-        ],
-        "sources": [
-          {
-            "name": "Euronews",
-            "title": "La constellation italienne Iride lance six satellites d’observation de la Terre",
-            "link": "https://fr.euronews.com/2026/12/28/la-constellation-italienne-iride-lance-six-satellites-dobservation-de-la-terre",
-            "publishedAt": "2026-12-28T10:16:43.000Z",
-            "lang": "fr",
-            "country": "FR"
-          },
-          {
-            "name": "ESA",
-            "title": "Six radar satellites join Italy’s IRIDE",
-            "link": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
-            "publishedAt": "2026-12-28T00:00:00.000Z",
-            "lang": "en",
-            "country": "IT"
-          }
-        ],
-        "image": {
-          "url": "https://images.euronews.com/articles/stories/10/05/03/95/696x392_cmsv2_38d64c74-9d91-5ae4-b6b8-4b95e6f31083-10050395.jpg",
-          "credit": "Euronews",
-          "link": "https://fr.euronews.com/2026/12/28/la-constellation-italienne-iride-lance-six-satellites-dobservation-de-la-terre"
-        },
-        "i18n": {
-          "en": {
-            "title": "Orbital launch of six observation satellites from French Guiana",
-            "context": "Iride is an Italian satellite programme. Its satellites observe Earth. The spaceport in French Guiana hosts European launches.",
-            "summary": "The Italian Iride constellation successfully placed six new Earth-monitoring satellites into orbit. The operation was carried out from the European spaceport in French Guiana. This deployment reinforces two satellite networks already operational in space. The devices' mission is to provide accurate data on ecosystems and the territory. Giampiero Di Paolo, CEO of Thales Alenia Space Italy, welcomed the successful launch.",
-            "plain": "IN BRIEF: Six Italian Earth observation satellites were successfully launched from Guiana. They enhance European space surveillance.",
-            "stakes": [
-              "Strengthening Earth observation space capabilities",
-              "Scientific use of satellite data for the environment",
-              "Promoting the infrastructure of the space center in Guiana"
-            ],
-            "chart": null,
-            "actorRoles": [
-              "CEO of Thales Alenia Space Italy",
-              "Italian Earth observation constellation",
-              "Launch site in French Guiana"
-            ],
-            "actorParties": [
-              "",
-              "",
-              ""
-            ]
-          },
-          "es": {
-            "title": "Puesta en órbita de seis satélites de observación desde la Guayana Francesa",
-            "context": "Iride es un programa italiano de satélites. Sus satélites observan la Tierra. El puerto espacial de Guayana Francesa acoge lanzamientos europeos.",
-            "summary": "La constelación italiana Iride logró poner en órbita seis nuevos satélites dedicados a la vigilancia de la Tierra. La operación se llevó a cabo desde el puerto espacial europeo situado en la Guayana Francesa. Este despliegue refuerza dos redes de satélites que ya están operativas en el espacio. Los aparatos tienen la misión de proporcionar datos precisos sobre los ecosistemas y el territorio. Giampiero Di Paolo, director de Thales Alenia Space Italia, celebró el éxito del lanzamiento.",
-            "plain": "EN CLARA: Seis satélites italianos de observación de la Tierra fueron lanzados con éxito desde la Guayana. Vienen a enriquecer la vigilancia espacial europea.",
-            "stakes": [
-              "Refuerzo de las capacidades espaciales de observación de la Tierra",
-              "Uso científico de los datos satelitales para el medio ambiente",
-              "Valoración de las infraestructuras del centro espacial en la Guayana"
-            ],
-            "chart": null,
-            "actorRoles": [
-              "Director general de Thales Alenia Space Italia",
-              "Constelación italiana de observación de la Tierra",
-              "Lugar de lanzamiento en la Guayana Francesa"
-            ],
-            "actorParties": [
-              "",
-              "",
-              ""
-            ]
-          },
-          "de": {
-            "title": "Sechs Erdbeobachtungssatelliten von Französisch-Guayana aus in die Umlaufbahn gebracht",
-            "context": "Iride ist ein italienisches Satellitenprogramm. Seine Satelliten beobachten die Erde. Der Weltraumbahnhof in Französisch-Guayana dient europäischen Starts.",
-            "summary": "Die italienische Satellitenkonstellation Iride hat erfolgreich sechs neue Satelliten zur Erdbeobachtung in die Umlaufbahn gebracht. Der Start erfolgte vom europäischen Weltraumbahnhof in Französisch-Guayana. Die neuen Satelliten verstärken zwei bereits im Weltraum aktive Netzwerke. Ihre Aufgabe ist es, präzise Daten über Ökosysteme und Landflächen zu liefern. Giampiero Di Paolo begrüßte den erfolgreichen Start.",
-            "plain": "KLAR ERKLÄRT: Sechs italienische Erdbeobachtungssatelliten wurden erfolgreich von Französisch-Guayana aus gestartet. Sie erweitern die europäischen Möglichkeiten zur Beobachtung der Erde aus dem Weltraum.",
-            "stakes": [
-              "Stärkung der Fähigkeiten zur Erdbeobachtung aus dem Weltraum",
-              "Wissenschaftliche Nutzung von Satellitendaten für die Umwelt",
-              "Aufwertung der Infrastruktur des Raumfahrtzentrums in Französisch-Guayana"
-            ],
-            "chart": null,
-            "actorRoles": [
-              "Geschäftsführer von Thales Alenia Space Italien",
-              "Italienische Erdbeobachtungskonstellation",
-              "Startgelände in Französisch-Guayana"
-            ],
-            "actorParties": [
-              "",
-              "",
-              ""
-            ]
-          },
-          "it": {
-            "title": "Messa in orbita di sei satelliti di osservazione dalla Guyana francese",
-            "context": "Iride è un programma satellitare italiano. I suoi satelliti osservano la Terra. Il centro spaziale della Guyana francese ospita lanci europei.",
-            "summary": "La costellazione italiana Iride ha messo in orbita con successo sei nuovi satelliti dedicati al monitoraggio della Terra. L'operazione è stata effettuata dal porto spaziale europeo situato nella Guyana francese. Il lancio rafforza due reti di satelliti già operative nello spazio. I satelliti hanno il compito di fornire dati precisi sugli ecosistemi e sul territorio. Giampiero Di Paolo ha accolto con favore il successo del lancio.",
-            "plain": "IN PAROLE SEMPLICI: Sei satelliti italiani di osservazione della Terra sono stati lanciati con successo dalla Guyana. Vanno ad ampliare le capacità europee di monitoraggio dallo spazio.",
-            "stakes": [
-              "Rafforzamento delle capacità spaziali di osservazione della Terra",
-              "Utilizzo scientifico dei dati satellitari per l'ambiente",
-              "Valorizzazione delle infrastrutture del centro spaziale in Guyana"
-            ],
-            "chart": null,
-            "actorRoles": [
-              "Amministratore delegato di Thales Alenia Space Italia",
-              "Costellazione italiana di osservazione della Terra",
-              "Sito di lancio nella Guyana francese"
-            ],
-            "actorParties": [
-              "",
-              "",
-              ""
-            ]
-          },
-          "ar": {
-            "title": "إطلاق 6 أقمار صناعية للرصد إلى المدار من غويانا الفرنسية",
-            "context": "Iride برنامج أقمار صناعية إيطالي. ترصد أقماره الأرض. ويستضيف الميناء الفضائي في غويانا الفرنسية عمليات إطلاق أوروبية.",
-            "summary": "نجحت كوكبة Iride الإيطالية في وضع 6 أقمار صناعية جديدة مخصصة لمراقبة الأرض في المدار. ونُفذت العملية من الميناء الفضائي الأوروبي في غويانا الفرنسية. ويعزز هذا الإطلاق شبكتين من الأقمار الصناعية تعملان بالفعل في الفضاء. وتتمثل مهمة الأجهزة في توفير بيانات دقيقة عن النظم البيئية والأراضي. أشاد Giampiero Di Paolo بنجاح الإطلاق.",
-            "plain": "بوضوح: أُطلقت بنجاح 6 أقمار صناعية إيطالية لرصد الأرض من غويانا. وهي تعزز قدرات الرصد الفضائي الأوروبية.",
-            "stakes": [
-              "تعزيز القدرات الفضائية لرصد الأرض",
-              "الاستخدام العلمي لبيانات الأقمار الصناعية لأغراض بيئية",
-              "تعزيز قيمة البنية التحتية للمركز الفضائي في غويانا"
-            ],
-            "chart": null,
-            "actorRoles": [
-              "الرئيس التنفيذي لشركة Thales Alenia Space في إيطاليا",
-              "كوكبة إيطالية لرصد الأرض",
-              "موقع الإطلاق في غويانا الفرنسية"
-            ],
-            "actorParties": [
-              "",
-              "",
-              ""
-            ]
-          },
-          "zh": {
-            "title": "六颗地球观测卫星从法属圭亚那成功进入轨道",
-            "context": "Iride 是意大利的卫星项目。其卫星用于观测地球。法属圭亚那航天港承担欧洲的发射任务。",
-            "summary": "意大利 Iride 卫星星座成功将六颗新的地球观测卫星送入轨道。此次发射从法属圭亚那的欧洲航天发射场进行。此次部署为已经在太空运行的两套卫星网络增加了新的力量。这些卫星旨在提供关于生态系统和地理区域的精确数据。 Giampiero Di Paolo对发射成功表示欢迎。",
-            "plain": "简单来说：六颗意大利地球观测卫星从法属圭亚那成功发射。它们进一步增强了欧洲的太空观测能力。",
-            "stakes": [
-              "加强从太空观测地球的能力",
-              "利用卫星数据开展环境科学研究",
-              "充分发挥法属圭亚那航天中心基础设施的作用"
-            ],
-            "chart": null,
-            "actorRoles": [
-              "泰雷兹阿莱尼亚宇航意大利公司首席执行官",
-              "意大利地球观测卫星星座",
-              "法属圭亚那发射场"
-            ],
-            "actorParties": [
-              "",
-              "",
-              ""
-            ]
-          }
-        },
-        "scope": "france",
-        "valence": "positive",
-        "editorialOrigin": "verified-edition",
-        "i18nMeta": {
-          "en": "cf9461a3d8ea9f68a2d7169b55c4678ac3983a54ac03b00502c1de49c663d017",
-          "es": "cf9461a3d8ea9f68a2d7169b55c4678ac3983a54ac03b00502c1de49c663d017",
-          "de": "cf9461a3d8ea9f68a2d7169b55c4678ac3983a54ac03b00502c1de49c663d017",
-          "it": "cf9461a3d8ea9f68a2d7169b55c4678ac3983a54ac03b00502c1de49c663d017",
-          "ar": "cf9461a3d8ea9f68a2d7169b55c4678ac3983a54ac03b00502c1de49c663d017",
-          "zh": "cf9461a3d8ea9f68a2d7169b55c4678ac3983a54ac03b00502c1de49c663d017"
-        },
-        "actors": [
-          {
-            "kind": "person",
-            "name": "Giampiero Di Paolo",
-            "role": "Directeur général de Thales Alenia Space Italie",
-            "sourceUrl": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
-            "image": null,
-            "i18n": {
-              "en": {
-                "name": "Giampiero Di Paolo",
-                "role": "CEO of Thales Alenia Space Italy"
-              },
-              "es": {
-                "name": "Giampiero Di Paolo",
-                "role": "Director general de Thales Alenia Space Italia"
-              },
-              "de": {
-                "name": "Giampiero Di Paolo",
-                "role": "Geschäftsführer von Thales Alenia Space Italien"
-              },
-              "it": {
-                "name": "Giampiero Di Paolo",
-                "role": "Amministratore delegato di Thales Alenia Space Italia"
-              },
-              "ar": {
-                "name": "Giampiero Di Paolo",
-                "role": "الرئيس التنفيذي لشركة Thales Alenia Space في إيطاليا"
-              },
-              "zh": {
-                "name": "Giampiero Di Paolo",
-                "role": "泰雷兹阿莱尼亚宇航意大利公司首席执行官"
-              }
-            }
-          },
-          {
-            "kind": "organization",
-            "name": "Programme IRIDE",
-            "role": "Constellation italienne d’observation de la Terre",
-            "i18n": {
-              "en": {
-                "name": "IRIDE programme",
-                "role": "Italian Earth observation constellation"
-              },
-              "es": {
-                "name": "Programa IRIDE",
-                "role": "Constelación italiana de observación de la Tierra"
-              },
-              "de": {
-                "name": "IRIDE-Programm",
-                "role": "Italienische Erdbeobachtungskonstellation"
-              },
-              "it": {
-                "name": "Programma IRIDE",
-                "role": "Costellazione italiana di osservazione della Terra"
-              },
-              "ar": {
-                "name": "برنامج إيريدي",
-                "role": "كوكبة إيطالية لرصد الأرض"
-              },
-              "zh": {
-                "name": "IRIDE项目",
-                "role": "意大利地球观测卫星星座"
-              }
-            },
-            "sourceUrl": "https://fr.euronews.com/2026/12/28/la-constellation-italienne-iride-lance-six-satellites-dobservation-de-la-terre",
-            "image": null
-          },
-          {
-            "kind": "organization",
-            "name": "Centre spatial guyanais",
-            "role": "Site de lancement en Guyane française",
-            "i18n": {
-              "en": {
-                "name": "Guiana Space Centre",
-                "role": "Launch site in French Guiana"
-              },
-              "es": {
-                "name": "Centro Espacial de Guayana",
-                "role": "Lugar de lanzamiento en la Guayana Francesa"
-              },
-              "de": {
-                "name": "Weltraumzentrum Guayana",
-                "role": "Startgelände in Französisch-Guayana"
-              },
-              "it": {
-                "name": "Centro spaziale della Guyana",
-                "role": "Sito di lancio nella Guyana francese"
-              },
-              "ar": {
-                "name": "مركز غويانا الفضائي",
-                "role": "موقع الإطلاق في غويانا الفرنسية"
-              },
-              "zh": {
-                "name": "圭亚那航天中心",
-                "role": "法属圭亚那发射场"
-              }
-            },
-            "sourceUrl": "https://fr.euronews.com/2026/12/28/la-constellation-italienne-iride-lance-six-satellites-dobservation-de-la-terre",
-            "image": null
-          }
-        ]
-      },
-      {
         "id": "sa647c8a3a96",
         "sources": [
           {
@@ -4040,6 +4703,1102 @@
       }
     ],
     "monde": [
+      {
+        "id": "s-lbi-20261229-california-storms",
+        "scope": "monde",
+        "topic": "environnement",
+        "valence": "negative",
+        "title": "La Californie se prépare à de fortes tempêtes",
+        "context": "Une série de tempêtes approche de la Californie. Les sols sont déjà humides dans plusieurs régions. Les météorologues signalent des risques supplémentaires pour le Nouvel An.",
+        "summary": "Le service météorologique américain prévoit des pluies intenses, de fortes chutes de neige en montagne et des vents violents. Les alertes concernent notamment des zones du centre et du sud de la Californie. Il s’agit de prévisions, et non d’un bilan des dégâts.",
+        "plain": "Des intempéries successives peuvent provoquer des inondations et rendre certains déplacements difficiles.",
+        "stakes": [
+          "Protection des personnes dans les secteurs inondables.",
+          "Sécurité des routes et des réseaux électriques.",
+          "Suivi des prévisions et adaptation des événements du Nouvel An."
+        ],
+        "sources": [
+          {
+            "name": "Associated Press",
+            "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+            "link": "https://apnews.com/article/b476e672f1d59091b2cf89a32829f3b9",
+            "publishedAt": "2026-12-29T17:30:05Z",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "NOAA / National Weather Service",
+            "title": "Area Forecast Discussion, California",
+            "link": "https://www.ready.noaa.gov/ready2-bin/state.pl?product=discuss&state=ca",
+            "publishedAt": "2026-12-29",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "ABC7 Los Angeles",
+            "title": "Storm timeline: SoCal braces for atmospheric river bringing heavy rain and snow ahead of New Year",
+            "link": "https://abc7.com/post/los-angeles-weather-temperatures-southern-california/58983/",
+            "publishedAt": "2026-12-29",
+            "lang": "en",
+            "country": "US"
+          }
+        ],
+        "actors": [],
+        "background": [],
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Flooding_in_California_%28MODIS_2023-01-05%29.jpg",
+          "link": "https://commons.wikimedia.org/wiki/File:Flooding_in_California_(MODIS_2023-01-05).jpg",
+          "credit": "NASA GSFC / MODIS Land Rapid Response Team — archives, inondations de janvier 2023 (fausses couleurs)",
+          "license": "Public domain",
+          "licenseUrl": "https://commons.wikimedia.org/wiki/File:Flooding_in_California_(MODIS_2023-01-05).jpg",
+          "kind": "archive",
+          "origin": "archive"
+        },
+        "summaryImage": null,
+        "i18n": {
+          "en": {
+            "title": "California braces for severe storms",
+            "context": "A series of storms is approaching California. Soils are already wet in several areas. Forecasters warn of further risks around the New Year.",
+            "summary": "The US weather service forecasts intense rain, heavy mountain snowfall and strong winds. Warnings cover areas of central and southern California in particular. These are forecasts, not a damage assessment.",
+            "plain": "Successive storms could cause flooding and make some journeys difficult.",
+            "stakes": [
+              "Protect people in flood-prone areas.",
+              "Keep roads and electricity networks safe.",
+              "Monitor forecasts and adapt New Year events."
+            ],
+            "actorRoles": [],
+            "actorParties": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "es": {
+            "title": "California se prepara para fuertes tormentas",
+            "context": "Una serie de tormentas se acerca a California. Los suelos ya están húmedos en varias regiones. Los meteorólogos advierten de nuevos riesgos para el Año Nuevo.",
+            "summary": "El servicio meteorológico estadounidense prevé lluvias intensas, fuertes nevadas en montaña y vientos fuertes. Las alertas abarcan especialmente zonas del centro y sur de California. Son previsiones, no un balance de daños.",
+            "plain": "Las tormentas sucesivas pueden causar inundaciones y dificultar algunos desplazamientos.",
+            "stakes": [
+              "Proteger a las personas en zonas inundables.",
+              "Garantizar la seguridad de las carreteras y redes eléctricas.",
+              "Seguir las previsiones y adaptar los eventos de Año Nuevo."
+            ],
+            "actorRoles": [],
+            "actorParties": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "de": {
+            "title": "Kalifornien bereitet sich auf schwere Stürme vor",
+            "context": "Eine Reihe von Stürmen nähert sich Kalifornien. In mehreren Regionen sind die Böden bereits feucht. Meteorologen warnen vor weiteren Risiken zum Jahreswechsel.",
+            "summary": "Der US-Wetterdienst erwartet starken Regen, heftigen Schneefall in den Bergen und starken Wind. Die Warnungen betreffen vor allem Zentral- und Südkalifornien. Es handelt sich um Vorhersagen, noch nicht um eine Schadensbilanz.",
+            "plain": "Aufeinanderfolgende Stürme können Überschwemmungen verursachen und Reisen erschweren.",
+            "stakes": [
+              "Menschen in Überschwemmungsgebieten schützen.",
+              "Sicherheit der Straßen und Stromnetze gewährleisten.",
+              "Vorhersagen verfolgen und Neujahrsveranstaltungen anpassen."
+            ],
+            "actorRoles": [],
+            "actorParties": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "it": {
+            "title": "La California si prepara a forti tempeste",
+            "context": "Una serie di tempeste si avvicina alla California. Il terreno è già umido in diverse regioni. I meteorologi segnalano ulteriori rischi per Capodanno.",
+            "summary": "Il servizio meteorologico statunitense prevede piogge intense, forti nevicate in montagna e venti forti. Le allerte interessano soprattutto la California centrale e meridionale. Si tratta di previsioni, non di un bilancio dei danni.",
+            "plain": "Una successione di tempeste può provocare inondazioni e rendere difficili alcuni spostamenti.",
+            "stakes": [
+              "Proteggere le persone nelle zone allagabili.",
+              "Garantire la sicurezza delle strade e delle reti elettriche.",
+              "Seguire le previsioni e adattare gli eventi di Capodanno."
+            ],
+            "actorRoles": [],
+            "actorParties": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "ar": {
+            "title": "كاليفورنيا تستعد لعواصف شديدة",
+            "context": "تقترب سلسلة من العواصف من كاليفورنيا. التربة رطبة بالفعل في عدة مناطق. ويحذر خبراء الأرصاد من مخاطر إضافية مع حلول العام الجديد.",
+            "summary": "تتوقع هيئة الأرصاد الأمريكية أمطارًا غزيرة وتساقطًا كثيفًا للثلوج في الجبال ورياحًا قوية. وتشمل التحذيرات خصوصًا مناطق وسط كاليفورنيا وجنوبها. وهذه توقعات وليست حصيلة للأضرار.",
+            "plain": "قد تسبب العواصف المتتالية فيضانات وتجعل بعض التنقلات صعبة.",
+            "stakes": [
+              "حماية السكان في المناطق المعرضة للفيضانات.",
+              "ضمان سلامة الطرق وشبكات الكهرباء.",
+              "متابعة التوقعات وتكييف فعاليات العام الجديد."
+            ],
+            "actorRoles": [],
+            "actorParties": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "zh": {
+            "title": "加利福尼亚州准备应对强风暴",
+            "context": "一系列风暴正逼近加利福尼亚州。多个地区的土壤已经潮湿。气象人员警告新年期间风险会增加。",
+            "summary": "美国气象部门预计将出现强降雨、山区大雪及强风。预警尤其涉及加州中部和南部部分地区。这些是天气预报，而非灾情统计。",
+            "plain": "连续风暴可能引发洪水，并给某些出行带来困难。",
+            "stakes": [
+              "保护易受洪灾影响地区的居民。",
+              "保障道路与供电网络安全。",
+              "跟踪预报并调整新年活动。"
+            ],
+            "actorRoles": [],
+            "actorParties": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          }
+        },
+        "i18nMeta": {
+          "en": "acb862a669f3b4b3be2cf5adf911b2ac2e6b83809da9e050aaf56301b2bc3d6d",
+          "es": "acb862a669f3b4b3be2cf5adf911b2ac2e6b83809da9e050aaf56301b2bc3d6d",
+          "de": "acb862a669f3b4b3be2cf5adf911b2ac2e6b83809da9e050aaf56301b2bc3d6d",
+          "it": "acb862a669f3b4b3be2cf5adf911b2ac2e6b83809da9e050aaf56301b2bc3d6d",
+          "ar": "acb862a669f3b4b3be2cf5adf911b2ac2e6b83809da9e050aaf56301b2bc3d6d",
+          "zh": "acb862a669f3b4b3be2cf5adf911b2ac2e6b83809da9e050aaf56301b2bc3d6d"
+        },
+        "editorialOrigin": "verified-edition"
+      },
+      {
+        "id": "s-lbi-20261229-nigeria-election-pressure",
+        "scope": "monde",
+        "topic": "politique",
+        "valence": "negative",
+        "title": "Nigeria : la commission électorale dénonce des pressions sur le calendrier",
+        "context": "Le Nigeria prépare sa prochaine élection présidentielle. Le président de la commission électorale a signalé des pressions. Le report du vote est toutefois écarté par les autorités.",
+        "summary": "Le 29 décembre, Bola Tinubu a appelé les responsables de la commission électorale INEC à agir indépendamment des candidats, dont lui-même. Son président, Joash Amupitan, avait déclaré subir des pressions pour décaler les élections, sans identifier leurs auteurs. Il assure que la présidentielle reste prévue le 16 janvier 2027.",
+        "plain": "La commission dit subir des pressions mais affirme que le calendrier sera respecté. Il reste à vérifier le déroulement du scrutin.",
+        "stakes": [
+          "Indépendance de l'administration électorale.",
+          "Confiance des électeurs dans le résultat.",
+          "Préparation matérielle et sécurité du scrutin."
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "Nigeria's Tinubu says election body must remain independent ahead of Jan 16 vote",
+            "link": "https://www.reuters.com/world/africa/nigerias-tinubu-says-election-body-must-remain-independent-ahead-jan-16-vote-2026-12-29/",
+            "publishedAt": "2026-12-29T13:02:08Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Punch",
+            "title": "2027: INEC under pressure to postpone elections — Amupitan",
+            "link": "https://punchng.com/2027-inec-under-pressure-to-postpone-elections-amupitan/",
+            "publishedAt": "2026-12-29",
+            "lang": "en",
+            "country": "NG"
+          },
+          {
+            "name": "Voice of Nigeria",
+            "title": "President Tinubu Rules Out Postponement of 2027 General Election",
+            "link": "https://von.gov.ng/president-tinubu-rules-out-postponement-of-2027-general-election/",
+            "publishedAt": "2026-12-29",
+            "lang": "en",
+            "country": "NG"
+          },
+          {
+            "name": "Channels Television",
+            "title": "No Postponement Of 2027 Election, INEC Chairman Assures Nigerians",
+            "link": "https://www.channelstv.com/2026/12/28/just-in-no-postponement-of-2027-election-inec-chairman-assures-nigerians/",
+            "publishedAt": "2026-12-28",
+            "lang": "en",
+            "country": "NG"
+          }
+        ],
+        "actors": [
+          {
+            "kind": "person",
+            "name": "Bola Tinubu",
+            "role": "Président du Nigeria",
+            "nationality": "Nigeria",
+            "source": "Reuters",
+            "sourceUrl": "https://www.reuters.com/world/africa/nigerias-tinubu-says-election-body-must-remain-independent-ahead-jan-16-vote-2026-12-29/",
+            "image": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Bola_Tinubu_portrait.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
+              "credit": "Nosa Asemota / Wikimedia Commons — portrait officiel, 2023",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "kind": "archive",
+              "origin": "archive"
+            }
+          },
+          {
+            "kind": "person",
+            "name": "Joash Amupitan",
+            "role": "Président de la commission électorale indépendante (INEC)",
+            "nationality": "Nigeria",
+            "source": "Punch",
+            "sourceUrl": "https://punchng.com/2027-inec-under-pressure-to-postpone-elections-amupitan/",
+            "image": null
+          }
+        ],
+        "background": [],
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Bola_Tinubu_portrait.jpg",
+          "link": "https://commons.wikimedia.org/wiki/File:Bola_Tinubu_portrait.jpg",
+          "credit": "Nosa Asemota / Wikimedia Commons — portrait officiel, 2023",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "kind": "archive",
+          "origin": "archive"
+        },
+        "summaryImage": null,
+        "i18n": {
+          "en": {
+            "title": "Nigeria: election commission reports pressure over the timetable",
+            "context": "Nigeria is preparing its next presidential election. The election commission chair has reported pressure. Authorities nevertheless rule out postponing the vote.",
+            "summary": "On 29 December, Bola Tinubu called on the INEC election commission to act independently of candidates, including himself. Its chair, Joash Amupitan, had said he faced pressure to delay the elections, without identifying those responsible. He says the presidential election remains scheduled for 16 January 2027.",
+            "plain": "The commission reports pressure but says the timetable will be respected. The conduct of the election remains to be verified.",
+            "stakes": [
+              "Independence of the electoral administration.",
+              "Voters' confidence in the result.",
+              "Logistical preparations and security for the vote."
+            ],
+            "actorRoles": [
+              "President of Nigeria",
+              "Chair of the Independent National Electoral Commission (INEC)"
+            ],
+            "actorParties": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "es": {
+            "title": "Nigeria: la comisión electoral denuncia presiones sobre el calendario",
+            "context": "Nigeria prepara su próxima elección presidencial. El presidente de la comisión electoral ha denunciado presiones. Las autoridades, sin embargo, descartan aplazar la votación.",
+            "summary": "El 29 de diciembre, Bola Tinubu pidió que los responsables de la comisión electoral INEC actuaran con independencia de los candidatos, incluido él mismo. Su presidente, Joash Amupitan, había declarado sufrir presiones para aplazar las elecciones, sin identificar a los responsables. Asegura que las presidenciales siguen previstas para el 16 de enero de 2027.",
+            "plain": "La comisión denuncia presiones pero afirma que se respetará el calendario. Queda por comprobar cómo se desarrollará la votación.",
+            "stakes": [
+              "Independencia de la administración electoral.",
+              "Confianza de los electores en los resultados.",
+              "Preparación logística y seguridad de la votación."
+            ],
+            "actorRoles": [
+              "Presidente de Nigeria",
+              "Presidente de la Comisión Electoral Nacional Independiente (INEC)"
+            ],
+            "actorParties": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "de": {
+            "title": "Nigeria: Wahlkommission meldet Druck auf den Wahlkalender",
+            "context": "Nigeria bereitet die nächste Präsidentschaftswahl vor. Der Vorsitzende der Wahlkommission hat von Druck berichtet. Die Behörden schließen eine Verschiebung der Wahl dennoch aus.",
+            "summary": "Am 29. Dezember forderte Bola Tinubu die Wahlkommission INEC auf, unabhängig von allen Kandidaten zu handeln, ihn selbst eingeschlossen. Ihr Vorsitzender Joash Amupitan hatte von Druck gesprochen, die Wahlen zu verschieben, ohne die Verantwortlichen zu benennen. Er versichert, dass die Präsidentschaftswahl für den 16. Januar 2027 geplant bleibt.",
+            "plain": "Die Kommission meldet Druck, sagt aber, dass der Wahlkalender eingehalten werde. Der tatsächliche Wahlverlauf bleibt abzuwarten.",
+            "stakes": [
+              "Unabhängigkeit der Wahlverwaltung.",
+              "Vertrauen der Wähler in das Ergebnis.",
+              "Logistische Vorbereitung und Sicherheit der Wahl."
+            ],
+            "actorRoles": [
+              "Präsident Nigerias",
+              "Vorsitzender der unabhängigen nationalen Wahlkommission (INEC)"
+            ],
+            "actorParties": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "it": {
+            "title": "Nigeria: la commissione elettorale denuncia pressioni sul calendario",
+            "context": "La Nigeria prepara le prossime elezioni presidenziali. Il presidente della commissione elettorale ha denunciato pressioni. Le autorità escludono tuttavia un rinvio del voto.",
+            "summary": "Il 29 dicembre Bola Tinubu ha chiesto ai responsabili della commissione elettorale INEC di agire indipendentemente dai candidati, compreso lui stesso. Il presidente della commissione, Joash Amupitan, aveva dichiarato di subire pressioni per rinviare le elezioni, senza identificarne gli autori. Assicura che le presidenziali restano previste per il 16 gennaio 2027.",
+            "plain": "La commissione denuncia pressioni ma afferma che il calendario sarà rispettato. Resta da verificare lo svolgimento del voto.",
+            "stakes": [
+              "Indipendenza dell'amministrazione elettorale.",
+              "Fiducia degli elettori nel risultato.",
+              "Preparazione logistica e sicurezza del voto."
+            ],
+            "actorRoles": [
+              "Presidente della Nigeria",
+              "Presidente della commissione elettorale nazionale indipendente (INEC)"
+            ],
+            "actorParties": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "ar": {
+            "title": "نيجيريا: لجنة الانتخابات تكشف عن ضغوط لتغيير الجدول الزمني",
+            "context": "تستعد نيجيريا لانتخاباتها الرئاسية المقبلة. أفاد رئيس لجنة الانتخابات بتعرضه لضغوط. ومع ذلك تستبعد السلطات تأجيل التصويت.",
+            "summary": "في 29 ديسمبر دعا بولا تينوبو مسؤولي اللجنة الانتخابية إلى العمل باستقلالية عن جميع المرشحين بمن فيهم هو نفسه. وكان رئيس اللجنة جواش أموبتان قد أعلن تعرضه لضغوط لتأجيل الانتخابات دون تحديد المسؤولين عنها. ويؤكد أن الانتخابات الرئاسية لا تزال مقررة في 16 يناير 2027.",
+            "plain": "تقول اللجنة إنها تتعرض لضغوط لكنها تؤكد الالتزام بالجدول الزمني. ويبقى التحقق من سير الاقتراع.",
+            "stakes": [
+              "استقلال الإدارة الانتخابية.",
+              "ثقة الناخبين في النتائج.",
+              "الاستعدادات اللوجستية وأمن الاقتراع."
+            ],
+            "actorRoles": [
+              "رئيس نيجيريا",
+              "رئيس اللجنة الانتخابية الوطنية المستقلة"
+            ],
+            "actorParties": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "zh": {
+            "title": "尼日利亚选举委员会称选举日程面临压力",
+            "context": "尼日利亚正在筹备下一次总统选举。选举委员会主席表示受到压力。然而当局排除推迟投票的可能。",
+            "summary": "十二月29日，博拉·蒂努布要求独立国家选举委员会不受任何候选人影响，包括他本人。委员会主席乔阿什·阿穆皮坦此前表示曾受到要求推迟选举的压力，但没有指明施压者。他保证总统选举仍定于2027年一月16日举行。",
+            "plain": "委员会称面临压力，但保证遵守选举时间表。实际投票过程仍需观察。",
+            "stakes": [
+              "选举管理机构的独立性。",
+              "选民对选举结果的信任。",
+              "投票的后勤准备和安全。"
+            ],
+            "actorRoles": [
+              "尼日利亚总统",
+              "独立国家选举委员会主席（INEC）"
+            ],
+            "actorParties": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          }
+        },
+        "i18nMeta": {
+          "en": "dfa29efe7c2da3541a0dc7701097e354230e0a026c11a8516399b47e0132850e",
+          "es": "dfa29efe7c2da3541a0dc7701097e354230e0a026c11a8516399b47e0132850e",
+          "de": "dfa29efe7c2da3541a0dc7701097e354230e0a026c11a8516399b47e0132850e",
+          "it": "dfa29efe7c2da3541a0dc7701097e354230e0a026c11a8516399b47e0132850e",
+          "ar": "dfa29efe7c2da3541a0dc7701097e354230e0a026c11a8516399b47e0132850e",
+          "zh": "dfa29efe7c2da3541a0dc7701097e354230e0a026c11a8516399b47e0132850e"
+        },
+        "editorialOrigin": "verified-edition"
+      },
+      {
+        "id": "s-lbi-20261229-italy-ukraine-aid-decree",
+        "scope": "monde",
+        "topic": "politique",
+        "valence": "neutral",
+        "title": "L’Italie prolonge son aide à l’Ukraine mais reporte les livraisons militaires",
+        "context": "L’Italie aide l’Ukraine depuis le début de la guerre. La coalition au pouvoir est divisée sur les livraisons militaires. Le gouvernement devait renouveler le cadre de son soutien.",
+        "summary": "Le Conseil des ministres italien a approuvé un texte permettant de poursuivre l’aide en 2027. Giorgia Meloni et Matteo Salvini sont parvenus à un compromis : l’aide humanitaire peut continuer, mais Salvini annonce qu’aucune nouvelle livraison militaire n’interviendra avant les prochaines élections nationales. Les modalités futures restent à préciser.",
+        "plain": "Rome maintient le cadre juridique du soutien à Kiev, mais diffère ses nouveaux envois militaires.",
+        "stakes": [
+          "Continuité du soutien aux civils ukrainiens.",
+          "Conséquences du report pour l’Ukraine.",
+          "Cohésion de la coalition italienne avant les élections."
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "Italy to hold off on military aid to Ukraine until after 2027 elections",
+            "link": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/",
+            "publishedAt": "2026-12-29T13:22:12Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "ANSA",
+            "title": "Cabinet gives green light to new decree on aid to Ukraine",
+            "link": "https://www.ansa.it/english/news/politics/2026/12/29/cabinet-gives-green-light-to-new-decree-on-aid-to-ukraine_2f0df165-ac8f-4d5f-8ca3-932959f93a06.html",
+            "publishedAt": "2026-12-29",
+            "lang": "en",
+            "country": "IT"
+          },
+          {
+            "name": "Italpress",
+            "title": "Il Governo dà il via libera al nuovo decreto legge sull'invio di aiuti all'Ucraina",
+            "link": "https://www.italpress.com/il-governo-da-il-via-libera-al-nuovo-decreto-legge-sullinvio-di-aiuti-allucraina-salvini-niente-armi-sino-alla-fine-della-legislatura/",
+            "publishedAt": "2026-12-29",
+            "lang": "it",
+            "country": "IT"
+          }
+        ],
+        "actors": [
+          {
+            "kind": "person",
+            "name": "Giorgia Meloni",
+            "role": "Présidente du Conseil des ministres d’Italie",
+            "party": "Frères d’Italie",
+            "partySource": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/",
+            "source": "Reuters",
+            "sourceUrl": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/",
+            "image": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Giorgia_Meloni_Official_2024.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024.jpg",
+              "credit": "Governo Italiano / Wikimedia Commons — portrait officiel 2024",
+              "license": "CC BY 3.0 IT",
+              "licenseUrl": "https://creativecommons.org/licenses/by/3.0/it/",
+              "kind": "archive",
+              "origin": "archive"
+            },
+            "nationality": "Italie"
+          },
+          {
+            "kind": "person",
+            "name": "Matteo Salvini",
+            "role": "Vice-président du Conseil",
+            "party": "La Ligue",
+            "partySource": "https://www.reuters.com/world/italy-hold-off-military-aid-ukraine-until-after-2027-elections-2026-12-29/",
+            "source": "Italpress",
+            "sourceUrl": "https://www.italpress.com/il-governo-da-il-via-libera-al-nuovo-decreto-legge-sullinvio-di-aiuti-allucraina-salvini-niente-armi-sino-alla-fine-della-legislatura/",
+            "image": {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Matteo_Salvini_in_2022.21.jpg",
+              "link": "https://commons.wikimedia.org/wiki/File:Matteo_Salvini_in_2022.21.jpg",
+              "credit": "CAPTAIN RAJU / Wikimedia Commons — archive 2022",
+              "license": "CC BY-SA 4.0",
+              "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+              "kind": "archive",
+              "origin": "archive"
+            },
+            "nationality": "Italie"
+          }
+        ],
+        "background": [],
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Giorgia_Meloni_Official_2024.jpg",
+          "link": "https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024.jpg",
+          "credit": "Governo Italiano / Wikimedia Commons — portrait officiel 2024",
+          "license": "CC BY 3.0 IT",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/it/",
+          "kind": "archive",
+          "origin": "archive"
+        },
+        "summaryImage": null,
+        "i18n": {
+          "en": {
+            "title": "Italy extends Ukraine aid but postpones military deliveries",
+            "context": "Italy has supported Ukraine since the war began. The governing coalition is divided over military deliveries. The government needed to renew the framework for its support.",
+            "summary": "Italy’s cabinet approved a measure enabling aid to continue in 2027. Giorgia Meloni and Matteo Salvini reached a compromise: humanitarian aid can continue, but Salvini announced that no new military deliveries will take place before the next national elections. Future arrangements still need clarification.",
+            "plain": "Rome maintains the legal framework for support to Kyiv, but postpones new military shipments.",
+            "stakes": [
+              "Continued support for Ukrainian civilians.",
+              "Consequences of the delay for Ukraine.",
+              "Cohesion of Italy’s coalition ahead of elections."
+            ],
+            "actorRoles": [
+              "Prime Minister of Italy",
+              "Deputy Prime Minister"
+            ],
+            "actorParties": [
+              "Brothers of Italy",
+              "The League"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "es": {
+            "title": "Italia prorroga la ayuda a Ucrania pero aplaza las entregas militares",
+            "context": "Italia ayuda a Ucrania desde el inicio de la guerra. La coalición gobernante está dividida sobre las entregas militares. El gobierno debía renovar el marco de su ayuda.",
+            "summary": "El Consejo de Ministros italiano aprobó un texto que permite continuar la ayuda en 2027. Giorgia Meloni y Matteo Salvini alcanzaron un compromiso: puede continuar la ayuda humanitaria, pero Salvini anuncia que no habrá nuevas entregas militares hasta las próximas elecciones nacionales. Las modalidades futuras siguen por determinar.",
+            "plain": "Roma mantiene el marco jurídico de apoyo a Kiev, pero aplaza los nuevos envíos militares.",
+            "stakes": [
+              "Continuidad del apoyo a los civiles ucranianos.",
+              "Consecuencias del aplazamiento para Ucrania.",
+              "Cohesión de la coalición italiana antes de las elecciones."
+            ],
+            "actorRoles": [
+              "Primera ministra de Italia",
+              "Viceprimer ministro"
+            ],
+            "actorParties": [
+              "Hermanos de Italia",
+              "La Liga"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "de": {
+            "title": "Italien verlängert Ukraine-Hilfe, verschiebt aber militärische Lieferungen",
+            "context": "Italien unterstützt die Ukraine seit Kriegsbeginn. Die Regierungskoalition ist bei militärischen Lieferungen gespalten. Die Regierung musste den Rahmen ihrer Unterstützung erneuern.",
+            "summary": "Das italienische Kabinett billigte eine Regelung zur Fortsetzung der Hilfe im Jahr 2027. Giorgia Meloni und Matteo Salvini fanden einen Kompromiss: humanitäre Hilfe kann weitergehen, aber Salvini kündigte an, dass vor den nächsten nationalen Wahlen keine neuen militärischen Lieferungen erfolgen werden. Die künftigen Modalitäten sind noch zu klären.",
+            "plain": "Rom erhält den Rechtsrahmen für die Unterstützung Kyjiws, verschiebt aber neue militärische Lieferungen.",
+            "stakes": [
+              "Fortsetzung der Unterstützung für ukrainische Zivilisten.",
+              "Auswirkungen der Verschiebung auf die Ukraine.",
+              "Zusammenhalt der italienischen Koalition vor den Wahlen."
+            ],
+            "actorRoles": [
+              "Italienische Ministerpräsidentin",
+              "Stellvertretender Ministerpräsident"
+            ],
+            "actorParties": [
+              "Brüder Italiens",
+              "Lega"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "it": {
+            "title": "L’Italia proroga gli aiuti all’Ucraina ma rinvia le forniture militari",
+            "context": "L’Italia sostiene l’Ucraina dall’inizio della guerra. La coalizione di governo è divisa sulle forniture militari. Il governo doveva rinnovare il quadro del sostegno.",
+            "summary": "Il Consiglio dei ministri ha approvato un testo che consente di proseguire gli aiuti nel 2027. Giorgia Meloni e Matteo Salvini hanno raggiunto un compromesso: gli aiuti umanitari possono continuare, ma Salvini annuncia che non ci saranno nuove forniture militari prima delle prossime elezioni nazionali. Le modalità future restano da precisare.",
+            "plain": "Roma mantiene il quadro giuridico degli aiuti a Kiev, ma rinvia le nuove forniture militari.",
+            "stakes": [
+              "Continuità del sostegno ai civili ucraini.",
+              "Conseguenze del rinvio per l’Ucraina.",
+              "Coesione della coalizione italiana prima delle elezioni."
+            ],
+            "actorRoles": [
+              "Presidente del Consiglio dei ministri",
+              "Vicepresidente del Consiglio"
+            ],
+            "actorParties": [
+              "Fratelli d’Italia",
+              "Lega"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "ar": {
+            "title": "إيطاليا تمدد مساعداتها لأوكرانيا لكنها تؤجل التسليمات العسكرية",
+            "context": "تساعد إيطاليا أوكرانيا منذ بداية الحرب. والائتلاف الحاكم منقسم حول التسليمات العسكرية. وكان ينبغي للحكومة تجديد إطار دعمها.",
+            "summary": "أقر مجلس الوزراء الإيطالي نصًا يسمح باستمرار المساعدات في 2027. وتوصلت جورجيا ميلوني وماتيو سالفيني إلى تسوية: يمكن استمرار المساعدات الإنسانية، لكن سالفيني أعلن عدم إرسال أي دفعات عسكرية جديدة قبل الانتخابات الوطنية المقبلة. ولا تزال التفاصيل المستقبلية بحاجة إلى توضيح.",
+            "plain": "تحافظ روما على الإطار القانوني لدعم كييف، لكنها تؤجل الشحنات العسكرية الجديدة.",
+            "stakes": [
+              "استمرار دعم المدنيين الأوكرانيين.",
+              "آثار التأجيل على أوكرانيا.",
+              "تماسك الائتلاف الإيطالي قبل الانتخابات."
+            ],
+            "actorRoles": [
+              "رئيسة الوزراء الإيطالية",
+              "نائب رئيس الوزراء"
+            ],
+            "actorParties": [
+              "إخوة إيطاليا",
+              "الرابطة"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "zh": {
+            "title": "意大利延长对乌援助，但推迟新的军事交付",
+            "context": "自战争开始以来，意大利一直支持乌克兰。执政联盟在军事援助问题上存在分歧。政府需要更新援助框架。",
+            "summary": "意大利内阁批准了一份允许2027年继续援助的文件。焦尔吉娅·梅洛尼和马泰奥·萨尔维尼达成妥协：人道主义援助可以继续，但萨尔维尼宣布，下次全国选举前不会有新的军事交付。未来安排仍需明确。",
+            "plain": "罗马维持对基辅援助的法律框架，但推迟新的军事物资交付。",
+            "stakes": [
+              "持续支持乌克兰平民。",
+              "推迟交付对乌克兰的影响。",
+              "意大利执政联盟在选举前的团结。"
+            ],
+            "actorRoles": [
+              "意大利总理",
+              "副总理"
+            ],
+            "actorParties": [
+              "意大利兄弟党",
+              "联盟党"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          }
+        },
+        "i18nMeta": {
+          "en": "cbcbd0570445c98df32f00c74b342ba192cd8312abbc6f3cc2ae386b4cac10ea",
+          "es": "cbcbd0570445c98df32f00c74b342ba192cd8312abbc6f3cc2ae386b4cac10ea",
+          "de": "cbcbd0570445c98df32f00c74b342ba192cd8312abbc6f3cc2ae386b4cac10ea",
+          "it": "cbcbd0570445c98df32f00c74b342ba192cd8312abbc6f3cc2ae386b4cac10ea",
+          "ar": "cbcbd0570445c98df32f00c74b342ba192cd8312abbc6f3cc2ae386b4cac10ea",
+          "zh": "cbcbd0570445c98df32f00c74b342ba192cd8312abbc6f3cc2ae386b4cac10ea"
+        },
+        "editorialOrigin": "verified-edition"
+      },
+      {
+        "id": "editorial-ukraine-renouvelables-20261229",
+        "scope": "monde",
+        "topic": "environnement",
+        "valence": "positive",
+        "title": "Ukraine : le solaire et l’éolien progressent malgré la guerre",
+        "context": "La guerre a gravement endommagé les capacités de production électrique du pays. Les coupures poussent des habitants et entreprises vers des installations plus décentralisées. Les investissements éoliens et solaires se poursuivent.",
+        "summary": "Selon des données sectorielles rapportées par The Guardian ce 29 décembre, l'Ukraine est en passe de raccorder davantage de capacités renouvelables en 2026 que lors des années précédentes depuis l'invasion de 2022. L'Agence internationale de l'énergie confirme aussi des ajouts de capacités éoliennes et de stockage depuis l'hiver précédent. Les nouvelles installations renforcent les possibilités d'approvisionnement, mais ne suffisent pas à éliminer les pénuries.",
+        "plain": "Les renouvelables progressent malgré les destructions. Le bilan annuel reste une estimation et des difficultés d'approvisionnement persistent.",
+        "stakes": [
+          "Réduire la dépendance à quelques grandes installations.",
+          "Assurer davantage de continuité électrique aux habitants et entreprises.",
+          "Développer une production d'énergie moins carbonée."
+        ],
+        "sources": [
+          {
+            "name": "The Guardian",
+            "title": "Ukraine on track to connect most renewable energy in almost five years",
+            "link": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+            "publishedAt": "2026-12-29T06:00:42Z",
+            "lang": "en",
+            "country": "GB"
+          },
+          {
+            "name": "Agence internationale de l’énergie",
+            "title": "Ukraine’s Energy Security 2026: Pre-winter assessment 2026-2027",
+            "link": "https://www.iea.org/files/d3823d5d-4dc9-420f-8f5a-f5a26763c319/Ukrainesenergysecurity2026Pre-winterassessment2026-2027.pdf",
+            "publishedAt": null,
+            "lang": "en",
+            "country": "INT"
+          }
+        ],
+        "image": {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/0/0e/%D0%91%D0%BE%D1%82%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%92%D0%AD%D0%A1.jpg",
+          "link": "https://commons.wikimedia.org/wiki/File:Ботиевская_ВЭС.jpg",
+          "credit": "DENAMAX / Wikimedia Commons (2015) — éoliennes ukrainiennes, illustration d’archive, non représentative des nouveaux projets",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "origin": "archive",
+          "kind": "archive",
+          "fit": "contain"
+        },
+        "actors": [],
+        "background": [],
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "i18n": {
+          "en": {
+            "title": "Ukraine: solar and wind power advance despite the war",
+            "context": "The war has severely damaged the country's power generation capacity. Outages are pushing residents and businesses towards more decentralised installations. Investment in wind and solar continues.",
+            "summary": "Industry figures reported by The Guardian on 29 December indicate Ukraine is on track to connect more renewable capacity in 2026 than in previous years since the 2022 invasion. The International Energy Agency also confirms additions to wind and storage capacity since the previous winter. New installations improve supply options but cannot eliminate shortages.",
+            "plain": "Renewables are growing despite destruction. The annual outcome is still an estimate, and supply difficulties persist.",
+            "stakes": [
+              "Reduce reliance on a few large installations.",
+              "Improve continuity of electricity supply for residents and businesses.",
+              "Develop lower-carbon electricity generation."
+            ],
+            "actorRoles": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "es": {
+            "title": "Ucrania: la energía solar y eólica avanzan pese a la guerra",
+            "context": "La guerra ha dañado gravemente la capacidad de generación eléctrica del país. Los cortes impulsan a habitantes y empresas hacia instalaciones más descentralizadas. Continúa la inversión en energía solar y eólica.",
+            "summary": "Según datos sectoriales publicados por The Guardian el 29 de diciembre, Ucrania va camino de conectar más capacidad renovable en 2026 que en los años anteriores desde la invasión de 2022. La Agencia Internacional de la Energía confirma también nuevas capacidades eólicas y de almacenamiento desde el invierno anterior. Las instalaciones amplían las posibilidades de suministro, pero no eliminan la escasez.",
+            "plain": "Las renovables progresan pese a la destrucción. El balance anual sigue siendo una estimación y persisten dificultades de suministro.",
+            "stakes": [
+              "Reducir la dependencia de unas pocas grandes instalaciones.",
+              "Mejorar la continuidad del suministro eléctrico para habitantes y empresas.",
+              "Desarrollar una producción eléctrica con menos emisiones."
+            ],
+            "actorRoles": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "de": {
+            "title": "Ukraine: Solar- und Windenergie wachsen trotz des Krieges",
+            "context": "Der Krieg hat die Stromerzeugungskapazität des Landes stark beschädigt. Stromausfälle veranlassen Einwohner und Unternehmen, stärker auf dezentrale Anlagen zu setzen. Investitionen in Wind- und Solarenergie laufen weiter.",
+            "summary": "Laut Branchendaten, über die The Guardian am 29. Dezember berichtete, dürfte die Ukraine 2026 mehr erneuerbare Kapazität anschließen als in den Vorjahren seit dem Einmarsch 2022. Die Internationale Energieagentur bestätigt zusätzliche Wind- und Speicherkapazitäten seit dem vergangenen Winter. Neue Anlagen verbessern die Versorgung, beseitigen aber keine Engpässe.",
+            "plain": "Erneuerbare Energien wachsen trotz Zerstörung. Die Jahresbilanz ist noch eine Schätzung, Versorgungsprobleme bleiben bestehen.",
+            "stakes": [
+              "Abhängigkeit von wenigen Großanlagen verringern.",
+              "Stromversorgung für Bevölkerung und Unternehmen stabilisieren.",
+              "Kohlenstoffärmere Stromerzeugung ausbauen."
+            ],
+            "actorRoles": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "it": {
+            "title": "Ucraina: solare ed eolico crescono nonostante la guerra",
+            "context": "La guerra ha gravemente danneggiato la capacità elettrica del paese. Le interruzioni spingono abitanti e imprese verso impianti più decentralizzati. Gli investimenti nell'eolico e nel solare proseguono.",
+            "summary": "Secondo i dati del settore riferiti dal Guardian il 29 dicembre, l'Ucraina si prepara a collegare nel 2026 più capacità rinnovabile di qualsiasi anno precedente dall'invasione del 2022. L'Agenzia internazionale dell'energia conferma inoltre l'aggiunta di capacità eolica e di accumulo dall'inverno precedente. I nuovi impianti migliorano le possibilità di approvvigionamento, ma non eliminano le carenze.",
+            "plain": "Le rinnovabili crescono nonostante le distruzioni. Il dato annuale rimane una stima e persistono difficoltà di approvvigionamento.",
+            "stakes": [
+              "Ridurre la dipendenza da pochi grandi impianti.",
+              "Migliorare la continuità elettrica per residenti e imprese.",
+              "Sviluppare una produzione elettrica a minori emissioni."
+            ],
+            "actorRoles": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "ar": {
+            "title": "أوكرانيا: تقدم الطاقة الشمسية وطاقة الرياح رغم الحرب",
+            "context": "ألحقت الحرب أضراراً جسيمة بقدرة البلاد على توليد الكهرباء. تدفع الانقطاعات السكان والشركات إلى منشآت أكثر لامركزية. تتواصل الاستثمارات في طاقة الرياح والشمس.",
+            "summary": "وفق بيانات القطاع التي نشرتها الغارديان في 29 ديسمبر، تتجه أوكرانيا لربط قدرات متجددة في 2026 أكبر مما ربطته في الأعوام السابقة منذ غزو 2022. وتؤكد الوكالة الدولية للطاقة إضافة قدرات الرياح والتخزين منذ الشتاء السابق. تعزز المنشآت الجديدة خيارات الإمداد لكنها لا تقضي على النقص.",
+            "plain": "تتقدم الطاقة المتجددة رغم الدمار. تظل الحصيلة السنوية تقديرية وتستمر صعوبات الإمداد.",
+            "stakes": [
+              "تقليل الاعتماد على عدد قليل من المنشآت الكبرى.",
+              "تحسين استمرارية الكهرباء للسكان والشركات.",
+              "تطوير إنتاج كهرباء أقل انبعاثاً للكربون."
+            ],
+            "actorRoles": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "zh": {
+            "title": "乌克兰：战事持续，风能与太阳能仍在发展",
+            "context": "战争严重破坏了该国发电能力。停电促使居民和企业采用更分散的供电设施。风能和太阳能投资仍在继续。",
+            "summary": "据《卫报》29日报道的行业数据，乌克兰2026年预计接入的可再生能源装机容量将超过2022年入侵以来此前各年。国际能源署也确认，自上个冬季以来，风电和储能容量有所增加。新设施扩大供电选择，但无法消除短缺。",
+            "plain": "尽管遭遇破坏，可再生能源仍在发展。全年结果尚为估计，供电困难依然存在。",
+            "stakes": [
+              "减少对少数大型设施的依赖。",
+              "提高居民和企业供电连续性。",
+              "发展低碳发电。"
+            ],
+            "actorRoles": [],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          }
+        },
+        "i18nMeta": {
+          "en": "c7ddc249e2852e08d9c2aed6f2ca9d30b12b9d4204ed915459df93d525eb8f22",
+          "es": "c7ddc249e2852e08d9c2aed6f2ca9d30b12b9d4204ed915459df93d525eb8f22",
+          "de": "c7ddc249e2852e08d9c2aed6f2ca9d30b12b9d4204ed915459df93d525eb8f22",
+          "it": "c7ddc249e2852e08d9c2aed6f2ca9d30b12b9d4204ed915459df93d525eb8f22",
+          "ar": "c7ddc249e2852e08d9c2aed6f2ca9d30b12b9d4204ed915459df93d525eb8f22",
+          "zh": "c7ddc249e2852e08d9c2aed6f2ca9d30b12b9d4204ed915459df93d525eb8f22"
+        },
+        "editorialOrigin": "verified-edition"
+      },
+      {
+        "id": "editorial-cancer-resistance-20261229",
+        "scope": "monde",
+        "topic": "sante",
+        "valence": "positive",
+        "title": "Cancer du sein : une nouvelle piste contre la résistance aux traitements",
+        "context": "Certains cancers du sein cessent de réagir aux traitements habituels. Leurs cellules peuvent alors utiliser d’autres signaux pour continuer à se multiplier. Des chercheurs du Texas ont étudié ce changement.",
+        "summary": "Une équipe du centre MD Anderson a identifié un mécanisme utilisant la protéine FRA1. Bloquer les signaux associés a freiné la croissance de certaines tumeurs et prolongé la survie dans des modèles précliniques. L'étude publiée dans Cancer Research le 28 décembre suggère aussi des marqueurs permettant de repérer des tumeurs vulnérables. Le bénéfice chez les patientes reste à démontrer.",
+        "plain": "Les scientifiques ont identifié une faiblesse de certaines tumeurs résistantes. Il ne s'agit pas encore d'un nouveau traitement validé pour les patientes.",
+        "stakes": [
+          "Mieux comprendre pourquoi les tumeurs deviennent résistantes.",
+          "Identifier les patientes susceptibles de bénéficier de futures stratégies.",
+          "Évaluer efficacité et sécurité lors d'études cliniques."
+        ],
+        "sources": [
+          {
+            "name": "UT MD Anderson Cancer Center",
+            "title": "Study identifies new strategy to overcome treatment resistance in breast cancer",
+            "link": "https://www.mdanderson.org/newsroom/study-identifies-new-strategy-to-overcome-treatment-resistance-in-breast-cancer.h00-159860868.html",
+            "publishedAt": "2026-12-28",
+            "lang": "en",
+            "country": "US"
+          },
+          {
+            "name": "ScienceDaily",
+            "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
+            "link": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
+            "publishedAt": "2026-12-29",
+            "lang": "en",
+            "country": "US"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Breast_cancer_cells.jpg/1280px-Breast_cancer_cells.jpg",
+          "link": "https://commons.wikimedia.org/wiki/File:Breast_cancer_cells.jpg",
+          "credit": "Dr Cecil Fox / National Cancer Institute (1987) — cellules du cancer du sein, illustration d’archive",
+          "license": "Domaine public",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "origin": "archive",
+          "kind": "archive",
+          "fit": "contain"
+        },
+        "actors": [
+          {
+            "kind": "person",
+            "name": "Mi Li",
+            "role": "Chercheur postdoctoral, UT MD Anderson",
+            "sourceUrl": "https://www.mdanderson.org/newsroom/study-identifies-new-strategy-to-overcome-treatment-resistance-in-breast-cancer.h00-159860868.html",
+            "image": null
+          },
+          {
+            "kind": "person",
+            "name": "Khandan Keyomarsi",
+            "role": "Professeure de radiothérapie expérimentale, UT MD Anderson",
+            "sourceUrl": "https://www.mdanderson.org/newsroom/study-identifies-new-strategy-to-overcome-treatment-resistance-in-breast-cancer.h00-159860868.html",
+            "image": null
+          }
+        ],
+        "background": [],
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "i18n": {
+          "en": {
+            "title": "Breast cancer: a new avenue against treatment resistance",
+            "context": "Some breast cancers stop responding to standard treatments. Their cells may then use other signals to keep multiplying. Researchers in Texas studied this change.",
+            "summary": "A team at MD Anderson identified a mechanism involving the FRA1 protein. Blocking related signals slowed some tumors and extended survival in preclinical models. The study published in Cancer Research on 28 December also suggests markers for identifying vulnerable tumors. Benefits for patients remain unproven.",
+            "plain": "Scientists identified a weakness in some resistant tumors. This is not yet a new validated treatment for patients.",
+            "stakes": [
+              "Understand why tumors become resistant.",
+              "Identify patients who may benefit from future strategies.",
+              "Assess efficacy and safety in clinical studies."
+            ],
+            "actorRoles": [
+              "Postdoctoral researcher, UT MD Anderson",
+              "Professor of Experimental Radiation Oncology, UT MD Anderson"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "es": {
+            "title": "Cáncer de mama: una nueva vía contra la resistencia a los tratamientos",
+            "context": "Algunos cánceres de mama dejan de responder a los tratamientos habituales. Sus células pueden entonces utilizar otras señales para seguir multiplicándose. Investigadores de Texas estudiaron este cambio.",
+            "summary": "Un equipo del centro MD Anderson identificó un mecanismo que utiliza la proteína FRA1. Bloquear las señales asociadas frenó algunos tumores y prolongó la supervivencia en modelos preclínicos. El estudio publicado en Cancer Research el 28 de diciembre también apunta a marcadores para identificar tumores vulnerables. El beneficio en pacientes sigue sin demostrarse.",
+            "plain": "Los científicos identificaron una debilidad de algunos tumores resistentes. Aún no se trata de un nuevo tratamiento validado para pacientes.",
+            "stakes": [
+              "Comprender por qué los tumores desarrollan resistencia.",
+              "Identificar pacientes que podrían beneficiarse de futuras estrategias.",
+              "Evaluar eficacia y seguridad en estudios clínicos."
+            ],
+            "actorRoles": [
+              "Investigador posdoctoral, UT MD Anderson",
+              "Profesora de oncología radioterápica experimental, UT MD Anderson"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "de": {
+            "title": "Brustkrebs: neuer Ansatz gegen Therapieresistenz",
+            "context": "Manche Brustkrebsarten sprechen nicht mehr auf übliche Behandlungen an. Ihre Zellen können dann andere Signale nutzen, um sich weiter zu vermehren. Forschende in Texas untersuchten diese Veränderung.",
+            "summary": "Ein Team des MD Anderson Cancer Center identifizierte einen Mechanismus mit dem Protein FRA1. Das Blockieren zugehöriger Signale verlangsamte einige Tumoren und verlängerte das Überleben in präklinischen Modellen. Die am 28. Dezember in Cancer Research veröffentlichte Studie weist auch auf Marker für anfällige Tumoren hin. Ein Nutzen für Patientinnen ist noch nicht nachgewiesen.",
+            "plain": "Forschende identifizierten eine Schwachstelle einiger resistenter Tumoren. Es handelt sich noch nicht um eine neue bestätigte Therapie für Patientinnen.",
+            "stakes": [
+              "Verstehen, warum Tumoren resistent werden.",
+              "Patientinnen identifizieren, die von künftigen Strategien profitieren könnten.",
+              "Wirksamkeit und Sicherheit in klinischen Studien prüfen."
+            ],
+            "actorRoles": [
+              "Postdoktorand, UT MD Anderson",
+              "Professorin für experimentelle Radioonkologie, UT MD Anderson"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "it": {
+            "title": "Tumore al seno: una nuova strada contro la resistenza alle terapie",
+            "context": "Alcuni tumori al seno smettono di rispondere ai trattamenti abituali. Le cellule possono allora utilizzare altri segnali per continuare a moltiplicarsi. Ricercatori del Texas hanno studiato questo cambiamento.",
+            "summary": "Un gruppo del centro MD Anderson ha individuato un meccanismo che coinvolge la proteina FRA1. Bloccare i segnali associati ha rallentato alcuni tumori e prolungato la sopravvivenza in modelli preclinici. Lo studio pubblicato su Cancer Research il 28 dicembre suggerisce anche marcatori per identificare i tumori vulnerabili. Il beneficio nelle pazienti resta da dimostrare.",
+            "plain": "Gli scienziati hanno individuato un punto debole di alcuni tumori resistenti. Non si tratta ancora di una nuova terapia convalidata per le pazienti.",
+            "stakes": [
+              "Comprendere perché i tumori diventano resistenti.",
+              "Identificare le pazienti che potrebbero beneficiare di future strategie.",
+              "Valutare efficacia e sicurezza negli studi clinici."
+            ],
+            "actorRoles": [
+              "Ricercatore postdottorale, UT MD Anderson",
+              "Professoressa di oncologia radioterapica sperimentale, UT MD Anderson"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "ar": {
+            "title": "سرطان الثدي: مسار جديد لمواجهة مقاومة العلاج",
+            "context": "تتوقف بعض سرطانات الثدي عن الاستجابة للعلاجات المعتادة. وقد تستخدم خلاياها إشارات أخرى لمواصلة التكاثر. درس باحثون في تكساس هذا التغير.",
+            "summary": "حدد فريق مركز إم دي أندرسون آلية تتضمن بروتين FRA1. أدى حجب الإشارات المرتبطة به إلى إبطاء نمو بعض الأورام وإطالة البقاء في نماذج قبل سريرية. وتشير الدراسة المنشورة في Cancer Research في 28 ديسمبر إلى مؤشرات لتحديد الأورام الضعيفة. ولم تثبت الفائدة لدى المريضات بعد.",
+            "plain": "حدد العلماء نقطة ضعف في بعض الأورام المقاومة. ولا يمثل ذلك علاجاً جديداً معتمداً للمريضات حتى الآن.",
+            "stakes": [
+              "فهم أسباب مقاومة الأورام.",
+              "تحديد المريضات اللواتي قد يستفدن من الاستراتيجيات المستقبلية.",
+              "تقييم الفعالية والسلامة في الدراسات السريرية."
+            ],
+            "actorRoles": [
+              "باحث ما بعد الدكتوراه، UT MD Anderson",
+              "أستاذة علم الأورام الإشعاعي التجريبي، UT MD Anderson"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          },
+          "zh": {
+            "title": "乳腺癌：应对治疗耐药的新研究方向",
+            "context": "部分乳腺癌不再对常规治疗产生反应。癌细胞随后可能利用其他信号继续增殖。得克萨斯州研究人员研究了这种变化。",
+            "summary": "MD安德森癌症中心团队发现一种涉及FRA1蛋白的机制。阻断相关信号在临床前模型中减缓了部分肿瘤生长并延长生存期。28日发表于Cancer Research的研究还提出了识别易感肿瘤的标志物。患者是否受益仍需证实。",
+            "plain": "科学家发现部分耐药肿瘤的弱点。这尚不是获证实的患者新疗法。",
+            "stakes": [
+              "理解肿瘤产生耐药性的原因。",
+              "识别可能受益于未来策略的患者。",
+              "在临床研究中评估疗效和安全性。"
+            ],
+            "actorRoles": [
+              "博士后研究员，UT MD Anderson",
+              "实验放射肿瘤学教授，UT MD Anderson"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null
+          }
+        },
+        "i18nMeta": {
+          "en": "5b931710cf218316652e2113c8b992df9ec3cf9ff2de9a2b8fca4f7ee9b59037",
+          "es": "5b931710cf218316652e2113c8b992df9ec3cf9ff2de9a2b8fca4f7ee9b59037",
+          "de": "5b931710cf218316652e2113c8b992df9ec3cf9ff2de9a2b8fca4f7ee9b59037",
+          "it": "5b931710cf218316652e2113c8b992df9ec3cf9ff2de9a2b8fca4f7ee9b59037",
+          "ar": "5b931710cf218316652e2113c8b992df9ec3cf9ff2de9a2b8fca4f7ee9b59037",
+          "zh": "5b931710cf218316652e2113c8b992df9ec3cf9ff2de9a2b8fca4f7ee9b59037"
+        },
+        "editorialOrigin": "verified-edition"
+      },
+      {
+        "id": "editorial-chine-tgv-direct-20261229",
+        "scope": "monde",
+        "topic": "economie",
+        "valence": "positive",
+        "title": "Chine : des trains sans arrêt intermédiaire relient Pékin et Shanghai",
+        "context": "Pékin et Shanghai sont reliées par une ligne à grande vitesse depuis 2011. Le trajet comprenait jusque-là des arrêts intermédiaires. Les horaires ont changé le 28 décembre.",
+        "summary": "Quatre trains quotidiens sans arrêt intermédiaire ont été lancés le 28 décembre, annonce Xinhua. Le trajet le plus court entre les deux grandes villes dure désormais 4 heures et 8 minutes, soit 10 minutes de moins que précédemment. La municipalité de Shanghai confirme l'ouverture de ces nouvelles liaisons. Les autres trains continuent à desservir des gares intermédiaires.",
+        "plain": "Une nouvelle offre ferroviaire directe entre Pékin et Shanghai raccourcit le trajet. Quatre trains par jour sont prévus.",
+        "stakes": [
+          "Gagner du temps pour les déplacements entre les deux métropoles.",
+          "Maintenir une desserte adaptée aux villes intermédiaires.",
+          "Faciliter les échanges économiques et les voyages en train."
+        ],
+        "sources": [
+          {
+            "name": "Xinhua / SCIO",
+            "title": "China launches nonstop high-speed train service between Shanghai, Beijing",
+            "link": "https://english.scio.gov.cn/chinavoices/2026-12/28/content_118830203.html",
+            "publishedAt": "2026-12-28",
+            "lang": "en",
+            "country": "CN"
+          },
+          {
+            "name": "Municipalité de Shanghai",
+            "title": "Nonstop train service shortens Shanghai-Beijing journey",
+            "link": "https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261229/bc288c6856324543ab6a0bd840f0a0ee.html",
+            "publishedAt": "2026-12-29",
+            "lang": "en",
+            "country": "CN"
+          }
+        ],
+        "image": {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/CR400BF-BS-5279%40BJN_%2820261228142059%29.jpg/960px-CR400BF-BS-5279%40BJN_%2820261228142059%29.jpg",
+          "link": "https://commons.wikimedia.org/wiki/File:CR400BF-BS-5279@BJN_(20261228142059).jpg",
+          "credit": "N509FZ / Wikimedia Commons — train direct G13 vers Shanghai, photographié le 28 décembre 2026",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "origin": "documentary",
+          "kind": "source"
+        },
+        "actors": [],
+        "background": [],
+        "chart": null,
+        "detailChart": null,
+        "diagram": null,
+        "i18n": {
+          "en": {
+            "title": "China: nonstop trains link Beijing and Shanghai",
+            "context": "Beijing and Shanghai have been connected by high-speed rail since 2011. The journey previously included intermediate stops. The timetable changed on 28 December.",
+            "summary": "Four daily nonstop trains were launched on 28 December, Xinhua reports. The fastest trip between the two major cities now takes 4 hours and 8 minutes, 10 minutes less than before. Shanghai's municipality confirms the new services. Other trains continue to serve intermediate stations.",
+            "plain": "A new direct rail service between Beijing and Shanghai shortens the journey. Four trains a day are scheduled.",
+            "stakes": [
+              "Save time travelling between the two cities.",
+              "Maintain suitable services for intermediate cities.",
+              "Facilitate economic exchanges and train travel."
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null,
+            "actorRoles": []
+          },
+          "es": {
+            "title": "China: trenes sin paradas intermedias conectan Pekín y Shanghái",
+            "context": "Pekín y Shanghái están conectadas por una línea de alta velocidad desde 2011. Hasta ahora el trayecto incluía paradas intermedias. Los horarios cambiaron el 28 de diciembre.",
+            "summary": "El 28 de diciembre se pusieron en marcha cuatro trenes diarios sin paradas intermedias, según Xinhua. El viaje más rápido entre las dos grandes ciudades dura ahora 4 horas y 8 minutos, 10 minutos menos que antes. El municipio de Shanghái confirma los nuevos servicios. Otros trenes siguen atendiendo estaciones intermedias.",
+            "plain": "Una nueva oferta ferroviaria directa entre Pekín y Shanghái acorta el trayecto. Se prevén cuatro trenes al día.",
+            "stakes": [
+              "Ahorrar tiempo entre las dos metrópolis.",
+              "Mantener servicios adecuados para las ciudades intermedias.",
+              "Facilitar los intercambios económicos y los viajes en tren."
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null,
+            "actorRoles": []
+          },
+          "de": {
+            "title": "China: Züge ohne Zwischenhalt verbinden Peking und Shanghai",
+            "context": "Peking und Shanghai sind seit 2011 durch eine Hochgeschwindigkeitsstrecke verbunden. Bislang gab es Zwischenhalte. Der Fahrplan änderte sich am 28. Dezember.",
+            "summary": "Am 28. Dezember wurden laut Xinhua vier tägliche Züge ohne Zwischenhalt eingeführt. Die schnellste Fahrt zwischen den Metropolen dauert nun 4 Stunden und 8 Minuten, 10 Minuten weniger als zuvor. Die Stadtverwaltung von Shanghai bestätigt die neuen Verbindungen. Andere Züge bedienen weiterhin Zwischenbahnhöfe.",
+            "plain": "Ein neues direktes Zugangebot zwischen Peking und Shanghai verkürzt die Reisezeit. Vier Züge täglich sind vorgesehen.",
+            "stakes": [
+              "Reisezeit zwischen beiden Metropolen sparen.",
+              "Geeignete Verbindungen für die dazwischenliegenden Städte erhalten.",
+              "Wirtschaftsaustausch und Bahnreisen erleichtern."
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null,
+            "actorRoles": []
+          },
+          "it": {
+            "title": "Cina: treni senza fermate intermedie collegano Pechino e Shanghai",
+            "context": "Pechino e Shanghai sono collegate da una linea ad alta velocità dal 2011. Finora il viaggio includeva fermate intermedie. Gli orari sono cambiati il 28 dicembre.",
+            "summary": "Il 28 dicembre sono stati avviati quattro treni giornalieri senza fermate intermedie, riferisce Xinhua. Il viaggio più rapido tra le due grandi città dura ora 4 ore e 8 minuti, 10 minuti in meno rispetto a prima. Il comune di Shanghai conferma i nuovi collegamenti. Altri treni continuano a servire le stazioni intermedie.",
+            "plain": "Una nuova offerta ferroviaria diretta tra Pechino e Shanghai accorcia il viaggio. Sono previsti quattro treni al giorno.",
+            "stakes": [
+              "Risparmiare tempo negli spostamenti tra le due metropoli.",
+              "Mantenere collegamenti adeguati con le città intermedie.",
+              "Facilitare gli scambi economici e i viaggi in treno."
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null,
+            "actorRoles": []
+          },
+          "ar": {
+            "title": "الصين: قطارات دون توقف وسيط تربط بكين وشنغهاي",
+            "context": "تربط بكين وشنغهاي سكة حديد عالية السرعة منذ 2011. كانت الرحلة تتضمن سابقاً توقفات وسيطة. تغيرت الجداول في 28 ديسمبر.",
+            "summary": "أُطلقت في 28 ديسمبر أربعة قطارات يومية دون توقف وسيط وفق شينخوا. وأصبحت أسرع رحلة بين المدينتين تستغرق 4 ساعات و8 دقائق، أي أقل بـ10 دقائق من السابق. تؤكد بلدية شنغهاي بدء الخدمات الجديدة. وتواصل القطارات الأخرى خدمة المحطات الوسيطة.",
+            "plain": "خدمة قطارات مباشرة جديدة بين بكين وشنغهاي تختصر الرحلة. ومن المقرر تشغيل أربعة قطارات يومياً.",
+            "stakes": [
+              "توفير الوقت عند التنقل بين المدينتين.",
+              "الحفاظ على خدمات مناسبة للمدن الوسيطة.",
+              "تسهيل التبادلات الاقتصادية والسفر بالقطار."
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null,
+            "actorRoles": []
+          },
+          "zh": {
+            "title": "中国：北京与上海开通中途不停站的高铁服务",
+            "context": "北京与上海自2011年起由高速铁路连接。此前行程包含中途停站。列车运行图于十二月28日调整。",
+            "summary": "据新华社报道，十二月28日起每日开行四趟中途不停站的直达列车。两座主要城市之间的最快行程缩短至4小时8分钟，比此前减少10分钟。上海市政府确认新服务已开通。其他列车继续服务沿途车站。",
+            "plain": "北京与上海之间的新直达高铁服务缩短行程。计划每日开行四趟列车。",
+            "stakes": [
+              "节省两座都市之间的出行时间。",
+              "维持沿途城市适当的铁路服务。",
+              "促进经济交流与铁路出行。"
+            ],
+            "chart": null,
+            "detailChart": null,
+            "diagram": null,
+            "actorRoles": []
+          }
+        },
+        "i18nMeta": {
+          "en": "cc69a0ced51818ee0e120c6287264f6f348e8362882eb5b72dc99d7e48b4185b",
+          "es": "cc69a0ced51818ee0e120c6287264f6f348e8362882eb5b72dc99d7e48b4185b",
+          "de": "cc69a0ced51818ee0e120c6287264f6f348e8362882eb5b72dc99d7e48b4185b",
+          "it": "cc69a0ced51818ee0e120c6287264f6f348e8362882eb5b72dc99d7e48b4185b",
+          "ar": "cc69a0ced51818ee0e120c6287264f6f348e8362882eb5b72dc99d7e48b4185b",
+          "zh": "cc69a0ced51818ee0e120c6287264f6f348e8362882eb5b72dc99d7e48b4185b"
+        },
+        "editorialOrigin": "verified-edition"
+      },
       {
         "id": "s06cce9f2bd",
         "topic": "politique",
@@ -6807,275 +8566,6 @@
             "image": null
           }
         ]
-      },
-      {
-        "id": "s5d2a8d9bc1",
-        "topic": "sante",
-        "scope": "monde",
-        "valence": "positive",
-        "coverage": {
-          "count": 0,
-          "total": 11,
-          "majority": false,
-          "media": [],
-          "method": "rss-france",
-          "measuredAt": "2026-12-29T00:16:39.550Z"
-        },
-        "title": "La Turquie renforce ses moyens de secours",
-        "context": "Les services médicaux d'urgence ont besoin de véhicules adaptés. La Turquie renouvelle ses équipements. L'objectif annoncé est d'améliorer l'accès aux soins.",
-        "summary": "Daily Sabah rapporte que le président Recep Tayyip Erdoğan a présenté la mise en service de 600 nouveaux véhicules de secours et ambulances pour le réseau d'urgence. Il a souligné les progrès du système de santé turc.",
-        "plain": "De nouveaux équipements rejoignent les équipes de secours. Leur déploiement doit faciliter les interventions médicales.",
-        "chart": null,
-        "detailChart": null,
-        "diagram": null,
-        "stakes": [
-          "Les délais de prise en charge",
-          "L'accès aux soins dans les zones isolées",
-          "Les effectifs nécessaires aux interventions"
-        ],
-        "sources": [
-          {
-            "name": "Daily Sabah",
-            "title": "Erdoğan hails 24-year revolution in Türkiye’s health services",
-            "link": "https://www.dailysabah.com/turkiye/erdogan-hails-24-year-revolution-in-turkiyes-health-services/news",
-            "publishedAt": "2026-12-28T08:18:17.000Z",
-            "lang": "en",
-            "country": "TR"
-          }
-        ],
-        "image": {
-          "url": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/28/476951.jpg",
-          "credit": "Daily Sabah",
-          "link": "https://www.dailysabah.com/turkiye/erdogan-hails-24-year-revolution-in-turkiyes-health-services/news",
-          "origin": "rss",
-          "kind": "source"
-        },
-        "summaryImage": null,
-        "i18n": {
-          "en": {
-            "title": "Türkiye strengthens its emergency services",
-            "context": "Emergency medical services need suitable vehicles. Türkiye is renewing its equipment. The stated aim is to improve access to care.",
-            "summary": "Daily Sabah reports that President Recep Tayyip Erdoğan presented the commissioning of 600 new rescue vehicles and ambulances for the emergency network. He highlighted the progress of Türkiye's health system.",
-            "plain": "New equipment is joining emergency teams. Its deployment is intended to facilitate medical responses.",
-            "stakes": [
-              "Time taken to provide care",
-              "Access to care in remote areas",
-              "Staffing needed for emergency responses"
-            ],
-            "chart": null,
-            "detailChart": null,
-            "diagram": null,
-            "actorRoles": [
-              "President of Türkiye",
-              "Emergency network receiving new vehicles"
-            ],
-            "actorParties": [
-              "Justice and Development Party (AKP)",
-              ""
-            ]
-          },
-          "es": {
-            "title": "Turquía refuerza sus medios de emergencia",
-            "context": "Los servicios médicos de urgencias necesitan vehículos adecuados. Turquía renueva sus equipos. El objetivo anunciado es mejorar el acceso a la atención.",
-            "summary": "Daily Sabah informa de que el presidente Recep Tayyip Erdoğan presentó la puesta en servicio de 600 nuevos vehículos de rescate y ambulancias para la red de emergencias. Destacó los avances del sistema sanitario turco.",
-            "plain": "Los equipos de rescate reciben nuevos medios. Su despliegue busca facilitar las intervenciones médicas.",
-            "stakes": [
-              "Los tiempos de atención",
-              "El acceso a la sanidad en zonas aisladas",
-              "El personal necesario para las intervenciones"
-            ],
-            "chart": null,
-            "detailChart": null,
-            "diagram": null,
-            "actorRoles": [
-              "Presidente de Turquía",
-              "Red de emergencias que recibe los vehículos"
-            ],
-            "actorParties": [
-              "Partido de la Justicia y el Desarrollo (AKP)",
-              ""
-            ]
-          },
-          "de": {
-            "title": "Die Türkei stärkt ihre Rettungsdienste",
-            "context": "Medizinische Notfalldienste benötigen geeignete Fahrzeuge. Die Türkei erneuert ihre Ausstattung. Erklärtes Ziel ist ein besserer Zugang zur Versorgung.",
-            "summary": "Daily Sabah berichtet, dass Präsident Recep Tayyip Erdoğan die Inbetriebnahme von 600 neuen Rettungsfahrzeugen und Krankenwagen für das Notfallnetz vorstellte. Er hob die Fortschritte des türkischen Gesundheitssystems hervor.",
-            "plain": "Rettungsteams erhalten neue Ausrüstung. Ihr Einsatz soll medizinische Hilfe erleichtern.",
-            "stakes": [
-              "Zeiten bis zur Versorgung",
-              "Zugang zur Versorgung in abgelegenen Gebieten",
-              "Personalbedarf für die Einsätze"
-            ],
-            "chart": null,
-            "detailChart": null,
-            "diagram": null,
-            "actorRoles": [
-              "Präsident der Türkei",
-              "Notfallnetz mit neuen Fahrzeugen"
-            ],
-            "actorParties": [
-              "Partei für Gerechtigkeit und Aufschwung (AKP)",
-              ""
-            ]
-          },
-          "it": {
-            "title": "La Turchia rafforza i servizi di soccorso",
-            "context": "I servizi di emergenza sanitaria hanno bisogno di veicoli adeguati. La Turchia rinnova le dotazioni. L'obiettivo dichiarato è migliorare l'accesso alle cure.",
-            "summary": "Daily Sabah riferisce che il presidente Recep Tayyip Erdoğan ha presentato l’entrata in servizio di 600 nuovi veicoli di soccorso e ambulanze per la rete di emergenza. Ha sottolineato i progressi del sistema sanitario turco.",
-            "plain": "Nuove dotazioni raggiungono le squadre di soccorso. Il loro impiego dovrebbe facilitare gli interventi medici.",
-            "stakes": [
-              "I tempi di presa in carico",
-              "L'accesso alle cure nelle zone isolate",
-              "Il personale necessario agli interventi"
-            ],
-            "chart": null,
-            "detailChart": null,
-            "diagram": null,
-            "actorRoles": [
-              "Presidente della Turchia",
-              "Rete di emergenza destinataria dei veicoli"
-            ],
-            "actorParties": [
-              "Partito della Giustizia e dello Sviluppo (AKP)",
-              ""
-            ]
-          },
-          "ar": {
-            "title": "تركيا تعزز إمكانات خدمات الطوارئ",
-            "context": "تحتاج خدمات الطوارئ الطبية إلى مركبات مناسبة. وتجدد تركيا معداتها. والهدف المعلن هو تحسين الوصول إلى الرعاية.",
-            "summary": "ذكرت صحيفة ديلي صباح أن الرئيس رجب طيب أردوغان أعلن تدشين 600 مركبة إنقاذ وسيارة إسعاف جديدة لشبكة الطوارئ. وأبرز التقدم الذي أحرزه النظام الصحي التركي.",
-            "plain": "تنضم معدات جديدة إلى فرق الإنقاذ. ويهدف نشرها إلى تسهيل التدخلات الطبية.",
-            "stakes": [
-              "مدة تقديم الرعاية",
-              "الوصول إلى الرعاية في المناطق النائية",
-              "الكوادر اللازمة للتدخلات"
-            ],
-            "chart": null,
-            "detailChart": null,
-            "diagram": null,
-            "actorRoles": [
-              "رئيس تركيا",
-              "شبكة الطوارئ المعنية بالمركبات الجديدة"
-            ],
-            "actorParties": [
-              "حزب العدالة والتنمية (AKP)",
-              ""
-            ]
-          },
-          "zh": {
-            "title": "土耳其加强急救服务能力",
-            "context": "紧急医疗服务需要合适的车辆。土耳其正在更新设备。公布的目标是改善医疗服务的可及性。",
-            "summary": "据《每日沙巴》报道，土耳其总统雷杰普·塔伊普·埃尔多安介绍了投入应急网络的600辆新型救援车辆和救护车。他强调了土耳其医疗体系取得的进展。",
-            "plain": "救援队伍获得新设备。部署这些设备旨在便利医疗救援。",
-            "stakes": [
-              "接受救治的时间",
-              "偏远地区获得医疗服务",
-              "开展救援所需的人员"
-            ],
-            "chart": null,
-            "detailChart": null,
-            "diagram": null,
-            "actorRoles": [
-              "土耳其总统",
-              "接收新救援车辆的急救网络"
-            ],
-            "actorParties": [
-              "正义与发展党（AKP）",
-              ""
-            ]
-          }
-        },
-        "i18nMeta": {
-          "en": "3f620db9804e20c2c0a547158e58c3e82be016db0463af02227591067b0d58f6",
-          "es": "3f620db9804e20c2c0a547158e58c3e82be016db0463af02227591067b0d58f6",
-          "de": "3f620db9804e20c2c0a547158e58c3e82be016db0463af02227591067b0d58f6",
-          "it": "3f620db9804e20c2c0a547158e58c3e82be016db0463af02227591067b0d58f6",
-          "ar": "3f620db9804e20c2c0a547158e58c3e82be016db0463af02227591067b0d58f6",
-          "zh": "3f620db9804e20c2c0a547158e58c3e82be016db0463af02227591067b0d58f6"
-        },
-        "editorialOrigin": "verified-edition",
-        "actors": [
-          {
-            "kind": "person",
-            "name": "Recep Tayyip Erdoğan",
-            "role": "Président de la Turquie",
-            "i18n": {
-              "en": {
-                "name": "Recep Tayyip Erdoğan",
-                "role": "President of Türkiye",
-                "party": "Justice and Development Party (AKP)"
-              },
-              "es": {
-                "name": "Recep Tayyip Erdoğan",
-                "role": "Presidente de Turquía",
-                "party": "Partido de la Justicia y el Desarrollo (AKP)"
-              },
-              "de": {
-                "name": "Recep Tayyip Erdoğan",
-                "role": "Präsident der Türkei",
-                "party": "Partei für Gerechtigkeit und Aufschwung (AKP)"
-              },
-              "it": {
-                "name": "Recep Tayyip Erdoğan",
-                "role": "Presidente della Turchia",
-                "party": "Partito della Giustizia e dello Sviluppo (AKP)"
-              },
-              "ar": {
-                "name": "Recep Tayyip Erdoğan",
-                "role": "رئيس تركيا",
-                "party": "حزب العدالة والتنمية (AKP)"
-              },
-              "zh": {
-                "name": "Recep Tayyip Erdoğan",
-                "role": "土耳其总统",
-                "party": "正义与发展党（AKP）"
-              }
-            },
-            "sourceUrl": "https://www.dailysabah.com/turkiye/erdogan-hails-24-year-revolution-in-turkiyes-health-services/news",
-            "image": {
-              "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_%28cropped%29.jpg/330px-Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_%28cropped%29.jpg",
-              "link": "https://commons.wikimedia.org/wiki/File:Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_(cropped).jpg",
-              "credit": "Rory Arnold / Wikimedia Commons",
-              "license": "CC BY 2.0",
-              "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
-            },
-            "party": "Parti de la justice et du développement (AKP)",
-            "partySource": "https://www.tccb.gov.tr/fr/receptayyiperdogan/biographie/"
-          },
-          {
-            "kind": "organization",
-            "name": "Services d’urgence turcs",
-            "role": "Réseau concerné par les nouveaux véhicules",
-            "i18n": {
-              "en": {
-                "name": "Turkish emergency services",
-                "role": "Emergency network receiving new vehicles"
-              },
-              "es": {
-                "name": "Servicios de emergencia turcos",
-                "role": "Red de emergencias que recibe los vehículos"
-              },
-              "de": {
-                "name": "Türkische Rettungsdienste",
-                "role": "Notfallnetz mit neuen Fahrzeugen"
-              },
-              "it": {
-                "name": "Servizi di emergenza turchi",
-                "role": "Rete di emergenza destinataria dei veicoli"
-              },
-              "ar": {
-                "name": "خدمات الطوارئ التركية",
-                "role": "شبكة الطوارئ المعنية بالمركبات الجديدة"
-              },
-              "zh": {
-                "name": "土耳其紧急救援部门",
-                "role": "接收新救援车辆的急救网络"
-              }
-            },
-            "sourceUrl": "https://www.dailysabah.com/turkiye/erdogan-hails-24-year-revolution-in-turkiyes-health-services/news",
-            "image": null
-          }
-        ]
       }
     ]
   },
@@ -8269,9 +9759,9 @@
       ]
     }
   },
-  "storiesAt": "2026-12-29T18:45:35.230Z",
-  "inputHash": "82d1cbeb84042e208fd7d19772207b073bbf8f54",
-  "synthStatus": "ok",
+  "storiesAt": "2026-12-29T22:33:22.695Z",
+  "inputHash": null,
+  "synthStatus": "éditoriale",
   "lead": {
     "storyId": "sb5e63fe2a6",
     "scope": "france",
@@ -9857,33 +11347,33 @@
   },
   "translationStatus": {
     "en": {
-      "ready": 33,
-      "total": 33,
+      "ready": 44,
+      "total": 44,
       "status": "complete"
     },
     "es": {
-      "ready": 33,
-      "total": 33,
+      "ready": 44,
+      "total": 44,
       "status": "complete"
     },
     "de": {
-      "ready": 33,
-      "total": 33,
+      "ready": 44,
+      "total": 44,
       "status": "complete"
     },
     "it": {
-      "ready": 33,
-      "total": 33,
+      "ready": 44,
+      "total": 44,
       "status": "complete"
     },
     "ar": {
-      "ready": 33,
-      "total": 33,
+      "ready": 44,
+      "total": 44,
       "status": "complete"
     },
     "zh": {
-      "ready": 33,
-      "total": 33,
+      "ready": 44,
+      "total": 44,
       "status": "complete"
     }
   },
@@ -9897,12 +11387,17 @@
   "quality": {
     "ok": true,
     "problems": [],
-    "general": 22,
-    "positive": 11,
+    "general": 32,
+    "displayed": 20,
+    "positive": 9,
     "negative": 10,
+    "neutral": 1,
+    "france": 10,
+    "monde": 10,
+    "fresh": 10,
     "local": 5
   },
-  "editorialRevisionAt": "2026-12-29T20:05:35.127Z",
+  "editorialRevisionAt": "2026-12-29T22:33:22.695Z",
   "specialDossier": {
     "date": "2026-12-29",
     "storyId": "sb5e63fe2a6",
@@ -10610,5 +12105,54 @@
         ]
       }
     }
-  }
+  },
+  "publicationMode": "editorial-fallback",
+  "generalOrder": [
+    "sb5e63fe2a6",
+    "editorial-lisnard-20261229",
+    "editorial-kattoursi-20261229",
+    "editorial-antai-20261229",
+    "ed-fuligule-moratoire-20261229",
+    "sae5979f5ad",
+    "s348813985c",
+    "s06cce9f2bd",
+    "ed-intercites-gel-20261229",
+    "ed-covid-long-decret-20261229",
+    "editorial-gaz-janvier2027-20261229",
+    "s2e4c6c1083",
+    "s76c29ba344",
+    "s-lbi-20261229-nigeria-election-pressure",
+    "s-lbi-20261229-california-storms",
+    "saca8a47c97e",
+    "editorial-ukraine-renouvelables-20261229",
+    "editorial-cancer-resistance-20261229",
+    "editorial-chine-tgv-direct-20261229",
+    "sa72884ff634"
+  ],
+  "renewal": {
+    "previousStoriesAt": "2026-12-29T18:45:35.230Z",
+    "freshIds": [
+      "editorial-antai-20261229",
+      "ed-fuligule-moratoire-20261229",
+      "ed-intercites-gel-20261229",
+      "ed-covid-long-decret-20261229",
+      "editorial-gaz-janvier2027-20261229",
+      "s-lbi-20261229-nigeria-election-pressure",
+      "s-lbi-20261229-california-storms",
+      "editorial-ukraine-renouvelables-20261229",
+      "editorial-cancer-resistance-20261229",
+      "editorial-chine-tgv-direct-20261229"
+    ],
+    "stats": {
+      "total": 20,
+      "france": 10,
+      "monde": 10,
+      "positive": 9,
+      "negative": 10,
+      "neutral": 1,
+      "fresh": 10,
+      "previous": 20
+    }
+  },
+  "dossierStatus": "complete"
 }
