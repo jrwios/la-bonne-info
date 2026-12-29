@@ -1,4 +1,4 @@
-name: Mise à jour de l'édition
+name: Préparation de la maquette LBI
 
 on:
   schedule:
@@ -8,7 +8,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: edition
@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -26,10 +28,10 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-      - name: Enregistrer les changements
-        run: |
-          git config user.name "bot-la-bonne-info"
-          git config user.email "bot@users.noreply.github.com"
-          git pull --rebase --autostash || true
-          git add data
-          git diff --staged --quiet || (git commit -m "Édition automatique" && git push)
+      - name: Conserver la maquette validée techniquement (pas de publication)
+        uses: actions/upload-artifact@v4
+        with:
+          name: maquette-lbi-${{ github.run_id }}-${{ github.run_attempt }}
+          path: data/latest.json
+          if-no-files-found: error
+          retention-days: 3
