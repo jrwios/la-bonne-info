@@ -47,13 +47,13 @@
   return [...NEWS_CITIES,...CITIES].find(c=>c.id===id)||null;
  }
  function setEditorialLead(story,editionDate,editionStamp){
-  const before=selectCity().id;
+  const before=selectCity().id, hadIssue=issueDate!==null;
   editorialCity=editorialChoice(story);editorialDate=/^\d{4}-\d{2}-\d{2}$/.test(editionDate||'')?Date.parse(editionDate+'T00:00:00Z'):null;
   const stamp=editionStamp?new Date(editionStamp):null;
   issueDate=stamp&&Number.isFinite(stamp.getTime())?dateKey(stamp):editorialDate;
   const hour=stamp&&Number.isFinite(stamp.getTime())?Number(new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',hour:'2-digit',hourCycle:'h23'}).format(stamp)):0;
   issueSlot=hour>=22?3:hour>=17?2:hour>=10?1:0;
-  if(selectCity().id!==before)render();
+  if(!hadIssue||issueDate===null||selectCity().id!==before)render();
  }
  function selectCity(date=new Date()){
   const key=issueDate??dateKey(date);
@@ -72,14 +72,15 @@
  function render(date=new Date()){
   const figure=document.getElementById('daily-city');
   if(!figure)return;
+  if(issueDate===null){figure.hidden=true;return;} // Attendre la véritable édition, sans ville provisoire.
   const photo=document.getElementById('daily-city-photo'), caption=document.getElementById('daily-city-caption');
   const city=selectCity(date), lang=(document.documentElement.lang||'fr').split('-')[0];
   const idx=Math.max(0,LANGS.indexOf(lang)), label=LABELS[idx], name=captionName(city,idx);
-  figure.hidden=photo.dataset.failed===city.id;
+  figure.hidden=photo.dataset.failed===city.id||photo.dataset.city!==city.id||!photo.complete||!photo.naturalWidth;
   renderClock(city,date,idx);
   photo.alt=''; // The adjacent caption supplies the place and source to all readers.
   if(photo.dataset.city!==city.id){
-   photo.dataset.city=city.id;delete photo.dataset.failed;figure.hidden=false;
+   photo.dataset.city=city.id;delete photo.dataset.failed;figure.hidden=true;
    photo.style.objectPosition='center '+city.focal+'%';
    photo.width=city.width;photo.height=city.height;
    photo.src=city.file;
@@ -95,10 +96,13 @@
  }
  // Fail closed: no photo or city attribution if the local image cannot load.
  const photo=document.getElementById('daily-city-photo');
- if(photo)photo.addEventListener('error',()=>{photo.dataset.failed=photo.dataset.city;document.getElementById('daily-city').hidden=true;});
+ if(photo){
+  photo.addEventListener('error',()=>{photo.dataset.failed=photo.dataset.city;document.getElementById('daily-city').hidden=true;});
+  photo.addEventListener('load',()=>{if(issueDate!==null&&photo.dataset.city===selectCity().id&&photo.complete&&photo.naturalWidth)document.getElementById('daily-city').hidden=false;});
+ }
  render();
  document.addEventListener('visibilitychange',()=>{if(!document.hidden)render();});
- setInterval(()=>{const photo=document.getElementById('daily-city-photo'),date=new Date(),city=selectCity(date);if(photo&&photo.dataset.city!==city.id)render(date);else renderClock(city,date,Math.max(0,LANGS.indexOf((document.documentElement.lang||'fr').split('-')[0])));},1000*15);
+ setInterval(()=>{if(issueDate===null)return;const photo=document.getElementById('daily-city-photo'),date=new Date(),city=selectCity(date);if(photo&&photo.dataset.city!==city.id)render(date);else renderClock(city,date,Math.max(0,LANGS.indexOf((document.documentElement.lang||'fr').split('-')[0])));},1000*15);
  if(typeof MutationObserver!=='undefined')new MutationObserver(()=>render()).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
  window.LBI_CITY={selectCity,localClock,setEditorialLead};
 })();
