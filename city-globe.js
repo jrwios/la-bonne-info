@@ -4,7 +4,7 @@
  const canvas=document.getElementById('city-globe');
  if(!canvas||!Array.isArray(window.LBI_GLOBE_LAND))return;
  const ctx=canvas.getContext('2d');if(!ctx)return;
- const D=Math.PI/180, coords={toronto:[-79.38,43.65],'bangkok-street-food':[100.50,13.76],shanghai:[121.47,31.23],'chicago-metro':[-87.63,41.88],dubai:[55.27,25.20],rome:[12.50,41.90],'new-york-taxi':[-74.01,40.71],tokyo:[139.69,35.68],'mexico-street':[-99.13,19.43],rio:[-43.17,-22.91],'new-york':[-74.01,40.71],'london-offices':[-0.13,51.51],'cape-town':[18.42,-33.92],'hong-kong-tram':[114.17,22.32],singapore:[103.82,1.35],london:[-0.13,51.51],'new-york-park':[-74.01,40.71],sydney:[151.21,-33.87]};
+ const D=Math.PI/180, coords={havana:[-82.3666,23.1136],toronto:[-79.38,43.65],'bangkok-street-food':[100.50,13.76],shanghai:[121.47,31.23],'chicago-metro':[-87.63,41.88],dubai:[55.27,25.20],rome:[12.50,41.90],'new-york-taxi':[-74.01,40.71],tokyo:[139.69,35.68],'mexico-street':[-99.13,19.43],rio:[-43.17,-22.91],'new-york':[-74.01,40.71],'london-offices':[-0.13,51.51],'cape-town':[18.42,-33.92],'hong-kong-tram':[114.17,22.32],singapore:[103.82,1.35],london:[-0.13,51.51],'new-york-park':[-74.01,40.71],sydney:[151.21,-33.87]};
  // On phones, detect two nearby taps without intercepting a scroll or pinching.
  const zoom=document.getElementById('city-globe-zoom');
  if(zoom){
