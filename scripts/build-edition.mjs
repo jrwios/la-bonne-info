@@ -10,7 +10,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { buildDailyCulture } from './daily-culture.mjs';
 import { translateEdition } from './translate-edition.mjs';
-import {quality} from './edition-quality.mjs';
+import {quality,usableStory,unique} from './edition-quality.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const MAX_AGE_H = 36;
@@ -718,6 +718,24 @@ const edition = {
 };
 
 try { await translateEdition({edition,prev,claude,parseJson,HAS_AI}); } catch (e) { console.warn('Traduction KO :', e.message); }
+// Intégrer d'abord les nouveautés réellement utilisables, puis conserver les
+// synthèses traduites encore récentes (les dates originales restent affichées).
+// Aucune traduction incomplète ni simple titre RSS ne remplit artificiellement les quotas.
+const recent=s=>s.sources?.some(x=>Number.isFinite(Date.parse(x.publishedAt))&&Date.parse(x.publishedAt)>=Date.now()-MAX_AGE_H*3600e3);
+const currentGeneral=unique([...edition.stories.france,...edition.stories.monde].filter(usableStory));
+const formerGeneral=[...(prev?.stories?.france||[]),...(prev?.stories?.monde||[])].filter(s=>usableStory(s)&&recent(s));
+const merged=unique([...currentGeneral,...formerGeneral]);
+edition.stories={france:merged.filter(s=>s.scope==='france'),monde:merged.filter(s=>s.scope==='monde')};
+if(!edition.lead||!merged.some(s=>s.id===edition.lead.storyId))edition.lead=prev?.lead&&merged.some(s=>s.id===prev.lead.storyId)?prev.lead:null;
+for(const code of Object.keys(edition.localEditions)){
+ const part=edition.localEditions[code],old=prev?.localEditions?.[code]?.stories||[];
+ const stillValid=s=>s.validUntil?s.validUntil>=today:recent(s);
+ // La réserve locale relue a priorité sur des titres proches mais non traduits.
+ part.stories=unique([...part.stories.filter(s=>usableStory(s)&&stillValid(s)),...old.filter(s=>usableStory(s)&&stillValid(s))]);
+}
+const visible=[...merged,...Object.values(edition.localEditions).flatMap(x=>x.stories),...edition.history,...edition.artworks,...[edition.song,edition.film].filter(Boolean)];
+edition.translationStatus=Object.fromEntries(['en','es','de','it','ar','zh'].map(l=>[l,{ready:visible.filter(s=>s.i18n?.[l]).length,total:visible.length,status:visible.every(s=>s.i18n?.[l])?'complete':'partial'}]));
+
 
 // Fail closed: the workflow must never write an incomplete public edition.
 const check=quality(edition);

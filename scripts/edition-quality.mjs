@@ -4,14 +4,16 @@ export const LANGS=['en','es','de','it','ar','zh'];
 const goodText=x=>typeof x==='string'&&x.trim().length>0;
 const sourceOK=s=>/^https:\/\//.test(s?.link||'');
 const imageOK=x=>!!x?.image?.url;
+const shortContext=x=>goodText(x)&&[...new Intl.Segmenter('fr',{granularity:'sentence'}).segment(x)].every(v=>[...new Intl.Segmenter('fr',{granularity:'word'}).segment(v.segment)].filter(w=>w.isWordLike).length<=18);
 const sentences=(x,l='fr')=>goodText(x)?Array.from(new Intl.Segmenter(l,{granularity:'sentence'}).segment(l==='de'?x.replace(/(\d)\.(?=\s+(?:bis|Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\b)/g,'$1'):x)).filter(v=>v.segment.trim()).length:0;
-const validStory=s=>goodText(s?.title)&&goodText(s?.summary)&&goodText(s?.plain)
- && sentences(s.context)===3&&s.stakes?.length===3&&s.stakes.every(goodText)
+export const validStory=s=>goodText(s?.title)&&goodText(s?.summary)&&goodText(s?.plain)
+ && sentences(s.context)===3&&shortContext(s.context)&&s.stakes?.length===3&&s.stakes.every(goodText)
  && new Set(s.stakes).size===3&&s.sources?.some(sourceOK)&&imageOK(s);
-const translatedStory=(s,l)=>{const t=s.i18n?.[l];return !!t&&['title','context','summary','plain'].every(k=>goodText(t[k]))&&sentences(t.context,l)===3&&t.stakes?.length===3&&t.stakes.every(goodText);};
+export const translatedStory=(s,l)=>{const t=s.i18n?.[l];return !!t&&['title','context','summary','plain'].every(k=>goodText(t[k]))&&sentences(t.context,l)===3&&t.stakes?.length===3&&t.stakes.every(goodText);};
 const cultureFields=['title','who','what','where','when','how','why'];
 const translatedCulture=(x,l)=>{const t=x.i18n?.[l];return !!t&&cultureFields.every(k=>goodText(t[k]))&&(!x.context||(goodText(t.context)&&sentences(t.context,l)===3&&goodText(t.description)&&goodText(t.stake)))&&(!x.relation||goodText(t.relation));};
-function unique(stories){const ids=new Set(),urls=new Set();return stories.filter(s=>{if(!s?.id||ids.has(s.id)||!s.sources?.some(sourceOK)||s.sources.some(x=>urls.has(x.link)))return false;ids.add(s.id);s.sources.forEach(x=>urls.add(x.link));return true;});}
+export function unique(stories){const ids=new Set(),urls=new Set();return stories.filter(s=>{if(!s?.id||ids.has(s.id)||!s.sources?.some(sourceOK)||s.sources.some(x=>urls.has(x.link)))return false;ids.add(s.id);s.sources.forEach(x=>urls.add(x.link));return true;});}
+export const usableStory=s=>validStory(s)&&LANGS.every(l=>translatedStory(s,l));
 export function quality(edition){
  const problems=[];
  const general=unique([...(edition.stories?.france||[]),...(edition.stories?.monde||[])]);
