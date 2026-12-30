@@ -635,3 +635,33 @@ article.story#current-story>.star{margin-inline-end:7px;z-index:3}
  .dossier-gallery{grid-template-columns:1fr;gap:8px}
  .dossier-gallery .dossier-photo img{max-height:65svh}
 }
+
+/* Un même repère géographique au fil des articles. Sur la photo, pas de bandeau supplémentaire. */
+.cover-media,.article-art-fallback{position:relative;min-width:0}
+.article-location{position:absolute;inset:auto auto 9px 10px;display:flex;align-items:flex-end;gap:8px;max-width:calc(100% - 20px);pointer-events:none;z-index:2;isolation:isolate;text-align:left;color:#f7dca2;direction:ltr}
+.article-location-map{display:block;width:clamp(94px,30vw,156px);height:auto;aspect-ratio:1;flex:0 0 auto;filter:drop-shadow(0 3px 6px #000b);overflow:visible}
+.article-location strong{display:block;margin-bottom:8px;font:700 clamp(1rem,3.8vw,1.3rem)/1.16 system-ui,sans-serif;max-width:min(65%,240px);padding:4px 5px;text-shadow:0 1px 3px #000,0 1px 6px #000,1px 0 2px #000;overflow-wrap:anywhere;letter-spacing:.01em}
+.article-marker-halo{fill:#ffdc8d;opacity:.35;transform-box:fill-box;transform-origin:center;animation:lbi-article-pulse 2.4s ease-in-out infinite}
+.article-marker{fill:#ffdc8d;stroke:#fff4c2;stroke-width:3}
+@keyframes lbi-article-pulse{0%,100%{opacity:.2;transform:scale(.75)}50%{opacity:.48;transform:scale(1.25)}}
+@media(prefers-reduced-motion:reduce){.article-marker-halo{animation:none;opacity:.34}}
+@media(max-width:410px){.article-location-map{width:clamp(76px,29vw,122px)}.article-location{gap:4px;inset:auto auto 5px 5px;max-width:calc(100% - 10px)}.article-location strong{margin-bottom:3px;padding:3px}}
+/* Pour les cartes, illustrations explicatives et photographies scientifiques, ne jamais recouvrir les données. */
+.cover-full-frame .article-location{position:relative;inset:auto;padding:4px 8px;align-items:center;color:var(--ink);max-width:100%}
+.cover-full-frame .article-location-map{width:76px}
+.cover-full-frame .article-location strong{text-shadow:none;margin:0;color:var(--ink)}
+.article-location-label{display:block;color:var(--ink);font-weight:700;font-size:1em;line-height:1.28;margin:5px 0 2px}
+.article-geocredit{display:block;margin-top:5px;color:var(--muted)}
+.article-marker-halo{fill:#ff4b55}
+.article-marker{fill:#ff4b55;stroke:#fff4f3}
+/* Plein cadre : la photo utilise toute la largeur de l’article, sans recadrage arbitraire. */
+#current-story .cover-media>img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;background:transparent}
+/* Étalonnage film couleur chaud, très modéré : aucun ajout ou modification du sujet. */
+#current-story .cover-photo .cover-media>img{filter:sepia(.13) saturate(1.02) contrast(1.04)}
+.article-route-reveal{stroke-dasharray:100;stroke-dashoffset:100;animation:lbi-route-trace 5.6s linear infinite}
+@keyframes lbi-route-trace{0%{stroke-dashoffset:100}95%,100%{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.article-route-reveal{animation:none;stroke-dashoffset:0}.article-route-airplane{display:none}}
+/* Noir/or/argent restent la base, rouge réservé à la valeur explicitement mise en évidence. */
+.chart{--chart-accent:#ff4855}
+.chart-stat strong{color:var(--chart-accent)}
+.chart .chart-highlight .chart-track>div,.chart .chart-highlight .chart-column-fill,.chart .chart-highlight .chart-signed-track>div{background:var(--chart-accent)}

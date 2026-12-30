@@ -301,10 +301,10 @@ function editionFeed(d,p=place()){
 function translated(s){return state.lang!=='fr'&&s?.i18n?.[state.lang]||null;}
 function sx(s){const tr=translated(s);return tr?{...s,...tr}:s;}
 function sourceNames(s){return [...new Set((s.sources||[]).map(a=>a.name))].join(', ');}
-function cover(s){
+function cover(s,withLocation=false){
  const im=s.image;if(!im||!imageLocation(im,im.url))return '';
  const full=im.fit==='contain'||im.kind==='graphic'||im.kind==='diagram'||/satellite|géographique|cartograph|\bmap\b|\bnasa\b/i.test(im.credit||'');const focus=Number.isFinite(im.focal)?Math.max(0,Math.min(100,im.focal)):50;
- return `<figure class="cover ${full?'cover-full-frame':'cover-photo'}"><img data-cover="1" src="${esc(imageLocation(im,im.url))}" alt="" loading="lazy" referrerpolicy="no-referrer" style="object-position:50% ${focus}%"><figcaption><details class="image-sources"><summary>${esc(t('s_sources'))}</summary>${im.kind==='graphic'?esc(({fr:'Illustration graphique générée par LBI, non documentaire.',en:'LBI-generated graphic illustration, not documentary.',es:'Ilustración gráfica generada por LBI, no documental.',de:'Von LBI erzeugte Grafik, kein Dokumentarfoto.',it:'Illustrazione grafica generata da LBI, non documentaria.',ar:'رسم توضيحي من إنتاج LBI، وليس صورة وثائقية.',zh:'LBI生成的示意图，并非纪实照片。'})[state.lang]||'Illustration LBI'):im.kind==='ai'?esc(t('ai_image_note')):(link(im.link,t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''}),'micro')||esc(t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''})))}</details></figcaption></figure>`;
+ return `<figure class="cover ${full?'cover-full-frame':'cover-photo'}"><div class="cover-media"><img data-cover="1" src="${esc(imageLocation(im,im.url))}" alt="" loading="lazy" referrerpolicy="no-referrer" style="object-position:50% ${focus}%">${withLocation?(window.LBI_ARTICLE_GEO?.markup(s,state.lang)||''):''}</div><figcaption>${withLocation?(window.LBI_ARTICLE_GEO?.labelMarkup(s,state.lang)||''):''}<details class="image-sources"><summary>${esc(t('s_sources'))}</summary>${im.kind==='graphic'?esc(({fr:'Illustration graphique générée par LBI, non documentaire.',en:'LBI-generated graphic illustration, not documentary.',es:'Ilustración gráfica generada por LBI, no documental.',de:'Von LBI erzeugte Grafik, kein Dokumentarfoto.',it:'Illustrazione grafica generata da LBI, non documentaria.',ar:'رسم توضيحي من إنتاج LBI، وليس صورة وثائقية.',zh:'LBI生成的示意图，并非纪实照片。'})[state.lang]||'Illustration LBI'):im.kind==='ai'?esc(t('ai_image_note')):(link(im.link,t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''}),'micro')||esc(t(im.kind==='source'?'source_image':'s_image',{s:im.credit||''}))) }${withLocation?(window.LBI_ARTICLE_GEO?.sourceMarkup(s,state.lang)||''):''}</details></figcaption></figure>`;
 }
 function starBtn(id){const fav=state.saved?.[id];return `<button class="star" data-save="${esc(id)}" aria-pressed="${!!fav}" title="${esc(fav?t('unsave'):t('save'))}" aria-label="${esc(fav?t('unsave'):t('save'))}">${fav?'★':'☆'}</button>`;}
 function topicArt(k){return window.LBI_ART&&k?window.LBI_ART.banner(k,t('tp_'+k)):'';}
@@ -319,6 +319,8 @@ function chartHtml(s,key='chart'){
  const items=c.items.filter(it=>it&&typeof it.value==='number'&&Number.isFinite(it.value)&&it.label);
  if(!items.length||items.length!==c.items.length)return '';
  const labels=items.map((it,i)=>tr?.labels?.[i]??it.label);
+ const red='#ff4855',hi=Number.isInteger(c.highlightIndex)&&c.highlightIndex>=0&&c.highlightIndex<items.length?c.highlightIndex:-1;
+ const barClass=i=>i===hi?' class="chart-highlight"':'';
  const title=tr?.title||c.title||'',unit=tr?.unit??c.unit??'',isPercent=c.unit==='%';
  const val=it=>num(it.value,Number.isInteger(it.value)?0:2)+(unit?' '+unit:'');
  const legend=items.map((it,i)=>'<li><span>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></li>').join('');
@@ -331,25 +333,25 @@ function chartHtml(s,key='chart'){
   const ticks=Array.from({length:6},(_,i)=>upper*i/5);
   const grid=ticks.map(v=>'<line x1="'+left+'" y1="'+y(v).toFixed(2)+'" x2="'+right+'" y2="'+y(v).toFixed(2)+'" stroke="'+gold+'" stroke-opacity="'+(v===0?'.58':'.19')+'"/><text x="43" y="'+(y(v)+4).toFixed(2)+'" font-size="12" text-anchor="end" fill="'+gold+'">'+esc(num(v,Number.isInteger(v)?0:1))+'</text>').join('');
   const points=items.map((it,i)=>x(i).toFixed(2)+','+y(it.value).toFixed(2)).join(' ');
-  const dots=items.map((it,i)=>'<circle cx="'+x(i).toFixed(2)+'" cy="'+y(it.value).toFixed(2)+'" r="'+(i===items.length-1?4:2.6)+'" fill="'+gold+'"><title>'+esc(labels[i]+': '+val(it))+'</title></circle>').join('');
+  const dots=items.map((it,i)=>'<circle cx="'+x(i).toFixed(2)+'" cy="'+y(it.value).toFixed(2)+'" r="'+(i===items.length-1?5:2.6)+'" fill="'+(i===items.length-1?red:gold)+'"><title>'+esc(labels[i]+': '+val(it))+'</title></circle>').join('');
   const idxs=[...new Set([0,Math.round((items.length-1)/3),Math.round(2*(items.length-1)/3),items.length-1])];
   const dates=idxs.map(i=>'<text x="'+x(i).toFixed(2)+'" y="200" text-anchor="'+(i===0?'start':i===items.length-1?'end':'middle')+'" font-size="12" fill="'+gold+'">'+esc(labels[i].split('–')[0])+'</text>').join('');
   const last=items[items.length-1];
   const valueLabel=(last.value>0?'+':'')+val(last);
   const detailsLabel=({fr:'Voir les valeurs par décennie',en:'View the values by decade',es:'Ver valores por década',de:'Werte je Jahrzehnt anzeigen',it:'Vedi i valori per decennio',ar:'عرض القيم لكل عقد',zh:'查看各十年数据'})[state.lang]||'Values';
-  visual='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 218" style="display:block;width:100%;height:auto;margin:8px 0;border-radius:8px" role="img" aria-label="'+esc(title+' · '+labels[labels.length-1]+' : '+valueLabel)+'"><rect width="360" height="218" rx="8" fill="'+bg+'"/><text x="12" y="15" font-size="12" fill="'+gold+'">'+esc(unit)+'</text>'+grid+'<polyline points="'+points+'" stroke="'+gold+'" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'+dots+dates+'<text x="337" y="'+Math.max(14,y(last.value)-10).toFixed(2)+'" font-size="14" font-weight="700" fill="'+gold+'" text-anchor="end">'+esc(valueLabel)+'</text></svg><details><summary>'+esc(detailsLabel)+'</summary><ul class="chart-legend">'+legend+'</ul></details>';
+  visual='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 218" style="display:block;width:100%;height:auto;margin:8px 0;border-radius:8px" role="img" aria-label="'+esc(title+' · '+labels[labels.length-1]+' : '+valueLabel)+'"><rect width="360" height="218" rx="8" fill="'+bg+'"/><text x="12" y="15" font-size="12" fill="'+gold+'">'+esc(unit)+'</text>'+grid+'<polyline points="'+points+'" stroke="'+gold+'" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>'+dots+dates+'<text x="337" y="'+Math.max(14,y(last.value)-10).toFixed(2)+'" font-size="14" font-weight="700" fill="'+red+'" text-anchor="end">'+esc(valueLabel)+'</text></svg><details><summary>'+esc(detailsLabel)+'</summary><ul class="chart-legend">'+legend+'</ul></details>';
  }
  else if(items.length===1&&c.type==='stat')visual='<div class="chart-stat"><strong>'+esc(val(items[0]))+'</strong><span>'+esc(labels[0])+'</span></div>';
  else if(items.length>=2){
   const sum=items.reduce((a,x)=>a+x.value,0), max=Math.max(...items.map(x=>x.value))||1;
   if(c.type==='pie'&&sum>0&&items.every(x=>x.value>=0)&&(!isPercent||Math.abs(sum-100)<1e-8)){
    const palette=['#C9AE75','#D1D3D5','#6E7073','#887044','#9D9EA0','#E4D6B6','#404245','#AEA17F'];let from=0;
-   const segments=items.map((it,i)=>{const end=from+it.value/sum*100;const part=palette[i%palette.length]+' '+from+'% '+end+'%';from=end;return part;});
-   visual='<div class="chart-pie-layout"><div class="chart-pie" aria-hidden="true" style="background:conic-gradient('+segments.join(',')+')"></div><ul class="chart-legend">'+items.map((it,i)=>'<li><span><i style="background:'+palette[i%palette.length]+'"></i>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></li>').join('')+'</ul></div>';
+   const segments=items.map((it,i)=>{const end=from+it.value/sum*100;const part=(i===hi?red:palette[i%palette.length])+' '+from+'% '+end+'%';from=end;return part;});
+   visual='<div class="chart-pie-layout"><div class="chart-pie" aria-hidden="true" style="background:conic-gradient('+segments.join(',')+')"></div><ul class="chart-legend">'+items.map((it,i)=>'<li><span><i style="background:'+(i===hi?red:palette[i%palette.length])+'"></i>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></li>').join('')+'</ul></div>';
   }else if(items.every(it=>it.value>=0)){
-   if(isPercent&&max<=100)visual='<ul class="chart-bars">'+items.map((it,i)=>'<li><div><span>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></div><div class="chart-track" aria-hidden="true"><div style="width:'+(it.value).toFixed(2)+'%"></div></div></li>').join('')+'</ul>';
-   else if(items.length<=4)visual='<ul class="chart-columns" style="--count:'+items.length+'">'+items.map((it,i)=>'<li><div class="chart-column-plot"><div class="chart-column-fill" style="--h:'+(it.value/max*100).toFixed(2)+'%"><strong>'+esc(num(it.value,Number.isInteger(it.value)?0:2))+'</strong></div></div><span>'+esc(labels[i])+'</span></li>').join('')+'</ul>'+(unit?'<p class="micro chart-unit">'+esc(unit)+'</p>':'');
-   else visual='<ul class="chart-bars">'+items.map((it,i)=>'<li><div><span>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></div><div class="chart-track" aria-hidden="true"><div style="width:'+(it.value/max*100).toFixed(2)+'%"></div></div></li>').join('')+'</ul>';
+   if(isPercent&&max<=100)visual='<ul class="chart-bars">'+items.map((it,i)=>'<li'+barClass(i)+'><div><span>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></div><div class="chart-track" aria-hidden="true"><div style="width:'+(it.value).toFixed(2)+'%"></div></div></li>').join('')+'</ul>';
+   else if(items.length<=4)visual='<ul class="chart-columns" style="--count:'+items.length+'">'+items.map((it,i)=>'<li'+barClass(i)+'><div class="chart-column-plot"><div class="chart-column-fill" style="--h:'+(it.value/max*100).toFixed(2)+'%"><strong>'+esc(num(it.value,Number.isInteger(it.value)?0:2))+'</strong></div></div><span>'+esc(labels[i])+'</span></li>').join('')+'</ul>'+(unit?'<p class="micro chart-unit">'+esc(unit)+'</p>':'');
+   else visual='<ul class="chart-bars">'+items.map((it,i)=>'<li'+barClass(i)+'><div><span>'+esc(labels[i])+'</span><strong>'+esc(val(it))+'</strong></div><div class="chart-track" aria-hidden="true"><div style="width:'+(it.value/max*100).toFixed(2)+'%"></div></div></li>').join('')+'</ul>';
   }
   else {
    // Variations signées : échelle commune et zéro au centre, signes visibles sans dépendre de la couleur.
@@ -357,7 +359,7 @@ function chartHtml(s,key='chart'){
    const signed=it=>(it.value>0?'＋':'')+val(it);
    visual='<ul class="chart-bars chart-diverging">'+items.map((it,i)=>{
     const width=Math.abs(it.value)/maxAbs*50,left=it.value<0?50-width:50;
-    return '<li><div><span>'+esc(labels[i])+'</span><strong>'+esc(signed(it))+'</strong></div><div class="chart-signed-track" aria-hidden="true"><div class="'+(it.value<0?'negative':'positive')+'" style="left:'+left.toFixed(5)+'%;width:'+width.toFixed(5)+'%"></div></div></li>';
+    return '<li'+barClass(i)+'><div><span>'+esc(labels[i])+'</span><strong>'+esc(signed(it))+'</strong></div><div class="chart-signed-track" aria-hidden="true"><div class="'+(it.value<0?'negative':'positive')+'" style="left:'+left.toFixed(5)+'%;width:'+width.toFixed(5)+'%"></div></div></li>';
    }).join('')+'</ul><div class="chart-signed-scale" aria-hidden="true"><span>'+esc(num(-maxAbs,Number.isInteger(maxAbs)?0:2))+'</span><span>0</span><span>＋'+esc(num(maxAbs,Number.isInteger(maxAbs)?0:2))+'</span></div>';
   }
  }
@@ -440,7 +442,7 @@ function backgroundHtml(s){const arr=Array.isArray(s.background)?s.background:[]
 return `<section class="background-panel"><h4>${esc(BACKGROUND_COPY[state.lang]||BACKGROUND_COPY.fr)}</h4><ol>${arr.map((a,i)=>`<li><strong>${esc(a.year||'')}</strong><span>${esc(texts?.[i]||a.text)}</span></li>`).join('')}</ol><details class="source-disclosure"><summary>${esc(t('s_sources'))}</summary><ul>${arr.map(a=>`<li>${link(a.source?.link,a.source?.name||a.year||'Source')}</li>`).join('')}</ul></details></section>`;}
 function storyCard(s,total){
  const x=sx(s), miss=state.lang!=='fr'&&!translated(s), rtl=state.lang==='ar';
- const visual=cover(s)||topicArt(s.topic)||topicArt('international')||'';
+ const visual=cover(s,true)||('<div class="article-art-fallback">'+(topicArt(s.topic)||topicArt('international')||'')+(window.LBI_ARTICLE_GEO?.markup(s,state.lang)||'')+'</div>'+(window.LBI_ARTICLE_GEO?.labelMarkup(s,state.lang)||''));
  const previous=`<button type="button" class="photo-page photo-prev" data-feed="-1" aria-label="${esc(t('feed_prev'))}" ${feedIndex===0?'disabled':''}><span aria-hidden="true">${rtl?'›':'‹'}</span></button>`;
  const following=`<button type="button" class="photo-page photo-next" data-feed="1" aria-label="${esc(t('feed_next_short'))}" ${feedIndex+1===total?'disabled':''}><span aria-hidden="true">${rtl?'‹':'›'}</span></button>`;
  const carousel=`<div class="story-visual-carousel">${visual}${previous}${following}</div>`;
@@ -664,7 +666,7 @@ const PRIORITY_COPY={
  zh:['重点资讯','灾害','绑架','气候危机','政治危机','经济危机','军事危机']
 };
 const PRIORITY_KEYS=['disaster','kidnapping','climate','political','economic','military'];
-function activePriority(d){const p=d?.priority;return p&&typeof p.storyId==='string'&&PRIORITY_KEYS.includes(p.category)&&Number.isInteger(p.sourceCount)&&p.sourceCount>=2&&Date.parse(p.expiresAt)>Date.now()?p:null;}
+function activePriority(d){const p=d?.priority;return p&&typeof p.storyId==='string'&&PRIORITY_KEYS.includes(p.category)&&Number.isInteger(p.sourceCount)&&p.sourceCount>=3&&Date.parse(p.expiresAt)>Date.now()&&Date.parse(p.expiresAt)-Date.parse(p.checkedAt)<=3*3600e3?p:null;}
 let renderedPriority='';
 function renderPriority(){
  const area=$('priority-strip');if(!area)return;

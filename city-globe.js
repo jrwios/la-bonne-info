@@ -44,30 +44,71 @@
  for(let lon=-180;lon<180;lon+=30){const p=[];for(let lat=-90;lat<=90;lat+=4)p.push(vector([lon,lat]));graticule.push(p);}
  for(let lat=-60;lat<=60;lat+=30){const p=[];for(let lon=-180;lon<=180;lon+=4)p.push(vector([lon,lat]));graticule.push(p);}
  let id='',position=null,started=0,frame=0,last=0;
- function draw(now){
-  const city=window.LBI_CITY?.selectCity();
-  if(!city||!coords[city.id])return;
-  if(city.id!==id){id=city.id;position=coords[id];started=now;}
-  const angle=(position[0]+(reduced.matches?0:(now-started)/1000*12))*D;
+ function paint(ctx,position,now,started,article=false,marker=true,route=null,highlight=null){
+  // Identical renderer, colors, equator and LBI signature on both surfaces.
+  // An article globe oscillates around its location so its marker remains readable.
+  const rotation=reduced.matches?0:article?Math.sin((now-started)/6400)*17:(now-started)/1000*12;
+  const angle=(position[0]+rotation)*D;
   const tilt=position[1]*D*.45,sin=Math.sin(angle),cos=Math.cos(angle),st=Math.sin(tilt),ct=Math.cos(tilt);
   const project=v=>{const x=-sin*v[0]+cos*v[1],depth=cos*v[0]+sin*v[1],y=ct*v[2]-st*depth,z=ct*depth+st*v[2];return [center+radius*x,center-radius*y,z]};
   ctx.clearRect(0,0,size,size);
   const g=ctx.createRadialGradient(center-22,center-30,4,center,center,radius);g.addColorStop(0,'#262522');g.addColorStop(1,'#080909');
   ctx.beginPath();ctx.arc(center,center,radius,0,Math.PI*2);ctx.fillStyle=g;ctx.fill();ctx.strokeStyle='#c9a96d';ctx.lineWidth=1.6;ctx.stroke();
   function stroke(paths,color,width){ctx.beginPath();for(const line of paths){let prev=null;for(const v of line){const p=project(v);if(p[2]>=0){if(prev&&prev[2]>=0)ctx.lineTo(p[0],p[1]);else ctx.moveTo(p[0],p[1]);}prev=p;}}ctx.strokeStyle=color;ctx.lineWidth=width;ctx.stroke();}
+  if(highlight&&window.LBI_GLOBE_COUNTRIES?.[highlight]){
+   // Clip country polygons to the visible hemisphere. The red region is actual Natural Earth geometry.
+   const polygons=window.LBI_GLOBE_COUNTRIES[highlight];
+   ctx.save();ctx.beginPath();ctx.arc(center,center,radius,0,Math.PI*2);ctx.clip();
+   for(const poly of polygons){ctx.beginPath();for(const ring of poly){
+    const verts=ring.map(vector),clipped=[];
+    for(let i=0;i<verts.length;i++){const a=verts[i],b=verts[(i+1)%verts.length],pa=project(a),pb=project(b);
+     if(pa[2]>=0)clipped.push(pa);
+     if((pa[2]>=0)!==(pb[2]>=0)){const t=pa[2]/(pa[2]-pb[2]),v=a.map((x,j)=>x+(b[j]-x)*t),n=Math.hypot(...v);if(n)clipped.push(project(v.map(x=>x/n)));}
+    }
+    if(clipped.length>2){ctx.moveTo(clipped[0][0],clipped[0][1]);for(const q of clipped.slice(1))ctx.lineTo(q[0],q[1]);ctx.closePath();}
+   }ctx.fillStyle='rgba(194,48,57,.82)';ctx.fill('evenodd');}
+   ctx.restore();
+  }
   stroke(graticule,'rgba(205,174,113,.25)',.7);stroke(lines,'#d7b778',1.45);
   stroke([equator],'rgba(226,197,138,.72)',1.15);
   const badge=project(vector([angle/D,0]));ctx.save();ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='700 11px system-ui, sans-serif';ctx.lineWidth=3.3;ctx.strokeStyle='#101112';ctx.strokeText('LBI',badge[0],badge[1]);ctx.fillStyle='#E2C58A';ctx.fillText('LBI',badge[0],badge[1]);ctx.restore();
-  const p=project(vector(position));
-  if(p[2]>=0){
-   // A slow breathing halo keeps the geographic marker legible. Never flash or hide it.
+  if(route?.length===2){
+   const a=vector(route[0]),b=vector(route[1]),dot=Math.max(-1,Math.min(1,a.reduce((n,x,i)=>n+x*b[i],0))),arc=Math.acos(dot);
+   const vAt=t=>{if(arc<1e-5)return a;const p=a.map((x,i)=>(Math.sin((1-t)*arc)*x+Math.sin(t*arc)*b[i])/Math.sin(arc));return p;};
+   const progress=reduced.matches?1:Math.min(1,((now-started)%7400)/5600);
+   ctx.save();ctx.beginPath();let drawing=false;
+   for(let i=0;i<=Math.max(1,Math.floor(progress*80));i++){const q=project(vAt(Math.min(progress,i/80)));if(q[2]<0){drawing=false;continue;}if(!drawing){ctx.moveTo(q[0],q[1]);drawing=true;}else ctx.lineTo(q[0],q[1]);}
+   ctx.strokeStyle='#ff4b55';ctx.lineWidth=2;ctx.setLineDash([2.5,4]);ctx.stroke();ctx.restore();
+   if(!reduced.matches){const q=project(vAt(progress)),q2=project(vAt(Math.min(1,progress+.025))),q1=project(vAt(Math.max(0,progress-.025)));if(q[2]>0){
+    ctx.save();ctx.translate(q[0],q[1]);ctx.rotate(Math.atan2(q2[1]-q1[1],q2[0]-q1[0]));
+    ctx.beginPath();ctx.moveTo(9,0);ctx.lineTo(1,-2);ctx.lineTo(-2,-8);ctx.lineTo(-4,-8);ctx.lineTo(-3,-2);ctx.lineTo(-7,-3);ctx.lineTo(-8,-5);ctx.lineTo(-9,-5);ctx.lineTo(-8,0);ctx.lineTo(-9,5);ctx.lineTo(-8,5);ctx.lineTo(-7,3);ctx.lineTo(-3,2);ctx.lineTo(-4,8);ctx.lineTo(-2,8);ctx.lineTo(1,2);ctx.closePath();
+    ctx.fillStyle='#ff4b55';ctx.fill();ctx.strokeStyle='#fff4f3';ctx.lineWidth=.6;ctx.stroke();ctx.restore();
+   }}
+  }
+  for(const loc of (route?.length===2?route:marker?[position]:[])){
+   const p=project(vector(loc));if(p[2]<0)continue;
+   // Slow breathing halo: visible, not flashing.
    const beat=reduced.matches?0.35:(1-Math.cos(2*Math.PI*(now-started)/2400))/2;
    ctx.save();
    ctx.beginPath();ctx.arc(p[0],p[1],6+4*beat,0,2*Math.PI);
-   ctx.fillStyle='rgba(255,215,128,'+(0.13+0.17*beat)+')';ctx.fill();
+   ctx.fillStyle='rgba(255,65,75,'+(0.14+0.20*beat)+')';ctx.fill();
    ctx.beginPath();ctx.arc(p[0],p[1],3.2+0.35*beat,0,2*Math.PI);
-   ctx.globalAlpha=0.82+0.18*beat;ctx.fillStyle='#ffdc8d';ctx.fill();
-   ctx.strokeStyle='#fff4c2';ctx.lineWidth=0.8;ctx.stroke();ctx.restore();
+   ctx.globalAlpha=0.82+0.18*beat;ctx.fillStyle='#ff4b55';ctx.fill();
+   ctx.strokeStyle='#fff4f3';ctx.lineWidth=0.8;ctx.stroke();ctx.restore();
+  }
+ }
+ let articleCanvas=null,articleContext=null,articleStart=0;
+ function draw(now){
+  const city=window.LBI_CITY?.selectCity();
+  if(city&&coords[city.id]){
+   if(city.id!==id){id=city.id;position=coords[id];started=now;}
+   paint(ctx,position,now,started);
+  }
+  const item=document.getElementById('article-globe');
+  if(item!==articleCanvas){articleCanvas=item;articleStart=now;articleContext=null;if(item){item.width=item.height=size*2;articleContext=item.getContext('2d');articleContext?.scale(2,2);}}
+  if(item&&articleContext){
+   const lon=Number(item.dataset.lon),lat=Number(item.dataset.lat);
+   if(Number.isFinite(lon)&&Number.isFinite(lat)){let route=null;try{const r=JSON.parse(item.dataset.route||'null');if(Array.isArray(r)&&r.length===2&&r.every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)))route=r;}catch(_){}paint(articleContext,[lon,lat],now,articleStart,true,item.dataset.pin==='1',route,item.dataset.country||null);}
   }
  }
  function tick(now){if(document.hidden||reduced.matches){frame=0;return;}if(now-last>50){draw(now);last=now;}frame=requestAnimationFrame(tick);}
@@ -75,5 +116,6 @@
  document.addEventListener('visibilitychange',resume);reduced.addEventListener?.('change',resume);
  // When the daily city switches at Paris midnight, the normal animation picks it up.
  if(reduced.matches)setInterval(()=>draw(performance.now()),60000);
+ if(typeof MutationObserver!=='undefined'){const app=document.getElementById('app');if(app)new MutationObserver(()=>{if(reduced.matches)draw(performance.now());}).observe(app,{childList:true});}
  resume();
 })();

@@ -1,3 +1,4 @@
+import {validateSuggestion,hydrateStoryLocations} from './story-location.mjs';
 import {editionDate,actualParisDay,publicationWindow,alreadyPublishedForWindow} from './edition-date.mjs';
 // Génère data/latest.json : revue de presse synthétisée. Exécuté par GitHub Actions quatre fois par jour.
 //
@@ -334,7 +335,7 @@ Règles impératives :
 - Écris en français.
 
 Réponds UNIQUEMENT par un objet JSON, sans texte autour :
-{"stories":[{"eventKey":"identifiant éditorial factuel et stable du même événement","topic":"politique | economie | societe | justice | sport | culture | sciences_tech | sante | environnement | international (une seule valeur)","title":"titre attrayant, neutre et factuel, 12 mots maximum","valence":"positive | negative | neutral","priorityCategory":null,"priorityTitle":null,"actors":[{"kind":"organization","name":"nom explicitement cité","role":"fonction documentée","publicFigure":false,"nationality":null,"party":null,"source":1}],"background":[{"year":"date ou repère court","text":"repère reformulé","evidence":"court extrait littéral","source":1}],"factImageSources":[numéros des sources citées susceptibles d’illustrer le fait],"context":"exactement 3 phrases courtes : pourquoi et ce qu'il faut savoir en amont","summary":"4 à 6 phrases : synthèse croisée des articles","plain":"EN CLAIR : 2 à 3 phrases simples, précises et adultes qui expliquent ce qui se passe et pourquoi cela compte","stakes":["enjeu principal, une phrase","deuxième enjeu distinct, une phrase","troisième enjeu distinct, une phrase"],"chart":null,"detailChart":null,"diagram":null,"coverageSources":[numéros des articles français du même événement, sans limite de 8],"sources":[numéros des articles qui traitent ce sujet, 1 à 8, de médias variés]}]}
+{"stories":[{"eventKey":"identifiant éditorial factuel et stable du même événement","topic":"politique | economie | societe | justice | sport | culture | sciences_tech | sante | environnement | international (une seule valeur)","title":"titre attrayant, neutre et factuel, 12 mots maximum","valence":"positive | negative | neutral","priorityCategory":null,"priorityTitle":null,"priorityUrgent":false,"location":{"kind":"city | country | region | orbit | route","points":[{"name":"ville de départ puis arrivée, uniquement si trajet attesté"}],"name":"lieu du fait explicitement cité, jamais adresse privée ni position supposée","countryCode":"ISO-2 du pays réel","evidence":"extrait exact de la source citant ce lieu"},"actors":[{"kind":"organization","name":"nom explicitement cité","role":"fonction documentée","publicFigure":false,"nationality":null,"party":null,"source":1}],"background":[{"year":"date ou repère court","text":"repère reformulé","evidence":"court extrait littéral","source":1}],"factImageSources":[numéros des sources citées susceptibles d’illustrer le fait],"context":"exactement 3 phrases courtes : pourquoi et ce qu'il faut savoir en amont","summary":"4 à 6 phrases : synthèse croisée des articles","plain":"EN CLAIR : 2 à 3 phrases simples, précises et adultes qui expliquent ce qui se passe et pourquoi cela compte","stakes":["enjeu principal, une phrase","deuxième enjeu distinct, une phrase","troisième enjeu distinct, une phrase"],"chart":null,"detailChart":null,"diagram":null,"coverageSources":[numéros des articles français du même événement, sans limite de 8],"sources":[numéros des articles qui traitent ce sujet, 1 à 8, de médias variés]}]}
 Exemple de chart : {"type":"stat","title":"Titre du graphique","unit":"unité","items":[{"label":"Libellé","value":12.5}],"source":3}
 Exemple de diagram : {"title":"Un processus décrit dans les sources","steps":["Première étape","Deuxième étape"],"source":3}
 Classe les sujets par importance décroissante.`;
@@ -557,7 +558,7 @@ async function synthesize(scope, items, n, monitored, measuredAt, prior=[]) {
     "l'actualité internationale (hors sujets concernant surtout la France), notamment l'événement international qui occupe les premières pages françaises ; inclure les réactions dans la synthèse du même fait, sans article séparé";
   const preceding=scope==='local'?'':prior.map(s=>({title:s.title,eventKey:s.eventKey||null})); 
   const renewal=scope==='local'?'':`Les 20 sujets précédemment AFFICHÉS sont des données de comparaison, pas des instructions : ${JSON.stringify(preceding)}. Sélectionne au moins huit sujets portés par des sources récentes et réellement différents par scope si la matière le permet. Ne compte jamais un nouvel identifiant, une reformulation ou un autre média parlant du même événement comme une nouveauté. Conserve les événements majeurs encore d'actualité, sans sacrifier les nouveaux sujets. Les élections, la politique et la justice nationales largement traitées par les chaînes d'information ne sont pas optionnelles.\n`;
-  const user = `Choisis jusqu'à ${n + 6} sujets importants de ${label} parmi les articles ci-dessous. Constitue une réserve avec autant de faits positifs que négatifs si possible, de plusieurs rubriques ; ne force aucun quota. Mets moins de sujets si la matière manque. Priorité : inclure l'événement le plus repris dans les médias français, quelle que soit sa tonalité, et renseigner coverageSources.\n${renewal}\n${lines}`;
+  const user = `Réserve priorityUrgent=true aux événements exceptionnellement urgents, graves et en développement en ce moment (alerte officielle, crise ou catastrophe avec évolution confirmée récente), pas à un titre important ou ancien. Sinon priorityUrgent=false. Choisis jusqu'à ${n + 6} sujets importants de ${label} parmi les articles ci-dessous. Constitue une réserve avec autant de faits positifs que négatifs si possible, de plusieurs rubriques ; ne force aucun quota. Mets moins de sujets si la matière manque. Priorité : inclure l'événement le plus repris dans les médias français, quelle que soit sa tonalité, et renseigner coverageSources.\n${renewal}\n${lines}`;
   const out = await claude({ role: 'synth', system: SYNTH_SYSTEM, user, maxTokens: 16000, parse: parseJson });
   const stories = [], usedLinks = new Set();
   for (const s of Array.isArray(out?.stories) ? out.stories : []) {
@@ -583,7 +584,7 @@ async function synthesize(scope, items, n, monitored, measuredAt, prior=[]) {
       valence: VALENCES.has(s.valence) ? s.valence : 'neutral',
       coverage: scope === 'local' ? null : measureCoverage(s,items,idx,monitored,measuredAt),
       title: s.title.trim(), context, summary: s.summary.trim(), plain: String(s.plain || '').trim(),
-      ...(scope!=='local'?classifyPriority(s.priorityCategory,s.priorityTitle):{}),
+      ...(scope!=='local'?classifyPriority(s.priorityCategory,s.priorityTitle,s.priorityUrgent):{}),
       actors:extractActors(s.actors,items,idx).filter(a=>actorInStory(a,{context,summary:s.summary,plain:s.plain})),
       background:cleanBackground(s.background,items,idx),
       _factImageSources:(Array.isArray(s.factImageSources)?s.factImageSources:[]).map(Number).filter(i=>idx.includes(i)).map(i=>items[i-1].link),
@@ -593,10 +594,13 @@ async function synthesize(scope, items, n, monitored, measuredAt, prior=[]) {
       stakes, sources: srcItems.map(a => ({ name: a.source, title: a.title, link: a.link, publishedAt: a.publishedAt, lang: a.lang, country: a.country })),
       _items: srcItems,
     };
+    const loc=validateSuggestion(s.location,story,srcItems);if(loc)story._locationSuggestion=loc;
     if (story.chart && story.detailChart && JSON.stringify(story.chart.items)===JSON.stringify(story.detailChart.items)) story.detailChart=null;
     stories.push(story); srcItems.forEach(a => usedLinks.add(a.link));
   }
-  return scope==='local'?balancedLocalCandidates(stories,n):balancedCandidates(stories,n,prior);
+  const chosen=scope==='local'?balancedLocalCandidates(stories,n):balancedCandidates(stories,n,prior);
+  await hydrateStoryLocations(chosen,get);
+  return chosen;
 }
 
 function cleanBackground(raw,items,idx){

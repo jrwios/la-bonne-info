@@ -69,7 +69,12 @@
               "label": "Parents susceptibles de renoncer à l’avantage fiscal",
               "value": 70000
             }
-          ]
+          ],
+          "source": {
+            "name": "LCP",
+            "link": "https://lcp.fr/actualites/budget-2027-environ-80000-etudiants-ne-devraient-plus-toucher-d-aides-au-logement-447433"
+          },
+          "highlightIndex": 0
         },
         "detailChart": null,
         "diagram": null,
@@ -208,6 +213,10 @@
           "it": "538e99713dc21e5b8c5645eb5e05fe964cdc6ad7488cd566c1b1ead7f6e79fc7",
           "ar": "538e99713dc21e5b8c5645eb5e05fe964cdc6ad7488cd566c1b1ead7f6e79fc7",
           "zh": "538e99713dc21e5b8c5645eb5e05fe964cdc6ad7488cd566c1b1ead7f6e79fc7"
+        },
+        "location": {
+          "kind": "country",
+          "countryCode": "FR"
         }
       },
       {
@@ -385,6 +394,15 @@
           "it": "ef740531b20f22f211d21150e74a9dd74ee4289309bc05dfd5e43a4c74b3f45e",
           "ar": "ef740531b20f22f211d21150e74a9dd74ee4289309bc05dfd5e43a4c74b3f45e",
           "zh": "ef740531b20f22f211d21150e74a9dd74ee4289309bc05dfd5e43a4c74b3f45e"
+        },
+        "location": {
+          "kind": "city",
+          "name": "Nancy (secteur)",
+          "countryCode": "FR",
+          "lat": 48.68439,
+          "lon": 6.18496,
+          "evidence": "Nancy",
+          "geoSource": "GeoNames / API Géo"
         }
       },
       {
@@ -590,6 +608,15 @@
           "it": "91513986bd12421c6b88a95ebb7e0dfa279f148877923467c9da6651f3d2c763",
           "ar": "91513986bd12421c6b88a95ebb7e0dfa279f148877923467c9da6651f3d2c763",
           "zh": "91513986bd12421c6b88a95ebb7e0dfa279f148877923467c9da6651f3d2c763"
+        },
+        "location": {
+          "kind": "city",
+          "name": "Cannes",
+          "countryCode": "FR",
+          "lat": 43.55135,
+          "lon": 7.01275,
+          "evidence": "Cannes",
+          "geoSource": "GeoNames / API Géo"
         }
       },
       {
@@ -794,6 +821,10 @@
           "it": "9c42decd5b7a80412c60bdefd484ff3861a02f4fc7432ab30f034f3fea6c648a",
           "ar": "9c42decd5b7a80412c60bdefd484ff3861a02f4fc7432ab30f034f3fea6c648a",
           "zh": "9c42decd5b7a80412c60bdefd484ff3861a02f4fc7432ab30f034f3fea6c648a"
+        },
+        "location": {
+          "kind": "country",
+          "countryCode": "FR"
         }
       },
       {
@@ -1090,6 +1121,10 @@
           "it": "baa81f5fa9dad801ac021bb67abe78fd184dc1ca4cfba0f9e51fd97d3a1c6af7",
           "ar": "baa81f5fa9dad801ac021bb67abe78fd184dc1ca4cfba0f9e51fd97d3a1c6af7",
           "zh": "baa81f5fa9dad801ac021bb67abe78fd184dc1ca4cfba0f9e51fd97d3a1c6af7"
+        },
+        "location": {
+          "kind": "country",
+          "countryCode": "FR"
         }
       },
       {
@@ -1278,6 +1313,15 @@
           "it": "e5e5bc8370c68895472a666856a74b1502082f46a82251033c2c953e69379dd8",
           "ar": "e5e5bc8370c68895472a666856a74b1502082f46a82251033c2c953e69379dd8",
           "zh": "e5e5bc8370c68895472a666856a74b1502082f46a82251033c2c953e69379dd8"
+        },
+        "location": {
+          "kind": "city",
+          "name": "Sydney",
+          "countryCode": "AU",
+          "lat": -33.86785,
+          "lon": 151.20732,
+          "evidence": "Sydney",
+          "geoSource": "GeoNames / API Géo"
         }
       },
       {
@@ -1916,6 +1960,10 @@
           "it": "ec133124f8297db7a3e3dba990691d684d174a22b66b2087fb8dad8981d50965",
           "ar": "ec133124f8297db7a3e3dba990691d684d174a22b66b2087fb8dad8981d50965",
           "zh": "ec133124f8297db7a3e3dba990691d684d174a22b66b2087fb8dad8981d50965"
+        },
+        "location": {
+          "kind": "country",
+          "countryCode": "FR"
         }
       },
       {
@@ -2289,6 +2337,10 @@
           "it": "6db756a736a5011d3b9580a76afc5c789e3016a05acd960ab39a97affaf0501a",
           "ar": "6db756a736a5011d3b9580a76afc5c789e3016a05acd960ab39a97affaf0501a",
           "zh": "6db756a736a5011d3b9580a76afc5c789e3016a05acd960ab39a97affaf0501a"
+        },
+        "location": {
+          "kind": "country",
+          "countryCode": "FR"
         }
       },
       {
@@ -2485,6 +2537,10 @@
           "it": "7d95212d4fb5607474ce40004015066ab4f1cf12dda1906989f9c7cde96edd69",
           "ar": "7d95212d4fb5607474ce40004015066ab4f1cf12dda1906989f9c7cde96edd69",
           "zh": "7d95212d4fb5607474ce40004015066ab4f1cf12dda1906989f9c7cde96edd69"
+        },
+        "location": {
+          "kind": "country",
+          "countryCode": "FR"
         }
       },
       {
@@ -2950,6 +3006,15 @@
           "it": "00cca1c75d47d4832a3f7ab206a6b23a607f6c4d4c448c9488438eb096cde7b2",
           "ar": "00cca1c75d47d4832a3f7ab206a6b23a607f6c4d4c448c9488438eb096cde7b2",
           "zh": "00cca1c75d47d4832a3f7ab206a6b23a607f6c4d4c448c9488438eb096cde7b2"
+        },
+        "location": {
+          "kind": "city",
+          "name": "La Havane",
+          "countryCode": "CU",
+          "lat": 23.13302,
+          "lon": -82.38304,
+          "evidence": "La Havane",
+          "geoSource": "GeoNames / API Géo"
         }
       },
       {
@@ -4019,6 +4084,10 @@
             "name": "Météo-France · Bilan climatique 2026",
             "link": "https://meteofrance.com/actualites/bilan-climatique-de-lannee-2026-annee-la-plus-chaude-jamais-enregistree-en-france"
           }
+        },
+        "location": {
+          "kind": "country",
+          "countryCode": "FR"
         }
       }
     ],
@@ -4267,6 +4336,15 @@
           "it": "20edc706158f957a066c8beb5bd4f50c1a7ba88a0f43feeac6f248de0abfe9d1",
           "ar": "20edc706158f957a066c8beb5bd4f50c1a7ba88a0f43feeac6f248de0abfe9d1",
           "zh": "20edc706158f957a066c8beb5bd4f50c1a7ba88a0f43feeac6f248de0abfe9d1"
+        },
+        "location": {
+          "kind": "city",
+          "name": "Kiev",
+          "countryCode": "UA",
+          "lat": 50.45466,
+          "lon": 30.5238,
+          "evidence": "Kiev",
+          "geoSource": "GeoNames / API Géo"
         }
       },
       {
@@ -4420,6 +4498,15 @@
           "it": "f67e96d4c265b079d931801074ca512ea75d8bce711bf707783b451b43cc91d2",
           "ar": "f67e96d4c265b079d931801074ca512ea75d8bce711bf707783b451b43cc91d2",
           "zh": "f67e96d4c265b079d931801074ca512ea75d8bce711bf707783b451b43cc91d2"
+        },
+        "location": {
+          "kind": "city",
+          "name": "Séoul",
+          "countryCode": "KR",
+          "lat": 37.566,
+          "lon": 126.9784,
+          "evidence": "Séoul",
+          "geoSource": "GeoNames / API Géo"
         }
       },
       {
@@ -4867,6 +4954,10 @@
           "it": "4b10537c5ba12dee411c1548257d5aa0034823c790a86b522e26659adb8433fa",
           "ar": "4b10537c5ba12dee411c1548257d5aa0034823c790a86b522e26659adb8433fa",
           "zh": "4b10537c5ba12dee411c1548257d5aa0034823c790a86b522e26659adb8433fa"
+        },
+        "location": {
+          "kind": "orbit",
+          "name": "Orbite terrestre"
         }
       },
       {
@@ -5082,6 +5173,10 @@
           "it": "085bbc5a31d5ce262a0a77c928207d4058d0a2653f5c3250799cca8b2a436b21",
           "ar": "085bbc5a31d5ce262a0a77c928207d4058d0a2653f5c3250799cca8b2a436b21",
           "zh": "085bbc5a31d5ce262a0a77c928207d4058d0a2653f5c3250799cca8b2a436b21"
+        },
+        "location": {
+          "kind": "country",
+          "countryCode": "UA"
         }
       },
       {
@@ -5297,6 +5392,15 @@
           "it": "b28c50fdf9ec84451218496c75da52a9a6ec9d2e6e573ef3e5d0d16e09a2c646",
           "ar": "b28c50fdf9ec84451218496c75da52a9a6ec9d2e6e573ef3e5d0d16e09a2c646",
           "zh": "b28c50fdf9ec84451218496c75da52a9a6ec9d2e6e573ef3e5d0d16e09a2c646"
+        },
+        "location": {
+          "kind": "city",
+          "name": "Rijeka",
+          "countryCode": "HR",
+          "lat": 45.32673,
+          "lon": 14.44241,
+          "evidence": "Rijeka",
+          "geoSource": "GeoNames / API Géo"
         }
       },
       {
@@ -6007,7 +6111,13 @@
           "ar": "5b931710cf218316652e2113c8b992df9ec3cf9ff2de9a2b8fca4f7ee9b59037",
           "zh": "5b931710cf218316652e2113c8b992df9ec3cf9ff2de9a2b8fca4f7ee9b59037"
         },
-        "editorialOrigin": "verified-edition"
+        "editorialOrigin": "verified-edition",
+        "location": {
+          "kind": "region",
+          "name": "Texas",
+          "countryCode": "US",
+          "evidence": "Texas"
+        }
       },
       {
         "id": "editorial-chine-tgv-direct-20261229",
@@ -6155,7 +6265,26 @@
           "ar": "cc69a0ced51818ee0e120c6287264f6f348e8362882eb5b72dc99d7e48b4185b",
           "zh": "cc69a0ced51818ee0e120c6287264f6f348e8362882eb5b72dc99d7e48b4185b"
         },
-        "editorialOrigin": "verified-edition"
+        "editorialOrigin": "verified-edition",
+        "location": {
+          "kind": "route",
+          "name": "Pékin – Shanghai",
+          "countryCode": "CN",
+          "points": [
+            {
+              "name": "Pékin",
+              "lat": 39.9075,
+              "lon": 116.39723
+            },
+            {
+              "name": "Shanghai",
+              "lat": 31.22222,
+              "lon": 121.45806
+            }
+          ],
+          "geoSource": "GeoNames",
+          "mode": "rail"
+        }
       },
       {
         "id": "s06cce9f2bd",
@@ -7091,7 +7220,26 @@
             "sourceUrl": "https://www.abc.net.au/news/2026-12-29/sydney-hobart-yacht-race-day-four/107542188",
             "image": null
           }
-        ]
+        ],
+        "location": {
+          "kind": "route",
+          "name": "Sydney – Hobart",
+          "countryCode": "AU",
+          "points": [
+            {
+              "name": "Sydney",
+              "lat": -33.86785,
+              "lon": 151.20732
+            },
+            {
+              "name": "Hobart",
+              "lat": -42.87936,
+              "lon": 147.3294
+            }
+          ],
+          "geoSource": "GeoNames",
+          "mode": "sea"
+        }
       },
       {
         "id": "s76c29ba344",
@@ -7423,7 +7571,16 @@
               "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0"
             }
           }
-        ]
+        ],
+        "location": {
+          "kind": "city",
+          "name": "Istanbul",
+          "countryCode": "TR",
+          "lat": 41.01384,
+          "lon": 28.94966,
+          "evidence": "Istanbul",
+          "geoSource": "GeoNames / API Géo"
+        }
       }
     ]
   },
@@ -7765,7 +7922,13 @@
               "sourceUrl": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples",
               "image": null
             }
-          ]
+          ],
+          "location": {
+            "kind": "region",
+            "name": "Pays de la Loire",
+            "countryCode": "FR",
+            "evidence": "Pays de la Loire"
+          }
         },
         {
           "id": "s791a223ac9",
@@ -7946,6 +8109,15 @@
             "it": "8cc7a6f6365d26e42618d0ca7996b9dbafd9ae574e25a425bc20ebdacaa1aa6e",
             "ar": "8cc7a6f6365d26e42618d0ca7996b9dbafd9ae574e25a425bc20ebdacaa1aa6e",
             "zh": "8cc7a6f6365d26e42618d0ca7996b9dbafd9ae574e25a425bc20ebdacaa1aa6e"
+          },
+          "location": {
+            "kind": "city",
+            "name": "Bellevigny",
+            "countryCode": "FR",
+            "lat": 46.7876,
+            "lon": -1.4073,
+            "evidence": "Bellevigny",
+            "geoSource": "GeoNames / API Géo"
           }
         },
         {
@@ -8238,7 +8410,16 @@
               "sourceUrl": "https://www.terresdemontaigu.fr/actualite/cinq-lignes-de-navettes-gratuites-a-lessai-des-le-19-decembre/",
               "image": null
             }
-          ]
+          ],
+          "location": {
+            "kind": "city",
+            "name": "Montaigu-Vendée",
+            "countryCode": "FR",
+            "lat": 46.9741,
+            "lon": -1.2923,
+            "evidence": "Montaigu-Vendée",
+            "geoSource": "GeoNames / API Géo"
+          }
         },
         {
           "id": "local-85146-livre-202612",
@@ -8425,7 +8606,16 @@
               "sourceUrl": "https://saint-nazaire.maville.com/sortir/infos_-c-est-vraiment-le-casse-tete-la-presidentielle-de-2027-menace-la-tenue-du-printemps-du-livre-de-montaigu_fil-7625869_actu.Htm",
               "image": null
             }
-          ]
+          ],
+          "location": {
+            "kind": "city",
+            "name": "Montaigu-Vendée",
+            "countryCode": "FR",
+            "lat": 46.9741,
+            "lon": -1.2923,
+            "evidence": "Montaigu-Vendée",
+            "geoSource": "GeoNames / API Géo"
+          }
         },
         {
           "id": "local-85146-horaires-202612",
@@ -8612,7 +8802,16 @@
               "sourceUrl": "https://www.montaigu-vendee.com/actualite/fermetures-exceptionnelles-de-fin-dannee/",
               "image": null
             }
-          ]
+          ],
+          "location": {
+            "kind": "city",
+            "name": "Montaigu-Vendée",
+            "countryCode": "FR",
+            "lat": 46.9741,
+            "lon": -1.2923,
+            "evidence": "Montaigu-Vendée",
+            "geoSource": "GeoNames / API Géo"
+          }
         }
       ]
     }
@@ -10753,13 +10952,7 @@
       "status": "complete"
     }
   },
-  "priority": {
-    "storyId": "editorial-kyiv-frappes-20261230",
-    "category": "military",
-    "checkedAt": "2026-12-30T05:12:45.114Z",
-    "expiresAt": "2026-12-30T15:12:45.114Z",
-    "sourceCount": 6
-  },
+  "priority": null,
   "quality": {
     "ok": true,
     "problems": [],
