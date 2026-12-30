@@ -676,7 +676,6 @@ function renderPriority(){
  area.hidden=!token;area.setAttribute('aria-label',copy[0]);
  area.innerHTML=token?`<button type="button" class="priority-button" data-priority-story="${esc(p.storyId)}"><span class="priority-label"><span aria-hidden="true">●</span> ${esc(copy[0])} <span class="priority-category">· ${esc(copy[PRIORITY_KEYS.indexOf(p.category)+1])}</span></span><strong>${esc(title)}</strong><span class="priority-arrow" aria-hidden="true">→</span></button>`:'';
 }
-function renderHeadline(){const area=$('headline-strip');if(!area)return;const first=['journal','une'].includes(state.tab)&&data?editionFeed(data)[0]:null;area.hidden=!first;area.innerHTML=first?`<button class="headline-button" type="button" data-headline="1"><span class="headline-label">${esc(t('headline_label'))}</span><strong>${esc(sx(first).title)}</strong><span class="headline-arrow" aria-hidden="true">→</span></button>`:'';}
 
 function render(){
  setTheme();
@@ -685,7 +684,7 @@ function render(){
  $('topline').textContent='Tous droits réservés à LUDOVIC BROCHARD-PIEL';$('kicker').textContent=t('kicker');$('tagline').textContent=t('tagline');
  $('today').textContent=fmt({weekday:'long',day:'numeric',month:'long',year:'numeric'}).format(new Date());
  const sel=$('lang');sel.setAttribute('aria-label',t('lang_h'));sel.innerHTML=ORDER.map(l=>`<option value="${l}"${l===state.lang?' selected':''}>${LANGS[l][0]}</option>`).join('');
- const topNav=$('section-nav');if(topNav){topNav.setAttribute('aria-label',t('menu'));topNav.innerHTML=[['settings','prefs'],['journal','nav_journal'],['portrait','nav_portrait'],['culture','nav_culture'],['weather','weather'],['ludo-photo','']].map(([id,key])=>id==='ludo-photo'?'<a class="photo-link" href="https://ludo-photo.com/" target="_blank" rel="noopener noreferrer">ludo-photo</a>':`<button type="button" data-tab="${id}" aria-current="${state.tab===id?'page':'false'}">${esc(t(key))}</button>`).join('');}setMenu(menuOpen);renderHeadline();renderPriority();renderDossierStrip();window.LBI_CITY?.setEditorialLead(data&&!state.selectedDate?editionFeed(data)[0]:null,data?.date,data?.storiesAt||data?.generatedAt);
+ const topNav=$('section-nav');if(topNav){topNav.setAttribute('aria-label',t('menu'));topNav.innerHTML=[['settings','prefs'],['journal','nav_journal'],['portrait','nav_portrait'],['culture','nav_culture'],['weather','weather'],['ludo-photo','']].map(([id,key])=>id==='ludo-photo'?'<a class="photo-link" href="https://ludo-photo.com/" target="_blank" rel="noopener noreferrer">ludo-photo</a>':`<button type="button" data-tab="${id}" aria-current="${state.tab===id?'page':'false'}">${esc(t(key))}</button>`).join('');}setMenu(menuOpen);renderPriority();renderDossierStrip();window.LBI_CITY?.setEditorialLead(data&&!state.selectedDate?editionFeed(data)[0]:null,data?.date,data?.storiesAt||data?.generatedAt);
  banner();
  const content=PAGES[state.tab]||home;
  $('app').innerHTML=`<div class="page">${content()}${(state.tab==='une'||state.tab==='journal')?staleNote():''}${footer()}</div>`;
