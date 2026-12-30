@@ -217,6 +217,230 @@ const entries={
         "authorNote": "皮埃尔·洛蒂（1850–1923），原名朱利安·维奥，是法国海军军官和作家。他的作品融合旅行、感官体验与忧郁。"
       }
     }
+  },
+  "2027-01-01": {
+    "word": "nitescence",
+    "author": "Jules Barbey d’Aurevilly",
+    "work": "Une vieille maîtresse",
+    "year": 1851,
+    "section": "Ire partie · chapitre II, « I promessi sposi »",
+    "quote": "[…] l’espèce de nitescence qui courait au profil de ses cheveux d’ambre pâle jusqu’à la nacre de ses épaules […]",
+    "sources": [
+      {
+        "name": "Wikisource — édition Alphonse Lemerre, 1874, tome I, chapitre II",
+        "url": "https://fr.wikisource.org/wiki/Une_vieille_ma%C3%AEtresse/Partie_1/2"
+      },
+      {
+        "name": "Dictionnaire de l’Académie française",
+        "url": "https://www.dictionnaire-academie.fr/article/A9N0461"
+      },
+      {
+        "name": "BnF — notice de l’œuvre",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb136023498"
+      },
+      {
+        "name": "BnF — notice de l’auteur",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb118901433"
+      }
+    ],
+    "i18n": {
+      "fr": {
+        "grammar": "Nom féminin, rare",
+        "definition": "L’éclat lumineux que renvoie une surface, comme un scintillement.",
+        "quoteTranslation": "",
+        "who": "Le narrateur décrit la comtesse de Mendoze, une femme dont le passé amoureux fascine Hermangarde.",
+        "what": "Il évoque sa beauté d’autrefois en faisant glisser la lumière de sa chevelure à ses épaules.",
+        "where": "Dans une évocation de la société aristocratique parisienne, et non dans une scène située avec précision.",
+        "when": "Avant que sa passion malheureuse pour Marigny n’altère sa beauté. Le roman paraît en 1851.",
+        "how": "Le reflet de la lumière transforme la description en un tableau délicat. Le mot précise ce que le regard saisit.",
+        "why": "Ce raffinement du portrait fait sentir la fragilité de la comtesse. Il contraste avec la souffrance dont le narrateur racontera les ravages.",
+        "authorNote": "Jules Barbey d’Aurevilly (1808–1889) fut un romancier, journaliste et critique littéraire français. Son écriture se distingue ici par des images précieuses, où les couleurs et les matières suggèrent aussi les sentiments."
+      },
+      "en": {
+        "grammar": "Feminine noun, rare",
+        "definition": "A luminous sheen or glimmer reflected from a surface.",
+        "quoteTranslation": "[…] the kind of shimmering glow that traced the outline of her pale-amber hair down to the mother-of-pearl of her shoulders […]",
+        "who": "The narrator describes the Countess de Mendoze, whose romantic past fascinates Hermangarde.",
+        "what": "He evokes her former beauty as light runs from her hair to her shoulders.",
+        "where": "In a recollection of Parisian aristocratic society rather than a precisely located scene.",
+        "when": "Before her unhappy passion for Marigny damages her beauty. The novel appeared in 1851.",
+        "how": "Reflected light turns the description into a delicate painting. The word pinpoints what the eye perceives.",
+        "why": "The finely wrought portrait conveys the countess’s fragility. It contrasts with the suffering whose ravages the narrator goes on to describe.",
+        "authorNote": "Jules Barbey d’Aurevilly (1808–1889) was a French novelist, journalist and literary critic. Here his ornate images use colour and texture to suggest emotions as well."
+      },
+      "es": {
+        "grammar": "Sustantivo femenino, poco frecuente",
+        "definition": "El brillo luminoso que refleja una superficie, como un destello.",
+        "quoteTranslation": "[…] una especie de fulgor que recorría el perfil de su cabello de ámbar pálido hasta el nácar de sus hombros […]",
+        "who": "El narrador describe a la condesa de Mendoze, cuyo pasado amoroso fascina a Hermangarde.",
+        "what": "Evoca su antigua belleza mediante la luz que recorre su cabello hasta los hombros.",
+        "where": "En una evocación de la aristocracia parisina, no en una escena de ubicación precisa.",
+        "when": "Antes de que su desdichada pasión por Marigny altere su belleza. La novela se publicó en 1851.",
+        "how": "El reflejo luminoso convierte la descripción en un cuadro delicado. La palabra precisa lo que percibe la mirada.",
+        "why": "La delicadeza del retrato transmite la fragilidad de la condesa. Contrasta con el sufrimiento que el narrador describirá después.",
+        "authorNote": "Jules Barbey d’Aurevilly (1808–1889) fue novelista, periodista y crítico literario francés. Aquí utiliza imágenes refinadas cuyos colores y texturas sugieren también sentimientos."
+      },
+      "de": {
+        "grammar": "Weibliches Substantiv, selten",
+        "definition": "Ein von einer Oberfläche zurückgeworfener Lichtglanz, wie ein Schimmern.",
+        "quoteTranslation": "[…] eine Art schimmernden Glanzes, der an der Kontur ihres blassbernsteinfarbenen Haares entlang bis zum Perlmutt ihrer Schultern lief […]",
+        "who": "Der Erzähler beschreibt die Gräfin de Mendoze, deren Liebesgeschichte Hermangarde fasziniert.",
+        "what": "Er erinnert an ihre einstige Schönheit, indem er das Licht vom Haar bis zu den Schultern gleiten lässt.",
+        "where": "In einer Schilderung der Pariser Adelsgesellschaft, nicht an einem genau bestimmten Schauplatz.",
+        "when": "Bevor ihre unglückliche Leidenschaft für Marigny ihre Schönheit beeinträchtigt. Der Roman erschien 1851.",
+        "how": "Der Lichtreflex verwandelt die Beschreibung in ein zartes Gemälde. Das Wort bezeichnet den wahrgenommenen Schimmer.",
+        "why": "Das kunstvolle Porträt lässt die Zerbrechlichkeit der Gräfin spüren. Es steht im Gegensatz zu dem Leid, dessen Folgen der Erzähler anschließend schildert.",
+        "authorNote": "Jules Barbey d’Aurevilly (1808–1889) war ein französischer Romancier, Journalist und Literaturkritiker. Hier nutzt er erlesene Bilder, deren Farben und Stoffe auch Gefühle ausdrücken."
+      },
+      "it": {
+        "grammar": "Sostantivo femminile, raro",
+        "definition": "Il bagliore luminoso riflesso da una superficie, simile a uno scintillio.",
+        "quoteTranslation": "[…] quella specie di splendore che correva lungo il profilo dei capelli d’ambra pallida fino alla madreperla delle spalle […]",
+        "who": "Il narratore descrive la contessa de Mendoze, il cui passato amoroso affascina Hermangarde.",
+        "what": "Evoca la sua bellezza di un tempo attraverso la luce che le scorre dai capelli alle spalle.",
+        "where": "In una rievocazione dell’aristocrazia parigina, non in una scena collocata in un luogo preciso.",
+        "when": "Prima che la passione infelice per Marigny alteri la sua bellezza. Il romanzo uscì nel 1851.",
+        "how": "Il riflesso luminoso trasforma la descrizione in un dipinto delicato. La parola precisa ciò che lo sguardo coglie.",
+        "why": "La raffinatezza del ritratto trasmette la fragilità della contessa. Fa da contrasto alla sofferenza di cui il narratore racconterà gli effetti.",
+        "authorNote": "Jules Barbey d’Aurevilly (1808–1889) fu romanziere, giornalista e critico letterario francese. Qui usa immagini ricercate, i cui colori e materiali suggeriscono anche i sentimenti."
+      },
+      "ar": {
+        "grammar": "اسم مؤنث في الفرنسية، نادر الاستعمال",
+        "definition": "لمعان أو بريق ضوئي ينعكس عن سطح شيء.",
+        "quoteTranslation": "[…] نوع من البريق الذي امتدّ على حدود شعرها العنبري الفاتح حتى كتفيها اللؤلؤيتين […]",
+        "who": "يصف الراوي الكونتيسة دو مندوز، التي يثير ماضيها العاطفي فضول هيرمانغارد.",
+        "what": "يستحضر جمالها السابق من خلال الضوء الممتد من شعرها إلى كتفيها.",
+        "where": "في استحضار للمجتمع الأرستقراطي الباريسي، لا في مشهد محدد المكان.",
+        "when": "قبل أن يؤثر حبها التعيس لمارينيي في جمالها. نُشرت الرواية عام 1851.",
+        "how": "يحوّل انعكاس الضوء الوصف إلى لوحة رقيقة. وتحدد الكلمة طبيعة البريق الذي تلتقطه العين.",
+        "why": "تبرز رقة الصورة هشاشة الكونتيسة، في مقابل المعاناة التي سيصف الراوي آثارها لاحقًا.",
+        "authorNote": "جول باربي دورفيلي (1808–1889) روائي وصحفي وناقد أدبي فرنسي. يستخدم هنا صورًا مرهفة توحي ألوانها وملامسها بالمشاعر أيضًا."
+      },
+      "zh": {
+        "grammar": "法语阴性名词，罕用",
+        "definition": "物体表面反射出的光泽或闪耀的微光。",
+        "quoteTranslation": "[…] 一种闪耀的光泽，沿着她淡琥珀色头发的轮廓，一直流向珍珠母般的双肩 […]",
+        "who": "叙述者描写德·芒多兹伯爵夫人；她过去的爱情经历让埃尔芒加德着迷。",
+        "what": "他通过从发丝流向肩头的光线，唤起她昔日的美丽。",
+        "where": "这是对巴黎贵族社交界的回顾，并非地点明确的场景。",
+        "when": "在她因对马里尼的爱情遭受不幸、容貌受损之前。小说于1851年出版。",
+        "how": "光线的反射让描写宛如细腻的画作。这个词准确刻画目光所见的光泽。",
+        "why": "细致的肖像凸显了伯爵夫人的脆弱，并与叙述者随后描写的痛苦形成对照。",
+        "authorNote": "朱尔·巴尔贝·多尔维利（1808–1889）是法国小说家、记者和文学评论家。在这段文字里，他运用讲究的意象，让色彩和材质也能表达情感。"
+      }
+    }
+  },
+  "2027-01-02": {
+    "word": "ineffable",
+    "author": "Alexandre Dumas",
+    "work": "Le Comte de Monte-Cristo",
+    "year": 1844,
+    "section": "Chapitre LXXIII · « La promesse » (1889 : tome IV, ch. XVI ; feuilleton 1844–1846)",
+    "quote": "[…] leva les yeux au ciel avec un ineffable sourire pour remercier le ciel de ce qu’il permettait qu’il fût aimé ainsi […]",
+    "sources": [
+      {
+        "name": "Wikisource — édition 1889, tome IV, passage original numérisé",
+        "url": "https://fr.wikisource.org/wiki/Page:Dumas_-_Le_Comte_de_Monte-Cristo_(1889)_Tome_4.djvu/217"
+      },
+      {
+        "name": "Wikisource — chapitre LXXIII complet",
+        "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_73"
+      },
+      {
+        "name": "Dictionnaire de l’Académie française",
+        "url": "https://www.dictionnaire-academie.fr/article/A9I1031"
+      },
+      {
+        "name": "BnF — notice de l’œuvre et publication en feuilleton",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb30372832n"
+      }
+    ],
+    "i18n": {
+      "fr": {
+        "grammar": "Adjectif, littéraire",
+        "definition": "Si profond, intense ou extraordinaire que les mots ne suffisent pas à le dire.",
+        "quoteTranslation": "",
+        "who": "Maximilien Morrel, qui aime Valentine de Villefort.",
+        "what": "Après que Valentine lui a promis de rester fidèle à leur amour, Morrel exprime sa gratitude par un sourire.",
+        "where": "Près de la grille du jardin où ils se rencontrent en secret, à Paris.",
+        "when": "À la fin de leur entretien, alors que le mariage de Valentine avec Franz d’Épinay menace encore leur avenir. Le roman paraît en feuilleton de 1844 à 1846.",
+        "how": "Morrel regarde vers le ciel. Ce simple geste traduit un sentiment qu’il serait difficile de formuler.",
+        "why": "Dumas donne à voir un bonheur d’autant plus intense qu’il demeure fragile. Le terme ineffable suggère la force d’une émotion au-delà du langage.",
+        "authorNote": "Alexandre Dumas (1802–1870), auteur français de romans historiques et d’aventures, a écrit Le Comte de Monte-Cristo avec la collaboration d’Auguste Maquet. Son art du récit en feuilleton mêle rebondissements et émotions."
+      },
+      "en": {
+        "grammar": "Adjective, literary",
+        "definition": "So profound, intense or extraordinary that words cannot adequately express it.",
+        "quoteTranslation": "[…] raised his eyes to heaven with an ineffable smile to thank heaven for allowing him to be loved in this way […]",
+        "who": "Maximilien Morrel, who loves Valentine de Villefort.",
+        "what": "After Valentine promises to remain faithful to their love, Morrel expresses his gratitude with a smile.",
+        "where": "By the garden gate where they meet secretly, in Paris.",
+        "when": "At the end of their conversation, while Valentine’s marriage to Franz d’Épinay still threatens their future. The novel was serialised from 1844 to 1846.",
+        "how": "Morrel looks towards heaven. This simple gesture expresses a feeling that would be difficult to put into words.",
+        "why": "Dumas shows a happiness all the more intense because it remains fragile. The word ineffable suggests an emotion beyond language.",
+        "authorNote": "Alexandre Dumas (1802–1870), a French author of historical and adventure novels, wrote The Count of Monte Cristo with the collaboration of Auguste Maquet. His mastery of serial storytelling combines suspense and emotion."
+      },
+      "es": {
+        "grammar": "Adjetivo, literario",
+        "definition": "Tan profundo, intenso o extraordinario que no se puede expresar adecuadamente con palabras.",
+        "quoteTranslation": "[…] alzó los ojos al cielo con una sonrisa inefable para agradecer al cielo que le permitiera ser amado así […]",
+        "who": "Maximilien Morrel, enamorado de Valentine de Villefort.",
+        "what": "Después de que Valentine le prometa mantenerse fiel a su amor, Morrel expresa su gratitud con una sonrisa.",
+        "where": "Junto a la verja del jardín donde se encuentran en secreto, en París.",
+        "when": "Al final de su conversación, cuando el matrimonio de Valentine con Franz d’Épinay aún amenaza su futuro. La novela apareció por entregas entre 1844 y 1846.",
+        "how": "Morrel dirige la mirada al cielo. El gesto expresa un sentimiento difícil de formular.",
+        "why": "Dumas muestra una felicidad tanto más intensa cuanto que sigue siendo frágil. La palabra inefable sugiere una emoción que supera el lenguaje.",
+        "authorNote": "Alexandre Dumas (1802–1870), autor francés de novelas históricas y de aventuras, escribió El conde de Montecristo con la colaboración de Auguste Maquet. Su arte narrativo por entregas mezcla intriga y emoción."
+      },
+      "de": {
+        "grammar": "Adjektiv, literarisch",
+        "definition": "So tief, intensiv oder außergewöhnlich, dass Worte es nicht angemessen ausdrücken können.",
+        "quoteTranslation": "[…] hob die Augen mit einem unaussprechlichen Lächeln zum Himmel, um ihm dafür zu danken, dass er so geliebt werden durfte […]",
+        "who": "Maximilien Morrel, der Valentine de Villefort liebt.",
+        "what": "Nachdem Valentine ihrer Liebe die Treue versprochen hat, drückt Morrel seine Dankbarkeit mit einem Lächeln aus.",
+        "where": "Am Gartentor in Paris, an dem sie sich heimlich treffen.",
+        "when": "Am Ende ihres Gesprächs, während Valentines Heirat mit Franz d’Épinay ihre Zukunft noch bedroht. Der Roman erschien 1844–1846 als Fortsetzungsroman.",
+        "how": "Morrel blickt zum Himmel. Diese schlichte Geste drückt ein Gefühl aus, das schwer in Worte zu fassen wäre.",
+        "why": "Dumas zeigt ein Glück, das umso intensiver ist, weil es zerbrechlich bleibt. Ineffable bezeichnet hier eine Empfindung jenseits der Sprache.",
+        "authorNote": "Alexandre Dumas (1802–1870), französischer Verfasser historischer Romane und Abenteuerromane, schrieb Der Graf von Monte Christo in Zusammenarbeit mit Auguste Maquet. Sein Fortsetzungsroman verbindet Spannung und Gefühle."
+      },
+      "it": {
+        "grammar": "Aggettivo, letterario",
+        "definition": "Così profondo, intenso o straordinario da non poter essere espresso adeguatamente a parole.",
+        "quoteTranslation": "[…] alzò gli occhi al cielo con un sorriso ineffabile per ringraziare il cielo di avergli permesso di essere amato così […]",
+        "who": "Maximilien Morrel, innamorato di Valentine de Villefort.",
+        "what": "Dopo che Valentine gli ha promesso fedeltà al loro amore, Morrel esprime la propria gratitudine con un sorriso.",
+        "where": "Vicino alla cancellata del giardino a Parigi, dove si incontrano di nascosto.",
+        "when": "Alla fine del colloquio, mentre il matrimonio di Valentine con Franz d’Épinay minaccia ancora il loro futuro. Il romanzo uscì a puntate dal 1844 al 1846.",
+        "how": "Morrel guarda il cielo. Il semplice gesto esprime un sentimento difficile da tradurre in parole.",
+        "why": "Dumas mostra una felicità tanto più intensa perché ancora fragile. Ineffabile evoca un’emozione che va oltre il linguaggio.",
+        "authorNote": "Alexandre Dumas (1802–1870), autore francese di romanzi storici e d’avventura, scrisse Il conte di Montecristo con la collaborazione di Auguste Maquet. La sua arte del romanzo a puntate unisce suspense ed emozioni."
+      },
+      "ar": {
+        "grammar": "صفة أدبية في الفرنسية",
+        "definition": "عميق أو شديد أو استثنائي إلى درجة تعجز الكلمات عن التعبير عنه.",
+        "quoteTranslation": "[…] رفع عينيه نحو السماء بابتسامة لا توصف، ليشكر السماء على سماحها بأن يُحبّ على هذا النحو […]",
+        "who": "ماكسيميليان موريل الذي يحب فالنتين دو فيلفور.",
+        "what": "بعد أن تعده فالنتين بالوفاء لحبهما، يعبر موريل عن امتنانه بابتسامة.",
+        "where": "قرب بوابة الحديقة التي يلتقيان عندها سرًا في باريس.",
+        "when": "في نهاية حديثهما، بينما لا يزال زواج فالنتين من فرانز ديبيناي يهدد مستقبلهما. نُشرت الرواية على حلقات بين عامي 1844 و1846.",
+        "how": "ينظر موريل إلى السماء. وتعبر هذه الحركة البسيطة عن شعور يصعب وصفه بالكلمات.",
+        "why": "يصور دوما سعادة يشتد أثرها لأنها تظل هشة. وتشير الكلمة إلى انفعال يتجاوز حدود اللغة.",
+        "authorNote": "ألكسندر دوما (1802–1870) كاتب فرنسي للروايات التاريخية وروايات المغامرة، ألّف «الكونت دي مونت كريستو» بالتعاون مع أوغست ماكيه. ويجمع أسلوبه في الرواية المتسلسلة بين التشويق والعاطفة."
+      },
+      "zh": {
+        "grammar": "法语形容词，文学用语",
+        "definition": "深刻、强烈或非凡到难以用言语充分表达。",
+        "quoteTranslation": "[…] 他带着难以言喻的微笑抬头望向天空，感谢上天让他能够被如此爱着 […]",
+        "who": "深爱瓦朗蒂娜·德·维尔福的马克西米利安·莫雷尔。",
+        "what": "瓦朗蒂娜承诺对两人的爱情忠诚后，莫雷尔用微笑表达感激。",
+        "where": "在巴黎两人秘密见面的花园铁门旁。",
+        "when": "在谈话结束时，瓦朗蒂娜与弗朗茨·德·埃皮奈的婚事仍威胁着两人的未来。小说于1844年至1846年连载。",
+        "how": "莫雷尔抬头望向天空。一举一动表达了难以用言语诉说的情感。",
+        "why": "大仲马写出一种因脆弱而更为强烈的幸福。这个词让读者感受到超越语言的情绪。",
+        "authorNote": "亚历山大·大仲马（1802–1870）是法国历史小说和冒险小说作家，与奥古斯特·马凯合作创作《基督山伯爵》。他的连载叙事将悬念与情感结合起来。"
+      }
+    }
   }
 };
 function get(date,lang='fr'){const item=entries[date];if(!item)return null;return {...item,...(item.i18n[lang]||item.i18n.fr)};}
