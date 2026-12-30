@@ -68,5 +68,13 @@ export function quality(edition,previous=null){
  if(local.some(s=>!validStory(s)||!LANGS.every(l=>translatedStory(s,l))))problems.push('réserve locale incomplètement traduite');
  const cultural=[edition.history?.[0],edition.song,edition.film,edition.artworks?.find(x=>x.kind==='photo'),edition.artworks?.find(x=>x.kind==='classic')];
  if(!edition.feast?.name||cultural.some(x=>!x||!cultureFields.every(k=>goodText(x[k]))||!imageOK(x)||!/^https:\/\//.test(x.sourceUrl||'')||!LANGS.every(l=>translatedCulture(x,l))))problems.push('éphéméride ou 4 découvertes illustrées et traduites incomplètes');
+ const portrait=edition.portraitDay;
+ if(!portrait||portrait.date!==edition.date||!['name','role','title','summary'].every(k=>goodText(portrait[k]))||!imageOK(portrait)||!portrait.sources?.some(sourceOK)||!LANGS.every(l=>['name','role','title','summary'].every(k=>goodText(portrait.i18n?.[l]?.[k]))))problems.push('portrait du jour absent, périmé, non illustré ou non traduit');
+ if(previous?.date&&previous.date!==edition.date){
+  const oldCulture=[previous.history?.[0],previous.song,previous.film,previous.artworks?.find(x=>x.kind==='photo'),previous.artworks?.find(x=>x.kind==='classic')];
+  const clean=x=>String(x||'').normalize('NFD').replace(/\p{M}/gu,'').trim().toLowerCase();
+  if(cultural.some((x,i)=>x&&oldCulture[i]&&((x.sourceUrl&&x.sourceUrl===oldCulture[i].sourceUrl)||clean(x.title)===clean(oldCulture[i].title))))problems.push('rubrique culturelle de la veille recyclée au changement de date');
+  if(portrait&&previous.portraitDay&&clean(portrait.name)===clean(previous.portraitDay.name))problems.push('portrait de la veille recyclé au changement de date');
+ }
  return {ok:!problems.length,problems,general:general.length,displayed:displayed.length,positive:positive.length,negative:negative.length,neutral,france,monde,fresh:previous?candidate.stats.fresh:null,local:loc.length};
 }

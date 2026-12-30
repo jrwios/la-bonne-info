@@ -1,3 +1,4 @@
+import {editionDate,actualParisDay,publicationWindow,alreadyPublishedForWindow} from './edition-date.mjs';
 // Génère data/latest.json : revue de presse synthétisée. Exécuté par GitHub Actions quatre fois par jour.
 //
 // Principe :
@@ -133,7 +134,9 @@ const bucket = l => (l <= -1 ? 'gauche' : l >= 1 ? 'droite' : 'centre');
 // Sujets sensibles : ils exigent des médias de sensibilités différentes, sinon ils ne sont pas publiés.
 const SENSITIVE = new Set(['politique', 'societe', 'justice', 'international']);
 
-const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Paris', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
+const startedAt = new Date();
+const observedDate = actualParisDay(startedAt);
+const today = editionDate(startedAt);
 const sha = s => createHash('sha1').update(s).digest('hex');
 
 async function get(url, accept = '*/*', ms = 20000) {
@@ -646,7 +649,7 @@ async function updateFuelHistory() {
   const file = new URL('data/carburants-history.json', ROOT);
   let h; try { h = JSON.parse(await readFile(file, 'utf8')); } catch { h = null; }
   if (!h || !Array.isArray(h.weeks)) h = { weeks: [] };
-  const week = mondayOf(today);
+  const week = mondayOf(observedDate);
   if (h.weeks.some(w => w.week === week)) return h;
   try {
     const q = 'avg(gazole_prix) as gazole, avg(e10_prix) as e10, avg(sp95_prix) as sp95, avg(sp98_prix) as sp98, avg(e85_prix) as e85, avg(gplc_prix) as gpl, count(*) as n';
@@ -654,7 +657,7 @@ async function updateFuelHistory() {
     const r = j.results && j.results[0];
     if (!r || !(r.gazole > 0)) throw new Error('réponse vide');
     const round = x => (x > 0 ? Math.round(x * 1000) / 1000 : null);
-    h.weeks.push({ week, measuredOn: today, gazole: round(r.gazole), e10: round(r.e10), sp95: round(r.sp95), sp98: round(r.sp98), e85: round(r.e85), gpl: round(r.gpl), stations: r.n });
+    h.weeks.push({ week, measuredOn: observedDate, gazole: round(r.gazole), e10: round(r.e10), sp95: round(r.sp95), sp98: round(r.sp98), e85: round(r.e85), gpl: round(r.gpl), stations: r.n });
     h.weeks.sort((a, b) => a.week.localeCompare(b.week));
     h.weeks = h.weeks.slice(-12);
     h.updated = new Date().toISOString();
@@ -673,6 +676,22 @@ async function previous() { try { return JSON.parse(await readFile(new URL('data
 
 // ---------- Programme principal ----------
 const prev = await previous();
+const eventName=process.env.GITHUB_EVENT_NAME||'';
+const window=publicationWindow(startedAt);
+const scheduled=eventName==='schedule', controlled=scheduled||(eventName==='push'&&!!window);
+if(scheduled&&!window){
+ console.error('CRÉNEAU HORS FENÊTRE : cron arrivé trop tard ; aucune nouvelle collecte.');process.exit(1);
+}
+if(controlled&&window&&alreadyPublishedForWindow(prev,window)&&quality(prev).ok){
+ console.error('CRÉNEAU DÉJÀ PUBLIÉ : aucun doublon de collecte.');process.exit(1);
+}
+if(controlled&&window&&Date.now()>=window.cutoffMs){
+ console.error('BUDGET DE TEMPS ÉPUISÉ : réservé à la maquette de secours.');process.exit(1);
+}
+const cutoffTimer=controlled&&window?setTimeout(()=>{
+ console.error('BUDGET DE TEMPS ÉPUISÉ : arrêt de la collecte avant publication, le secours peut prendre le relais.');process.exit(1);
+},Math.max(1,window.cutoffMs-Date.now())):null;
+cutoffTimer?.unref();
 const previousEdition = prev ? structuredClone(prev) : null; // Réserve intacte : la traduction modifie les objets de travail.
 const [fr, mo, localResults, communes] = await Promise.all([
   Promise.all(FEEDS.france.map(readFeed)),
@@ -836,6 +855,9 @@ try {
  else {edition.dossierStatus='unavailable';console.warn('Dossier spécial non publié : recherche ou traduction insuffisante.');}
 }catch(e){edition.dossierStatus='unavailable';console.warn('Dossier spécial non publié :',e.message);}
 edition.translationStatus=Object.fromEntries(['en','es','de','it','ar','zh'].map(l=>[l,{ready:visible.filter(s=>s.i18n?.[l]).length,total:visible.length,status:visible.every(s=>s.i18n?.[l])?'complete':'partial'}]));
+if(controlled&&window&&Date.now()>=window.cutoffMs){
+ console.error('BUDGET DE TEMPS ÉPUISÉ : aucune donnée publique modifiée.');process.exit(1);
+}
 const dataDir = new URL('data/', ROOT);
 await mkdir(new URL('editions/', dataDir), { recursive: true });
 const json = JSON.stringify(edition, null, 2);
@@ -848,3 +870,5 @@ index = [{ date: today, path: `data/editions/${today}.json` }, ...index.filter(x
 await writeFile(new URL('index.json', dataDir), JSON.stringify(index, null, 2));
 
 console.log(`OK ${today} : synthèses ${synthStatus} (France ${stories.france?.length || 0}, Monde ${stories.monde?.length || 0}, Local ${localEditions['52']?.stories?.length || 0}), flux ${sources.filter(s => s.ok).length}/${sources.length}`);
+
+if(cutoffTimer)clearTimeout(cutoffTimer);
