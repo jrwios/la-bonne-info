@@ -403,13 +403,13 @@ function leadHtml(s){
  return '<div class="lead-coverage"><span class="eyebrow">'+t(l.tied?'lead_tied':'lead_coverage',{c:c.count,n:c.total})+'</span>'+(c.majority&&c.count>c.total/2?'<span class="micro">'+t('lead_majority')+'</span>':'')+'</div>';
 }
 const PORTRAIT_COPY={
- fr:['Les protagonistes','Le portrait du jour','Une personnalité dans l’actualité','Parcours et fonctions','Partis et affiliations','Positions et orientations','Pourquoi aujourd’hui ?','Portrait en préparation','Sources et crédits','Voir le portrait du jour','Repères'],
- en:['Key people and organisations','Portrait of the day','A person in the news','Career and public roles','Parties and affiliations','Positions and policy orientations','Why today?','Portrait in preparation','Sources and credits','See the portrait of the day','Key facts'],
- es:['Los protagonistas','El retrato del día','Una personalidad de actualidad','Trayectoria y funciones','Partidos y afiliaciones','Posiciones y orientaciones','¿Por qué hoy?','Retrato en preparación','Fuentes y créditos','Ver el retrato del día','Datos clave'],
- de:['Die Beteiligten','Porträt des Tages','Eine Person in den Nachrichten','Werdegang und Ämter','Parteien und Zugehörigkeiten','Positionen und Ausrichtungen','Warum heute?','Porträt in Vorbereitung','Quellen und Bildnachweise','Porträt des Tages ansehen','Eckpunkte'],
- it:['I protagonisti','Il ritratto del giorno','Una personalità di attualità','Percorso e incarichi','Partiti e appartenenze','Posizioni e orientamenti','Perché oggi?','Ritratto in preparazione','Fonti e crediti','Vedi il ritratto del giorno','Punti chiave'],
- ar:['الأشخاص والجهات المعنية','شخصية اليوم','شخصية في الأخبار','المسار والمناصب','الأحزاب والانتماءات','المواقف والتوجهات','لماذا اليوم؟','الملف قيد الإعداد','المصادر وحقوق الصورة','عرض شخصية اليوم','محطات رئيسية'],
- zh:['主要人物与机构','今日人物','新闻人物','经历与职务','政党与所属组织','立场与政策取向','为何今日关注？','人物介绍正在准备','来源及图片署名','查看今日人物','要点']
+ fr:['Les protagonistes','Un jour, un portrait','Une personnalité dans l’actualité','Parcours et fonctions','Partis et affiliations','Positions et orientations','Pourquoi aujourd’hui ?','Portrait en préparation','Sources et crédits','Découvrir le portrait','Repères'],
+ en:['Key people and organisations','A portrait a day','A person in the news','Career and public roles','Parties and affiliations','Positions and policy orientations','Why today?','Portrait in preparation','Sources and credits','Discover the portrait','Key facts'],
+ es:['Los protagonistas','Un retrato al día','Una personalidad de actualidad','Trayectoria y funciones','Partidos y afiliaciones','Posiciones y orientaciones','¿Por qué hoy?','Retrato en preparación','Fuentes y créditos','Descubrir el retrato','Datos clave'],
+ de:['Die Beteiligten','Ein Porträt am Tag','Eine Person in den Nachrichten','Werdegang und Ämter','Parteien und Zugehörigkeiten','Positionen und Ausrichtungen','Warum heute?','Porträt in Vorbereitung','Quellen und Bildnachweise','Porträt entdecken','Eckpunkte'],
+ it:['I protagonisti','Un ritratto al giorno','Una personalità di attualità','Percorso e incarichi','Partiti e appartenenze','Posizioni e orientamenti','Perché oggi?','Ritratto in preparazione','Fonti e crediti','Scopri il ritratto','Punti chiave'],
+ ar:['الأشخاص والجهات المعنية','شخصية كل يوم','شخصية في الأخبار','المسار والمناصب','الأحزاب والانتماءات','المواقف والتوجهات','لماذا اليوم؟','الملف قيد الإعداد','المصادر وحقوق الصورة','اكتشف الشخصية','محطات رئيسية'],
+ zh:['主要人物与机构','每日一人','新闻人物','经历与职务','政党与所属组织','立场与政策取向','为何今日关注？','人物介绍正在准备','来源及图片署名','了解人物','要点']
 };
 const portraitCopy=i=>(PORTRAIT_COPY[state.lang]||PORTRAIT_COPY.fr)[i];
 D.nav_portrait=Object.values(PORTRAIT_COPY).slice(0,3).map(x=>x[1]);
