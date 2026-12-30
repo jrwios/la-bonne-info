@@ -757,6 +757,11 @@ if(window.matchMedia)matchMedia('(prefers-color-scheme:dark)').addEventListener?
 render();loadLatest();
 // Si la position a déjà été autorisée, on la met à jour discrètement (sans nouvelle fenêtre de permission).
 if(state.place?.mode==='gps'&&navigator.permissions?.query)navigator.permissions.query({name:'geolocation'}).then(s=>{if(s.state==='granted')useGeolocation(true);}).catch(()=>{});
-if('serviceWorker' in navigator && location.protocol.startsWith('http'))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
+if('serviceWorker' in navigator && location.protocol.startsWith('http')){
+ let updating=false,hadController=!!navigator.serviceWorker.controller,registration=null;
+ navigator.serviceWorker.addEventListener('controllerchange',()=>{if(hadController&&!updating){updating=true;location.reload();}hadController=true;});
+ window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).then(r=>{registration=r;return r.update();}).catch(()=>{}));
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden){registration?.update().catch(()=>{});if(!state.selectedDate)loadLatest();}});
+}
 
 setInterval(renderPriority,60000);

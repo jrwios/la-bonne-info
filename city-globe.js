@@ -45,11 +45,14 @@
  for(let lat=-60;lat<=60;lat+=30){const p=[];for(let lon=-180;lon<=180;lon+=4)p.push(vector([lon,lat]));graticule.push(p);}
  let id='',position=null,started=0,frame=0,last=0;
  function paint(ctx,position,now,started,article=false,marker=true,route=null,highlight=null){
-  // Identical renderer, colors, equator and LBI signature on both surfaces.
-  // An article globe oscillates around its location so its marker remains readable.
-  const rotation=reduced.matches?0:article?Math.sin((now-started)/6400)*17:(now-started)/1000*12;
+  // Same renderer and rotation direction on both surfaces. Flights are shown
+  // with a slow forward rotation, then the globe completes the turn without reversing.
+  const seconds=Math.max(0,(now-started)/1000),flightSeconds=6.2,slowRate=.45,fastRate=12;
+  const cycleSeconds=flightSeconds+(360-flightSeconds*slowRate)/fastRate;
+  const cycle=seconds%cycleSeconds,turns=Math.floor(seconds/cycleSeconds);
+  const rotation=reduced.matches?0:article&&route?turns*360+Math.min(cycle,flightSeconds)*slowRate+Math.max(0,cycle-flightSeconds)*fastRate:seconds*12;
   const angle=(position[0]+rotation)*D;
-  const tilt=position[1]*D*.45,sin=Math.sin(angle),cos=Math.cos(angle),st=Math.sin(tilt),ct=Math.cos(tilt);
+  const tilt=position[1]*D*(route?1:.45),sin=Math.sin(angle),cos=Math.cos(angle),st=Math.sin(tilt),ct=Math.cos(tilt);
   const project=v=>{const x=-sin*v[0]+cos*v[1],depth=cos*v[0]+sin*v[1],y=ct*v[2]-st*depth,z=ct*depth+st*v[2];return [center+radius*x,center-radius*y,z]};
   ctx.clearRect(0,0,size,size);
   const g=ctx.createRadialGradient(center-22,center-30,4,center,center,radius);g.addColorStop(0,'#262522');g.addColorStop(1,'#080909');
@@ -75,14 +78,14 @@
   if(route?.length===2){
    const a=vector(route[0]),b=vector(route[1]),dot=Math.max(-1,Math.min(1,a.reduce((n,x,i)=>n+x*b[i],0))),arc=Math.acos(dot);
    const vAt=t=>{if(arc<1e-5)return a;const p=a.map((x,i)=>(Math.sin((1-t)*arc)*x+Math.sin(t*arc)*b[i])/Math.sin(arc));return p;};
-   const progress=reduced.matches?1:Math.min(1,((now-started)%7400)/5600);
+   const progress=reduced.matches?1:Math.min(1,cycle/5.6);
    ctx.save();ctx.beginPath();let drawing=false;
    for(let i=0;i<=Math.max(1,Math.floor(progress*80));i++){const q=project(vAt(Math.min(progress,i/80)));if(q[2]<0){drawing=false;continue;}if(!drawing){ctx.moveTo(q[0],q[1]);drawing=true;}else ctx.lineTo(q[0],q[1]);}
-   ctx.strokeStyle='#ff4b55';ctx.lineWidth=2;ctx.setLineDash([2.5,4]);ctx.stroke();ctx.restore();
+   ctx.strokeStyle='#ff4b55';ctx.lineWidth=2.4;ctx.setLineDash([3,4]);ctx.stroke();ctx.restore();
    if(!reduced.matches){const q=project(vAt(progress)),q2=project(vAt(Math.min(1,progress+.025))),q1=project(vAt(Math.max(0,progress-.025)));if(q[2]>0){
-    ctx.save();ctx.translate(q[0],q[1]);ctx.rotate(Math.atan2(q2[1]-q1[1],q2[0]-q1[0]));
+    ctx.save();ctx.translate(q[0],q[1]);ctx.rotate(Math.atan2(q2[1]-q1[1],q2[0]-q1[0]));ctx.scale(1.25,1.25);
     ctx.beginPath();ctx.moveTo(9,0);ctx.lineTo(1,-2);ctx.lineTo(-2,-8);ctx.lineTo(-4,-8);ctx.lineTo(-3,-2);ctx.lineTo(-7,-3);ctx.lineTo(-8,-5);ctx.lineTo(-9,-5);ctx.lineTo(-8,0);ctx.lineTo(-9,5);ctx.lineTo(-8,5);ctx.lineTo(-7,3);ctx.lineTo(-3,2);ctx.lineTo(-4,8);ctx.lineTo(-2,8);ctx.lineTo(1,2);ctx.closePath();
-    ctx.fillStyle='#ff4b55';ctx.fill();ctx.strokeStyle='#fff4f3';ctx.lineWidth=.6;ctx.stroke();ctx.restore();
+    ctx.fillStyle='#ffefdb';ctx.fill();ctx.strokeStyle='#c9a96d';ctx.lineWidth=.6;ctx.stroke();ctx.restore();
    }}
   }
   for(const loc of (route?.length===2?route:marker?[position]:[])){
@@ -111,6 +114,14 @@
    if(Number.isFinite(lon)&&Number.isFinite(lat)){let route=null;try{const r=JSON.parse(item.dataset.route||'null');if(Array.isArray(r)&&r.length===2&&r.every(p=>Array.isArray(p)&&p.length===2&&p.every(Number.isFinite)))route=r;}catch(_){}paint(articleContext,[lon,lat],now,articleStart,true,item.dataset.pin==='1',route,item.dataset.country||null);}
   }
  }
+ // The same 50% double tap as on the home globe, without consuming swipe gestures.
+ const zoomSelector='.article-globe-zoom';let articleDown=null,articleTap=null,articleTouch=-Infinity;
+ function articleZoom(button){const next=button.getAttribute('aria-pressed')!=='true';button.setAttribute('aria-pressed',String(next));button.setAttribute('aria-label',next?button.dataset.restore:button.dataset.enlarge);}
+ document.addEventListener('pointerdown',e=>{const b=e.target.closest?.(zoomSelector);if(b&&e.pointerType!=='mouse'&&e.isPrimary)articleDown={b,id:e.pointerId,x:e.clientX,y:e.clientY};});
+ document.addEventListener('pointercancel',()=>{articleDown=null;articleTap=null;});
+ document.addEventListener('pointerup',e=>{const b=e.target.closest?.(zoomSelector);if(!b||e.pointerType==='mouse'||!articleDown||articleDown.b!==b||articleDown.id!==e.pointerId)return;const down=articleDown;articleDown=null;if(Math.hypot(e.clientX-down.x,e.clientY-down.y)>12){articleTap=null;return;}const now=performance.now();articleTouch=now;if(articleTap&&articleTap.b===b&&now-articleTap.t<=400&&Math.hypot(e.clientX-articleTap.x,e.clientY-articleTap.y)<=30){articleTap=null;articleZoom(b);e.preventDefault();}else articleTap={b,x:e.clientX,y:e.clientY,t:now};});
+ document.addEventListener('dblclick',e=>{const b=e.target.closest?.(zoomSelector);if(b){e.preventDefault();if(performance.now()-articleTouch>700)articleZoom(b);}});
+ document.addEventListener('click',e=>{const b=e.target.closest?.(zoomSelector);if(b&&e.detail===0)articleZoom(b);});
  function tick(now){if(document.hidden||reduced.matches){frame=0;return;}if(now-last>50){draw(now);last=now;}frame=requestAnimationFrame(tick);}
  function resume(){if(frame)cancelAnimationFrame(frame);frame=0;draw(performance.now());if(!document.hidden&&!reduced.matches)frame=requestAnimationFrame(tick);}
  document.addEventListener('visibilitychange',resume);reduced.addEventListener?.('change',resume);

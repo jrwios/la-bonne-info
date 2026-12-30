@@ -18,6 +18,7 @@ export function validateSuggestion(raw,story,items){
  }
  if(!/^[A-Z]{2}$/.test(cc)||!name||!ref||!mentions(article,name))return null;
  if(raw.kind==='country'&&norm(name)===norm(countryName(cc)))return {kind:'country',countryCode:cc};
+ if(raw.kind==='department'&&cc==='FR'&&/^(?:[0-9]{2}|2[AB])$/.test(String(raw.code||'')))return {kind:'department',name,countryCode:cc,evidence,code:String(raw.code)};
  if(raw.kind==='region')return {kind:'region',name,countryCode:cc,evidence};
  if(raw.kind==='city')return {kind:'city',name,countryCode:cc,evidence};
  return null;

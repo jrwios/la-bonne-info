@@ -4500,13 +4500,9 @@
           "zh": "f67e96d4c265b079d931801074ca512ea75d8bce711bf707783b451b43cc91d2"
         },
         "location": {
-          "kind": "city",
-          "name": "Séoul",
-          "countryCode": "KR",
-          "lat": 37.566,
-          "lon": 126.9784,
-          "evidence": "Séoul",
-          "geoSource": "GeoNames / API Géo"
+          "kind": "country",
+          "countryCode": "KP",
+          "evidence": "Corée du Nord"
         }
       },
       {
@@ -6113,10 +6109,14 @@
         },
         "editorialOrigin": "verified-edition",
         "location": {
-          "kind": "region",
-          "name": "Texas",
+          "kind": "city",
           "countryCode": "US",
-          "evidence": "Texas"
+          "name": "Houston (centre de recherche)",
+          "lat": 29.76328,
+          "lon": -95.36327,
+          "evidence": "MD Anderson",
+          "geoSource": "GeoNames",
+          "sourceUrl": "https://www.mdanderson.org/research/departments-labs-institutes/departments-divisions/experimental-radiation-oncology.html"
         }
       },
       {
@@ -8111,13 +8111,11 @@
             "zh": "8cc7a6f6365d26e42618d0ca7996b9dbafd9ae574e25a425bc20ebdacaa1aa6e"
           },
           "location": {
-            "kind": "city",
-            "name": "Bellevigny",
+            "kind": "department",
             "countryCode": "FR",
-            "lat": 46.7876,
-            "lon": -1.4073,
-            "evidence": "Bellevigny",
-            "geoSource": "GeoNames / API Géo"
+            "code": "85",
+            "name": "Vendée",
+            "evidence": "Vendée"
           }
         },
         {
