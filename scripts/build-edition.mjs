@@ -743,8 +743,9 @@ if (!HAS_AI) {
     const distinctGeneral=selection.available({stories:{france:sf,monde:sm}});
     for(const x of distinctGeneral)x.scope=selection.scope(x);
     sf=distinctGeneral.filter(s=>s.scope==='france');sm=distinctGeneral.filter(s=>s.scope==='monde');
-    let seen=new Set([...sf,...sm].flatMap(s=>s.sources.map(x=>x.link)));
-    sl=sl.filter(s=>!s.sources.some(x=>seen.has(x.link))).map(s=>({...s,localArea:classifyLocal(s,communes)})).filter(s=>s.localArea);
+    // Le filtre intergroupes définitif intervient après la fusion des réserves
+    // générales et des titres bruts, avant la validation de publication.
+    sl=sl.map(s=>({...s,localArea:classifyLocal(s,communes)})).filter(s=>s.localArea);
     lead=chooseLead(sf,sm);
     await Promise.all([addImages(sf), addImages(sm), addImages(sl),hydrateActorImages([...sf,...sm,...sl],prev,get)]);
     if (sf.length + sm.length + sl.length > 0) {
@@ -767,8 +768,9 @@ if (!HAS_AI) {
 try {
  const pilot=JSON.parse(await readFile(new URL('data/local-pilot.json',ROOT),'utf8'));
  if(pilot.date<=today){const auto=(localEditions['52']?.stories||[]).filter(s=>s.localArea&&(!s.validUntil||s.validUntil>=today));
-  const ids=new Set(auto.map(x=>x.id)),urls=new Set(auto.flatMap(x=>(x.sources||[]).map(a=>a.link)));
-  for(const s of pilot.stories||[]){if(!validEditorial(s,today)||ids.has(s.id)||s.sources.some(a=>urls.has(a.link)))continue;auto.push(s);ids.add(s.id);s.sources.forEach(a=>urls.add(a.link));}
+  // Conserver toutes les alternatives de la réserve jusqu'à la sélection
+  // finale : une source commune ne doit pas faire disparaître un remplacement.
+  for(const s of pilot.stories||[]){if(validEditorial(s,today)&&!auto.some(x=>x.id===s.id))auto.push(s);}
   localEditions={...localEditions,'52':{name:LOCAL_FEEDS['52'].name,stories:auto}};
  }
 } catch(e){console.warn('Réserve locale éditoriale indisponible :',e.message);}
@@ -828,7 +830,7 @@ for(const code of new Set([...Object.keys(edition.localEditions),...Object.keys(
  const stillValid=s=>s.validUntil?s.validUntil>=today:recent(s);
  // Réserver d'abord les cinq niveaux/territoires obligatoires avec des
  // données fraîches ou des sujets vérifiés non expirés de l'édition précédente.
- part.stories=code==='52'?selectMontaiguLocal(part.stories||[],old,today,Date.now(),MAX_AGE_H):unique([...part.stories.filter(s=>usableStory(s)&&stillValid(s)),...old.filter(s=>usableStory(s)&&stillValid(s))]);
+ part.stories=code==='52'?selectMontaiguLocal(part.stories||[],old,today,Date.now(),MAX_AGE_H,edition):unique([...part.stories.filter(s=>usableStory(s)&&stillValid(s)),...old.filter(s=>usableStory(s)&&stillValid(s))]);
  edition.localEditions[code]=part;
 }
 const visible=[...merged,...Object.values(edition.localEditions).flatMap(x=>x.stories),...edition.history,...edition.artworks,...[edition.song,edition.film,edition.portraitDay].filter(Boolean)];

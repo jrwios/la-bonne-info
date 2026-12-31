@@ -28,7 +28,7 @@ jobs:
         with:
           node-version: 22
       - name: Tester les règles éditoriales et la sélection locale
-        run: node --test scripts/edition-quality.test.mjs scripts/edition-selection.test.mjs scripts/song-lyrics.test.mjs
+        run: node --test scripts/edition-quality.test.mjs scripts/edition-selection.test.mjs scripts/song-lyrics.test.mjs scripts/test-local-feed.mjs
       - run: node scripts/build-edition.mjs
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

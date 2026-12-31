@@ -16,22 +16,57 @@ const translatedCulture=(x,l)=>{const t=x.i18n?.[l];return !!t&&cultureFields.ev
 export function unique(stories){const ids=new Set(),urls=new Set();return stories.filter(s=>{if(!s?.id||ids.has(s.id)||!s.sources?.some(sourceOK)||s.sources.some(x=>urls.has(x.link)))return false;ids.add(s.id);s.sources.forEach(x=>urls.add(x.link));return true;});}
 export const usableStory=s=>validStory(s)&&LANGS.every(l=>translatedStory(s,l));
 
+// Reproduit les clés de dédoublonnage du lecteur (app.js, editionFeed).
+// Toutes les réserves générales ET les titres bruts sont parcourus avant
+// les locales, y compris les sujets non retenus parmi les vingt.
+const feedUrl=u=>{try{const p=new URL(String(u));return p.protocol==='https:'?p.href:null;}catch(_){return null;}};
+const feedLinks=s=>(s.sources||[]).map(x=>feedUrl(x?.link)).filter(Boolean);
+const feedKeys=s=>{const src=Array.isArray(s.sources)?s.sources.find(x=>feedUrl(x?.link)):null;
+ const url=src?feedUrl(src.link):feedUrl(s.link);
+ return url&&(src||(s.source&&s.publishedAt))?{id:s.id||url,urls:[url,...feedLinks(s)]}:null;};
+const conflicts=(keys,seen)=>!keys||seen.ids.has(keys.id)||keys.urls.some(x=>seen.urls.has(x));
+const remember=(keys,seen)=>{seen.ids.add(keys.id);keys.urls.forEach(x=>seen.urls.add(x));};
+export function generalFeedKeys(edition){
+ const seen={ids:new Set(),urls:new Set()};
+ for(const scope of ['france','monde'])for(const s of [...(edition.stories?.[scope]||[]),...(edition.news?.[scope]||[])]){
+  if(!s?.title)continue;const keys=feedKeys(s);
+  if(!conflicts(keys,seen))remember(keys,seen);
+ }
+ return seen;
+}
+const matchesMontaigu=(s,level)=>{const a=s.localArea;
+ return a?.level===level&&String(a.region)==='52'&&(level==='region'||String(a.department)==='85'&&(level==='department'||String(a.communeCode)==='85146'||!a.communeCode&&String(a.name||'').replace(/\([^)]*\)/g,'').normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim()==='montaigu vendee'));
+};
+const localRequirements=['region','department','commune','commune','commune'];
+// Reproduit l'ordre glouton localStories puis le filtre intergroupes.
+export function visibleMontaiguLocal(edition){
+ const candidates=[...(edition.localEditions?.['52']?.stories||[]),...(edition.localPilot?.stories||[]).filter(s=>edition.date>=edition.localPilot.date&&s.validUntil>=edition.date)];
+ const localSeen={ids:new Set(),urls:new Set()},chosen=[];
+ for(const level of localRequirements){
+  for(const s of candidates){
+   if(!s?.title||s.validUntil&&s.validUntil<edition.date||!matchesMontaigu(s,level))continue;
+   const keys={id:s.id,urls:feedLinks(s)};
+   if(!keys.urls.length||conflicts(keys,localSeen))continue;
+   remember(keys,localSeen);chosen.push(s);break;
+  }
+ }
+ const general=generalFeedKeys(edition);
+ return chosen.filter(s=>{const keys=feedKeys(s);if(conflicts(keys,general))return false;remember(keys,general);return true;});
+}
+
 // Sélection des cinq emplacements locaux obligatoires avant les extras.
 // Une synthèse récente agrégeant plusieurs sources ne doit pas éliminer
 // toute une réserve de sujets distincts et encore valables.
-export function selectMontaiguLocal(fresh,reserve,today,now=Date.now(),maxAgeHours=36){
+export function selectMontaiguLocal(fresh,reserve,today,now=Date.now(),maxAgeHours=36,edition={}){
  const stillValid=s=>s.validUntil?s.validUntil>=today:s.sources?.some(x=>Number.isFinite(Date.parse(x.publishedAt))&&Date.parse(x.publishedAt)>=now-maxAgeHours*3600e3);
- const candidates=[...fresh,...reserve].filter(s=>usableStory(s)&&stillValid(s));
- const requirements=[
-  s=>s.localArea?.level==='region'&&s.localArea.region==='52',
-  s=>s.localArea?.level==='department'&&s.localArea.department==='85',
-  ...Array(3).fill(s=>s.localArea?.level==='commune'&&s.localArea.communeCode==='85146')
- ];
- const pools=requirements.map(fn=>candidates.filter(fn));
+ const general=generalFeedKeys(edition);
+ const candidates=[...fresh,...reserve].filter(s=>usableStory(s)&&stillValid(s)&&!conflicts(feedKeys(s),general));
+ const pools=localRequirements.map(level=>candidates.filter(s=>matchesMontaigu(s,level)));
  function solve(i,chosen){
   if(i===pools.length)return chosen;
   for(const s of pools[i]){
-   if(unique([...chosen,s]).length!==chosen.length+1)continue;
+   const seen={ids:new Set(),urls:new Set()};for(const item of chosen)remember(feedKeys(item),seen);
+   if(conflicts(feedKeys(s),seen))continue;
    const result=solve(i+1,[...chosen,s]);
    if(result)return result;
   }
@@ -62,9 +97,9 @@ export function quality(edition,previous=null){
  if(general.some(s=>!validStory(s)||!LANGS.every(l=>translatedStory(s,l))))problems.push('synthèses de réserve invalides ou non traduites');
  if(!edition.lead?.storyId||!displayed.some(s=>s.id===edition.lead.storyId))problems.push('une absente/non traduite');
  const local=unique(edition.localEditions?.['52']?.stories||[]).filter(s=>!s.validUntil||s.validUntil>=edition.date);
- const loc=local.filter(s=>validStory(s)&&LANGS.every(l=>translatedStory(s,l)));
- const has=(l,p)=>loc.filter(s=>s.localArea?.level===l&&p(s.localArea)).length;
- if(has('region',a=>a.region==='52')<1||has('department',a=>a.department==='85')<1||has('commune',a=>a.communeCode==='85146')<3)problems.push('couverture Montaigu incomplète');
+ const loc=visibleMontaiguLocal(edition).filter(usableStory);
+ const has=l=>loc.filter(s=>matchesMontaigu(s,l)).length;
+ if(has('region')<1||has('department')<1||has('commune')<3)problems.push('couverture Montaigu incomplète : moins de cinq locaux réellement affichés après dédoublonnage général/local');
  if(local.some(s=>!validStory(s)||!LANGS.every(l=>translatedStory(s,l))))problems.push('réserve locale incomplètement traduite');
  const cultural=[edition.history?.[0],edition.song,edition.film,edition.artworks?.find(x=>x.kind==='photo'),edition.artworks?.find(x=>x.kind==='classic')];
  if(!edition.feast?.name||cultural.some(x=>!x||!cultureFields.every(k=>goodText(x[k]))||!imageOK(x)||!/^https:\/\//.test(x.sourceUrl||'')||!LANGS.every(l=>translatedCulture(x,l))))problems.push('éphéméride ou 4 découvertes illustrées et traduites incomplètes');
