@@ -441,6 +441,114 @@ const entries={
         "authorNote": "亚历山大·大仲马（1802–1870）是法国历史小说和冒险小说作家，与奥古斯特·马凯合作创作《基督山伯爵》。他的连载叙事将悬念与情感结合起来。"
       }
     }
+  },
+  "2027-01-03": {
+    "word": "diaphane",
+    "author": "Joris-Karl Huysmans",
+    "work": "La Cathédrale",
+    "year": 1898,
+    "section": "Chapitre VI · Les vitraux de Chartres",
+    "quote": "Et ils étaient, ces tapis diaphanes, des bouquets fleurant le santal et le poivre […]",
+    "sources": [
+      {
+        "name": "Wikisource — La Cathédrale, chapitre VI, texte original",
+        "url": "https://fr.wikisource.org/wiki/La_Cath%C3%A9drale_(Huysmans)/VI"
+      },
+      {
+        "name": "Dictionnaire de l’Académie française",
+        "url": "https://www.dictionnaire-academie.fr/article/A9D2369"
+      },
+      {
+        "name": "BnF — édition de 1898",
+        "url": "https://catalogue.bnf.fr/ark:/12148/cb30631452m"
+      }
+    ],
+    "i18n": {
+      "fr": {
+        "grammar": "Adjectif, littéraire",
+        "definition": "Qui laisse passer la lumière, parfois sans permettre de distinguer nettement ce qui se trouve derrière.",
+        "quoteTranslation": "",
+        "who": "Durtal, le personnage principal, visite la cathédrale en compagnie d’un abbé.",
+        "what": "Il contemple les vitraux et compare leurs motifs colorés à des tapis d’Orient.",
+        "where": "Dans la cathédrale Notre-Dame de Chartres.",
+        "when": "Au cours de la visite, avant que l’abbé ne reprenne la parole. Le roman paraît en 1898.",
+        "how": "Le romancier associe la transparence du verre aux parfums du santal et du poivre, faisant dialoguer la vue et l’odorat.",
+        "why": "L’adjectif suggère que les vitraux sont comme des tapis lumineux. L’image donne à la description une dimension sensible et poétique.",
+        "authorNote": "Joris-Karl Huysmans (1848–1907) est un écrivain français. Dans La Cathédrale, il explore l’art religieux et la vie intérieure de son personnage Durtal."
+      },
+      "en": {
+        "grammar": "Adjective, literary",
+        "definition": "Allowing light to pass through, sometimes without clearly revealing what lies behind.",
+        "quoteTranslation": "And these diaphanous carpets were bouquets fragrant with sandalwood and pepper",
+        "who": "Durtal, the main character, visits the cathedral with a priest.",
+        "what": "He admires the stained-glass windows and compares their colourful patterns to Oriental carpets.",
+        "where": "Inside Notre-Dame Cathedral in Chartres.",
+        "when": "During the visit, before the priest speaks again. The novel appeared in 1898.",
+        "how": "The novelist links the transparency of glass to the scents of sandalwood and pepper, bringing sight and smell together.",
+        "why": "The adjective suggests that the windows are like luminous carpets, giving the description a sensory, poetic dimension.",
+        "authorNote": "Joris-Karl Huysmans (1848–1907) was a French writer. In La Cathédrale, he explores religious art and the inner life of his character Durtal."
+      },
+      "es": {
+        "grammar": "Adjetivo literario",
+        "definition": "Que deja pasar la luz, a veces sin permitir distinguir con nitidez lo que hay detrás.",
+        "quoteTranslation": "Y eran, aquellas alfombras diáfanas, ramos que olían a sándalo y pimienta",
+        "who": "Durtal, el protagonista, visita la catedral acompañado de un sacerdote.",
+        "what": "Contempla las vidrieras y compara sus motivos de colores con alfombras orientales.",
+        "where": "En la catedral de Notre-Dame de Chartres.",
+        "when": "Durante la visita, antes de que el sacerdote vuelva a hablar. La novela se publicó en 1898.",
+        "how": "El novelista vincula la transparencia del vidrio con los aromas de sándalo y pimienta, uniendo vista y olfato.",
+        "why": "El adjetivo sugiere que las vidrieras son como alfombras luminosas y dota a la descripción de una dimensión sensorial y poética.",
+        "authorNote": "Joris-Karl Huysmans (1848–1907) fue escritor francés. En La Cathédrale explora el arte religioso y la vida interior de su personaje Durtal."
+      },
+      "de": {
+        "grammar": "Adjektiv, literarisch",
+        "definition": "Lichtdurchlässig, mitunter ohne das Dahinterliegende deutlich erkennen zu lassen.",
+        "quoteTranslation": "Und diese durchscheinenden Teppiche waren Sträuße, die nach Sandelholz und Pfeffer dufteten",
+        "who": "Durtal, die Hauptfigur, besucht die Kathedrale in Begleitung eines Priesters.",
+        "what": "Er betrachtet die Glasfenster und vergleicht ihre farbigen Muster mit orientalischen Teppichen.",
+        "where": "In der Kathedrale Notre-Dame in Chartres.",
+        "when": "Während des Besuchs, bevor der Priester wieder spricht. Der Roman erschien 1898.",
+        "how": "Der Schriftsteller verbindet das durchscheinende Glas mit dem Duft von Sandelholz und Pfeffer und verknüpft Sehen und Riechen.",
+        "why": "Das Adjektiv lässt die Glasfenster wie leuchtende Teppiche erscheinen und verleiht der Beschreibung eine sinnliche, poetische Dimension.",
+        "authorNote": "Joris-Karl Huysmans (1848–1907) war ein französischer Schriftsteller. In La Cathédrale erforscht er religiöse Kunst und das Innenleben seiner Figur Durtal."
+      },
+      "it": {
+        "grammar": "Aggettivo letterario",
+        "definition": "Che lascia passare la luce, talvolta senza consentire di distinguere chiaramente ciò che si trova dietro.",
+        "quoteTranslation": "Ed erano, quei tappeti diafani, mazzi di fiori che profumavano di sandalo e pepe",
+        "who": "Durtal, il protagonista, visita la cattedrale in compagnia di un sacerdote.",
+        "what": "Ammira le vetrate e paragona i loro motivi colorati a tappeti orientali.",
+        "where": "Nella cattedrale di Notre-Dame di Chartres.",
+        "when": "Durante la visita, prima che il sacerdote riprenda a parlare. Il romanzo uscì nel 1898.",
+        "how": "Lo scrittore associa la trasparenza del vetro ai profumi del sandalo e del pepe, unendo vista e olfatto.",
+        "why": "L’aggettivo suggerisce che le vetrate siano tappeti luminosi, dando alla descrizione una dimensione sensoriale e poetica.",
+        "authorNote": "Joris-Karl Huysmans (1848–1907) fu uno scrittore francese. In La Cathédrale esplora l’arte religiosa e la vita interiore del suo personaggio Durtal."
+      },
+      "ar": {
+        "grammar": "صفة أدبية في الفرنسية",
+        "definition": "ما يسمح بمرور الضوء، أحيانًا من دون أن نتمكن من تمييز ما وراءه بوضوح.",
+        "quoteTranslation": "وكانت تلك السجادات الشفافة باقات تفوح برائحة خشب الصندل والفلفل",
+        "who": "دورتال، الشخصية الرئيسية، يزور الكاتدرائية برفقة كاهن.",
+        "what": "يتأمل النوافذ الزجاجية الملونة ويشبه زخارفها بسجاد شرقي.",
+        "where": "داخل كاتدرائية نوتردام في شارتر.",
+        "when": "أثناء الزيارة، قبل أن يستأنف الكاهن حديثه. نُشرت الرواية عام 1898.",
+        "how": "يربط الكاتب شفافية الزجاج بعبق خشب الصندل والفلفل، فيجمع بين حاستي البصر والشم.",
+        "why": "توحي الصفة بأن النوافذ الزجاجية أشبه بسجاد مضيء، وتمنح الوصف بعدًا حسيًا وشاعريًا.",
+        "authorNote": "جوريس كارل هويسمان (1848–1907) كاتب فرنسي. يستكشف في رواية «La Cathédrale» الفن الديني والحياة الداخلية لشخصيته دورتال."
+      },
+      "zh": {
+        "grammar": "法语形容词，文学用语",
+        "definition": "能够透光，有时却无法清楚看见其后面的物体。",
+        "quoteTranslation": "这些透光的地毯，宛如散发着檀香和胡椒气息的花束",
+        "who": "主人公杜尔塔尔在一位神父的陪同下参观大教堂。",
+        "what": "他欣赏彩色玻璃窗，将其彩色图案比作东方地毯。",
+        "where": "法国沙特尔圣母大教堂内。",
+        "when": "参观途中，神父再次开口之前。小说于1898年出版。",
+        "how": "作者将玻璃的透光特性与檀香和胡椒的气味联系在一起，融合视觉与嗅觉。",
+        "why": "这个形容词让彩色玻璃窗宛如发光的地毯，为描写增添感官体验与诗意。",
+        "authorNote": "若里斯-卡尔·于斯曼（1848–1907）是法国作家。他在《La Cathédrale》中探索宗教艺术和人物杜尔塔尔的内心世界。"
+      }
+    }
   }
 };
 function get(date,lang='fr'){const item=entries[date];if(!item)return null;return {...item,...(item.i18n[lang]||item.i18n.fr)};}
