@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31T05:35:11.145Z",
+  "generatedAt": "2026-12-31T05:37:08.924Z",
   "status": "complète",
   "stories": {
     "france": [
@@ -4185,183 +4185,337 @@
       "name": "Pays de la Loire",
       "stories": [
         {
-          "id": "local-52-ter-tempete-eric-20261231",
+          "id": "local-52-aleop-202612",
           "scope": "local",
           "localArea": {
             "level": "region",
             "region": "52",
             "name": "Pays de la Loire"
           },
-          "topic": "societe",
-          "valence": "negative",
-          "title": "Tempête Éric : aucun TER en Pays de la Loire le 1 janvier",
-          "context": "La tempête Éric est annoncée pour le Nouvel An. Les vents peuvent faire tomber des arbres sur les rails. SNCF Réseau suspend les trains par précaution.",
-          "plain": "Aucun train régional Aléop ne circulera le 1 janvier.",
-          "summary": "La suspension concerne les trains régionaux de toute la région le 1 janvier 2027. Une reprise progressive est envisagée le 2 janvier au matin après les contrôles de sécurité. Consultez les horaires actualisés avant de vous déplacer.",
+          "topic": "economie",
+          "valence": "positive",
+          "title": "Un billet Aléop pour poursuivre son trajet en ville",
+          "context": "Les Pays de la Loire réorganisent les tarifs de leurs cars. Décembre sert de période de découverte. La nouvelle offre commence en janvier.",
+          "plain": "Un seul titre Aléop pourra inclure une correspondance urbaine.",
+          "summary": "À partir du 4 janvier 2027, les nouveaux titres de transport seront disponibles. Le réseau annonce des correspondances intégrées dans neuf agglomérations et un forfait car pour cinq personnes maximum à 15 € la journée. Les cars sont gratuits en décembre 2026 selon la Région. Exemple au Mans : un jeune abonné pourra payer 30 € par mois pour le car et le tram, contre 37 € auparavant.",
           "stakes": [
-            "Protéger voyageurs et personnels.",
-            "Anticiper les déplacements du Nouvel An.",
-            "Vérifier la sécurité des voies avant la reprise."
+            "Simplifier les trajets avec plusieurs moyens de transport.",
+            "Rendre les déplacements collectifs plus accessibles.",
+            "Évaluer les économies réelles pour les voyageurs."
           ],
           "sources": [
             {
-              "name": "SNCF / données ouvertes Aléop",
-              "title": "Alerte météo : tempête Éric",
-              "link": "https://transport.data.gouv.fr/resources/80722",
-              "lang": "fr",
-              "country": "FR"
-            },
-            {
-              "name": "Ouest-France",
-              "title": "Interruption des TER en Pays de la Loire",
-              "link": "https://www.ouest-france.fr/meteo/tempete/tempete-eric-la-circulation-des-trains-ter-completement-stoppee-le-1er-janvier-2027-dans-les-pays-de-la-loire-67629460-0453-11f2-a857-f1736a6d7287",
-              "publishedAt": "2026-12-30",
-              "lang": "fr",
-              "country": "FR"
-            },
-            {
-              "name": "SNCF Connect",
-              "title": "Perturbations et suivi du trafic",
-              "link": "https://www.sncf-connect.com/aide/informations-situation-perturbee?wpmobileexternal=true",
+              "name": "Région Pays de la Loire",
+              "title": "Aléop : des trajets plus simples, des tarifs plus souples",
+              "link": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples",
+              "publishedAt": "2026-10-12",
               "lang": "fr",
               "country": "FR"
             }
           ],
-          "validUntil": "2027-01-02",
-          "editorialOrigin": "verified-local-announcement",
+          "validUntil": "2027-01-05",
+          "editorialOrigin": "verified-local-pilot",
+          "chart": {
+            "type": "stat",
+            "title": "Correspondances urbaines intégrées",
+            "unit": "agglomérations",
+            "items": [
+              {
+                "label": "Neuf réseaux urbains",
+                "value": 9
+              }
+            ],
+            "source": {
+              "name": "Région Pays de la Loire",
+              "link": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples"
+            }
+          },
           "i18n": {
             "en": {
-              "title": "Storm Éric: no regional trains in Pays de la Loire on 1 January",
-              "context": "Storm Éric is forecast for New Year’s Day. Winds may bring trees down onto tracks. SNCF Réseau is suspending trains as a precaution.",
-              "summary": "The suspension covers all regional trains on 1 January 2027. A gradual restart is envisaged on the morning of 2 January after safety checks. Consult updated timetables before travelling.",
-              "plain": "No Aléop regional trains will run on 1 January.",
+              "title": "One Aléop ticket for onward urban travel",
+              "context": "Pays de la Loire is restructuring coach fares. December is a trial period. The new offer begins in January.",
+              "summary": "New tickets will be available from 4 January 2027. The network announces integrated connections in nine urban areas and a €15 daily coach pass for up to five people. The Region says coaches are free in December 2026. Example in Le Mans: a young subscriber will be able to pay €30 per month for coach and tram, compared with €37 before.",
+              "plain": "A single Aléop ticket can include an urban connection.",
               "stakes": [
-                "Protect passengers and staff.",
-                "Plan New Year journeys ahead.",
-                "Check track safety before services resume."
+                "Simplify journeys involving several modes of transport.",
+                "Make public transport more accessible.",
+                "Assess the actual savings for travellers."
               ],
               "actorRoles": [
-                "Rail infrastructure manager",
+                "Regional authority responsible for the network",
                 "Regional transport network"
               ],
-              "chart": null,
-              "detailChart": null,
+              "chart": {
+                "title": "Integrated urban connections",
+                "unit": "urban areas",
+                "labels": [
+                  "Nine urban networks"
+                ]
+              },
+              "detailChart": {
+                "title": "Le Mans: young traveller’s monthly coach and tram pass",
+                "unit": "€",
+                "labels": [
+                  "Before",
+                  "New offer"
+                ]
+              },
               "diagram": null
             },
             "es": {
-              "title": "Tormenta Éric: ningún tren regional en Países del Loira el 1 de enero",
-              "context": "La tormenta Éric está prevista para Año Nuevo. El viento puede derribar árboles sobre las vías. SNCF Réseau suspende los trenes por precaución.",
-              "summary": "La suspensión afecta a todos los trenes regionales el 1 de enero de 2027. Se contempla una reanudación progresiva durante la mañana del 2 de enero, después de las comprobaciones de seguridad. Consulte los horarios actualizados antes de viajar.",
-              "plain": "Ningún tren regional Aléop circulará el 1 de enero.",
+              "title": "Un billete Aléop para continuar el viaje en la ciudad",
+              "context": "Pays de la Loire reorganiza las tarifas de sus autocares. Diciembre es un período de prueba. La nueva oferta empieza en enero.",
+              "summary": "Los nuevos billetes estarán disponibles a partir del 4 de enero de 2027. La red anuncia conexiones integradas en nueve aglomeraciones y un pase diario de autocar para un máximo de cinco personas por 15 €. Según la Región, los autocares son gratuitos en diciembre de 2026. Ejemplo en Le Mans: un joven abonado podrá pagar 30 € al mes por autocar y tranvía, frente a los 37 € anteriores.",
+              "plain": "Un solo billete Aléop podrá incluir una conexión urbana.",
               "stakes": [
-                "Proteger a pasajeros y personal.",
-                "Planificar los desplazamientos de Año Nuevo.",
-                "Comprobar la seguridad de las vías antes de reanudar el servicio."
+                "Simplificar los viajes con varios medios de transporte.",
+                "Hacer más accesible el transporte colectivo.",
+                "Evaluar el ahorro real de los viajeros."
               ],
               "actorRoles": [
-                "Gestor de la infraestructura ferroviaria",
+                "Autoridad regional responsable de la red",
                 "Red regional de transporte"
               ],
-              "chart": null,
-              "detailChart": null,
+              "chart": {
+                "title": "Conexiones urbanas integradas",
+                "unit": "aglomeraciones",
+                "labels": [
+                  "Nueve redes urbanas"
+                ]
+              },
+              "detailChart": {
+                "title": "Le Mans: abono mensual joven, autocar y tranvía",
+                "unit": "€",
+                "labels": [
+                  "Antes",
+                  "Nueva oferta"
+                ]
+              },
               "diagram": null
             },
             "de": {
-              "title": "Sturm Éric: am 1. Januar keine Regionalzüge in Pays de la Loire",
-              "context": "Sturm Éric wird für Neujahr erwartet. Wind kann Bäume auf die Gleise stürzen lassen. SNCF Réseau stoppt die Züge vorsorglich.",
-              "summary": "Die Einstellung betrifft alle Regionalzüge am 1. Januar 2027. Nach Sicherheitsprüfungen ist am Morgen des 2. Januar eine schrittweise Wiederaufnahme vorgesehen. Prüfen Sie vor der Reise die aktuellen Fahrpläne.",
-              "plain": "Am 1. Januar fahren keine Aléop-Regionalzüge.",
+              "title": "Ein Aléop-Ticket für die Weiterfahrt in der Stadt",
+              "context": "Pays de la Loire ordnet die Bustarife neu. Der Dezember dient als Testphase. Das neue Angebot beginnt im Januar.",
+              "summary": "Ab 4. Januar 2027 sind die neuen Fahrkarten erhältlich. Das Netz kündigt integrierte Anschlüsse in neun Ballungsräumen und eine Tageskarte für bis zu fünf Personen für 15 Euro an. Laut Region fahren die Überlandbusse im Dezember 2026 kostenlos. Beispiel Le Mans: Ein junger Abonnent kann 30 € pro Monat für Bus und Straßenbahn zahlen, gegenüber zuvor 37 €.",
+              "plain": "Ein Aléop-Ticket kann einen Anschluss im Stadtverkehr umfassen.",
               "stakes": [
-                "Fahrgäste und Personal schützen.",
-                "Neujahrsreisen frühzeitig planen.",
-                "Vor der Wiederaufnahme die Sicherheit der Gleise prüfen."
+                "Fahrten mit mehreren Verkehrsmitteln vereinfachen.",
+                "Öffentliche Verkehrsmittel leichter zugänglich machen.",
+                "Die tatsächlichen Einsparungen der Fahrgäste bewerten."
               ],
               "actorRoles": [
-                "Betreiber der Bahninfrastruktur",
+                "Für das Verkehrsnetz zuständige Regionalbehörde",
                 "Regionales Verkehrsnetz"
               ],
-              "chart": null,
-              "detailChart": null,
+              "chart": {
+                "title": "Integrierte Stadtanschlüsse",
+                "unit": "Ballungsräume",
+                "labels": [
+                  "Neun Stadtnetze"
+                ]
+              },
+              "detailChart": {
+                "title": "Le Mans: Monatsabo für junge Fahrgäste, Bus und Tram",
+                "unit": "€",
+                "labels": [
+                  "Zuvor",
+                  "Neues Angebot"
+                ]
+              },
               "diagram": null
             },
             "it": {
-              "title": "Tempesta Éric: nessun treno regionale nei Paesi della Loira il 1 gennaio",
-              "context": "La tempesta Éric è prevista per Capodanno. Il vento può far cadere alberi sui binari. SNCF Réseau sospende i treni per precauzione.",
-              "summary": "La sospensione riguarda tutti i treni regionali il 1 gennaio 2027. È prevista una ripresa graduale la mattina del 2 gennaio, dopo i controlli di sicurezza. Consultare gli orari aggiornati prima di partire.",
-              "plain": "Il 1 gennaio nessun treno regionale Aléop circolerà.",
+              "title": "Un biglietto Aléop per proseguire il viaggio in città",
+              "context": "Pays de la Loire riorganizza le tariffe degli autobus extraurbani. Dicembre è un periodo di prova. La nuova offerta parte a gennaio.",
+              "summary": "Dal 4 gennaio 2027 saranno disponibili i nuovi biglietti. La rete annuncia coincidenze integrate in nove aree urbane e un pass giornaliero per un massimo di cinque persone a 15 €. Secondo la Regione, gli autobus sono gratuiti a dicembre 2026. Esempio a Le Mans: un giovane abbonato potrà pagare 30 € al mese per autobus e tram, contro i 37 € precedenti.",
+              "plain": "Un solo biglietto Aléop potrà includere una coincidenza urbana.",
               "stakes": [
-                "Proteggere passeggeri e personale.",
-                "Pianificare gli spostamenti di Capodanno.",
-                "Verificare la sicurezza dei binari prima della ripresa."
+                "Semplificare i viaggi con più mezzi di trasporto.",
+                "Rendere più accessibile il trasporto pubblico.",
+                "Valutare il risparmio reale per i viaggiatori."
               ],
               "actorRoles": [
-                "Gestore dell'infrastruttura ferroviaria",
+                "Autorità regionale responsabile della rete",
                 "Rete di trasporto regionale"
               ],
-              "chart": null,
-              "detailChart": null,
+              "chart": {
+                "title": "Coincidenze urbane integrate",
+                "unit": "aree urbane",
+                "labels": [
+                  "Nove reti urbane"
+                ]
+              },
+              "detailChart": {
+                "title": "Le Mans: abbonamento mensile giovani, autobus e tram",
+                "unit": "€",
+                "labels": [
+                  "Prima",
+                  "Nuova offerta"
+                ]
+              },
               "diagram": null
             },
             "ar": {
-              "title": "العاصفة إريك: لا قطارات إقليمية في بايي دو لا لوار يوم 1 يناير",
-              "context": "من المتوقع وصول العاصفة إريك في رأس السنة. قد تسقط الرياح الأشجار على السكك. تعلق SNCF Réseau حركة القطارات احترازياً.",
-              "summary": "يشمل التعليق جميع القطارات الإقليمية يوم 1 يناير 2027. ومن المتوقع استئناف تدريجي صباح 2 يناير بعد فحوص السلامة. تحققوا من المواعيد المحدثة قبل السفر.",
-              "plain": "لن يسير أي قطار إقليمي تابع لشبكة Aléop في 1 يناير.",
+              "title": "تذكرة Aléop واحدة لمواصلة الرحلة داخل المدينة",
+              "context": "تعيد منطقة Pays de la Loire تنظيم أسعار حافلاتها. ديسمبر فترة تجريبية. يبدأ العرض الجديد في يناير.",
+              "summary": "تتوفر التذاكر الجديدة ابتداءً من 4 يناير 2027. وتعلن الشبكة دمج الرحلات المتصلة في تسع تجمعات حضرية واشتراك حافلات يومي يصل إلى خمسة أشخاص مقابل 15 يورو. وتقول المنطقة إن الحافلات مجانية في ديسمبر 2026. مثال في Le Mans: سيتمكن مشترك شاب من دفع 30 يورو شهرياً للحافلة والترام بدلاً من 37 يورو سابقاً.",
+              "plain": "يمكن أن تشمل تذكرة Aléop واحدة رحلة متصلة داخل المدينة.",
               "stakes": [
-                "حماية الركاب والموظفين.",
-                "التخطيط مسبقاً لتنقلات رأس السنة.",
-                "التحقق من سلامة السكك قبل استئناف الخدمة."
+                "تبسيط الرحلات التي تتطلب وسائل نقل متعددة.",
+                "تسهيل استخدام النقل العام.",
+                "تقييم التوفير الفعلي للمسافرين."
               ],
               "actorRoles": [
-                "مشغل البنية التحتية للسكك الحديدية",
+                "السلطة الإقليمية المسؤولة عن الشبكة",
                 "شبكة النقل الإقليمية"
               ],
-              "chart": null,
-              "detailChart": null,
+              "chart": {
+                "title": "رحلات حضرية متصلة",
+                "unit": "تجمعات حضرية",
+                "labels": [
+                  "تسع شبكات حضرية"
+                ]
+              },
+              "detailChart": {
+                "title": "Le Mans: اشتراك الشباب الشهري للحافلة والترام",
+                "unit": "€",
+                "labels": [
+                  "سابقاً",
+                  "العرض الجديد"
+                ]
+              },
               "diagram": null
             },
             "zh": {
-              "title": "风暴埃里克：卢瓦尔河地区一月1日停运区域列车",
-              "context": "预计元旦将有风暴埃里克来袭。大风可能使树木倒在铁轨上。SNCF Réseau 出于安全考虑暂停列车运行。",
-              "summary": "2027年一月1日该地区所有区域列车暂停运行。安全检查后预计一月2日上午逐步恢复。出行前请查询最新时刻表。",
-              "plain": "Aléop 区域列车一月1日全部停运。",
+              "title": "一张Aléop车票即可衔接城市交通",
+              "context": "卢瓦尔河地区正在调整长途公交票价。十二月是体验期。新方案从一月开始。",
+              "summary": "新车票将于2027年一月4日起发售。交通网络宣布在九个城市群提供衔接换乘，并推出最多五人使用的15欧元长途公交日票。据大区政府，2026年十二月长途公交免费。 以勒芒为例，年轻订户每月可支付30欧元乘坐长途公交和有轨电车，此前为37欧元。",
+              "plain": "一张Aléop车票可包含城市交通换乘。",
               "stakes": [
-                "保护旅客和工作人员。",
-                "提前规划元旦出行。",
-                "恢复运行前检查铁路安全。"
+                "简化涉及多种交通工具的行程。",
+                "提高公共交通的可及性。",
+                "评估乘客的实际节省金额。"
               ],
               "actorRoles": [
-                "铁路基础设施管理方",
+                "负责区域交通网络的大区政府",
                 "区域交通网络"
               ],
-              "chart": null,
-              "detailChart": null,
+              "chart": {
+                "title": "衔接城市交通",
+                "unit": "个城市群",
+                "labels": [
+                  "九个城市交通网络"
+                ]
+              },
+              "detailChart": {
+                "title": "勒芒：青年长途公交和有轨电车月票",
+                "unit": "€",
+                "labels": [
+                  "此前",
+                  "新方案"
+                ]
+              },
               "diagram": null
             }
           },
+          "i18nMeta": {
+            "en": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+            "es": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+            "de": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+            "it": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+            "ar": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c",
+            "zh": "532499d844550009f623fd0fca5f8abccaad6284140403381efa2f858498e26c"
+          },
+          "detailChart": {
+            "type": "bar",
+            "title": "Au Mans : abonnement mensuel jeune, car et tram",
+            "unit": "€",
+            "items": [
+              {
+                "label": "Avant",
+                "value": 37
+              },
+              {
+                "label": "Nouvelle offre",
+                "value": 30
+              }
+            ],
+            "source": {
+              "name": "Région Pays de la Loire",
+              "link": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples"
+            }
+          },
           "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Gare_de_Nantes,_TER_Z51561M_Pays_de_la_Loire.jpg/960px-Gare_de_Nantes,_TER_Z51561M_Pays_de_la_Loire.jpg",
-            "link": "https://commons.wikimedia.org/wiki/File:Gare_de_Nantes,_TER_Z51561M_Pays_de_la_Loire.jpg",
-            "kind": "archive",
-            "credit": "Kevin.B (Kyah117), Wikimedia Commons, CC BY-SA 4.0",
-            "license": "CC BY-SA 4.0",
-            "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-            "caption": "TER des Pays de la Loire près de la gare de Nantes, archive 2023 ; pas une image de la tempête.",
-            "alt": "Train régional près de la gare de Nantes."
+            "url": "https://transport.paysdelaloire.fr/sites/default/files/styles/seo/public/2026-10/Aleop_-_Gare_routiere_et_Pole_d_Echange_Multimodal-_-_Region_Pays_de_la_Loire___J._Sarago-229211.JPG?itok=5IrJCHs6",
+            "credit": "Région Pays de la Loire / J. Sarago",
+            "link": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples",
+            "kind": "source"
           },
           "actors": [
             {
               "kind": "organization",
-              "name": "SNCF Réseau",
-              "role": "Gestionnaire des voies ferrées",
-              "sourceUrl": "https://transport.data.gouv.fr/resources/80722",
+              "name": "Région Pays de la Loire",
+              "role": "Collectivité responsable du réseau régional",
+              "i18n": {
+                "en": {
+                  "name": "Pays de la Loire Region",
+                  "role": "Regional authority responsible for the network"
+                },
+                "es": {
+                  "name": "Región del País del Loira",
+                  "role": "Autoridad regional responsable de la red"
+                },
+                "de": {
+                  "name": "Region Pays de la Loire",
+                  "role": "Für das Verkehrsnetz zuständige Regionalbehörde"
+                },
+                "it": {
+                  "name": "Regione Paesi della Loira",
+                  "role": "Autorità regionale responsabile della rete"
+                },
+                "ar": {
+                  "name": "منطقة بايي دو لا لوار",
+                  "role": "السلطة الإقليمية المسؤولة عن الشبكة"
+                },
+                "zh": {
+                  "name": "卢瓦尔河地区大区",
+                  "role": "负责区域交通网络的大区政府"
+                }
+              },
+              "sourceUrl": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples",
               "image": null
             },
             {
               "kind": "organization",
               "name": "Aléop",
               "role": "Réseau régional de transport",
-              "sourceUrl": "https://transport.data.gouv.fr/resources/80722",
+              "i18n": {
+                "en": {
+                  "name": "Aléop",
+                  "role": "Regional transport network"
+                },
+                "es": {
+                  "name": "Aléop",
+                  "role": "Red regional de transporte"
+                },
+                "de": {
+                  "name": "Aléop",
+                  "role": "Regionales Verkehrsnetz"
+                },
+                "it": {
+                  "name": "Aléop",
+                  "role": "Rete di trasporto regionale"
+                },
+                "ar": {
+                  "name": "Aléop",
+                  "role": "شبكة النقل الإقليمية"
+                },
+                "zh": {
+                  "name": "Aléop",
+                  "role": "区域交通网络"
+                }
+              },
+              "sourceUrl": "https://transport.paysdelaloire.fr/mon-conseil-regional/toute-lactu-de-ma-region/les-actualites/aleop-des-trajets-plus-simples-des-tarifs-plus-souples",
               "image": null
             }
           ],
@@ -4370,14 +4524,6 @@
             "name": "Pays de la Loire",
             "countryCode": "FR",
             "evidence": "Pays de la Loire"
-          },
-          "i18nMeta": {
-            "en": "c922264ab49e73b0463c0b44725a2d8b283587eb8fe728dbb3d37a45ebcd41f4",
-            "es": "c922264ab49e73b0463c0b44725a2d8b283587eb8fe728dbb3d37a45ebcd41f4",
-            "de": "c922264ab49e73b0463c0b44725a2d8b283587eb8fe728dbb3d37a45ebcd41f4",
-            "it": "c922264ab49e73b0463c0b44725a2d8b283587eb8fe728dbb3d37a45ebcd41f4",
-            "ar": "c922264ab49e73b0463c0b44725a2d8b283587eb8fe728dbb3d37a45ebcd41f4",
-            "zh": "c922264ab49e73b0463c0b44725a2d8b283587eb8fe728dbb3d37a45ebcd41f4"
           }
         },
         {
@@ -7236,7 +7382,7 @@
     "fresh": 16,
     "local": 5
   },
-  "editorialRevisionAt": "2026-12-31T05:35:11.145Z",
+  "editorialRevisionAt": "2026-12-31T05:37:08.924Z",
   "specialDossier": {
     "date": "2026-12-31",
     "storyId": "editorial-budgets-verdict-20261230",
