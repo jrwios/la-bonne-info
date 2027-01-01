@@ -90,3 +90,7 @@ Privilégier les chansons populaires modernes et contemporaines, de 1914 à aujo
 
 ### Archives (1er janvier 2027)
 Rubrique « Archives » dans le menu principal, distincte des préférences. Choix d’une date réellement publiée ; une dernière édition conservée par date (pas de promesse de quatre archives intra-journalières). Afficher clairement la date archivée, désactiver les alertes d’actualité et offrir un retour immédiat à l’édition actuelle. Actualiser l’index à chaque nouvelle date publiée. Les favoris et la parenthèse culturelle restent inchangés.
+
+
+### Cartographie dynamique (1er janvier 2027)
+Pour les phénomènes de migration et de météo, privilégier une carte noir et or responsive : mouvements orientés en pointillés, origine et destination lorsque connues. Nuages gris argenté ; pour les dépressions, symbole D et contours inspirés des isobares. Réserver le rouge aux éléments essentiels. Animer doucement les déplacements au cours de la lecture si une trajectoire générale est documentée ; respecter le réglage de réduction des animations. Présenter clairement la distinction entre prévision, observation et illustration schématique ; aucune pression, localisation précise, intensité, trajectoire de nuage ou heure inventée. Légende lisible, sources et date, textes de légende accessibles dans les sept langues. Premier exemple : tempête Éric, déplacement prévu entre l’Atlantique et la Manche et progression des vents forts vers l’est (Météo-France / Préfecture maritime), nuages et isobares symboliques, pas un radar en direct.

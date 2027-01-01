@@ -7221,7 +7221,9 @@
           10,
           11,
           12,
-          13
+          13,
+          14,
+          15
         ]
       },
       {
@@ -7276,6 +7278,15 @@
       }
     ],
     "images": [
+      {
+        "url": "https://jrwios.github.io/la-bonne-info/assets/cartes/tempete-eric-20270101.svg",
+        "credit": "Schéma original LBI ; fond cartographique Natural Earth (domaine public). Prévision : Météo-France et préfecture maritime.",
+        "link": "https://jrwios.github.io/la-bonne-info/assets/cartes/tempete-eric-20270101.svg",
+        "license": "Domaine public (Natural Earth)",
+        "licenseUrl": "https://www.naturalearthdata.com/about/terms-of-use/",
+        "kind": "graphic",
+        "caption": "Déplacement prévu de la dépression Éric : animation pédagogique. Trajectoire, nuages et isobares schématiques, pas un radar ni des pressions mesurées."
+      },
       {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Vagues_d%C3%A9ferlantes_lors_d%27une_temp%C3%AAte_en_Bretagne_%28Ifremer_00790-90193_-_50583%29.jpg/1280px-Vagues_d%C3%A9ferlantes_lors_d%27une_temp%C3%AAte_en_Bretagne_%28Ifremer_00790-90193_-_50583%29.jpg",
         "credit": "Olivier Dugornay / Ifremer, Wikimedia Commons, vignette redimensionnée",
@@ -7512,6 +7523,20 @@
         "publishedAt": "2027-01-01T10:30:00Z",
         "lang": "fr",
         "country": "FR"
+      },
+      {
+        "name": "Préfecture maritime de la Manche et de la mer du Nord",
+        "title": "Tempête Éric : dégradation majeure des conditions météorologiques",
+        "link": "https://www.premar-manche.gouv.fr/communiques-presse/tempete-eric-degradation-majeure-des-conditions-meteorologiques-attendue-ce-vendredi-1ier-janvier-appel-a-la-plus-grande-vigilance-des-usagers-de-la-mer-et-du-littoral",
+        "publishedAt": "2026-12-30",
+        "country": "FR"
+      },
+      {
+        "name": "Météo-France",
+        "title": "Prévision de la formation de la dépression entre Irlande et Cornouailles et du passage en Manche",
+        "link": "https://vigilance.meteofrance.fr/fr/vagues-submersion/demain",
+        "publishedAt": "2026-12-31",
+        "country": "FR"
       }
     ],
     "i18n": {
@@ -7545,6 +7570,7 @@
           }
         ],
         "imageCaptions": [
+          "Forecast movement of Storm Éric: educational animation. Schematic track, clouds and isobars, not radar or measured pressures.",
           "Wave during a storm on the Brittany coastline, November 2009. Archive photograph.",
           "A regional train near Nantes station, April 2023. Archive photograph."
         ],
@@ -7626,6 +7652,7 @@
           }
         ],
         "imageCaptions": [
+          "Desplazamiento previsto de la borrasca Éric: animación didáctica. Trayectoria, nubes e isobaras esquemáticas, no radar ni presiones medidas.",
           "Ola durante una tormenta en la costa bretona, noviembre de 2009. Fotografía de archivo.",
           "Un tren regional cerca de la estación de Nantes, abril de 2023. Fotografía de archivo."
         ],
@@ -7707,6 +7734,7 @@
           }
         ],
         "imageCaptions": [
+          "Erwartete Zugbahn des Tiefs Éric: Lernanimation. Schematische Zugbahn, Wolken und Isobaren, kein Radar und keine gemessenen Luftdrücke.",
           "Welle während eines Sturms an der bretonischen Küste, November 2009. Archivaufnahme.",
           "Regionalzug in der Nähe des Bahnhofs Nantes, April 2023. Archivaufnahme."
         ],
@@ -7788,6 +7816,7 @@
           }
         ],
         "imageCaptions": [
+          "Spostamento previsto della depressione Éric: animazione didattica. Traiettoria, nubi e isobare schematiche, non radar né pressioni misurate.",
           "Onda durante una tempesta sulla costa bretone, novembre 2009. Fotografia d’archivio.",
           "Un treno regionale nei pressi della stazione di Nantes, aprile 2023. Fotografia d’archivio."
         ],
@@ -7869,6 +7898,7 @@
           }
         ],
         "imageCaptions": [
+          "الحركة المتوقعة للمنخفض الجوي إريك: رسم متحرك تعليمي. المسار والسحب وخطوط تساوي الضغط تخطيطية، وليست صور رادار أو قياسات ضغط.",
           "موجة أثناء عاصفة على ساحل بريتاني، نوفمبر 2009. صورة أرشيفية.",
           "قطار إقليمي قرب محطة نانت، أبريل 2023. صورة أرشيفية."
         ],
@@ -7950,6 +7980,7 @@
           }
         ],
         "imageCaptions": [
+          "埃里克低压预期移动路径：科普动画。路径、云团和等压线均为示意，并非雷达图或实测气压。",
           "布列塔尼海岸风暴中的海浪，2009年十一月。档案照片。",
           "南特车站附近的区域列车，2023年四月。档案照片。"
         ],
