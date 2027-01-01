@@ -14,9 +14,9 @@
         "sources": [
           {
             "name": "Météo-France",
-            "title": "Bulletin officiel du 1er janvier à 10 h 13",
+            "title": "Bulletin du 1er janvier à 11 h 30 : Gironde et Landes en vigilance rouge, 66 départements en orange",
             "link": "https://vigilance.meteofrance.fr/fr/vigilance-accessible",
-            "publishedAt": "2027-01-01T09:13:00Z",
+            "publishedAt": "2027-01-01T10:30:00Z",
             "lang": "fr",
             "country": "FR"
           },
@@ -167,12 +167,16 @@
             {
               "label": "1 janv. — bulletin 10 h 13",
               "value": 68
+            },
+            {
+              "label": "1 janv. — bulletin 11 h 30",
+              "value": 66
             }
           ],
           "source": "Météo-France / Europe 1 / Centre Presse",
           "sourceUrl": "https://vigilance.meteofrance.fr/fr/vigilance-accessible",
           "type": "bar",
-          "highlightIndex": 4
+          "highlightIndex": 5
         },
         "detailChart": {
           "title": "Pointes maximales prévues par Météo-France",
@@ -202,10 +206,10 @@
           "countryCode": "FR",
           "evidence": "France"
         },
-        "title": "Tempête Éric : 68 départements en vigilance orange ce vendredi",
-        "context": "La tempête Éric traverse la France ce vendredi. La vigilance s’étend vers le centre et les Alpes. Des vents violents sont déjà mesurés en Bretagne.",
-        "summary": "Le bulletin de 10 h 13 de Météo-France place 68 départements en orange aujourd’hui, contre 64 ce matin à 6 h 01. Une rafale de 134 km/h a été relevée à Belle-Île selon le réseau indépendant Météo Bretagne, cité par Ouest-France. La Vendée reste en orange pour le vent. Samedi, 13 départements sont prévus en orange.",
-        "plain": "Le niveau orange indique des phénomènes dangereux prévus, pas des dégâts déjà constatés. Consultez la vigilance et les consignes préfectorales avant tout déplacement.",
+        "title": "Tempête Éric : la Gironde et les Landes en vigilance rouge",
+        "context": "La tempête Éric traverse la France ce vendredi. La pluie s’intensifie dans le Sud-Ouest. Des vents violents sont déjà mesurés en Bretagne.",
+        "summary": "Le bulletin de 11 h 30 de Météo-France place 2 départements, la Gironde et les Landes, en vigilance rouge pluie-inondation, et 66 en orange. La Vendée reste en orange pour le vent. Une rafale de 134 km/h a été relevée à Belle-Île selon Météo Bretagne, cité par Ouest-France.",
+        "plain": "Le rouge indique un danger exceptionnel prévu. Dans les départements concernés, restez à l’abri et suivez les consignes officielles. N’empruntez jamais une route inondée.",
         "stakes": [
           "Sécurité des déplacements",
           "Prévention des chutes d’arbres et inondations",
@@ -216,11 +220,11 @@
         ],
         "i18n": {
           "en": {
-            "title": "Storm Éric: 68 departments under orange alert this Friday",
-            "context": "Storm Éric is crossing France this Friday. Warnings extend towards central France and the Alps. Strong winds have already been measured in Brittany.",
-            "summary": "Météo-France’s 10:13 bulletin places 68 departments under orange warning today, compared with 64 this morning at 6:01. A gust of 134 km/h was recorded on Belle-Île according to the independent Météo Bretagne network, cited by Ouest-France. Vendée remains under orange wind warning. On Saturday, 13 departments are forecast to be under orange warning.",
-            "plain": "Orange indicates forecast dangerous weather, not damage already observed. Check warnings and local authorities’ instructions before travelling.",
-            "priorityTitle": "Storm Éric: 68 departments under orange alert this Friday",
+            "title": "Storm Éric: Gironde and Landes under red warning",
+            "context": "Storm Éric is crossing France this Friday. Rain is intensifying in the south-west. Strong winds have already been measured in Brittany.",
+            "summary": "Météo-France’s 11:30 bulletin places 2 departments, Gironde and Landes, under a red rain and flood warning, and 66 under orange warning. Vendée remains under orange wind warning. A gust of 134 km/h was recorded on Belle-Île according to Météo Bretagne, cited by Ouest-France.",
+            "plain": "Red indicates exceptionally dangerous weather is forecast. In the affected departments, stay sheltered and follow official instructions. Never take a flooded road.",
+            "priorityTitle": "Storm Éric: Gironde and Landes under red warning",
             "stakes": [
               "Travel safety",
               "Preventing harm from falling trees and floods",
@@ -237,7 +241,8 @@
                 "31 Dec — 10:04 bulletin",
                 "31 Dec — 16:05 bulletin",
                 "1 Jan — 6:01 bulletin",
-                "1 Jan — 10:13 bulletin"
+                "1 Jan — 10:13 bulletin",
+                "1 Jan — 11:30 bulletin"
               ]
             },
             "detailChart": {
@@ -252,11 +257,11 @@
             "diagram": null
           },
           "es": {
-            "title": "Tormenta Éric: 68 departamentos en alerta naranja este viernes",
-            "context": "La tormenta Éric atraviesa Francia este viernes. Las alertas se extienden hacia el centro y los Alpes. Ya se han medido vientos fuertes en Bretaña.",
-            "summary": "El boletín de Météo-France de las 10:13 sitúa hoy a 68 departamentos en naranja, frente a los 64 de las 6:01 de esta mañana. Se registró una racha de 134 km/h en Belle-Île según la red independiente Météo Bretagne, citada por Ouest-France. Vendée sigue en alerta naranja por viento. El sábado se prevé alerta naranja en 13 departamentos.",
-            "plain": "La alerta naranja indica fenómenos peligrosos previstos, no daños ya constatados. Consulte las alertas y las instrucciones de las autoridades antes de viajar.",
-            "priorityTitle": "Tormenta Éric: 68 departamentos en alerta naranja este viernes",
+            "title": "Borrasca Éric: Gironda y Landas en alerta roja",
+            "context": "La borrasca Éric atraviesa Francia este viernes. La lluvia se intensifica en el suroeste. Ya se han medido vientos fuertes en Bretaña.",
+            "summary": "El boletín de Météo-France de las 11:30 sitúa a 2 departamentos, Gironda y Landas, en alerta roja por lluvia e inundaciones, y a 66 en naranja. Vendée sigue en alerta naranja por viento. Según Météo Bretagne, citado por Ouest-France, se registró una racha de 134 km/h en Belle-Île.",
+            "plain": "El rojo señala un peligro excepcional previsto. En los departamentos afectados, permanece a resguardo y sigue las instrucciones oficiales. Nunca circules por una carretera inundada.",
+            "priorityTitle": "Borrasca Éric: Gironda y Landas en alerta roja",
             "stakes": [
               "Seguridad de los desplazamientos",
               "Prevención de caídas de árboles e inundaciones",
@@ -273,7 +278,8 @@
                 "31 dic. — boletín 10:04",
                 "31 dic. — boletín 16:05",
                 "1 ene. — boletín 6:01",
-                "1 ene. — boletín 10:13"
+                "1 ene. — boletín 10:13",
+                "1 ene. — boletín de las 11:30"
               ]
             },
             "detailChart": {
@@ -288,11 +294,11 @@
             "diagram": null
           },
           "de": {
-            "title": "Sturm Éric: 68 Départements am Freitag in Warnstufe Orange",
-            "context": "Sturm Éric zieht am Freitag über Frankreich. Die Warnstufe wird auf Zentralfrankreich und die Alpen ausgeweitet. In der Bretagne wurden bereits starke Winde gemessen.",
-            "summary": "Der Bericht von Météo-France um 10:13 Uhr nennt heute 68 Départements in Orange, gegenüber 64 um 6:01 Uhr. Das unabhängige Messnetz Météo Bretagne verzeichnete auf Belle-Île eine Böe von 134 km/h, berichtet Ouest-France. Vendée bleibt in orangefarbener Windwarnung. Für Samstag werden 13 Départements in Orange erwartet.",
-            "plain": "Orange bezeichnet erwartete gefährliche Wetterereignisse, nicht bereits beobachtete Schäden. Prüfen Sie vor der Reise Warnungen und behördliche Anweisungen.",
-            "priorityTitle": "Sturm Éric: 68 Départements am Freitag in Warnstufe Orange",
+            "title": "Sturm Éric: Rote Warnstufe für Gironde und Landes",
+            "context": "Sturm Éric zieht diesen Freitag über Frankreich. Der Regen verstärkt sich im Südwesten. In der Bretagne wurden bereits starke Winde gemessen.",
+            "summary": "Die Meldung von Météo-France um 11:30 Uhr setzt 2 Départements, Gironde und Landes, auf die rote Warnstufe wegen Regen und Überschwemmungen und 66 auf Orange. Vendée bleibt wegen Wind auf Orange. Laut Météo Bretagne, zitiert von Ouest-France, wurde auf Belle-Île eine Böe von 134 km/h gemessen.",
+            "plain": "Rot bedeutet vorhergesagte außergewöhnliche Gefahr. In den betroffenen Départements bleiben Sie geschützt und folgen den amtlichen Anweisungen. Befahren Sie niemals eine überflutete Straße.",
+            "priorityTitle": "Sturm Éric: Rote Warnstufe für Gironde und Landes",
             "stakes": [
               "Verkehrssicherheit",
               "Schutz vor umstürzenden Bäumen und Überschwemmungen",
@@ -309,7 +315,8 @@
                 "31. Dez. — 10:04 Uhr",
                 "31. Dez. — 16:05 Uhr",
                 "1. Jan. — 6:01 Uhr",
-                "1. Jan. — 10:13 Uhr"
+                "1. Jan. — 10:13 Uhr",
+                "1 Jan. — Meldung 11:30 Uhr"
               ]
             },
             "detailChart": {
@@ -324,11 +331,11 @@
             "diagram": null
           },
           "it": {
-            "title": "Tempesta Éric: 68 dipartimenti in allerta arancione questo venerdì",
-            "context": "La tempesta Éric attraversa la Francia questo venerdì. L’allerta si estende verso il centro e le Alpi. In Bretagna sono già stati misurati venti forti.",
-            "summary": "Il bollettino di Météo-France delle 10:13 pone oggi 68 dipartimenti in arancione, contro 64 alle 6:01 di questa mattina. A Belle-Île è stata misurata una raffica di 134 km/h secondo la rete indipendente Météo Bretagne, citata da Ouest-France. Vendée resta in allerta arancione per vento. Sabato si prevedono 13 dipartimenti in arancione.",
-            "plain": "L’arancione indica fenomeni pericolosi previsti, non danni già osservati. Consultare gli avvisi e le istruzioni delle autorità prima di viaggiare.",
-            "priorityTitle": "Tempesta Éric: 68 dipartimenti in allerta arancione questo venerdì",
+            "title": "Tempesta Éric: allerta rossa in Gironda e Landes",
+            "context": "La tempesta Éric attraversa la Francia questo venerdì. La pioggia si intensifica nel sud-ovest. In Bretagna sono già stati misurati venti forti.",
+            "summary": "Il bollettino delle 11:30 di Météo-France pone 2 dipartimenti, Gironda e Landes, in allerta rossa per piogge e inondazioni e 66 in arancione. La Vandea resta in arancione per il vento. Secondo Météo Bretagne, citato da Ouest-France, a Belle-Île è stata registrata una raffica di 134 km/h.",
+            "plain": "Il rosso indica un pericolo eccezionale previsto. Nei dipartimenti interessati resta al riparo e segui le disposizioni ufficiali. Non percorrere mai una strada allagata.",
+            "priorityTitle": "Tempesta Éric: allerta rossa in Gironda e Landes",
             "stakes": [
               "Sicurezza degli spostamenti",
               "Prevenzione delle cadute di alberi e inondazioni",
@@ -345,7 +352,8 @@
                 "31 dic. — bollettino 10:04",
                 "31 dic. — bollettino 16:05",
                 "1 gen. — bollettino 6:01",
-                "1 gen. — bollettino 10:13"
+                "1 gen. — bollettino 10:13",
+                "1 gen. — bollettino 11:30"
               ]
             },
             "detailChart": {
@@ -360,11 +368,11 @@
             "diagram": null
           },
           "ar": {
-            "title": "العاصفة إريك: 68 إقليما في حالة تأهب برتقالي الجمعة",
-            "context": "تعبر العاصفة إريك فرنسا الجمعة. وتمتد التحذيرات نحو وسط البلاد وجبال الألب. وسجلت بالفعل رياح قوية في بريتاني.",
-            "summary": "تشير نشرة الأرصاد الفرنسية الساعة 10:13 إلى 68 دائرة إدارية في التأهب البرتقالي اليوم مقابل 64 الساعة 6:01 صباحا. وسجلت هبة بسرعة 134 كم/ساعة في بيل إيل بحسب شبكة Météo Bretagne المستقلة التي نقلت عنها Ouest-France. وتبقى فانديه في التأهب البرتقالي للرياح. ومن المتوقع أن يشمل التأهب البرتقالي 13 دائرة السبت.",
-            "plain": "يشير التأهب البرتقالي إلى ظواهر خطيرة متوقعة، وليس أضرارا وقعت بالفعل. راجع التحذيرات وتعليمات السلطات قبل التنقل.",
-            "priorityTitle": "العاصفة إريك: 68 إقليما في حالة تأهب برتقالي الجمعة",
+            "title": "العاصفة إريك: جيروند ولاند في حالة تأهب حمراء",
+            "context": "تعبر العاصفة إريك فرنسا هذا الجمعة. تشتد الأمطار في الجنوب الغربي. وقد سُجلت بالفعل رياح قوية في بريتاني.",
+            "summary": "وضعت نشرة الأرصاد الجوية الفرنسية الصادرة الساعة 11:30 إقليمين (2)، جيروند ولاند، في حالة تأهب حمراء للأمطار والفيضانات، و66 إقليماً في حالة تأهب برتقالية. وتظل فانديه في التأهب البرتقالي للرياح. وسُجلت هبة رياح بلغت 134 كم/ساعة في بيل إيل بحسب شبكة ميتيو بريتاني التي نقلت عنها ويست فرانس.",
+            "plain": "يشير اللون الأحمر إلى خطر استثنائي متوقع. في الأقاليم المعنية، ابق في مكان آمن واتبع التعليمات الرسمية. لا تسلك أبداً طريقاً غمرته المياه.",
+            "priorityTitle": "العاصفة إريك: جيروند ولاند في حالة تأهب حمراء",
             "stakes": [
               "سلامة التنقل",
               "الوقاية من سقوط الأشجار والفيضانات",
@@ -381,7 +389,8 @@
                 "31 ديسمبر — نشرة 10:04",
                 "31 ديسمبر — نشرة 16:05",
                 "1 يناير — نشرة 6:01",
-                "1 يناير — نشرة 10:13"
+                "1 يناير — نشرة 10:13",
+                "1 يناير — نشرة 11:30"
               ]
             },
             "detailChart": {
@@ -396,11 +405,11 @@
             "diagram": null
           },
           "zh": {
-            "title": "风暴埃里克：周五68个省进入橙色预警",
-            "context": "风暴埃里克周五横扫法国。预警扩展至中部和阿尔卑斯山区。布列塔尼已经测得强风。",
-            "summary": "法国气象局10时13分公报显示，今天有68个省进入橙色预警，今晨6时01分为64个。据西部法国报援引独立观测网络Météo Bretagne数据，美丽岛测得每小时134公里的阵风。旺代省仍处于大风橙色预警中。预计周六将有13个省进入橙色预警。",
-            "plain": "橙色预警指预计将出现危险天气，并非已发生的损失。出行前请查询预警和当地政府指示。",
-            "priorityTitle": "风暴埃里克：周五68个省进入橙色预警",
+            "title": "埃里克风暴：吉伦特省和朗德省发布红色预警",
+            "context": "埃里克风暴于本周五横扫法国。西南部雨势增强。布列塔尼已测得强风。",
+            "summary": "法国气象局11时30分公报将2个省，即吉伦特省和朗德省，列入暴雨洪水红色预警，66个省列入橙色预警。旺代省仍处于大风橙色预警。《法国西部报》援引布列塔尼气象网称，美丽岛测得134公里/小时的阵风。",
+            "plain": "红色表示预计出现极端危险天气。在受影响的省份，请留在安全处并遵循官方指示。切勿驶入被淹道路。",
+            "priorityTitle": "埃里克风暴：吉伦特省和朗德省发布红色预警",
             "stakes": [
               "出行安全",
               "预防树木倒伏和洪涝伤害",
@@ -417,7 +426,8 @@
                 "十二月31日 — 10时04分公报",
                 "十二月31日 — 16时05分公报",
                 "一月1日 — 6时01分公报",
-                "一月1日 — 10时13分公报"
+                "一月1日 — 10时13分公报",
+                "一月1日 — 11时30分公报"
               ]
             },
             "detailChart": {
@@ -432,14 +442,14 @@
             "diagram": null
           }
         },
-        "priorityTitle": "Tempête Éric : 68 départements en vigilance orange ce vendredi",
+        "priorityTitle": "Tempête Éric : la Gironde et les Landes en vigilance rouge",
         "i18nMeta": {
-          "en": "ed70f975ed9594bd0d4a99ec8c04c66126f165fd0396f180122bf2f104109e70",
-          "es": "ed70f975ed9594bd0d4a99ec8c04c66126f165fd0396f180122bf2f104109e70",
-          "de": "ed70f975ed9594bd0d4a99ec8c04c66126f165fd0396f180122bf2f104109e70",
-          "it": "ed70f975ed9594bd0d4a99ec8c04c66126f165fd0396f180122bf2f104109e70",
-          "ar": "ed70f975ed9594bd0d4a99ec8c04c66126f165fd0396f180122bf2f104109e70",
-          "zh": "ed70f975ed9594bd0d4a99ec8c04c66126f165fd0396f180122bf2f104109e70"
+          "en": "5455dfeca4822194dd14ea992da058504b35a56756c31858f9f831c484a68020",
+          "es": "5455dfeca4822194dd14ea992da058504b35a56756c31858f9f831c484a68020",
+          "de": "5455dfeca4822194dd14ea992da058504b35a56756c31858f9f831c484a68020",
+          "it": "5455dfeca4822194dd14ea992da058504b35a56756c31858f9f831c484a68020",
+          "ar": "5455dfeca4822194dd14ea992da058504b35a56756c31858f9f831c484a68020",
+          "zh": "5455dfeca4822194dd14ea992da058504b35a56756c31858f9f831c484a68020"
         }
       },
       {
@@ -5135,12 +5145,12 @@
     "france": [
       {
         "id": "editorial-eric-vigilance-20261231-src-0",
-        "title": "Bulletin officiel du 1er janvier à 10 h 13",
+        "title": "Bulletin du 1er janvier à 11 h 30 : Gironde et Landes en vigilance rouge, 66 départements en orange",
         "link": "https://vigilance.meteofrance.fr/fr/vigilance-accessible",
         "summary": "",
         "image": null,
         "imageHint": "",
-        "publishedAt": "2027-01-01T09:13:00Z",
+        "publishedAt": "2027-01-01T10:30:00Z",
         "source": "Météo-France",
         "country": "FR",
         "lang": "fr",
@@ -7195,22 +7205,23 @@
     "fresh": 16,
     "local": 5
   },
-  "editorialRevisionAt": "2027-01-01T10:02:09.578Z",
+  "editorialRevisionAt": "2027-01-01T11:02:28.531542Z",
   "specialDossier": {
     "date": "2027-01-01",
     "storyId": "editorial-eric-vigilance-20261231",
-    "title": "Tempête Éric : pourquoi 68 départements sont en vigilance orange",
-    "intro": "Le bulletin publié à 10 h 13 ce vendredi annonce 68 départements en vigilance orange, contre 64 au début de la matinée. Une rafale de 134 km/h a déjà été relevée à Belle-Île par le réseau indépendant Météo Bretagne. Les transports restent perturbés.",
+    "title": "Tempête Éric : comprendre le passage en vigilance rouge",
+    "intro": "À 11 h 30, Météo-France place la Gironde et les Landes en vigilance rouge pluie-inondation et 66 départements en orange. Le passage au rouge traduit une aggravation du risque dans le Sud-Ouest. La tempête continue de perturber les transports.",
     "sections": [
       {
         "title": "D’où vient cette tempête ?",
-        "text": "Une zone de basse pression arrive de l’Atlantique. La différence de pression atmosphérique accélère le vent. Météo-France annonce 68 départements en orange, 26 en jaune et aucun en rouge. Samedi, le bulletin prévoit 13 départements en orange et 50 en jaune.",
+        "text": "Une zone de basse pression arrive de l’Atlantique. La différence de pression atmosphérique accélère le vent. Le bulletin de 11 h 30 place 2 départements en rouge et 66 en orange ce vendredi ; samedi, 2 en rouge et 11 en orange sont prévus.",
         "sourceRefs": [
           0,
           3,
           10,
           11,
-          12
+          12,
+          13
         ]
       },
       {
@@ -7256,10 +7267,11 @@
       },
       {
         "title": "Le bon réflexe face aux alertes",
-        "text": "La carte officielle doit être consultée avant tout déplacement, car le niveau de vigilance peut évoluer. En vigilance orange pour le vent, mieux vaut limiter les déplacements, attacher les objets extérieurs et éviter les travaux sur les toits. Les chiffres de vigilance ne constituent pas un bilan des dégâts.",
+        "text": "Le niveau rouge signale un danger exceptionnel prévu, non un bilan des dégâts. Dans la Gironde et les Landes, restez à l’abri, éloignez-vous des cours d’eau et ne vous engagez pas sur une route inondée. En orange pour le vent, limitez les déplacements et évitez les travaux sur les toits. Consultez la carte officielle et suivez les consignes des autorités.",
         "sourceRefs": [
           0,
-          3
+          3,
+          13
         ]
       }
     ],
@@ -7308,6 +7320,10 @@
           {
             "label": "1 janv. — bulletin 10 h 13",
             "value": 68
+          },
+          {
+            "label": "1 janv. — bulletin 11 h 30",
+            "value": 66
           }
         ],
         "sourceRefs": [
@@ -7318,7 +7334,8 @@
           9,
           10,
           11,
-          12
+          12,
+          13
         ]
       },
       {
@@ -7487,16 +7504,24 @@
         "publishedAt": "2027-01-01T09:25:00Z",
         "country": "FR",
         "lang": "fr"
+      },
+      {
+        "name": "Météo-France",
+        "title": "Bulletin du 1er janvier à 11 h 30 : Gironde et Landes en vigilance rouge, 66 départements en orange",
+        "link": "https://vigilance.meteofrance.fr/fr/vigilance-accessible",
+        "publishedAt": "2027-01-01T10:30:00Z",
+        "lang": "fr",
+        "country": "FR"
       }
     ],
     "i18n": {
       "en": {
-        "title": "Storm Éric: Why 68 departments are under orange warning",
-        "intro": "The bulletin issued at 10:13 on Friday announces 68 departments under orange warning, compared with 64 earlier this morning. The independent Météo Bretagne network has already recorded a gust of 134 km/h on Belle-Île. Transport remains disrupted.",
+        "title": "Storm Éric: Understanding the escalation to a red warning",
+        "intro": "At 11:30, Météo-France placed Gironde and Landes under a red rain and flood warning and 66 departments under orange warning. The red level reflects increased risk in the south-west. The storm continues to disrupt transport.",
         "sections": [
           {
             "title": "Where does the storm come from?",
-            "text": "A low-pressure area is arriving from the Atlantic. The difference in atmospheric pressure accelerates the wind. Météo-France reports 68 departments in orange, 26 in yellow and none in red. For Saturday the bulletin forecasts 13 departments in orange and 50 in yellow."
+            "text": "A low-pressure area is arriving from the Atlantic. The difference in atmospheric pressure accelerates the wind. The 11:30 bulletin places 2 departments in red and 66 in orange this Friday; on Saturday, 2 red and 11 orange are forecast."
           },
           {
             "title": "Where will winds be strongest?",
@@ -7516,7 +7541,7 @@
           },
           {
             "title": "How to respond to warnings",
-            "text": "Check the official map before travelling, as warnings may change. Under an orange wind warning, limit travel, secure outdoor objects and avoid roof work. Warning figures are not a damage assessment."
+            "text": "Red indicates exceptional forecast danger, not a damage assessment. In Gironde and Landes, stay sheltered, keep away from waterways and never take a flooded road. Under an orange wind warning, limit travel and avoid roof work. Check the official map and follow the authorities’ instructions."
           }
         ],
         "imageCaptions": [
@@ -7532,7 +7557,8 @@
               "31 Dec — 10:04 bulletin",
               "31 Dec — 16:05 bulletin",
               "1 Jan — 6:01 bulletin",
-              "1 Jan — 10:13 bulletin"
+              "1 Jan — 10:13 bulletin",
+              "1 Jan — 11:30 bulletin"
             ]
           },
           {
@@ -7571,12 +7597,12 @@
         ]
       },
       "es": {
-        "title": "Tormenta Éric: por qué 68 departamentos están en alerta naranja",
-        "intro": "El boletín de las 10:13 de este viernes anuncia 68 departamentos en alerta naranja, frente a 64 al inicio de la mañana. La red independiente Météo Bretagne ya ha medido una racha de 134 km/h en Belle-Île. El transporte sigue afectado.",
+        "title": "Borrasca Éric: entender el paso a la alerta roja",
+        "intro": "A las 11:30, Météo-France situó a Gironda y Landas en alerta roja por lluvia e inundaciones y a 66 departamentos en naranja. El nivel rojo refleja un aumento del riesgo en el suroeste. La borrasca sigue perturbando el transporte.",
         "sections": [
           {
             "title": "¿De dónde viene la tormenta?",
-            "text": "Una zona de bajas presiones llega del Atlántico. La diferencia de presión atmosférica acelera el viento. Météo-France anuncia 68 departamentos en naranja, 26 en amarillo y ninguno en rojo. Para el sábado se prevén 13 departamentos en naranja y 50 en amarillo."
+            "text": "Una zona de baja presión llega desde el Atlántico. La diferencia de presión atmosférica acelera el viento. El boletín de las 11:30 sitúa a 2 departamentos en rojo y a 66 en naranja este viernes; para el sábado se prevén 2 en rojo y 11 en naranja."
           },
           {
             "title": "¿Dónde soplará el viento con más fuerza?",
@@ -7596,7 +7622,7 @@
           },
           {
             "title": "Cómo reaccionar a las alertas",
-            "text": "Consulta el mapa oficial antes de viajar, pues las alertas pueden cambiar. Con alerta naranja por viento, conviene limitar los desplazamientos, asegurar los objetos exteriores y evitar trabajos en los tejados. Los datos de alerta no son un balance de daños."
+            "text": "El nivel rojo señala un peligro excepcional previsto, no un balance de daños. En Gironda y Landas, permanece a resguardo, aléjate de los cursos de agua y no accedas a carreteras inundadas. En alerta naranja por viento, limita los desplazamientos y evita trabajos en tejados. Consulta el mapa oficial y sigue las instrucciones de las autoridades."
           }
         ],
         "imageCaptions": [
@@ -7612,7 +7638,8 @@
               "31 dic. — boletín 10:04",
               "31 dic. — boletín 16:05",
               "1 ene. — boletín 6:01",
-              "1 ene. — boletín 10:13"
+              "1 ene. — boletín 10:13",
+              "1 ene. — boletín de las 11:30"
             ]
           },
           {
@@ -7651,12 +7678,12 @@
         ]
       },
       "de": {
-        "title": "Sturm Éric: Warum 68 Départements orange Warnstufe erhalten",
-        "intro": "Der um 10:13 Uhr am Freitag veröffentlichte Bericht nennt 68 Départements in Orange gegenüber 64 am frühen Morgen. Das unabhängige Messnetz Météo Bretagne erfasste bereits eine Böe von 134 km/h auf Belle-Île. Der Verkehr bleibt beeinträchtigt.",
+        "title": "Sturm Éric: Warum die rote Warnstufe ausgerufen wurde",
+        "intro": "Um 11:30 Uhr setzte Météo-France Gironde und Landes wegen Regen und Überschwemmungen auf Rot und 66 Départements auf Orange. Die rote Stufe zeigt die erhöhte Gefahr im Südwesten. Der Sturm beeinträchtigt weiterhin den Verkehr.",
         "sections": [
           {
             "title": "Woher kommt der Sturm?",
-            "text": "Ein Tiefdruckgebiet zieht vom Atlantik heran. Luftdruckunterschiede beschleunigen den Wind. Météo-France meldet 68 Départements in Orange, 26 in Gelb und keines in Rot. Für Samstag erwartet der Bericht 13 Départements in Orange und 50 in Gelb."
+            "text": "Ein Tiefdruckgebiet kommt vom Atlantik. Der Luftdruckunterschied beschleunigt den Wind. Die Meldung um 11:30 Uhr nennt für diesen Freitag 2 Départements auf Rot und 66 auf Orange; für Samstag werden 2 auf Rot und 11 auf Orange erwartet."
           },
           {
             "title": "Wo wird der Wind am stärksten?",
@@ -7676,7 +7703,7 @@
           },
           {
             "title": "Der richtige Umgang mit Warnungen",
-            "text": "Vor Reisen die amtliche Karte prüfen, denn Warnstufen können sich ändern. Bei orangefarbener Windwarnung Fahrten einschränken, Gegenstände im Freien sichern und Dacharbeiten vermeiden. Die Warnzahlen sind keine Schadensbilanz."
+            "text": "Rot bezeichnet eine vorhergesagte außergewöhnliche Gefahr, keine Schadensbilanz. In Gironde und Landes bleiben Sie geschützt, halten Abstand zu Gewässern und befahren keine überfluteten Straßen. Bei Orange wegen Wind sollten Sie Wege begrenzen und Dacharbeiten vermeiden. Beachten Sie die amtliche Karte und die Anweisungen der Behörden."
           }
         ],
         "imageCaptions": [
@@ -7692,7 +7719,8 @@
               "31. Dez. — 10:04 Uhr",
               "31. Dez. — 16:05 Uhr",
               "1. Jan. — 6:01 Uhr",
-              "1. Jan. — 10:13 Uhr"
+              "1. Jan. — 10:13 Uhr",
+              "1 Jan. — Meldung 11:30 Uhr"
             ]
           },
           {
@@ -7731,12 +7759,12 @@
         ]
       },
       "it": {
-        "title": "Tempesta Éric: perché 68 dipartimenti sono in allerta arancione",
-        "intro": "Il bollettino delle 10:13 di venerdì annuncia 68 dipartimenti in allerta arancione, contro 64 all'inizio della mattina. La rete indipendente Météo Bretagne ha già registrato una raffica di 134 km/h a Belle-Île. I trasporti restano perturbati.",
+        "title": "Tempesta Éric: comprendere il passaggio all’allerta rossa",
+        "intro": "Alle 11:30 Météo-France ha posto Gironda e Landes in allerta rossa per piogge e inondazioni e 66 dipartimenti in arancione. Il livello rosso riflette l’aumento del rischio nel sud-ovest. La tempesta continua a perturbare i trasporti.",
         "sections": [
           {
             "title": "Da dove arriva questa tempesta?",
-            "text": "Una zona di bassa pressione arriva dall’Atlantico. La differenza di pressione atmosferica accelera il vento. Météo-France annuncia 68 dipartimenti in arancione, 26 in giallo e nessuno in rosso. Per sabato il bollettino prevede 13 dipartimenti in arancione e 50 in giallo."
+            "text": "Una zona di bassa pressione arriva dall’Atlantico. La differenza di pressione atmosferica accelera il vento. Il bollettino delle 11:30 pone 2 dipartimenti in rosso e 66 in arancione questo venerdì; per sabato si prevedono 2 in rosso e 11 in arancione."
           },
           {
             "title": "Dove soffierà più forte il vento?",
@@ -7756,7 +7784,7 @@
           },
           {
             "title": "Come comportarsi con le allerte",
-            "text": "Consultare la mappa ufficiale prima di partire, perché l’allerta può cambiare. Con l’allerta arancione per vento, limitare gli spostamenti, fissare gli oggetti all’esterno ed evitare i lavori sui tetti. I dati di allerta non sono un bilancio dei danni."
+            "text": "Il rosso segnala un pericolo eccezionale previsto, non un bilancio dei danni. In Gironda e Landes resta al riparo, allontanati dai corsi d’acqua e non imboccare una strada allagata. In arancione per il vento, limita gli spostamenti ed evita i lavori sui tetti. Consulta la mappa ufficiale e segui le indicazioni delle autorità."
           }
         ],
         "imageCaptions": [
@@ -7772,7 +7800,8 @@
               "31 dic. — bollettino 10:04",
               "31 dic. — bollettino 16:05",
               "1 gen. — bollettino 6:01",
-              "1 gen. — bollettino 10:13"
+              "1 gen. — bollettino 10:13",
+              "1 gen. — bollettino 11:30"
             ]
           },
           {
@@ -7811,12 +7840,12 @@
         ]
       },
       "ar": {
-        "title": "العاصفة إريك: لماذا تشمل التحذيرات البرتقالية 68 دائرة إدارية؟",
-        "intro": "تشير نشرة الساعة 10:13 الجمعة إلى 68 دائرة إدارية في التأهب البرتقالي مقابل 64 في بداية الصباح. وسجلت شبكة Météo Bretagne المستقلة بالفعل هبة بسرعة 134 كم/ساعة في بيل إيل. ولا تزال حركة النقل مضطربة.",
+        "title": "العاصفة إريك: فهم الانتقال إلى التأهب الأحمر",
+        "intro": "عند الساعة 11:30 وضعت الأرصاد الجوية الفرنسية جيروند ولاند في التأهب الأحمر للأمطار والفيضانات و66 إقليماً في التأهب البرتقالي. ويعكس المستوى الأحمر تزايد الخطر في الجنوب الغربي. ولا تزال العاصفة تعطل النقل.",
         "sections": [
           {
             "title": "من أين تأتي العاصفة؟",
-            "text": "تقترب منطقة ضغط منخفض من المحيط الأطلسي. ويؤدي فرق الضغط الجوي إلى تسارع الرياح. وتشير الأرصاد الفرنسية إلى 68 دائرة في البرتقالي و26 في الأصفر ولا دائرة في الأحمر. وتتوقع النشرة السبت 13 دائرة في البرتقالي و50 في الأصفر."
+            "text": "تصل منطقة ضغط منخفض من المحيط الأطلسي. ويؤدي فرق الضغط الجوي إلى تسارع الرياح. تضع نشرة الساعة 11:30 إقليمين (2) في الأحمر و66 في البرتقالي هذا الجمعة؛ ومن المتوقع يوم السبت 2 في الأحمر و11 في البرتقالي."
           },
           {
             "title": "أين ستكون الرياح الأقوى؟",
@@ -7836,7 +7865,7 @@
           },
           {
             "title": "كيف تتعامل مع التحذيرات؟",
-            "text": "راجع الخريطة الرسمية قبل السفر لأن التحذيرات قد تتغير. عند التحذير البرتقالي من الرياح قلل التنقل وثبت الأشياء في الخارج وتجنب العمل على الأسطح. أرقام التحذيرات ليست حصيلة الأضرار."
+            "text": "يشير الأحمر إلى خطر استثنائي متوقع وليس حصيلة أضرار. في جيروند ولاند، ابق في مكان آمن وابتعد عن المجاري المائية ولا تدخل طريقاً غمرته المياه. وفي التأهب البرتقالي للرياح، قلل التنقل وتجنب العمل على الأسطح. راجع الخريطة الرسمية واتبع تعليمات السلطات."
           }
         ],
         "imageCaptions": [
@@ -7852,7 +7881,8 @@
               "31 ديسمبر — نشرة 10:04",
               "31 ديسمبر — نشرة 16:05",
               "1 يناير — نشرة 6:01",
-              "1 يناير — نشرة 10:13"
+              "1 يناير — نشرة 10:13",
+              "1 يناير — نشرة 11:30"
             ]
           },
           {
@@ -7891,12 +7921,12 @@
         ]
       },
       "zh": {
-        "title": "埃里克风暴：为何68个省被列入橙色预警",
-        "intro": "周五10时13分发布的公报显示，68个省进入橙色预警，清晨为64个。独立观测网络Météo Bretagne已在美丽岛测到每小时134公里的阵风。交通仍受到干扰。",
+        "title": "埃里克风暴：理解红色预警升级",
+        "intro": "11时30分，法国气象局将吉伦特省和朗德省列入暴雨洪水红色预警，66个省列入橙色预警。红色等级反映西南部风险加剧。风暴仍在扰乱交通。",
         "sections": [
           {
             "title": "风暴从何而来？",
-            "text": "一片低气压区域正从大西洋接近。气压差促使风速增大。法国气象局公布，68个省处于橙色预警，26个省黄色预警，无红色预警。公报预计周六13个省橙色预警，50个省黄色预警。"
+            "text": "低压区从大西洋移来。气压差使风速加快。11时30分公报显示，本周五2个省为红色预警，66个省为橙色预警；预计周六2个省为红色预警，11个省为橙色预警。"
           },
           {
             "title": "哪里风力最强？",
@@ -7916,7 +7946,7 @@
           },
           {
             "title": "如何应对预警？",
-            "text": "出行前请查询官方地图，因为预警等级可能变化。遇大风橙色预警时应减少外出、固定室外物品、避免屋顶作业。预警数字不是灾情统计。"
+            "text": "红色表示预计出现极端危险天气，并非损失统计。在吉伦特省和朗德省，请留在安全处，远离河流，不要驶入淹水道路。大风橙色预警期间，减少出行，避免屋顶作业。查看官方地图，遵循主管部门的指示。"
           }
         ],
         "imageCaptions": [
@@ -7932,7 +7962,8 @@
               "十二月31日 — 10时04分公报",
               "十二月31日 — 16时05分公报",
               "一月1日 — 6时01分公报",
-              "一月1日 — 10时13分公报"
+              "一月1日 — 10时13分公报",
+              "一月1日 — 11时30分公报"
             ]
           },
           {
