@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="titre description">
+<title id="titre">Naufrage au large d’Anjouan : repères géographiques</title>
+<desc id="description">Schéma non à l’échelle. Tanzanie, départ supposé selon AFP, au nord-ouest de l’archipel. Anjouan, dans l’Union des Comores, est la zone signalée du naufrage. Mayotte, territoire français, à son sud-est, est la destination annoncée, non atteinte. Les pointillés indiquent une intention générale de déplacement, pas le trajet suivi ni une route recommandée. La position exacte du naufrage est inconnue.</desc>
+<defs><pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#262724" stroke-width="1"/></pattern></defs>
+<rect width="1000" height="620" rx="20" fill="#121416"/><rect x="14" y="14" width="972" height="592" rx="14" fill="none" stroke="#a9a7a0" stroke-width="1.5"/>
+<text x="45" y="49" fill="#d9b66d" font-family="Arial,sans-serif" font-size="24" font-weight="bold" letter-spacing="2">LBI · REPÈRES</text>
+<text x="45" y="91" fill="#f3f1ea" font-family="Arial,sans-serif" font-size="33" font-weight="bold">De la Tanzanie vers Mayotte</text>
+<text x="45" y="119" fill="#c6c6bf" font-family="Arial,sans-serif" font-size="17">Naufrage signalé le 1er janvier 2027 · schéma non à l’échelle</text>
+<rect x="40" y="140" width="920" height="338" rx="10" fill="#171c20" stroke="#424744"/>
+<rect x="41" y="141" width="918" height="336" rx="10" fill="url(#grid)" opacity=".55"/>
+<!-- Stylized land boxes, not coastline data: geographic reference diagram -->
+<path d="M41 142H231L246 176 221 211 231 244 197 285 185 318 169 331 41 331Z" fill="#51452e" stroke="#dcba78" stroke-width="2"/>
+<path d="M41 331H169L185 349 170 389 200 425 188 478H41Z" fill="#51452e" stroke="#dcba78" stroke-width="2"/>
+<path d="M902 250L934 214 959 198V478H849L864 442 847 402 872 363 874 325Z" fill="#51452e" stroke="#dcba78" stroke-width="2"/>
+<text x="63" y="205" font-size="23" font-weight="bold" fill="#f1d49a" font-family="Arial,sans-serif">TANZANIE</text><text x="63" y="231" font-size="16" fill="#f3f1ea" font-family="Arial,sans-serif">Départ supposé</text>
+<text x="61" y="405" font-size="18" fill="#e1c181" font-family="Arial,sans-serif">Mozambique</text>
+<text x="865" y="430" font-size="16" fill="#e1c181" font-family="Arial,sans-serif">Madagascar</text>
+<text x="380" y="170" font-family="Arial,sans-serif" font-size="18" fill="#a9aaa5" letter-spacing="2">OCÉAN INDIEN</text>
+<path d="M253 241Q417 265 590 318" fill="none" stroke="#d7b575" stroke-width="4" stroke-dasharray="7 12" stroke-linecap="round"/>
+<path d="M650 345Q681 370 729 403" fill="none" stroke="#a5a49d" stroke-width="3" stroke-dasharray="5 9" opacity=".8"/>
+<circle cx="238" cy="239" r="13" fill="none" stroke="#e4bd70" stroke-width="2" stroke-dasharray="3 4"/>
+<path d="M496 269l13 -13 14 5 5 17 -11 11 -18 -5z" fill="#bda063" stroke="#f3d9a1" stroke-width="2"/>
+<path d="M548 337l18 -9 14 10 -7 12 -23 2z" fill="#bda063" stroke="#f3d9a1" stroke-width="2"/>
+<path d="M609 319l17 -16 17 10 5 18 -13 15 -22 -8z" fill="#bda063" stroke="#f3d9a1" stroke-width="2"/>
+<path d="M730 400l17 -7 13 13 -4 20 -14 11 -10 -11z" fill="#bda063" stroke="#f3d9a1" stroke-width="2"/>
+<circle cx="634" cy="328" r="27" fill="#ec4c4a" opacity=".16" stroke="#ec6660" stroke-width="2" stroke-dasharray="4 5"/>
+<circle cx="634" cy="328" r="8" fill="#f26760" stroke="#f9b9b5" stroke-width="1.5"/>
+<circle cx="746" cy="416" r="22" fill="none" stroke="#d7b575" stroke-width="3"/>
+<path d="M634 299L634 260 667 260" stroke="#f26760" stroke-width="1.5" fill="none"/>
+<text x="672" y="250" font-family="Arial,sans-serif" fill="#ff938d" font-size="23" font-weight="bold">ANJOUAN</text>
+<text x="672" y="274" font-family="Arial,sans-serif" fill="#f3f1ea" font-size="16">Zone du naufrage</text>
+<text x="672" y="295" font-family="Arial,sans-serif" fill="#c6c6bf" font-size="13">Position exacte inconnue</text>
+<text x="459" y="243" font-family="Arial,sans-serif" fill="#e1c181" font-size="16">Grande Comore</text>
+<text x="518" y="375" font-family="Arial,sans-serif" fill="#e1c181" font-size="16">Mohéli</text>
+<text x="444" y="198" font-family="Arial,sans-serif" fill="#e1c181" font-size="20" font-weight="bold">COMORES</text>
+<text x="530" y="443" font-family="Arial,sans-serif" fill="#f1d49a" font-weight="bold" font-size="23">MAYOTTE (FR)</text>
+<text x="530" y="465" font-family="Arial,sans-serif" fill="#f3f1ea" font-size="15">Destination non atteinte</text>
+<g transform="translate(898 153)"><path d="M0 39V9l-7 11 7-11 7 11" fill="none" stroke="#c6c6bf" stroke-width="2"/><text x="-5" y="0" fill="#c6c6bf" font-family="Arial,sans-serif" font-size="14">N</text></g>
+<line x1="52" x2="105" y1="506" y2="506" stroke="#d7b575" stroke-width="4" stroke-linecap="round" stroke-dasharray="6 9"/>
+<text x="117" y="512" font-size="17" fill="#ece8de" font-family="Arial,sans-serif">Déplacement envisagé (non reconstitué)</text>
+<circle cx="572" cy="506" r="8" fill="#f26760"/><text x="589" y="512" font-size="17" fill="#ece8de" font-family="Arial,sans-serif">Secteur signalé, non un point GPS</text>
+<text x="45" y="549" font-size="15" font-weight="bold" fill="#c6c6bf" font-family="Arial,sans-serif">Le tracé ne correspond pas à la route réelle du bateau.</text>
+<text x="45" y="578" font-size="14" fill="#c6c6bf" font-family="Arial,sans-serif">Sources : AFP / NAMPA (1 janv. 2027), ONU Géospatial / ONUSIDA (repères).</text>
+<text x="820" y="594" font-size="13" fill="#d7b575" font-family="Arial,sans-serif">© LBI · 02/01/2027</text></svg>
